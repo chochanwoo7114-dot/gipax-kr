@@ -967,9 +967,9 @@ html body .to-top.on{opacity:1;pointer-events:auto}
 
 <header class="site-head">
   <div class="u-wrap head-in">
-    <a class="brand" href="#top" aria-label="LENS AI 처음으로"><svg viewBox="0 0 68 76" aria-hidden="true"><circle cx="34" cy="34" r="26" fill="var(--ink)"/><circle cx="34" cy="34" r="12" fill="var(--accent2)"/></svg>
+    <div class="brand-wrap"><button type="button" class="ci-btn" id="ciBtn" aria-haspopup="dialog" aria-controls="ciDlg" aria-label="LENS AI 브랜드 아이덴티티(CI) 보기"><img src="lens-ci-192.png" width="48" height="48" alt="LENS AI 심볼 마크"></button><a class="brand" href="#top" aria-label="LENS AI 처음으로">
       <span><b>LENS AI <em class="gip-kname" style="display:inline-block;margin-left:4px;padding:1px 9px;border-radius:999px;font-style:normal;font-size:.78em;font-weight:800;line-height:1.5;vertical-align:middle;background:var(--accent);color:var(--on-accent)">찰칵사진관</em></b><small>렌즈 AI · AI 프로필·제품 사진 스튜디오</small></span>
-    </a>
+    </a></div>
     <nav class="gnb" aria-label="주 메뉴">
       <a data-gnb href="#usa">미국 사례</a>
       <a data-gnb href="#products">서비스</a>
@@ -985,6 +985,42 @@ html body .to-top.on{opacity:1;pointer-events:auto}
   </div>
 </header>
 
+<dialog class="ci-dlg" id="ciDlg" aria-labelledby="ciTitle">
+<div class="ci-in">
+<button type="button" class="ci-x" id="ciX" aria-label="닫기">×</button>
+<div class="ci-head"><img src="lens-ci-512.png" width="120" height="120" alt=""><div><p class="ci-eye">BRAND IDENTITY</p><h2 id="ciTitle">LENS AI · 렌즈 AI</h2><p class="ci-lead">빛과 시선을 모아 본질을 읽어 내는 인공지능</p></div></div>
+<h3>1. 브랜드 이름</h3>
+<ul>
+<li><b>렌즈(Lens)의 본질</b> — 빛을 굴절·집중시켜 흐릿한 대상을 선명하게 드러내듯, 방대하고 복잡한 데이터 속에서 핵심과 해답을 포착해 내는 AI의 역할을 상징합니다.</li>
+<li><b>한글 표기 ‘렌즈 AI’</b> — 친근한 발음으로 기술의 문턱을 낮추고, 명확한 초점과 통찰이라는 뜻을 바로 떠올리게 합니다.</li>
+<li><b>영문 표기 ‘LENS AI’ 병기</b> — 글로벌 확장성과 데이터 기반 브랜드의 전문성을 함께 갖추고, 화면 왼쪽 위에서 잘 보이도록 균형을 맞췄습니다.</li>
+</ul>
+<h3>2. 심볼 마크의 뜻</h3>
+<ul>
+<li><b>가운데 조리개(Aperture)</b> — 회전하며 빛을 조절하고 초점을 맞추는 렌즈 조리개를 모티브로, 사용자가 원하는 정보와 맥락에 맞춰 AI가 정밀하게 초점을 맞추고(Focus) 분석하는 과정을 나타냅니다.</li>
+<li><b>바깥의 노드와 연결선</b> — 조리개를 감싸는 다각 네트워크는 인공지능의 신경망, 데이터 연결성, 끊임없이 확장되는 지능형 생태계를 뜻합니다.</li>
+<li><b>안과 밖의 조화</b> — 안쪽의 ‘집중된 시선’과 바깥쪽의 ‘연결된 지능’이 만나, 흩어진 데이터를 하나의 명확한 통찰로 모으는 렌즈 AI의 문제 해결 방식을 보여 줍니다.</li>
+</ul>
+<h3>3. 색의 의미</h3>
+<ul class="ci-col">
+<li><i style="background:#1B3A8C"></i><b>딥 로열 블루</b> — 신뢰, 기술의 깊이, 안정감. 브랜드의 단단한 기반입니다.</li>
+<li><i style="background:#22C3E6"></i><b>브라이트 시안 · 민트·틸</b> — 투명한 빛과 데이터 흐름, 빠르고 명료한 분석력.</li>
+<li><i style="background:linear-gradient(135deg,#6D5BD0,#2F6BFF)"></i><b>바이올렛·블루 그러데이션</b> — 여러 관점과 멀티모달 정보를 융합해 새 가치를 만드는 AI의 창의성.</li>
+</ul>
+<h3>4. 홈페이지 활용</h3>
+<ul>
+<li><b>브랜드 기준점</b> — 화면 왼쪽 위에서 어느 페이지에 있든 ‘정밀한 AI 인사이트’라는 첫인상을 같게 전합니다.</li>
+<li><b>잘 보이고 넓게 쓰는 형태</b> — 간결한 기하학 마크라 밝은 배경과 어두운 테마 모두에서 잘 보이고, 파비콘·앱 아이콘으로도 모양을 바꾸지 않고 쓸 수 있습니다.</li>
+</ul>
+</div>
+</dialog>
+<style id="ci-css">.brand-wrap{display:flex;align-items:center;gap:8px;min-width:0}.ci-btn{flex:0 0 auto;width:52px;height:52px;padding:2px;border:0;border-radius:14px;background:transparent;cursor:pointer;line-height:0}.ci-btn img{width:48px;height:48px;display:block}.ci-btn:hover,.ci-btn:focus-visible{background:rgba(34,195,230,.14);outline:2px solid #22C3E6;outline-offset:1px}
+.ci-dlg{width:min(720px,94vw);max-height:88vh;border:0;border-radius:20px;padding:0;color:#0E1726;background:#fff;box-shadow:0 24px 80px rgba(8,20,60,.35)}.ci-dlg::backdrop{background:rgba(8,16,40,.55)}
+.ci-in{position:relative;padding:28px 28px 24px;font-size:15px;line-height:1.7}.ci-x{position:absolute;top:12px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:#EEF2F7;font-size:24px;cursor:pointer;color:#0E1726}
+.ci-head{display:flex;gap:18px;align-items:center;margin:0 0 8px;padding-right:40px}.ci-head img{width:96px;height:96px;flex:0 0 auto}.ci-eye{margin:0;font-size:12px;font-weight:800;letter-spacing:.12em;color:#1B6FD8}.ci-dlg h2{margin:2px 0 4px;font-size:26px;color:#1B3A8C}.ci-lead{margin:0;color:#3A4658}
+.ci-dlg h3{margin:20px 0 6px;font-size:17px;color:#1B3A8C}.ci-dlg ul{margin:0;padding-left:1.2em}.ci-dlg li{margin:0 0 6px}.ci-col{list-style:none;padding-left:0!important}.ci-col li{display:flex;gap:10px;align-items:flex-start}.ci-col i{flex:0 0 18px;height:18px;margin-top:4px;border-radius:5px}
+@media (max-width:520px){.ci-in{padding:22px 18px}.ci-head{flex-direction:column;align-items:flex-start}.ci-head img{width:72px;height:72px}.ci-btn{width:44px;height:44px}.ci-btn img{width:40px;height:40px}}</style>
+<script>(function(){var d=document.getElementById('ciDlg'),b=document.getElementById('ciBtn'),x=document.getElementById('ciX');if(!d||!b)return;b.addEventListener('click',function(){if(d.showModal)d.showModal();else d.setAttribute('open','')});x.addEventListener('click',function(){d.close?d.close():d.removeAttribute('open');b.focus()});d.addEventListener('click',function(e){if(e.target===d){d.close();}});d.addEventListener('close',function(){b.focus()})})();</script>
 <main id="main">
 <section class="h3-hero hero-masthead" id="h3-top" aria-labelledby="h3-title"><div class="h3-box"><div><span class="h3-eyebrow">LENS AI · AI 사진 스튜디오</span><h1 id="h3-title">셀카 10장, <em>스튜디오</em> 한 컷</h1><p class="h3-en" lang="en" style="--font-en:'DM Sans'"><b>Ten Selfies, One Studio Shot</b><i aria-hidden="true"></i><small><span>Profiles · Team · Product photos</span><span>Every frame checked by hand</span></small></p><p class="h3-sub">프로필·팀 사진·쇼핑몰 상품 사진을 AI로 만들고, 사람이 한 장씩 검수합니다.</p><div class="h3-cta"><a class="p" href="#estimator">요금 계산하기</a><a class="s" href="#usa">미국 사례 보기</a></div></div><figure class="h3-art" aria-label="AI 프로필·제품 사진 스튜디오을 표현한 일러스트"><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI 프로필·제품 사진 스튜디오 일러스트" font-family="var(--font-body)"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--brand)"/></marker></defs><rect width="760" height="340" rx="28" fill="var(--brand)" fill-opacity=".08"/><rect x="250" y="80" width="200" height="140" rx="22" fill="var(--brand-deep)"/><circle cx="350" cy="150" r="46" fill="var(--brand)"/><circle cx="350" cy="150" r="24" fill="var(--brand-deep)"/><rect x="290" y="62" width="60" height="22" rx="6" fill="var(--brand-deep)"/><rect x="480" y="70" width="90" height="110" rx="10" fill="#fff" stroke="var(--brand)" stroke-width="3" transform="rotate(-8 525 125)"/><circle cx="525" cy="112" r="18" fill="var(--brand)" opacity=".7"/><rect x="494" y="110" width="90" height="110" rx="10" fill="#fff" stroke="var(--brand)" stroke-width="3" transform="rotate(0 539 165)"/><circle cx="539" cy="152" r="18" fill="var(--brand)" opacity=".7"/><rect x="508" y="150" width="90" height="110" rx="10" fill="#fff" stroke="var(--brand)" stroke-width="3" transform="rotate(8 553 205)"/><circle cx="553" cy="192" r="18" fill="var(--brand)" opacity=".7"/></svg></figure><div class="h3-kpi" aria-label="핵심 숫자(기준일 2026-11-16)"><div><b>10장</b><span>셀카로 시작</span></div><div><b>24시간</b><span>기본 납기 목표</span></div><div><b>100%</b><span>사람 검수</span></div><div><b>0</b><span>여권·신분증용 AI 사진</span></div></div></div></section>
 
