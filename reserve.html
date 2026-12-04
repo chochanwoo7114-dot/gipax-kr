@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GIP 통합 사전 예약 센터 — 책·구독·AI 비서·중소기업 서비스 | 국회일보사</title>
+<link rel="icon" type="image/png" sizes="192x192" href="reserve-ci-192.png"><link rel="apple-touch-icon" href="reserve-ci-192.png">
 <link rel="canonical" href="https://gipax.kr/reserve">
 <meta name="description" content="국회일보사·GIP의 책, 지식 구독, 맡김AI, BIZAUTO 서비스를 결제 개통 전에 미리 예약하세요. 예약하신 분께 결제 개통 소식을 가장 먼저, 예약 할인과 함께 알려 드립니다.">
 <meta property="og:title" content="GIP 통합 사전 예약 센터">
@@ -53,11 +54,26 @@ footer .wrap{padding:22px 20px}
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header><div class="wrap">
+<div class="rs-brand"><button type="button" class="ci-btn" id="ciBtn" aria-haspopup="dialog" aria-controls="ciDlg" aria-label="GIP 통합 사전 예약 센터 브랜드 아이덴티티(CI) 보기"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"></button><div><b>GIP BOOK STORE</b><span>통합 사전 예약 센터</span></div></div>
 <div class="kicker">국회일보사 · GIP 통합 사전 예약</div>
 <h1>결제가 열리기 전에,<br>먼저 예약해 두세요</h1>
 <p>책·지식 구독·맡김AI·BIZAUTO 서비스의 결제 창구를 준비하고 있습니다. 지금 예약하시면 결제가 열리는 날 가장 먼저 안내해 드리고, 예약 할인을 적용해 드립니다. 지금은 돈을 내지 않습니다.</p>
 <div class="badges"><span>지금 결제 없음</span><span>예약 취소 언제든 가능</span><span>책 예약 10% 할인</span><span>개통 소식 1순위 안내</span></div>
 </div></header>
+<dialog class="ci-dlg" id="ciDlg" aria-labelledby="ciTitle"><div class="ci-in">
+<button type="button" class="ci-x" id="ciX" aria-label="닫기">×</button>
+<div class="ci-head"><img src="reserve-ci-512.png" width="96" height="96" alt=""><div><p class="ci-eye">BRAND IDENTITY</p><h2 id="ciTitle">GIP BOOK STORE · 통합 사전 예약 센터</h2><p class="ci-lead">흩어진 책과 서비스를 한곳에 모아, 원하는 것을 빠르고 정확하게 예약하는 통합 허브</p></div></div>
+<h3>1. 브랜드 이름</h3><ul><li><b>GIP</b> — 간결하고 선명한 영문 약칭으로 브랜드의 중심축이 되고, 로고에서 시선을 빠르게 모읍니다.</li><li><b>BOOK STORE</b> — 책과 서점을 아우르는 핵심 단어로, 책과 관련된 서비스임을 바로 알려 줍니다.</li><li><b>통합 사전 예약 센터</b> — 여러 상품을 따로 찾아다닐 필요 없이, 책·구독·맡김AI·BIZAUTO 서비스를 한곳에서 고르고 결제 개통 전에 예약하는 거점입니다.</li></ul><h3>2. 심볼 마크의 뜻</h3><ul><li><b>위치 핀</b> — 핀 모양의 테두리는 도착지, 수령 거점, 정확한 위치와 연결을 상징합니다.</li><li><b>펼쳐진 책</b> — 핀 안의 열린 책은 독서와 지식, 찾고 있던 바로 그 책을 나타냅니다.</li><li><b>체크 표시</b> — 책 위를 가로지르는 체크는 예약 확정, 목록 확인 완료, 믿을 수 있는 선택을 뜻합니다.</li><li><b>세 요소의 결합</b> — 거점(핀) + 책 + 확인(체크)이 맞물려 ‘원하는 책을 빠짐없이 확인하고 확실하게 예약한다’는 가치를 완성합니다. 지금은 결제 없이 예약만 받으며, 예약은 언제든 취소할 수 있습니다.</li></ul><h3>3. 색의 의미</h3><ul class="ci-col"><li><i style="background:#13305C"></i><b>네이비 블루</b> — 신뢰, 안정성, 정확성. 핀 테두리·체크 표시·로고 글자에 쓰였습니다.</li><li><i style="background:#14B8A6"></i><b>바이브런트 틸</b> — 책 면에 채운 색으로, 산뜻한 독서 경험과 매끄러운 예약 흐름, 친근한 디지털 서비스 감각을 강조합니다.</li></ul>
+</div></dialog>
+<style id="ci-css">.rs-brand{display:flex;align-items:center;gap:12px;margin:0 0 18px}.rs-brand b{display:block;font-size:18px;letter-spacing:.04em}.rs-brand span{font-size:13px;opacity:.85}
+.ci-btn{flex:0 0 auto;width:52px;height:52px;padding:4px;border:0;border-radius:14px;background:#FFFFFF;cursor:pointer;line-height:0}.ci-btn img{width:44px;height:44px;display:block}.ci-btn:hover,.ci-btn:focus-visible{outline:3px solid #14B8A6;outline-offset:2px}
+.ci-dlg{width:min(720px,94vw);max-height:88vh;border:0;border-radius:20px;padding:0;color:#0E1726;background:#fff;box-shadow:0 24px 80px rgba(8,20,60,.35)}.ci-dlg::backdrop{background:rgba(8,16,40,.55)}
+.ci-in{position:relative;padding:28px 28px 24px;font-size:15px;line-height:1.7}.ci-x{position:absolute;top:12px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:#EEF2F7;font-size:24px;cursor:pointer;color:#0E1726}
+.ci-head{display:flex;gap:18px;align-items:center;margin:0 0 8px;padding-right:40px}.ci-head img{width:96px;height:96px;flex:0 0 auto}.ci-eye{margin:0;font-size:12px;font-weight:800;letter-spacing:.12em;color:#0E8C80}.ci-dlg h2{margin:2px 0 4px;font-size:24px;line-height:1.3;color:#13305C}.ci-lead{margin:0;color:#3A4658}
+.ci-dlg h3{margin:20px 0 6px;font-size:17px;color:#13305C}.ci-dlg ul{margin:0;padding-left:1.2em}.ci-dlg li{margin:0 0 6px}.ci-col{list-style:none;padding-left:0!important}.ci-col li{display:flex;gap:10px;align-items:flex-start}.ci-col i{flex:0 0 18px;height:18px;margin-top:4px;border-radius:5px}
+.ft-brand{display:flex;align-items:flex-start;gap:12px}.ft-brand img{flex:0 0 auto}
+@media (max-width:520px){.ci-in{padding:22px 18px}.ci-head{flex-direction:column;align-items:flex-start}.ci-head img{width:72px;height:72px}}</style>
+<script>(function(){var d=document.getElementById('ciDlg'),b=document.getElementById('ciBtn'),x=document.getElementById('ciX');if(!d||!b)return;b.addEventListener('click',function(){if(d.showModal)d.showModal();else d.setAttribute('open','')});x.addEventListener('click',function(){d.close?d.close():d.removeAttribute('open')});d.addEventListener('click',function(e){if(e.target===d)d.close()});d.addEventListener('close',function(){b.focus()})})();</script>
 <main id="main"><div class="wrap">
 <h2>예약은 이렇게 진행됩니다</h2>
 <ol class="steps">
@@ -97,9 +113,9 @@ footer .wrap{padding:22px 20px}
 <p style="font-size:14px;color:var(--mute);margin-top:18px">메일 프로그램이 열리지 않으면 [예약 내용 복사]를 눌러 chochanwoo7114@gmail.com 으로 보내 주시거나, 02-783-3114 로 전화 주세요.</p>
 <p style="font-size:14px;color:var(--mute)">투자 관련 책·구독은 정보 제공·교육 목적이며 투자 권유가 아닙니다. 가격과 출간일은 결제 개통 안내 때 확정해 알려 드립니다.</p>
 </div></main>
-<footer><div class="wrap">
+<footer><div class="wrap"><div class="ft-brand"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"><div>
 상호 국회일보사(Assembly Daily News) · 대표 조찬우 · 서울특별시 강남구 강남대로92길 31, 6층 107호(역삼동) · 사업자등록번호 868-15-02223 · 출판사 신고 제2026-000457호 · 통신판매업 신고 준비 중(결제 개통 전 신고 예정) · 문의 02-783-3114 · chochanwoo7114@gmail.com
-</div></footer>
+</div></div></div></footer>
 <script>
 const BOOKS=[["AI 활용해야 살아남는다","12월 2일"],["AGI가 재테크를 대신한다","12월 3일"],["AGI 버블","12월 4일"],["재테크 스킬이 부를 좌우한다","12월 7일"],["은행이 사라진다","12월 8일"],["AGI 다루는 스킬이 돈이다","12월 9일"],["금융 교육이 성패를 가른다","12월 10일"],["돈의 시크릿 1권","12월 10일 전자책"],["에이전틱 뱅크런","12월 11일"],["부의 대이동","12월 14일"],["AGI 수혜주 100","12월 15일"],["월급이 끊기는 시대","12월 16일"],["증권사의 마지막 10년","12월 17일"],["보험의 재발명","12월 18일"],["AI 신용평가 혁명","12월 21일"],["금융 일자리 대이동","12월 22일"],["빅테크 vs 은행","12월 23일"],["중앙은행과 AGI","12월 24일"],["금융 보안 대전쟁","12월 28일"],["금융 규제의 새 판","12월 29일"],["AI CFO의 시대","12월 30일"],["워런 버핏 — 가치 투자의 현인","출간 준비 중"],["나는 운이 좋다 (3권)","연말·신년"],["부자의 문장 100일 필사","2027년 1월"],["세계 거장들의 주식 비법 (시리즈)","순차 출간"]];
 const SUBS=[["데일리머니 인사이트 허브 구독","상한가·딥다이브·조찬우 칼럼"],["경제투데이 분석 구독","10종 분석 콘텐츠"],["INTELCORE 경제 인텔리전스","아침 브리핑·리포트"],["Q-Lens 정량 분석 툴","이용권"],["MegaSector 30 산업 리서치","교육 과정"],["KidsMoney 용돈학교","어린이 금융 교육"]];
