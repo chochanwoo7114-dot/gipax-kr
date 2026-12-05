@@ -2246,9 +2246,9 @@ function init(){
  '<div class="csd" id="csd" role="dialog" aria-label="'+esc(NAME)+' 고객 상담"><div class="csd-h"><div><b>'+esc(NAME)+' 고객 상담</b><small>자동 안내 · 사람 답변은 문의로 접수</small></div><button type="button" class="csd-x" aria-label="닫기">×</button></div>'+
  '<div class="csd-tabs" role="tablist">'+(bot?'<button type="button" role="tab" aria-selected="true" data-p="chat">자동 안내</button>':'')+'<button type="button" role="tab" aria-selected="'+(bot?'false':'true')+'" data-p="form">문의 남기기</button></div>'+
  (bot?'<div class="csd-pane on" data-p="chat"><div class="csd-log" id="csd-log" aria-live="polite"></div><div class="csd-chips"></div><form class="csd-in"><input id="csd-q" autocomplete="off" placeholder="궁금한 점을 적어 주세요" aria-label="질문 입력"><button type="submit">보내기</button></form></div>':'')+
- '<div class="csd-pane'+(bot?'':' on')+'" data-p="form"><form class="csd-f" novalidate><div class="csd-row"><label>이름<input name="n" required autocomplete="name"></label><label>연락처(전화 또는 이메일)<input name="c" required autocomplete="email"></label></div>'+
- '<label>문의 종류<select name="t"><option>상품·서비스 문의</option><option>가격·요금 문의</option><option>예약·신청 문의</option><option>제휴·협업 제안</option><option>불편·개선 의견</option><option>기타</option></select></label>'+
- '<label>문의 내용<textarea name="m" required placeholder="궁금한 내용을 자유롭게 적어 주세요"></textarea></label>'+
+ '<div class="csd-pane'+(bot?'':' on')+'" data-p="form"><form class="csd-f" novalidate><div class="csd-row"><label>이름<input name="n" required autocomplete="name" aria-label="이름"></label><label>연락처(전화 또는 이메일)<input name="c" required autocomplete="email" aria-label="연락처"></label></div>'+
+ '<label>문의 종류<select name="t" aria-label="문의 유형"><option>상품·서비스 문의</option><option>가격·요금 문의</option><option>예약·신청 문의</option><option>제휴·협업 제안</option><option>불편·개선 의견</option><option>기타</option></select></label>'+
+ '<label>문의 내용<textarea name="m" required placeholder="궁금한 내용을 자유롭게 적어 주세요" aria-label="궁금한 내용을 자유롭게 적어 주세요"></textarea></label>'+
  '<label class="csd-ag"><input type="checkbox" name="ok" required>개인정보(이름·연락처·문의 내용)를 답변 목적으로만 쓰고, 답변 후 1년 뒤 파기하는 데 동의합니다.</label>'+
  '<button type="submit" class="csd-go">문의 메일 보내기</button><button type="button" class="csd-cp">문의 내용 복사</button><div class="csd-msg" role="status" aria-live="polite"></div>'+
  '<div class="csd-note">메일 창이 열리면 [보내기]를 눌러 주세요. 메일 창이 안 열리면 내용을 복사해 '+esc(MAIL)+'로 보내 주시거나 '+esc(TEL)+'로 전화 주세요. 주민번호·계좌번호·비밀번호는 적지 마세요.</div></form></div></div>';
