@@ -32,7 +32,7 @@
   :root:not([data-theme="light"]){--ink:#E3EFE8;--paper:#0B1611;--accent:#27B07C;--accent2:#F0B43A;--surface:#12211A;--surface-2:#182B22;--line:#2A4236;--muted:#9DB5A9;--on-accent:#06130D;--warn:#F0B43A;--con-bg:#050D09;--con-ink:#E3EFE8;color-scheme:dark}
 }
 :root[data-theme="dark"]{--ink:#E3EFE8;--paper:#0B1611;--accent:#27B07C;--accent2:#F0B43A;--surface:#12211A;--surface-2:#182B22;--line:#2A4236;--muted:#9DB5A9;--on-accent:#06130D;--warn:#F0B43A;--con-bg:#050D09;--con-ink:#E3EFE8;color-scheme:dark}
-/* gip-unity v1 — 10개 사이트 공통 통일 레이어(구조·간격·패밀리 바·푸터·접근성). 색과 서체는 각 사이트 :root 토큰이 정한다. */
+/* gip-unity v1 — 24개 사이트 공통 통일 레이어(구조·간격·패밀리 바·푸터·접근성). 색과 서체는 각 사이트 :root 토큰이 정한다. */
 :root{--u-space-1:4px;--u-space-2:8px;--u-space-3:12px;--u-space-4:16px;--u-space-5:24px;--u-space-6:32px;--u-space-7:48px;--u-space-8:72px;--u-radius:10px;--u-max:1180px;--u-measure:65ch}
 .gip-family{display:flex;gap:var(--u-space-4);align-items:center;overflow-x:auto;padding:6px max(16px,calc((100% - var(--u-max))/2));font:500 13px/1.4 var(--font-body);background:var(--ink);color:var(--paper);white-space:nowrap;scrollbar-width:none}
 .gip-family a{color:inherit;opacity:.72;text-decoration:none}.gip-family a:hover,.gip-family a[aria-current="page"]{opacity:1;text-decoration:underline;text-underline-offset:3px}
@@ -1034,7 +1034,7 @@ html{scroll-behavior:smooth}
 </style><!--/upg-lite-head--><style id="gip-bot-css">.csd-fab{z-index:950!important}.csd{z-index:960!important}</style></head>
 <body><!--upg-lite-top--><a class="upg-skip" href="#main">본문으로 바로가기</a><div id="upg-progress" aria-hidden="true"></div><!--/upg-lite-top-->
 <a class="skip" href="#main">본문 바로가기</a>
-<nav class="gip-family" data-corner="family" aria-label="GIP 패밀리 사이트"><strong>GIP FAMILY</strong><a href="https://globalinvestpartner.com">GIP 지주</a><a href="https://intelcore.kr">INTELCORE</a><a href="https://intelcore.kr/qlens">Q-Lens</a><a href="https://bizauto.co.kr">BIZAUTO</a><a href="https://policyfund.co.kr">Policy Fund</a><a href="https://newsengineai.com">NewsEngine</a><a href="https://kidsmoneyai.com">KidsMoney</a><a href="https://globalinvestpartner.com/media">Media & IR</a><a href="https://intelcore.kr/radar">StockRadar</a><a href="https://intelcore.kr/solo">SOLO AI</a><a href="https://gipax.kr/lens">LENS AI</a><a href="https://gipax.kr/crew">MONTHLY CREW</a><a href="https://gipax.kr/vibe">VIBE BUILD</a><a href="https://gipax.kr/agentops">AGENT OPS</a><a href="https://gipax.kr/d2c">D2C LAB</a><a href="https://gipax.kr/saas">MICRO SAAS</a><a href="https://gipax.kr/agentbuild">AGENT BUILD</a><a href="https://gipax.kr/creator" aria-current="page">CREATOR SCHOOL</a><a href="https://gipax.kr/content">CONTENT FACTORY</a><a href="https://gipax.kr/niche">NICHE LAB</a></nav>
+<style id="gip-fam-tap">html body .gip-family a{min-height:24px;display:inline-flex;align-items:center}</style><nav class="gip-family" data-corner="family" aria-label="GIP 패밀리 24개 사이트"><strong>GIP FAMILY 24</strong><a href="https://globalinvestpartner.com">GIP 지주</a><a href="https://intelcore.kr">INTELCORE</a><a href="https://intelcore.kr/qlens">Q-LENS</a><a href="https://bizauto.co.kr">BIZAUTO</a><a href="https://policyfund.co.kr">POLICY FUND</a><a href="https://bojo24.co.kr">BOJO24</a><a href="https://kidsmoneyai.com">KIDSMONEY</a><a href="https://newsengineai.com">NEWS ENGINE</a><a href="https://intelcore.kr/solo/">SOLO AI</a><a href="https://matgimai.com">MATGIM AI</a><a href="https://baroapp.kr">BARO APP</a><a href="https://www.fingame.kr">FINGAME</a><a href="https://www.gipax.kr">GIP-AITX</a><a href="https://www.gipax.kr/agentbuild">AGENT BUILD</a><a href="https://www.gipax.kr/agentops">AGENT OPS</a><a href="https://www.gipax.kr/vibe">VIBE BUILD</a><a href="https://www.gipax.kr/saas">MICRO SAAS</a><a href="https://www.gipax.kr/d2c">D2C LAB</a><a href="https://www.gipax.kr/crew">MONTHLY CREW</a><a href="https://www.gipax.kr/lens">LENS AI</a><a href="https://www.gipax.kr/content">CONTENT FACTORY</a><a href="https://www.gipax.kr/creator" aria-current="page">CREATOR SCHOOL</a><a href="https://www.gipax.kr/niche">NICHE LAB</a><a href="https://www.gipax.kr/reserve">GIP RESERVE</a></nav>
 
 <header class="site-head">
   <div class="u-wrap head-in">
@@ -1244,7 +1244,7 @@ main>section.gaxt,section.gaxt{max-width:1600px;margin:14px auto 10px;padding:0 
       <p class="eyebrow">책 판매</p>
       <div>
         <h2>INTELCORE 북스 1차 10권, 출간 알림을 먼저 받으십시오</h2>
-<!-- gip-bookshelf v1 — 10개 사이트 공통 책 진열대: 1권씩 표지·제목·부제·중간 제목 5·가격·결제, 10권 롤링, 번호 1~10(100권) × 테마 10(1,000권) -->
+<!-- gip-bookshelf v1 — 24개 사이트 공통 책 진열대: 1권씩 표지·제목·부제·중간 제목 5·가격·결제, 10권 롤링, 번호 1~10(100권) × 테마 10(1,000권) -->
 <style>
 .gs{margin:0 0 var(--u-space-6,32px);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);border-radius:14px;padding:clamp(14px,2.5vw,24px);background:color-mix(in srgb,var(--paper) 92%,var(--accent) 8%);font-family:var(--font-body)}
 .gs-top{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:14px}
@@ -2257,7 +2257,7 @@ if(window.__gbr)return;window.__gbr=1;
 var F='"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif';
 function tx(a,s){var e=a.querySelector(s);return e?e.textContent.trim():''}
 function col(st,n,d){var m=(st||'').match(new RegExp(n+'\\s*:\\s*(#[0-9A-Fa-f]{3,8})'));return m?m[1]:d}
-function ld(src){return new Promise(function(r){if(!src)return r(null);var i=new Image();i.onload=function(){r(i)};i.onerror=function(){r(null)};i.src=src})}
+function ld(src){return new Promise(function(r){if(!src)return r(null);var i=new Image();if(!/^(data|blob):/.test(src))i.crossOrigin='anonymous';i.onload=function(){r(i)};i.onerror=function(){r(null)};i.src=src})}
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function fit(c,t,w,px,wt){var s=px;do{c.font=wt+' '+s+'px '+F;if(c.measureText(t).width<=w)break;s-=1}while(s>8);return s}
 
@@ -2313,22 +2313,22 @@ function fname(d){return 'GIP_'+d.ko.replace(/[\\/:*?"<>|\s]+/g,'')+'_'+d.en.rep
 var D=[];function one(d){ld(d.im).then(function(im){var cv=document.createElement('canvas');cv.width=1200;cv.height=720;card(cv.getContext('2d'),d,im,0,0,1200,720,D.indexOf(d));save(cv,fname(d))})}
 function all(D){Promise.all(D.map(function(d){return ld(d.im)})).then(function(I){
  var cw=560,ch=336,g=20,m=40,hd=90,W=m*2+cw*5+g*4,H=m+hd+ch*Math.ceil(D.length/5)+g*(Math.ceil(D.length/5)-1)+m,cv=document.createElement('canvas');cv.width=W;cv.height=H;var c=cv.getContext('2d');
- c.fillStyle='#F8FAFC';c.fillRect(0,0,W,H);c.fillStyle='#1E1B4B';c.textAlign='left';c.textBaseline='middle';c.font='900 46px '+F;c.fillText('GIP 패밀리 22곳',m,m+hd/2-6);
+ c.fillStyle='#F8FAFC';c.fillRect(0,0,W,H);c.fillStyle='#1E1B4B';c.textAlign='left';c.textBaseline='middle';c.font='900 46px '+F;c.fillText('GIP 패밀리 '+D.length+'곳',m,m+hd/2-6);
  c.font='700 22px '+F;c.fillStyle='#64748B';c.textAlign='right';c.fillText('국회일보사 · GIP',W-m,m+hd/2-6);
  D.forEach(function(d,i){card(c,d,I[i],m+(i%5)*(cw+g),m+hd+Math.floor(i/5)*(ch+g),cw,ch,i)});
- save(cv,'GIP_패밀리_22곳_배너.png')})}
+ save(cv,'GIP_패밀리_'+D.length+'곳_배너.png')})}
 var tries=0;function init(){
- var as=[].slice.call(document.querySelectorAll('section.gbw-row ul a'));if(document.getElementById('gbr'))return;if(as.length<2){if(tries++<40)setTimeout(init,500);return}
- D=as.map(function(a){var st=a.getAttribute('style'),img=a.querySelector('.mk img'),mb=a.querySelector('.mk b');
-  var bm=(st||'').match(/background\s*:\s*([^;]+)/);return {bg:bm?bm[1].trim():'',u:a.href,h:a.getAttribute('data-domain-href')||a.href,en:tx(a,'.en'),ko:tx(a,'.ko'),ds:tx(a,'.ds'),c1:col(st,'--b1','#334155'),c2:col(st,'--b2','#FDE68A'),im:img?img.getAttribute('src'):'',mo:mb?mb.textContent:'',now:a.hasAttribute('aria-current'),tg:a.getAttribute('target')}});
- var el=document.createElement('aside');el.className='gbr';el.id='gbr';el.setAttribute('aria-label','GIP 패밀리 22곳 바로가기');
- var h='<div class="gbr-hd"><button type="button" class="gbr-tg" aria-controls="gbr-ls"></button><button type="button" class="gbr-all" title="20개 배너를 한 장으로 다른 이름으로 저장">전체 저장</button></div><ul class="gbr-ls" id="gbr-ls">';
+ var as=[].slice.call(document.querySelectorAll('#gip-fambanner li>a[href]'));if(document.getElementById('gbr'))return;if(as.length<2){if(tries++<40)setTimeout(init,500);return}
+ D=as.map(function(a){var st=a.getAttribute('style'),img=a.querySelector('img'),mb=null;
+  var bm=(st||'').match(/background\s*:\s*([^;]+)/);return {bg:bm?bm[1].trim():'',u:a.href,h:a.getAttribute('data-domain-href')||a.href,en:tx(a,'.gfb-en'),ko:tx(a,'.gfb-ko'),ds:tx(a,'.gfb-ti'),c1:col(st,'--b1','#334155'),c2:col(st,'--b2','#FDE68A'),im:img?img.getAttribute('src'):'',mo:mb?mb.textContent:'',now:a.hasAttribute('aria-current'),tg:a.getAttribute('target')}});
+ var el=document.createElement('aside');el.className='gbr';el.id='gbr';el.setAttribute('aria-label','GIP 패밀리 '+D.length+'곳 바로가기');
+ var h='<div class="gbr-hd"><button type="button" class="gbr-tg" aria-controls="gbr-ls"></button><button type="button" class="gbr-all" title="'+D.length+'개 배너를 한 장으로 다른 이름으로 저장">전체 저장</button></div><ul class="gbr-ls" id="gbr-ls">';
  D.forEach(function(d,i){var e=function(s){return s.replace(/[&<>"]/g,function(z){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[z]})};
   h+='<li style="--c:'+d.c1+(d.bg?';--bg:'+e(d.bg):'')+'"><a class="gbr-a" href="'+e(d.u)+'"'+(d.tg?' target="'+e(d.tg)+'" rel="noopener"':'')+(d.now?' aria-current="page"':'')+' title="'+e(d.ko+' · '+d.en+' — '+d.ds)+'"><span class="gbr-mk">'+(d.im?'<img src="'+e(d.im)+'" alt="" width="30" height="30">':'<b>'+e(d.mo||d.en.slice(0,2))+'</b>')+'</span><span class="gbr-tx"><b>'+e(d.ko)+'</b><small>'+e(d.en)+'</small></span></a><button type="button" class="gbr-sv" data-i="'+i+'" title="'+e(d.ko)+' 배너 다른 이름으로 저장" aria-label="'+e(d.ko)+' 배너 다른 이름으로 저장">저장</button></li>'});
  el.innerHTML=h+'</ul>';document.body.appendChild(el);
  var R=document.documentElement,tg=el.querySelector('.gbr-tg'),op;
  try{op=localStorage.getItem('gbr-open')}catch(e){}
- function set(o,keep){el.classList.toggle('open',o);R.classList.toggle('gbr-open',o);tg.setAttribute('aria-expanded',o?'true':'false');tg.innerHTML=o?'GIP 22곳 · 접기':'GIP<br>22';tg.title=o?'목록 접기':'GIP 패밀리 22곳 펼치기';if(keep){try{localStorage.setItem('gbr-open',o?'1':'0')}catch(e){}}}
+ function set(o,keep){el.classList.toggle('open',o);R.classList.toggle('gbr-open',o);tg.setAttribute('aria-expanded',o?'true':'false');tg.innerHTML=o?'GIP '+D.length+'곳 · 접기':'GIP<br>'+D.length;tg.title=o?'목록 접기':'GIP 패밀리 '+D.length+'곳 펼치기';if(keep){try{localStorage.setItem('gbr-open',o?'1':'0')}catch(e){}}}
  R.classList.add('gbr-on');set(op?op==='1':innerWidth>=1600);
  tg.addEventListener('click',function(){set(!el.classList.contains('open'),1)});
  el.querySelector('.gbr-all').addEventListener('click',function(){all(D)});
