@@ -58,6 +58,39 @@ html body .gip-footer .u-cols{display:grid;grid-template-columns:1fr;gap:20px}
 html body .gip-footer strong{color:#fff}
 html body .gip-footer a{color:#A5F3FC}</style><style id="gip-brandgap">html body .gg-head{margin-top:0}</style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=1" defer></script>
+<style id="gg-shift-css">
+html body #gg-shift .gs{background:linear-gradient(160deg,#0A0F1E 0%,#1A0B12 100%);border-radius:28px;padding:30px 22px;color:#E2E8F0}
+@media(min-width:900px){html body #gg-shift .gs{padding:44px 48px}}
+html body #gg-shift h2{color:#fff;word-break:keep-all;text-wrap:balance}
+html body #gg-shift h3{color:#fff;margin:0 0 6px;font-size:18px;word-break:keep-all}
+html body #gg-shift p{color:#CBD5E1}
+html body #gg-shift .eye{color:#FCA5A5}
+html body #gg-shift a{color:#93C5FD}
+html body #gg-shift .case{background:#2A0F14;border:1px solid #7F1D1D;border-radius:22px;padding:22px;margin:18px 0}
+html body #gg-shift .case .tag{display:inline-block;background:#DC2626;color:#fff;font:800 12px/1 sans-serif;padding:6px 10px;border-radius:999px;margin-bottom:10px}
+html body #gg-shift .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 6px}
+html body #gg-shift .nums div{background:#1C0A0E;border:1px solid #5B1A1A;border-radius:14px;padding:12px}
+html body #gg-shift .nums b{display:block;color:#FCA5A5;font-size:24px;line-height:1.2}
+html body #gg-shift .nums span{font-size:13.5px;color:#FECACA}
+html body #gg-shift .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0;padding:0;list-style:none;counter-reset:f}
+html body #gg-shift .flow li{background:#111827;border:1px solid #334155;border-radius:16px;padding:16px;counter-increment:f}
+html body #gg-shift .flow li:before{content:counter(f) "단계";display:inline-block;font:800 12px/1 sans-serif;color:#0A0F1E;background:#FBBF24;padding:5px 9px;border-radius:999px;margin-bottom:8px}
+html body #gg-shift .flow li.hot{border-color:#DC2626;background:#2A0F14}
+html body #gg-shift .flow li.hot:before{background:#DC2626;color:#fff}
+html body #gg-shift .flow b{display:block;color:#fff;margin-bottom:4px}
+html body #gg-shift .flow span{font-size:14.5px;color:#CBD5E1}
+html body #gg-shift .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:14px 0}
+html body #gg-shift .g2>div{background:#0F172A;border:1px solid #1E3A6E;border-radius:18px;padding:18px}
+html body #gg-shift ul.chk{margin:8px 0 0;padding-left:20px}
+html body #gg-shift ul.chk li{margin:6px 0;color:#E2E8F0}
+html body #gg-shift .src{font-size:13px;color:#94A3B8;margin-top:8px}
+html body #gg-shift .stop{background:#052E16;border:1px solid #166534;border-radius:22px;padding:22px;margin-top:18px}
+html body #gg-shift .stop h3{color:#BBF7D0}
+html body #gg-shift .stop ol{margin:8px 0 0;padding-left:22px}
+html body #gg-shift .stop li{margin:7px 0;color:#DCFCE7}
+html body #gg-shift .stop li b{color:#fff}
+html body #gg-shift .gg-cta2 a{min-height:48px}
+</style>
 </head>
 <body>
 <a class="upg-skip" href="#main" style="position:absolute;left:-9999px">본문으로 바로가기</a>
@@ -294,7 +327,7 @@ html body .gg-cta2 a{display:inline-flex;align-items:center;min-height:48px;padd
 
 <header class="gg gg-head" style="margin:0!important"><div class="w">
 <a class="gg-brand" href="#gg-top" aria-label="GIP 보안관 첫 화면"><img src="guard-mark-240.webp" width="42" height="47" alt="" decoding="async" style="width:42px;height:auto;flex:none"><span><b>GIP 보안관</b><small>GIP GUARD · 해킹 보안관</small></span></a>
-<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-brief">위협 브리핑</a><a href="#gg-dmg">피해 20</a><a href="#gg-why">이유 20</a><a href="#gg-12">12대 강점</a><a href="#gg-kit">업종별 맞춤</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
+<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-shift">공장 멈춤 경보</a><a href="#gg-brief">위협 브리핑</a><a href="#gg-dmg">피해 20</a><a href="#gg-why">이유 20</a><a href="#gg-12">12대 강점</a><a href="#gg-kit">업종별 맞춤</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
 </div></header>
 
 <main id="main" class="gg" style="margin-top:0!important">
@@ -322,6 +355,38 @@ html body .gg-cta2 a{display:inline-flex;align-items:center;min-height:48px;padd
 <p class="note">화면 예시입니다. 실제 화면은 선택한 상품과 제휴 관제 업체에 따라 다릅니다.</p>
 </div>
 </div></section>
+
+<section class="sec" id="gg-shift" aria-labelledby="gg-shift-h"><div class="w"><div class="gs">
+<span class="eye">ALERT · 2026-12-08 · 해킹의 목적이 바뀌었다</span>
+<h2 id="gg-shift-h">고객 정보를 훔치던 해킹이 이제 회사 전체를 멈춥니다</h2>
+<p>지금까지 해킹 하면 '정보 유출'을 떠올렸습니다. 이제는 공장·주문·결제 시스템을 한꺼번에 세워 버리는 공격이 현실이 됐습니다. 대기업도 멈췄다면, 보안 담당자가 없는 우리 회사는 더 위험합니다.</p>
+
+<div class="case"><span class="tag">실제 사례 · 12월 6일</span>
+<h3>LG에너지솔루션, 사이버 공격으로 전 세계 15개 공장 생산 중단</h3>
+<p>12월 6일 새벽 외부 사이버 공격을 확인한 뒤, 피해가 번지지 않도록 국내외 네트워크를 선제적으로 차단했고 그 결과 오창 1·2공장을 포함한 전 세계 생산시설이 멈췄다고 7일 공시했습니다. 국내 대기업이 외부 공격으로 글로벌 생산시설 전체를 세운 것은 처음이라는 보도가 나왔습니다. 회사는 시스템 보안 검증을 거쳐 공장별로 순차 재가동하고 있습니다.</p>
+<div class="nums"><div><b>15곳</b><span>생산을 멈춘 국내외 공장</span></div><div><b>7조 6,615억 원</b><span>공시된 '생산 중단 분야 매출액'</span></div><div><b>32.4%</b><span>2025년 연결 매출 대비 비중</span></div></div>
+<p style="font-size:14px">공격 주체는 공식 확인되지 않았으며 랜섬웨어로 추정된다고 보도됐습니다. 이 사례를 특정 국가의 소행으로 단정하지 않습니다.</p>
+<p class="src">출처 <a href="https://www.news1.kr/industry/general-industry/6378291">뉴스1</a> · <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008880580">SBS</a> · <a href="https://www.fnnews.com/news/202612071213194264">파이낸셜뉴스</a></p></div>
+
+<h3 style="margin-top:22px">해킹은 이렇게 진화했습니다</h3>
+<ol class="flow"><li><b>정보 탈취</b><span>고객 이름·전화·주소를 빼내 팔거나 사기에 씁니다.</span></li><li><b>잠그고 협박</b><span>파일을 암호화하고 "돈을 내지 않으면 공개하겠다"며 이중으로 협박합니다.</span></li><li class="hot"><b>회사 전체 멈추기</b><span>업무망과 생산·주문 시스템을 한꺼번에 마비시켜 매출 자체를 끊습니다.</span></li></ol>
+<p>같은 흐름은 해외에서도 이어지고 있습니다. 일본의 한 스마트미터 제조사는 11월 랜섬웨어로 서버가 암호화돼 생산과 출하를 멈췄고, 일본 집권당은 이런 상황을 사이버 공간의 '비상사태'로 규정했습니다. 제조업은 5년 연속 가장 많이 공격받은 산업으로 집계됐습니다.</p>
+<p class="src">출처 <a href="https://zdnet.co.kr/view?no=20261119103124">지디넷코리아</a> · <a href="https://www.inews24.com/view/2033316">아이뉴스24</a></p>
+
+<div class="g2">
+<div><h3>국가 배후 해킹 조직이 움직인다</h3><p>올해 상반기 북한·중국·러시아 배후의 지능형 지속 공격(APT)은 158건으로 집계됐습니다. 전 세계 국가 지원 해킹 사건의 55%를 북한 연계 조직 한 곳이 차지했다는 해외 보안업체 분석도 나왔습니다. 10월에는 은행부터 지방·저축은행까지 금융권 연쇄 해킹이 이어져 국회가 5대 은행장을 국정감사에 부르기로 했습니다.</p><p class="src">출처 <a href="https://biz.newdaily.co.kr/site/data/html/2026/10/06/2026100600096.html">뉴데일리</a> · <a href="https://www.insight.co.kr/news/566240">인사이트</a> · <a href="https://www.koreatimes.co.kr/economy/20261008/korea-intensifies-efforts-to-track-hackers-behind-bank-cyberattacks">코리아타임스</a></p></div>
+<div><h3>금융 → 정부 인프라 → 일반 기업</h3><p>총성 없이 평시에 금융·공공 인프라와 기업을 흔드는 공격은 군사력이 아닌 수단으로 사회를 압박하는 '하이브리드 위협'의 모습을 띱니다. GIP 보안관은 공격 대상이 금융기관과 정부 인프라에서 일반 기업, 그리고 그 기업과 연결된 중소 협력사로 넓어지고 있다고 봅니다. 대기업과 거래하는 중소기업은 공급망 공격의 '입구'가 될 수 있습니다.</p><p style="font-size:14px">위 내용은 공개 보도를 바탕으로 한 GIP 보안관의 위협 분석이며, 개별 사건의 배후는 수사 기관의 발표를 따릅니다.</p></div>
+</div>
+
+<div class="g2">
+<div><h3>"우리 회사도 위험하다" 5가지 신호</h3><ul class="chk"><li>업무 PC와 생산·주문·POS 시스템이 같은 네트워크에 있다</li><li>원격 접속(원격 데스크톱·VPN)에 2단계 인증이 없다</li><li>백업이 같은 서버·같은 망에 있고, 복구를 시험해 본 적이 없다</li><li>퇴사자·외주 업체 계정이 정리되지 않았다</li><li>공격을 당하면 누가 무엇을 끊을지 정해 둔 순서가 없다</li></ul><p style="font-size:14px;margin-top:10px">하나라도 해당되면 <a href="#gg-diag">3분 진단</a>으로 위험도를 확인해 보세요.</p></div>
+<div><h3>멈춘 뒤의 비용, 막기 전의 비용</h3><p>생산과 주문이 멈추면 하루 매출이 그대로 사라지고, 납기 지연 위약금·거래처 신뢰 하락·복구 비용이 뒤따릅니다. 대기업은 버틸 자금과 전담 조직이 있지만 중소기업은 며칠 멈춤이 곧 경영 위기가 될 수 있습니다. 해킹 시도를 미리 막아야 피해를 크게 줄일 수 있습니다.</p></div>
+</div>
+
+<div class="stop"><h3>공장·주문이 멈추기 전에, GIP GUARD가 먼저 하는 5가지</h3>
+<ol><li><b>업무망과 생산·주문망 분리</b> — 한 곳이 감염돼도 공장·결제까지 번지지 않게 나눕니다.</li><li><b>원격 접속 잠그기</b> — 외부에 열린 접속을 줄이고 관리자·원격 계정에 2단계 인증을 겁니다.</li><li><b>끊어 둔 백업과 복구 시험</b> — 랜섬웨어가 닿지 않는 별도 백업을 만들고, 실제로 되살아나는지 정기적으로 시험합니다.</li><li><b>단말 이상 행동 탐지(EDR)</b> — 백신이 놓치는 암호화·확산 움직임을 잡아 차단합니다.</li><li><b>비상 차단 순서 미리 정하기</b> — 누가 어느 망을 끊고, 언제 KISA(118)에 신고하며, 어떤 순서로 재가동할지 정해 둡니다.</li></ol>
+<div class="gg-cta2"><a href="#gg-ask" style="background:#15803D;color:#fff">무료 공격표면 점검 신청</a><a href="#gg-prod" style="border:1px solid #BBF7D0;color:#DCFCE7">4대 보안 상품 보기</a></div></div>
+</div></div></section>
 
 <section class="sec" id="gg-brief" aria-labelledby="gg-brief-h"><div class="w">
 <span class="eye">THREAT BRIEFING · 2026-12-08</span>
