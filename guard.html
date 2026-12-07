@@ -206,13 +206,35 @@ html body .gg-form button{margin-top:14px;font:inherit;font-weight:900;font-size
 html body .gg-form .fine{font-size:13px;color:#64748B;margin-top:10px}
 html body .gg-note{font-size:13px;color:#64748B}
 html body .gg a:focus-visible,html body .gg button:focus-visible,html body .gg input:focus-visible,html body .gg summary:focus-visible{outline:3px solid #22D3EE;outline-offset:2px}
+html body .gg-twelve{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:12px;counter-reset:t}
+@media(min-width:720px){html body .gg-twelve{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px){html body .gg-twelve{grid-template-columns:repeat(3,minmax(0,1fr))}}
+html body .gg-twelve li{counter-increment:t;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:#fff;border:1px solid #E2E8F0;border-radius:18px;padding:16px}
+html body .gg-twelve li:before{content:counter(t,decimal-leading-zero);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:#ECFEFF;color:#0E7490;font:800 16px/1 "IBM Plex Mono",monospace}
+html body .gg-twelve b{display:block;font-size:16.5px;color:#0F172A;margin-bottom:3px}
+html body .gg-twelve span{font-size:14.5px;color:#475569;line-height:1.6}
+html body .gg-ten{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:1px;background:#1E3A6E;border-radius:20px;overflow:hidden}
+@media(min-width:860px){html body .gg-ten{grid-template-columns:repeat(2,minmax(0,1fr))}}
+html body .gg-ten li{background:#0F2147;padding:18px 20px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start}
+html body .gg-ten i{font-style:normal;font:800 14px/1 "IBM Plex Mono",monospace;color:#052E16;background:#4ADE80;border-radius:8px;padding:6px 8px}
+html body .gg-ten b{display:block;color:#fff;font-size:16.5px;margin-bottom:3px}
+html body .gg-ten span{color:#CBD5E1;font-size:14.5px;line-height:1.6}
+html body .gg-five{display:grid;grid-template-columns:1fr;gap:12px;counter-reset:f}
+@media(min-width:960px){html body .gg-five{grid-template-columns:repeat(5,minmax(0,1fr))}}
+html body .gg-five article{counter-increment:f;position:relative;background:#fff;border:1px solid #E2E8F0;border-top:4px solid #15803D;border-radius:18px;padding:18px}
+html body .gg-five article:before{content:"혜택 " counter(f);display:block;font:800 12.5px/1 "IBM Plex Mono",monospace;color:#15803D;margin-bottom:8px}
+html body .gg-five h3{font-size:17px}
+html body .gg-five p{font-size:14.5px;margin:0}
+html body .gg-flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 18px;font-weight:800;color:#0F172A;font-size:14.5px}
+html body .gg-flow span{background:#ECFDF5;border:1px solid #BBF7D0;border-radius:999px;padding:6px 12px}
+html body .gg-flow em{font-style:normal;color:#15803D}
 </style>
 
 <div class="gg gg-alert" style="margin:0!important" role="region" aria-label="긴급 안내"><div class="w"><p><b>해킹이 의심되나요?</b> 먼저 인터넷 선을 뽑지 말고 화면을 사진으로 남긴 뒤, 한국인터넷진흥원(KISA) 118에 신고하세요. GIP 보안관은 신고 뒤 복구·재발 방지를 함께 정리해 드립니다.</p><a href="tel:0227833114">긴급 상담 02-783-3114</a></div></div>
 
 <header class="gg gg-head" style="margin:0!important"><div class="w">
 <a class="gg-brand" href="#gg-top" aria-label="GIP 보안관 첫 화면"><svg width="44" height="48" viewBox="0 0 44 48" aria-hidden="true"><path d="M22 2 40 9v13c0 12-7.6 20.4-18 24C11.6 42.4 4 34 4 22V9z" fill="#0A1630"/><path d="M22 7 35 12.2V22c0 9.2-5.4 15.8-13 18.8C14.4 37.8 9 31.2 9 22v-9.8z" fill="none" stroke="#4ADE80" stroke-width="2.4"/><path d="M15 23.5 20 28.5 29.5 18" fill="none" stroke="#22D3EE" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>GIP 보안관</b><small>GIP GUARD · SME CYBER SHIELD</small></span></a>
-<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-brief">위협 브리핑</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
+<nav class="gg-nav" aria-label="보안관 메뉴"><a href="#gg-brief">위협 브리핑</a><a href="#gg-12">12대 강점</a><a href="#gg-diag">3분 진단</a><a href="#gg-prod">4대 상품</a><a href="#gg-move">보안 이식</a><a href="#gg-gov">정부 지원</a><a href="#gg-faq">자주 묻는 질문</a><a class="cta" href="#gg-ask">무료 점검 신청</a></nav>
 </div></header>
 
 <main id="main" class="gg" style="margin-top:0!important">
@@ -250,6 +272,26 @@ html body .gg a:focus-visible,html body .gg button:focus-visible,html body .gg i
 <article class="gg-card"><p class="meta">공격 방식 · 하반기</p><h3>AI가 취약점을 자동으로 찾는다</h3><p>공격자들이 AI 침투 도구와 대형언어모델을 결합해 취약점을 자동 탐색한 것으로 보도됐습니다. 사람이 하나씩 막는 방식으로는 속도를 따라가기 어렵습니다.</p><p class="src">출처 <a href="https://www.ket.kr/news/article.html?no=42472">경제타임스</a></p></article>
 <article class="gg-card"><p class="meta">가상자산 · 12월 2~7일</p><h3>양자 암호 공포에 비트코인 급락</h3><p>미국 안보 당국이 양자내성암호(PQC) 전환을 촉구한 뒤 비트코인이 한 달 새 절반 가까이 떨어졌습니다. 다만 양자컴퓨터가 서명 알고리즘을 실제로 해독했다는 공개 증거는 없습니다. 투자 권유 아님.</p><p class="src">출처 <a href="https://view.asiae.co.kr/article/2026120509244416269">아시아경제</a> · <a href="https://m.news.nate.com/view/20261206n02817">네이트 뉴스</a></p></article>
 </div>
+</div></section>
+
+<section class="sec" id="gg-12" aria-labelledby="gg-12-h"><div class="w">
+<span class="eye">12 BENEFITS</span>
+<h2 id="gg-12-h">GIP 보안관을 도입하면 얻는 12대 강점</h2>
+<p>보안 담당자가 없는 회사도 '알아서 돌아가는 보안'을 갖추는 것이 목표입니다.</p>
+<ol class="gg-twelve">
+<li><div><b>약한 곳부터 알게 됩니다</b><span>무료 공격표면 점검으로 외부에서 보이는 빈틈을 먼저 찾습니다.</span></div></li>
+<li><div><b>고르기가 쉬워집니다</b><span>수십 가지 보안 제품 대신 '몇 겹으로 막을지' 4가지 중 하나만 고르면 됩니다.</span></div></li>
+<li><div><b>설치를 대신 합니다</b><span>보안 이식 7단계로 설치·정책·검증까지 옮겨 심어 드립니다.</span></div></li>
+<li><div><b>보안 담당자를 따로 뽑지 않아도 됩니다</b><span>월간 점검과 사고 연락 창구를 보안관이 맡습니다.</span></div></li>
+<li><div><b>자부담이 줄어듭니다</b><span>정부 정보보호 지원사업(도입 비용 최대 80%) 신청을 대행합니다. 선정은 공고 기관이 정합니다.</span></div></li>
+<li><div><b>홈페이지·쇼핑몰이 지켜집니다</b><span>웹방화벽으로 관리자·결제·조회 페이지를 노리는 공격을 걸러 냅니다.</span></div></li>
+<li><div><b>랜섬웨어에서 되살아납니다</b><span>자동 백업과 정기 복구 시험으로 '복구되는 백업'을 만듭니다.</span></div></li>
+<li><div><b>직원 PC의 이상 행동을 잡습니다</b><span>백신이 놓치는 움직임을 EDR이 탐지하고 차단합니다.</span></div></li>
+<li><div><b>퇴사자·외주 계정 구멍을 막습니다</b><span>계정 정리와 관리자 2단계 인증을 기본으로 적용합니다.</span></div></li>
+<li><div><b>사고 때 갈 곳이 정해집니다</b><span>KISA 118 신고, 증거 보존, 복구 순서를 미리 정해 둡니다.</span></div></li>
+<li><div><b>거래처·고객에게 증빙이 됩니다</b><span>월간 보안 리포트로 납품·입찰 때 보안 관리 현황을 보여 줄 수 있습니다.</span></div></li>
+<li><div><b>양자 시대를 미리 준비합니다</b><span>오래 지켜야 할 데이터부터 양자내성암호 전환 순서를 세웁니다.</span></div></li>
+</ol>
 </div></section>
 
 <section class="sec" id="gg-diag" aria-labelledby="gg-diag-h"><div class="w">
@@ -339,6 +381,24 @@ html body .gg a:focus-visible,html body .gg button:focus-visible,html body .gg i
 </div>
 </div></section>
 
+<section class="sec" id="gg-10" aria-labelledby="gg-10-h"><div class="w"><div class="gg-trust">
+<span class="eye" style="color:#67E8F9">10 DIFFERENTIATORS</span>
+<h2 id="gg-10-h">보안관 보안 프로그램의 10대 차별점</h2>
+<p>제품을 파는 곳이 아니라, 맞는 제품을 골라 심고 지켜 주는 곳입니다.</p>
+<ul class="gg-ten">
+<li><i>01</i><div><b>점검이 먼저, 상품은 나중</b><span>점검 결과가 상품을 고릅니다. 필요 없는 상품은 권하지 않습니다.</span></div></li>
+<li><i>02</i><div><b>'겹 수'로 고르는 4단계 상품</b><span>보안 용어를 몰라도 1~4겹 중 고르면 됩니다.</span></div></li>
+<li><i>03</i><div><b>서로 다른 엔진의 3중 방어</b><span>트리플은 겹마다 다른 업체 엔진을 써서 한 제품의 약점이 전체로 번지지 않게 합니다.</span></div></li>
+<li><i>04</i><div><b>양자내성암호 전환 로드맵</b><span>암호 자산 목록화부터 하이브리드 전환까지 단계로 안내합니다.</span></div></li>
+<li><i>05</i><div><b>대신 심어 주는 이식 7단계</b><span>진단·설계·준비·이식·정책·검증·운영을 한 팀이 맡습니다.</span></div></li>
+<li><i>06</i><div><b>업종별 표준 정책 템플릿</b><span>쇼핑몰·제조·병의원·학원 등 업종에 맞는 기본 정책을 바로 적용합니다.</span></div></li>
+<li><i>07</i><div><b>복구 시험까지 하는 백업</b><span>백업이 있는지만 보지 않고 실제로 되살아나는지 정기적으로 시험합니다.</span></div></li>
+<li><i>08</i><div><b>수수료 공개</b><span>제휴 업체에서 받는 수수료가 있으면 견적서에 금액을 적습니다.</span></div></li>
+<li><i>09</i><div><b>한 장짜리 월간 리포트</b><span>막은 공격, 남은 위험, 다음 달 할 일을 대표가 읽을 수 있는 말로 정리합니다.</span></div></li>
+<li><i>10</i><div><b>GIP 24개 홈페이지와 연결</b><span>정책자금·업무 자동화·AI 전환 등 다른 GIP 서비스와 함께 쓸 수 있습니다.</span></div></li>
+</ul>
+</div></div></section>
+
 <section class="sec" id="gg-move" aria-labelledby="gg-move-h"><div class="w">
 <span class="eye">SECURITY TRANSPLANT · 7 STEPS</span>
 <h2 id="gg-move-h">보안 이식 7단계 — 고르면 대신 심어 드립니다</h2>
@@ -351,6 +411,19 @@ html body .gg a:focus-visible,html body .gg button:focus-visible,html body .gg i
 <li><b>검증</b><span>적용 후 다시 점검하고, 스탠다드 이상은 모의 해킹을 합니다.</span></li>
 <li><b>운영</b><span>관제 연결, 월간 리포트, 사고 때 연락할 창구 하나.</span></li>
 </ol>
+</div></section>
+
+<section class="sec" id="gg-5" aria-labelledby="gg-5-h"><div class="w">
+<span class="eye">ONE-STOP · 5 BENEFITS</span>
+<h2 id="gg-5-h">점검부터 정부 지원금까지, 원스톱 5대 혜택</h2>
+<div class="gg-flow" aria-label="원스톱 흐름"><span>무료 점검</span><em>→</em><span>상품 선택</span><em>→</em><span>정부 지원 신청</span><em>→</em><span>대신 설치</span><em>→</em><span>운영·리포트</span></div>
+<div class="gg-five">
+<article><h3>무료 공격표면 점검</h3><p>도메인만 알려 주면 외부에서 보이는 빈틈을 점검해 보고서를 드립니다.</p></article>
+<article><h3>맞춤 상품 선택</h3><p>점검 결과와 자가 진단 점수로 4대 상품 중 하나를 추천하고 견적을 드립니다.</p></article>
+<article><h3>정부 지원금 신청 대행</h3><p>지원 가능 사업을 찾아 서류 준비와 신청을 대신합니다. 선정 여부는 공고 기관이 정합니다.</p></article>
+<article><h3>대신 설치·정책 이식</h3><p>설치, 업종별 정책, 관리자 2단계 인증, 적용 후 재점검까지 한 번에 합니다.</p></article>
+<article><h3>운영과 사고 창구 하나</h3><p>월간 리포트와 관제 연결, 사고 때 연락할 곳을 하나로 정리합니다.</p></article>
+</div>
 </div></section>
 
 <section class="sec" id="gg-gov" aria-labelledby="gg-gov-h"><div class="w">
