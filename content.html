@@ -1413,6 +1413,31 @@ main>section.gaxt,section.gaxt{max-width:1600px;margin:14px auto 10px;padding:0 
 <div class="vt-est"><form id="estForm" onsubmit="return false"><label><span>블로그 글(월) · 50,000원/편</span><input type="number" min="0" max="999" value="1" data-p="50000" data-u="편" aria-label="블로그 글(월) 수량"></label><label><span>SNS 카드뉴스(월) · 80,000원/세트</span><input type="number" min="0" max="999" value="0" data-p="80000" data-u="세트" aria-label="SNS 카드뉴스(월) 수량"></label><label><span>쇼츠(월) · 120,000원/편</span><input type="number" min="0" max="999" value="0" data-p="120000" data-u="편" aria-label="쇼츠(월) 수량"></label><label><span>보도자료 · 300,000원/건</span><input type="number" min="0" max="999" value="0" data-p="300000" data-u="건" aria-label="보도자료 수량"></label></form><div class="vt-est-out" aria-live="polite"><p class="mono">예상 금액(부가세 별도)</p><b id="estTotal">0원</b><p id="estNote"></p><a class="pg-btn" href="#consult" id="estAsk">이 견적으로 상담</a></div></div>
 </div>
 </section>
+<!--gip-req--><section class="sec" id="req" data-corner="req" data-search-title="요청서 한 장 주문 — 견적·미팅 없이 정찰가로" aria-labelledby="rq-h-content">
+<style id="rq-css">#req{--rc:#DC2626}#req .rq-w{max-width:1160px;margin:0 auto;padding:0 20px}#req .rq-eb{font-weight:800;color:var(--rc)!important;letter-spacing:.06em;font-size:13px}#req h2{margin:6px 0 8px}#req .rq-ld{max-width:780px;margin:0 0 20px}
+#req .rq-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 22px;padding:0;list-style:none}#req .rq-3 li{background:#fff!important;border:1px solid #e5e7eb;border-radius:14px;padding:16px}#req .rq-3 b{display:block;color:var(--rc)!important;font-size:16px}#req .rq-3 span{font-size:14px;line-height:1.55}
+#req .rq-g{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}#req .rq-menu{display:flex;flex-direction:column;gap:8px}#req .rq-it{display:flex;align-items:center;gap:12px;background:#fff!important;border:2px solid #e5e7eb;border-radius:14px;padding:12px 14px;cursor:pointer}#req .rq-it:has(input:checked){border-color:var(--rc)}#req .rq-it input{accent-color:var(--rc);width:18px;height:18px;flex:none}#req .rq-it span{flex:1}#req .rq-it b{display:block;font-size:15px}#req .rq-it small{font-size:13px;opacity:.75}#req .rq-it em{font-style:normal;font-weight:900;color:var(--rc)!important;white-space:nowrap}
+#req form{background:#fff!important;border:1px solid #e5e7eb;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}#req form label{font-size:14px;font-weight:700;display:flex;flex-direction:column;gap:4px}#req textarea,#req select,#req input[type=text]{font:inherit;padding:10px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#111}#req .rq-sum{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #cbd5e1;padding-top:10px}#req .rq-sum b{font-size:24px;color:var(--rc)!important}#req button{background:var(--rc)!important;color:#fff!important;border:0;border-radius:12px;padding:13px;font:inherit;font-weight:800;cursor:pointer}#req .rq-ck{flex-direction:row!important;align-items:center;font-weight:600!important}
+#req table{width:100%;border-collapse:collapse;margin-top:22px;font-size:14px;background:#fff}#req th,#req td{border:1px solid #e5e7eb;padding:9px 10px;text-align:left;vertical-align:top}#req th{background:#f8fafc}#req .rq-nt{font-size:12.5px;opacity:.75;margin-top:10px}
+@media (max-width:860px){#req .rq-g,#req .rq-3{grid-template-columns:1fr}}</style>
+<div class="rq-w"><p class="rq-eb">요청서 한 장 주문 · NEW</p><h2 id="rq-h-content">견적·미팅 없이, 요청서 한 장으로 끝</h2>
+<p class="rq-ld">콘텐츠방앗간의 단건 주문은 정찰가입니다. 원하는 것을 한 번에 적어 보내면 콘텐츠 제작자가 맡을 수 있을 때만 수락하고, 수락 후 결제하면 작업이 시작됩니다. 따로 견적을 받거나 회의를 잡을 필요가 없습니다.</p>
+<ol class="rq-3"><li><b>1. 요청서 한 장</b><span>첫 요청서가 작업 기준입니다. 참고 자료와 꼭 지킬 점을 한 번에 적어 주세요.</span></li><li><b>2. 수락해야 계약</b><span>제작자가 수락한 요청만 결제합니다. 못 맡는 요청은 바로 알려 드립니다.</span></li><li><b>3. 정찰가 · 기한 고정</b><span>가격과 납품 기한을 미리 공개합니다. 수정은 사실 오류·누락 1회만 합니다.</span></li></ol>
+<div class="rq-g"><div class="rq-menu" role="radiogroup" aria-label="주문 메뉴"><label class="rq-it"><input type="radio" name="rq-m-content" value="39000" data-n="블로그 글 1편" checked><span><b>블로그 글 1편</b><small>1,500자 · 사실 확인 포함</small></span><em>39,000원</em></label><label class="rq-it"><input type="radio" name="rq-m-content" value="59000" data-n="카드뉴스 10장"><span><b>카드뉴스 10장</b><small>문구·해시태그 포함</small></span><em>59,000원</em></label><label class="rq-it"><input type="radio" name="rq-m-content" value="49000" data-n="쇼츠 1편"><span><b>쇼츠 1편</b><small>30~60초 · 자막</small></span><em>49,000원</em></label><label class="rq-it"><input type="radio" name="rq-m-content" value="29000" data-n="AI UGC 광고 1편"><span><b>AI UGC 광고 1편</b><small>15~30초 세로 · AI 표시</small></span><em>29,000원</em></label><label class="rq-it"><input type="radio" name="rq-m-content" value="99000" data-n="보도자료 1건"><span><b>보도자료 1건</b><small>편집국 기준 작성</small></span><em>99,000원</em></label></div>
+<form id="rq-f-content" novalidate><label>무엇을 원하시나요? (이 요청서가 작업 기준입니다)<textarea name="d" rows="4" required placeholder="주제·대상·말투·꼭 넣을 내용·참고 링크"></textarea></label>
+<label>쓰실 곳<select name="u"><option value="1">우리 회사 블로그·SNS(기본)</option><option value="1.5">유료 광고·판매 페이지(+50%)</option><option value="2">재판매·외부 납품(+100%)</option></select></label>
+<label>연락처(이메일 또는 전화)<input type="text" name="c" required autocomplete="email"></label>
+<label class="rq-ck"><input type="checkbox" name="r"> 급행 — 기한 절반(+30%)</label>
+<div class="rq-sum"><span>예상 금액(부가세 별도)</span><b id="rq-t-content">-</b></div><button type="submit">요청서 보내기</button><p id="rq-m-content" role="status" class="rq-nt"></p></form></div>
+<table aria-label="권리와 사용 범위"><tr><th>항목</th><th>기준</th></tr><tr><td>저작권·사용권</td><td>저작권은 제작자(GIP)에 남고, 사용권은 선택한 '쓰실 곳' 범위에서 의뢰인에게 드립니다. 범위를 넘는 사용은 추가 계약이 필요합니다.</td></tr><tr><td>포트폴리오</td><td>의뢰인이 공개를 원하지 않으면 요청서에 적어 주세요. 기본은 비공개입니다.</td></tr><tr><td>못 맡는 요청</td><td>허위 후기, 남의 저작물 베끼기, 실존 인물 사칭, 의료·금융 효과 약속은 수락하지 않습니다.</td></tr></table>
+<p class="rq-nt">출시 전 예시 가격입니다. 결제는 제작자 수락 메일을 받은 뒤 안내 링크로 진행합니다. 이 페이지는 입력값을 서버에 저장하지 않습니다.</p></div>
+<script>(function(){var k='content',f=document.getElementById('rq-f-'+k),t=document.getElementById('rq-t-'+k);function cur(){return document.querySelector('input[name="rq-m-'+k+'"]:checked')}
+function calc(){var m=cur(),p=+m.value*(+f.u.value)*(f.r.checked?1.3:1);p=Math.round(p/100)*100;t.textContent=p.toLocaleString('ko-KR')+'원';return p}
+document.querySelectorAll('input[name="rq-m-'+k+'"]').forEach(function(i){i.addEventListener('change',calc)});f.addEventListener('input',calc);calc();
+f.addEventListener('submit',function(e){e.preventDefault();var msg=document.getElementById('rq-m-'+k);if(!f.d.value.trim()||!f.c.value.trim()){msg.textContent='요청 내용과 연락처를 적어 주세요.';return}var p=calc(),m=cur();
+var b='메뉴: '+m.getAttribute('data-n')+'\n쓰실 곳: '+f.u.options[f.u.selectedIndex].text+'\n급행: '+(f.r.checked?'예':'아니요')+'\n예상 금액: '+p.toLocaleString('ko-KR')+'원(부가세 별도)\n연락처: '+f.c.value+'\n\n[요청서]\n'+f.d.value;
+location.href='mailto:news@globalinvestpartner.com?subject='+encodeURIComponent('[콘텐츠방앗간 요청서] '+m.getAttribute('data-n'))+'&body='+encodeURIComponent(b);msg.textContent='메일 창을 열었습니다. [보내기]를 누르시면 접수됩니다.'});})();</script>
+</section><!--/gip-req-->
 <section class="sec" id="pricing" data-corner="pricing" data-search-title="세 가지 요금제">
 <div class="u-wrap">
 <div class="sec-head"><p class="eyebrow">요금제</p><div><h2>세 가지 요금제</h2><p>출시 전 예시 가격입니다. 월 콘텐츠 수·채널·검수 범위를 문서로 정한 뒤 확정합니다.</p></div></div>
@@ -1867,7 +1892,7 @@ html body .aic,html body .aic *{box-sizing:border-box}html body .aic{padding:0!i
 <script id="council-1116-2102">
 /* council 1116_2102: 짝수 격자 보완 + 읽기 진행선 */
 (function(){
-var SKIP='#gip-axhq,#ugc,#prog,header,nav,footer,form,.gbw,.gax,.gaxt,.gbr,.pa12,.csd,.csd-sec,[role=tablist],[role=radiogroup],.gip-family,.h3-kpi,.h3-en,.gcv-rack,.gs,.gs-themes,.gs-dots,.shelf,#books-new,.ok10,.ok10-shelf,.aic,#aic,.consult,.h3-cta,iframe,svg,.search-results,.mx-grid,.gnb';
+var SKIP='#gip-axhq,#req,#ugc,#prog,header,nav,footer,form,.gbw,.gax,.gaxt,.gbr,.pa12,.csd,.csd-sec,[role=tablist],[role=radiogroup],.gip-family,.h3-kpi,.h3-en,.gcv-rack,.gs,.gs-themes,.gs-dots,.shelf,#books-new,.ok10,.ok10-shelf,.aic,#aic,.consult,.h3-cta,iframe,svg,.search-results,.mx-grid,.gnb';
 function consultHref(){var a=document.querySelector('a[href="#consult"],a[href^="#consult"]');if(a)return a.getAttribute('href');var s=document.querySelector('section[id*="consult"]');return s?'#'+s.id:'#h3-top';}
 function rows(kids){var t={};kids.forEach(function(k){var y=Math.round(k.getBoundingClientRect().top);t[y]=(t[y]||0)+1;});return Object.keys(t).map(function(k){return t[k];});}
 function boxy(k){var r=k.getBoundingClientRect();return r.width>=120&&r.height>=70;}
@@ -2823,7 +2848,7 @@ function won(n){return n.toLocaleString('ko-KR')+'원'}
 function norm(s){return(s||'').replace(/\s+/g,' ').trim()}
 var CTX=/(요금|가격|플랜|상품|구독|이용권|판매|서점|북스|도서|책|패키지|과정|강좌|멤버십|회원|구매|결제|이용료|pricing|price|plan|tier|store|shop|book|product|membership)/i;
 var NEG=/(최대|최소|평균|연간?|총|합계|절감|매출|수익|지원|한도|예산|운영비|비용|원금|이자|소득|월급|급여|연봉|자산|부채|손실|보조|상한|하한|기준|시세|평가|만큼|이상|이하|미만|초과)\s*$/;
-var SKIP='#gip-axhq,#ugc,script,style,noscript,textarea,select,option,button,a,input,nav,footer,header,form,[aria-hidden="true"],[hidden],.gcart,.gcart-p,.csd,.aic,.gsn,.gaxt,.gax,.gbr,.gbw,.gip-legal,#legal,[id*="estim"],[id^="est"],[class*="calc"],[id*="calc"],output';
+var SKIP='#gip-axhq,#req,#ugc,script,style,noscript,textarea,select,option,button,a,input,nav,footer,header,form,[aria-hidden="true"],[hidden],.gcart,.gcart-p,.csd,.aic,.gsn,.gaxt,.gax,.gbr,.gbw,.gip-legal,#legal,[id*="estim"],[id^="est"],[class*="calc"],[id*="calc"],output';
 function hasP(t){return /\d{1,3}(,\d{3})+\s*원/.test(t)}
 function nameFor(el,txt){
  var nm='',unit='';
