@@ -134,3 +134,34 @@
   });
   render();
 })();
+
+/* GIP GUARD 4대 상품 가격표 — 업종 위험도 × 회사 규모 */
+(function () {
+  var R = document.getElementById('gp-calc'); if (!R || R.__gp) return; R.__gp = 1;
+  var IND = [["제조(부품·금형)",3],["식품 제조",2],["도소매·유통",2],["온라인 쇼핑몰",3],["음식점·프랜차이즈",1],["카페·베이커리",1],["병·의원",3],["치과·한의원",2],["약국",2],["학원·교육",2],["어린이집·유치원",2],["부동산 중개",2],["건설·인테리어",2],["물류·운송",2],["여행·숙박",2],["미용·뷰티",1],["피트니스·스포츠",1],["세무·회계 사무소",3],["법무·특허 사무소",3],["IT·소프트웨어 개발",3],["디자인·광고·마케팅",2],["미디어·출판",2],["핀테크·결제",3],["가상자산·블록체인",3],["보험·대출 중개",3],["자동차 정비·판매",1],["농축수산",1],["화학·바이오 연구",3],["콜센터·고객센터 대행",3],["비영리·협회·단체",1]];
+  var BASE = { lite: [99000, 199000, 349000], std: [390000, 790000, 1490000], tri: [990000, 1890000, 3490000], qtm: [1490000, 2990000, 4990000] };
+  var SETUP = [300000, 900000, 2000000];
+  var MUL = { 1: 1, 2: 1.15, 3: 1.3 };
+  var NAME = { lite: '라이트', std: '스탠다드', tri: '트리플', qtm: '퀀텀' };
+  var RISK = { 1: '일반', 2: '주의', 3: '고위험' };
+  function price(v, m) { if (m === 1) return v; return Math.ceil(v * m / 10000) * 10000 - 1000; }
+  function won(n) { return n.toLocaleString('ko-KR') + '원'; }
+  var sel = R.querySelector('#gp-ind'), sz = R.querySelector('#gp-size'), out = R.querySelector('#gp-out');
+  sel.innerHTML = IND.map(function (r, i) { return '<option value="' + i + '">' + r[0] + '</option>'; }).join('');
+  function rec(risk, s) { if (s === 0) return risk >= 3 ? 'std' : 'lite'; if (s === 1) return risk >= 2 ? 'std' : 'lite'; return risk >= 3 ? 'tri' : 'std'; }
+  function render() {
+    var r = IND[+sel.value], risk = r[1], s = +sz.value, m = MUL[risk], best = rec(risk, s);
+    var h = '<p class="gp-meta">' + r[0] + ' · 위험도 <b>' + RISK[risk] + '</b>' + (m > 1 ? ' (기준가 × ' + m + ')' : ' (기준가 그대로)') + '</p><div class="gp-cards">';
+    ['lite', 'std', 'tri', 'qtm'].forEach(function (k) {
+      var setup = SETUP[s] * ((k === 'tri' || k === 'qtm') ? 1.5 : 1);
+      h += '<div class="gp-c' + (k === best ? ' best' : '') + '">' + (k === best ? '<span class="gp-b">추천</span>' : '') +
+        '<b>' + NAME[k] + '</b><span class="gp-m">월 ' + won(price(BASE[k][s], m)) + ' 관리비</span><span class="gp-s">최초 설치비 1회 ' + won(setup) + '</span></div>';
+    });
+    out.innerHTML = h + '</div>';
+  }
+  sel.addEventListener('change', render); sz.addEventListener('change', render);
+  var q = new URLSearchParams(location.search);
+  if (q.get('ind')) { var n = +q.get('ind') - 1; if (n >= 0 && n < IND.length) sel.value = String(n); }
+  if (q.get('size')) { var z = { S: 0, M: 1, L: 2 }[q.get('size')]; if (z !== undefined) sz.value = String(z); }
+  render();
+})();
