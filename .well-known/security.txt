@@ -3,4 +3,4 @@ Contact: tel:+82-2-783-3114
 Expires: 2027-12-07T23:59:00.000Z
 Preferred-Languages: ko, en
 Canonical: https://www.gipax.kr/.well-known/security.txt
-Policy: https://www.gipax.kr/guard#gg-faq
+Policy: https://gipguard.kr/#gg-faq
