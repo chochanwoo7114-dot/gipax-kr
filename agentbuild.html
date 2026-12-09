@@ -110,7 +110,7 @@ p{margin:0}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* 헤더 */
-.site-head{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--ink)}
+.site-head{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px solid var(--ink)}
 .head-in{display:flex;align-items:center;gap:var(--u-space-5);min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
 .brand svg{width:34px;height:38px}
@@ -419,7 +419,7 @@ html body .gip-family strong{color:#fff;letter-spacing:.08em;font:600 12px var(-
 html body .gip-family a{color:#C9D3E1;text-decoration:none;padding:2px 4px;border-radius:6px}
 html body .gip-family a:hover,html body .gip-family a[aria-current]{color:#fff;background:rgba(255,255,255,.12)}
 /* 2) 헤더 */
-html body .site-head,html body .site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);box-shadow:none}
+html body .site-head,html body .site-header{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:none}
 html body .site-head .brand,html body .site-header .brand{color:var(--ink);text-decoration:none}
 html body .brand b{font-family:var(--font-display);font-size:20px;color:var(--ink)}
 html body .brand small{color:var(--muted);font:500 12.5px var(--font-body)}
@@ -505,7 +505,7 @@ html body .h3-cta a.s{border:1px solid rgba(255,255,255,.45);color:#fff}
 html body .h3-art{position:relative;z-index:1;align-self:stretch;display:flex;align-items:center;justify-content:center}
 html body .h3-art svg{width:100%;height:auto;max-height:520px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.25))}
 html body .h3-kpi{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden;position:relative;z-index:1}
-html body .h3-kpi div{background:rgba(9,14,26,.32);backdrop-filter:blur(6px);padding:14px 18px}
+html body .h3-kpi div{background:rgba(9,14,26,.64);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);padding:14px 18px}
 html body .h3-kpi b{display:block;font:700 clamp(22px,2.6vw,32px)/1.1 var(--font-mono);color:#fff}
 html body .h3-kpi span{font-size:14px;color:rgba(255,255,255,.75)}
 html body .h3-box>*{position:relative;z-index:1}
@@ -1013,7 +1013,7 @@ p,li{text-wrap:pretty}
 .upg-faq details p{margin:10px 0 0;color:var(--muted,#5a6570)}
 .upg-note{font-size:.88rem;color:var(--muted,#5a6570)}
 .upg-share{display:flex;gap:8px;flex-wrap:wrap}
-#upg-bar{position:fixed;left:0;right:0;bottom:0;z-index:890;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line,#e5e7eb);backdrop-filter:blur(6px)}
+#upg-bar{position:fixed;left:0;right:0;bottom:0;z-index:890;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line,#e5e7eb)}
 #upg-bar a{flex:1;justify-content:center}
 @media (max-width:720px){#upg-bar{display:flex}body{padding-bottom:72px}}
 .upg-hl{animation:upghl 2.2s ease}
