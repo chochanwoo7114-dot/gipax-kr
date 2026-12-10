@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><meta name="referrer" content="strict-origin-when-cross-origin"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>다국어 영상 — AI 더빙·영상 현지화 스튜디오 | GIP</title><meta name="description" content="제품·교육·IR·유튜브 영상을 AI 더빙과 사람 검수로 여러 나라 말로. 즉시 견적, 자막 속도 검사, 용어집, 목소리 동의서까지.">
 <link rel="canonical" href="https://www.gipax.kr/dub"><meta property="og:title" content="다국어 영상 — AI 더빙·영상 현지화 스튜디오 | GIP"><meta property="og:description" content="제품·교육·IR·유튜브 영상을 AI 더빙과 사람 검수로 여러 나라 말로. 즉시 견적, 자막 속도 검사, 용어집, 목소리 동의서까지."><meta property="og:type" content="website"><meta property="og:url" content="https://www.gipax.kr/dub"><meta property="og:image" content="https://www.gipax.kr/dub-og.png"><meta name="keywords" content="AI 더빙, 영상 번역, 다국어 영상, 영상 현지화, 자막 번역, 립싱크, 목소리 복제, 유튜브 번역, IR 영상, 기업 교육 영상"><link rel="apple-touch-icon" href="/dub-icon-180.png"><meta name="theme-color" content="#07070C">
 <link rel="icon" type="image/svg+xml" href="/dub-ci.svg">
@@ -181,5 +181,5 @@ var CT=[['미국','영어',-5],['일본','일본어',9],['중국','중국어(간
 $('cty').innerHTML=CT.map(function(c,i){return '<label class="ck" style="display:inline-flex;margin:4px 12px 4px 0"><input type="checkbox" data-i="'+i+'"'+(i<2?' checked':'')+'> '+c[0]+'</label>'}).join('');
 function cty(){var s=[].map.call(document.querySelectorAll('#cty input:checked'),function(i){return CT[+i.dataset.i]});if(!s.length){$('cty-o').innerHTML='판매할 나라를 골라 주세요.';return}$('cty-o').innerHTML='<b>'+s.length+'개 언어</b><ul style="margin:6px 0 0;padding-left:1.1em">'+s.map(function(c){var h=((20-c[2]+9)%24+24)%24;return '<li>'+c[1]+' — 현지 저녁 8시 = 서울 '+(h<10?'0':'')+h+':00 업로드</li>'}).join('')+'</ul><small>겨울철 표준시 기준입니다.</small>'}
 document.querySelectorAll('#cty input').forEach(function(i){i.addEventListener('change',cty)});cty();})();</script><nav class="gip-family" aria-label="GIP 패밀리 홈페이지"></nav><footer class="ft"><div class="w"><b>GIPAX DUB 다국어 영상</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록 진행 중(등록 완료 후 번호·주소 게시)<br>홍보 협력 국회일보사(데일리머니·경제투데이) · 상담 02-783-3114 · <a href="mailto:news@globalinvestpartner.com">news@globalinvestpartner.com</a><br>© 2026 GIP · 지팍스. 출시 전 안내 페이지이며 표시된 가격은 예시입니다. 매출·성과를 약속하지 않습니다.</div></footer>
-<script src="https://baroapp.kr/shared/gip-shared.js?v=13" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=14" defer></script>
 </body></html>
