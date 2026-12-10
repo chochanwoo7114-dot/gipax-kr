@@ -2,24 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.gipax.kr/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.gipax.kr/agentbuild</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/agentops</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/vibe</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/saas</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/d2c</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/crew</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/lens</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/content</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/creator</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.gipax.kr/niche</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/reserve</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/kbeauty</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/meditour</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.gipax.kr/dub</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.gipax.kr/dub-en/</loc></url>
-  <url><loc>https://www.gipax.kr/agentbuild.html</loc></url>
-  <url><loc>https://www.gipax.kr/content.html</loc></url>
-  <url><loc>https://www.gipax.kr/creator.html</loc></url>
-  <url><loc>https://www.gipax.kr/meditour.html</loc></url>
-  <url><loc>https://www.gipax.kr/kbeauty.html</loc></url>
-  <url><loc>https://www.gipax.kr/dub.html</loc></url>
+  <url><loc>https://www.gipax.kr/en/kbeauty</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gipax.kr/en/meditour</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gipax.kr/en/dub</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.gipax.kr/vibegame</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
