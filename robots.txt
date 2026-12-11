@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://www.gipax.kr/sitemap.xml
+
+#DaumWebMasterTool:bbb9b86914bab66dfecfa903c3aa245929f611bea96fb182098b9d1f5571674b:uEwY9d4V/BGPkzpGIDivrQ==
