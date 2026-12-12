@@ -52,10 +52,10 @@ def head_ok(url):
 JS = r"""() => {
  const q=s=>document.querySelector(s), qa=s=>[...document.querySelectorAll(s)];
  const meta=n=>{const e=q(`meta[name="${n}"],meta[property="${n}"]`);return e?e.content||'':''};
- const txt=document.body?document.body.innerText:'';
+ const txt=document.body?document.body.textContent.replace(/\s+/g,' '):'';
  const imgs=qa('img');
  const ext=qa('a[target=_blank]');
- const nameless=qa('a[href],button').filter(e=>{const r=e.getBoundingClientRect();if(!r.width||!r.height)return false;return !(e.innerText||'').trim()&&!e.getAttribute('aria-label')&&!e.getAttribute('title')&&!e.querySelector('img[alt]:not([alt=""]),svg[aria-label],[aria-label]')});
+ const nameless=qa('a[href],button').filter(e=>{const r=e.getBoundingClientRect();if(!r.width||!r.height)return false;return !(e.textContent||'').trim()&&!e.getAttribute('aria-label')&&!e.getAttribute('title')&&!e.querySelector('img[alt]:not([alt=""]),svg[aria-label],[aria-label]')});
  const hashes=qa('a[href^="#"]').map(a=>a.getAttribute('href')).filter(h=>h.length>1&&!/^#!/.test(h));
  const missingHash=[...new Set(hashes)].filter(h=>{try{return !document.getElementById(decodeURIComponent(h.slice(1)))&&!document.querySelector(`[name="${h.slice(1)}"]`)}catch(e){return false}});
  const inputs=qa('input:not([type=hidden]):not([type=submit]):not([type=button]),select,textarea').filter(i=>{const r=i.getBoundingClientRect();return r.width>0});
@@ -106,7 +106,7 @@ def run():
                 fam = [l for l in cand if urllib.parse.urlparse(l).netloc != host and any(x in l for x in ("gipax.kr", "baroapp.kr", "intelcore.kr", "bizauto", "bojo24", "policyfund", "kidsmoneyai", "newsengineai", "matgimai", "fingame", "gipguard", "globalinvestpartner", "gip-reserve"))][:15]
                 dead = [l for l in dict.fromkeys(internal + fam) if not head_ok(l.split("#")[0])]
                 ogi_ok = bool(D["ogi"]) and head_ok(D["ogi"])
-                bad = [w for w in BAD if w in D["text"] and not re.search(w + r"[^.]{0,12}(않|아님|아닙|없|금지)", D["text"])]
+                bad = [w for w in BAD if any(not re.search(r"(않|아님|아닙|없|금지|불가|말라|하지 않)", D["text"][m.start():m.end() + 40]) and not re.search(r"(금지|아님|않)", D["text"][max(0, m.start() - 12):m.start()]) for m in re.finditer(re.escape(w), D["text"]))]
                 C = [
                     ("HTTP 200", res["status"] == 200),
                     ("https·혼합 콘텐츠 없음", res["final"].startswith("https://") and not res["http"] and D["mixed"] == 0),
