@@ -3,123 +3,472 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>한류지금 HALLYU NOW — K-팝·드라마·음악·푸드·뷰티·의료·문화·여행 소식 한곳에</title>
-<meta name="description" content="K-팝, K-드라마, K-음악, K-푸드, K-뷰티, K-의료, 한국 문화, 한국 여행 소식을 한국어와 영어로 한곳에서. 6시간마다 새 제목을 모아 원문으로 연결합니다.">
+<title>한류지금 HALLYU NOW — 전 세계 팬이 보는 한국, 소식·영상·팬 이야기·체험</title>
+<meta name="description" content="K-팝·드라마·웹툰·영화·푸드·뷰티·의료·여행 등 16개 분야의 한국 소식과 영상, 해외 팬 이야기를 한국어·영어로 한곳에. 오늘의 한국어, 내 한국어 이름 카드, 한류 퀴즈까지 무료로 즐겨 보세요.">
+<meta name="theme-color" content="#14213D">
 <link rel="canonical" href="https://www.gipax.kr/kwave/">
 <link rel="alternate" hreflang="ko" href="https://www.gipax.kr/kwave/">
 <link rel="alternate" hreflang="en" href="https://www.gipax.kr/kwave/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://www.gipax.kr/kwave/?lang=en">
 <meta property="og:title" content="한류지금 HALLYU NOW">
-<meta property="og:description" content="K-콘텐츠 8개 분야 소식을 한국어·영어로 한곳에서">
+<meta property="og:description" content="전 세계 팬이 보는 한국 — 16개 분야 소식·영상·팬 이야기·체험을 한곳에">
 <meta property="og:url" content="https://www.gipax.kr/kwave/">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="/aitx-ci-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"한류지금 HALLYU NOW","url":"https://www.gipax.kr/kwave/","inLanguage":["ko","en"],"publisher":{"@type":"Organization","name":"국회일보사 GIP","telephone":"+82-2-783-3114"},"potentialAction":{"@type":"SearchAction","target":"https://www.gipax.kr/kwave/?q={q}","query-input":"required name=q"}}</script>
 <style>
-:root{--ink:#14213D;--ink2:#4B5670;--paper:#FFFFFF;--line:#E4E7EF;
---kpop:#D6264F;--drama:#1F4FA8;--music:#14213D;--food:#E3A008;--beauty:#D2558A;--medical:#0E8A6A;--culture:#B4441E;--travel:#2C8DC9}
+:root{--ink:#14213D;--ink2:#4B5670;--paper:#FFFFFF;--soft:#F5F6FA;--line:#E2E6EE;--focus:#1F4FA8;
+--kpop:#D6264F;--drama:#1F4FA8;--music:#3B3F8F;--food:#C98A00;--beauty:#D2558A;--medical:#0E8A6A;--culture:#B4441E;--travel:#2C8DC9;
+--webtoon:#7A3FC2;--film:#5A5A5A;--variety:#E06C1F;--fashion:#A0306E;--game:#2E7D32;--language:#00838F;--books:#6D4C41;--art:#8E7A1F}
+@media(prefers-color-scheme:dark){:root{--ink:#EEF1F7;--ink2:#A9B2C4;--paper:#0F1626;--soft:#172036;--line:#26314A;--focus:#8FB3FF}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Gothic A1",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Gothic A1",system-ui,sans-serif;-webkit-text-size-adjust:100%}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--drama);outline-offset:2px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
-header.top .brand{font-weight:800;font-size:15px;text-decoration:none}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{border:0;background:none;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink2)}
-.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
-.hero{padding:28px 0 18px}
-.hero h1{margin:0;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(64px,14vw,168px);line-height:.92;letter-spacing:-.02em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.brand{font-family:"Black Han Sans",sans-serif;font-size:22px;text-decoration:none;white-space:nowrap}
+nav.main{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;color:var(--ink2)}
+nav.main a:hover{background:var(--soft);color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:none;padding:5px 12px;font-size:14px;cursor:pointer;color:var(--ink2)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+/* hero */
+.hero{padding:40px 0 8px}
+.hero h1{margin:0;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(64px,14vw,176px);line-height:.92;letter-spacing:-.02em}
 .hero h1 span{display:block}
-.hero h1 .en{font-size:.42em;letter-spacing:.06em;color:var(--ink2);margin-top:12px}
-.hero p{max-width:60ch;margin:18px 0 0;font-size:17px;color:var(--ink2)}
-.stripe{display:grid;grid-template-columns:repeat(8,1fr);height:14px;margin:26px 0 0}
-.stripe i{display:block}
-nav.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 8px}
-nav.cats a{display:block;padding:14px 14px 12px;border-top:5px solid var(--c);background:#F7F8FB;text-decoration:none;font-weight:800;font-size:17px}
-nav.cats a small{display:block;font-weight:400;font-size:13px;color:var(--ink2)}
-.updated{font-size:13px;color:var(--ink2);margin:18px 0 0}
-section.cat{padding:34px 0 8px;border-top:1px solid var(--line);margin-top:28px}
-section.cat h2{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:40px;line-height:1.1;color:var(--c)}
-section.cat h2 small{font-family:"Gothic A1",sans-serif;font-size:15px;color:var(--ink2)}
-.grid{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin-top:14px}
-ol.feed{list-style:none;margin:0;padding:0;counter-reset:n}
-ol.feed li{border-bottom:1px solid var(--line)}
-ol.feed a{display:block;padding:12px 0;text-decoration:none}
-ol.feed a:hover .t{text-decoration:underline;text-decoration-color:var(--c);text-underline-offset:3px}
-ol.feed .t{display:block;font-weight:600;font-size:17px;line-height:1.45}
-ol.feed .m{display:block;font-size:13px;color:var(--ink2);margin-top:2px}
-.empty{padding:16px;background:#F7F8FB;color:var(--ink2);font-size:15px}
-aside.gip{align-self:start;padding:18px;border-left:5px solid var(--c);background:#F7F8FB}
+.hero h1 .en{font-size:.4em;letter-spacing:.08em;color:var(--ink2);margin-top:12px}
+.hero p.lead{max-width:62ch;margin:20px 0 0;font-size:18px;color:var(--ink2)}
+.search{margin:24px 0 0;display:flex;max-width:640px;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--paper)}
+.search input{flex:1;min-width:0;border:0;padding:14px 16px;font:inherit;font-size:17px;background:none;color:var(--ink)}
+.search input:focus{outline:none}
+.search:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--focus) 40%,transparent)}
+.search button{border:0;background:var(--ink);color:var(--paper);padding:0 18px;font-weight:800;cursor:pointer}
+.stripe{display:grid;grid-template-columns:repeat(16,1fr);height:12px;margin:28px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.chips button i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.updated{font-size:13px;color:var(--ink2);margin:14px 0 0}
+/* sections */
+section.blk{padding:44px 0 8px;border-top:1px solid var(--line);margin-top:36px}
+section.blk>header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+section.blk h2{margin:0;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(32px,5vw,44px);line-height:1.1}
+section.blk>header p{margin:0;color:var(--ink2);font-size:15px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 20px;margin-top:18px}
+.ccard{border-top:5px solid var(--c);padding-top:10px}
+.ccard h3{margin:0 0 6px;font-size:18px;display:flex;justify-content:space-between;align-items:baseline}
+.ccard h3 button{border:0;background:none;color:var(--ink2);font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+ul.items{list-style:none;margin:0;padding:0}
+ul.items li{display:flex;gap:8px;align-items:flex-start;border-bottom:1px solid var(--line)}
+ul.items li a{flex:1;display:block;padding:10px 0;text-decoration:none;min-width:0}
+ul.items .t{display:block;font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+ul.items a:hover .t{text-decoration:underline;text-underline-offset:3px}
+ul.items .m{display:block;font-size:13px;color:var(--ink2);margin-top:2px}
+.star{border:0;background:none;cursor:pointer;padding:10px 2px;font-size:18px;line-height:1;color:var(--ink2)}
+.star[aria-pressed=true]{color:#E3A008}
+.one{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin-top:18px}
+.one ul.items .t{font-size:17px}
+aside.gip{align-self:start;padding:18px;border-left:5px solid var(--c);background:var(--soft)}
 aside.gip p{margin:0 0 10px;font-size:15px;color:var(--ink2)}
-aside.gip a{display:inline-block;font-weight:800;text-decoration:none;border-bottom:2px solid var(--c);padding-bottom:1px}
-footer{margin:56px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
-footer p{margin:0 0 8px;max-width:72ch}
-@media(max-width:760px){nav.cats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}section.cat h2{font-size:32px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+aside.gip a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--c)}
+.empty{padding:16px;background:var(--soft);color:var(--ink2);font-size:15px;border-radius:8px}
+/* videos */
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.vcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.vplay{display:flex;align-items:center;gap:12px;width:100%;border:0;background:color-mix(in srgb,var(--c) 14%,var(--paper));padding:16px;text-align:left;cursor:pointer;min-height:96px}
+.vplay b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:16px}
+.vplay span{font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.vmeta{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 8px 16px;font-size:13px;color:var(--ink2);gap:8px}
+.vmeta a{white-space:nowrap}
+dialog{border:0;padding:0;border-radius:14px;width:min(960px,94vw);background:#000;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+.vbox{position:relative;aspect-ratio:16/9}
+.vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;font-size:14px}
+.vbar button{border:1px solid #fff6;background:none;color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
+.vbar a{color:#fff}
+/* experiences */
+.xgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:18px}
+.xcard{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--paper)}
+.xcard h3{margin:0 0 4px;font-size:20px}
+.xcard>p{margin:0 0 14px;color:var(--ink2);font-size:15px}
+.phrase{font-family:"Black Han Sans",sans-serif;font-size:clamp(40px,6vw,56px);line-height:1.1;margin:6px 0}
+.roman{font-size:17px;color:var(--ink2)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{border:2px solid var(--ink);background:var(--paper);border-radius:10px;padding:9px 16px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--ink);color:var(--paper)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.cardprev{margin-top:14px;max-width:270px;border-radius:10px;border:1px solid var(--line);display:none}
+.qbox .q{font-size:18px;font-weight:800;margin:6px 0 12px}
+.qbox .opts{display:grid;gap:8px}
+.qbox .opts button{text-align:left;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:10px 14px;cursor:pointer;font-weight:600}
+.qbox .opts button.ok{background:#CDEFD9;border-color:#0E8A6A;color:#0B3D2E}
+.qbox .opts button.no{background:#F9D4DB;border-color:#D6264F;color:#5A0F20}
+.qbox .fb{min-height:24px;margin:10px 0 0;font-size:15px;color:var(--ink2)}
+.check{list-style:none;margin:0;padding:0}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--ink)}
+/* word of mouth */
+.wom{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:18px;align-items:start}
+.tag{font-family:"Black Han Sans",sans-serif;font-size:clamp(40px,7vw,72px);line-height:1;margin:0}
+.wom ol{margin:16px 0 0;padding-left:20px;color:var(--ink2)}
+.wom ol li{margin:6px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+footer{margin:64px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+footer p{margin:0 0 8px;max-width:76ch}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}.vgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid4,.vgrid,.xgrid,.one,.wom{grid-template-columns:1fr}nav.main{display:none}.hero{padding-top:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top">
-  <a class="brand" href="https://www.gipax.kr/" data-ko="GIP 패밀리" data-en="GIP Family">GIP 패밀리</a>
+<a class="sr" href="#news">본문 바로가기</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">한류지금</a>
+  <nav class="main" aria-label="메뉴">
+    <a href="#news" data-t="navNews">소식</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
+  </nav>
   <div class="lang" role="group" aria-label="언어 / Language">
-    <button type="button" data-set="ko" aria-pressed="true">한국어</button>
-    <button type="button" data-set="en" aria-pressed="false">English</button>
+    <button type="button" data-set="ko" aria-pressed="true">한국어</button><button type="button" data-set="en" aria-pressed="false">EN</button>
   </div>
-</header>
+</div></header>
+<div class="wrap" id="top">
 <main>
 <section class="hero" aria-labelledby="h">
   <h1 id="h"><span>한류, 지금</span><span class="en">HALLYU NOW</span></h1>
-  <p id="lead" data-ko="K-팝부터 K-의료까지, 지금 세계가 이야기하는 한국 소식 8가지 분야를 한곳에 모았습니다. 제목을 누르면 원문 기사로 갑니다." data-en="From K-pop to Korean medical care: the latest Korea stories the world is talking about, in eight fields, gathered in one place. Tap a headline to read the original article.">K-팝부터 K-의료까지, 지금 세계가 이야기하는 한국 소식 8가지 분야를 한곳에 모았습니다. 제목을 누르면 원문 기사로 갑니다.</p>
-  <div class="stripe" aria-hidden="true"><i style="background:var(--kpop)"></i><i style="background:var(--drama)"></i><i style="background:var(--music)"></i><i style="background:var(--food)"></i><i style="background:var(--beauty)"></i><i style="background:var(--medical)"></i><i style="background:var(--culture)"></i><i style="background:var(--travel)"></i></div>
-  <nav class="cats" id="cats" aria-label="분야"></nav>
-  <p class="updated" id="updated"></p>
+  <p class="lead" data-t="lead"></p>
+  <form class="search" role="search" id="sform">
+    <label class="sr" for="q" data-t="searchLabel">검색</label>
+    <input id="q" type="search" autocomplete="off" enterkeyhint="search">
+    <button type="submit" data-t="searchBtn">찾기</button>
+  </form>
+  <div class="stripe" aria-hidden="true" id="stripe"></div>
+  <div class="chips" id="chips" role="group" aria-label="분야"></div>
+  <p class="updated" id="updated" aria-live="polite"></p>
 </section>
-<div id="feed"></div>
+
+<section class="blk" id="news" aria-labelledby="h-news">
+  <header><h2 id="h-news" data-t="newsH">오늘의 한국 소식</h2><p data-t="newsP"></p></header>
+  <div id="newsBody"></div>
+</section>
+
+<section class="blk" id="videos" aria-labelledby="h-vid">
+  <header><h2 id="h-vid" data-t="vidH">팬들이 보는 영상</h2><p data-t="vidP"></p></header>
+  <div id="vidBody"></div>
+</section>
+
+<section class="blk" id="fans" aria-labelledby="h-fans">
+  <header><h2 id="h-fans" data-t="fansH">세계 팬 이야기</h2><p data-t="fansP"></p></header>
+  <div id="fansBody"></div>
+</section>
+
+<section class="blk" id="try" aria-labelledby="h-try">
+  <header><h2 id="h-try" data-t="tryH">한국을 직접 해 보기</h2><p data-t="tryP"></p></header>
+  <div class="xgrid">
+    <article class="xcard" aria-labelledby="x1">
+      <h3 id="x1" data-t="x1H">오늘의 한국어 한마디</h3><p data-t="x1P"></p>
+      <div class="phrase" id="phK" lang="ko"></div><div class="roman" id="phR"></div><div id="phM"></div>
+      <div class="btns"><button class="btn pri" type="button" id="phSay" data-t="listen">소리 듣기</button><button class="btn" type="button" id="phNext" data-t="nextPhrase">다른 한마디</button></div>
+    </article>
+    <article class="xcard" aria-labelledby="x2">
+      <h3 id="x2" data-t="x2H">내 한국어 이름 카드</h3><p data-t="x2P"></p>
+      <div class="row">
+        <label><span class="sr" data-t="month">월</span><select id="nmM"></select></label>
+        <label><span class="sr" data-t="dayL">일</span><select id="nmD"></select></label>
+        <button class="btn pri" type="button" id="nmGo" data-t="makeName">이름 받기</button>
+      </div>
+      <div id="nmOut" aria-live="polite"></div>
+      <img class="cardprev" id="nmImg" alt="">
+      <div class="btns" id="nmBtns" hidden><button class="btn" type="button" id="nmSave" data-t="saveCard">카드 저장</button><button class="btn pri" type="button" id="nmShare" data-t="shareCard">카드 공유</button></div>
+    </article>
+    <article class="xcard qbox" aria-labelledby="x3">
+      <h3 id="x3" data-t="x3H">한류 퀴즈 10</h3><p data-t="x3P"></p>
+      <div id="quiz" aria-live="polite"></div>
+    </article>
+    <article class="xcard" aria-labelledby="x4">
+      <h3 id="x4" data-t="x4H">한국 여행 준비 체크</h3><p data-t="x4P"></p>
+      <ul class="check" id="trip"></ul>
+    </article>
+  </div>
+</section>
+
+<section class="blk" id="share" aria-labelledby="h-share">
+  <header><h2 id="h-share" data-t="shareH">함께 퍼뜨리기</h2></header>
+  <div class="wom">
+    <div>
+      <p class="tag">#HallyuNow</p>
+      <ol id="womSteps"></ol>
+    </div>
+    <div class="xcard">
+      <h3 data-t="inviteH">친구에게 한류지금 보내기</h3><p data-t="inviteP"></p>
+      <div class="btns">
+        <button class="btn pri" type="button" id="shNative" data-t="shareNow">공유하기</button>
+        <button class="btn" type="button" id="shCopy" data-t="copyLink">링크 복사</button>
+        <a class="btn" id="shThreads" target="_blank" rel="noopener" data-t="toThreads">스레드</a>
+        <a class="btn" id="shTg" target="_blank" rel="noopener" data-t="toTelegram">텔레그램</a>
+        <a class="btn" id="shFb" target="_blank" rel="noopener" data-t="toFacebook">페이스북</a>
+      </div>
+      <p style="margin:16px 0 0;font-size:15px;color:var(--ink2)" data-t="followP"></p>
+      <div class="btns"><a class="btn" href="https://t.me/chochanwoo_jikseol" target="_blank" rel="noopener" data-t="followTg">텔레그램 구독</a><a class="btn" href="https://www.threads.com/@chanwoo.c" target="_blank" rel="noopener" data-t="followTh">스레드 팔로우</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="saved" aria-labelledby="h-saved">
+  <header><h2 id="h-saved" data-t="savedH">내 저장함</h2><p data-t="savedP"></p></header>
+  <div id="savedBody"></div>
+</section>
 </main>
 <footer>
-  <p data-ko="한류지금은 언론사가 공개한 기사 제목과 링크만 모아 원문으로 연결합니다. 기사 본문과 사진은 각 언론사에 있습니다." data-en="HALLYU NOW only gathers publicly listed headlines and links them to the original articles. Article text and photos belong to each publisher.">한류지금은 언론사가 공개한 기사 제목과 링크만 모아 원문으로 연결합니다. 기사 본문과 사진은 각 언론사에 있습니다.</p>
-  <p data-ko="운영: 국회일보사 GIP · 고객센터 02-783-3114" data-en="Operated by Assembly Daily News (GIP) · +82-2-783-3114">운영: 국회일보사 GIP · 고객센터 02-783-3114</p>
-  <p><a href="https://globalinvestpartner.com/free/?src=kwave" data-ko="가입 없이 쓰는 GIP 무료 도구 모음" data-en="Free GIP tools, no sign-up">가입 없이 쓰는 GIP 무료 도구 모음</a></p>
+  <p data-t="foot1"></p>
+  <p data-t="foot2"></p>
+  <p data-t="foot3"></p>
+  <p><a href="https://globalinvestpartner.com/free/?src=kwave" data-t="footFree">가입 없이 쓰는 GIP 무료 도구 모음</a></p>
 </footer>
 </div>
+<dialog id="vdlg" aria-label="영상">
+  <div class="vbox" id="vbox"></div>
+  <div class="vbar"><a id="vyt" target="_blank" rel="noopener" data-t="openYt">YouTube에서 보기</a><button type="button" id="vclose" data-t="close">닫기</button></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
 <script>
 (function(){
+"use strict";
 var CATS=[
- {k:'kpop',ko:'K-팝',en:'K-pop',dko:'아이돌·컴백·차트',den:'Idols, comebacks, charts',gko:'내 영상을 다른 언어로 — 1분 무료 더빙 샘플',gen:'Your video in another language — free 1-minute dubbing sample',g:'https://www.gipax.kr/dub'},
- {k:'drama',ko:'K-드라마',en:'K-drama',dko:'방영작·화제작',den:'New and trending series',gko:'영상 자막 무료 만들기(SRT)',gen:'Make subtitles for free (SRT)',g:'https://baroapp.kr/apps/srt/'},
- {k:'music',ko:'K-음악',en:'K-music',dko:'OST·인디·국악',den:'OSTs, indie, gugak',gko:'쇼츠 제목 10개 무료로 만들기',gen:'Ten Shorts titles, free',g:'https://baroapp.kr/apps/shorts/'},
- {k:'food',ko:'K-푸드',en:'K-food',dko:'한식·라면·간식',den:'Korean dishes, ramyeon, snacks',gko:'가입 없이 쓰는 무료 도구 모음',gen:'Free tools, no sign-up',g:'https://globalinvestpartner.com/free/'},
- {k:'beauty',ko:'K-뷰티',en:'K-beauty',dko:'스킨케어·수출',den:'Skincare and exports',gko:'K-뷰티 수출 준비 — 무료 점검 도구',gen:'Ready to sell K-beauty abroad? Free check tools',g:'https://www.gipax.kr/kbeauty'},
- {k:'medical',ko:'K-의료',en:'K-medical',dko:'의료관광·병원',den:'Medical travel to Korea',gko:'병원용 다국어 상담 — 무료 도구',gen:'Multilingual patient desk for clinics — free tools',g:'https://www.gipax.kr/meditour'},
- {k:'culture',ko:'K-문화',en:'K-culture',dko:'한글·전통·한류',den:'Hangul, tradition, Hallyu',gko:'부모님 이야기를 책으로 — 질문 20 무료',gen:'Turn family stories into a book — 20 free questions',g:'https://www.gipax.kr/onelifebook'},
- {k:'travel',ko:'K-여행',en:'K-travel',dko:'관광·축제·여행 정보',den:'Trips, festivals, travel tips',gko:'대출·환율·평수 무료 계산기',gen:'Free calculators: loans, exchange, area',g:'https://baroapp.kr/calc/'}
+ ['kpop','K-팝','K-pop','다국어 영상 — 1분 무료 더빙 샘플','Your video in another language — free 1-minute dubbing sample','https://www.gipax.kr/dub'],
+ ['drama','K-드라마','K-drama','영상 자막 무료 만들기(SRT)','Make subtitles for free (SRT)','https://baroapp.kr/apps/srt/'],
+ ['music','K-음악','K-music','쇼츠 제목 10개 무료로 만들기','Ten Shorts titles, free','https://baroapp.kr/apps/shorts/'],
+ ['food','K-푸드','K-food','가입 없이 쓰는 무료 도구 모음','Free tools, no sign-up','https://globalinvestpartner.com/free/'],
+ ['beauty','K-뷰티','K-beauty','K-뷰티 수출 준비 — 무료 점검 도구','Selling K-beauty abroad? Free check tools','https://www.gipax.kr/kbeauty'],
+ ['medical','K-의료','K-medical','병원용 다국어 상담 — 무료 도구','Multilingual patient desk for clinics — free tools','https://www.gipax.kr/meditour'],
+ ['culture','K-문화','K-culture','부모님 이야기를 책으로 — 질문 20 무료','Turn family stories into a book — 20 free questions','https://www.gipax.kr/onelifebook'],
+ ['travel','K-여행','K-travel','환율·대출·평수 무료 계산기','Free calculators: exchange, loans, area','https://baroapp.kr/calc/'],
+ ['webtoon','K-웹툰','K-webtoon','경력을 책으로 — 요금 계산기','Turn your career into a book — price calculator','https://www.gipax.kr/creator'],
+ ['film','K-영화','K-film','영상 자막 무료 만들기(SRT)','Make subtitles for free (SRT)','https://baroapp.kr/apps/srt/'],
+ ['variety','K-예능','K-variety','유튜브 설명란 무료 만들기','Free YouTube description maker','https://baroapp.kr/apps/ytdesc/'],
+ ['fashion','K-패션','K-fashion','상세페이지 문구 무료 점검','Free product-page copy check','https://www.gipax.kr/kbeauty'],
+ ['game','K-게임','K-games','광고 없는 무료 금융 게임','Ad-free money games','https://www.fingame.kr/'],
+ ['language','한국어','Korean','우리 아이 금융 감각 1분 진단','1-minute money-sense check for kids','https://kidsmoneyai.com/'],
+ ['books','K-문학','K-books','부모님 자서전 질문 20','20 questions for a family memoir','https://www.gipax.kr/onelifebook'],
+ ['art','K-아트','K-art','콘텐츠방앗간 — 쇼츠 제목 만들기','Make Shorts titles','https://baroapp.kr/apps/shorts/']
+].map(function(a){return{k:a[0],ko:a[1],en:a[2],gko:a[3],gen:a[4],g:a[5]}});
+
+var T={
+ lead:['K-팝부터 K-웹툰까지, 전 세계 팬이 지금 보는 한국 16개 분야를 한곳에 모았습니다. 소식을 읽고, 영상을 보고, 한국어로 말해 보고, 친구에게 퍼뜨려 보세요.','From K-pop to webtoons: sixteen fields of Korea that fans around the world are watching right now, in one place. Read the news, watch, say it in Korean, and pass it on.'],
+ searchLabel:['한국 이야기 찾기','Search Korea stories'],searchPh:['찾고 싶은 한국 이야기 (예: 김치, 드라마, 서울)','Search Korea stories (e.g. kimchi, drama, Seoul)'],searchBtn:['찾기','Search'],
+ all:['전체','All'],
+ navNews:['소식','News'],navVideos:['영상','Videos'],navFans:['팬 이야기','Fan talk'],navTry:['체험','Try it'],navShare:['함께 퍼뜨리기','Spread it'],navSaved:['저장함','Saved'],
+ newsH:['오늘의 한국 소식','Korea today'],newsP:['제목을 누르면 원문 기사로 갑니다. ☆로 저장할 수 있어요.','Tap a headline for the original article. Tap ☆ to save.'],
+ vidH:['팬들이 보는 영상','What fans are watching'],vidP:['누르면 이 화면에서 바로 재생됩니다.','Tap to play right here.'],
+ fansH:['세계 팬 이야기','Fan talk from around the world'],fansP:['해외 팬 커뮤니티에서 이번 주 많이 이야기한 글입니다. 영어 원문으로 연결됩니다.','The most-discussed posts in fan communities this week, linked to the originals.'],
+ tryH:['한국을 직접 해 보기','Try Korea yourself'],tryP:['가입 없이 바로 됩니다. 결과는 내 화면에만 남아요.','No sign-up. Results stay on your screen only.'],
+ x1H:['오늘의 한국어 한마디','Korean phrase of the day'],x1P:['매일 바뀝니다. 소리 듣기를 눌러 따라 해 보세요.','A new phrase every day. Tap Listen and say it out loud.'],
+ listen:['소리 듣기','Listen'],nextPhrase:['다른 한마디','Another phrase'],noVoice:['이 기기에서는 소리 듣기를 지원하지 않습니다.','Listening is not supported on this device.'],
+ x2H:['내 한국어 이름 카드','My Korean name card'],x2P:['생일을 고르면 순우리말 이름과 뜻을 드립니다. 카드로 저장해 #HallyuNow 와 함께 올려 보세요.','Pick your birthday to get a native Korean name and its meaning. Save the card and post it with #HallyuNow.'],
+ month:['월','Month'],dayL:['일','Day'],makeName:['이름 받기','Get my name'],saveCard:['카드 저장','Save card'],shareCard:['카드 공유','Share card'],yourName:['나의 한국어 이름','My Korean name'],
+ x3H:['한류 퀴즈 10','Hallyu quiz: 10 questions'],x3P:['한국 문화 상식 10문제. 점수를 친구와 겨뤄 보세요.','Ten questions on Korean culture. Challenge a friend.'],
+ qStart:['퀴즈 시작','Start quiz'],qNext:['다음 문제','Next'],qRight:['정답입니다.','Correct.'],qWrong:['정답은 ','The answer is '],qDone:['10문제 중 ','You got '],qDone2:['개를 맞혔습니다.',' out of 10.'],qShare:['점수 공유','Share score'],qAgain:['다시 풀기','Play again'],
+ x4H:['한국 여행 준비 체크','Korea trip checklist'],x4P:['체크한 항목은 이 기기에 저장됩니다.','Your ticks are saved on this device.'],
+ shareH:['함께 퍼뜨리기','Spread it'],
+ inviteH:['친구에게 한류지금 보내기','Send HALLYU NOW to a friend'],inviteP:['한국을 좋아하는 친구 한 명에게 보내 주세요.','Send it to one friend who loves Korea.'],
+ shareNow:['공유하기','Share'],copyLink:['링크 복사','Copy link'],toThreads:['스레드','Threads'],toTelegram:['텔레그램','Telegram'],toFacebook:['페이스북','Facebook'],
+ followP:['새 소식을 매일 받아 보려면 구독해 주세요.','Follow to get new stories every day.'],followTg:['텔레그램 구독','Join on Telegram'],followTh:['스레드 팔로우','Follow on Threads'],
+ copied:['링크를 복사했습니다.','Link copied.'],
+ savedH:['내 저장함','Saved'],savedP:['☆로 저장한 소식·영상·글입니다. 이 기기에만 저장됩니다.','Stories, videos and posts you starred. Saved on this device only.'],savedEmpty:['아직 저장한 것이 없습니다. 마음에 드는 제목 옆 ☆를 눌러 보세요.','Nothing saved yet. Tap ☆ next to anything you like.'],
+ openYt:['YouTube에서 보기','Watch on YouTube'],close:['닫기','Close'],
+ more:['더 보기','More'],back:['전체 보기','Show all'],gipFree:['GIP 패밀리 무료 도구','Free tool from GIP Family'],
+ loading:['새 소식을 모으는 중입니다. 잠시 뒤 다시 확인해 주세요.','Gathering the latest. Please check back shortly.'],
+ noVid:['이 분야 영상을 모으는 중입니다.','Videos for this field are on the way.'],noFan:['이 분야 팬 이야기를 모으는 중입니다.','Fan posts for this field are on the way.'],
+ noHit:['찾는 이야기가 없습니다. 다른 낱말로 찾아보세요.','No stories match. Try another word.'],
+ results:['검색 결과','Results for'],
+ upd1:['소식·영상·팬 이야기를 6시간마다 새로 모읍니다 · 마지막 업데이트 ','News, videos and fan talk refresh every 6 hours · last update '],
+ foot1:['한류지금은 언론사·영상 채널·팬 커뮤니티가 공개한 제목과 링크만 모아 원문으로 연결합니다. 기사 본문·사진·영상의 권리는 각 원작자에게 있으며, 영상은 공식 재생기로만 재생합니다.','HALLYU NOW only gathers publicly listed titles and links to the originals. All rights to articles, photos and videos belong to their creators; videos play only in the official player.'],
+ foot2:['운영: 국회일보사 GIP · 고객센터 02-783-3114 · 잘못된 내용 제보는 고객센터로 알려 주세요.','Operated by Assembly Daily News (GIP) · +82-2-783-3114 · Report an error via our help line.'],
+ foot3:['더 자세한 기사는 thedailymoney.com에서 확인하세요.','More in-depth stories at thedailymoney.com.'],
+ footFree:['가입 없이 쓰는 GIP 무료 도구 모음','Free GIP tools, no sign-up']
+};
+var WOM=[['오늘의 한국어 한마디를 소리 내어 말하는 영상을 올려 주세요.','Post a clip of you saying today’s Korean phrase.'],['내 한국어 이름 카드를 저장해 프로필이나 스토리에 올려 주세요.','Save your Korean name card and add it to your profile or story.'],['한류 퀴즈 점수를 친구에게 보내 겨뤄 보세요.','Send your quiz score to a friend and compete.'],['모든 게시물에 #HallyuNow 를 붙여 주세요. 팬들이 서로 찾아볼 수 있습니다.','Add #HallyuNow to every post so fans can find each other.']];
+var PH=[['안녕하세요','annyeonghaseyo','Hello','인사'],['감사합니다','gamsahamnida','Thank you','고마움'],['사랑해요','saranghaeyo','I love you','사랑'],['맛있어요','masisseoyo','It’s delicious','음식'],['화이팅','hwaiting','You can do it!','응원'],['대박','daebak','Awesome! / Jackpot!','감탄'],['괜찮아요','gwaenchanayo','It’s okay','위로'],['보고 싶어요','bogo sipeoyo','I miss you','그리움'],['잘 먹겠습니다','jal meokgetseumnida','I’ll enjoy this meal','식사 전'],['처음 뵙겠습니다','cheoeum boepgetseumnida','Nice to meet you','첫 만남'],['얼마예요?','eolmayeyo?','How much is it?','쇼핑'],['이거 주세요','igeo juseyo','This one, please','주문'],['어디예요?','eodiyeyo?','Where is it?','길 찾기'],['행복하세요','haengbokhaseyo','Be happy','덕담'],['수고하셨습니다','sugohasyeotseumnida','Thank you for your hard work','고마움'],['축하해요','chukahaeyo','Congratulations','축하'],['진짜요?','jinjjayo?','Really?','놀람'],['다시 만나요','dasi mannayo','See you again','작별'],['건배','geonbae','Cheers','모임'],['배고파요','baegopayo','I’m hungry','일상'],['예뻐요','yeppeoyo','It’s pretty','칭찬'],['멋있어요','meosisseoyo','That’s cool','칭찬'],['천천히 말해 주세요','cheoncheonhi malhae juseyo','Please speak slowly','여행'],['한국어 공부해요','hangugeo gongbuhaeyo','I’m studying Korean','공부'],['좋아요','joayo','I like it / Good','일상'],['미안해요','mianhaeyo','I’m sorry','사과'],['잘 자요','jal jayo','Good night','밤 인사'],['날씨 좋네요','nalssi jonneyo','Nice weather today','일상'],['같이 가요','gachi gayo','Let’s go together','약속'],['또 올게요','tto olgeyo','I’ll come again','작별']];
+var NM=[['하늘','haneul','sky','하늘'],['별','byeol','star','별'],['바다','bada','sea','바다'],['달','dal','moon','달'],['햇살','haetsal','sunshine','햇살'],['봄','bom','spring','봄'],['꽃','kkot','flower','꽃'],['바람','baram','wind','바람'],['구름','gureum','cloud','구름'],['나무','namu','tree','나무'],['숲','sup','forest','숲'],['이슬','iseul','morning dew','아침 이슬'],['노을','noeul','sunset glow','저녁노을'],['새벽','saebyeok','dawn','새벽'],['은하','eunha','galaxy','은하수'],['무지개','mujigae','rainbow','무지개'],['눈꽃','nunkkot','snowflake','눈꽃'],['보라','bora','violet','보랏빛'],['나래','narae','wings','날개'],['한별','hanbyeol','one great star','크고 밝은 별'],['다온','daon','all good things coming','좋은 일이 다 온다'],['가람','garam','river','강'],['누리','nuri','the world','온 세상'],['다솜','dasom','love (old Korean)','사랑의 옛말'],['슬기','seulgi','wisdom','슬기로움'],['아라','ara','sea (old Korean)','바다의 옛말'],['온새미로','onsaemiro','just as you are','있는 그대로'],['윤슬','yunseul','sparkling ripples','햇빛에 반짝이는 잔물결'],['미르','mireu','dragon (old Korean)','용의 옛말'],['라온','raon','joyful','즐거운'],['도담','dodam','growing strong','야무지게 자라는']];
+var QZ=[
+ ['한글을 만든 왕은 누구일까요?','Which king created Hangul?',[['세종대왕','King Sejong the Great'],['태조','King Taejo'],['정조','King Jeongjo'],['광개토대왕','King Gwanggaeto']]],
+ ['한글날은 몇 월 며칠일까요?','When is Hangul Day?',[['10월 9일','October 9'],['3월 1일','March 1'],['8월 15일','August 15'],['1월 1일','January 1']]],
+ ['오늘날 한글의 기본 글자는 몇 개일까요? (자음 14 + 모음 10)','How many basic letters does modern Hangul have? (14 consonants + 10 vowels)',[['24개','24'],['26개','26'],['20개','20'],['30개','30']]],
+ ['겨울을 앞두고 김치를 함께 담그는 문화의 이름은?','What is the custom of making kimchi together before winter called?',[['김장','Kimjang'],['차례','Charye'],['돌잔치','Doljanchi'],['단오','Dano']]],
+ ['한복의 윗옷 이름은 무엇일까요?','What is the upper garment of hanbok called?',[['저고리','Jeogori'],['치마','Chima'],['버선','Beoseon'],['갓','Gat']]],
+ ['비빔밥의 ‘비빔’은 무슨 뜻일까요?','What does “bibim” in bibimbap mean?',[['섞기','Mixing'],['굽기','Grilling'],['끓이기','Boiling'],['말기','Rolling']]],
+ ['한국의 화폐 단위는 무엇일까요?','What is Korea’s currency?',[['원','Won'],['엔','Yen'],['위안','Yuan'],['바트','Baht']]],
+ ['한국 전통 음악을 부르는 말은?','What is traditional Korean music called?',[['국악','Gugak'],['판소리만','Only pansori'],['트로트','Trot'],['민요만','Only minyo']]],
+ ['‘대박’은 어떤 뜻으로 많이 쓰일까요?','What does “daebak” usually mean?',[['굉장하다','Awesome'],['배고프다','Hungry'],['미안하다','Sorry'],['졸리다','Sleepy']]],
+ ['한국 설날에 웃어른께 올리는 절을 무엇이라 할까요?','What is the deep bow to elders on Korean New Year called?',[['세배','Sebae'],['악수','Handshake'],['건배','Geonbae'],['차례','Charye']]]
 ];
-var lang=(new URLSearchParams(location.search).get('lang')==='en')?'en':'ko', DATA=null;
+var TRIP=[['여권 유효기간 확인','Check your passport’s expiry date'],['입국 요건(전자 여행 허가 등)을 공식 사이트에서 확인','Check entry requirements (e.g. travel authorization) on the official government site'],['교통카드 준비 — 지하철·버스 모두 사용','Get a transit card — works on subway and bus'],['한국 전압 220V 어댑터(C·F형)','Power adapter for Korea’s 220V (type C/F) sockets'],['숙소 주소를 한글로 저장(택시용)','Save your hotel address in Korean (for taxis)'],['한국어 인사 5개 익히기 — 오늘의 한마디 활용','Learn five Korean greetings — use the phrase of the day'],['여행자 보험 가입','Get travel insurance'],['비상 연락처 저장: 관광 안내 1330','Save the tourist helpline: 1330'],['날씨·계절 옷차림 확인','Check the weather and pack for the season'],['가고 싶은 촬영지·맛집 목록 저장 — 한류지금 저장함 활용','List the filming spots and restaurants you want to visit — use your Saved list']];
+
+var lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'ko';
+var L=function(){return lang==='ko'?0:1};
+var cat=null, q=new URLSearchParams(location.search).get('q')||'', DATA=null;
+var $=function(id){return document.getElementById(id)};
+function tx(k){return (T[k]||['',''])[L()]}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('on')},2200)}
 function utm(u,c){try{var x=new URL(u);x.searchParams.set('utm_source','kwave');x.searchParams.set('utm_medium','hub');x.searchParams.set('utm_campaign',c);return x.href}catch(e){return u}}
-function render(){
- document.documentElement.lang=lang;
- document.querySelectorAll('[data-ko]').forEach(function(el){el.textContent=el.getAttribute('data-'+lang)});
- document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===lang)});
- document.getElementById('cats').innerHTML=CATS.map(function(c){return '<a href="#'+c.k+'" style="--c:var(--'+c.k+')">'+esc(c[lang])+'<small>'+esc(lang==='ko'?c.dko:c.den)+'</small></a>'}).join('');
- var up=DATA&&DATA.updated;
- document.getElementById('updated').textContent=up?(lang==='ko'?'새 제목을 6시간마다 모읍니다 · 마지막 업데이트 '+up:'Headlines refresh every 6 hours · last update '+up):'';
- document.getElementById('feed').innerHTML=CATS.map(function(c){
-  var items=(DATA&&DATA.cats&&DATA.cats[c.k]&&DATA.cats[c.k][lang])||[];
-  var list=items.length?'<ol class="feed">'+items.map(function(x){return '<li><a href="'+esc(x.u)+'" target="_blank" rel="noopener nofollow"><span class="t">'+esc(x.t)+'</span><span class="m">'+esc(x.s)+(x.d?' · '+esc(x.d):'')+'</span></a></li>'}).join('')+'</ol>'
-   :'<p class="empty">'+(lang==='ko'?'새 소식을 모으는 중입니다. 잠시 뒤 다시 확인해 주세요.':'Gathering the latest headlines. Please check back shortly.')+'</p>';
-  return '<section class="cat" id="'+c.k+'" style="--c:var(--'+c.k+')" aria-labelledby="h-'+c.k+'"><h2 id="h-'+c.k+'">'+esc(c[lang])+'<small>'+esc(lang==='ko'?c.dko:c.den)+'</small></h2><div class="grid">'+list+
-   '<aside class="gip"><p>'+(lang==='ko'?'GIP 패밀리 무료 도구':'Free tool from GIP Family')+'</p><a href="'+esc(utm(c.g,c.k))+'">'+esc(lang==='ko'?c.gko:c.gen)+'</a></aside></div></section>';
- }).join('');
+function C(k){for(var i=0;i<CATS.length;i++)if(CATS[i].k===k)return CATS[i]}
+function pageUrl(ref){var u=new URL('https://www.gipax.kr/kwave/');if(lang==='en')u.searchParams.set('lang','en');u.searchParams.set('utm_source',ref||'share');u.searchParams.set('utm_medium','fan');return u.href}
+
+/* saved */
+var SAVED=store('kwave.saved')||[];
+function isSaved(u){return SAVED.some(function(x){return x.u===u})}
+function toggleSave(it){var i=SAVED.findIndex(function(x){return x.u===it.u});if(i>=0)SAVED.splice(i,1);else SAVED.unshift(it);SAVED=SAVED.slice(0,100);store('kwave.saved',SAVED);renderSaved();document.querySelectorAll('.star[data-u="'+CSS.escape(it.u)+'"]').forEach(function(b){b.setAttribute('aria-pressed',isSaved(it.u))})}
+function starBtn(it){return '<button type="button" class="star" data-u="'+esc(it.u)+'" data-t2="'+esc(it.t)+'" data-s="'+esc(it.s||'')+'" aria-pressed="'+isSaved(it.u)+'" aria-label="'+(lang==='ko'?'저장':'Save')+'">'+(isSaved(it.u)?'★':'☆')+'</button>'}
+function itemLi(it){return '<li><a href="'+esc(it.u)+'" target="_blank" rel="noopener nofollow"><span class="t">'+esc(it.t)+'</span><span class="m">'+esc(it.s||'')+(it.d?' · '+esc(it.d):'')+'</span></a>'+starBtn(it)+'</li>'}
+function match(t){return !q||String(t).toLowerCase().indexOf(q.toLowerCase())>=0}
+
+function newsOf(k){var c=DATA&&DATA.cats&&DATA.cats[k];return (c&&c[lang])||[]}
+function vidsOf(k){return ((DATA&&DATA.videos&&DATA.videos[k])||[]).map(function(v){return{t:v.t,s:v.c,d:v.d,v:v.v,k:k,u:'https://www.youtube.com/watch?v='+v.v}})}
+function fansOf(k){return ((DATA&&DATA.fans&&DATA.fans[k])||[]).map(function(f){return{t:f.t,s:f.s,d:f.d,u:f.u,k:k}})}
+function gipBox(c){return '<aside class="gip" style="--c:var(--'+c.k+')"><p>'+tx('gipFree')+'</p><a href="'+esc(utm(c.g,c.k))+'">'+esc(lang==='ko'?c.gko:c.gen)+'</a></aside>'}
+
+function renderNews(){
+ var h='';
+ if(cat){var c=C(cat),it=newsOf(cat).filter(function(x){return match(x.t)});
+  h='<div class="one" style="--c:var(--'+cat+')">'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx(DATA?'noHit':'loading')+'</p>')+gipBox(c)+'</div>';
+ }else{
+  var any=false;
+  h='<div class="grid4">'+CATS.map(function(c){var it=newsOf(c.k).filter(function(x){return match(x.t)}).slice(0,q?8:3);if(q&&!it.length)return '';any=any||it.length>0;
+   return '<div class="ccard" style="--c:var(--'+c.k+')"><h3>'+esc(c[lang])+'<button type="button" data-cat="'+c.k+'">'+tx('more')+'</button></h3>'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx('loading')+'</p>')+'</div>'}).join('')+'</div>';
+  if(q&&!any)h='<p class="empty">'+tx('noHit')+'</p>';
+ }
+ $('newsBody').innerHTML=h;
 }
-document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){lang=b.getAttribute('data-set');var u=new URL(location.href);if(lang==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u);render()})});
-render();
-fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){DATA=d;render()}).catch(function(){});
+function renderVids(){
+ var list=[];(cat?[C(cat)]:CATS).forEach(function(c){list=list.concat(vidsOf(c.k).slice(0,cat?10:2))});
+ list=list.filter(function(x){return match(x.t)}).slice(0,cat?10:12);
+ $('vidBody').innerHTML=list.length?'<div class="vgrid">'+list.map(function(v){return '<div class="vcard" style="--c:var(--'+v.k+')"><button type="button" class="vplay" data-v="'+esc(v.v)+'" data-vt="'+esc(v.t)+'"><b aria-hidden="true">▶</b><span>'+esc(v.t)+'</span></button><div class="vmeta"><span>'+esc(C(v.k)[lang])+' · '+esc(v.s)+'</span>'+starBtn(v)+'</div></div>'}).join('')+'</div>':'<p class="empty">'+tx(q?'noHit':'noVid')+'</p>';
+}
+function renderFans(){
+ var list=[];(cat?[C(cat)]:CATS).forEach(function(c){list=list.concat(fansOf(c.k).slice(0,cat?10:2))});
+ list=list.filter(function(x){return match(x.t)}).slice(0,cat?10:16);
+ $('fansBody').innerHTML=list.length?'<div class="one" style="--c:var(--'+(cat||'drama')+')"><ul class="items">'+list.map(function(f){return itemLi({t:f.t,u:f.u,d:f.d,s:C(f.k)[lang]+' · '+f.s})}).join('')+'</ul>'+(cat?gipBox(C(cat)):'<aside class="gip" style="--c:var(--kpop)"><p>#HallyuNow</p><a href="#share">'+tx('inviteH')+'</a></aside>')+'</div>':'<p class="empty">'+tx(q?'noHit':'noFan')+'</p>';
+}
+function renderSaved(){
+ $('savedBody').innerHTML=SAVED.length?'<ul class="items">'+SAVED.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx('savedEmpty')+'</p>';
+}
+function renderChips(){
+ $('chips').innerHTML='<button type="button" data-cat="" aria-pressed="'+(!cat)+'">'+tx('all')+'</button>'+CATS.map(function(c){return '<button type="button" data-cat="'+c.k+'" style="--c:var(--'+c.k+')" aria-pressed="'+(cat===c.k)+'"><i aria-hidden="true"></i>'+esc(c[lang])+'</button>'}).join('');
+}
+function renderStatic(){
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-t]').forEach(function(el){var v=T[el.getAttribute('data-t')];if(v)el.textContent=v[L()]});
+ $('q').placeholder=tx('searchPh');$('q').value=q;
+ document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===lang)});
+ $('stripe').innerHTML=CATS.map(function(c){return '<i style="background:var(--'+c.k+')"></i>'}).join('');
+ $('womSteps').innerHTML=WOM.map(function(w){return '<li>'+esc(w[L()])+'</li>'}).join('');
+ var t=encodeURIComponent(lang==='ko'?'전 세계 팬이 보는 한국, 한류지금 #HallyuNow':'Korea as fans around the world see it — HALLYU NOW #HallyuNow');
+ $('shThreads').href='https://www.threads.net/intent/post?text='+t+'%20'+encodeURIComponent(pageUrl('threads'));
+ $('shTg').href='https://t.me/share/url?url='+encodeURIComponent(pageUrl('telegram'))+'&text='+t;
+ $('shFb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(pageUrl('facebook'));
+ var m=$('nmM'),d=$('nmD'),mv=m.value||'1',dv=d.value||'1';
+ m.innerHTML='';d.innerHTML='';for(var i=1;i<=12;i++)m.add(new Option(lang==='ko'?i+'월':['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][i-1],i));for(i=1;i<=31;i++)d.add(new Option(lang==='ko'?i+'일':String(i),i));m.value=mv;d.value=dv;
+ $('updated').textContent=DATA&&DATA.updated?tx('upd1')+DATA.updated:'';
+}
+function renderAll(){renderStatic();renderChips();renderNews();renderVids();renderFans();renderSaved();renderPhrase();renderTrip();renderQuiz()}
+
+/* phrase of the day */
+var phI=Math.floor(Date.now()/864e5)%PH.length;
+function renderPhrase(){var p=PH[phI];$('phK').textContent=p[0];$('phR').textContent=p[1];$('phM').textContent=lang==='ko'?p[3]+' · '+p[2]:p[2]}
+$('phNext').onclick=function(){phI=(phI+1)%PH.length;renderPhrase()};
+$('phSay').onclick=function(){if(!('speechSynthesis' in window)){toast(tx('noVoice'));return}var u=new SpeechSynthesisUtterance(PH[phI][0]);u.lang='ko-KR';u.rate=.85;var v=speechSynthesis.getVoices().filter(function(x){return /^ko/i.test(x.lang)})[0];if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)};
+
+/* name card */
+var nmBlob=null,nmPick=null;
+var MCOL=['#D6264F','#1F4FA8','#0E8A6A','#C98A00','#D2558A','#2C8DC9','#B4441E','#7A3FC2','#00838F','#E06C1F','#3B3F8F','#2E7D32'];
+$('nmGo').onclick=function(){
+ var mm=+$('nmM').value,dd=+$('nmD').value;nmPick=[NM[(dd-1)%NM.length],MCOL[mm-1]];var n=nmPick[0];
+ $('nmOut').innerHTML='<div class="phrase" lang="ko" style="color:'+nmPick[1]+'">'+esc(n[0])+'</div><div class="roman">'+esc(n[1])+' — '+esc(lang==='ko'?n[3]+' ('+n[2]+')':n[2])+'</div>';
+ drawCard();
+};
+function drawCard(){
+ var n=nmPick[0],col=nmPick[1],cv=document.createElement('canvas');cv.width=1080;cv.height=1350;var g=cv.getContext('2d');
+ var go=function(){
+  g.fillStyle='#FFFFFF';g.fillRect(0,0,1080,1350);
+  CATS.forEach(function(c,i){g.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--'+c.k).trim()||'#14213D';g.fillRect(i*67.5,0,68,28)});
+  g.fillStyle='#4B5670';g.font='600 44px "Gothic A1", sans-serif';g.fillText(lang==='ko'?'나의 한국어 이름':'My Korean name',90,200);
+  g.fillStyle=col;g.font='360px "Black Han Sans", sans-serif';var w=g.measureText(n[0]).width;var s=Math.min(1,900/w);g.save();g.translate(90,620);g.scale(s,s);g.fillText(n[0],0,0);g.restore();
+  g.fillStyle='#14213D';g.font='800 64px "Gothic A1", sans-serif';g.fillText(n[1],90,780);
+  g.fillStyle='#4B5670';g.font='400 52px "Gothic A1", sans-serif';g.fillText(lang==='ko'?'뜻: '+n[3]+' ('+n[2]+')':'means “'+n[2]+'”',90,860);
+  g.fillStyle='#14213D';g.font='120px "Black Han Sans", sans-serif';g.fillText('#HallyuNow',90,1160);
+  g.fillStyle='#4B5670';g.font='600 40px "Gothic A1", sans-serif';g.fillText('gipax.kr/kwave',90,1250);
+  cv.toBlob(function(b){nmBlob=b;var img=$('nmImg');img.src=URL.createObjectURL(b);img.alt=(lang==='ko'?'나의 한국어 이름 카드: ':'My Korean name card: ')+n[0];img.style.display='block';$('nmBtns').hidden=false},'image/png');
+ };
+ (document.fonts&&document.fonts.load?Promise.all([document.fonts.load('360px "Black Han Sans"'),document.fonts.load('800 64px "Gothic A1"')]).catch(function(){}):Promise.resolve()).then(go);
+}
+$('nmSave').onclick=function(){if(!nmBlob)return;var a=document.createElement('a');a.href=URL.createObjectURL(nmBlob);a.download='hallyunow-name-'+nmPick[0][1]+'.png';document.body.appendChild(a);a.click();a.remove()};
+$('nmShare').onclick=function(){
+ if(!nmBlob)return;var f=new File([nmBlob],'hallyunow-name.png',{type:'image/png'});var txt=(lang==='ko'?'나의 한국어 이름은 「'+nmPick[0][0]+'」 #HallyuNow ':'My Korean name is “'+nmPick[0][0]+'” #HallyuNow ')+pageUrl('namecard');
+ if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:txt}).catch(function(){});
+ else if(navigator.share)navigator.share({text:txt,url:pageUrl('namecard')}).catch(function(){});
+ else $('nmSave').onclick();
+};
+
+/* quiz */
+var qs=null;
+function renderQuiz(){
+ var b=$('quiz');
+ if(!qs){b.innerHTML='<div class="btns"><button class="btn pri" type="button" id="qGo">'+tx('qStart')+'</button></div>';$('qGo').onclick=function(){qs={i:0,s:0,a:false};renderQuiz()};return}
+ if(qs.i>=QZ.length){var msg=lang==='ko'?tx('qDone')+qs.s+tx('qDone2'):tx('qDone')+qs.s+tx('qDone2');
+  b.innerHTML='<p class="q">'+esc(msg)+'</p><div class="btns"><button class="btn pri" type="button" id="qSh">'+tx('qShare')+'</button><button class="btn" type="button" id="qRe">'+tx('qAgain')+'</button></div>';
+  $('qRe').onclick=function(){qs={i:0,s:0,a:false};renderQuiz()};
+  $('qSh').onclick=function(){var t=(lang==='ko'?'한류 퀴즈 10문제 중 '+qs.s+'개! 도전해 보세요 #HallyuNow ':'I scored '+qs.s+'/10 on the Hallyu quiz! Can you beat me? #HallyuNow ')+pageUrl('quiz')+'#try';share(t)};return}
+ var Q=QZ[qs.i],order=store('kwave.qo'+qs.i)||[0,1,2,3].sort(function(){return Math.random()-.5});
+ b.innerHTML='<p class="m" style="margin:0;color:var(--ink2);font-size:14px">'+(qs.i+1)+' / 10</p><p class="q">'+esc(Q[L()])+'</p><div class="opts">'+order.map(function(o){return '<button type="button" data-o="'+o+'">'+esc(Q[2][o][L()])+'</button>'}).join('')+'</div><p class="fb" id="qFb"></p><div class="btns" id="qNx" hidden><button class="btn pri" type="button">'+tx('qNext')+'</button></div>';
+ b.querySelectorAll('.opts button').forEach(function(btn){btn.onclick=function(){if(qs.a)return;qs.a=true;var o=+btn.getAttribute('data-o');if(o===0){qs.s++;btn.classList.add('ok');$('qFb').textContent=tx('qRight')}else{btn.classList.add('no');b.querySelector('[data-o="0"]').classList.add('ok');$('qFb').textContent=tx('qWrong')+Q[2][0][L()]}$('qNx').hidden=false;$('qNx').querySelector('button').focus()}});
+ $('qNx').querySelector('button').onclick=function(){qs.i++;qs.a=false;renderQuiz()};
+}
+
+/* trip */
+function renderTrip(){var st=store('kwave.trip')||{};$('trip').innerHTML=TRIP.map(function(t,i){return '<li><label><input type="checkbox" data-i="'+i+'"'+(st[i]?' checked':'')+'><span>'+esc(t[L()])+'</span></label></li>'}).join('');
+ $('trip').querySelectorAll('input').forEach(function(c){c.onchange=function(){var s=store('kwave.trip')||{};s[c.getAttribute('data-i')]=c.checked;store('kwave.trip',s)}})}
+
+/* share */
+function share(text){if(navigator.share)navigator.share({text:text}).catch(function(){});else copy(text)}
+function copy(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast(tx('copied'))},function(){prompt('',t)})}
+$('shNative').onclick=function(){var t=lang==='ko'?'전 세계 팬이 보는 한국, 한류지금 #HallyuNow':'Korea as fans around the world see it — HALLYU NOW #HallyuNow';if(navigator.share)navigator.share({title:'HALLYU NOW',text:t,url:pageUrl('native')}).catch(function(){});else copy(t+' '+pageUrl('copy'))};
+$('shCopy').onclick=function(){copy(pageUrl('copy'))};
+
+/* video dialog */
+var dlg=$('vdlg');
+function openVid(id,title){$('vbox').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0" title="'+esc(title)+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';$('vyt').href='https://www.youtube.com/watch?v='+encodeURIComponent(id);if(dlg.showModal)dlg.showModal();else window.open($('vyt').href,'_blank','noopener')}
+function closeVid(){$('vbox').innerHTML='';if(dlg.open)dlg.close()}
+$('vclose').onclick=closeVid;dlg.addEventListener('close',function(){$('vbox').innerHTML=''});dlg.addEventListener('click',function(e){if(e.target===dlg)closeVid()});
+
+/* events */
+document.addEventListener('click',function(e){
+ var s=e.target.closest('.star');if(s){toggleSave({u:s.getAttribute('data-u'),t:s.getAttribute('data-t2'),s:s.getAttribute('data-s')});s.textContent=isSaved(s.getAttribute('data-u'))?'★':'☆';return}
+ var c=e.target.closest('[data-cat]');if(c){cat=c.getAttribute('data-cat')||null;renderChips();renderNews();renderVids();renderFans();if(c.closest('.ccard'))document.getElementById('news').scrollIntoView();return}
+ var v=e.target.closest('.vplay');if(v){openVid(v.getAttribute('data-v'),v.getAttribute('data-vt'))}
+});
+$('sform').onsubmit=function(e){e.preventDefault();q=$('q').value.trim();var u=new URL(location.href);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);renderNews();renderVids();renderFans();$('news').scrollIntoView()};
+$('q').addEventListener('input',function(){if(!this.value.trim()&&q){q='';renderNews();renderVids();renderFans()}});
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){lang=b.getAttribute('data-set');var u=new URL(location.href);if(lang==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u);renderAll();if(nmPick)$('nmGo').onclick()}});
+
+renderAll();
+fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){DATA=d;renderStatic();renderNews();renderVids();renderFans()}).catch(function(){});
 })();
 </script>
-<script>window.GIP_LEAD={"after":"#feed","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-팝·드라마·뷰티·의료까지, 한국 소식을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
+<script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-팝·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
 </body>
 </html>

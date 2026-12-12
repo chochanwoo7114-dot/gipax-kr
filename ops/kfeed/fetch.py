@@ -1,66 +1,192 @@
-"""한류지금(K-콘텐츠) 자동 수집 — 구글 뉴스 RSS에서 분야별 '제목·출처·날짜·원문 링크'만 모은다.
-기사 본문·사진은 가져오지 않는다(저작권). 결과: kwave/data/kfeed.json"""
-import datetime as dt, email.utils, json, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+"""한류지금(K-콘텐츠) 자동 수집 v2
+- 소식: 구글 뉴스 RSS, 분야별 한국어·영어 제목
+- 영상: 유튜브 공식 채널 RSS(키 없이) + YT_API_KEY 가 있으면 분야별 팬 영상 검색(하루 2회)
+- 팬 이야기: 해외 팬 커뮤니티(레딧) 주간 인기 글 제목
+제목·출처·날짜·원문 링크(영상은 영상 번호)만 저장한다. 본문·사진은 가져오지 않는다(저작권·초상권).
+결과: kwave/data/kfeed.json"""
+import datetime as dt, email.utils, json, os, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
-CATS = {
-    "kpop":    ("K팝", "K-pop"),
-    "drama":   ("K드라마", "K-drama"),
-    "music":   ("국악 OR 한국 인디 음악 OR 드라마 OST", "Korean OST OR Korean indie music OR gugak"),
-    "food":    ("K푸드", "Korean food"),
-    "beauty":  ("K뷰티", "K-beauty"),
-    "medical": ("의료관광 외국인 환자", "Korea medical tourism"),
-    "culture": ("한류 OR 한글 문화", "Hallyu Korean culture"),
-    "travel":  ("외국인 관광객 한국 여행", "Korea travel tourists"),
-}
+KST = dt.timezone(dt.timedelta(hours=9))
+NOW = dt.datetime.now(dt.timezone.utc)
+UA = {"User-Agent": "Mozilla/5.0 (compatible; GIP-kwave/2.0; +https://www.gipax.kr/kwave/)"}
 PER = 8
-UA = {"User-Agent": "Mozilla/5.0 (GIP kwave feed)"}
+
+# 분야: (한국어 뉴스 검색어, 영어 뉴스 검색어, 유튜브 팬 영상 검색어, 팬 커뮤니티)
+CATS = {
+    "kpop":     ("K팝", "K-pop", "kpop dance cover", ["kpop"]),
+    "drama":    ("K드라마", "K-drama", "kdrama reaction", ["KDRAMA"]),
+    "music":    ("국악 OR 한국 인디 음악 OR 드라마 OST", "Korean OST OR Korean indie music OR gugak", "korean ost piano cover", ["kindie"]),
+    "food":     ("K푸드", "Korean food", "korean food recipe", ["KoreanFood"]),
+    "beauty":   ("K뷰티", "K-beauty", "korean skincare routine", ["KoreanBeauty", "AsianBeauty"]),
+    "medical":  ("의료관광 외국인 환자", "Korea medical tourism", "medical trip to korea experience", []),
+    "culture":  ("한류 OR 한글 문화", "Hallyu Korean culture", "korean culture explained", ["korea"]),
+    "travel":   ("외국인 관광객 한국 여행", "Korea travel tourists", "seoul travel vlog", ["koreatravel"]),
+    "webtoon":  ("K웹툰", "Korean webtoon", "webtoon recommendation korean", ["webtoons"]),
+    "film":     ("한국 영화 해외", "Korean film", "korean movie review", ["koreanfilm"]),
+    "variety":  ("한국 예능 해외", "Korean variety show", "korean variety show reaction", ["kvariety"]),
+    "fashion":  ("K패션", "Korean fashion", "korean fashion haul", ["kfashion"]),
+    "game":     ("K게임 OR 한국 e스포츠", "Korean game esports", "korean esports highlights", []),
+    "language": ("한국어 배우는 외국인", "learn Korean language", "learn korean beginner", ["Korean"]),
+    "books":    ("한국 문학 번역", "Korean literature translated", "korean book recommendation", ["koreanliterature"]),
+    "art":      ("한국 미술 OR 한국 공예 해외", "Korean art craft design", "korean traditional craft", []),
+}
+
+# 키 없이 받는 공식 채널(방송사·공공기관). 핸들이 안 풀리면 건너뜀.
+CHANNELS = [
+    ("KBSWorldTV", "drama"), ("arirangworld", "culture"), ("ImagineYourKorea", "travel"),
+    ("koreanet", "culture"), ("MBCkpop", "kpop"), ("KBSKpop", "kpop"), ("SBSKPOP", "kpop"),
+    ("MnetKpop", "kpop"), ("kbsdrama", "drama"), ("KOCIS_Korea", "culture"),
+]
 
 
-def rss(q, lang):
+def get(url, timeout=30):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+
+
+def day(s):
+    try:
+        return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
+    except Exception:
+        return (s or "")[:10]
+
+
+def news(q, lang):
     hl, gl, ceid = ("ko", "KR", "KR:ko") if lang == "ko" else ("en-US", "US", "US:en")
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:7d", "hl": hl, "gl": gl, "ceid": ceid})
-    raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30).read()
-    out = []
-    for it in ET.fromstring(raw).iter("item"):
+    out, seen = [], set()
+    for it in ET.fromstring(get(url)).iter("item"):
         title = (it.findtext("title") or "").strip()
         src = (it.findtext("source") or "").strip()
         if src and title.endswith(" - " + src):
             title = title[: -len(" - " + src)]
-        try:
-            date = email.utils.parsedate_to_datetime(it.findtext("pubDate")).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
-        except Exception:
-            date = ""
         link = (it.findtext("link") or "").strip()
-        if title and link.startswith("https://"):
-            out.append({"t": re.sub(r"\s+", " ", title)[:140], "s": src[:40], "d": date, "u": link})
+        k = title[:40]
+        if not title or not link.startswith("https://") or k in seen:
+            continue
+        seen.add(k)
+        out.append({"t": re.sub(r"\s+", " ", title)[:140], "s": src[:40], "d": day(it.findtext("pubDate")), "u": link})
+        if len(out) >= PER:
+            break
     return out
 
 
+YT = "{http://www.youtube.com/xml/schemas/2015}"
+AT = "{http://www.w3.org/2005/Atom}"
+
+
+def channel_id(handle):
+    html = get(f"https://www.youtube.com/@{handle}").decode("utf-8", "ignore")
+    for pat in (r'"externalId":"(UC[\w-]{22})"', r'itemprop="identifier" content="(UC[\w-]{22})"', r'channel_id=(UC[\w-]{22})'):
+        m = re.search(pat, html)
+        if m:
+            return m.group(1)
+    return None
+
+
+def official_videos():
+    vids = {}
+    for handle, cat in CHANNELS:
+        try:
+            cid = channel_id(handle)
+            if not cid:
+                print(f"채널 {handle}: 번호 못 찾음"); continue
+            root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+            name = root.findtext(AT + "title") or handle
+            n = 0
+            for e in root.iter(AT + "entry"):
+                vid = e.findtext(YT + "videoId")
+                pub = e.findtext(AT + "published") or ""
+                if not vid or (pub and NOW - dt.datetime.fromisoformat(pub.replace("Z", "+00:00")) > dt.timedelta(days=10)):
+                    continue
+                vids.setdefault(cat, []).append({"t": (e.findtext(AT + "title") or "")[:140], "c": name[:40], "v": vid, "d": pub[:10], "o": 1})
+                n += 1
+                if n >= 4:
+                    break
+            print(f"채널 {handle}: {n}개")
+        except Exception as ex:
+            print(f"채널 {handle}: 실패 {type(ex).__name__}")
+    return vids
+
+
+def fan_videos(key):
+    """유튜브 Data API 검색(무료 할당량 안). 분야당 100단위 × 16 = 1,600단위/회."""
+    vids = {}
+    after = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for cat, (_, _, q, _) in CATS.items():
+        try:
+            url = "https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode({
+                "part": "snippet", "q": q, "type": "video", "maxResults": 8, "order": "viewCount",
+                "publishedAfter": after, "videoEmbeddable": "true", "safeSearch": "strict",
+                "relevanceLanguage": "en", "key": key})
+            for it in json.loads(get(url)).get("items", []):
+                s = it["snippet"]
+                vids.setdefault(cat, []).append({"t": s["title"][:140], "c": s["channelTitle"][:40], "v": it["id"]["videoId"], "d": s["publishedAt"][:10]})
+        except Exception as ex:
+            print(f"팬 영상 {cat}: 실패 {type(ex).__name__}")
+    return vids
+
+
+def fan_talk():
+    talk = {}
+    for cat, (_, _, _, subs) in CATS.items():
+        for sub in subs:
+            try:
+                d = json.loads(get(f"https://www.reddit.com/r/{sub}/top.json?t=week&limit=15"))
+                n = 0
+                for ch in d["data"]["children"]:
+                    p = ch["data"]
+                    if p.get("over_18") or p.get("stickied") or p.get("spoiler"):
+                        continue
+                    talk.setdefault(cat, []).append({"t": p["title"][:160], "s": "r/" + sub, "u": "https://www.reddit.com" + p["permalink"],
+                                                     "d": dt.datetime.fromtimestamp(p["created_utc"], dt.timezone.utc).strftime("%Y-%m-%d")})
+                    n += 1
+                    if n >= 5:
+                        break
+                print(f"팬 이야기 r/{sub}: {n}개")
+            except Exception as ex:
+                print(f"팬 이야기 r/{sub}: 실패 {type(ex).__name__}")
+    return talk
+
+
 def main():
-    data = {"updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST"), "cats": {}}
-    fails = 0
-    for key, (qko, qen) in CATS.items():
+    path = "kwave/data/kfeed.json"
+    try:
+        old = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        old = {}
+    data = {"updated": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"), "cats": {}, "videos": {}, "fans": {}}
+    for key, (qko, qen, _, _) in CATS.items():
         data["cats"][key] = {}
         for lang, q in (("ko", qko), ("en", qen)):
             try:
-                items, seen = [], set()
-                for x in rss(q, lang):
-                    k = x["t"][:40]
-                    if k in seen:
-                        continue
-                    seen.add(k); items.append(x)
-                    if len(items) >= PER:
-                        break
-                data["cats"][key][lang] = items
+                data["cats"][key][lang] = news(q, lang)
             except Exception as e:
-                fails += 1
                 print(f"{key}/{lang}: 실패 {type(e).__name__}")
-                data["cats"][key][lang] = []
+                data["cats"][key][lang] = old.get("cats", {}).get(key, {}).get(lang, [])
+
+    vids = official_videos()
+    key = os.environ.get("YT_API_KEY", "").strip()
+    if key and (NOW.hour < 6 or 12 <= NOW.hour < 18 or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
+        for c, lst in fan_videos(key).items():
+            vids.setdefault(c, []).extend(lst)
+    elif key:  # 할당량 아끼기: 검색은 하루 2회, 나머지 회차는 지난 결과 유지
+        for c, lst in old.get("videos", {}).items():
+            vids.setdefault(c, []).extend([x for x in lst if not x.get("o")])
+    for c in vids:
+        seen, keep = set(), []
+        for x in vids[c]:
+            if x["v"] not in seen:
+                seen.add(x["v"]); keep.append(x)
+        data["videos"][c] = keep[:10]
+    data["fans"] = fan_talk() or old.get("fans", {})
+
     n = sum(len(v) for c in data["cats"].values() for v in c.values())
-    print(f"모은 제목 {n}개, 실패 {fails}건")
+    nv = sum(len(v) for v in data["videos"].values())
+    nf = sum(len(v) for v in data["fans"].values())
+    print(f"소식 {n}개, 영상 {nv}개, 팬 이야기 {nf}개")
     if n == 0:
-        raise SystemExit("하나도 못 모음 — 기존 파일 유지")
-    json.dump(data, open("kwave/data/kfeed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        raise SystemExit("소식을 하나도 못 모음 — 기존 파일 유지")
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 
 if __name__ == "__main__":

@@ -13,6 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 ops/kfeed/fetch.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - name: commit
         run: |
           git config user.name "gip-kfeed-bot"
