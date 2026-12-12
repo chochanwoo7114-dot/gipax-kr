@@ -232,6 +232,9 @@ def main():
     elif key:  # 할당량 아끼기: 검색은 하루 2회, 나머지 회차는 지난 결과 유지
         for c, lst in old.get("videos", {}).items():
             vids.setdefault(c, []).extend([x for x in lst if not x.get("o")])
+    for c, lst in old.get("videos", {}).items():  # 유튜브가 일시 차단하면 직전 영상 유지(0개로 덮지 않음)
+        if not vids.get(c):
+            vids[c] = list(lst)
     for c in vids:
         seen, keep = set(), []
         for x in vids[c]:
