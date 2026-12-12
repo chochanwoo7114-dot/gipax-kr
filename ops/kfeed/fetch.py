@@ -161,6 +161,42 @@ def shorts_videos(key):
     return out
 
 
+def etoday_kculture():
+    """경제투데이(e-today.kr) 엔터/K-컬쳐 섹션(S1N63) 최신 기사 — 자사 매체, 제목·요약·사진·링크."""
+    out = []
+    for host in ("https://www.e-today.kr", "https://cms.e-today.kr"):
+        try:
+            page = get(host + "/news/articleList.html?sc_section_code=S1N63&view_type=sm").decode("utf-8", "replace")
+        except Exception as ex:
+            print(f"경제투데이 {host}: 실패 {type(ex).__name__}")
+            continue
+        box = page.split('id="section-list"', 1)[-1].split("</ul>", 1)[0]
+        for li in re.findall(r"<li[^>]*>(.*?)</li>", box, re.S):
+            m = re.search(r'<h4[^>]*class="[^"]*titles[^"]*"[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', li, re.S)
+            if not m:
+                continue
+            idx = re.search(r"idxno=(\d+)", m.group(1))
+            if not idx:
+                continue
+            img = re.search(r'<img[^>]+src="([^"]+)"', li)
+            lead = re.search(r'<p[^>]*class="[^"]*lead[^"]*"[^>]*>(.*?)</p>', li, re.S)
+            d = re.search(r"(\d{4}[.-]\d{2}[.-]\d{2})(?:\s+(\d{2}:\d{2}))?", li)
+            strip = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
+            im = img.group(1) if img else ""
+            if im.startswith("/"):
+                im = "https://www.e-today.kr" + im
+            out.append({"t": strip(m.group(2))[:140], "s": strip(lead.group(1) if lead else "")[:180],
+                        "u": "https://www.e-today.kr/news/articleView.html?idxno=" + idx.group(1),
+                        "img": im if im.startswith("https://") else "",
+                        "d": (d.group(1).replace(".", "-") + (" " + d.group(2) if d.group(2) else "")) if d else ""})
+            if len(out) >= 12:
+                break
+        if out:
+            break
+    print(f"경제투데이 K-컬쳐: {len(out)}건")
+    return out
+
+
 def fan_talk():
     talk = {}
     for cat, (_, _, _, subs) in CATS.items():
@@ -273,6 +309,11 @@ def main():
     for c, lst in fediverse().items():
         fans.setdefault(c, []).extend(lst)
     data["fans"] = fans or old.get("fans", {})
+    try:
+        et = etoday_kculture()
+    except Exception as ex:
+        print(f"경제투데이: 실패 {type(ex).__name__}"); et = []
+    data["etoday"] = et or old.get("etoday", [])
 
     n = sum(len(v) for c in data["cats"].values() for v in c.values())
     nv = sum(len(v) for v in data["videos"].values())
