@@ -50,8 +50,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 1.0,
-  "bytes": 4452491,
+  "dcl": 0.78,
+  "bytes": 4452798,
   "errs1280": [],
   "http": [],
   "final": "https://globalinvestpartner.com/",
@@ -111,8 +111,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 1.1,
-  "bytes": 34659916,
+  "dcl": 0.85,
+  "bytes": 34660234,
   "errs1280": [],
   "http": [],
   "final": "https://intelcore.kr/",
@@ -172,8 +172,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.74,
-  "bytes": 19210973,
+  "dcl": 0.69,
+  "bytes": 19211287,
   "errs1280": [],
   "http": [],
   "final": "https://intelcore.kr/qlens",
@@ -233,8 +233,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.81,
-  "bytes": 1110904,
+  "dcl": 0.44,
+  "bytes": 1111111,
   "errs1280": [],
   "http": [],
   "final": "https://chochanwoo7114-dot.github.io/gip-reserve/?p=ALL-ACCESS",
@@ -294,8 +294,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.82,
-  "bytes": 26711009,
+  "dcl": 0.71,
+  "bytes": 26711309,
   "errs1280": [],
   "http": [],
   "final": "https://newsengineai.com/",
@@ -355,8 +355,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.55,
-  "bytes": 1110904,
+  "dcl": 0.36,
+  "bytes": 1111111,
   "errs1280": [],
   "http": [],
   "final": "https://chochanwoo7114-dot.github.io/gip-reserve/?p=%EB%A7%88%EC%9D%B4%EC%9D%B4%EB%B6%81%EC%8A%A4%ED%86%A0%EC%96%B4",
@@ -416,8 +416,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.43,
-  "bytes": 806407,
+  "dcl": 0.41,
+  "bytes": 807915,
   "errs1280": [],
   "http": [],
   "final": "https://baroapp.kr/",
@@ -477,8 +477,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.77,
-  "bytes": 6054808,
+  "dcl": 0.63,
+  "bytes": 6054969,
   "errs1280": [],
   "http": [],
   "final": "https://www.fingame.kr/#g-snow",
@@ -515,7 +515,7 @@
    "대표 전화 02-783-3114": true,
    "사업자 정보": true,
    "개인정보 안내": true,
-   "금지 표현 없음": false,
+   "금지 표현 없음": true,
    "패밀리 배너": true,
    "구조화 데이터": true,
    "첫 화면 5초 이내": true,
@@ -526,9 +526,7 @@
    "dead": [],
    "missingHash": [],
    "broken": [],
-   "bad": [
-    "수익 보장"
-   ],
+   "bad": [],
    "errs1280": [],
    "errs390": [],
    "noalt": 0,
@@ -540,15 +538,15 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.78,
-  "bytes": 4218637,
+  "dcl": 0.68,
+  "bytes": 4218798,
   "errs1280": [],
   "http": [],
   "final": "https://kidsmoneyai.com/",
   "errs390": [],
   "over390": 0,
   "banners390": 6,
-  "score": 29
+  "score": 30
  },
  {
   "name": "보조24",
@@ -601,8 +599,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.52,
-  "bytes": 1027516,
+  "dcl": 0.49,
+  "bytes": 1027677,
   "errs1280": [],
   "http": [],
   "final": "https://bojo24.co.kr/",
@@ -662,8 +660,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.94,
-  "bytes": 5459621,
+  "dcl": 0.65,
+  "bytes": 5459782,
   "errs1280": [],
   "http": [],
   "final": "https://policyfund.co.kr/",
@@ -723,8 +721,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.97,
-  "bytes": 5051868,
+  "dcl": 0.87,
+  "bytes": 5052029,
   "errs1280": [],
   "http": [],
   "final": "https://intelcore.kr/solo/",
@@ -784,8 +782,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.78,
-  "bytes": 5482033,
+  "dcl": 1.13,
+  "bytes": 5482194,
   "errs1280": [],
   "http": [],
   "final": "https://bizauto.co.kr/",
@@ -845,8 +843,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 1.74,
-  "bytes": 6297320,
+  "dcl": 1.84,
+  "bytes": 6297481,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/",
@@ -906,8 +904,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.79,
-  "bytes": 5721191,
+  "dcl": 0.8,
+  "bytes": 5721352,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/agentbuild",
@@ -967,8 +965,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.75,
-  "bytes": 5710367,
+  "dcl": 0.96,
+  "bytes": 5710528,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/content",
@@ -1028,8 +1026,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.89,
-  "bytes": 6562010,
+  "dcl": 0.78,
+  "bytes": 6562171,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/creator",
@@ -1089,8 +1087,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.42,
-  "bytes": 939473,
+  "dcl": 0.45,
+  "bytes": 939634,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/meditour",
@@ -1127,7 +1125,7 @@
    "대표 전화 02-783-3114": true,
    "사업자 정보": true,
    "개인정보 안내": true,
-   "금지 표현 없음": false,
+   "금지 표현 없음": true,
    "패밀리 배너": true,
    "구조화 데이터": true,
    "첫 화면 5초 이내": true,
@@ -1138,9 +1136,7 @@
    "dead": [],
    "missingHash": [],
    "broken": [],
-   "bad": [
-    "원금 보장"
-   ],
+   "bad": [],
    "errs1280": [],
    "errs390": [],
    "noalt": 0,
@@ -1152,7 +1148,7 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 1.02,
+  "dcl": 0.63,
   "bytes": 19914990,
   "errs1280": [],
   "http": [],
@@ -1160,7 +1156,7 @@
   "errs390": [],
   "over390": 0,
   "banners390": 8,
-  "score": 29
+  "score": 30
  },
  {
   "name": "뷰티수출관",
@@ -1213,8 +1209,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.73,
-  "bytes": 2546900,
+  "dcl": 0.82,
+  "bytes": 2547061,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/kbeauty",
@@ -1274,8 +1270,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.4,
-  "bytes": 960704,
+  "dcl": 0.56,
+  "bytes": 960865,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/dub",
@@ -1335,8 +1331,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.61,
-  "bytes": 12933822,
+  "dcl": 0.66,
+  "bytes": 12933983,
   "errs1280": [],
   "http": [],
   "final": "https://matgimai.com/",
@@ -1373,7 +1369,7 @@
    "대표 전화 02-783-3114": true,
    "사업자 정보": true,
    "개인정보 안내": true,
-   "금지 표현 없음": false,
+   "금지 표현 없음": true,
    "패밀리 배너": true,
    "구조화 데이터": true,
    "첫 화면 5초 이내": true,
@@ -1384,9 +1380,7 @@
    "dead": [],
    "missingHash": [],
    "broken": [],
-   "bad": [
-    "수익 보장"
-   ],
+   "bad": [],
    "errs1280": [],
    "errs390": [],
    "noalt": 0,
@@ -1398,15 +1392,15 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.74,
-  "bytes": 2227610,
+  "dcl": 0.66,
+  "bytes": 2227771,
   "errs1280": [],
   "http": [],
   "final": "https://gipguard.kr/",
   "errs390": [],
   "over390": 0,
   "banners390": 6,
-  "score": 29
+  "score": 30
  },
  {
   "name": "인생 한 권",
@@ -1459,8 +1453,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.36,
-  "bytes": 8660581,
+  "dcl": 0.37,
+  "bytes": 8660742,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/onelifebook",
@@ -1520,8 +1514,8 @@
    "over390": 0
   },
   "status": 200,
-  "dcl": 0.95,
-  "bytes": 20820129,
+  "dcl": 0.4,
+  "bytes": 20820290,
   "errs1280": [],
   "http": [],
   "final": "https://www.gipax.kr/kwave/",
