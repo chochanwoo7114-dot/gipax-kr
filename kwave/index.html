@@ -149,6 +149,17 @@ aside.gip a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--c
 .etmore{margin:12px 0 0;font-weight:800}.etmore a{color:var(--ink)}
 @media (max-width:1000px){.etg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.etg{grid-template-columns:1fr}}
+.today{border:2px solid var(--ink);border-radius:18px;padding:18px 20px;background:linear-gradient(135deg,color-mix(in srgb,#CD2E3A 7%,var(--paper)),color-mix(in srgb,#0047A0 7%,var(--paper)));box-shadow:5px 5px 0 #0047A0}
+.today .tdate{font:700 .95rem/1.3 Pretendard,sans-serif;margin:0 0 12px;color:#0047A0}
+.tday3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.tday3>li{background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.tday3 h3{margin:0;font:800 1rem/1.3 "Noto Serif KR",serif}
+.tday3 p,.tday3 a.t{margin:0;font-size:.95rem;line-height:1.5;overflow-wrap:anywhere}
+.tday3 .go{margin-top:auto;font-weight:700;font-size:.9rem}
+.tday3 .srow{margin:0}.tday3 .srow .vplay{width:min(100%,170px);margin:0 auto;--c:#CD2E3A}
+.tday3 .srow .vplay span{font-size:12px}
+.hero .slogan{font:800 1.05rem/1.4 "Noto Serif KR",serif;color:#0047A0;margin:.2em 0 .6em}
+@media(max-width:900px){.tday3{grid-template-columns:1fr}}
 .tipbox{border:2px solid var(--ink);border-radius:16px;padding:18px;background:color-mix(in srgb,var(--travel) 8%,var(--paper));box-shadow:5px 5px 0 var(--travel)}
 .tipbox .tday{font-size:13px;font-weight:700;color:var(--ink2);margin:0 0 12px}
 .tips3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -296,7 +307,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <header class="top"><div class="wrap">
   <span class="brandrow notranslate" translate="no"><button type="button" class="bmark" id="kwBrandBtn" aria-label="한류지금 마크 이야기 · About the mark"><img src="brand/hallyu-lockup.png" alt="한류지금" width="154" height="43"></button><span class="kon"><img src="brand/koreaon-mark-96.png" alt="" width="20" height="19">KOREA <b>ON</b><i>.art</i></span></span>
   <nav class="main" aria-label="메뉴">
-    <a href="#news" data-t="navNews">소식</a><a href="#tips" data-t="navTips">꿀팁</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#biz" data-t="navBiz">비즈니스</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
+    <a href="#today" data-t="navToday">오늘의 한국</a><a href="#news" data-t="navNews">소식</a><a href="#tips" data-t="navTips">꿀팁</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#biz" data-t="navBiz">비즈니스</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
   </nav>
   <div class="lang" role="group" aria-label="언어 / Language">
     <button type="button" data-set="ko" aria-pressed="true">한국어</button><button type="button" data-set="en" aria-pressed="false">EN</button>
@@ -322,6 +333,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <p class="kw-say" id="kwSay" aria-live="polite">Hello! Welcome to Korea!</p></div>
   <h1 id="h" class="notranslate" translate="no"><span>한류, 지금</span><span class="en">HALLYU NOW <b class="kon2"><img src="brand/koreaon-mark-96.png" alt="" width="30" height="28">KOREA <u>ON</u>.art</b></span></h1>
   <p class="gloss" data-t="gloss"></p>
+  <p class="slogan" data-t="slogan">오늘의 한국, 지금 한류로</p>
   <p class="lead" data-t="lead"></p>
   <form class="search" role="search" id="sform">
     <label class="sr" for="q" data-t="searchLabel">검색</label>
@@ -340,6 +352,11 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
   <div class="kw-rail" id="kwRail"></div>
   <p class="kw-note">12 languages · 12 K-culture · voice + subtitles</p>
 </figure>
+</section>
+
+<section class="blk" id="today" aria-labelledby="h-today">
+  <header><h2 id="h-today" data-t="todayH">오늘의 한국</h2><p data-t="todayP"></p></header>
+  <div class="today" id="todayBody"></div>
 </section>
 
 <section class="blk" id="news" aria-labelledby="h-news">
@@ -500,7 +517,8 @@ var T={
  all:['전체','All'],
  navNews:['소식','News'],navVideos:['영상','Videos'],navFans:['팬 이야기','Fan talk'],navTry:['체험','Try it'],navShare:['함께 퍼뜨리기','Spread it'],navSaved:['저장함','Saved'],
  navBiz:['비즈니스','Business'],etH:['경제투데이 엔터·K-컬처','The Economy Today · Entertainment & K-culture'],etP:['종합경제지 경제투데이 엔터/K-컬처 섹션의 최신 기사를 매일 자동으로 가져옵니다.','The latest stories from The Economy Today’s entertainment & K-culture desk, updated automatically every day.'],etMore:['경제투데이에서 더 보기 →','More on The Economy Today →'],bizH:['한류지금 비즈니스 · 12가지 서비스','HALLYU NOW for business · 12 services'],bizP:['해외 한류 팬에게 닿고 싶은 기업·기관·병원·지자체를 위한 서비스입니다. 무료 체험이 있는 상품은 바로 써 보세요.','For brands, institutions, clinics and cities that want to reach Hallyu fans worldwide. Try the free samples right away.'],bizN:['가격은 범위·언어 수에 따라 달라 상담 후 견적을 드립니다. 문의 이메일 news@dailypress.co.kr · 대표 전화 02-783-3114 · 국회일보사(GIP)','Pricing depends on scope and languages — we quote after a short consultation. Email news@dailypress.co.kr · Call +82-2-783-3114 · GIP'],bizGo:['자세히 보기','Learn more'],bizAsk:['문의 이메일 보내기','Email us'],bizFree:['무료 체험','Free trial'],footPriv:['개인정보 안내: 한류지금은 가입 없이 쓰며 이름·저장 목록 같은 입력값은 내 브라우저에만 남습니다. 문의 메일로 보내 주신 정보는 답변에만 쓰고, 요청하시면 바로 지웁니다(news@dailypress.co.kr).','Privacy: no sign-up needed. Names and saved items stay in your own browser. Information you email us is used only to reply and deleted on request (news@dailypress.co.kr).'],bizMail:['✉️ 문의 이메일 보내기 · news@dailypress.co.kr','✉️ Email us · news@dailypress.co.kr'],navTips:['꿀팁','Tips'],tipsH:['여행자 코너','Traveler’s corner'],tipsP:['오늘의 꿀팁(매일 교체)과 가성비 숙소·전국 여행지·한국 음식·지역 맛집 거리 추천. 가격·영업시간은 지도에서 꼭 확인하세요.','Daily tips plus picks for value stays, places, Korean food and local food streets. Check prices and hours on the map.'],tabTip:['오늘의 꿀팁','Today’s tips'],tabStay:['가성비 숙소','Value stays'],tabPlace:['전국 여행지','Where to go'],tabFood:['한국 음식','Korean food'],tabEat:['지역 맛집 거리','Local food streets'],mapGo:['지도에서 보기','Open map'],tipsMore:['여행 소식 더 보기','More travel news'],
- newsH:['오늘의 한국 소식','Korea today'],newsP:['제목을 누르면 원문 기사로 갑니다. ☆로 저장할 수 있어요.','Tap a headline for the original article. Tap ☆ to save.'],
+ slogan:['오늘의 한국, 지금 한류로','Korea, right now'],navToday:['오늘의 한국','Today'],todayH:['오늘의 한국','Korea, right now'],todayP:['매일 바뀌는 오늘의 소식·꿀팁·쇼츠를 한 번에. 한국 시간 자정마다 새로 고릅니다.','Today’s pick of news, a travel tip and a Short — refreshed every midnight Korea time.'],tdNews:['오늘의 소식','Today’s story'],tdTip:['오늘의 꿀팁','Today’s tip'],tdShort:['오늘의 쇼츠','Today’s Short'],tdMore:['분야별 소식 모두 보기 →','All news by field →'],tdTips:['여행자 코너 →','Traveler’s corner →'],tdVids:['영상 더 보기 →','More videos →'],
+ newsH:['분야별 한류 소식','K-culture news by field'],newsP:['제목을 누르면 원문 기사로 갑니다. ☆로 저장할 수 있어요.','Tap a headline for the original article. Tap ☆ to save.'],
  vidH:['팬들이 보는 영상','What fans are watching'],vidP:['누르면 이 화면에서 바로 재생됩니다.','Tap to play right here.'],
  fansH:['세계 팬 이야기','Fan talk from around the world'],fansP:['해외 팬 커뮤니티에서 이번 주 많이 이야기한 글입니다. 영어 원문으로 연결됩니다.','The most-discussed posts in fan communities this week, linked to the originals.'],
  tryH:['한국을 직접 체험해 보기','Try Korea yourself'],tryP:['가입 없이 바로 됩니다. 결과는 내 화면에만 남아요.','No sign-up. Results stay on your screen only.'],
@@ -605,6 +623,16 @@ function renderSaved(){
 function renderChips(){
  $('chips').innerHTML='<button type="button" data-cat="" aria-pressed="'+(!cat)+'">'+tx('all')+'</button>'+CATS.map(function(c){return '<button type="button" data-cat="'+c.k+'" style="--c:var(--'+c.k+')" aria-pressed="'+(cat===c.k)+'"><i aria-hidden="true"></i>'+esc(c[lang])+'</button>'}).join('');
 }
+function renderToday(){var el=$('todayBody');if(!el)return;
+ var now=new Date(Date.now()+9*36e5),day=Math.floor(now.getTime()/864e5),ds=now.getUTCFullYear()+'.'+(now.getUTCMonth()+1)+'.'+now.getUTCDate();
+ var c=null,it=null;for(var i=0;i<CATS.length&&!it;i++){c=CATS[(day+i)%CATS.length];it=newsOf(c.k)[0]||null}
+ var P=window.KW_TIPS||[],tp=P.length?P[(day*7)%P.length]:null;
+ var sv=null,sc=null;for(i=0;i<CATS.length&&!sv;i++){sc=CATS[(day+5+i)%CATS.length];sv=shortsOf(sc.k)[0]||null}
+ var ko=lang==='ko';
+ el.innerHTML='<p class="tdate">'+(ko?'오늘의 한국 · ':'Korea, right now · ')+ds+'</p><ul class="tday3">'+
+ '<li><h3>📰 '+tx('tdNews')+(c?' · '+esc(c[lang]):'')+'</h3>'+(it?'<a class="t" href="'+esc(it.u)+'" target="_blank" rel="noopener nofollow">'+esc(it.t)+'</a><p class="m" style="font-size:.85rem;opacity:.75">'+esc(it.s||'')+'</p>':'<p class="empty">'+tx('loading')+'</p>')+'<a class="go" href="#news">'+tx('tdMore')+'</a></li>'+
+ '<li><h3>🧭 '+tx('tdTip')+'</h3>'+(tp?'<p><span aria-hidden="true">'+tp[2]+'</span> <b>'+esc(ko?tp[0]:tp[1])+'</b></p><p>'+esc(ko?tp[3]:tp[4])+'</p>':'<p class="empty">'+tx('loading')+'</p>')+'<a class="go" href="#tips">'+tx('tdTips')+'</a></li>'+
+ '<li><h3>▶️ '+tx('tdShort')+(sc&&sv?' · '+esc(sc[lang]):'')+'</h3>'+(sv?'<div class="srow"><button type="button" class="vplay" data-v="'+esc(sv.v)+'" data-vt="'+esc(sv.t)+'" aria-label="'+esc(sv.t)+'"><img src="https://i.ytimg.com/vi/'+encodeURIComponent(sv.v)+'/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><b aria-hidden="true">▶</b><span>'+esc(sv.t)+'</span></button></div>':'<p class="empty">'+tx('loading')+'</p>')+'<a class="go" href="#videos">'+tx('tdVids')+'</a></li></ul>'}
 var TTAB='tip';
 function renderTips(){var el=$('tipsBody'),tb=$('tTabs'),P=window.KW_TIPS||[],D=window.KW_TRAVEL||{};if(!el)return;
  if(tb)tb.innerHTML=[['tip','tabTip'],['stay','tabStay'],['place','tabPlace'],['food','tabFood'],['eat','tabEat']].map(function(a){return '<button type="button" role="tab" data-tt="'+a[0]+'" aria-selected="'+(TTAB===a[0])+'">'+tx(a[1])+'</button>'}).join('');
@@ -654,7 +682,7 @@ function renderStatic(){renderBiz();renderTips();
 }
 function renderEt(){var el=$('etBody');if(!el)return;var L0=(DATA&&DATA.etoday)||[];var sec=$('etoday');if(sec)sec.hidden=!L0.length;
  el.innerHTML=L0.slice(0,8).map(function(a){return '<li><a href="'+esc(a.u)+'" target="_blank" rel="noopener">'+(a.img?'<span class="im" style="background-image:url(\''+esc(a.img).replace(/'/g,'%27')+'\')" role="img" aria-label=""></span>':'<span class="im no">경제투데이</span>')+'<span class="tx"><h3>'+esc(a.t)+'</h3><p>'+esc(a.s||'')+'</p><time>'+esc(a.d||'')+'</time></span></a></li>'}).join('')}
-function renderAll(){renderEt();renderStatic();renderChips();renderNews();renderVids();renderFans();renderSaved();renderPhrase();renderTrip();renderQuiz()}
+function renderAll(){renderToday();renderEt();renderStatic();renderChips();renderNews();renderVids();renderFans();renderSaved();renderPhrase();renderTrip();renderQuiz()}
 
 /* phrase of the day */
 var phI=Math.floor(Date.now()/864e5)%PH.length;
@@ -736,7 +764,7 @@ $('q').addEventListener('input',function(){if(!this.value.trim()&&q){q='';render
 document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){lang=b.getAttribute('data-set');var u=new URL(location.href);if(lang==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u);renderAll();if(nmPick)$('nmGo').onclick()}});
 
 renderAll();
-fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){DATA=d;renderStatic();renderEt();renderNews();renderVids();renderFans()}).catch(function(){});
+fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){DATA=d;renderStatic();renderToday();renderEt();renderNews();renderVids();renderFans()}).catch(function(){});
 })();
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-pop·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
