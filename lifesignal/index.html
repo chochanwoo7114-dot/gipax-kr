@@ -1554,6 +1554,7 @@ function renderMasters() {
   $('#mGrid').innerHTML = M.map((m,i)=>({m,i})).filter(o => mCat==='전체' || o.m[2]===mCat).map(({m,i}) =>
     `<article class="mcard md-card" data-mi="${i}" role="button" tabindex="0" aria-label="${esc(m[0])} 전담 고민 10가지 보기">${avatar(m,i)}<div class="t">${esc(m[1])} · ${esc(m[3])}</div><h3 style="margin:0">${esc(m[0])}</h3><p>${esc(m[4])}</p><p style="font-size:12px">말투: ${esc(m[5])}</p><span class="md-go">전담 고민 10가지 보기 →</span></article>`).join('');
 }
+try { window.LS_M = M; } catch (e) {}
 $('#mFilter').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; mCat = b.dataset.c; renderMasters(); });
 renderMasters();
 
@@ -3114,6 +3115,7 @@ const MD_POOL = {
 const mdTopics = i => { const m = M[i], pool = MD_POOL[m[2]] || MD_POOL['정통사주'], spec = MD_SPEC[i] || [], out = [...spec]; let k = i % pool.length; while (out.length < 10) { const t = pool[k % pool.length]; if (!out.includes(t)) out.push(t); k += 3; if (k > 60) break; } return out.slice(0, 10); };
 const mdPick = t => /돈|재물|투자|매출|수입|지출|부업|빚|대출|경영|사업 확장/.test(t) ? ['money', 'year'] : /연애|결혼|궁합|재회|인연|배우자|썸|고백|이별|연인|Love/i.test(t) ? ['love', 'year'] : /직장|이직|승진|창업|사업|업종|시험|합격|공부|적성|직업|career/i.test(t) ? ['career', 'year'] : /건강|체질|몸|습관|마음|불안|위로|잠|운동|음식|오행/.test(t) ? ['elements', 'yongsin'] : /대운|인생|계절|노후/.test(t) ? ['daeun', 'nature'] : /이름|작명|개명|길일|날짜|택일|이사|방위|배치|행운|개운/.test(t) ? ['yongsin', 'advice'] : /올해|신년|2027|달|오늘/.test(t) ? ['year', 'advice'] : ['nature', 'tengods'];
 let mdState = null;
+try { window.LS_STATE = function () { return mdState; }; } catch (e) {}
 function mdOpen(i) {
   const m = M[i];
   sheet.innerHTML = `<div style="display:flex;gap:14px;align-items:center">${avatar(m, i).replace('<svg', '<svg width="84" height="84"')}<div><span class="small">${esc(m[2])} · ${esc(m[3])} · AI 가상 캐릭터</span><h2 id="mTitle" style="font-size:26px;margin:2px 0">${esc(m[0])}</h2><p style="margin:0">${esc(m[1])} 전담 — ${esc(m[4])}</p></div></div>
@@ -3487,6 +3489,7 @@ document.addEventListener('click', e => { const a = e.target.closest('[data-ci]'
 
 <script id="gip-m4-script">(function(){function run(){if(window.innerWidth>540||document.documentElement.dataset.gipM4)return;var secs=[].slice.call(document.querySelectorAll('section.gbw[id^="gip-banners-"]'));if(!secs.length)return;document.documentElement.dataset.gipM4='1';var items=[];secs.forEach(function(s){[].slice.call(s.querySelectorAll('ul>li')).forEach(function(li){items.push(li)})});var groups=[];for(var i=0;i<items.length;i+=3)groups.push(items.slice(i,i+3));var tpl=secs[0];var skip=/gbw|gip-syn39|gip-hook39|gip-lang|gip-alert/;var cand=[].slice.call(document.querySelectorAll('body>*,main>*,body>div>*,body>div>main>*')).filter(function(el){if(/^(SCRIPT|STYLE|LINK|NOSCRIPT|HEADER|NAV)$/.test(el.tagName))return false;if(skip.test((el.className&&el.className.baseVal===undefined?el.className:'')+' '+el.id))return false;if(el.closest&&el.closest('.gbw,#gip-syn39'))return false;var r=el.getBoundingClientRect();return r.height>40&&getComputedStyle(el).position!=='fixed'&&getComputedStyle(el.parentNode).display!=='grid'&&getComputedStyle(el.parentNode).display!=='flex'});var Y=function(el){return el.getBoundingClientRect().bottom+window.scrollY};var H=document.documentElement.scrollHeight;var syn=document.getElementById('gip-syn39');var limit=syn?syn.getBoundingClientRect().top+window.scrollY:H;var anchors=[];var n=groups.length;for(var k=0;k<n;k++){var t=limit*(k+0.6)/(n+0.2);var best=null,bd=1e12;cand.forEach(function(el){var y=Y(el);if(y>limit)return;var d=Math.abs(y-t);if(anchors.indexOf(el)<0&&d<bd){bd=d;best=el}});anchors.push(best)}secs.forEach(function(s){s.parentNode&&s.parentNode.removeChild(s)});groups.forEach(function(g,k){var ns=tpl.cloneNode(true);ns.id='gip-banners-m'+(k+1);var u=ns.querySelector('ul');u.innerHTML='';g.forEach(function(li){u.appendChild(li)});var lab=ns.querySelector('.gbw-k small');if(lab)lab.textContent=(k+1)+'/'+n;var a=anchors[k];if(a&&a.parentNode)a.parentNode.insertBefore(ns,a.nextSibling);else if(syn)syn.parentNode.insertBefore(ns,syn);else document.body.appendChild(ns)});}if(document.readyState==='complete')run();else window.addEventListener('load',run);})();</script></body></html>
 <script src="dream.js"></script>
+<script src="talk.js" defer></script>
 <script>
 (() => {
   const $d = q => document.querySelector(q);
