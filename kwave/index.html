@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://www.gipax.kr/kwave/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="/aitx-ci-192.png">
+<link rel="icon" href="brand/hallyu-icon-192.png"><link rel="apple-touch-icon" href="brand/hallyu-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"한류지금 HALLYU NOW","url":"https://www.gipax.kr/kwave/","inLanguage":["ko","en","ja","zh-CN","es","fr","de","vi","id","pt","th","ru","ar"],"publisher":{"@type":"Organization","name":"국회일보사 GIP","telephone":"+82-2-783-3114"},"potentialAction":{"@type":"SearchAction","target":"https://www.gipax.kr/kwave/?q={q}","query-input":"required name=q"}}</script>
@@ -171,12 +171,38 @@ html[data-mt] body{top:0!important}
 .kw-left{min-width:0}
 @media(max-width:900px){.hero.kw{grid-template-columns:minmax(0,1fr);gap:24px}.kw-stage{order:-1}.kw-frame{max-height:none;width:min(100%,300px)}.kw-say{font-size:15px}.kw-mascot svg{width:72px;height:72px}}
 @media(prefers-reduced-motion:reduce){.kw-mascot svg{animation:none}}
+.brand{display:inline-flex;align-items:baseline;gap:10px}
+.kon{font-family:"Gothic A1",sans-serif;font-weight:800;font-size:13px;letter-spacing:.12em;padding:3px 9px;border-radius:999px;background:var(--ink);color:var(--paper)}
+.kon i{font-style:normal;color:#F2C76E}
+.kon2{display:inline-block;vertical-align:middle;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:.34em;letter-spacing:.1em;padding:.35em .8em;border:2px solid var(--ink);border-radius:999px;color:var(--ink);margin-left:.4em}
+.kw-snd{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:999px;padding:12px 20px;font-weight:800;font-size:15px;background:rgba(255,255,255,.92);color:#14213D;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.kw-snd[hidden]{display:none}
+.kw-mute{position:absolute;right:14px;top:100px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:15px;cursor:pointer}
+.brandrow{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.bmark{border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;border-radius:50%}
+.bmark img{width:34px;height:34px;display:block;transition:transform .4s}
+.bmark:hover img{transform:rotate(-18deg) scale(1.06)}
+.kon{display:inline-flex;align-items:center;gap:5px;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:13px;letter-spacing:.06em;color:#13306B;padding:3px 10px 3px 5px;border:1.5px solid #DDE3EE;border-radius:999px;background:#fff}
+.kon b{color:#CD2E3A}.kon i{font-style:normal;color:#0047A0}
+.kon img{width:20px;height:auto}
+.kon2{display:inline-flex;align-items:center;gap:.25em;vertical-align:middle;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:.34em;letter-spacing:.06em;padding:.25em .8em .25em .35em;border:2px solid #DDE3EE;border-radius:999px;color:#13306B;background:#fff;margin-left:.4em}
+.kon2 u{text-decoration:none;color:#CD2E3A}.kon2 img{width:1.5em;height:auto}
+dialog.bstory{background:var(--paper);color:var(--ink);width:min(640px,94vw);padding:28px 28px 22px}
+.bstory img{width:120px;height:120px;display:block;margin:0 auto 10px}
+.bstory h2{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:30px;margin:0 0 4px;text-align:center}
+.bstory h3{font-size:15px;margin:18px 0 6px;letter-spacing:.04em}
+.bstory p,.bstory li{font-size:15px;line-height:1.65;color:var(--ink2);margin:0}
+.bstory ul{margin:0;padding-left:18px}
+.bstory .sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.bstory .msg{margin-top:16px;padding:14px 16px;background:var(--soft);border-left:4px solid #CD2E3A;color:var(--ink);font-weight:700}
+.bstory .x{display:block;margin:18px auto 0;border:2px solid var(--ink);background:none;border-radius:10px;padding:8px 22px;font-weight:800;cursor:pointer;color:var(--ink)}
+
 </style>
 </head>
 <body>
 <a class="sr" href="#news">본문 바로가기</a>
 <header class="top"><div class="wrap">
-  <a class="brand notranslate" translate="no" href="#top">한류지금</a>
+  <span class="brandrow notranslate" translate="no"><button type="button" class="bmark" id="kwBrandBtn" aria-label="한류지금 마크 이야기 · About the mark"><img src="brand/hallyu-mark-96.png" alt="" width="34" height="34"></button><a class="brand" href="#top">한류지금</a><span class="kon"><img src="brand/koreaon-mark-96.png" alt="" width="20" height="19">KOREA <b>ON</b><i>.net</i></span></span>
   <nav class="main" aria-label="메뉴">
     <a href="#news" data-t="navNews">소식</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
   </nav>
@@ -202,7 +228,7 @@ html[data-mt] body{top:0!important}
 <path d="M66 18c2-8 10-10 14-6-6 0-9 3-10 8z" fill="#F2C76E"/><circle cx="66" cy="18" r="3" fill="#D6264F"/>
 <path d="M50 100l-2 10M66 101l2 10" stroke="#C98A00" stroke-width="3" stroke-linecap="round"/></svg>
 <p class="kw-say" id="kwSay" aria-live="polite">안녕하세요! 한국에 오신 것을 환영해요</p></div>
-  <h1 id="h" class="notranslate" translate="no"><span>한류, 지금</span><span class="en">HALLYU NOW</span></h1>
+  <h1 id="h" class="notranslate" translate="no"><span>한류, 지금</span><span class="en">HALLYU NOW <b class="kon2"><img src="brand/koreaon-mark-96.png" alt="" width="30" height="28">KOREA <u>ON</u>.net</b></span></h1>
   <p class="gloss" data-t="gloss"></p>
   <p class="lead" data-t="lead"></p>
   <form class="search" role="search" id="sform">
@@ -216,10 +242,10 @@ html[data-mt] body{top:0!important}
 </div>
 <figure class="kw-stage notranslate" translate="no" aria-label="12개 언어 환영 인사와 K-컬처 12가지 영상 · Welcome to Korea in 12 languages">
   <div class="kw-frame"><video id="kwVid" muted playsinline preload="metadata" poster="v/kw01.jpg"></video>
-  <button type="button" class="kw-pp" id="kwPP" aria-label="Pause" aria-pressed="false">❚❚</button></div>
+  <button type="button" class="kw-pp" id="kwPP" aria-label="Pause" aria-pressed="false">❚❚</button><button type="button" class="kw-mute" id="kwMute" aria-label="Sound" aria-pressed="false">🔇</button><button type="button" class="kw-snd" id="kwSnd" hidden>🔊 Tap for sound · 소리 켜기</button></div>
   <figcaption class="kw-cap" id="kwCap"></figcaption>
   <div class="kw-rail" id="kwRail"></div>
-  <p class="kw-note">12 languages · 12 K-culture · subtitles</p>
+  <p class="kw-note">12 languages · 12 K-culture · voice + subtitles</p>
 </figure>
 </section>
 
@@ -305,6 +331,21 @@ html[data-mt] body{top:0!important}
 <dialog id="vdlg" aria-label="영상">
   <div class="vbox" id="vbox"></div>
   <div class="vbar"><a id="vyt" target="_blank" rel="noopener" data-t="openYt">YouTube에서 보기</a><button type="button" id="vclose" data-t="close">닫기</button></div>
+</dialog>
+<dialog class="bstory" id="kwBrand" aria-labelledby="bsH">
+<img src="brand/hallyu-mark-512.png" alt="한류지금 심벌 마크">
+<h2 id="bsH">한류지금 심벌 마크</h2>
+<p style="text-align:center">한국의 전통적 정체성과 현재진행형 문화 에너지를 현대적으로 재해석한 디자인</p>
+<h3>1. 조형적 의미</h3>
+<ul><li><b>태극의 회전과 파도(Wave)</b> — 맞물려 솟구치는 붉은·푸른 곡선은 태극의 조화와 세계로 뻗어 나가는 한류의 물결을 함께 상징합니다.</li>
+<li><b>중앙의 별빛(Spark)</b> — 두 물결이 만나는 자리의 사각 별빛은 ‘지금 이 순간(NOW)’ 세계 무대에서 새롭게 점화되는 K-컬처를 뜻합니다.</li>
+<li><b>원형 순환 구조</b> — 둥근 실루엣은 국경·언어·세대를 넘어 순환하고 확장되는 글로벌 연결성을 나타냅니다.</li></ul>
+<h3>2. 컬러 의미</h3>
+<ul><li><span class="sw" style="background:#CD2E3A"></span><b>태극 레드</b> — 열정, 역동성, 창조적 에너지</li>
+<li><span class="sw" style="background:#0047A0"></span><b>태극 블루</b> — 세계로 퍼지는 문화적 파급력과 신뢰</li>
+<li><span class="sw" style="background:#F5B301"></span><b>골드·앰버</b> — 한류가 만드는 새로운 가치와 빛나는 현재성</li></ul>
+<p class="msg">“한국의 본질(태극)에서 출발한 문화적 물결(한류)이 바로 지금 전 세계를 밝히고 연결한다.”</p>
+<button type="button" class="x" id="kwBrandX">닫기 · Close</button>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
 <script>
@@ -534,6 +575,6 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 })();
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-팝·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
-<script src="welcome.js?v=20261212c" defer></script>
+<script src="welcome.js?v=20261212e" defer></script>
 </body>
 </html>

@@ -122,11 +122,34 @@
     idx = (i + 12) % 12;
     v.poster = src(idx) + ".jpg";
     v.src = src(idx) + ".mp4";
-    if (playing) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    if (playing) tryPlay();
     var l = langOf(idx);
     cap.innerHTML = '<span class="notranslate" translate="no" lang="' + l[0] + '">' + flag(l[2]) + " " + l[1] + "</span> · " + (base === "ko" && !isMT ? CLIP[idx][0] : CLIP[idx][1]) + ' <small>' + (idx + 1) + " / 12</small>";
     rail.querySelectorAll("button").forEach(function (b, j) { b.setAttribute("aria-current", j === idx ? "true" : "false"); });
     if (user) { var bt = rail.children[idx]; if (bt && bt.scrollIntoView) bt.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
+  }
+  // 소리: 첫 화면은 영어 인사 영상을 소리와 함께 재생 시도 → 브라우저가 막으면 소리 없이 재생 + 「소리 켜기」
+  var HAS_VOICE = false; // 음성 입힌 영상으로 바꾸면 true
+  var snd = $("kwSnd"), mute = $("kwMute"), wantSound = HAS_VOICE;
+  if (!HAS_VOICE) { if (snd) snd.remove(); if (mute) mute.remove(); snd = mute = null; }
+  try { if (localStorage.getItem("kw_mute") === "1") wantSound = false; } catch (e) {}
+  function showMute() { if (!HAS_VOICE) return; if (mute) { mute.textContent = v.muted ? "🔇" : "🔊"; mute.setAttribute("aria-pressed", String(!v.muted)); mute.setAttribute("aria-label", v.muted ? "Sound on" : "Sound off"); } if (snd) snd.hidden = !(v.muted && wantSound); }
+  function tryPlay() {
+    v.muted = !wantSound;
+    if (!HAS_VOICE) { v.muted = true; }
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { v.muted = true; showMute(); var q = v.play(); if (q && q.catch) q.catch(function () {}); });
+    showMute();
+  }
+  function unmute() { wantSound = true; try { localStorage.removeItem("kw_mute"); } catch (e) {} v.muted = false; if (playing) v.play(); showMute(); }
+  if (v) {
+    if (snd) snd.addEventListener("click", unmute);
+    if (mute) mute.addEventListener("click", function () {
+      if (v.muted) unmute(); else { wantSound = false; v.muted = true; try { localStorage.setItem("kw_mute", "1"); } catch (e) {} showMute(); }
+    });
+    var first = function (e) { if (e.target.closest && e.target.closest("#kwMute,#kwSnd")) return; document.removeEventListener("pointerdown", first, true); document.removeEventListener("keydown", first, true); if (wantSound && v.muted) unmute(); };
+    document.addEventListener("pointerdown", first, true); document.addEventListener("keydown", first, true);
+    v.addEventListener("volumechange", showMute);
   }
   if (v && rail) {
     rail.innerHTML = LANGS.slice(1).map(function (l, i) {
@@ -153,5 +176,12 @@
     say.setAttribute("lang", cur[0]);
     say.classList.add("notranslate"); say.setAttribute("translate", "no");
     say.textContent = cur[4];
+  }
+  /* ---------- 마크 이야기 ---------- */
+  var bb = $("kwBrandBtn"), bd = $("kwBrand");
+  if (bb && bd && bd.showModal) {
+    bb.addEventListener("click", function () { bd.showModal(); });
+    $("kwBrandX").addEventListener("click", function () { bd.close(); });
+    bd.addEventListener("click", function (e) { if (e.target === bd) bd.close(); });
   }
 })();
