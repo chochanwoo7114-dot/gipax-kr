@@ -101,6 +101,15 @@ aside.gip a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--c
 .ttk{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--paper)}
 .ttk:hover{border-color:#000}
 .ttk svg{width:14px;height:14px}
+.tipbox{border:2px solid var(--ink);border-radius:16px;padding:18px;background:color-mix(in srgb,var(--travel) 8%,var(--paper));box-shadow:5px 5px 0 var(--travel)}
+.tipbox .tday{font-size:13px;font-weight:700;color:var(--ink2);margin:0 0 12px}
+.tips3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tips3 li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.tips3 .ic{font-size:26px;line-height:1}
+.tips3 .tg{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:var(--travel);border-radius:999px;padding:2px 9px;vertical-align:middle}
+.tips3 p{margin:10px 0 0;line-height:1.6;font-size:15px}
+.tipbox .tmore{display:inline-block;margin-top:12px;font-weight:700;color:var(--ink)}
+@media (max-width:760px){.tips3{grid-template-columns:1fr}}
 .vcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
 .vplay{display:flex;align-items:center;gap:12px;width:100%;border:0;background:color-mix(in srgb,var(--c) 14%,var(--paper));padding:16px;text-align:left;cursor:pointer;min-height:96px}
 .vplay b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:16px}
@@ -236,7 +245,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <header class="top"><div class="wrap">
   <span class="brandrow notranslate" translate="no"><button type="button" class="bmark" id="kwBrandBtn" aria-label="한류지금 마크 이야기 · About the mark"><img src="brand/hallyu-lockup.png" alt="한류지금" width="154" height="43"></button><span class="kon"><img src="brand/koreaon-mark-96.png" alt="" width="20" height="19">KOREA <b>ON</b><i>.art</i></span></span>
   <nav class="main" aria-label="메뉴">
-    <a href="#news" data-t="navNews">소식</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
+    <a href="#news" data-t="navNews">소식</a><a href="#tips" data-t="navTips">꿀팁</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
   </nav>
   <div class="lang" role="group" aria-label="언어 / Language">
     <button type="button" data-set="ko" aria-pressed="true">한국어</button><button type="button" data-set="en" aria-pressed="false">EN</button>
@@ -285,6 +294,11 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <section class="blk" id="news" aria-labelledby="h-news">
   <header><h2 id="h-news" data-t="newsH">오늘의 한국 소식</h2><p data-t="newsP"></p></header>
   <div id="newsBody"></div>
+</section>
+
+<section class="blk" id="tips" aria-labelledby="h-tips">
+  <header><h2 id="h-tips" data-t="tipsH">여행자 꿀팁</h2><p data-t="tipsP"></p></header>
+  <div id="tipsBody"></div>
 </section>
 
 <section class="blk" id="videos" aria-labelledby="h-vid">
@@ -384,6 +398,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <button type="button" class="x" id="kwBrandX">닫기 · Close</button>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
+<script src="data/tips.js?v=1"></script>
 <script>
 (function(){
 "use strict";
@@ -412,6 +427,7 @@ var T={
  searchLabel:['한국 이야기 찾기','Search Korea stories'],searchPh:['찾고 싶은 한국 이야기 (예: 김치, 드라마, 서울)','Search Korea stories (e.g. kimchi, drama, Seoul)'],searchBtn:['찾기','Search'],
  all:['전체','All'],
  navNews:['소식','News'],navVideos:['영상','Videos'],navFans:['팬 이야기','Fan talk'],navTry:['체험','Try it'],navShare:['함께 퍼뜨리기','Spread it'],navSaved:['저장함','Saved'],
+ navTips:['꿀팁','Tips'],tipsH:['여행자 꿀팁','Travel tips for Korea'],tipsP:['한국 여행에 바로 쓰는 꿀팁 3가지 — 날마다 새로 바뀝니다.','Three handy tips for your Korea trip — new every day.'],tipsMore:['여행 소식 더 보기','More travel news'],
  newsH:['오늘의 한국 소식','Korea today'],newsP:['제목을 누르면 원문 기사로 갑니다. ☆로 저장할 수 있어요.','Tap a headline for the original article. Tap ☆ to save.'],
  vidH:['팬들이 보는 영상','What fans are watching'],vidP:['누르면 이 화면에서 바로 재생됩니다.','Tap to play right here.'],
  fansH:['세계 팬 이야기','Fan talk from around the world'],fansP:['해외 팬 커뮤니티에서 이번 주 많이 이야기한 글입니다. 영어 원문으로 연결됩니다.','The most-discussed posts in fan communities this week, linked to the originals.'],
@@ -517,7 +533,13 @@ function renderSaved(){
 function renderChips(){
  $('chips').innerHTML='<button type="button" data-cat="" aria-pressed="'+(!cat)+'">'+tx('all')+'</button>'+CATS.map(function(c){return '<button type="button" data-cat="'+c.k+'" style="--c:var(--'+c.k+')" aria-pressed="'+(cat===c.k)+'"><i aria-hidden="true"></i>'+esc(c[lang])+'</button>'}).join('');
 }
-function renderStatic(){
+function renderTips(){var el=$('tipsBody'),P=window.KW_TIPS||[];if(!el||!P.length)return;
+ var now=new Date(Date.now()+9*36e5),day=Math.floor(now.getTime()/864e5),n=P.length,pick=[];
+ var ord=[],sd=20261212;for(var i=0;i<n;i++)ord.push(i);for(i=n-1;i>0;i--){sd=(sd*1103515245+12345)%2147483648;var r=sd%(i+1),t0=ord[i];ord[i]=ord[r];ord[r]=t0}
+ for(var j=0;j<3;j++)pick.push(P[ord[(day*3+j)%n]]);
+ var ds=now.getUTCFullYear()+'.'+(now.getUTCMonth()+1)+'.'+now.getUTCDate();
+ el.innerHTML='<div class="tipbox"><p class="tday">'+(lang==='ko'?'오늘의 꿀팁 · ':'Today\'s tips · ')+ds+'</p><ul class="tips3">'+pick.map(function(t){return '<li><span class="ic" aria-hidden="true">'+t[2]+'</span><span class="tg">'+esc(lang==='ko'?t[0]:t[1])+'</span><p>'+esc(lang==='ko'?t[3]:t[4])+'</p></li>'}).join('')+'</ul><a class="tmore" href="#news" data-cat="travel">'+tx('tipsMore')+' →</a></div>'}
+function renderStatic(){renderTips();
  document.documentElement.lang=lang;
  document.querySelectorAll('[data-t]').forEach(function(el){var v=T[el.getAttribute('data-t')];if(v)el.textContent=v[L()]});
  $('q').placeholder=tx('searchPh');$('q').value=q;
