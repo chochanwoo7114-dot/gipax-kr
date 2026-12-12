@@ -33,9 +33,9 @@ CATS = {
 
 # 키 없이 받는 공식 채널(방송사·공공기관). 핸들이 안 풀리면 건너뜀.
 CHANNELS = [
-    ("KBSWorldTV", "drama"), ("arirangworld", "culture"), ("ImagineYourKorea", "travel"),
-    ("koreanet", "culture"), ("MBCkpop", "kpop"), ("KBSKpop", "kpop"), ("SBSKPOP", "kpop"),
-    ("MnetKpop", "kpop"), ("kbsdrama", "drama"), ("KOCIS_Korea", "culture"),
+    ("KBSWorldTV", "drama"), ("arirangworld", "culture"), 
+("MBCkpop", "kpop"), ("KBSKpop", "kpop"), ("SBSKPOP", "kpop"),
+    ("MnetKpop", "kpop"), ("kbsdrama", "drama"),
 ]
 
 
@@ -148,6 +148,49 @@ def fan_talk():
     return talk
 
 
+TAGS = {"kpop": ["kpop"], "drama": ["kdrama"], "food": ["koreanfood"], "beauty": ["kbeauty"], "culture": ["korea", "hangul"],
+        "travel": ["seoul", "koreatravel"], "webtoon": ["webtoon"], "film": ["koreanfilm", "koreancinema"], "fashion": ["kfashion"],
+        "language": ["learnkorean", "korean"], "books": ["koreanliterature"], "music": ["koreanmusic"]}
+
+
+def plain(h):
+    h = re.sub(r"<br ?/?>|</p>", " ", h or "")
+    h = re.sub(r"<[^>]+>", "", h)
+    for a, b in (("&amp;", "&"), ("&lt;", "<"), ("&gt;", ">"), ("&quot;", '"'), ("&#39;", "'")):
+        h = h.replace(a, b)
+    return re.sub(r"\s+", " ", h).strip()
+
+
+def fediverse():
+    """마스토돈 공개 태그 글(키 없이). 민감·스포일러·답글 제외, 앞부분 140자만."""
+    talk = {}
+    since = NOW - dt.timedelta(days=14)
+    for cat, tags in TAGS.items():
+        for tag in tags:
+            try:
+                n = 0
+                for p in json.loads(get(f"https://mastodon.social/api/v1/timelines/tag/{tag}?limit=40")):
+                    if p.get("sensitive") or p.get("spoiler_text") or p.get("in_reply_to_id") or p.get("reblog"):
+                        continue
+                    if dt.datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")) < since:
+                        continue
+                    t = plain(p.get("content"))
+                    if len(t) < 25:
+                        continue
+                    talk.setdefault(cat, []).append({"t": t[:140] + ("…" if len(t) > 140 else ""), "s": "#" + tag,
+                                                     "u": p.get("url") or p.get("uri"), "d": p["created_at"][:10],
+                                                     "r": (p.get("favourites_count") or 0) + 2 * (p.get("reblogs_count") or 0)})
+                    n += 1
+                print(f"팬 이야기 #{tag}: {n}개")
+            except Exception as ex:
+                print(f"팬 이야기 #{tag}: 실패 {type(ex).__name__}")
+    for c in talk:
+        talk[c] = sorted(talk[c], key=lambda x: -x["r"])[:8]
+        for x in talk[c]:
+            del x["r"]
+    return talk
+
+
 def main():
     path = "kwave/data/kfeed.json"
     try:
@@ -178,7 +221,10 @@ def main():
             if x["v"] not in seen:
                 seen.add(x["v"]); keep.append(x)
         data["videos"][c] = keep[:10]
-    data["fans"] = fan_talk() or old.get("fans", {})
+    fans = fan_talk()
+    for c, lst in fediverse().items():
+        fans.setdefault(c, []).extend(lst)
+    data["fans"] = fans or old.get("fans", {})
 
     n = sum(len(v) for c in data["cats"].values() for v in c.values())
     nv = sum(len(v) for v in data["videos"].values())
