@@ -90,6 +90,17 @@ aside.gip a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--c
 .empty{padding:16px;background:var(--soft);color:var(--ink2);font-size:15px;border-radius:8px}
 /* videos */
 .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.srow{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+.srow h4{margin:0 0 8px;font-size:13px;font-weight:700;color:var(--ink2);display:flex;align-items:center;gap:6px}
+.srow h4 i{font-style:normal;background:#FF0033;color:#fff;border-radius:4px;padding:1px 5px;font-size:11px}
+.s3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.srow .vplay{position:relative;display:block;min-height:0;padding:0;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#111}
+.srow .vplay img{width:100%;height:100%;object-fit:cover;display:block}
+.srow .vplay b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;font-size:13px;background:rgba(0,0,0,.55)}
+.srow .vplay span{position:absolute;left:0;right:0;bottom:0;padding:18px 6px 6px;font-size:11px;font-weight:600;color:#fff;line-height:1.3;background:linear-gradient(transparent,rgba(0,0,0,.8));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ttk{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--paper)}
+.ttk:hover{border-color:#000}
+.ttk svg{width:14px;height:14px}
 .vcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
 .vplay{display:flex;align-items:center;gap:12px;width:100%;border:0;background:color-mix(in srgb,var(--c) 14%,var(--paper));padding:16px;text-align:left;cursor:pointer;min-height:96px}
 .vplay b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-size:16px}
@@ -468,18 +479,24 @@ function itemLi(it){return '<li><a href="'+esc(it.u)+'" target="_blank" rel="noo
 function match(t){return !q||String(t).toLowerCase().indexOf(q.toLowerCase())>=0}
 
 function newsOf(k){var c=DATA&&DATA.cats&&DATA.cats[k];return (c&&c[lang])||[]}
-function vidsOf(k){return ((DATA&&DATA.videos&&DATA.videos[k])||[]).map(function(v){return{t:v.t,s:v.c,d:v.d,v:v.v,k:k,u:'https://www.youtube.com/watch?v='+v.v}})}
+function vidsOf(k){return ((DATA&&DATA.videos&&DATA.videos[k])||[]).map(function(v){return{t:unent(v.t),s:v.c,d:v.d,v:v.v,k:k,u:'https://www.youtube.com/watch?v='+v.v}})}
 function fansOf(k){return ((DATA&&DATA.fans&&DATA.fans[k])||[]).map(function(f){return{t:f.t,s:f.s,d:f.d,u:f.u,k:k}})}
 function gipBox(c){return '<aside class="gip" style="--c:var(--'+c.k+')"><p>'+tx('gipFree')+'</p><a href="'+esc(utm(c.g,c.k))+'">'+esc(lang==='ko'?c.gko:c.gen)+'</a></aside>'}
 
+function unent(t){return String(t||'').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
+var TTAG={kpop:'kpop',drama:'kdrama',music:'koreanost',food:'koreanfood',beauty:'kbeauty',medical:'koreamedicaltourism',culture:'koreanculture',travel:'koreatravel',webtoon:'webtoon',film:'koreanmovie',variety:'koreanvariety',fashion:'koreanfashion',game:'lck',language:'learnkorean',books:'koreanliterature',art:'koreanart'};
+function shortsOf(k){var a=(DATA&&DATA.shorts&&DATA.shorts[k])||[];if(a.length<3)a=a.concat(((DATA&&DATA.videos&&DATA.videos[k])||[]).filter(function(x){return a.every(function(y){return y.v!==x.v})}));return a.slice(0,3).map(function(x){return{v:x.v,t:unent(x.t)}})}
+function shortsRow(k){var a=shortsOf(k),t=TTAG[k]||'kculture';
+ return '<div class="srow"><h4><i>Shorts</i> + TikTok</h4>'+(a.length?'<div class="s3">'+a.map(function(v){return '<button type="button" class="vplay" data-v="'+esc(v.v)+'" data-vt="'+esc(v.t)+'" aria-label="'+esc(v.t)+'"><img src="https://i.ytimg.com/vi/'+encodeURIComponent(v.v)+'/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><b aria-hidden="true">▶</b><span>'+esc(v.t)+'</span></button>'}).join('')+'</div>':'')+
+ '<a class="ttk" href="https://www.tiktok.com/tag/'+t+'" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg>TikTok #'+t+'</a></div>'}
 function renderNews(){
  var h='';
  if(cat){var c=C(cat),it=newsOf(cat).filter(function(x){return match(x.t)});
-  h='<div class="one" style="--c:var(--'+cat+')">'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx(DATA?'noHit':'loading')+'</p>')+gipBox(c)+'</div>';
+  h='<div class="one" style="--c:var(--'+cat+')">'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx(DATA?'noHit':'loading')+'</p>')+shortsRow(cat)+gipBox(c)+'</div>';
  }else{
   var any=false;
   h='<div class="grid4">'+CATS.map(function(c){var it=newsOf(c.k).filter(function(x){return match(x.t)}).slice(0,q?8:3);if(q&&!it.length)return '';any=any||it.length>0;
-   return '<div class="ccard" style="--c:var(--'+c.k+')"><h3>'+esc(c[lang])+'<button type="button" data-cat="'+c.k+'">'+tx('more')+'</button></h3>'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx('loading')+'</p>')+'</div>'}).join('')+'</div>';
+   return '<div class="ccard" style="--c:var(--'+c.k+')"><h3>'+esc(c[lang])+'<button type="button" data-cat="'+c.k+'">'+tx('more')+'</button></h3>'+(it.length?'<ul class="items">'+it.map(itemLi).join('')+'</ul>':'<p class="empty">'+tx('loading')+'</p>')+shortsRow(c.k)+'</div>'}).join('')+'</div>';
   if(q&&!any)h='<p class="empty">'+tx('noHit')+'</p>';
  }
  $('newsBody').innerHTML=h;
@@ -601,6 +618,6 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-pop·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=18" defer></script>
-<script src="welcome.js?v=20261212h" defer></script>
+<script src="welcome.js?v=20261212i" defer></script>
 </body>
 </html>

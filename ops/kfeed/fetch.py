@@ -1,3 +1,4 @@
+import html
 """한류지금(K-콘텐츠) 자동 수집 v2
 - 소식: 구글 뉴스 RSS, 분야별 한국어·영어 제목
 - 영상: 유튜브 공식 채널 RSS(키 없이) + YT_API_KEY 가 있으면 분야별 팬 영상 검색(하루 2회)
@@ -122,7 +123,7 @@ def fan_videos(key):
             print(f"팬 영상 {cat}: {len(items)}개")
             for it in items:
                 s = it["snippet"]
-                vids.setdefault(cat, []).append({"t": s["title"][:140], "c": s["channelTitle"][:40], "v": it["id"]["videoId"], "d": s["publishedAt"][:10]})
+                vids.setdefault(cat, []).append({"t": html.unescape(s["title"])[:140], "c": s["channelTitle"][:40], "v": it["id"]["videoId"], "d": s["publishedAt"][:10]})
         except urllib.error.HTTPError as ex:
             try:
                 err = json.loads(ex.read()).get("error", {})
@@ -135,6 +136,29 @@ def fan_videos(key):
         except Exception as ex:
             print(f"팬 영상 {cat}: 실패 {type(ex).__name__}")
     return vids
+
+
+def shorts_videos(key):
+    """분야별 쇼츠(60초 안팎 세로 영상) 3개 — 유튜브 Data API, videoDuration=short."""
+    out = {}
+    after = (NOW - dt.timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for cat, (_, _, q, _) in CATS.items():
+        try:
+            url = "https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode({
+                "part": "snippet", "q": q + " #shorts", "type": "video", "maxResults": 6, "order": "viewCount",
+                "videoDuration": "short", "publishedAfter": after, "videoEmbeddable": "true", "safeSearch": "strict", "key": key})
+            items = json.loads(get(url)).get("items", [])
+            for it in items[:3]:
+                sn = it["snippet"]
+                out.setdefault(cat, []).append({"t": html.unescape(sn["title"])[:140], "c": sn["channelTitle"][:40], "v": it["id"]["videoId"], "d": sn["publishedAt"][:10]})
+            print(f"쇼츠 {cat}: {len(out.get(cat, []))}개")
+        except urllib.error.HTTPError as ex:
+            print(f"쇼츠 {cat}: 실패 {ex.code}")
+            if ex.code in (400, 403):
+                break
+        except Exception as ex:
+            print(f"쇼츠 {cat}: 실패 {type(ex).__name__}")
+    return out
 
 
 def fan_talk():
@@ -213,7 +237,7 @@ def main():
         old = json.load(open(path, encoding="utf-8"))
     except Exception:
         old = {}
-    data = {"updated": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"), "cats": {}, "videos": {}, "fans": {}}
+    data = {"updated": dt.datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"), "cats": {}, "videos": {}, "shorts": {}, "fans": {}}
     for key, (qko, qen, _, _) in CATS.items():
         data["cats"][key] = {}
         for lang, q in (("ko", qko), ("en", qen)):
@@ -229,6 +253,7 @@ def main():
     if key and (NOW.hour < 6 or 12 <= NOW.hour < 18 or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
         for c, lst in fan_videos(key).items():
             vids.setdefault(c, []).extend(lst)
+        data["shorts"] = shorts_videos(key)
     elif key:  # 할당량 아끼기: 검색은 하루 2회, 나머지 회차는 지난 결과 유지
         for c, lst in old.get("videos", {}).items():
             vids.setdefault(c, []).extend([x for x in lst if not x.get("o")])
@@ -241,6 +266,9 @@ def main():
             if x["v"] not in seen:
                 seen.add(x["v"]); keep.append(x)
         data["videos"][c] = keep[:10]
+    for c, lst in old.get("shorts", {}).items():  # 검색 안 한 회차·실패 시 직전 쇼츠 유지
+        if not data["shorts"].get(c):
+            data["shorts"][c] = lst
     fans = fan_talk()
     for c, lst in fediverse().items():
         fans.setdefault(c, []).extend(lst)
