@@ -18,7 +18,7 @@
 <link rel="icon" href="/aitx-ci-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"한류지금 HALLYU NOW","url":"https://www.gipax.kr/kwave/","inLanguage":["ko","en"],"publisher":{"@type":"Organization","name":"국회일보사 GIP","telephone":"+82-2-783-3114"},"potentialAction":{"@type":"SearchAction","target":"https://www.gipax.kr/kwave/?q={q}","query-input":"required name=q"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"한류지금 HALLYU NOW","url":"https://www.gipax.kr/kwave/","inLanguage":["ko","en","ja","zh-CN","es","fr","de","vi","id","pt","th","ru","ar"],"publisher":{"@type":"Organization","name":"국회일보사 GIP","telephone":"+82-2-783-3114"},"potentialAction":{"@type":"SearchAction","target":"https://www.gipax.kr/kwave/?q={q}","query-input":"required name=q"}}</script>
 <style>
 :root{--ink:#14213D;--ink2:#4B5670;--paper:#FFFFFF;--soft:#F5F6FA;--line:#E2E6EE;--focus:#1F4FA8;
 --kpop:#D6264F;--drama:#1F4FA8;--music:#3B3F8F;--food:#C98A00;--beauty:#D2558A;--medical:#0E8A6A;--culture:#B4441E;--travel:#2C8DC9;
@@ -133,6 +133,44 @@ footer p{margin:0 0 8px;max-width:76ch}
 @media(max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}.vgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.grid4,.vgrid,.xgrid,.one,.wom{grid-template-columns:1fr}nav.main{display:none}.hero{padding-top:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+/* welcome stage · flags · mascot (2026-12-12) */
+.lang{display:none}
+.flags{border-bottom:1px solid var(--line);background:var(--soft)}
+.flags .wrap{display:flex;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.fl-h{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);white-space:nowrap}
+.fl-row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;padding:2px}
+.fl-row::-webkit-scrollbar{display:none}
+.fl-row button{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:4px 10px 4px 5px;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink)}
+.fl-row button svg,.kw-cap svg,.kw-rail svg{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none;display:inline-block;vertical-align:-3px}
+.fl-row button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.fl-row button:hover{border-color:var(--ink)}
+@media(min-width:901px){.fl-row{flex-wrap:wrap;overflow:visible}}
+.fl-note{flex-basis:100%;margin:0;font-size:13px;color:var(--ink2)}
+.fl-note button{border:0;background:none;color:var(--focus);text-decoration:underline;cursor:pointer;font-size:13px;padding:0 4px}
+.hero.kw{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:start}
+.kw-mascot{display:flex;align-items:flex-end;gap:12px;margin:0 0 18px}
+.kw-mascot svg{width:96px;height:96px;flex:none;animation:kwBob 3.2s ease-in-out infinite}
+.kw-say{position:relative;background:var(--paper);border:2px solid var(--ink);border-radius:18px 18px 18px 4px;padding:10px 16px;font-weight:800;font-size:17px;line-height:1.35;max-width:30ch;box-shadow:4px 4px 0 var(--ink)}
+.kw-say small{display:block;font-weight:600;font-size:12px;color:var(--ink2);letter-spacing:.04em;margin-top:2px}
+@keyframes kwBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.kw-stage{position:relative;margin:0}
+.kw-frame{position:relative;aspect-ratio:4/7;max-height:min(78vh,640px);margin:0 auto;border-radius:22px;overflow:hidden;background:#120d1c;box-shadow:0 24px 60px -24px rgba(20,33,61,.55),0 0 0 1px rgba(0,0,0,.06)}
+.kw-frame video{width:100%;height:100%;object-fit:cover;display:block}
+.kw-pp{position:absolute;right:14px;top:54px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:13px;cursor:pointer;backdrop-filter:blur(6px)}
+.kw-cap{margin:12px 0 0;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center}
+.kw-cap small{color:var(--ink2);font-weight:600}
+.kw-rail{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding:10px 2px 6px;justify-content:flex-start}
+.kw-rail button{position:relative;flex:none;width:52px;height:52px;padding:0;border:2px solid transparent;border-radius:50%;overflow:visible;background:none;cursor:pointer}
+.kw-rail img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.kw-rail svg{position:absolute;right:-4px;bottom:-2px;width:20px;height:13px}
+.kw-rail button[aria-current=true]{border-color:var(--kpop)}
+.kw-note{font-size:12px;color:var(--ink2);text-align:center;margin:4px 0 0}
+html[data-mt] .goog-te-banner-frame,html[data-mt] .skiptranslate>iframe{display:none!important}
+html[data-mt] body{top:0!important}
+.hero.kw h1{font-size:clamp(56px,7.4vw,112px)}
+.kw-left{min-width:0}
+@media(max-width:900px){.hero.kw{grid-template-columns:minmax(0,1fr);gap:24px}.kw-stage{order:-1}.kw-frame{max-height:none;width:min(100%,300px)}.kw-say{font-size:15px}.kw-mascot svg{width:72px;height:72px}}
+@media(prefers-reduced-motion:reduce){.kw-mascot svg{animation:none}}
 </style>
 </head>
 <body>
@@ -146,9 +184,24 @@ footer p{margin:0 0 8px;max-width:76ch}
     <button type="button" data-set="ko" aria-pressed="true">한국어</button><button type="button" data-set="en" aria-pressed="false">EN</button>
   </div>
 </div></header>
+<div class="flags"><div class="wrap" id="kwFlags"></div></div>
 <div class="wrap" id="top">
 <main>
-<section class="hero" aria-labelledby="h">
+<section class="hero kw" aria-labelledby="h">
+<div class="kw-left">
+<div class="kw-mascot"><svg viewBox="0 0 120 120" role="img" aria-label="한류지금 마스코트 까치 나래 · Narae the magpie">
+<path d="M22 86 4 112l26-12z" fill="#14213D"/><path d="M14 98 6 110l14-7z" fill="#2C5BA8"/>
+<ellipse cx="58" cy="72" rx="34" ry="30" fill="#14213D"/>
+<path d="M40 70c4 18 30 24 44 10 4-4 6-10 6-16-8 10-30 14-50 6z" fill="#fff"/>
+<circle cx="66" cy="40" r="24" fill="#14213D"/>
+<path d="M88 40l14 4-14 5z" fill="#2b2b2b"/>
+<circle cx="74" cy="37" r="7" fill="#fff"/><circle cx="76" cy="37" r="4" fill="#14213D"/><circle cx="77.5" cy="35.5" r="1.4" fill="#fff"/>
+<circle cx="80" cy="48" r="4" fill="#F28CA8" opacity=".75"/>
+<path d="M30 64c-10-14-6-30 6-34 2 12 4 22 10 30z" fill="#2C5BA8"/><path d="M33 58c-4-8-2-17 3-20" stroke="#5FA3E8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g transform="translate(46 58)"><rect x="0" y="0" width="4" height="12" fill="#D6264F"/><rect x="4" y="0" width="4" height="12" fill="#F2B84B"/><rect x="8" y="0" width="4" height="12" fill="#3BB3A0"/><rect x="12" y="0" width="4" height="12" fill="#4A6CF7"/><rect x="16" y="0" width="4" height="12" fill="#B04AF2"/></g>
+<path d="M66 18c2-8 10-10 14-6-6 0-9 3-10 8z" fill="#F2C76E"/><circle cx="66" cy="18" r="3" fill="#D6264F"/>
+<path d="M50 100l-2 10M66 101l2 10" stroke="#C98A00" stroke-width="3" stroke-linecap="round"/></svg>
+<p class="kw-say" id="kwSay" aria-live="polite">안녕하세요! 한국에 오신 것을 환영해요</p></div>
   <h1 id="h"><span>한류, 지금</span><span class="en">HALLYU NOW</span></h1>
   <p class="gloss" data-t="gloss"></p>
   <p class="lead" data-t="lead"></p>
@@ -160,6 +213,14 @@ footer p{margin:0 0 8px;max-width:76ch}
   <div class="stripe" aria-hidden="true" id="stripe"></div>
   <div class="chips" id="chips" role="group" aria-label="분야"></div>
   <p class="updated" id="updated" aria-live="polite"></p>
+</div>
+<figure class="kw-stage notranslate" translate="no" aria-label="12개 언어 환영 인사와 K-컬처 12가지 영상 · Welcome to Korea in 12 languages">
+  <div class="kw-frame"><video id="kwVid" muted playsinline autoplay preload="metadata" poster="v/kw01.jpg"></video>
+  <button type="button" class="kw-pp" id="kwPP" aria-label="Pause" aria-pressed="false">❚❚</button></div>
+  <figcaption class="kw-cap" id="kwCap"></figcaption>
+  <div class="kw-rail" id="kwRail"></div>
+  <p class="kw-note">12 languages · 12 K-culture · subtitles</p>
+</figure>
 </section>
 
 <section class="blk" id="news" aria-labelledby="h-news">
@@ -473,5 +534,6 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 })();
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-팝·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
+<script src="welcome.js?v=20261212" defer></script>
 </body>
 </html>
