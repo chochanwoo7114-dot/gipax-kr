@@ -54,6 +54,7 @@ nav.main a:hover{background:var(--soft);color:var(--ink)}
 .hero h1 .en{font-size:.4em;letter-spacing:.08em;color:var(--ink2);margin-top:12px}
 .hero p.gloss{margin:14px 0 0;font-weight:800;font-size:17px;letter-spacing:.02em}
 .hero p.lead{max-width:62ch;margin:20px 0 0;font-size:18px;color:var(--ink2)}
+.hero p.lead{font-family:"Noto Serif KR",serif;font-weight:700;color:var(--ink);font-size:clamp(17px,1.6vw,19px);line-height:1.75;letter-spacing:-.01em}
 .search{margin:24px 0 0;display:flex;max-width:640px;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--paper)}
 .search input{flex:1;min-width:0;border:0;padding:14px 16px;font:inherit;font-size:17px;background:none;color:var(--ink)}
 .search input:focus{outline:none}
@@ -101,12 +102,22 @@ aside.gip a{font-weight:800;text-decoration:none;border-bottom:2px solid var(--c
 .ttk{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--paper)}
 .ttk:hover{border-color:#000}
 .ttk svg{width:14px;height:14px}
+.ttabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.ttabs button{border:1.5px solid var(--ink);background:var(--paper);border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.ttabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.tgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tgrid li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column}
+.tgrid h4{margin:8px 0 0;font-size:16px;line-height:1.35}
+.tgrid p{margin:6px 0 10px;font-size:14px;line-height:1.55;color:var(--ink2);flex:1}
+.tgrid a{font-size:13px;font-weight:700;color:var(--ink)}
+@media (max-width:1000px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.tgrid{grid-template-columns:1fr}}
 .tipbox{border:2px solid var(--ink);border-radius:16px;padding:18px;background:color-mix(in srgb,var(--travel) 8%,var(--paper));box-shadow:5px 5px 0 var(--travel)}
 .tipbox .tday{font-size:13px;font-weight:700;color:var(--ink2);margin:0 0 12px}
 .tips3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .tips3 li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
 .tips3 .ic{font-size:26px;line-height:1}
-.tips3 .tg{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:var(--travel);border-radius:999px;padding:2px 9px;vertical-align:middle}
+.tips3 .tg,.tgrid .tg{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#fff;background:var(--travel);border-radius:999px;padding:2px 9px;vertical-align:middle}
 .tips3 p{margin:10px 0 0;line-height:1.6;font-size:15px}
 .tipbox .tmore{display:inline-block;margin-top:12px;font-weight:700;color:var(--ink)}
 @media (max-width:760px){.tips3{grid-template-columns:1fr}}
@@ -297,7 +308,8 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 </section>
 
 <section class="blk" id="tips" aria-labelledby="h-tips">
-  <header><h2 id="h-tips" data-t="tipsH">여행자 꿀팁</h2><p data-t="tipsP"></p></header>
+  <header><h2 id="h-tips" data-t="tipsH">여행자 코너</h2><p data-t="tipsP"></p></header>
+  <div class="ttabs" role="tablist" id="tTabs"></div>
   <div id="tipsBody"></div>
 </section>
 
@@ -398,7 +410,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <button type="button" class="x" id="kwBrandX">닫기 · Close</button>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
-<script src="data/tips.js?v=1"></script>
+<script src="data/tips.js?v=1"></script><script src="data/travel.js?v=1"></script>
 <script>
 (function(){
 "use strict";
@@ -427,7 +439,7 @@ var T={
  searchLabel:['한국 이야기 찾기','Search Korea stories'],searchPh:['찾고 싶은 한국 이야기 (예: 김치, 드라마, 서울)','Search Korea stories (e.g. kimchi, drama, Seoul)'],searchBtn:['찾기','Search'],
  all:['전체','All'],
  navNews:['소식','News'],navVideos:['영상','Videos'],navFans:['팬 이야기','Fan talk'],navTry:['체험','Try it'],navShare:['함께 퍼뜨리기','Spread it'],navSaved:['저장함','Saved'],
- navTips:['꿀팁','Tips'],tipsH:['여행자 꿀팁','Travel tips for Korea'],tipsP:['한국 여행에 바로 쓰는 꿀팁 3가지 — 날마다 새로 바뀝니다.','Three handy tips for your Korea trip — new every day.'],tipsMore:['여행 소식 더 보기','More travel news'],
+ navTips:['꿀팁','Tips'],tipsH:['여행자 코너','Traveler’s corner'],tipsP:['오늘의 꿀팁(매일 교체)과 가성비 숙소·전국 여행지·한국 음식·지역 맛집 거리 추천. 가격·영업시간은 지도에서 꼭 확인하세요.','Daily tips plus picks for value stays, places, Korean food and local food streets. Check prices and hours on the map.'],tabTip:['오늘의 꿀팁','Today’s tips'],tabStay:['가성비 숙소','Value stays'],tabPlace:['전국 여행지','Where to go'],tabFood:['한국 음식','Korean food'],tabEat:['지역 맛집 거리','Local food streets'],mapGo:['지도에서 보기','Open map'],tipsMore:['여행 소식 더 보기','More travel news'],
  newsH:['오늘의 한국 소식','Korea today'],newsP:['제목을 누르면 원문 기사로 갑니다. ☆로 저장할 수 있어요.','Tap a headline for the original article. Tap ☆ to save.'],
  vidH:['팬들이 보는 영상','What fans are watching'],vidP:['누르면 이 화면에서 바로 재생됩니다.','Tap to play right here.'],
  fansH:['세계 팬 이야기','Fan talk from around the world'],fansP:['해외 팬 커뮤니티에서 이번 주 많이 이야기한 글입니다. 영어 원문으로 연결됩니다.','The most-discussed posts in fan communities this week, linked to the originals.'],
@@ -533,7 +545,11 @@ function renderSaved(){
 function renderChips(){
  $('chips').innerHTML='<button type="button" data-cat="" aria-pressed="'+(!cat)+'">'+tx('all')+'</button>'+CATS.map(function(c){return '<button type="button" data-cat="'+c.k+'" style="--c:var(--'+c.k+')" aria-pressed="'+(cat===c.k)+'"><i aria-hidden="true"></i>'+esc(c[lang])+'</button>'}).join('');
 }
-function renderTips(){var el=$('tipsBody'),P=window.KW_TIPS||[];if(!el||!P.length)return;
+var TTAB='tip';
+function renderTips(){var el=$('tipsBody'),tb=$('tTabs'),P=window.KW_TIPS||[],D=window.KW_TRAVEL||{};if(!el)return;
+ if(tb)tb.innerHTML=[['tip','tabTip'],['stay','tabStay'],['place','tabPlace'],['food','tabFood'],['eat','tabEat']].map(function(a){return '<button type="button" role="tab" data-tt="'+a[0]+'" aria-selected="'+(TTAB===a[0])+'">'+tx(a[1])+'</button>'}).join('');
+ if(TTAB!=='tip'){var L=D[TTAB]||[];el.innerHTML='<div class="tipbox"><ul class="tgrid">'+L.map(function(t){var ko=lang==='ko';return '<li><span><span class="tg" style="margin:0">'+esc(ko?t[0]:t[1])+'</span></span><h4>'+esc(ko?t[2]:t[3])+'</h4><p>'+esc(ko?t[4]:t[5])+'</p><a href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(t[6])+'" target="_blank" rel="noopener noreferrer">📍 '+tx('mapGo')+' →</a></li>'}).join('')+'</ul></div>';return}
+ if(!P.length)return;
  var now=new Date(Date.now()+9*36e5),day=Math.floor(now.getTime()/864e5),n=P.length,pick=[];
  var ord=[],sd=20261212;for(var i=0;i<n;i++)ord.push(i);for(i=n-1;i>0;i--){sd=(sd*1103515245+12345)%2147483648;var r=sd%(i+1),t0=ord[i];ord[i]=ord[r];ord[r]=t0}
  for(var j=0;j<3;j++)pick.push(P[ord[(day*3+j)%n]]);
@@ -628,6 +644,7 @@ $('vclose').onclick=closeVid;dlg.addEventListener('close',function(){$('vbox').i
 document.addEventListener('click',function(e){
  var s=e.target.closest('.star');if(s){toggleSave({u:s.getAttribute('data-u'),t:s.getAttribute('data-t2'),s:s.getAttribute('data-s')});s.textContent=isSaved(s.getAttribute('data-u'))?'★':'☆';return}
  var c=e.target.closest('[data-cat]');if(c){cat=c.getAttribute('data-cat')||null;renderChips();renderNews();renderVids();renderFans();if(c.closest('.ccard'))document.getElementById('news').scrollIntoView();return}
+ var tt=e.target.closest('[data-tt]');if(tt){TTAB=tt.getAttribute('data-tt');renderTips();return}
  var v=e.target.closest('.vplay');if(v){openVid(v.getAttribute('data-v'),v.getAttribute('data-vt'))}
 });
 $('sform').onsubmit=function(e){e.preventDefault();q=$('q').value.trim();var u=new URL(location.href);if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');history.replaceState(null,'',u);renderNews();renderVids();renderFans();$('news').scrollIntoView()};
