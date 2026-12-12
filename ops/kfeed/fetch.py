@@ -161,40 +161,44 @@ def shorts_videos(key):
     return out
 
 
-def etoday_kculture(old=None):
-    """경제투데이(e-today.kr) 엔터/K-컬쳐 기사 — 공개 목록에서는 섹션 필터가 안 먹어서,
-    전체 RSS의 최근 기사 본문 메타(article:section)를 확인해 '엔터 / K-컬쳐'만 고릅니다. 자사 매체."""
+def etoday_kculture(old=None, last=0):
+    """경제투데이(e-today.kr) 엔터/K-컬쳐 기사. 공개 목록은 섹션 필터가 안 먹어서,
+    새로 올라온 기사 번호(idxno)를 차례로 열어 본문 메타(article:section)가 '엔터 / K-컬쳐'인 것만 고릅니다.
+    처음엔 최근 700건, 다음부터는 지난번 이후 새 기사만 확인합니다. 자사 매체."""
+    from concurrent.futures import ThreadPoolExecutor
     strip = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
-    found = []
     try:
-        root = ET.fromstring(get("https://www.e-today.kr/rss/allArticle.xml"))
+        rss = get("https://www.e-today.kr/rss/allArticle.xml").decode("utf-8", "replace")
+        top = max(int(x) for x in re.findall(r"idxno=(\d+)", rss))
     except Exception as ex:
         print(f"경제투데이 RSS: 실패 {type(ex).__name__}")
-        root = None
-    items = root.findall(".//item")[:120] if root is not None else []
-    for it in items:
-        link = (it.findtext("link") or "").replace("http://", "https://")
-        idx = re.search(r"idxno=(\d+)", link)
-        if not idx:
-            continue
+        return (old or []), last
+    start = max(last + 1, top - 700)
+    def one(i):
+        u = f"https://www.e-today.kr/news/articleView.html?idxno={i}"
         try:
-            pg = get(link, timeout=15).decode("utf-8", "replace")
+            pg = get(u, timeout=15).decode("utf-8", "replace")
         except Exception:
-            continue
-        sec = re.search(r'article:section"\s+content="([^"]+)"', pg) or re.search(r'content="([^"]+)"\s+property="article:section"', pg)
+            return None
+        meta = lambda prop: (re.search(r'property="%s"\s+content="([^"]*)"' % prop, pg) or re.search(r'content="([^"]*)"\s+property="%s"' % prop, pg))
+        sec = meta("article:section")
         if not sec or "K-컬" not in sec.group(1):
-            continue
-        img = re.search(r'property="og:image"\s+content="([^"]+)"', pg) or re.search(r'content="([^"]+)"\s+property="og:image"', pg)
-        found.append({"t": strip(it.findtext("title"))[:140], "s": strip(it.findtext("description"))[:180],
-                      "u": "https://www.e-today.kr/news/articleView.html?idxno=" + idx.group(1),
-                      "img": img.group(1) if img and img.group(1).startswith("https://") else "",
-                      "d": (it.findtext("pubDate") or "")[:16], "keep": 1})
+            return None
+        t, d, im = meta("og:title"), meta("og:description"), meta("og:image")
+        pub = meta("article:published_time")
+        title = strip(t.group(1) if t else "")
+        title = re.sub(r"\s*-\s*경제투데이\s*$", "", title)
+        return {"t": title[:140], "s": strip(d.group(1) if d else "")[:180], "u": u,
+                "img": im.group(1) if im and im.group(1).startswith("https://") else "",
+                "d": (pub.group(1).replace("T", " ")[:16] if pub else ""), "keep": 1}
+    with ThreadPoolExecutor(8) as ex:
+        found = [x for x in ex.map(one, range(top, start - 1, -1)) if x]
     seen, out = set(), []
     for x in sorted(found + (old or []), key=lambda z: z.get("d", ""), reverse=True):
         if x["u"] not in seen:
             seen.add(x["u"]); out.append(x)
-    print(f"경제투데이 K-컬쳐: 새로 {len(found)}건, 보관 {len(out[:12])}건 (확인 {len(items)}건)")
-    return out[:12]
+    print(f"경제투데이 K-컬쳐: 새로 {len(found)}건, 보관 {len(out[:12])}건 (번호 {start}~{top} 확인)")
+    return out[:12], top
 
 def fan_talk():
     talk = {}
@@ -309,10 +313,11 @@ def main():
         fans.setdefault(c, []).extend(lst)
     data["fans"] = fans or old.get("fans", {})
     try:
-        et = etoday_kculture([x for x in old.get("etoday", []) if x.get("keep")])
+        et, etl = etoday_kculture([x for x in old.get("etoday", []) if x.get("keep")], old.get("etoday_last", 0))
     except Exception as ex:
-        print(f"경제투데이: 실패 {type(ex).__name__}"); et = []
-    data["etoday"] = et or old.get("etoday", [])
+        print(f"경제투데이: 실패 {type(ex).__name__}"); et, etl = [x for x in old.get("etoday", []) if x.get("keep")], old.get("etoday_last", 0)
+    data["etoday"] = et
+    data["etoday_last"] = etl
 
     n = sum(len(v) for c in data["cats"].values() for v in c.values())
     nv = sum(len(v) for v in data["videos"].values())
