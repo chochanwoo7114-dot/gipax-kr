@@ -118,7 +118,9 @@ def fan_videos(key):
                 "part": "snippet", "q": q, "type": "video", "maxResults": 8, "order": "viewCount",
                 "publishedAfter": after, "videoEmbeddable": "true", "safeSearch": "strict",
                 "relevanceLanguage": "en", "key": key})
-            for it in json.loads(get(url)).get("items", []):
+            items = json.loads(get(url)).get("items", [])
+            print(f"팬 영상 {cat}: {len(items)}개")
+            for it in items:
                 s = it["snippet"]
                 vids.setdefault(cat, []).append({"t": s["title"][:140], "c": s["channelTitle"][:40], "v": it["id"]["videoId"], "d": s["publishedAt"][:10]})
         except Exception as ex:
@@ -214,6 +216,7 @@ def main():
 
     vids = official_videos()
     key = os.environ.get("YT_API_KEY", "").strip()
+    print("유튜브 키:", "있음" if key else "없음")
     if key and (NOW.hour < 6 or 12 <= NOW.hour < 18 or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
         for c, lst in fan_videos(key).items():
             vids.setdefault(c, []).extend(lst)
