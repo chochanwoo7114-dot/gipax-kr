@@ -143,7 +143,7 @@
       pp.textContent = playing ? "❚❚" : "▶";
       pp.setAttribute("aria-label", playing ? "Pause" : "Play");
     });
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { playing = false; pp.textContent = "▶"; pp.setAttribute("aria-label", "Play"); }
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { playing = false; pp.textContent = "▶"; pp.setAttribute("aria-label", "Play"); pp.setAttribute("aria-pressed", "true"); }
     setClip(idx);
   }
 
