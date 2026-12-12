@@ -6,7 +6,7 @@
 
   // [코드, 원어 이름, 국기, 영상 번호(0=없음), 인사]
   var LANGS = [
-    ["ko", "한국어", "kr", 0, "안녕하세요! 한국에 오신 것을 환영해요"],
+    ["ko", "한국어", "kr", 0, "Hello! Welcome to Korea!"],
     ["en", "English", "us", 1, "Welcome to Korea!"],
     ["ja", "日本語", "jp", 2, "韓国へようこそ！"],
     ["zh-CN", "中文", "cn", 3, "欢迎来到韩国！"],
@@ -173,7 +173,7 @@
   /* ---------- 마스코트 '나래' 말풍선 ---------- */
   var say = $("kwSay");
   if (say) {
-    say.setAttribute("lang", cur[0]);
+    say.setAttribute("lang", cur[0] === "ko" ? "en" : cur[0]);
     say.classList.add("notranslate"); say.setAttribute("translate", "no");
     say.textContent = cur[4];
   }
