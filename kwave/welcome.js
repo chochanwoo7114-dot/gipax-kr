@@ -121,7 +121,7 @@
   function setClip(i, user) {
     idx = (i + 12) % 12;
     v.poster = src(idx) + ".jpg";
-    v.src = src(idx) + ".mp4";
+    v.src = src(idx) + ".mp4?v=voice1";
     if (playing) tryPlay();
     var l = langOf(idx);
     cap.innerHTML = '<span class="notranslate" translate="no" lang="' + l[0] + '">' + flag(l[2]) + " " + l[1] + "</span> · " + (base === "ko" && !isMT ? CLIP[idx][0] : CLIP[idx][1]) + ' <small>' + (idx + 1) + " / 12</small>";
@@ -129,7 +129,7 @@
     if (user) { var bt = rail.children[idx]; if (bt && bt.scrollIntoView) bt.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
   }
   // 소리: 첫 화면은 영어 인사 영상을 소리와 함께 재생 시도 → 브라우저가 막으면 소리 없이 재생 + 「소리 켜기」
-  var HAS_VOICE = false; // 음성 입힌 영상으로 바꾸면 true
+  var HAS_VOICE = true; // 음성 입힌 영상으로 바꾸면 true
   var snd = $("kwSnd"), mute = $("kwMute"), wantSound = HAS_VOICE;
   if (!HAS_VOICE) { if (snd) snd.remove(); if (mute) mute.remove(); snd = mute = null; }
   try { if (localStorage.getItem("kw_mute") === "1") wantSound = false; } catch (e) {}
