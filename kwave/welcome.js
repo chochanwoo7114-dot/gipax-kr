@@ -20,10 +20,10 @@
     ["ru", "Русский", "ru", 11, "Добро пожаловать в Корею!"],
     ["ar", "العربية", "sa", 12, "أهلاً بكم في كوريا!"]
   ];
-  var CLIP = [ // 영상별 K-컬처 (한국어 / 영어)
-    ["한복", "Hanbok"], ["K-드라마", "K-drama"], ["K-뷰티", "K-beauty"], ["K-여행", "K-travel"],
-    ["한글", "Hangul"], ["K-영화", "K-film"], ["K-웹툰", "K-webtoon"], ["K-팝", "K-pop"],
-    ["K-아트·공예", "K-art & craft"], ["K-푸드", "K-food"], ["K-예능", "K-variety"], ["K-게임·e스포츠", "K-games & esports"]
+  var CLIP = [ // 영상별 K-culture (한국어 / 영어)
+    ["Hanbok", "Hanbok"], ["K-drama", "K-drama"], ["K-beauty", "K-beauty"], ["K-travel", "K-travel"],
+    ["Hangul", "Hangul"], ["K-film", "K-film"], ["K-webtoon", "K-webtoon"], ["K-pop", "K-pop"],
+    ["K-art & craft", "K-art & craft"], ["K-food", "K-food"], ["K-variety", "K-variety"], ["K-games & esports", "K-games & esports"]
   ];
 
   /* ---------- 국기 (단순화한 SVG, 3:2) ---------- */
