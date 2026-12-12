@@ -177,6 +177,32 @@
     say.classList.add("notranslate"); say.setAttribute("translate", "no");
     say.textContent = cur[4];
   }
+
+  /* ---------- 찾기 창 밑: 12개국 번역 + 목소리 안내 ---------- */
+  var vg = $("kwVoice");
+  if (vg) {
+    var KO = base === "ko" && !isMT;
+    var aud = null, onBtn = null;
+    vg.innerHTML = "<h3>" + (KO ? "나라를 고르면 번역하고, 그 나라 말로 안내해 드려요" : "Pick a country: translate this page, or listen to a welcome in that language") + "</h3><div class=\"kw-vg\">" +
+      LANGS.slice(1).map(function (l, i) {
+        return '<div class="kw-vc" lang="' + l[0] + '"><span class="t">' + flag(l[2]) + l[1] + '</span><small>' + (KO ? CLIP[i][0] : CLIP[i][1]) + '</small><span class="b">' +
+          '<button type="button" data-say="' + i + '" aria-pressed="false" aria-label="' + l[1] + ' ' + (KO ? "목소리 안내 듣기" : "listen") + '">🔊 ' + (KO ? "듣기" : "Listen") + '</button>' +
+          '<button type="button" data-tr="' + l[0] + '" aria-label="' + l[1] + ' ' + (KO ? "으로 번역" : "translate") + '">' + (KO ? "번역" : "Translate") + "</button></span></div>";
+      }).join("") + "</div>";
+    vg.addEventListener("click", function (e) {
+      var t = e.target.closest("button"); if (!t) return;
+      if (t.hasAttribute("data-tr")) { go(t.getAttribute("data-tr")); return; }
+      var i = +t.getAttribute("data-say");
+      if (aud) { aud.pause(); if (onBtn) { onBtn.classList.remove("on"); onBtn.setAttribute("aria-pressed", "false"); } }
+      if (onBtn === t) { onBtn = null; aud = null; return; }
+      aud = new Audio("voice/kw" + ("0" + (i + 1)).slice(-2) + ".mp3"); onBtn = t;
+      t.classList.add("on"); t.setAttribute("aria-pressed", "true");
+      if (v) { wantSound = false; v.muted = true; showMute(); }
+      aud.addEventListener("ended", function () { t.classList.remove("on"); t.setAttribute("aria-pressed", "false"); if (onBtn === t) { onBtn = null; aud = null; } });
+      var p = aud.play(); if (p && p.catch) p.catch(function () {});
+      if (v && rail) setClip(i, true);
+    });
+  }
   /* ---------- 마크 이야기 ---------- */
   var bb = $("kwBrandBtn"), bd = $("kwBrand");
   if (bb && bd && bd.showModal) {

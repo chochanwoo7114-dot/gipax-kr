@@ -20,7 +20,8 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="brand/hallyu-icon-192.png"><link rel="apple-touch-icon" href="brand/hallyu-icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"한류지금 HALLYU NOW","url":"https://www.gipax.kr/kwave/","inLanguage":["ko","en","ja","zh-CN","es","fr","de","vi","id","pt","th","ru","ar"],"publisher":{"@type":"Organization","name":"국회일보사 GIP","telephone":"+82-2-783-3114"},"potentialAction":{"@type":"SearchAction","target":"https://www.gipax.kr/kwave/?q={q}","query-input":"required name=q"}}</script>
 <style>
 :root{--ink:#14213D;--ink2:#4B5670;--paper:#FFFFFF;--soft:#F5F6FA;--line:#E2E6EE;--focus:#1F4FA8;
@@ -29,7 +30,7 @@
 @media(prefers-color-scheme:dark){:root{--ink:#EEF1F7;--ink2:#A9B2C4;--paper:#0F1626;--soft:#172036;--line:#26314A;--focus:#8FB3FF}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Gothic A1",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Pretendard Variable",Pretendard,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
@@ -38,7 +39,7 @@ button{font:inherit;color:inherit}
 /* header */
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:16px;height:60px}
-.brand{font-family:"Black Han Sans",sans-serif;font-size:22px;text-decoration:none;white-space:nowrap}
+.brand{font-family:"Noto Serif KR",serif;font-size:22px;text-decoration:none;white-space:nowrap}
 nav.main{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav.main::-webkit-scrollbar{display:none}
 nav.main a{padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;color:var(--ink2)}
@@ -48,7 +49,7 @@ nav.main a:hover{background:var(--soft);color:var(--ink)}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 /* hero */
 .hero{padding:40px 0 8px}
-.hero h1{margin:0;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(64px,14vw,176px);line-height:.92;letter-spacing:-.02em}
+.hero h1{margin:0;font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(64px,14vw,176px);line-height:.92;letter-spacing:-.02em}
 .hero h1 span{display:block}
 .hero h1 .en{font-size:.4em;letter-spacing:.08em;color:var(--ink2);margin-top:12px}
 .hero p.gloss{margin:14px 0 0;font-weight:800;font-size:17px;letter-spacing:.02em}
@@ -67,7 +68,7 @@ nav.main a:hover{background:var(--soft);color:var(--ink)}
 /* sections */
 section.blk{padding:44px 0 8px;border-top:1px solid var(--line);margin-top:36px}
 section.blk>header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
-section.blk h2{margin:0;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(32px,5vw,44px);line-height:1.1}
+section.blk h2{margin:0;font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(32px,5vw,44px);line-height:1.1}
 section.blk>header p{margin:0;color:var(--ink2);font-size:15px}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 20px;margin-top:18px}
 .ccard{border-top:5px solid var(--c);padding-top:10px}
@@ -107,7 +108,7 @@ dialog::backdrop{background:rgba(0,0,0,.72)}
 .xcard{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--paper)}
 .xcard h3{margin:0 0 4px;font-size:20px}
 .xcard>p{margin:0 0 14px;color:var(--ink2);font-size:15px}
-.phrase{font-family:"Black Han Sans",sans-serif;font-size:clamp(40px,6vw,56px);line-height:1.1;margin:6px 0}
+.phrase{font-family:"Noto Serif KR",serif;font-size:clamp(40px,6vw,56px);line-height:1.1;margin:6px 0}
 .roman{font-size:17px;color:var(--ink2)}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .btn{border:2px solid var(--ink);background:var(--paper);border-radius:10px;padding:9px 16px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
@@ -126,7 +127,7 @@ select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:
 .check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--ink)}
 /* word of mouth */
 .wom{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:18px;align-items:start}
-.tag{font-family:"Black Han Sans",sans-serif;font-size:clamp(40px,7vw,72px);line-height:1;margin:0}
+.tag{font-family:"Noto Serif KR",serif;font-size:clamp(40px,7vw,72px);line-height:1;margin:0}
 .wom ol{margin:16px 0 0;padding-left:20px;color:var(--ink2)}
 .wom ol li{margin:6px 0}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
@@ -175,9 +176,9 @@ html[data-mt] body{top:0!important}
 @media(max-width:900px){.hero.kw{grid-template-columns:minmax(0,1fr);gap:24px}.kw-stage{order:-1}.kw-frame{max-height:none;width:min(100%,300px)}.kw-say{font-size:15px}.kw-mascot svg{width:72px;height:72px}}
 @media(prefers-reduced-motion:reduce){.kw-mascot svg{animation:none}}
 .brand{display:inline-flex;align-items:baseline;gap:10px}
-.kon{font-family:"Gothic A1",sans-serif;font-weight:800;font-size:13px;letter-spacing:.12em;padding:3px 9px;border-radius:999px;background:var(--ink);color:var(--paper)}
+.kon{font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;font-size:13px;letter-spacing:.12em;padding:3px 9px;border-radius:999px;background:var(--ink);color:var(--paper)}
 .kon i{font-style:normal;color:#F2C76E}
-.kon2{display:inline-block;vertical-align:middle;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:.34em;letter-spacing:.1em;padding:.35em .8em;border:2px solid var(--ink);border-radius:999px;color:var(--ink);margin-left:.4em}
+.kon2{display:inline-block;vertical-align:middle;font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;font-size:.34em;letter-spacing:.1em;padding:.35em .8em;border:2px solid var(--ink);border-radius:999px;color:var(--ink);margin-left:.4em}
 .kw-snd{white-space:nowrap;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:999px;padding:12px 20px;font-weight:800;font-size:15px;background:rgba(255,255,255,.92);color:#14213D;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .kw-snd[hidden]{display:none}
 .kw-mute{position:absolute;right:14px;top:100px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:15px;cursor:pointer}
@@ -185,14 +186,14 @@ html[data-mt] body{top:0!important}
 .bmark{border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;border-radius:50%}
 .bmark img{width:34px;height:34px;display:block;transition:transform .4s}
 .bmark:hover img{transform:rotate(-18deg) scale(1.06)}
-.kon{display:inline-flex;align-items:center;gap:5px;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:13px;letter-spacing:.06em;color:#13306B;padding:3px 10px 3px 5px;border:1.5px solid #DDE3EE;border-radius:999px;background:#fff}
+.kon{display:inline-flex;align-items:center;gap:5px;font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;font-size:13px;letter-spacing:.06em;color:#13306B;padding:3px 10px 3px 5px;border:1.5px solid #DDE3EE;border-radius:999px;background:#fff}
 .kon b{color:#CD2E3A}.kon i{font-style:normal;color:#0047A0}
 .kon img{width:20px;height:auto}
-.kon2{display:inline-flex;align-items:center;gap:.25em;vertical-align:middle;font-family:"Gothic A1",sans-serif;font-weight:800;font-size:.34em;letter-spacing:.06em;padding:.25em .8em .25em .35em;border:2px solid #DDE3EE;border-radius:999px;color:#13306B;background:#fff;margin-left:.4em}
+.kon2{display:inline-flex;align-items:center;gap:.25em;vertical-align:middle;font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:800;font-size:.34em;letter-spacing:.06em;padding:.25em .8em .25em .35em;border:2px solid #DDE3EE;border-radius:999px;color:#13306B;background:#fff;margin-left:.4em}
 .kon2 u{text-decoration:none;color:#CD2E3A}.kon2 img{width:1.5em;height:auto}
 dialog.bstory{background:var(--paper);color:var(--ink);width:min(640px,94vw);padding:28px 28px 22px}
 .bstory img{width:120px;height:120px;display:block;margin:0 auto 10px}
-.bstory h2{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:30px;margin:0 0 4px;text-align:center}
+.bstory h2{font-family:"Noto Serif KR",serif;font-weight:900;font-size:30px;margin:0 0 4px;text-align:center}
 .bstory h3{font-size:15px;margin:18px 0 6px;letter-spacing:.04em}
 .bstory p,.bstory li{font-size:15px;line-height:1.65;color:var(--ink2);margin:0}
 .bstory ul{margin:0;padding-left:18px}
@@ -200,12 +201,29 @@ dialog.bstory{background:var(--paper);color:var(--ink);width:min(640px,94vw);pad
 .bstory .msg{margin-top:16px;padding:14px 16px;background:var(--soft);border-left:4px solid #CD2E3A;color:var(--ink);font-weight:700}
 .bstory .x{display:block;margin:18px auto 0;border:2px solid var(--ink);background:none;border-radius:10px;padding:8px 22px;font-weight:800;cursor:pointer;color:var(--ink)}
 
+.bmark img{width:auto;height:40px;display:block;transition:transform .3s}
+.bmark:hover img{transform:scale(1.03)}
+.hero.kw h1{letter-spacing:-.03em;font-weight:900}
+.hero h1 .en{font-family:"Pretendard Variable",Pretendard,sans-serif;font-weight:300;letter-spacing:.18em}
+body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;letter-spacing:-.005em}
+section.blk h2{font-weight:900;letter-spacing:-.02em}
+.kw-voice{margin:18px 0 0;max-width:640px}
+.kw-voice h3{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--ink2);letter-spacing:.02em}
+.kw-vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.kw-vc{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper)}
+.kw-vc .t{display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px}
+.kw-vc .t svg{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
+.kw-vc small{color:var(--ink2);font-size:12px}
+.kw-vc .b{display:flex;gap:6px}
+.kw-vc button{flex:1;min-height:34px;border:1px solid var(--line);border-radius:8px;background:var(--soft);font-weight:700;font-size:12.5px;cursor:pointer;color:var(--ink)}
+.kw-vc button.on{background:#CD2E3A;color:#fff;border-color:#CD2E3A}
+.kw-vc button:hover{border-color:var(--ink)}
 </style>
 </head>
 <body>
 <a class="sr" href="#news">본문 바로가기</a>
 <header class="top"><div class="wrap">
-  <span class="brandrow notranslate" translate="no"><button type="button" class="bmark" id="kwBrandBtn" aria-label="한류지금 마크 이야기 · About the mark"><img src="brand/hallyu-mark-96.png" alt="" width="34" height="34"></button><a class="brand" href="#top">한류지금</a><span class="kon"><img src="brand/koreaon-mark-96.png" alt="" width="20" height="19">KOREA <b>ON</b><i>.art</i></span></span>
+  <span class="brandrow notranslate" translate="no"><button type="button" class="bmark" id="kwBrandBtn" aria-label="한류지금 마크 이야기 · About the mark"><img src="brand/hallyu-lockup.png" alt="한류지금" width="154" height="43"></button><span class="kon"><img src="brand/koreaon-mark-96.png" alt="" width="20" height="19">KOREA <b>ON</b><i>.art</i></span></span>
   <nav class="main" aria-label="메뉴">
     <a href="#news" data-t="navNews">소식</a><a href="#videos" data-t="navVideos">영상</a><a href="#fans" data-t="navFans">팬 이야기</a><a href="#try" data-t="navTry">체험</a><a href="#share" data-t="navShare">함께 퍼뜨리기</a><a href="#saved" data-t="navSaved">저장함</a>
   </nav>
@@ -239,6 +257,7 @@ dialog.bstory{background:var(--paper);color:var(--ink);width:min(640px,94vw);pad
     <input id="q" type="search" autocomplete="off" enterkeyhint="search">
     <button type="submit" data-t="searchBtn">찾기</button>
   </form>
+  <div class="kw-voice notranslate" translate="no" id="kwVoice" role="group" aria-label="12개국 번역·목소리 안내 · Translate and listen"></div>
   <div class="stripe" aria-hidden="true" id="stripe"></div>
   <div class="chips" id="chips" role="group" aria-label="분야"></div>
   <p class="updated" id="updated" aria-live="polite"></p>
@@ -517,15 +536,15 @@ function drawCard(){
  var go=function(){
   g.fillStyle='#FFFFFF';g.fillRect(0,0,1080,1350);
   CATS.forEach(function(c,i){g.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--'+c.k).trim()||'#14213D';g.fillRect(i*67.5,0,68,28)});
-  g.fillStyle='#4B5670';g.font='600 44px "Gothic A1", sans-serif';g.fillText(lang==='ko'?'나의 한국어 이름':'My Korean name',90,200);
-  g.fillStyle=col;g.font='360px "Black Han Sans", sans-serif';var w=g.measureText(n[0]).width;var s=Math.min(1,900/w);g.save();g.translate(90,620);g.scale(s,s);g.fillText(n[0],0,0);g.restore();
-  g.fillStyle='#14213D';g.font='800 64px "Gothic A1", sans-serif';g.fillText(n[1],90,780);
-  g.fillStyle='#4B5670';g.font='400 52px "Gothic A1", sans-serif';g.fillText(lang==='ko'?'뜻: '+n[3]+' ('+n[2]+')':'means “'+n[2]+'”',90,860);
-  g.fillStyle='#14213D';g.font='120px "Black Han Sans", sans-serif';g.fillText('#HallyuNow',90,1160);
-  g.fillStyle='#4B5670';g.font='600 40px "Gothic A1", sans-serif';g.fillText('gipax.kr/kwave',90,1250);
+  g.fillStyle='#4B5670';g.font='600 44px "Pretendard Variable",Pretendard, sans-serif';g.fillText(lang==='ko'?'나의 한국어 이름':'My Korean name',90,200);
+  g.fillStyle=col;g.font='900 360px "Noto Serif KR", sans-serif';var w=g.measureText(n[0]).width;var s=Math.min(1,900/w);g.save();g.translate(90,620);g.scale(s,s);g.fillText(n[0],0,0);g.restore();
+  g.fillStyle='#14213D';g.font='800 64px "Pretendard Variable",Pretendard, sans-serif';g.fillText(n[1],90,780);
+  g.fillStyle='#4B5670';g.font='400 52px "Pretendard Variable",Pretendard, sans-serif';g.fillText(lang==='ko'?'뜻: '+n[3]+' ('+n[2]+')':'means “'+n[2]+'”',90,860);
+  g.fillStyle='#14213D';g.font='900 120px "Noto Serif KR", sans-serif';g.fillText('#HallyuNow',90,1160);
+  g.fillStyle='#4B5670';g.font='600 40px "Pretendard Variable",Pretendard, sans-serif';g.fillText('gipax.kr/kwave',90,1250);
   cv.toBlob(function(b){nmBlob=b;var img=$('nmImg');img.src=URL.createObjectURL(b);img.alt=(lang==='ko'?'나의 한국어 이름 카드: ':'My Korean name card: ')+n[0];img.style.display='block';$('nmBtns').hidden=false},'image/png');
  };
- (document.fonts&&document.fonts.load?Promise.all([document.fonts.load('360px "Black Han Sans"'),document.fonts.load('800 64px "Gothic A1"')]).catch(function(){}):Promise.resolve()).then(go);
+ (document.fonts&&document.fonts.load?Promise.all([document.fonts.load('900 360px "Noto Serif KR"'),document.fonts.load('800 64px "Pretendard Variable",Pretendard')]).catch(function(){}):Promise.resolve()).then(go);
 }
 $('nmSave').onclick=function(){if(!nmBlob)return;var a=document.createElement('a');a.href=URL.createObjectURL(nmBlob);a.download='hallyunow-name-'+nmPick[0][1]+'.png';document.body.appendChild(a);a.click();a.remove()};
 $('nmShare').onclick=function(){
@@ -582,6 +601,6 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-팝·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=18" defer></script>
-<script src="welcome.js?v=20261212f" defer></script>
+<script src="welcome.js?v=20261212g" defer></script>
 </body>
 </html>

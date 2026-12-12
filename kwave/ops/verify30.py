@@ -81,7 +81,7 @@ with sync_playwright() as p:
           const q=s=>document.querySelector(s), qa=s=>[...document.querySelectorAll(s)];
           const noName=qa('button,a[href]').filter(e=>e.offsetParent!==null&&!(e.getAttribute('aria-label')||e.innerText.trim()||e.title||(e.querySelector('img[alt]:not([alt=""])'))));
           return {ov:document.documentElement.scrollWidth>innerWidth,
-            flags:qa('.fl-row button').length, flagLbl:qa('.fl-row button').every(b=>b.innerText.trim().length>1),
+            flags:qa('.fl-row button').length, vsay:qa('#kwVoice [data-say]').length, vtr:qa('#kwVoice [data-tr]').length, flagLbl:qa('.fl-row button').every(b=>b.innerText.trim().length>1),
             rail:qa('#kwRail button').length, first:(q('#kwVid').currentSrc||'').split('/').pop().split('?')[0],
             pp:!!q('#kwPP[aria-label]'), mute:!!q('#kwMute'), snd:!!q('#kwSnd'),
             mark:(q('.bmark img')||{}).naturalWidth||0, kon:!!q('.kon')&&!!q('.kon2'),
@@ -107,7 +107,7 @@ d, m = res["d"], res["m"]
 ok(17, "스크립트 오류 없음(1280·390)", not d["errs"] and not m["errs"], d["errs"][:1] + m["errs"][:1])
 ok(18, "가로 넘침 없음(1280)", not d["ov"])
 ok(19, "가로 넘침 없음(390 휴대폰)", not m["ov"])
-ok(20, "국기 13개·이름 표시", d["flags"] == 13 and d["flagLbl"])
+ok(20, "국기 13개·찾기 창 밑 12개국 번역·목소리 안내", d["flags"] == 13 and d["flagLbl"] and d["vsay"] == 12 and d["vtr"] == 12 and all(os.path.isfile(ROOT + "/voice/kw%02d.mp3" % i) for i in range(1, 13)))
 ok(21, "영상 목록 12개", d["rail"] == 12)
 ok(22, "첫 화면 영어 인사 영상(kw01)", d["first"] == "kw01.mp4", d["first"])
 ok(23, "멈춤·소리 버튼", d["pp"] and d["mute"] and d["snd"])
