@@ -4,7 +4,7 @@
 - 팬 이야기: 해외 팬 커뮤니티(레딧) 주간 인기 글 제목
 제목·출처·날짜·원문 링크(영상은 영상 번호)만 저장한다. 본문·사진은 가져오지 않는다(저작권·초상권).
 결과: kwave/data/kfeed.json"""
-import datetime as dt, email.utils, json, os, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import datetime as dt, email.utils, urllib.error, json, os, re, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
 KST = dt.timezone(dt.timedelta(hours=9))
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -123,6 +123,15 @@ def fan_videos(key):
             for it in items:
                 s = it["snippet"]
                 vids.setdefault(cat, []).append({"t": s["title"][:140], "c": s["channelTitle"][:40], "v": it["id"]["videoId"], "d": s["publishedAt"][:10]})
+        except urllib.error.HTTPError as ex:
+            try:
+                err = json.loads(ex.read()).get("error", {})
+                why = (err.get("errors") or [{}])[0].get("reason", "") + " / " + err.get("message", "")[:120]
+            except Exception:
+                why = ""
+            print(f"팬 영상 {cat}: 실패 {ex.code} {why}")
+            if ex.code in (400, 403):
+                break
         except Exception as ex:
             print(f"팬 영상 {cat}: 실패 {type(ex).__name__}")
     return vids
