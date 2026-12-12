@@ -150,7 +150,10 @@ def fan_talk():
 
 TAGS = {"kpop": ["kpop"], "drama": ["kdrama"], "food": ["koreanfood"], "beauty": ["kbeauty"], "culture": ["korea", "hangul"],
         "travel": ["seoul", "koreatravel"], "webtoon": ["webtoon"], "film": ["koreanfilm", "koreancinema"], "fashion": ["kfashion"],
-        "language": ["learnkorean", "korean"], "books": ["koreanliterature"], "music": ["koreanmusic"]}
+        "language": ["learnkorean", "koreanlanguage"], "books": ["koreanliterature"], "music": ["koreanmusic"]}
+
+
+SPAM = re.compile(r"sponsor|exhibitor|giveaway|discount|promo|coupon|buy now|shop now|for sale|onlyfans|crypto|nft|casino|bet", re.I)
 
 
 def plain(h):
@@ -175,6 +178,8 @@ def fediverse():
                     if dt.datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")) < since:
                         continue
                     t = plain(p.get("content"))
+                    if p.get("language") not in ("en", "ko", None) or t.count("#") > 6 or SPAM.search(t):
+                        continue
                     if len(t) < 25:
                         continue
                     talk.setdefault(cat, []).append({"t": t[:140] + ("…" if len(t) > 140 else ""), "s": "#" + tag,
