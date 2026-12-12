@@ -1,7 +1,7 @@
 """GIP 패밀리 25곳 실사이트 30가지 검증 — GitHub Actions에서 실행.
 결과: ops/audit25/report.md, report.json
 """
-import json, os, re, time, urllib.request, urllib.parse, datetime as dt
+import json, os, re, signal, time, urllib.request, urllib.parse, datetime as dt
 from playwright.sync_api import sync_playwright
 
 SITES = [
@@ -79,10 +79,14 @@ def run():
         for name, url, kind in SITES:
             res = {"name": name, "url": url, "checks": {}, "notes": {}}
             ck = res["checks"]
+            def _to(*a):
+                raise TimeoutError("site timeout 150s")
+            signal.signal(signal.SIGALRM, _to); signal.alarm(150)
+            print("start", name, flush=True)
             try:
                 for w in (1280, 390):
                     ctx = b.new_context(viewport={"width": w, "height": 900}, user_agent=UA["User-Agent"] + (" Mobile" if w == 390 else ""))
-                    pg = ctx.new_page(); errs = []; req_bytes = [0]; http_reqs = []
+                    pg = ctx.new_page(); pg.set_default_timeout(30000); errs = []; req_bytes = [0]; http_reqs = []
                     pg.on("console", lambda m: errs.append(m.text[:160]) if m.type == "error" else None)
                     pg.on("pageerror", lambda e: errs.append("JS: " + str(e)[:160]))
                     pg.on("response", lambda r: (req_bytes.__setitem__(0, req_bytes[0] + int(r.headers.get("content-length", "0") or 0))))
@@ -145,6 +149,7 @@ def run():
                                 "noalt": D["noalt"], "nameless": D["nameless"], "unlabeled": D["unlabeled"], "h1": D["h1"], "title": D["title"], "desclen": len(D["desc"]), "over390": res["over390"]}
             except Exception as e:
                 res["error"] = str(e)[:300]
+            signal.alarm(0)
             res["score"] = sum(ck.values())
             out.append(res)
             print(name, res.get("score"), "/30", flush=True)
