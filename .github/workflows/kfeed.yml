@@ -1,0 +1,21 @@
+name: kfeed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"   # 6시간마다
+permissions:
+  contents: write
+concurrency:
+  group: kfeed
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ops/kfeed/fetch.py
+      - name: commit
+        run: |
+          git config user.name "gip-kfeed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add kwave/data/kfeed.json
+          git diff --cached --quiet || (git commit -m "한류지금 자동 수집 $(date -u +%F)" && git pull --rebase -q && git push)
