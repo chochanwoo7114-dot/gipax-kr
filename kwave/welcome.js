@@ -97,6 +97,7 @@
   }
 
   /* ---------- 자동 번역(구글 웹사이트 번역기, 무료) ---------- */
+  if (!isMT && /googtrans=/.test(document.cookie)) clearCookie();
   if (isMT) {
     document.cookie = "googtrans=/en/" + cur[0] + "; path=/";
     var g = document.createElement("div"); g.id = "gt_el"; g.hidden = true; document.body.appendChild(g);
@@ -143,7 +144,6 @@
       pp.textContent = playing ? "❚❚" : "▶";
       pp.setAttribute("aria-label", playing ? "Pause" : "Play");
     });
-    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) { playing = false; pp.textContent = "▶"; pp.setAttribute("aria-label", "Play"); pp.setAttribute("aria-pressed", "true"); }
     setClip(idx);
   }
 
