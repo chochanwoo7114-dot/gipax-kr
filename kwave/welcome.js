@@ -183,13 +183,15 @@
   if (vg) {
     var KO = base === "ko" && !isMT;
     var aud = null, onBtn = null;
-    vg.innerHTML = "<h3>" + (KO ? "나라를 고르면 번역하고, 그 나라 말로 안내해 드려요" : "Pick a country: translate this page, or listen to a welcome in that language") + "</h3><div class=\"kw-vg\">" +
+    vg.innerHTML = "<h3>" + (KO ? "🌐 국기를 눌러 번역 · 🔊 그 나라 말로 안내" : "🌐 Tap a flag to translate · 🔊 listen in that language") +
+      (base !== "ko" || isMT ? ' <button type="button" class="kback" data-tr="ko">한국어</button>' : "") + "</h3><div class=\"kw-vg\">" +
       LANGS.slice(1).map(function (l, i) {
-        return '<div class="kw-vc" lang="' + l[0] + '"><span class="t">' + flag(l[2]) + l[1] + '</span><small>' + (KO ? CLIP[i][0] : CLIP[i][1]) + '</small><span class="b">' +
-          '<button type="button" data-say="' + i + '" aria-pressed="false" aria-label="' + l[1] + ' ' + (KO ? "목소리 안내 듣기" : "listen") + '">🔊 ' + (KO ? "듣기" : "Listen") + '</button>' +
-          '<button type="button" data-tr="' + l[0] + '" aria-label="' + l[1] + ' ' + (KO ? "으로 번역" : "translate") + '">' + (KO ? "번역" : "Translate") + "</button></span></div>";
+        return '<div class="kw-vc" lang="' + l[0] + '"><span class="t" title="' + l[1] + '">' + flag(l[2]) + l[1] + '</span><span class="b">' +
+          '<button type="button" data-say="' + i + '" aria-pressed="false" aria-label="' + l[1] + ' — ' + (KO ? "목소리 안내 듣기" : "listen") + '">🔊</button>' +
+          '<button type="button" data-tr="' + l[0] + '" aria-label="' + l[1] + ' — ' + (KO ? "이 언어로 번역" : "translate") + '">🌐</button></span></div>';
       }).join("") + "</div>";
     vg.addEventListener("click", function (e) {
+      var fl = e.target.closest(".kw-vc .t"); if (fl) { go(fl.parentNode.getAttribute("lang")); return; }
       var t = e.target.closest("button"); if (!t) return;
       if (t.hasAttribute("data-tr")) { go(t.getAttribute("data-tr")); return; }
       var i = +t.getAttribute("data-say");

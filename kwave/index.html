@@ -240,15 +240,17 @@ body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;letter-sp
 section.blk h2{font-weight:900;letter-spacing:-.02em}
 .kw-voice{margin:18px 0 0;max-width:640px}
 .kw-voice h3{margin:0 0 8px;font-size:14px;font-weight:700;color:var(--ink2);letter-spacing:.02em}
-.kw-vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.kw-vc{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper)}
-.kw-vc .t{display:flex;align-items:center;gap:7px;font-weight:700;font-size:14px}
-.kw-vc .t svg{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
-.kw-vc small{color:var(--ink2);font-size:12px}
-.kw-vc .b{display:flex;gap:6px}
-.kw-vc button{flex:1;min-height:34px;border:1px solid var(--line);border-radius:8px;background:var(--soft);font-weight:700;font-size:12.5px;cursor:pointer;color:var(--ink)}
+.flags[hidden]{display:none}
+.kw-voice h3 .kback{margin-left:8px;font-size:12px;font-weight:700;color:var(--ink);text-decoration:underline;background:none;border:0;cursor:pointer;padding:0}
+.kw-vg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.kw-vc{display:flex;flex-direction:column;align-items:center;gap:5px;border:1px solid var(--line);border-radius:12px;padding:8px 4px 6px;background:var(--paper);min-width:0}
+.kw-vc .t{cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:700;font-size:12px;line-height:1.15;text-align:center;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kw-vc .t svg{width:36px;height:24px;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
+.kw-vc .b{display:flex;gap:3px;width:100%}
+.kw-vc button{flex:1;min-width:0;min-height:30px;border:1px solid var(--line);border-radius:7px;background:var(--soft);font-weight:700;font-size:13px;cursor:pointer;color:var(--ink);padding:0}
 .kw-vc button.on{background:#CD2E3A;color:#fff;border-color:#CD2E3A}
 .kw-vc button:hover{border-color:var(--ink)}
+@media(max-width:480px){.kw-vg{gap:4px}.kw-vc{padding:6px 2px 4px;border-radius:9px}.kw-vc .t{font-size:10.5px}.kw-vc .t svg{width:30px;height:20px}.kw-vc button{font-size:11px;min-height:26px}}
 </style>
 </head>
 <body>
@@ -262,7 +264,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
     <button type="button" data-set="ko" aria-pressed="true">한국어</button><button type="button" data-set="en" aria-pressed="false">EN</button>
   </div>
 </div></header>
-<div class="flags"><div class="wrap" id="kwFlags"></div></div>
+<div class="flags" hidden><div class="wrap" id="kwFlags"></div></div>
 <div class="wrap" id="top">
 <main>
 <section class="hero kw" aria-labelledby="h">
@@ -657,6 +659,6 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 </script>
 <script>window.GIP_LEAD={"after":"#saved","site":"kwave","title":"한류 소식을 좋아할 친구에게 보내 주세요","share":"K-pop·드라마·웹툰·뷰티·의료까지, 한국 소식과 영상을 한국어·영어로 한곳에서 볼 수 있어요.","more":{"label":"가입 없이 쓰는 무료 도구 모음","href":"https://globalinvestpartner.com/free/"}}</script><script src="/gip-lead.js" defer></script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=18" defer></script>
-<script src="welcome.js?v=20261212i" defer></script>
+<script src="welcome.js?v=20261212j" defer></script>
 </body>
 </html>
