@@ -161,41 +161,40 @@ def shorts_videos(key):
     return out
 
 
-def etoday_kculture():
-    """경제투데이(e-today.kr) 엔터/K-컬쳐 섹션(S1N63) 최신 기사 — 자사 매체, 제목·요약·사진·링크."""
-    out = []
-    for host in ("https://www.e-today.kr", "https://cms.e-today.kr"):
-        try:
-            page = get(host + "/news/articleList.html?sc_section_code=S1N63&view_type=sm").decode("utf-8", "replace")
-        except Exception as ex:
-            print(f"경제투데이 {host}: 실패 {type(ex).__name__}")
+def etoday_kculture(old=None):
+    """경제투데이(e-today.kr) 엔터/K-컬쳐 기사 — 공개 목록에서는 섹션 필터가 안 먹어서,
+    전체 RSS의 최근 기사 본문 메타(article:section)를 확인해 '엔터 / K-컬쳐'만 고릅니다. 자사 매체."""
+    strip = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
+    found = []
+    try:
+        root = ET.fromstring(get("https://www.e-today.kr/rss/allArticle.xml"))
+    except Exception as ex:
+        print(f"경제투데이 RSS: 실패 {type(ex).__name__}")
+        root = None
+    items = root.findall(".//item")[:120] if root is not None else []
+    for it in items:
+        link = (it.findtext("link") or "").replace("http://", "https://")
+        idx = re.search(r"idxno=(\d+)", link)
+        if not idx:
             continue
-        box = page.split('id="section-list"', 1)[-1].split("</ul>", 1)[0]
-        for li in re.findall(r"<li[^>]*>(.*?)</li>", box, re.S):
-            m = re.search(r'<h4[^>]*class="[^"]*titles[^"]*"[^>]*>.*?<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', li, re.S)
-            if not m:
-                continue
-            idx = re.search(r"idxno=(\d+)", m.group(1))
-            if not idx:
-                continue
-            img = re.search(r'<img[^>]+src="([^"]+)"', li)
-            lead = re.search(r'<p[^>]*class="[^"]*lead[^"]*"[^>]*>(.*?)</p>', li, re.S)
-            d = re.search(r"(\d{4}[.-]\d{2}[.-]\d{2})(?:\s+(\d{2}:\d{2}))?", li)
-            strip = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
-            im = img.group(1) if img else ""
-            if im.startswith("/"):
-                im = "https://www.e-today.kr" + im
-            out.append({"t": strip(m.group(2))[:140], "s": strip(lead.group(1) if lead else "")[:180],
-                        "u": "https://www.e-today.kr/news/articleView.html?idxno=" + idx.group(1),
-                        "img": im if im.startswith("https://") else "",
-                        "d": (d.group(1).replace(".", "-") + (" " + d.group(2) if d.group(2) else "")) if d else ""})
-            if len(out) >= 12:
-                break
-        if out:
-            break
-    print(f"경제투데이 K-컬쳐: {len(out)}건")
-    return out
-
+        try:
+            pg = get(link, timeout=15).decode("utf-8", "replace")
+        except Exception:
+            continue
+        sec = re.search(r'article:section"\s+content="([^"]+)"', pg) or re.search(r'content="([^"]+)"\s+property="article:section"', pg)
+        if not sec or "K-컬" not in sec.group(1):
+            continue
+        img = re.search(r'property="og:image"\s+content="([^"]+)"', pg) or re.search(r'content="([^"]+)"\s+property="og:image"', pg)
+        found.append({"t": strip(it.findtext("title"))[:140], "s": strip(it.findtext("description"))[:180],
+                      "u": "https://www.e-today.kr/news/articleView.html?idxno=" + idx.group(1),
+                      "img": img.group(1) if img and img.group(1).startswith("https://") else "",
+                      "d": (it.findtext("pubDate") or "")[:16], "keep": 1})
+    seen, out = set(), []
+    for x in sorted(found + (old or []), key=lambda z: z.get("d", ""), reverse=True):
+        if x["u"] not in seen:
+            seen.add(x["u"]); out.append(x)
+    print(f"경제투데이 K-컬쳐: 새로 {len(found)}건, 보관 {len(out[:12])}건 (확인 {len(items)}건)")
+    return out[:12]
 
 def fan_talk():
     talk = {}
@@ -310,7 +309,7 @@ def main():
         fans.setdefault(c, []).extend(lst)
     data["fans"] = fans or old.get("fans", {})
     try:
-        et = etoday_kculture()
+        et = etoday_kculture([x for x in old.get("etoday", []) if x.get("keep")])
     except Exception as ex:
         print(f"경제투데이: 실패 {type(ex).__name__}"); et = []
     data["etoday"] = et or old.get("etoday", [])
