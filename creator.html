@@ -1376,8 +1376,8 @@ main>section.gaxt,section.gaxt{max-width:1600px;margin:14px auto 10px;padding:0 
 </section>
 <section class="sec" id="estimator" data-corner="estimator" data-search-title="요금 계산기">
 <div class="u-wrap">
-<div class="sec-head"><p class="eyebrow">요금 계산</p><div><h2>요금 계산기</h2><p>과정과 코칭 횟수를 고르면 예상 금액이 나옵니다. 출시 전 예시 가격이며, 과정 범위를 정한 뒤 확정합니다.</p></div></div>
-<div class="vt-est"><form id="estForm" onsubmit="return false"><label><span>12주 과정 · 390,000원/명</span><input type="number" min="0" max="999" value="1" data-p="390000" data-u="명" aria-label="12주 과정 수량"></label><label><span>주간 첨삭(월) · 190,000원/개월</span><input type="number" min="0" max="999" value="0" data-p="190000" data-u="개월" aria-label="주간 첨삭(월) 수량"></label><label><span>1:1 상품 설계 · 150,000원/회</span><input type="number" min="0" max="999" value="0" data-p="150000" data-u="회" aria-label="1:1 상품 설계 수량"></label></form><div class="vt-est-out" aria-live="polite"><p class="mono">예상 금액(부가세 별도)</p><b id="estTotal">0원</b><p id="estNote"></p><a class="pg-btn" href="#consult" id="estAsk">이 견적으로 상담</a></div></div>
+<div class="sec-head"><p class="eyebrow">요금 계산</p><div><h2>요금 계산기</h2><p>과정과 코칭 횟수를 고르면 예상 금액이 나옵니다. 확정 가격(2026-12-13)이며, 과정 범위를 정한 뒤 확정합니다.</p></div></div>
+<div class="vt-est"><form id="estForm" onsubmit="return false"><label><span>12주 과정 · 199,000원/명</span><input type="number" min="0" max="999" value="1" data-p="199000" data-u="명" aria-label="12주 과정 수량"></label><label><span>주간 첨삭(월) · 190,000원/개월</span><input type="number" min="0" max="999" value="0" data-p="190000" data-u="개월" aria-label="주간 첨삭(월) 수량"></label><label><span>1:1 상품 설계 · 150,000원/회</span><input type="number" min="0" max="999" value="0" data-p="150000" data-u="회" aria-label="1:1 상품 설계 수량"></label></form><div class="vt-est-out" aria-live="polite"><p class="mono">예상 금액(부가세 별도)</p><b id="estTotal">0원</b><p id="estNote"></p><a class="pg-btn" href="#consult" id="estAsk">이 견적으로 상담</a></div></div>
 </div>
 </section>
 <!--gip-req--><section class="sec" id="req" data-corner="req" data-search-title="요청서 한 장 주문 — 견적·미팅 없이 정찰가로" aria-labelledby="rq-h-creator">
@@ -1397,7 +1397,7 @@ main>section.gaxt,section.gaxt{max-width:1600px;margin:14px auto 10px;padding:0 
 <label class="rq-ck"><input type="checkbox" name="r"> 급행 — 기한 절반(+30%)</label>
 <div class="rq-sum"><span>예상 금액(부가세 별도)</span><b id="rq-t-creator">-</b></div><button type="submit">요청서 보내기</button><p id="rq-m-creator" role="status" class="rq-nt"></p></form></div>
 <table aria-label="권리와 사용 범위"><tr><th>항목</th><th>기준</th></tr><tr><td>저작권·사용권</td><td>저작권은 제작자(GIP)에 남고, 사용권은 선택한 '쓰실 곳' 범위에서 의뢰인에게 드립니다. 범위를 넘는 사용은 추가 계약이 필요합니다.</td></tr><tr><td>포트폴리오</td><td>의뢰인이 공개를 원하지 않으면 요청서에 적어 주세요. 기본은 비공개입니다.</td></tr><tr><td>못 맡는 요청</td><td>허위 후기, 남의 저작물 베끼기, 실존 인물 사칭, 의료·금융 효과 약속은 수락하지 않습니다.</td></tr></table>
-<p class="rq-nt">출시 전 예시 가격입니다. 결제는 제작자 수락 메일을 받은 뒤 안내 링크로 진행합니다. 이 페이지는 입력값을 서버에 저장하지 않습니다.</p></div>
+<p class="rq-nt">확정 가격입니다(2026-12-13). 결제는 제작자 수락 메일을 받은 뒤 안내 링크로 진행합니다. 이 페이지는 입력값을 서버에 저장하지 않습니다.</p></div>
 <script>(function(){var k='creator',f=document.getElementById('rq-f-'+k),t=document.getElementById('rq-t-'+k);function cur(){return document.querySelector('input[name="rq-m-'+k+'"]:checked')}
 function calc(){var m=cur(),p=+m.value*(+f.u.value)*(f.r.checked?1.3:1);p=Math.round(p/100)*100;t.textContent=p.toLocaleString('ko-KR')+'원';return p}
 document.querySelectorAll('input[name="rq-m-'+k+'"]').forEach(function(i){i.addEventListener('change',calc)});f.addEventListener('input',calc);calc();
@@ -1407,8 +1407,8 @@ location.href='mailto:news@globalinvestpartner.com?subject='+encodeURIComponent(
 </section><!--/gip-req-->
 <section class="sec" id="pricing" data-corner="pricing" data-search-title="세 가지 요금제">
 <div class="u-wrap">
-<div class="sec-head"><p class="eyebrow">요금제</p><div><h2>세 가지 요금제</h2><p>출시 전 예시 가격입니다. 과정 회차와 코칭 범위를 문서로 정한 뒤 확정합니다.</p></div></div>
-<div class="vt-tiers"><article class=""><h3>혼자</h3><b>390,000원</b><p>12주 온라인 과정</p><a href="#consult" data-svc="혼자 요금제">혼자 상담</a></article><article class="best"><h3>함께</h3><b>월 190,000원</b><p>과정 + 주간 첨삭</p><a href="#consult" data-svc="함께 요금제">함께 상담</a></article><article class=""><h3>출간</h3><b>상담</b><p>전자책 출간 연결(INTELCORE 북스)</p><a href="#consult" data-svc="출간 요금제">출간 상담</a></article></div>
+<div class="sec-head"><p class="eyebrow">요금제</p><div><h2>세 가지 요금제</h2><p>확정 가격입니다(2026-12-13). 과정 회차와 코칭 범위를 문서로 정한 뒤 확정합니다.</p></div></div>
+<div class="vt-tiers"><article class=""><h3>혼자</h3><b>199,000원</b><p>12주 온라인 과정</p><a href="#consult" data-svc="혼자 요금제">혼자 상담</a></article><article class="best"><h3>함께</h3><b>월 190,000원</b><p>과정 + 주간 첨삭</p><a href="#consult" data-svc="함께 요금제">함께 상담</a></article><article class=""><h3>출간</h3><b>상담</b><p>전자책 출간 연결(INTELCORE 북스)</p><a href="#consult" data-svc="출간 요금제">출간 상담</a></article></div>
 </div>
 </section>
 <section class="sec" id="risks" data-corner="risks" data-search-title="내 이름을 걸 때 지킬 것 — 크리에이터 5원칙">
