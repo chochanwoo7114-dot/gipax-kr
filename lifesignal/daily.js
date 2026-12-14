@@ -551,6 +551,6 @@ window.SALMUI_DAILY = { LOG: [
     var w = wrapOf(sec), ref = w.querySelector('.sd-restools'); if (ref) w.insertBefore(box, ref); else w.appendChild(box);
   }
 
-  function run() { safe(style); [readingSteps, weekGanzhi, nowSijin, dayCardImage, askHelper, majorProgress, keywordQuiz, tarotCalendar].forEach(safe); }
+  function run() { safe(style); [readingSteps, weekGanzhi, nowSijin, dayCardImage, askHelper, majorProgress, keywordQuiz].forEach(safe); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
