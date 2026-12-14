@@ -289,7 +289,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
         <label class="md-agree"><input type="checkbox" required> [필수] 리포트 작성·발송을 위해 이름·생년월일시·성별·전화번호·이메일 수집·이용에 동의합니다(보관: 발송 후 1년 또는 삭제 요청 시까지).</label>
         <label class="md-agree"><input type="checkbox" required> [필수] 디지털 콘텐츠는 리포트 생성 후 청약철회가 제한되며, 도사는 AI 가상 캐릭터이고 리포트는 AI 생성 참고용임을 확인했습니다.</label>
         <p id="p1Msg" class="small" style="color:#ffb4a8;min-height:1.2em"></p>
-        <button class="btn" type="submit" id="p1Pay">1,000원 결제하고 리포트 받기</button>
+        <button class="btn" type="submit" id="p1Pay">무료로 리포트 받기 (정가 1,000원 · 결제 연결 전 무료)</button>
         <div id="p1Done"></div>
       </form>
     </div>
@@ -314,7 +314,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
     <label class="md-agree"><input type="checkbox" required> [필수] 풀이 작성·발송을 위한 이름·꿈 내용·전화번호·이메일 수집·이용에 동의합니다(보관: 발송 후 1년 또는 삭제 요청 시까지).</label>
     <label class="md-agree"><input type="checkbox" required> [필수] 디지털 콘텐츠는 생성 후 청약철회가 제한되며, 풀이는 AI가 생성한 참고용임을 확인했습니다.</label>
     <p id="drMsg" class="small" style="color:#b3261e;min-height:1.2em"></p>
-    <button class="btn" type="submit">3,000원 결제하고 꿈 해몽 받기</button>
+    <button class="btn" type="submit">무료로 꿈 해몽 받기 (정가 3,000원 · 결제 연결 전 무료)</button>
     <div id="drDone"></div>
   </form>
 </div></section>
@@ -334,7 +334,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
     <label class="md-agree"><input type="checkbox" required> [필수] 리포트 작성·발송을 위한 이름·생년월일시·성별·전화번호·이메일 수집·이용에 동의합니다(보관: 발송 후 1년 또는 삭제 요청 시까지).</label>
     <label class="md-agree"><input type="checkbox" required> [필수] 디지털 콘텐츠는 생성 후 청약철회가 제한되며, 풀이는 AI가 생성한 참고용임을 확인했습니다.</label>
     <p id="tjMsg" class="small" style="color:#b3261e;min-height:1.2em"></p>
-    <button class="btn" type="submit">5,000원 결제하고 토정비결 받기</button>
+    <button class="btn" type="submit">무료로 토정비결 받기 (정가 5,000원 · 결제 연결 전 무료)</button>
     <div id="tjDone"></div>
   </form>
 </div></section>
@@ -354,7 +354,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
     <label class="md-agree"><input type="checkbox" required> [필수] 리포트 작성·발송을 위한 이름·생년월일시·성별·전화번호·이메일 수집·이용에 동의합니다(보관: 발송 후 1년 또는 삭제 요청 시까지).</label>
     <label class="md-agree"><input type="checkbox" required> [필수] 디지털 콘텐츠는 생성 후 청약철회가 제한되며, 풀이는 AI가 생성한 참고용임을 확인했습니다.</label>
     <p id="dmMsg" class="small" style="color:#b3261e;min-height:1.2em"></p>
-    <button class="btn" type="submit">10,000원 결제하고 이달의 운세 받기</button><div id="dmDone"></div>
+    <button class="btn" type="submit">무료로 이달의 운세 받기 (정가 10,000원 · 결제 연결 전 무료)</button><div id="dmDone"></div>
   </form>
 </div></section>
 <section data-view="home" class="band tj-sec" id="full100" style="background:linear-gradient(160deg,#2a070c,#4a0f18);color:#f6e7d6"><div class="wrap tj-grid">
@@ -372,7 +372,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
     <label class="md-agree"><input type="checkbox" required> [필수] 리포트 작성·발송을 위한 이름·생년월일시·성별·전화번호·이메일 수집·이용에 동의합니다(보관: 발송 후 1년 또는 삭제 요청 시까지).</label>
     <label class="md-agree"><input type="checkbox" required> [필수] 디지털 콘텐츠는 생성 후 청약철회가 제한되며, 풀이는 AI가 생성한 참고용임을 확인했습니다.</label>
     <p id="f100Msg" class="small" style="color:#b3261e;min-height:1.2em"></p>
-    <button class="btn" type="submit">99,000원 결제하고 100쪽 리포트 신청</button><div id="f100Done"></div>
+    <button class="btn" type="submit">무료로 100쪽 리포트 신청 (정가 99,000원 · 결제 연결 전 무료)</button><div id="f100Done"></div>
   </form>
 </div></section>
 
@@ -1503,7 +1503,7 @@ const M = [
 function avatar(m, i, big) {
   const [name,,,, ,, robe, hair, beard, skin] = m;
   const hairC = i % 3 === 0 ? '#e8e4df' : i % 3 === 1 ? '#2b2220' : '#5a4237';
-  const id = 'a' + i + (big ? 'b' : '');
+  const id = 'a' + i + (big ? 'b' : '') + '_' + (avatar.n = (avatar.n || 0) + 1);
   let H = '';
   if (hair === 0) H = `<circle cx="100" cy="58" r="20" fill="${hairC}"/><path d="M58 96c0-30 18-46 42-46s42 16 42 46c-8-14-22-20-42-20s-34 6-42 20z" fill="${hairC}"/><rect x="92" y="40" width="16" height="5" rx="2" fill="#e9b949"/>`;
   if (hair === 1) H = `<path d="M60 92c0-26 18-40 40-40s40 14 40 40c-10-10-24-14-40-14s-30 4-40 14z" fill="${hairC}"/><ellipse cx="100" cy="62" rx="60" ry="9" fill="#1b1b1b" opacity=".92"/><path d="M78 62c0-22 10-34 22-34s22 12 22 34z" fill="#1b1b1b" opacity=".92"/>`;
@@ -1812,7 +1812,8 @@ function zShow(){ const i = ZS.indexOf($('#zSel').value); $('#zTxt').textContent
 $('#zSel').addEventListener('change', zShow); zShow();
 
 /* ---------- 사주 계산·결과 ---------- */
-let chart = null, report = null, unlocked = false;
+const FREE_OPEN = true; /* PG 결제창 등록 전 전체 무료 공개 — 결제 연결 후 false */
+let chart = null, report = null, unlocked = FREE_OPEN;
 const EC = ['#2e8b57','#d0392b','#b8860b','#8a8f97','#1f5aa8'];
 function recommend(c) {
   const tg = c.tenGodCount, sum = k => k.reduce((a,b)=>a+(tg[b]||0),0);
@@ -1851,7 +1852,7 @@ $('#sajuForm').addEventListener('submit', e => {
   const tv = $('#fTime').value, g = document.querySelector('input[name=g]:checked').value;
   const [h, mi] = tv ? tv.split(':').map(Number) : [null, null];
   chart = S.calcChart({ year: y, month: m, day: d, hour: h, minute: mi, gender: g, name: $('#fName').value.trim() });
-  unlocked = false;
+  unlocked = FREE_OPEN;
   try { localStorage.setItem('chilsung_input', JSON.stringify({ n: $('#fName').value, d: $('#fDate').value, t: tv, g })); } catch (_) {}
   renderResult();
   $('#result').scrollIntoView();
@@ -1871,9 +1872,10 @@ function openCheckout(i) {
   <div class="opt"><label><input type="radio" name="pm" checked> 카드</label><label><input type="radio" name="pm"> 카카오페이</label><label><input type="radio" name="pm"> 토스페이</label></div>
   <label style="display:flex;gap:8px;align-items:flex-start;font-size:14px"><input type="checkbox" id="agree" style="width:20px;height:20px"> 디지털 콘텐츠는 리포트 생성 후 청약철회가 제한됨을 확인했고, AI 생성 콘텐츠임에 동의합니다.</label>
   <div class="note">PG(카페24·토스페이먼츠) 결제창이 연결될 자리입니다. 결제 승인 웹훅이 오면 자동으로 리포트가 생성·발송됩니다. 지금은 실결제가 일어나지 않습니다.</div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" id="payBtn">${p[3] ? won(p[3]) + ' 결제하기' : '입점 신청하기'}</button><button class="btn ghost" type="button" data-close>닫기</button></div><p id="payMsg" class="small"></p>`;
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" id="payBtn">${FREE_OPEN && p[3] ? '무료로 전체 리포트 열기' : (p[3] ? won(p[3]) + ' 결제하기' : '입점 신청하기')}</button><button class="btn ghost" type="button" data-close>닫기</button></div><p id="payMsg" class="small"></p>`;
   modal.classList.add('on');
   $('#payBtn').addEventListener('click', () => {
+    if (FREE_OPEN && p[3]) { if (!chart) { closeModal(); $('#home').scrollIntoView(); return; } unlocked = true; renderResult(); showReport(); return; }
     if (!$('#agree').checked) { $('#payMsg').textContent = '청약철회 제한·AI 생성 고지에 동의해 주세요.'; return; }
     $('#payMsg').innerHTML = '결제 모듈 연결 전입니다. 운영자 미리보기로 전체 리포트를 열어 볼 수 있습니다. <button class="btn ghost" type="button" id="demoOpen" style="margin-top:8px">운영자 미리보기로 열기</button>';
     $('#demoOpen').addEventListener('click', () => { if (!chart) { closeModal(); $('#home').scrollIntoView(); return; } unlocked = true; renderResult(); showReport(); });
@@ -2153,7 +2155,7 @@ $('#nGo').addEventListener('click', () => {
   for (const o of out) { if (c1[o.a[1]] || (c2[o.b[1]] || 0) >= 2) continue; c1[o.a[1]] = 1; c2[o.b[1]] = (c2[o.b[1]] || 0) + 1; pick.push(o); if (pick.length === 10) break; }
   const max = pick[0].score, E = S.ELEM;
   const row = (o, i) => { const s = Math.round(78 + (o.score / max) * 20 - i * 0.6);
-    return `<div class="box ${i >= 3 ? 'lock' : ''}"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3 style="margin:0">${i + 1}. ${esc(sur[0] + o.name)} <span style="font-family:'Gowun Batang',serif">${sur[1]}${o.hj}</span></h3><b style="color:var(--red);font-size:22px">${s}점</b></div>
+    return `<div class="box ${(!FREE_OPEN && i >= 3) ? 'lock' : ''}"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3 style="margin:0">${i + 1}. ${esc(sur[0] + o.name)} <span style="font-family:'Gowun Batang',serif">${sur[1]}${o.hj}</span></h3><b style="color:var(--red);font-size:22px">${s}점</b></div>
     <p>${o.a[1]}(${esc(o.a[4])} ${o.a[0]}, ${E[o.a[3]]}) + ${o.b[1]}(${esc(o.b[4])} ${o.b[0]}, ${E[o.b[3]]}) — 사주 용신 ${E[yong]}${[o.a[3], o.b[3]].includes(yong) ? '을(를) 직접 채워 주는 이름' : [o.a[3], o.b[3]].includes(mom) ? '을(를) 생해 주는 기운으로 돕는 이름' : '과 조화를 이루는 이름'}입니다.
 발음 오행 ${E[o.pe[0]]}→${E[o.pe[1]]}→${E[o.pe[2]]} (${o.f.join(' · ')}) · 수리 ${o.g4.map(x => `${x[0]} ${x[1]}수 ${x[2] ? '길' : '흉'}`).join(' · ')}</p></div>`; };
   $('#nOut').innerHTML = `<div class="box"><h3>사주 요약</h3><p>${c.animal}띠 · 일간 ${esc(c.dayMaster)} · ${c.strength} · 용신 <b>${E[yong]}(${S.ELEM_H[yong]})</b> · 오행 ${c.elements.map((v, i) => E[i] + v).join(' ')}${sd.y !== y || sd.m !== m || sd.d !== d ? ` · 양력 ${sd.y}.${sd.m}.${sd.d}` : ''}</p></div>` +
@@ -2856,19 +2858,19 @@ const PL = (() => {
     try { const L = JSON.parse(localStorage.getItem('salmui_outbox') || '[]'); L.unshift({ at: new Date().toISOString(), product: fd.get('_p'), name, email, phone, birth: `${sol.y}-${sol.m}-${sol.d}` }); localStorage.setItem('salmui_outbox', JSON.stringify(L.slice(0, 20))); } catch (x) {}
     return { name, email, c };
   }
-  const pend = (box, label, fn) => { box.innerHTML = `<p class="note" style="margin:10px 0;color:#4a3410">지팍스 PG(카드·카카오페이·토스페이) 결제창이 이 자리에 연결됩니다. 지금은 결제 모듈 연결 전이라 실제 결제가 일어나지 않습니다.</p><button class="btn" type="button">${label}</button>`; box.querySelector('button').onclick = fn; };
+  const pend = (box, label, fn) => { box.innerHTML = `<p class="note" style="margin:10px 0;color:#4a3410">🎁 결제창(PG) 연결 전까지 전체 무료 공개 중입니다. 결제 없이 바로 풀이를 보여 드립니다.</p><button class="btn" type="button">${label}</button>`; box.querySelector('button').onclick = fn; if (FREE_OPEN) fn(); };
   // 이달의 띠 종합: 월 선택지(이번 달부터 6개월)
   (() => { const n = new Date(Date.now() + 9 * 3600e3); let y = n.getUTCFullYear(), m = n.getUTCMonth() + 1; const o = []; for (let k = 0; k < 6; k++) { o.push(`<option value="${y}-${m}">${y}년 ${m}월</option>`); m++; if (m > 12) { m = 1; y++; } } $('#dmMonth').innerHTML = o.join(''); })();
   $('#dmForm').addEventListener('submit', e => {
     e.preventDefault(); const fd = new FormData(e.target); fd.set('_p', '이달의 띠 종합 10000원'); const msg = $('#dmMsg'); msg.textContent = '';
     const r = common(fd, msg); if (!r) return; const [Y, M] = String(fd.get('month')).split('-').map(Number);
     const rep = ddiReport(r.name, r.c.pillars.year.branch, Y, M);
-    pend($('#dmDone'), `결제 연결 전 미리보기로 ${M}월 ${ANIM[r.c.pillars.year.branch]}띠 종합 열기`, () => show(rep, r.email, `이달의 띠 종합 · 10,000원`));
+    pend($('#dmDone'), `무료로 ${M}월 ${ANIM[r.c.pillars.year.branch]}띠 종합 열기`, () => show(rep, r.email, `이달의 띠 종합 · 10,000원`));
   });
   $('#f100Form').addEventListener('submit', e => {
     e.preventDefault(); const fd = new FormData(e.target); fd.set('_p', '종합사주 100쪽 99000원'); const msg = $('#f100Msg'); msg.textContent = '';
     const r = common(fd, msg); if (!r) return; const rep = full100Preview(r.c, r.name);
-    pend($('#f100Done'), '결제 연결 전 목차·맛보기 열기', () => show(rep, r.email, '종합사주 100쪽 리포트 · 99,000원'));
+    pend($('#f100Done'), '무료로 목차·맛보기 열기', () => show(rep, r.email, '종합사주 100쪽 리포트 · 99,000원'));
   });
   $('#f100Toc').innerHTML = TOC.map(([t, n], i) => `<li><span>${String(i + 1).padStart(2, '0')}장 ${esc(t)}</span><b>${n}쪽</b></li>`).join('');
   return { monthDdi, ddiReport, TOC };
@@ -2970,8 +2972,8 @@ const TJ = (() => {
     const c = S.calcChart({ year: sol.y, month: sol.m, day: sol.d, hour: h, minute: mi, gender: fd.get('g'), name });
     const rep = report(c, lun, name);
     try { const L = JSON.parse(localStorage.getItem('salmui_outbox') || '[]'); L.unshift({ at: new Date().toISOString(), product: '2027 신년 토정비결 5000원', name, email, phone, birth: `${sol.y}-${sol.m}-${sol.d}` }); localStorage.setItem('salmui_outbox', JSON.stringify(L.slice(0, 20))); } catch (x) {}
-    $('#tjDone').innerHTML = `<p class="note" style="margin:10px 0;color:#4a3410">지팍스 PG(카드·카카오페이·토스페이) 결제창이 이 자리에 연결됩니다. 지금은 결제 모듈 연결 전이라 실제 결제가 일어나지 않습니다.</p><button class="btn" type="button" id="tjPrev">결제 연결 전 미리보기로 토정비결 열기 (괘 ${rep.code})</button>`;
-    $('#tjPrev').onclick = () => open(rep, email);
+    $('#tjDone').innerHTML = `<p class="note" style="margin:10px 0;color:#4a3410">🎁 결제창(PG) 연결 전까지 전체 무료 공개 중입니다. 결제 없이 바로 풀이를 보여 드립니다.</p><button class="btn" type="button" id="tjPrev">무료로 토정비결 열기 (괘 ${rep.code})</button>`;
+    $('#tjPrev').onclick = () => open(rep, email); if (FREE_OPEN) $('#tjPrev').click();
   });
   return { gwae, report };
 })();
@@ -3030,7 +3032,7 @@ const P1 = (() => {
   }
   function pick(k) {
     sel = k; renderPicker();
-    $('#p1Sel').textContent = AREAS[k].n; $('#p1Form').hidden = false; $('#p1Pay').textContent = `${AREAS[k].n} 1,000원 결제하고 리포트 받기`;
+    $('#p1Sel').textContent = AREAS[k].n; $('#p1Form').hidden = false; $('#p1Pay').textContent = `무료로 ${AREAS[k].n} 리포트 받기 (정가 1,000원 · 결제 연결 전 무료)`;
   }
   function openReport(rep, email) {
     const txt = [rep.title, '', ...rep.secs.map(s => `■ ${s.t}\n${s.b}`), '', rep.note, '— 삶의 신호 · 운영 지팍스(GIPAX) · 고객센터 02-783-3114'].join('\n');
@@ -3054,8 +3056,8 @@ const P1 = (() => {
     const c = S.calcChart({ year: sol.y, month: sol.m, day: sol.d, hour: h, minute: mi, gender: fd.get('g'), name });
     const rep = deep(c, sel);
     try { const L = JSON.parse(localStorage.getItem('salmui_outbox') || '[]'); L.unshift({ at: new Date().toISOString(), product: '1000원 ' + AREAS[sel].n, name, email, phone, birth: `${sol.y}-${sol.m}-${sol.d}` }); localStorage.setItem('salmui_outbox', JSON.stringify(L.slice(0, 20))); } catch (x) {}
-    $('#p1Done').innerHTML = `<p class="note" style="margin:10px 0">지팍스 PG(카드·카카오페이·토스페이) 결제창이 이 자리에 연결됩니다. 지금은 결제 모듈 연결 전이라 실제 결제가 일어나지 않습니다.</p><button class="btn" type="button" id="p1Prev">결제 연결 전 미리보기로 ${AREAS[sel].n} 리포트 열기</button>`;
-    $('#p1Prev').onclick = () => openReport(rep, email);
+    $('#p1Done').innerHTML = `<p class="note" style="margin:10px 0">🎁 결제창(PG) 연결 전까지 전체 무료 공개 중입니다. 결제 없이 바로 풀이를 보여 드립니다.</p><button class="btn" type="button" id="p1Prev">무료로 ${AREAS[sel].n} 리포트 열기</button>`;
+    $('#p1Prev').onclick = () => openReport(rep, email); if (FREE_OPEN) $('#p1Prev').click();
   });
   // 다른 GIP 홈페이지 위젯에서 #pay1000-money 처럼 들어오면 해당 운을 미리 선택
   const fromHash = () => { const m = location.hash.match(/^#pay1000-(biz|health|love|money)$/); if (m) { pick(m[1]); setTimeout(() => $('#pay1000').scrollIntoView(), 0); } };
@@ -3316,7 +3318,7 @@ function ruleAnswer(q, c) {
 }
 async function talk(q) {
   q = (q || '').trim(); if (!q) return;
-  if (cUsed >= 3) { addMsg('안내', '무료 상담 3회를 모두 쓰셨습니다. AI 도사 음성 상담 30분권으로 이어서 물어보세요.'); openCheckout(PX.voice30); return; }
+  if (!FREE_OPEN && cUsed >= 3) { addMsg('안내', '무료 상담 3회를 모두 쓰셨습니다. AI 도사 음성 상담 30분권으로 이어서 물어보세요.'); openCheckout(PX.voice30); return; }
   const mi = +$('#cM').value, m = M[mi], c = cChart(); addMsg('나', q, true); $('#cIn').value = '';
   const out = addMsg(m[0], '…'); cUsed++; store.set('chilsung_consult_used', cUsed);
   let answer = '';
@@ -3360,7 +3362,7 @@ $('#cCross').addEventListener('click', async () => {
 /* 리포트 모달·스튜디오에 AI 생성 버튼 */
 document.addEventListener('click', async e => {
   if (e.target.id === 'aiExpand') {
-    const b = e.target, pre = sheet.querySelector('pre'); if (!AI.sample) { b.textContent = '이 화면에서는 AI 확장을 쓸 수 없어 결제 후 메일로 받아 보실 수 있습니다'; openCheckout(PX.aiReport); return; }
+    const b = e.target, pre = sheet.querySelector('pre'); if (!AI.sample) { b.textContent = '이 화면에서는 AI 확장을 쓸 수 없어 기본 전체 리포트로 무료 열람하실 수 있습니다'; openCheckout(PX.aiReport); return; }
     b.disabled = true; b.textContent = 'AI 도사가 쓰는 중…';
     try { const r = await AI.sample(S.buildLLMPrompt(chart, { name: M[0][0], tone: M[0][5] }, { name: P[0][0], pages: 8 }) + '\n이번에는 화면용으로 A4 2쪽 분량만 작성.', { modelTier: 'default', onText: ({ text }) => { pre.textContent = text; } }); pre.textContent = r.text; b.textContent = 'AI 확장 완료'; }
     catch (_) { b.disabled = false; b.textContent = '다시 시도'; }
@@ -3480,7 +3482,10 @@ document.addEventListener('click', e => { const a = e.target.closest('[data-ci]'
 </body>
 </html>
 
-<script id="gip-m4-script">(function(){function run(){if(window.innerWidth>540||document.documentElement.dataset.gipM4)return;var secs=[].slice.call(document.querySelectorAll('section.gbw[id^="gip-banners-"]'));if(!secs.length)return;document.documentElement.dataset.gipM4='1';var items=[];secs.forEach(function(s){[].slice.call(s.querySelectorAll('ul>li')).forEach(function(li){items.push(li)})});var groups=[];for(var i=0;i<items.length;i+=3)groups.push(items.slice(i,i+3));var tpl=secs[0];var skip=/gbw|gip-syn39|gip-hook39|gip-lang|gip-alert/;var cand=[].slice.call(document.querySelectorAll('body>*,main>*,body>div>*,body>div>main>*')).filter(function(el){if(/^(SCRIPT|STYLE|LINK|NOSCRIPT|HEADER|NAV)$/.test(el.tagName))return false;if(skip.test((el.className&&el.className.baseVal===undefined?el.className:'')+' '+el.id))return false;if(el.closest&&el.closest('.gbw,#gip-syn39'))return false;var r=el.getBoundingClientRect();return r.height>40&&getComputedStyle(el).position!=='fixed'&&getComputedStyle(el.parentNode).display!=='grid'&&getComputedStyle(el.parentNode).display!=='flex'});var Y=function(el){return el.getBoundingClientRect().bottom+window.scrollY};var H=document.documentElement.scrollHeight;var syn=document.getElementById('gip-syn39');var limit=syn?syn.getBoundingClientRect().top+window.scrollY:H;var anchors=[];var n=groups.length;for(var k=0;k<n;k++){var t=limit*(k+0.6)/(n+0.2);var best=null,bd=1e12;cand.forEach(function(el){var y=Y(el);if(y>limit)return;var d=Math.abs(y-t);if(anchors.indexOf(el)<0&&d<bd){bd=d;best=el}});anchors.push(best)}secs.forEach(function(s){s.parentNode&&s.parentNode.removeChild(s)});groups.forEach(function(g,k){var ns=tpl.cloneNode(true);ns.id='gip-banners-m'+(k+1);var u=ns.querySelector('ul');u.innerHTML='';g.forEach(function(li){u.appendChild(li)});var lab=ns.querySelector('.gbw-k small');if(lab)lab.textContent=(k+1)+'/'+n;var a=anchors[k];if(a&&a.parentNode)a.parentNode.insertBefore(ns,a.nextSibling);else if(syn)syn.parentNode.insertBefore(ns,syn);else document.body.appendChild(ns)});}if(document.readyState==='complete')run();else window.addEventListener('load',run);})();</script></body></html>
+<style id="gbw-m4-grid">@media (max-width:768px){html[data-gip-m4] section.gbw[id^="gip-banners-m"] ul{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;overflow:visible!important;flex-wrap:initial!important;padding:0!important}
+html[data-gip-m4] section.gbw[id^="gip-banners-m"] li{width:auto!important;min-width:0!important;max-width:none!important;flex:none!important}
+html[data-gip-m4] section.gbw[id^="gip-banners-m"] a{height:156px!important}}</style>
+<script id="gip-m4-script">(function(){function run(){if(window.innerWidth>768||document.documentElement.dataset.gipM4)return;var secs=[].slice.call(document.querySelectorAll('section.gbw[id^="gip-banners-"]'));if(!secs.length)return;document.documentElement.dataset.gipM4='1';var items=[];secs.forEach(function(s){[].slice.call(s.querySelectorAll('ul>li')).forEach(function(li){items.push(li)})});var groups=[];for(var i=0;i<items.length;i+=4)groups.push(items.slice(i,i+4));var tpl=secs[0];var skip=/gbw|gip-syn39|gip-hook39|gip-lang|gip-alert/;var cand=[].slice.call(document.querySelectorAll('body>*,main>*,body>div>*,body>div>main>*')).filter(function(el){if(/^(SCRIPT|STYLE|LINK|NOSCRIPT|HEADER|NAV)$/.test(el.tagName))return false;if(skip.test((el.className&&el.className.baseVal===undefined?el.className:'')+' '+el.id))return false;if(el.closest&&el.closest('.gbw,#gip-syn39'))return false;var r=el.getBoundingClientRect();return r.height>40&&getComputedStyle(el).position!=='fixed'&&getComputedStyle(el.parentNode).display!=='grid'&&getComputedStyle(el.parentNode).display!=='flex'});var Y=function(el){return el.getBoundingClientRect().bottom+window.scrollY};var H=document.documentElement.scrollHeight;var syn=document.getElementById('gip-syn39');var limit=syn?syn.getBoundingClientRect().top+window.scrollY:H;var anchors=[];var n=groups.length;for(var k=0;k<n;k++){var t=limit*(k+0.6)/(n+0.2);var best=null,bd=1e12;cand.forEach(function(el){var y=Y(el);if(y>limit)return;var d=Math.abs(y-t);if(anchors.indexOf(el)<0&&d<bd){bd=d;best=el}});anchors.push(best)}secs.forEach(function(s){s.parentNode&&s.parentNode.removeChild(s)});groups.forEach(function(g,k){var ns=tpl.cloneNode(true);ns.id='gip-banners-m'+(k+1);var u=ns.querySelector('ul');u.innerHTML='';g.forEach(function(li){u.appendChild(li)});var lab=ns.querySelector('.gbw-k small');if(lab)lab.textContent=(k+1)+'/'+n;var a=anchors[k];if(a&&a.parentNode)a.parentNode.insertBefore(ns,a.nextSibling);else if(syn)syn.parentNode.insertBefore(ns,syn);else document.body.appendChild(ns)});}if(document.readyState==='complete')run();else window.addEventListener('load',run);})();</script></body></html>
 <script src="dream.js"></script>
 <script src="talk.js" defer></script>
 <script src="dosa-room.js" defer></script>
@@ -3506,7 +3511,7 @@ document.addEventListener('click', e => { const a = e.target.closest('[data-ci]'
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = '이메일 주소를 다시 확인해 주세요.'; return; }
     const r = DREAM.analyze(dream + ' (' + fd.get('when') + ')');
     try { const L = JSON.parse(localStorage.getItem('salmui_outbox') || '[]'); L.unshift({ at: new Date().toISOString(), product: '꿈 해몽 3,000원', name, phone, email, dream: dream.slice(0, 500), verdict: r.verdict }); localStorage.setItem('salmui_outbox', JSON.stringify(L.slice(0, 20))); } catch (_) {}
-    const head = `<div class="note" style="margin-top:12px">PG(카페24·토스페이먼츠) 결제창이 연결될 자리입니다. 지금은 실결제 없이 운영자 미리보기로 풀이를 보여 드립니다.</div>`;
+    const head = `<div class="note" style="margin-top:12px">🎁 결제창(PG) 연결 전까지 전체 무료 공개 중입니다. 결제 없이 전체 풀이를 보여 드립니다.</div>`;
     const box = document.createElement('div');
     box.className = 'report'; box.style.cssText = 'white-space:pre-wrap;margin-top:12px;padding:16px;border-radius:14px;background:light-dark(#fff,#221a30);border:1px solid #7b5cc455';
     out.innerHTML = head; out.append(box);
@@ -3526,4 +3531,47 @@ document.addEventListener('click', e => { const a = e.target.closest('[data-ci]'
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=26" defer></script>
+<style id="free-open-css">.lock p{filter:none!important;user-select:auto!important}.lock::after{display:none!important}
+#freeBar{position:sticky;top:0;z-index:9999;background:linear-gradient(90deg,#3d0b12,#7a1621);color:#ffe08a;text-align:center;font:700 15px/1.4 "Noto Sans KR",sans-serif;padding:9px 14px;border-bottom:2px solid #e9b949}
+#freeBar b{color:#fff}</style>
+<script>(function(){function go(){if(document.getElementById('freeBar'))return;var d=document.createElement('div');d.id='freeBar';d.setAttribute('role','status');d.innerHTML='🎁 <b>오픈 기념 전체 무료 공개</b> — 결제창 연결 전까지 사주·타로·꿈 해몽·토정비결·100쪽 리포트까지 모두 무료로 보실 수 있습니다';document.body.insertBefore(d,document.body.firstChild);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+<script id="inline-report-tools">(function(){
+function form(el){return el.closest('section')&&el.closest('section').querySelector('form');}
+function attach(box){if(box.dataset.irt)return;var rep=box.querySelector('.report');if(!rep||rep.innerText.length<80)return;box.dataset.irt='1';
+var f=form(box),em=f&&f.querySelector('input[type=email]');var to=em?em.value.trim():'';var title=(rep.innerText.split('\n')[0]||'[삶의 신호] 리포트').replace(/^■\s*/,'').slice(0,60);
+var row=document.createElement('div');row.className='mf-row';
+var a=document.createElement('a');a.className='btn';a.textContent='내 이메일로 보내기';a.href='mailto:'+encodeURIComponent(to)+'?subject='+encodeURIComponent('[삶의 신호] '+title);
+row.appendChild(a);
+var pre=document.createElement('pre');pre.hidden=true;row.appendChild(pre);
+var sync=function(){pre.textContent=rep.innerText;};sync();new MutationObserver(sync).observe(rep,{childList:true,subtree:true,characterData:true});
+box.appendChild(row);}
+function scan(){['drDone','dmDone','f100Done','tjDone','p1Done'].forEach(function(id){var b=document.getElementById(id);if(b)attach(b);});}
+function go(){scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+<style id="mail-fix-css">.mf-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.mf-msg{font-size:13.5px;line-height:1.5;margin:8px 0 0;color:#5a1420;background:#fff6df;border:1px solid #e9b949;border-radius:10px;padding:8px 10px}.mf-msg:empty{display:none}
+@media print{body *{visibility:hidden!important}#sheet,#sheet *{visibility:visible!important}#sheet{position:absolute!important;left:0;top:0;width:100%;max-height:none!important;overflow:visible!important}#sheet .btn,#sheet .mf-row,#sheet .mf-msg,#sheet button{display:none!important}}</style>
+<script id="mail-fix">/* 리포트 '내 이메일로 보내기' 안정화: 긴 mailto 링크가 휴대폰에서 검색창으로 새는 문제 차단 */
+(function(){
+function fullText(a){var box=a.closest('#sheet,.modal,section,form,div')||document;var pre=(a.closest('#sheet')||box).querySelector('pre');var h=(a.closest('#sheet')||box).querySelector('h2');var t=pre?pre.innerText:'';if(h&&t.indexOf(h.innerText)<0)t=h.innerText+'\n\n'+t;return t.trim();}
+function parse(href){var u=href.slice(7),q=u.indexOf('?'),to=decodeURIComponent(q<0?u:u.slice(0,q)),p={};if(q>=0)u.slice(q+1).split('&').forEach(function(kv){var i=kv.indexOf('=');if(i>0){try{p[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1));}catch(e){p[kv.slice(0,i)]=kv.slice(i+1);}}});return{to:to,subject:p.subject||'[삶의 신호] 리포트',body:p.body||''};}
+function shortMail(m,full){var b=(full||m.body).slice(0,600);b+='\n\n…(메일에는 앞부분만 담겼습니다. 전체 리포트는 삶의 신호 화면의 「파일로 저장」·「인쇄·PDF」·「복사」로 보관하세요.)\n— 삶의 신호 · 고객센터 02-783-3114';return 'mailto:'+encodeURIComponent(m.to)+'?subject='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(b);}
+function msgBox(a){var host=a.closest('#sheet')||a.parentNode;var el=host.querySelector('.mf-msg');if(!el){el=document.createElement('p');el.className='mf-msg';el.setAttribute('aria-live','polite');(a.parentNode.parentNode||host).insertBefore(el,a.parentNode.nextSibling);}return el;}
+function save(name,txt){try{var bl=new Blob(['﻿'+txt],{type:'text/plain;charset=utf-8'});var u=URL.createObjectURL(bl);var l=document.createElement('a');l.href=u;l.download=name.replace(/[\\/:*?"<>|]/g,' ').slice(0,60)+'.txt';document.body.appendChild(l);l.click();setTimeout(function(){URL.revokeObjectURL(u);l.remove();},1500);return true;}catch(e){return false;}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a)return;e.preventDefault();e.stopPropagation();
+var m=parse(a.getAttribute('href')),full=fullText(a)||m.body,msg=msgBox(a);
+var useShare=navigator.share&&/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+if(useShare){navigator.share({title:m.subject,text:full}).then(function(){msg.textContent='공유 창에서 메일(지메일·네이버 메일 등)을 고르면 전체 리포트가 본문에 들어갑니다.';}).catch(function(err){if(err&&err.name==='AbortError'){msg.textContent='보내기를 취소했습니다.';return;}openMail();});return;}
+openMail();
+function openMail(){var url=shortMail(m,full);var w=null;try{w=window.open(url,'_blank','noopener');}catch(x){}if(!w){try{window.location.href=url;}catch(x){}}
+try{navigator.clipboard&&navigator.clipboard.writeText(full).catch(function(){});}catch(x){}
+msg.innerHTML='메일 앱이 열리면 받는 사람(<b>'+(m.to||'본인 주소').replace(/</g,'&lt;')+'</b>)을 확인하고 보내 주세요. 전체 리포트는 클립보드에 복사해 두었으니 메일 본문에 붙여 넣으셔도 됩니다. 메일 앱이 없다면 「파일로 저장」을 눌러 주세요.';}
+},true);
+/* 리포트 창마다 파일 저장·인쇄 버튼 추가 */
+function enhance(root){[].forEach.call((root||document).querySelectorAll('a[href^="mailto:"]'),function(a){if(a.dataset.mf)return;a.dataset.mf='1';a.setAttribute('role','button');a.removeAttribute('target');
+var row=a.parentNode;var sv=document.createElement('button');sv.type='button';sv.className='btn ghost';sv.textContent='파일로 저장';sv.onclick=function(){var t=fullText(a),m=parse(a.getAttribute('href'));var ok=save(m.subject,t);msgBox(a).textContent=ok?'리포트를 텍스트 파일로 저장했습니다(다운로드 폴더).':'저장이 막혀 있습니다. 「복사」를 눌러 보관해 주세요.';};
+var pr=document.createElement('button');pr.type='button';pr.className='btn ghost';pr.textContent='인쇄·PDF';pr.onclick=function(){try{window.print();}catch(x){msgBox(a).textContent='이 화면에서는 인쇄가 막혀 있습니다. 「파일로 저장」을 이용해 주세요.';}};
+if(a.nextSibling)row.insertBefore(sv,a.nextSibling);else row.appendChild(sv);if(a.closest('#sheet'))row.insertBefore(pr,sv.nextSibling);});}
+function go(){enhance(document);new MutationObserver(function(ms){ms.forEach(function(x){if(x.addedNodes.length)enhance(x.target);});}).observe(document.body,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();</script>
 </body></html>
