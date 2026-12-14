@@ -27,7 +27,8 @@
   ];
   var D = document, $ = function (id) { return D.getElementById(id); };
   var E = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
-  var src = function (t, w) { return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(t) + '?width=' + (w || 640); };
+  var U = {};
+  var src = function (t, w) { var u = U[t]; if (u) return w <= 330 ? u.replace(/\/960px-/, '/250px-') : u; return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(t) + '?width=' + (w <= 330 ? 250 : 960); };
   var page = function (t) { return 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(t.replace(/ /g, '_')); };
   var ALL = []; S.forEach(function (s, si) { s[2].forEach(function (t, pi) { ALL.push({ s: si, p: pi, t: t }); }); });
   var CR = {};
@@ -58,8 +59,6 @@
       '<div class="secs" id="kpSecs" role="group" aria-label="20 themes">' + S.map(function (s, i) { return '<button type="button" data-s="' + i + '" aria-pressed="false">' + E(s[0]) + '</button>'; }).join('') + '</div>' +
       '<div class="roll" aria-hidden="true"><div class="tr" id="kpRoll"></div></div><p class="cr" id="kpCr"></p>';
     fig.appendChild(box);
-    var thumbs = ALL.map(function (o, i) { return '<button type="button" tabindex="-1" data-i="' + i + '"><img src="' + src(o.t, 160) + '" alt="" loading="lazy" width="92" height="58"></button>'; }).join('');
-    $('kpRoll').innerHTML = thumbs + thumbs;
     var cur = -1, flip = false, timer = null;
     function title(t) { return t.replace(/\.(jpe?g)$/i, '').replace(/\s*\(\d{5,}\)|\s*\d{6,}[\s\d-]*|-panoramio.*$| - Flickr.*$/gi, '').replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim(); }
     function show(i) {
@@ -82,22 +81,26 @@
     $('kpSecs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; show(+b.dataset.s * 5); play(); });
     $('kpRoll').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; show(+b.dataset.i); play(); });
     var st = $('kpSt'); st.addEventListener('mouseenter', function () { clearInterval(timer); }); st.addEventListener('mouseleave', play);
-    show(0); play();
     /* 저작자·라이선스 표시 */
     function credits(list) {
-      var u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles=' + encodeURIComponent(list.map(function (t) { return 'File:' + t; }).join('|'));
+      var u = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata|url&iiurlwidth=960&iiextmetadatafilter=Artist|LicenseShortName&titles=' + encodeURIComponent(list.map(function (t) { return 'File:' + t; }).join('|'));
       fetch(u).then(function (r) { return r.json(); }).then(function (j) {
         var n = {}; (j.query.normalized || []).forEach(function (x) { n[x.to] = x.from; });
         Object.values(j.query.pages || {}).forEach(function (p) {
           var m = p.imageinfo && p.imageinfo[0].extmetadata; if (!m) return;
           var key = (n[p.title] || p.title).replace(/^File:/, '');
           var a = D.createElement('div'); a.innerHTML = (m.Artist && m.Artist.value) || '';
+          if (p.imageinfo[0].thumburl) U[key] = p.imageinfo[0].thumburl;
           CR[key] = { a: (a.textContent || 'Unknown author').trim().slice(0, 60), l: (m.LicenseShortName && m.LicenseShortName.value) || '' };
         });
-        if (cur >= 0) { var c = cur; cur = -1; show(c); }
-      }).catch(function () {});
+        done++; if (done === need) start();
+      }).catch(function () { done++; if (done === need) start(); });
     }
-    var ts = ALL.map(function (o) { return o.t; });
+    var ts = ALL.map(function (o) { return o.t; }), done = 0, need = Math.ceil(ts.length / 50), started = false;
+    function start() { if (started) return; started = true;
+      var th = ALL.map(function (o, i) { return '<button type="button" tabindex="-1" data-i="' + i + '"><img src="' + src(o.t, 250) + '" alt="" loading="lazy" width="92" height="58"></button>'; }).join('');
+      $('kpRoll').innerHTML = th + th; show(0); play(); }
+    setTimeout(start, 6000);
     for (var k = 0; k < ts.length; k += 50) credits(ts.slice(k, k + 50));
   }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', mount); else mount();
