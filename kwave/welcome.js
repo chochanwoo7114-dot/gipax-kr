@@ -82,9 +82,10 @@
     location.href = u.href;
   }
 
-  /* 2026-12-14: 공통 상단 국기 띠(GIPTR)와 연결 — 한류지금이 지원하는 언어는 영어 원문 기반 번역으로 이동 */
+  /* 2026-12-14: 공통 상단 국기 띠(GIPTR)와 연결 — 한국어·영어는 한류지금 자체 원문, 나머지 언어는 한국어 원문을 페이지 안에서 바로 번역 */
   window.__kwCur = cur[0];
-  window.__kwGo = function (c) { if (c === cur[0]) return true; if (LANGS.some(function (l) { return l[0] === c; })) { go(c); return true; } return false; };
+  window.__kwGo = function (c) { if (c === 'ko' || c === 'en') { if (c !== cur[0]) go(c); return true; } if (isMT) { go('ko'); try { sessionStorage.setItem('kw_next', c); } catch (e) {} return true; } return false; };
+  try { var nx = sessionStorage.getItem('kw_next'); if (nx && !isMT) { sessionStorage.removeItem('kw_next'); setTimeout(function () { if (window.GIPTR) window.GIPTR.go(nx); }, 1500); } } catch (e) {}
 
   /* ---------- 국기 줄 ---------- */
   var bar = $("kwFlags");
