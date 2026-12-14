@@ -1,6 +1,6 @@
 /* 삶의 신호 · 리포트 플러스 v1 (2026-12-15)
    - 가격대별 리포트 차별화(6단계) + 다시 오고 싶게 만드는 12가지 장치
-   - 벤치마킹: 이용자 평점 상위 서비스의 '구성 방식'만 참고(연간 전략·12개월 액션 캘린더·개운 루틴, 월별 상세·인연 시기, 매일 갱신·운세 캘린더)
+   - 조사: 이용자 평점 상위 서비스의 '구성 방식'만 참고(연간 전략·12개월 액션 캘린더·개운 루틴, 월별 상세·인연 시기, 매일 갱신·운세 캘린더)
      문장·데이터는 베끼지 않고, 고객 생년월일로 만세력 일진을 직접 계산해 삶의 신호 규칙 엔진 문장으로 새로 씁니다.
    - 모든 점수는 전통 명리 규칙(일간 오행 관계·육합·육충)에 따른 참고용이며 의료·투자·법률 판단을 대신하지 않습니다. */
 (function () {
@@ -185,9 +185,22 @@
     var s = D.createElement('section'); s.id = 'rpTiers'; s.className = 'band'; s.setAttribute('data-view', 'home'); s.setAttribute('aria-labelledby', 'rpTiersH');
     var t = TIERS.map(function (x) { return '<div class="rp-t"><small>' + esc(x.p) + ' · ' + esc(x.pg) + '</small><b>' + esc(x.n) + '</b><ul>' + x.inc.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul></div>'; }).join('');
     var w = TWELVE.map(function (x, i) { return '<li><b>' + (i + 1) + '. ' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('');
-    s.innerHTML = '<div class="wrap"><h2 id="rpTiersH">가격대별 리포트 — 값마다 담기는 것이 다릅니다</h2><p class="lead">이용자 평점이 높은 운세 서비스들의 구성 방식(연간 전략·12개월 액션 캘린더·개운 루틴, 월별 상세 풀이, 매일 갱신되는 운세 캘린더)을 참고해, 삶의 신호 만세력 엔진으로 새로 설계했습니다. <b>결제창 연결 전까지 모두 무료 공개 중</b>입니다.</p><div class="rp-ts">' + t + '</div>' +
+    s.innerHTML = '<div class="wrap"><h2 id="rpTiersH">가격대별 리포트 — 값마다 담기는 것이 다릅니다</h2><p class="lead">국내외 최고의 컨텐츠와 시스템을 조사하여, 그 기반 위에 삶의 신호 만세력 엔진으로 더 강력하게 새로 설계했습니다. <b>결제창 연결 전까지 모두 무료 공개 중</b>입니다.</p><div class="rp-ts">' + t + '</div>' +
       '<div class="rp-stamp" id="rpStamp"></div><h3 style="margin-top:22px">다시 찾고 싶은 삶의 신호 — 12가지 장치</h3><ol class="rp-12w">' + w + '</ol></div>';
-    shop.parentNode.insertBefore(s, shop); stamp();
+    shop.parentNode.insertBefore(s, shop); stamp(); weekDosa();
+  }
+  /* 이번 주 도사 — 매주 월요일(한국 시간) 자동 교체, 30인 중 3명 */
+  function weekDosa() {
+    var host = D.getElementById('rpTiers'); if (!host || D.getElementById('rpWeek')) return;
+    var M = window.LS_M; if (!M || !M.length) { setTimeout(weekDosa, 800); return; }
+    var t = kst(), mon = Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate() - ((t.getUTCDay() + 6) % 7));
+    var wk = Math.floor(mon / (7 * 864e5)), pick = [], n = M.length;
+    for (var i = 0; i < 3; i++) pick.push(M[(wk * 3 + i * 7) % n]);
+    var mo = new Date(mon), su = new Date(mon + 6 * 864e5);
+    var box = D.createElement('div'); box.id = 'rpWeek'; box.className = 'rp-week';
+    box.innerHTML = '<h3>이번 주 도사 <small>' + (mo.getUTCMonth() + 1) + '/' + mo.getUTCDate() + '~' + (su.getUTCMonth() + 1) + '/' + su.getUTCDate() + ' · 매주 월요일 새 도사로 바뀝니다</small></h3><div class="rp-wk">' +
+      pick.map(function (m) { return '<a href="#masters"><b>' + esc(m[0]) + '</b><small>' + esc(m[1]) + ' · ' + esc(m[2]) + '</small><span>' + esc(m[4]) + '</span></a>'; }).join('') + '</div>';
+    var w = host.querySelector('.wrap'); (w || host).appendChild(box);
   }
   function stamp() {
     var el = D.getElementById('rpStamp'); if (!el) return;
@@ -228,7 +241,8 @@
     '#rpTiers .rp-ts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.rp-t{border:1px solid var(--line,#e2d3c0);border-radius:14px;padding:12px;background:var(--card,#fff)}.rp-t small{display:block;color:#7a1621;font-weight:700}.rp-t b{display:block;font-size:17px;margin:2px 0}.rp-t ul{margin:6px 0 0;padding-left:18px;font-size:14px}' +
     '.rp-12w{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;padding:0;list-style:none}.rp-12w li{border:1px solid var(--line,#e2d3c0);border-radius:12px;padding:10px;background:var(--card,#fff)}.rp-12w span{display:block;font-size:14px;opacity:.8}' +
     '.rp-stamp{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border:2px solid #e9b949;border-radius:16px;padding:12px 14px;background:light-dark(#fff8e6,#2a1d10)}.rp-stamp span{display:block;font-size:14px}.rp-today{flex-basis:100%}' +
-    '@media(max-width:640px){.rp-12{grid-template-columns:minmax(0,1fr)}.rp-cal{gap:3px}.rp-cal b{font-size:15px}.rp-chk{grid-template-columns:minmax(0,1fr)}}';
+    '.rp-week{margin-top:22px}.rp-week small{font-size:13px;font-weight:400;opacity:.8}.rp-wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.rp-wk a{display:block;border:2px solid #e9b949;border-radius:14px;padding:12px;text-decoration:none;color:inherit;background:light-dark(#fff8e6,#2a1d10)}.rp-wk b{display:block;font-size:18px}.rp-wk small{display:block;color:#7a1621}.rp-wk span{display:block;font-size:14px;margin-top:4px}' +
+    '@media(max-width:640px){.rp-wk{grid-template-columns:minmax(0,1fr)}.rp-12{grid-template-columns:minmax(0,1fr)}.rp-cal{gap:3px}.rp-cal b{font-size:15px}.rp-chk{grid-template-columns:minmax(0,1fr)}}';
   D.head.appendChild(css);
 
   function go() { homeSection(); scan(D); try { new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (x) { if (x.nodeType === 1) { if (x.matches && x.matches('.report')) attach(x); scan(x); } }); }); }).observe(D.body, { childList: true, subtree: true }); } catch (e) {} }

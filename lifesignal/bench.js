@@ -1,4 +1,4 @@
-/* 삶의 신호 — 업계 베스트 20 벤치마킹 & 적용 기능 (2026-12-10) */
+/* 삶의 신호 — 국내외 콘텐츠·시스템 조사 적용 기능 (2026-12-10) */
 (function () {
   'use strict';
   var root = document.getElementById('bench20');
@@ -169,14 +169,14 @@
 
   var stLabel = { live: '오늘 적용', pay: '결제 오픈 후', plan: '준비 중' };
   var h = '';
-  h += '<h2>업계 베스트 20 벤치마킹 — 그들의 비결을 삶의 신호에 담았습니다</h2>';
+  h += '<h2>국내외 최고의 컨텐츠와 시스템을 조사하여 그 기반 위에 더 강력한 삶의 신호를 만들었습니다.</h2>';
   h += '<p class="lead">국내 운세 앱 10곳과 해외 점성술·상담 플랫폼 10곳의 매출·방문자·디자인·상품·서비스·시스템·노하우를 공개 자료로 조사했습니다. 카드를 누르면 자세한 분석과 삶의 신호에 옮긴 내용이 열립니다.</p>';
   h += '<div class="bx-tabs" role="group" aria-label="지역 선택"><button class="bx-tab" data-f="all" aria-pressed="true">전체 20</button><button class="bx-tab" data-f="KR" aria-pressed="false">국내 10</button><button class="bx-tab" data-f="GL" aria-pressed="false">해외 10</button></div>';
   h += '<div class="bx-grid" id="bxGrid"></div>';
-  h += '<h3 class="bx-h">벤치마킹 → 삶의 신호 적용 지도 20</h3><ul class="bx-map">';
+  h += '<h3 class="bx-h">삶의 신호 적용 지도 20</h3><ul class="bx-map">';
   MAP.forEach(function (m) { h += '<li><span class="bx-st st-' + m[2] + '">' + stLabel[m[2]] + '</span><span><b>' + esc(m[0]) + '</b><br><small style="color:var(--mute)">출처: ' + esc(m[1]) + '</small></span></li>'; });
   h += '</ul>';
-  h += '<h3 class="bx-h">지금 바로 써 보세요 — 벤치마킹으로 새로 넣은 무료 기능</h3><div class="bx-tools">';
+  h += '<h3 class="bx-h">지금 바로 써 보세요 — 새로 넣은 무료 기능</h3><div class="bx-tools">';
   h += '<div class="bx-tool" id="bxWelcome"><h3>🎁 첫 방문 웰컴 혜택</h3><p class="s">포스텔러·Kasamba 방식 — 첫 리포트 1개 무료 + 신호 포인트 3,000</p><div class="bx-out"></div></div>';
   h += '<div class="bx-tool" id="bxStamp"><h3>📅 매일 출석 스탬프</h3><p class="s">Keen·점신 방식 — 7일 연속 출석하면 1만 원 상품 무료 쿠폰</p><button class="bx-btn r" type="button">오늘 출석하기</button><div class="bx-stamps"></div><div class="bx-out"></div></div>';
   h += '<div class="bx-tool" id="bxLuck"><h3>🍀 오늘의 신호 한 줄 + 행운 색·숫자</h3><p class="s">Co–Star·점신 방식 — 생일 하나로 오늘의 짧은 신호</p><input type="date" min="1920-01-01" max="2026-12-31" aria-label="생년월일"><br><button class="bx-btn" type="button">오늘의 신호 보기</button><button class="bx-btn r" type="button" data-share>공유 카드 저장</button><div class="bx-out"></div></div>';
