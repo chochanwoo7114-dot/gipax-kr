@@ -143,6 +143,8 @@ async def main():
       rec(f'리포트 플러스 {tid} 구성',bool(r) and r[-1]==f'{tid}:{nb}',str(r[-1:]))
       await close(tp)
     rec('리포트 플러스 시험 중 오류 0',not tp.errs,str(tp.errs[:3]))
+    rec('도사 소개 영상 버튼 30',await tp.evaluate("document.querySelectorAll('#mGrid .dv-btn').length")==30)
+    rec('이번 주 도사 영상 3',await tp.evaluate("document.querySelectorAll('#rpWeek video').length")==3)
     # 토정비결 정밀 리포트(A4 12장 · 10,000원) 시험
     rec('토정비결 오픈 기념 무료 표기 2곳',await tp.evaluate("document.querySelectorAll('.tj-free-badge').length")==2)
     await fill(tp,'tjForm'); await tp.evaluate("document.getElementById('tjForm').requestSubmit()"); await tp.wait_for_timeout(1500)
