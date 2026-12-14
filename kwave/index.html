@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>한류지금 HALLYU NOW · The Korean Wave — 전 세계 팬이 보는 한국, 소식·영상·팬 이야기·체험</title>
 <meta name="claude:search" content="한류지금 HALLYU NOW · KOREA ON.art — K-culture 허브 홈페이지. 13개국 국기로 언어를 고르고, 한복 차림 안내자 12명이 12개 언어로 환영 인사와 K-culture를 소개하는 영상을 봅니다. 한국 소식·팬 영상·팬 이야기·체험 코너가 이어지는 밝은 편집형 사이트.">
-<meta name="description" content="K-pop·드라마·웹툰·영화·푸드·뷰티·의료·여행 등 16개 분야의 한국 소식과 영상, 해외 팬 이야기를 한국어·영어로 한곳에. 오늘의 한국어, 내 한국어 이름 카드, 한류 퀴즈까지 무료로 즐겨 보세요.">
+<meta name="description" content="K-pop·드라마·웹툰·영화·푸드·뷰티·의료·여행 등 24개 분야의 한국 소식과 영상, 해외 팬 이야기를 한국어·영어로 한곳에. 오늘의 한국어, 내 한국어 이름 카드, 한류 퀴즈까지 무료로 즐겨 보세요.">
 <meta name="theme-color" content="#14213D">
 <link rel="canonical" href="https://www.gipax.kr/kwave/">
 <link rel="alternate" hreflang="ko" href="https://www.gipax.kr/kwave/">
@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="ar" href="https://www.gipax.kr/kwave/?lang=en&amp;tl=ar">
 <link rel="alternate" hreflang="x-default" href="https://www.gipax.kr/kwave/?lang=en">
 <meta property="og:title" content="한류지금 HALLYU NOW">
-<meta property="og:description" content="전 세계 팬이 보는 한국 — 16개 분야 소식·영상·팬 이야기·체험을 한곳에">
+<meta property="og:description" content="전 세계 팬이 보는 한국 — 24개 분야 소식·영상·팬 이야기·체험을 한곳에">
 <meta property="og:url" content="https://www.gipax.kr/kwave/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.gipax.kr/kwave/brand/kwave-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
 <style>
 :root{--ink:#14213D;--ink2:#4B5670;--paper:#FFFFFF;--soft:#F5F6FA;--line:#E2E6EE;--focus:#1F4FA8;
 --kpop:#D6264F;--drama:#1F4FA8;--music:#3B3F8F;--food:#C98A00;--beauty:#D2558A;--medical:#0E8A6A;--culture:#B4441E;--travel:#2C8DC9;
---webtoon:#7A3FC2;--film:#5A5A5A;--variety:#E06C1F;--fashion:#A0306E;--game:#2E7D32;--language:#00838F;--books:#6D4C41;--art:#8E7A1F}
+--webtoon:#7A3FC2;--film:#5A5A5A;--variety:#E06C1F;--fashion:#A0306E;--game:#2E7D32;--language:#00838F;--books:#6D4C41;--art:#8E7A1F;--tech:#0B5CAD;--sports:#C62828;--heritage:#8D2F2F;--drinks:#7A5C00;--character:#E65A9A;--study:#1565C0;--design:#37474F;--startup:#00897B}
 @media(prefers-color-scheme:dark){:root{--ink:#EEF1F7;--ink2:#A9B2C4;--paper:#0F1626;--soft:#172036;--line:#26314A;--focus:#8FB3FF}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -73,7 +73,7 @@ nav.main a:hover{background:var(--soft);color:var(--ink)}
 .search input:focus{outline:none}
 .search:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--focus) 40%,transparent)}
 .search button{border:0;background:var(--ink);color:var(--paper);padding:0 18px;font-weight:800;cursor:pointer}
-.stripe{display:grid;grid-template-columns:repeat(16,1fr);height:12px;margin:28px 0 0}
+.stripe{display:grid;grid-template-columns:repeat(24,1fr);height:12px;margin:28px 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
 .chips button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
 .chips button i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
@@ -510,12 +510,20 @@ var CATS=[
  ['game','K-games','K-games','광고 없는 무료 금융 게임','Ad-free money games','https://www.fingame.kr/'],
  ['language','Korean','Korean','우리 아이 금융 감각 1분 진단','1-minute money-sense check for kids','https://kidsmoneyai.com/'],
  ['books','K-books','K-books','부모님 자서전 질문 20','20 questions for a family memoir','https://www.gipax.kr/onelifebook'],
- ['art','K-art','K-art','콘텐츠방앗간 — 쇼츠 제목 만들기','Make Shorts titles','https://baroapp.kr/apps/shorts/']
+ ['art','K-art','K-art','콘텐츠방앗간 — 쇼츠 제목 만들기','Make Shorts titles','https://baroapp.kr/apps/shorts/'],
+ ['tech','K-tech','K-tech','우리 회사 AI 전환 준비도 무료 진단','Free AI-readiness check for your company','https://www.gipax.kr/'],
+ ['sports','K-sports','K-sports','게임으로 배우는 금융 감각 — 무료 한 판','Learn money sense with a free game','https://www.fingame.kr/'],
+ ['heritage','K-heritage','K-heritage','우리 가족 이야기를 책으로 — 질문 20','Turn family stories into a book — 20 questions','https://www.gipax.kr/onelifebook'],
+ ['drinks','K-drinks','K-drinks','가입 없이 쓰는 무료 도구 모음','Free tools, no sign-up','https://globalinvestpartner.com/free/'],
+ ['character','K-character','K-character','콘텐츠방앗간 — 이번 달 글감 무료','Free content ideas this month','https://www.gipax.kr/content'],
+ ['study','Study in Korea','Study in Korea','환율·생활비 무료 계산기','Free calculators: exchange & living costs','https://baroapp.kr/calc/'],
+ ['design','K-design','K-design','AI 웹스튜디오 — 홈페이지·광고 제작','AI Web Studio — sites & ads','https://bizauto.co.kr/#webmall'],
+ ['startup','K-startup','K-startup','혼자 창업 자가 진단 — 무료','Free solo-founder self-check','https://intelcore.kr/solo/']
 ].map(function(a){return{k:a[0],ko:a[1],en:a[2],gko:a[3],gen:a[4],g:a[5]}});
 
 var T={
  gloss:['한류(Hallyu) = 전 세계로 퍼지는 한국 문화의 물결, Korean Wave','Hallyu (한류) = the Korean Wave, Korean culture loved around the world'],
- lead:['K-pop부터 K-webtoon까지, 전 세계 팬이 지금 보는 한국 16개 분야를 한곳에 모았습니다. 소식을 읽고, 영상을 보고, 한국어로 말해 보고, 친구에게 한국의 매력을 알려주세요.','From K-pop to webtoons: sixteen fields of Korea that fans around the world are watching right now, in one place. Read the news, watch, say it in Korean, and tell your friends what makes Korea special.'],
+ lead:['K-pop부터 K-webtoon까지, 전 세계 팬이 지금 보는 한국 24개 분야를 한곳에 모았습니다. 소식을 읽고, 영상을 보고, 한국어로 말해 보고, 친구에게 한국의 매력을 알려주세요.','From K-pop to webtoons: twenty-four fields of Korea that fans around the world are watching right now, in one place. Read the news, watch, say it in Korean, and tell your friends what makes Korea special.'],
  searchLabel:['한국 이야기 찾기','Search Korea stories'],searchPh:['찾고 싶은 한국 이야기 (예: 김치, 드라마, 서울)','Search Korea stories (e.g. kimchi, drama, Seoul)'],searchBtn:['찾기','Search'],
  all:['전체','All'],
  navNews:['소식','News'],navVideos:['영상','Videos'],navFans:['팬 이야기','Fan talk'],navTry:['체험','Try it'],navShare:['함께 퍼뜨리기','Spread it'],navSaved:['저장함','Saved'],
@@ -569,7 +577,7 @@ var TRIP=[['여권 유효기간 확인','Check your passport’s expiry date'],[
 
 var lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'ko';
 var L=function(){return lang==='ko'?0:1};
-var cat=null, q=new URLSearchParams(location.search).get('q')||'', DATA=null;
+var cat=(function(c){return CATS.some(function(x){return x.k===c})?c:null})(new URLSearchParams(location.search).get('cat')), q=new URLSearchParams(location.search).get('q')||'', DATA=null;
 var $=function(id){return document.getElementById(id)};
 function tx(k){return (T[k]||['',''])[L()]}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -705,7 +713,7 @@ function drawCard(){
  var n=nmPick[0],col=nmPick[1],cv=document.createElement('canvas');cv.width=1080;cv.height=1350;var g=cv.getContext('2d');
  var go=function(){
   g.fillStyle='#FFFFFF';g.fillRect(0,0,1080,1350);
-  CATS.forEach(function(c,i){g.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--'+c.k).trim()||'#14213D';g.fillRect(i*67.5,0,68,28)});
+  CATS.forEach(function(c,i){g.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--'+c.k).trim()||'#14213D';g.fillRect(i*(1080/CATS.length),0,1080/CATS.length+1,28)});
   g.fillStyle='#4B5670';g.font='600 44px "Pretendard Variable",Pretendard, sans-serif';g.fillText(lang==='ko'?'나의 한국어 이름':'My Korean name',90,200);
   g.fillStyle=col;g.font='900 360px "Noto Serif KR", sans-serif';var w=g.measureText(n[0]).width;var s=Math.min(1,900/w);g.save();g.translate(90,620);g.scale(s,s);g.fillText(n[0],0,0);g.restore();
   g.fillStyle='#14213D';g.font='800 64px "Pretendard Variable",Pretendard, sans-serif';g.fillText(n[1],90,780);

@@ -30,6 +30,14 @@ CATS = {
     "language": ("한국어 배우는 외국인", "learn Korean language", "learn korean beginner", ["Korean"]),
     "books":    ("한국 문학 번역", "Korean literature translated", "korean book recommendation", ["koreanliterature"]),
     "art":      ("한국 미술 OR 한국 공예 해외", "Korean art craft design", "korean traditional craft", []),
+    "tech":     ("K반도체 OR 한국 AI 기술 해외", "Korean tech semiconductor AI", "korean technology innovation", ["korea"]),
+    "sports":   ("한국 스포츠 해외 진출", "Korean sports athletes", "korean athlete highlights", []),
+    "heritage": ("한복 OR 국가유산 OR 고궁", "Korean heritage hanbok palace", "hanbok palace seoul", ["korea"]),
+    "drinks":   ("막걸리 OR 전통주 해외", "Korean makgeolli soju traditional liquor", "korean makgeolli tasting", []),
+    "character":("K캐릭터 OR 한국 애니메이션", "Korean character animation", "korean animation character", []),
+    "study":    ("외국인 유학생 한국", "study in Korea international students", "study in korea vlog", ["korea"]),
+    "design":   ("K디자인 OR 한국 건축", "Korean design architecture", "korean architecture design", []),
+    "startup":  ("한국 스타트업 해외 진출", "Korean startup", "korean startup founder", []),
 }
 
 # 키 없이 받는 공식 채널(방송사·공공기관). 핸들이 안 풀리면 건너뜀.
@@ -224,7 +232,7 @@ def fan_talk():
 
 TAGS = {"kpop": ["kpop"], "drama": ["kdrama"], "food": ["koreanfood"], "beauty": ["kbeauty"], "culture": ["korea", "hangul"],
         "travel": ["seoul", "koreatravel"], "webtoon": ["webtoon"], "film": ["koreanfilm", "koreancinema"], "fashion": ["kfashion"],
-        "language": ["learnkorean", "koreanlanguage"], "books": ["koreanliterature"], "music": ["koreanmusic"]}
+        "language": ["learnkorean", "koreanlanguage"], "books": ["koreanliterature"], "music": ["koreanmusic"], "heritage": ["hanbok"], "study": ["studyinkorea"], "drinks": ["makgeolli"]}
 
 
 SPAM = re.compile(r"sponsor|exhibitor|giveaway|discount|promo|coupon|buy now|shop now|for sale|onlyfans|crypto|nft|casino|bet", re.I)
