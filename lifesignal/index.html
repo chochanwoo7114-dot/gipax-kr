@@ -727,6 +727,22 @@ body[data-v=home] [data-view=home],body[data-v=academy] [data-view=academy],body
 <div class="tp" id="ttiP"><video id="ttiV" controls playsinline preload="none"></video></div>
 <script>(function(){var P=document.getElementById('ttiP'),V=document.getElementById('ttiV');document.querySelectorAll('#tti27 [data-v]').forEach(function(b){b.addEventListener('click',function(){V.src=b.getAttribute('data-v');V.poster=b.querySelector('img').src;P.classList.add('on');V.play().catch(function(){});P.scrollIntoView({behavior:'smooth',block:'nearest'})})})})();</script>
 </div></section>
+<section class="band" data-view="animals" id="myshorts"><div class="wrap">
+<h2>내 운세 쇼츠 만들기 — 12초 세로 영상</h2>
+<p class="lead">띠를 고르고 이름(선택)을 넣으면, 휴대폰에서 바로 내 2027 운세 영상이 만들어집니다. 입력한 내용은 서버로 보내지 않습니다. 완성된 영상은 릴스·틱톡·스레드에 그대로 올릴 수 있습니다.</p>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:18px;align-items:start" class="msg">
+<div><div class="frow"><label>내 띠<select class="inp" id="msA"></select></label><label>이름(선택, 8자)<input class="inp" id="msN" maxlength="8" placeholder="예: 찬우"></label></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px"><button type="button" id="msGo" style="min-height:48px;padding:10px 18px;border-radius:12px;border:0;background:#7a1621;color:#fff;font:inherit;font-weight:700;cursor:pointer">🎬 내 운세 영상 만들기</button>
+<a id="msDl" hidden style="min-height:48px;display:inline-flex;align-items:center;padding:10px 18px;border-radius:12px;border:1px solid var(--line);font-weight:700;text-decoration:none;color:inherit">⬇ 영상 저장</a>
+<button type="button" id="msSh" hidden style="min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:inherit;font-weight:700;cursor:pointer">📤 바로 공유</button>
+<button type="button" id="msImg" hidden style="min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font:inherit;font-weight:700;cursor:pointer">🖼 이미지 저장</button></div>
+<p id="msM" class="lead" style="font-size:15px;margin-top:10px" aria-live="polite"></p>
+<p class="lead" style="font-size:13px;opacity:.75">재미로 보는 전통 띠 운세입니다. 같은 띠라도 태어난 달·날·시에 따라 흐름이 다르니, 정확한 풀이는 <a href="#home">무료 사주</a>에서 확인하세요.</p></div>
+<div><canvas id="msC" width="540" height="960" style="width:100%;border-radius:18px;background:#3a0a11" aria-label="내 운세 영상 미리보기"></canvas><video id="msV" hidden controls playsinline style="width:100%;border-radius:18px;margin-top:8px"></video></div>
+</div>
+<style>@media(max-width:760px){#myshorts .msg{grid-template-columns:1fr!important}}</style>
+<script src="myshorts.js" defer></script>
+</div></section>
 <section class="band" data-view="animals" id="habit"><div class="wrap">
 <h2>매일 아침 운세, 앱처럼 받아 보기</h2>
 <p class="lead">설치비·가입 없이 두 가지만 하면 됩니다. 휴대폰 홈 화면에 삶의 신호를 올려 두고, 매일 아침 8시 달력 알림으로 오늘의 운세를 확인하세요.</p>
