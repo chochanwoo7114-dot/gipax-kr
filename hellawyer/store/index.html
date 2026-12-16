@@ -99,6 +99,10 @@ dialog::backdrop{background:rgba(14,23,48,.6)}
 .mf a.s{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}
 footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;margin-top:40px}footer.ft b,footer.ft a{color:#fff}
 .whole{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:-6px 0 22px;padding:14px 18px;border-radius:14px;background:linear-gradient(135deg,#14213D,#22325a);color:#fff;border:1px solid #B08D57}.whole .wt{display:flex;flex-direction:column;gap:4px;min-width:0}.whole .wb{align-self:flex-start;font:800 11.5px/1 "Noto Sans KR";background:#B08D57;color:#14213D;border-radius:6px;padding:5px 8px}.whole b{font:800 16px/1.35 "Noto Sans KR";word-break:keep-all}.whole small{color:#d6dcea;font-size:13px}.whole s{color:#aab4cb}.whole .wp{display:flex;align-items:center;gap:12px}.whole .price{color:#F3D9A4;font-size:24px}.whole .price small{color:#F3D9A4}.whole .pre{background:#E4572E;color:#fff;border:0;border-radius:10px;padding:10px 14px;font:800 14px/1 "Noto Sans KR";cursor:pointer}
+.pass{padding:34px 0 6px}.pass .ph{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:20px}.pass .ph h2{margin:0;font-size:clamp(22px,3vw,30px)}.pass .ph p{margin:0;color:var(--mut)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.pc{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}.pc.best{border:2px solid #C49A40;box-shadow:0 10px 30px rgba(21,38,66,.12)}.pc .bd{position:absolute;top:-12px;left:18px;background:#C49A40;color:#152642;font:800 12px/1 "Noto Sans KR";border-radius:999px;padding:6px 10px}
+.pc h3{margin:0;font-size:19px;word-break:keep-all}.pc .pp{font:800 30px/1 "Noto Serif KR",serif;color:#152642}.pc .pp small{font-size:15px}.pc ul{margin:0;padding-left:18px;color:var(--mut);font-size:14.5px}.pc li{margin:3px 0;word-break:keep-all}.pc button{margin-top:auto;border:0;border-radius:12px;padding:12px;font:800 15px/1 "Noto Sans KR";background:#152642;color:#fff;cursor:pointer}.pc.best button{background:#E4572E}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
 .hidden{display:none!important}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stack{height:300px;max-width:440px}.dir .q{flex-basis:180px}}
 @media(max-width:560px){.stack{display:none}.fh .no{font-size:36px}.fh p{margin-left:0}.dir .q{display:none}header .back{padding:7px 10px;font-size:13px}.brand small{display:none}}
@@ -123,7 +127,7 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;ma
     <span class="eyebrow">HELLO LAW FORM STORE</span>
     <h1>서식 백화점 <span class="p">14개 관 · 140종</span></h1>
     <p class="lead">내용증명·돈·집·계약·노무·회사·생활·가족·크리에이터까지 10개 관에 표준 서식 100종, 특별·VIP 법인·분쟁 대응·해외 거래 세트 40종까지 모았습니다. 990원부터. 정부가 무료로 주는 공식 서식은 돈 받지 않고 바로 안내해 드립니다.</p>
-    <div class="pricebar"><span>생활·증명 <b>990원</b></span><span>내용증명 <b>1,900원</b></span><span>계약서 <b>2,900~4,900원</b></span><span>상황별 세트 <b>15,900원</b></span><span>특별 세트 <b>29,900원</b></span><span>VIP 법인 <b>59,900원</b></span><span>분쟁 대응 <b>49,000원</b></span><span>해외 거래 <b>99,000원</b></span><span>층 전체 묶음 <b>9,000원~</b></span></div>
+    <div class="pricebar"><span>생활·증명 <b>990원</b></span><span>내용증명 <b>1,900원</b></span><span>계약서 <b>2,900~4,900원</b></span><span>상황별 세트 <b>15,900원</b></span><span>특별 세트 <b>29,900원</b></span><span>VIP 법인 <b>79,000원</b></span><span>분쟁 대응 <b>49,000원</b></span><span>해외 거래 <b>99,000원</b></span><span>층 전체 묶음 <b>9,000원~</b></span><span>1년 전관 이용권 <b>129,000원</b></span></div>
   </div>
   <div class="stack" aria-hidden="true">
     <div class="sheet s1"><h4>차용증</h4><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -132,6 +136,14 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;ma
   </div>
 </div></section>
 
+<section class="pass" id="pass"><div class="wrap">
+  <div class="ph"><h2>전관 이용권</h2><p>기간 안에는 층을 오가며 서식을 마음껏 내려받습니다. 낱개·세트를 여러 번 사는 것보다 저렴합니다.</p></div>
+  <div class="pgrid">
+    <article class="pc"><h3>7일 이용권</h3><div class="pp">19,900<small>원</small></div><ul><li>1F~11F 서식·세트 전부</li><li>7일 동안 내려받기 자유</li><li>급하게 서류가 필요한 분께</li></ul><button type="button" data-pass="7일 이용권|19900">출시 알림 신청</button></article>
+    <article class="pc best"><span class="bd">추천</span><h3>1년 전관 이용권</h3><div class="pp">129,000<small>원</small></div><ul><li>1F~13F 서식·세트 전부(VIP 법인·분쟁 대응 포함)</li><li>1년 동안 내려받기 자유 · 법령 개정판 자동 교체</li><li>개인 1명 또는 사업자 1곳</li></ul><button type="button" data-pass="1년 전관 이용권|129000">출시 알림 신청</button></article>
+    <article class="pc"><h3>1년 전관 + 글로벌</h3><div class="pp">199,000<small>원</small></div><ul><li>1F~14F 전부(해외 거래 한·영 계약서 포함)</li><li>1년 동안 내려받기 자유</li><li>수출입·해외 판매 사업자용</li></ul><button type="button" data-pass="1년 전관 + 글로벌|199000">출시 알림 신청</button></article>
+  </div>
+</div></section>
 <nav class="dir" aria-label="층별 안내"><div class="wrap" id="dir"></div></nav>
 <div class="wrap" id="floors"></div>
 
@@ -283,16 +295,16 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;ma
 ["11F","온라인 쇼핑몰 창업 특별 세트","쇼핑몰을 열고 상품을 받아 팔기까지 필요한 서류.",29900,"HWP DOCX PDF","특별 세트 구성",["이용약관 · 개인정보 처리방침 · 개인정보 수집·이용 동의서","웹사이트 제작 계약서 · 디자인 제작 계약서","물품공급계약서 · 위탁판매 계약서 · 인플루언서 마케팅 계약서","환불·계약 해지 통지 · 무단 사용 중지 요청 내용증명"],"sp"],
 ["11F","가족 재산 정리 특별 세트","상속·증여·부양·유언 준비까지 가족 재산을 한 번에 정리.",29900,"HWP DOCX PDF","특별 세트 구성",["상속재산 분할협의서 · 증여계약서 · 가족 간 차용증","부모 부양 분담 약정서 · 자필유언 작성 안내·필사 용지","가족 위임장(병원·관공서용) · 위임장(일반) · 사실확인서","부동산 매매계약서(개인 간) · 영수증"],"sp"],
 ["11F","이혼·양육 정리 특별 세트","협의이혼 때 재산·양육비·면접교섭을 차분히 정리하는 서류.",29900,"HWP DOCX PDF","특별 세트 구성",["재산분할 합의서 · 양육비 합의서 · 면접교섭 합의서","합의서(일반) · 각서 · 동의서(일반)","가족 위임장 · 사실확인서","협의이혼 절차 공식 안내(대법원 무료 서식 연결)"],"sp"],
-["12F","VIP 법인 설립 완전 세트","주식회사 설립부터 첫 주주총회까지 필요한 회사 서류 전부.",59900,"HWP DOCX PDF","VIP 세트 구성",["정관(주식회사 기본형) · 주주명부 · 취임승낙서 · 사임서","주주총회 의사록 · 이사회 의사록 · 주식양도계약서","동업계약서 · 비밀유지계약서(NDA)","설립등기 공식 서식 안내(대법원 인터넷등기소 무료)"],"vip"],
-["12F","VIP 법인 인사·노무 완전 세트","채용부터 퇴사까지 법인 인사 서류를 사내 표준으로.",59900,"HWP DOCX PDF","VIP 세트 구성",["근로계약서 3종 · 연봉계약서 · 입사 서약서","연차휴가 신청서 · 경위서 · 사직서","재직증명서 · 경력증명서 · 개인정보 수집·이용 동의서","표준근로계약서 공식 안내(고용노동부)"],"vip"],
-["12F","VIP 법인 계약 관리 세트","거래처와 맺는 주요 계약서를 한 번에.",59900,"HWP DOCX PDF","VIP 세트 구성",["물품공급계약서 · 위탁판매 계약서 · 업무대행 계약서","프리랜서 용역계약서 · 업무협약서(MOU)","비밀유지계약서(NDA) · 합의서(일반)","계약 이행 촉구 · 환불·계약 해지 통지 내용증명"],"vip"],
-["12F","VIP 법인 주식·지분 관리 세트","주주·주식·임원 변동을 기록하고 관리하는 서류.",59900,"HWP DOCX PDF","VIP 세트 구성",["주주명부 · 주식양도계약서","주주총회 의사록 · 이사회 의사록","취임승낙서 · 사임서 · 동업계약서","채권양도 통지서 · 위임장(일반)"],"vip"],
-["12F","VIP 법인 개인정보·온라인 준수 세트","홈페이지·앱을 운영하는 법인이 게시하고 받아야 할 문서.",59900,"HWP DOCX PDF","VIP 세트 구성",["이용약관(홈페이지 기본형) · 개인정보 처리방침(홈페이지 기본형)","개인정보 수집·이용 동의서 · 초상권 이용 동의서","게시물 삭제 요청서 · 무단 사용 중지 요청 내용증명","웹사이트 제작 계약서"],"vip"],
-["12F","VIP 법인 영업비밀 보호 세트","회사 기술·자료·고객 정보를 지키는 서류.",59900,"HWP DOCX PDF","VIP 세트 구성",["비밀유지계약서(NDA) · 입사 서약서(비밀유지 포함)","프로그램 개발 계약서 · 디자인 제작 계약서","저작물 이용허락서 · 무단 사용 중지 요청 내용증명","사실확인서 · 경위서"],"vip"],
-["12F","VIP 법인 채권 관리 세트","거래 대금·대여금을 정리하고 받는 법인 서류.",59900,"HWP DOCX PDF","VIP 세트 구성",["금전소비대차계약서 · 연대보증 계약서 · 채무 인수 계약서","공사·용역대금 지급 요청 · 빌려준 돈 변제 요청 내용증명","분할 상환 약정서 · 채권양도 통지서 · 상계 통지서","채무 변제 확인서 · 영수증 · 지급명령 절차 안내(무료 서식 연결)"],"vip"],
-["12F","VIP 법인 외주·IT 개발 세트","개발·디자인·영상 외주를 맡기는 법인용.",59900,"HWP DOCX PDF","VIP 세트 구성",["프로그램 개발 계약서 · 웹사이트 제작 계약서","영상 제작 외주 계약서 · 디자인 제작 계약서","프리랜서 용역계약서 · 비밀유지계약서(NDA)","저작물 이용허락서 · 계약 이행 촉구 내용증명"],"vip"],
-["12F","VIP 법인 사무실·부동산 세트","사무실·매장을 임차하거나 이전할 때.",59900,"HWP DOCX PDF","VIP 세트 구성",["상가 임대차 계약서 · 전대차 동의서","계약갱신 요구 통지서 · 임대차 계약 해지 통지서 · 임대차 종료 합의서","원상복구 확인서 · 관리비·공과금 정산 확인서 · 보증금 반환 영수증","개인 간 부동산 매매계약서 · 보증금 반환 요청 내용증명"],"vip"],
-["12F","VIP 법인 제휴·협력 세트","다른 회사와 손잡고 함께 사업할 때.",59900,"HWP DOCX PDF","VIP 세트 구성",["업무협약서(MOU) · 동업계약서 · 비밀유지계약서(NDA)","콘텐츠 공동 제작 계약서 · 위탁판매 계약서","유튜브 협찬·광고 계약서 · 인플루언서 마케팅 계약서","주식양도계약서 · 합의서(일반)"],"vip"],
+["12F","VIP 법인 설립 완전 세트","주식회사 설립부터 첫 주주총회까지 필요한 회사 서류 전부.",79000,"HWP DOCX PDF","VIP 세트 구성",["정관(주식회사 기본형) · 주주명부 · 취임승낙서 · 사임서","주주총회 의사록 · 이사회 의사록 · 주식양도계약서","동업계약서 · 비밀유지계약서(NDA)","설립등기 공식 서식 안내(대법원 인터넷등기소 무료)"],"vip"],
+["12F","VIP 법인 인사·노무 완전 세트","채용부터 퇴사까지 법인 인사 서류를 사내 표준으로.",79000,"HWP DOCX PDF","VIP 세트 구성",["근로계약서 3종 · 연봉계약서 · 입사 서약서","연차휴가 신청서 · 경위서 · 사직서","재직증명서 · 경력증명서 · 개인정보 수집·이용 동의서","표준근로계약서 공식 안내(고용노동부)"],"vip"],
+["12F","VIP 법인 계약 관리 세트","거래처와 맺는 주요 계약서를 한 번에.",79000,"HWP DOCX PDF","VIP 세트 구성",["물품공급계약서 · 위탁판매 계약서 · 업무대행 계약서","프리랜서 용역계약서 · 업무협약서(MOU)","비밀유지계약서(NDA) · 합의서(일반)","계약 이행 촉구 · 환불·계약 해지 통지 내용증명"],"vip"],
+["12F","VIP 법인 주식·지분 관리 세트","주주·주식·임원 변동을 기록하고 관리하는 서류.",79000,"HWP DOCX PDF","VIP 세트 구성",["주주명부 · 주식양도계약서","주주총회 의사록 · 이사회 의사록","취임승낙서 · 사임서 · 동업계약서","채권양도 통지서 · 위임장(일반)"],"vip"],
+["12F","VIP 법인 개인정보·온라인 준수 세트","홈페이지·앱을 운영하는 법인이 게시하고 받아야 할 문서.",79000,"HWP DOCX PDF","VIP 세트 구성",["이용약관(홈페이지 기본형) · 개인정보 처리방침(홈페이지 기본형)","개인정보 수집·이용 동의서 · 초상권 이용 동의서","게시물 삭제 요청서 · 무단 사용 중지 요청 내용증명","웹사이트 제작 계약서"],"vip"],
+["12F","VIP 법인 영업비밀 보호 세트","회사 기술·자료·고객 정보를 지키는 서류.",79000,"HWP DOCX PDF","VIP 세트 구성",["비밀유지계약서(NDA) · 입사 서약서(비밀유지 포함)","프로그램 개발 계약서 · 디자인 제작 계약서","저작물 이용허락서 · 무단 사용 중지 요청 내용증명","사실확인서 · 경위서"],"vip"],
+["12F","VIP 법인 채권 관리 세트","거래 대금·대여금을 정리하고 받는 법인 서류.",79000,"HWP DOCX PDF","VIP 세트 구성",["금전소비대차계약서 · 연대보증 계약서 · 채무 인수 계약서","공사·용역대금 지급 요청 · 빌려준 돈 변제 요청 내용증명","분할 상환 약정서 · 채권양도 통지서 · 상계 통지서","채무 변제 확인서 · 영수증 · 지급명령 절차 안내(무료 서식 연결)"],"vip"],
+["12F","VIP 법인 외주·IT 개발 세트","개발·디자인·영상 외주를 맡기는 법인용.",79000,"HWP DOCX PDF","VIP 세트 구성",["프로그램 개발 계약서 · 웹사이트 제작 계약서","영상 제작 외주 계약서 · 디자인 제작 계약서","프리랜서 용역계약서 · 비밀유지계약서(NDA)","저작물 이용허락서 · 계약 이행 촉구 내용증명"],"vip"],
+["12F","VIP 법인 사무실·부동산 세트","사무실·매장을 임차하거나 이전할 때.",79000,"HWP DOCX PDF","VIP 세트 구성",["상가 임대차 계약서 · 전대차 동의서","계약갱신 요구 통지서 · 임대차 계약 해지 통지서 · 임대차 종료 합의서","원상복구 확인서 · 관리비·공과금 정산 확인서 · 보증금 반환 영수증","개인 간 부동산 매매계약서 · 보증금 반환 요청 내용증명"],"vip"],
+["12F","VIP 법인 제휴·협력 세트","다른 회사와 손잡고 함께 사업할 때.",79000,"HWP DOCX PDF","VIP 세트 구성",["업무협약서(MOU) · 동업계약서 · 비밀유지계약서(NDA)","콘텐츠 공동 제작 계약서 · 위탁판매 계약서","유튜브 협찬·광고 계약서 · 인플루언서 마케팅 계약서","주식양도계약서 · 합의서(일반)"],"vip"],
 ["13F","전세·보증금 분쟁 대응 세트","보증금을 돌려받지 못할 때 단계별 서식.",49000,"HWP DOCX PDF","분쟁 대응 세트 구성",["보증금 반환 요청 내용증명 · 임대차 계약 해지 통지서","임대차 종료 합의서 · 원상복구 확인서 · 보증금 반환 영수증","임차권등기명령·주택임대차분쟁조정위원회 절차 안내(무료)","지급명령 절차 안내(대법원 전자소송 무료 서식 연결) · 사실관계·증거 정리표 · 분쟁 단계 체크리스트"],"ds"],
 ["13F","빌려준 돈 분쟁 대응 세트","빌려준 돈을 받지 못할 때 단계별 서식.",49000,"HWP DOCX PDF","분쟁 대응 세트 구성",["빌려준 돈 변제 요청 내용증명 · 지불 각서 · 분할 상환 약정서","합의서(일반) · 채무 변제 확인서 · 영수증","지급명령·소액사건 절차 안내(대법원 전자소송 무료 서식 연결)","대한법률구조공단 상담 안내(☎132) · 사실관계·증거 정리표 · 분쟁 단계 체크리스트"],"ds"],
 ["13F","임금체불 분쟁 대응 세트","월급·퇴직금을 받지 못한 근로자용.",49000,"HWP DOCX PDF","분쟁 대응 세트 구성",["임금 지급 요청 내용증명 · 경력증명서 · 사실확인서","합의서(일반) · 영수증","고용노동부 임금체불 진정 절차 안내(무료)","대한법률구조공단 임금체불 지원 안내(☎132) · 사실관계·증거 정리표 · 분쟁 단계 체크리스트"],"ds"],
@@ -315,7 +327,7 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;ma
 ["14F","해외 거래 분쟁 대비 세트","해외 거래처와 다툼이 생기기 전·후에 쓰는 서식.",99000,"HWP DOCX PDF","Global Contract Set · 해외 거래 세트",["대금 지급 요청서(Payment Demand Letter, 한·영)","계약 이행 촉구서(Notice of Breach, 한·영)","납기 지연·불량 통지서(Notice of Defect, 한·영)","합의서(Settlement Agreement, 한·영)","국제 중재·조정 절차 안내(대한상사중재원 국제중재 등) · 증거 정리표"],"gl"]];
   var won=function(n){return n.toLocaleString('ko-KR')};
   // 층 전체 묶음 가격(2026-12-17 대표 지시: 1F 15,000원; 12-17 시장 가격 조사 반영: 13F 390,000원·14F 790,000원)
-  var WP={"1F": 15000, "2F": 15000, "3F": 16000, "4F": 31000, "5F": 13000, "6F": 23000, "7F": 9000, "8F": 22000, "9F": 25000, "10F": 129000, "11F": 239000, "12F": 479000, "13F": 390000, "14F": 790000};
+  var WP={"1F": 15000, "2F": 15000, "3F": 16000, "4F": 31000, "5F": 13000, "6F": 23000, "7F": 9000, "8F": 22000, "9F": 25000, "10F": 129000, "11F": 239000, "12F": 629000, "13F": 390000, "14F": 790000};
   var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   function whole(f,list){var w=WP[f[0]];if(!w)return '';var sum=list.reduce(function(a,x){return a+x[0][3]},0),off=Math.round((1-w/sum)*100);
     return '<div class="whole"><div class="wt"><span class="wb">'+f[0]+' 전체</span><b>'+esc(f[1])+' '+list.length+'종 전부</b><small>낱개 합계 <s>'+won(sum)+'원</s> → '+off+'% 할인</small></div><div class="wp"><span class="price">'+won(w)+'<small>원</small></span><button type="button" class="pre" data-wf="'+f[0]+'">전체 세트 알림 신청</button></div></div>'}
@@ -335,7 +347,8 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:34px 0 38px;font-size:14px;ma
       s.classList.toggle('hidden',!n)})}
   dir.addEventListener('click',function(e){var b=e.target.closest('button[data-f]');if(!b)return;cur=b.dataset.f;[].forEach.call(dir.querySelectorAll('button[data-f]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});apply();if(cur!=='all'){var s=document.getElementById('f'+cur);if(s)window.scrollTo({top:s.getBoundingClientRect().top+scrollY-130,behavior:'smooth'})}});
   document.getElementById('sq').addEventListener('input',apply);
-  var dlg=document.getElementById('pv');
+document.getElementById('pass').addEventListener('click',function(e){var b=e.target.closest('button[data-pass]');if(!b)return;var v=b.dataset.pass.split('|');location.href=mail([0,v[0],0,+v[1]])});
+    var dlg=document.getElementById('pv');
   function mail(it){return 'mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[헬로법 서식 백화점] 출시 알림 신청 — '+it[1])+'&body='+encodeURIComponent('출시 알림을 받고 싶은 서식: '+it[1]+' ('+won(it[3])+'원)\n받을 이메일 또는 연락처: ')}
   function open(k){var it=I[k];document.getElementById('pv-t').textContent=it[1];document.getElementById('pv-p').textContent=won(it[3])+'원';
     document.getElementById('pv-doc').innerHTML='<div class="wm">미리보기</div><h4>'+esc(it[5])+'</h4>'+it[6].map(function(l){return '<p class="'+(/^제\d+조/.test(l)?'art':'')+'">'+esc(l).replace(/\{B\}/g,B)+'</p>'}).join('')+(it[7]==='gl'?'<p class="more">한글·영문 대역 표준 서식입니다. 거래 국가의 법·각 플랫폼 약관은 원문으로 확인하고, 큰 거래는 해당 국가 법률 전문가 검토를 받으세요.</p>':it[7]==='ds'?'<p class="more">표준 서식과 공식 절차 안내입니다. 내 사건의 승패·대응 방법 판단은 변호사나 대한법률구조공단(☎132)에 확인하세요.</p>':'<p class="more">— 이하 조항·작성 안내·서명란은 완성본에 포함 —</p>');
