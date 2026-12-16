@@ -2044,7 +2044,7 @@ const WCODE = "/* \uce60\uc131 AI \uc0ac\uc8fc\uc6d0 \u2014 \uc6b47\uae303 \uc62
 const VIEWS = ['academy','naming','animals','baby','studio','widget'];
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (VIEWS.includes(h)) { document.body.dataset.v = h; window.scrollTo(0, 0); }
+  if (VIEWS.includes(h)) { document.body.dataset.v = h; const ve = document.getElementById(h); if (ve) setTimeout(() => ve.scrollIntoView(), 0); else window.scrollTo(0, 0); } // 2026-12-17: 보기 전환 후 그 보기 위치로 이동(메뉴 눌러도 화면이 안 움직이던 버그)
   else { document.body.dataset.v = 'home'; if (h) { const el = document.getElementById(h); if (el) setTimeout(() => el.scrollIntoView(), 0); } }
 }
 window.addEventListener('hashchange', route); route();
