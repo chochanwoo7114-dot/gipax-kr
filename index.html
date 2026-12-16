@@ -23,7 +23,7 @@ html body .h3-cta a.s{border:1px solid rgba(255,255,255,.45);color:#fff}
 html body .h3-art{position:relative;z-index:1;align-self:stretch;display:flex;align-items:center;justify-content:center}
 html body .h3-art svg{width:100%;height:auto;max-height:520px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.25))}
 html body .h3-kpi{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden;position:relative;z-index:1}
-html body .h3-kpi div{background:rgba(9,14,26,.32);backdrop-filter:blur(6px);padding:14px 18px}
+html body .h3-kpi div{background:rgba(9,14,26,.32);padding:14px 18px}
 html body .h3-kpi b{display:block;font:700 clamp(22px,2.6vw,32px)/1.1 var(--font-mono);color:#fff}
 html body .h3-kpi span{font-size:14px;color:rgba(255,255,255,.75)}
 html body .h3-box>*{position:relative;z-index:1}
@@ -826,7 +826,7 @@ p,li{text-wrap:pretty}
 .upg-faq details p{margin:10px 0 0;color:var(--muted,#5a6570)}
 .upg-note{font-size:.88rem;color:var(--muted,#5a6570)}
 .upg-share{display:flex;gap:8px;flex-wrap:wrap}
-#upg-bar{position:fixed;left:0;right:0;bottom:0;z-index:890;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line,#e5e7eb);backdrop-filter:blur(6px)}
+#upg-bar{position:fixed;left:0;right:0;bottom:0;z-index:890;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line,#e5e7eb);}
 #upg-bar a{flex:1;justify-content:center}
 @media (max-width:720px){#upg-bar{display:flex}body{padding-bottom:72px}}
 .upg-hl{animation:upghl 2.2s ease}
@@ -2461,7 +2461,7 @@ margin-right:8px;}
 #gip-consulting .gdc-price{font-family:var(--font-mono);font-size:var(--fs-md);color:var(--sky-400);font-weight:700;margin-bottom:8px;}
 #gip-consulting .gdc-desc{font-size:var(--fs-xs);color:var(--ice-300);line-height:1.6;margin:0 0 14px;min-height:40px;}
 #gip-consulting .gdc-cta{display:inline-block;font-size:var(--fs-xs);font-weight:700;color:var(--gold-400);}
-#gip-consulting .gipcon-doc-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(4,10,22,.78);backdrop-filter:blur(3px);padding:24px;overflow-y:auto;}
+#gip-consulting .gipcon-doc-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(4,10,22,.78);padding:24px;overflow-y:auto;}
 #gip-consulting .gipcon-doc-modal.open{display:flex;align-items:flex-start;justify-content:center;}
 #gip-consulting .gdm-panel{position:relative;background:var(--navy-900);border:1px solid var(--gold-400);border-radius:16px;max-width:720px;width:100%;margin:40px auto;padding:30px 34px;box-shadow:0 24px 60px rgba(0,0,0,.5);}
 #gip-consulting .gdm-close{position:absolute;top:14px;right:18px;background:none;border:none;color:var(--ice-300);font-size:32.2px;line-height:1;cursor:pointer;}
