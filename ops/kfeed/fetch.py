@@ -177,7 +177,15 @@ def etoday_kculture(old=None, last=0):
     strip = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t or "")).strip()
     try:
         rss = get("https://www.e-today.kr/rss/allArticle.xml").decode("utf-8", "replace")
-        top = max(int(x) for x in re.findall(r"idxno=(\d+)", rss))
+        ids = [int(x) for x in re.findall(r"idxno=(\d+)", rss)]
+        # RSS가 늦게 갱신될 때가 있어 기사 목록 페이지의 최신 번호도 함께 본다(2026-12-16)
+        for lst in ("https://www.e-today.kr/news/articleList.html?view_type=sm",
+                    "https://www.e-today.kr/news/articleList.html?sc_section_code=S1N63&view_type=sm"):
+            try:
+                ids += [int(x) for x in re.findall(r"idxno=(\d+)", get(lst, timeout=20).decode("utf-8", "replace"))]
+            except Exception as ex:
+                print(f"경제투데이 목록: 실패 {type(ex).__name__}")
+        top = max(ids)
     except Exception as ex:
         print(f"경제투데이 RSS: 실패 {type(ex).__name__}")
         return (old or []), last
@@ -205,8 +213,8 @@ def etoday_kculture(old=None, last=0):
     for x in sorted(found + (old or []), key=lambda z: z.get("d", ""), reverse=True):
         if x["u"] not in seen:
             seen.add(x["u"]); out.append(x)
-    print(f"경제투데이 K-컬쳐: 새로 {len(found)}건, 보관 {len(out[:12])}건 (번호 {start}~{top} 확인)")
-    return out[:12], top
+    print(f"경제투데이 K-컬쳐: 새로 {len(found)}건, 보관 {len(out[:16])}건 (번호 {start}~{top} 확인)")
+    return out[:16], top
 
 def fan_talk():
     talk = {}
