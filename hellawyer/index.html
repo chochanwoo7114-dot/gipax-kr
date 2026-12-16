@@ -28,8 +28,8 @@ a{color:inherit}
 header.top{position:sticky;top:0;z-index:20;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand b{font:900 21px/1 "Noto Serif KR",serif;letter-spacing:-.02em}
-.brand small{display:block;font:700 10.5px/1 "Noto Sans KR";letter-spacing:.18em;color:var(--coral);margin-top:4px}
+.brand b{white-space:nowrap;font:900 21px/1 "Noto Serif KR",serif;letter-spacing:-.02em}
+.brand small{display:block;white-space:nowrap;font:700 10.5px/1 "Noto Sans KR";letter-spacing:.14em;color:var(--coral);margin-top:4px}
 nav.mn{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav.mn::-webkit-scrollbar{display:none}
 nav.mn a{white-space:nowrap;text-decoration:none;font-weight:700;font-size:14.5px;padding:8px 12px;border-radius:999px}
@@ -117,7 +117,7 @@ footer.ft{background:#0e1730;color:#c9d0e0;padding:36px 0 40px;font-size:14px}
 footer.ft b{color:#fff}
 footer.ft a{color:#fff}
 @media(max-width:900px){.hero .wrap,.forms{grid-template-columns:1fr}.road{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto}.tabs button{flex:0 0 auto}}
-@media(max-width:560px){.grid2{grid-template-columns:1fr}header.top .wrap{height:58px}nav.mn a{padding:7px 9px;font-size:13.5px}.brand small{display:none}.hero{padding-top:36px}.panel{padding:16px}.doc pre{padding:14px;font-size:14px}}
+@media(max-width:700px){.brand small{display:none}}@media(max-width:560px){.grid2{grid-template-columns:1fr}header.top .wrap{height:58px}nav.mn a{padding:7px 9px;font-size:13.5px}.brand small{display:none}.hero{padding-top:36px}.panel{padding:16px}.doc pre{padding:14px;font-size:14px}}
 @media print{header.top,nav,.hero,section:not(#forms),#forms .sh,.panel,.tabs,.acts,form,footer,.panel>*:not(.doc),#gip-roll,#gip-flags,#gip-awards-notice{display:none!important}#forms{padding:0}.panel{border:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
