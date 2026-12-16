@@ -13,7 +13,7 @@
 <meta property="og:title" content="Hello Law 헬로법">
 <meta property="og:description" content="법이 막막할 때 먼저 헬로. 생활법률 정보와 표준 서식 자동작성을 무료로.">
 <meta property="og:url" content="https://gipax.kr/hellawyer/">
-<meta property="og:image" content="https://gipax.kr/og.png">
+<meta property="og:image" content="https://gipax.kr/hellawyer/assets/hellolaw-logo-full.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Hello Law 헬로법","alternateName":"헬로법","url":"https://gipax.kr/hellawyer/","inLanguage":"ko","publisher":{"@type":"Organization","name":"지팍스(GIPAX)","url":"https://gipax.kr"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"헬로법은 변호사 상담인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 헬로법는 생활법률 일반 정보와 표준 서식 자동작성을 제공하는 정보 서비스이며, 개별 사건에 대한 법률 판단이나 자문을 하지 않습니다."}},{"@type":"Question","name":"이용 요금이 있나요?","acceptedAnswer":{"@type":"Answer","text":"생활법률 정보와 표준 서식 자동작성은 무료입니다."}},{"@type":"Question","name":"작성한 서식 내용은 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"입력한 내용은 사용자의 브라우저 안에서만 문서로 만들어지며 서버로 전송·저장되지 않습니다."}}]}]}</script>
@@ -120,14 +120,26 @@ footer.ft a{color:#fff}
 @media(max-width:700px){.brand small{display:none}}@media(max-width:560px){.grid2{grid-template-columns:1fr}header.top .wrap{height:58px}nav.mn a{padding:7px 9px;font-size:13.5px}.brand small{display:none}.hero{padding-top:36px}.panel{padding:16px}.doc pre{padding:14px;font-size:14px}}
 @media print{header.top,nav,.hero,section:not(#forms),#forms .sh,.panel,.tabs,.acts,form,footer,.panel>*:not(.doc),#gip-roll,#gip-flags,#gip-awards-notice{display:none!important}#forms{padding:0}.panel{border:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ci{background:#F6F6F1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ci-top{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.ci-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.ci-card img{max-width:100%;height:auto}.ci-card b{font-size:15px}.ci-card small{color:var(--mut)}
+.ci-mean{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.ci-mean div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.ci-mean h3{margin:0 0 6px;font-size:16px;color:#152642;word-break:keep-all}.ci-mean p{margin:0;font-size:14px;color:var(--mut);word-break:keep-all}
+.ci-col{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.ci-col div{border-radius:14px;padding:18px;border:1px solid var(--line);word-break:keep-all}.ci-col b{display:block;font-size:16px}.ci-col code{font-size:12.5px;opacity:.85}.ci-col p{margin:6px 0 0;font-size:14px}
+.ci-use{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.ci-use div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.ci-use h3{margin:0 0 6px;font-size:15px}.ci-use p{margin:0;font-size:14px;color:var(--mut);word-break:keep-all}
+@media(max-width:900px){.ci-mean{grid-template-columns:1fr 1fr}.ci-use,.ci-col{grid-template-columns:1fr}}
+@media(max-width:560px){.ci-top,.ci-mean{grid-template-columns:1fr}}
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png"><meta name="theme-color" content="#152642">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="헬로법 홈">
-    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H17l-8 6v-6H6a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="#14213D"/><path d="M20 13v12M14 16l6-3 6 3M11 22l3-6 3 6a3 3 0 0 1-6 0zM23 22l3-6 3 6a3 3 0 0 1-6 0z" stroke="#E4572E" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+    <img src="assets/hellolaw-mark.png" width="66" height="40" alt="" style="height:40px;width:auto;display:block">
     <span><b>헬로법</b><small>HELLO LAW</small></span>
   </a>
   <nav class="mn" aria-label="주요 메뉴">
@@ -327,6 +339,30 @@ footer.ft a{color:#fff}
   </div>
 </div></section>
 
+<section class="ci" id="ci"><div class="wrap">
+  <div class="sh"><div><span class="no">BRAND · CI</span><h2>헬로법 마크와 로고</h2></div><p>권위적이고 닫힌 법률 브랜드 대신, <b>신뢰</b>와 <b>친근함</b>의 균형을 잡았습니다. 누구나 부담 없이 먼저 말을 걸 수 있는 생활 밀착형 디지털 법률 플랫폼이라는 뜻을 담았습니다.</p></div>
+  <div class="ci-top">
+    <div class="ci-card"><img src="assets/hellolaw-logo-full.png" alt="HelloLaw.kr 헬로법 메인 로고 — 기둥과 아치형 다리" width="360" height="285" loading="lazy"><b>메인 로고 · 기둥과 다리</b><small>웹사이트 머리글·파비콘·앱 아이콘·명함</small></div>
+    <div class="ci-card"><img src="assets/hellolaw-mark-book.png" alt="헬로법 보조 마크 — 열린 책 위의 기둥과 다리" width="420" height="218" loading="lazy"><b>보조 마크 · 열린 책</b><small>가이드북·전자책 표지·서식 백화점·세미나 자료</small></div>
+  </div>
+  <div class="ci-mean">
+    <div><h3>기둥 (Pillar)</h3><p>법치주의·정의·원칙, 흔들리지 않는 신뢰. 법률 서비스에서 가장 중요한 정확성과 공신력을 담았습니다.</p></div>
+    <div><h3>아치형 다리 (Bridge)</h3><p>멀게 느껴지는 법과 일상 속 사람·기업·생활 문제를 잇는 통로. 'Hello'처럼 문턱을 낮춰 먼저 다가갑니다.</p></div>
+    <div><h3>열린 책 (Open Book)</h3><p>법전과 지식, 투명하게 펼쳐진 정보 공개와 쉬운 법률 해석을 뜻합니다.</p></div>
+    <div><h3>워드마크</h3><p>도메인 HelloLaw.kr과 국문 이름 헬로 법을 함께 두어 디지털 접근성과 국내 사용자 친화성을 함께 잡았습니다.</p></div>
+  </div>
+  <div class="ci-col">
+    <div style="background:#152642;color:#fff"><b>딥 네이비 · 메인</b><code>#152642</code><p>법조·공신력·안정감·신뢰. 흔들림 없는 기준과 책임감.</p></div>
+    <div style="background:#C49A40;color:#152642"><b>웜 골드 · 포인트</b><code>#C49A40</code><p>가치·존엄·명료한 해답·희망. 복잡한 문제 속 길잡이.</p></div>
+    <div style="background:#F6F6F1;color:#152642"><b>오프화이트 · 배경</b><code>#F6F6F1</code><p>투명성·정돈된 정보·심리적 편안함, 높은 가독성.</p></div>
+  </div>
+  <div class="ci-use">
+    <div><h3>디지털 · 웹/앱</h3><p>웹사이트 머리글 로고, 모바일 앱 아이콘, 파비콘, SNS 프로필, 카드뉴스 템플릿</p></div>
+    <div><h3>브랜드 문서</h3><p>법률 가이드북·전자책 표지, 상담 안내서, 발표 자료(IR·세미나·강연), 공식 이메일 서명</p></div>
+    <div><h3>오프라인 · 굿즈</h3><p>명함, 서류 봉투·레터헤드, 사무실 사인물·유리 그래픽, 노트·펜 웰컴 키트</p></div>
+  </div>
+</div></section>
+
 <section id="faq"><div class="wrap">
   <div class="sh"><div><span class="no">07 · FAQ</span><h2>자주 묻는 질문</h2></div></div>
   <details class="faq"><summary>헬로법은 변호사 상담인가요?</summary><p>아닙니다. 생활법률 일반 정보와 표준 서식 자동작성을 제공하는 정보 서비스이며, 개별 사건에 대한 법률 판단이나 자문을 하지 않습니다.</p></details>
@@ -338,7 +374,7 @@ footer.ft a{color:#fff}
 </main>
 
 <footer class="ft"><div class="wrap">
-  <p><b>Hello Law 헬로법</b> — GIP-QUANTUM 패밀리</p>
+  <p><img src="assets/hellolaw-logo-full.png" alt="HelloLaw.kr 헬로법 로고" width="140" height="111" style="height:auto;width:140px;display:block;margin:0 0 10px;background:#F6F6F1;border-radius:10px;padding:8px"><b>Hello Law 헬로법</b> — GIP-QUANTUM 패밀리</p>
   <p>헬로법은 법률사무소가 아니며 개별 사건에 대한 법률 판단·자문·소송 대리를 하지 않습니다. 제공 정보는 일반적인 안내로, 법령 개정에 따라 달라질 수 있습니다.</p>
   <p>운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 콘텐츠 협력 국회일보사(데일리머니·경제투데이) · 대표전화 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
   <p>© 2026 GIP-QUANTUM · <a href="https://globalinvestpartner.com">globalinvestpartner.com</a></p>
