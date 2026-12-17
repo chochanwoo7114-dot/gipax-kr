@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세무덜기 TAXAUTO — 1인 기업·중소기업 세무 자동화 | GIP</title>
+<meta name="description" content="세무도 AI 자동화 시대. 1인 기업과 중소기업의 복잡한 세무 문제 100가지를 사례별 자동화로 정리하고, 직원 수에 맞춘 월 정액으로 제공합니다. 신고 대리는 세무사가 맡습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="세무덜기 TAXAUTO — 세무도 AI 자동화 시대">
+<meta property="og:description" content="복잡한 세무 문제 100가지, 사례별 자동화. 직원 수별 월 정액.">
+<meta property="og:url" content="https://www.gipax.kr/tax/">
+<meta property="og:site_name" content="세무덜기 TAXAUTO">
+<link rel="canonical" href="https://www.gipax.kr/tax/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{--ink:#12261E;--green:#0F3D2E;--green2:#1F6B4F;--stamp:#B42318;--paper:#FBF8F1;--line:#E4DCCB;--mute:#5B6B63;--gold:#C9A227}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.65;word-break:keep-all;
+ background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(15,61,46,.05) 31px 32px)}
+a{color:var(--green2)}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .w{display:flex;align-items:center;gap:18px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:38px;height:38px}
+.brand b{font-family:"Noto Serif KR",serif;font-weight:900;font-size:21px;letter-spacing:-.02em}
+.brand small{display:block;font:600 11px/1 "IBM Plex Mono",monospace;color:var(--green2);letter-spacing:.14em}
+nav.gnb{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav.gnb a{text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;padding:8px 11px;border-radius:8px}
+nav.gnb a:hover{background:#EFE8D8}
+nav.gnb a.cta{background:var(--stamp);color:#fff}
+h1,h2,h3{font-family:"Noto Serif KR",serif;font-weight:900;letter-spacing:-.02em;line-height:1.3;margin:0}
+.hero{padding:56px 0 40px}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{font:600 12.5px/1 "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--green2)}
+.hero h1{font-size:clamp(34px,5vw,58px);margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--stamp);position:relative}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:#2F3E37;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;border:2px solid var(--green);cursor:pointer;font-size:16px;font-family:inherit}
+.btn.red{background:var(--stamp);border-color:var(--stamp)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ledger{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px rgba(18,38,30,.10);padding:22px;position:relative}
+.ledger:after{content:"자동 정리";position:absolute;right:18px;top:-14px;transform:rotate(6deg);border:3px solid var(--stamp);color:var(--stamp);font-weight:900;padding:4px 12px;border-radius:8px;background:#fff;font-size:15px}
+.ledger table{width:100%;border-collapse:collapse;font-size:14px}
+.ledger th,.ledger td{padding:8px 6px;border-bottom:1px dashed var(--line);text-align:left}
+.ledger td.n{text-align:right;font-family:"IBM Plex Mono",monospace}
+.ledger .tag{font-size:12px;font-weight:800;border-radius:999px;padding:2px 8px;background:#E7F3EC;color:var(--green2)}
+.ledger .tag.r{background:#FDECEA;color:var(--stamp)}
+.ledger p{margin:12px 0 0;font-size:12.5px;color:var(--mute)}
+section.s{padding:44px 0}
+.sh{margin-bottom:22px}
+.sh h2{font-size:clamp(25px,3vw,34px)}
+.sh p{margin:8px 0 0;color:var(--mute);max-width:760px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:#3B4A43;font-size:15px}
+.str{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.str li{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green2);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.str i{font:600 12px "IBM Plex Mono",monospace;color:var(--stamp);font-style:normal}
+.str b{font-size:15.5px}.str span{font-size:13.5px;color:var(--mute);line-height:1.55}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.tool h3{font-size:19px}.tool p.d{margin:0;color:var(--mute);font-size:14px}
+label{font-weight:700;font-size:14px}
+select,input,textarea{font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid #CFC4AD;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:110px}
+.out{background:#F6F1E4;border-radius:10px;padding:12px;font-size:14px;max-height:300px;overflow:auto}
+.out table{width:100%;border-collapse:collapse}.out td{padding:5px 4px;border-bottom:1px dashed var(--line);vertical-align:top}
+.out .warn{color:var(--stamp);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{border:1.5px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer;font-size:14px;font-family:inherit}
+.chip[aria-pressed="true"]{background:var(--green);color:#fff}
+.casebar{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.casebar>div{flex:1 1 220px}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.case{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;position:relative}
+.case .no{font:600 12px "IBM Plex Mono",monospace;color:var(--mute)}
+.case h3{font-size:17px;margin:4px 0 8px}
+.case dl{margin:0;display:grid;grid-template-columns:62px 1fr;gap:4px 10px;font-size:14px}
+.case dt{font-weight:800;color:var(--mute)}.case dd{margin:0}
+.case .k{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;background:#FDECEA;color:var(--stamp)}
+.case .k.ok{background:#E7F3EC;color:var(--green2)}
+.more{text-align:center;margin-top:16px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pl{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.pl.hit{border:3px solid var(--stamp);box-shadow:0 10px 26px rgba(180,35,24,.14)}
+.pl .ps{margin:0;font:600 13px "IBM Plex Mono",monospace;color:var(--green2)}
+.pl h3{font-size:22px}
+.pl .pp{margin:0;font-size:26px;font-weight:900;color:var(--green)}
+.pl ul{margin:0 0 6px;padding-left:18px;color:#3B4A43;font-size:14.5px;flex:1}
+.note{font-size:13.5px;color:var(--mute);margin-top:14px}
+.law{background:#fff;border:2px solid var(--green);border-radius:16px;padding:20px}
+.law h2{font-size:22px;margin-bottom:8px}
+.law ul{margin:0;padding-left:18px}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:f}
+.flow li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;counter-increment:f}
+.flow li:before{content:"STEP " counter(f);font:600 12px "IBM Plex Mono",monospace;color:var(--stamp);display:block;margin-bottom:4px}
+.flow b{display:block;font-size:16px;margin-bottom:4px}.flow span{font-size:14px;color:var(--mute)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}
+summary{font-weight:800;cursor:pointer}
+details p{margin:8px 0 0;color:#3B4A43}
+.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ask .full{grid-column:1/-1}
+footer.ft{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;color:var(--mute);background:#F4EEE0}
+.mono{font-family:"IBM Plex Mono",monospace}
+@media(max-width:980px){.hero .w{grid-template-columns:1fr}.str{grid-template-columns:repeat(2,minmax(0,1fr))}.tools,.grid3,.plans{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}nav.gnb{display:none}}
+@media(max-width:620px){.tools,.grid3,.plans,.cases,.ask,.flow{grid-template-columns:1fr}.str{grid-template-columns:1fr}.ask .full{grid-column:auto}.hero{padding:36px 0 24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="w">
+<a class="brand" href="#top" aria-label="세무덜기 TAXAUTO 처음으로"><img src="mark.svg" alt="" width="38" height="38"><span><b>세무덜기</b><small>TAXAUTO</small></span></a>
+<nav class="gnb" aria-label="주 메뉴"><a href="#tools">무료 도구</a><a href="#cases">사례 100</a><a href="#how">작동 방식</a><a href="#price">요금</a><a href="#law">세무사와 함께</a><a class="cta" href="#ask">무료 상담</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="w">
+<div>
+<span class="eyebrow">TAX AUTOMATION · 1인 기업 · 중소기업</span>
+<h1 id="h3-title">세무도<br><em>AI 자동화</em> 시대</h1>
+<p class="lead">영수증 정리, 부가세 자료, 원천세 마감, 연말정산 서류까지. 1인 기업과 중소기업이 매달 손으로 하던 세무 잡무 <b>100가지</b>를 사례별 자동화로 바꿉니다. 판단이 필요한 신고는 세무사가 맡고, 자료는 우리가 미리 만들어 둡니다.</p>
+<div class="btns"><a class="btn red" href="#tools">무료 도구 바로 써 보기</a><a class="btn ghost" href="#price">직원 수별 요금 보기</a></div>
+</div>
+<div class="ledger" aria-label="자동 정리 예시">
+<table><caption class="skip">자동 분류 예시(가상의 거래)</caption><thead><tr><th>거래(예시)</th><th>자동 분류</th><th class="n">금액</th></tr></thead><tbody>
+<tr><td>사무용품 구입</td><td><span class="tag">소모품비</span></td><td class="n">42,000</td></tr>
+<tr><td>거래처 식사</td><td><span class="tag r">접대비 · 공제 확인</span></td><td class="n">86,000</td></tr>
+<tr><td>클라우드 구독</td><td><span class="tag">지급수수료</span></td><td class="n">33,000</td></tr>
+<tr><td>간이영수증 지출</td><td><span class="tag r">증빙 보완 필요</span></td><td class="n">55,000</td></tr>
+</tbody></table>
+<p>위 표는 작동 방식을 보여 주기 위한 가상의 예시입니다.</p>
+</div>
+</div></section>
+
+<section class="s" id="pain"><div class="w">
+<div class="sh"><span class="eyebrow">WHY</span><h2>세무 잡무가 사업을 붙잡는 세 가지 장면</h2></div>
+<div class="grid3">
+<div class="card"><h3>마감은 매달 돌아오는데</h3><p>원천세는 매월, 부가세는 분기·반기, 종소세·법인세는 해마다. 마감일을 기억에만 의존하면 가산세 위험이 커집니다.</p></div>
+<div class="card"><h3>영수증은 서랍에 쌓이고</h3><p>증빙이 흩어지면 공제받을 경비를 놓치고, 신고 직전에 며칠씩 자료를 찾게 됩니다.</p></div>
+<div class="card"><h3>직원이 늘면 일이 곱절</h3><p>급여·4대보험·연말정산은 직원 수만큼 늘어납니다. 사람이 손으로 하면 실수도 늘어납니다.</p></div>
+</div>
+</div></section>
+
+<section class="s" id="tools"><div class="w">
+<div class="sh"><span class="eyebrow">FREE TOOLS · 가입 없이</span><h2>지금 바로 써 보는 무료 도구 3가지</h2><p>입력한 내용은 이 브라우저 안에서만 처리되고 서버로 보내지 않습니다.</p></div>
+<div class="tools">
+<div class="tool" id="t-cal"><h3>① 세무 달력 자동 만들기</h3><p class="d">사업자 유형을 고르면 앞으로 12개월의 주요 신고·납부 일정을 만들고 내 달력 파일(.ics)로 내려받습니다.</p>
+<label for="cal-type">사업자 유형</label><select id="cal-type"><option value="gen">개인 일반과세자</option><option value="simple">개인 간이과세자</option><option value="free">개인 면세사업자</option><option value="corp">법인(12월 결산)</option></select>
+<label><input type="checkbox" id="cal-emp" checked style="width:auto"> 직원(또는 원천징수 대상 지급)이 있음</label>
+<button class="btn" type="button" id="cal-go">12개월 일정 만들기</button><div class="out" id="cal-out" aria-live="polite">버튼을 누르면 일정이 나옵니다.</div>
+<button class="btn ghost" type="button" id="cal-ics" hidden>달력 파일(.ics) 내려받기</button>
+</div>
+<div class="tool" id="t-exp"><h3>② 경비 자동 분류</h3><p class="d">한 줄에 한 건씩 "내용 금액"을 붙여 넣으면 계정과목 후보와 증빙 확인 필요 여부를 표시합니다.</p>
+<label for="exp-in">지출 내역</label><textarea id="exp-in">문구점 사무용품 42000
+거래처 저녁 식사 86000
+택시 12800
+노트북 구입 1450000
+간이영수증 인쇄 55000</textarea>
+<label><input type="checkbox" id="exp-proof" style="width:auto"> 위 지출 중 카드·세금계산서·현금영수증이 없는 건이 있음</label>
+<button class="btn" type="button" id="exp-go">자동 분류하기</button><div class="out" id="exp-out" aria-live="polite">버튼을 누르면 결과가 나옵니다.</div></div>
+<div class="tool" id="t-plan"><h3>③ 우리 회사 요금·시간 계산</h3><p class="d">직원 수와 지금 세무 잡무에 쓰는 시간을 넣으면 맞는 요금제와 내 숫자 기준 비용을 비교합니다.</p>
+<label for="pl-emp">대표 포함 인원</label><input id="pl-emp" type="number" min="1" value="3" inputmode="numeric">
+<label for="pl-hr">세무 잡무에 쓰는 시간(한 달, 시간)</label><input id="pl-hr" type="number" min="0" value="12" inputmode="numeric">
+<label for="pl-wage">그 시간의 시급(원)</label><input id="pl-wage" type="number" min="0" value="25000" inputmode="numeric">
+<button class="btn" type="button" id="pl-go">계산하기</button><div class="out" id="pl-out" aria-live="polite">버튼을 누르면 결과가 나옵니다.</div></div>
+</div>
+<p class="note">세무 달력은 일반적인 법정 기한을 기준으로 하며, 기한이 주말·공휴일이면 다음 영업일로 미뤄집니다. 개별 사정(결산월·특례·연장)에 따라 다를 수 있으니 국세청 홈택스 공지와 세무사 확인을 함께 하세요.</p>
+</div></section>
+
+<section class="s" id="cases"><div class="w">
+<div class="sh"><span class="eyebrow">100 CASES</span><h2>복잡한 세무 문제 100가지, 사례별 자동화</h2><p>분야와 직원 규모를 고르거나 검색해 보세요. 각 사례마다 '이런 문제'와 '자동화 방법', 그리고 세무사 확인이 필요한지 표시했습니다.</p></div>
+<div class="casebar"><div><label for="cs-q">사례 검색</label><input id="cs-q" type="search" placeholder="예) 영수증, 가지급금, 연말정산, 원천세"></div>
+<div style="flex:0 1 220px"><label for="cs-size">우리 회사 인원</label><select id="cs-size"><option value="0">전체 보기</option><option value="1">1인</option><option value="3">2~4명</option><option value="7">5~9명</option><option value="20">10~29명</option><option value="40">30명 이상</option></select></div></div>
+<div class="chips" role="group" aria-label="분야 고르기"><button type="button" class="chip" aria-pressed="true" data-c="">전체 100</button><button type="button" class="chip" aria-pressed="false" data-c="부가가치세">부가가치세</button><button type="button" class="chip" aria-pressed="false" data-c="종합소득세">종합소득세</button><button type="button" class="chip" aria-pressed="false" data-c="법인세">법인세</button><button type="button" class="chip" aria-pressed="false" data-c="원천세·급여·4대보험">원천세·급여·4대보험</button><button type="button" class="chip" aria-pressed="false" data-c="증빙·경비">증빙·경비</button><button type="button" class="chip" aria-pressed="false" data-c="세금계산서">세금계산서</button><button type="button" class="chip" aria-pressed="false" data-c="연말정산">연말정산</button><button type="button" class="chip" aria-pressed="false" data-c="등록·변경·폐업">등록·변경·폐업</button><button type="button" class="chip" aria-pressed="false" data-c="기한·가산세·조사 대비">기한·가산세·조사 대비</button><button type="button" class="chip" aria-pressed="false" data-c="온라인 판매·해외 거래">온라인 판매·해외 거래</button></div>
+<p id="cs-count" class="note" aria-live="polite"></p>
+<div class="cases" id="cs-list"></div>
+<div class="more"><button class="btn ghost" type="button" id="cs-more">더보기</button></div>
+</div></section>
+
+<section class="s" id="how"><div class="w">
+<div class="sh"><span class="eyebrow">HOW IT WORKS</span><h2>작동 방식 — 모으고, 나누고, 알리고, 넘깁니다</h2></div>
+<ol class="flow">
+<li><b>모으기</b><span>홈택스·카드사·은행에서 내려받은 파일과 영수증 사진을 한곳에 올립니다.</span></li>
+<li><b>나누기</b><span>거래마다 계정과목·공제 여부·증빙 상태를 자동으로 표시합니다.</span></li>
+<li><b>알리기</b><span>마감 전 할 일과 빠진 증빙을 매일 아침 한 장으로 알려 드립니다.</span></li>
+<li><b>넘기기</b><span>신고용 자료 묶음을 대표 또는 세무사에게 넘겨 최종 확인·신고합니다.</span></li>
+</ol>
+</div></section>
+
+<section class="s" id="edge"><div class="w">
+<div class="sh"><span class="eyebrow">10 STRENGTHS</span><h2>세무 자동화 서비스들의 장점만 모았습니다</h2><p>국내외 대표 세무·회계 자동화 서비스들이 잘하는 점을 살펴보고, 1인 기업과 중소기업에 꼭 필요한 열 가지를 한 서비스에 담았습니다.</p></div>
+<ul class="str"><li><i>01</i><b>결과 먼저 보기</b><span>가입 전에 내 자료로 세무 달력·경비 분류를 직접 돌려 봅니다.</span></li><li><i>02</i><b>직원 수에 맞춘 정액</b><span>규모별 월 요금 하나로 끝. 기능마다 추가 요금을 붙이지 않습니다.</span></li><li><i>03</i><b>매일 아침 한 장 요약</b><span>매출·비용·마감 할 일을 매일 아침 메일 한 장으로 받습니다.</span></li><li><i>04</i><b>낮은 시작 가격</b><span>1인 사업자는 월 2만 9천 원부터 시작합니다.</span></li><li><i>05</i><b>직접 신고·세무사 검토 둘 다</b><span>자료는 우리가 만들고, 신고는 대표가 직접 하거나 세무사에게 맡깁니다.</span></li><li><i>06</i><b>매출·카드 정산 자동 집계</b><span>카드·마켓·계좌 매출을 하루 단위로 모읍니다.</span></li><li><i>07</i><b>세무사 연결은 투명하게</b><span>제휴 세무사 수수료는 세무사가 직접 안내하고, 우리는 중개 수수료를 받지 않습니다.</span></li><li><i>08</i><b>쓸수록 똑똑한 분류</b><span>대표가 한 번 고친 분류 규칙을 다음부터 자동으로 따릅니다.</span></li><li><i>09</i><b>통장 대사 자동화</b><span>장부·증빙·통장 세 가지를 맞대어 빈칸을 찾아 줍니다.</span></li><li><i>10</i><b>월 마감 + 사람 검수</b><span>매달 마감표를 만들고, 판단이 필요한 건은 사람이 확인합니다.</span></li></ul>
+</div></section>
+
+<section class="s" id="price"><div class="w">
+<div class="sh"><span class="eyebrow">PRICING · 직원 수별 월 정액</span><h2>직원 수에 맞춘 요금</h2><p>가입비 없이 월 정액입니다. 기능마다 추가 요금을 붙이지 않습니다. 표시 가격은 부가세 별도 출시 기준가입니다.</p></div>
+<div class="plans" id="plans"><article class="pl" data-lo="1" data-hi="1"><p class="ps">직원 1인</p><h3>솔로</h3><p class="pp">월 29,000원</p><ul><li>영수증·카드 자동 분류</li><li>부가세·종소세 자료 자동 정리</li><li>세무 달력·마감 알림</li><li>매일 아침 요약 메일</li></ul><a class="btn ghost" href="#ask" data-plan="솔로">이 요금으로 상담</a></article><article class="pl" data-lo="2" data-hi="4"><p class="ps">직원 2~4명</p><h3>스몰</h3><p class="pp">월 59,000원</p><ul><li>솔로의 모든 기능</li><li>원천세·급여명세서 자동화</li><li>입·퇴사 4대보험 할 일</li><li>세금계산서 발행 초안</li></ul><a class="btn ghost" href="#ask" data-plan="스몰">이 요금으로 상담</a></article><article class="pl" data-lo="5" data-hi="9"><p class="ps">직원 5~9명</p><h3>팀</h3><p class="pp">월 99,000원</p><ul><li>스몰의 모든 기능</li><li>연말정산 자료 수집 관리</li><li>법인카드 사용 점검</li><li>세무사 협업 공유함</li></ul><a class="btn ghost" href="#ask" data-plan="팀">이 요금으로 상담</a></article><article class="pl" data-lo="10" data-hi="29"><p class="ps">직원 10~29명</p><h3>비즈</h3><p class="pp">월 190,000원</p><ul><li>팀의 모든 기능</li><li>다사업장·다계좌 대사</li><li>세액공제 후보 찾기</li><li>월 마감 체크리스트</li></ul><a class="btn ghost" href="#ask" data-plan="비즈">이 요금으로 상담</a></article><article class="pl" data-lo="30" data-hi="49"><p class="ps">직원 30~49명</p><h3>프로</h3><p class="pp">월 290,000원</p><ul><li>비즈의 모든 기능</li><li>부서별 비용 대시보드</li><li>승인 단계 맞춤 설정</li><li>전담 매니저 배정</li></ul><a class="btn ghost" href="#ask" data-plan="프로">이 요금으로 상담</a></article><article class="pl" data-lo="50" data-hi="99999"><p class="ps">직원 50명 이상</p><h3>엔터프라이즈</h3><p class="pp">상담 견적</p><ul><li>프로의 모든 기능</li><li>기존 회계 프로그램 연동</li><li>맞춤 보고서·권한 관리</li><li>도입 교육</li></ul><a class="btn ghost" href="#ask" data-plan="엔터프라이즈">이 요금으로 상담</a></article></div>
+<p class="note">신고 대리·세무 상담은 세무사의 업무라서 요금에 들어 있지 않습니다. 원하시면 제휴 세무사를 연결해 드리며, 세무사 수수료는 세무사가 직접 안내합니다. 절세 금액이나 환급을 약속하지 않습니다.</p>
+</div></section>
+
+<section class="s" id="law"><div class="w"><div class="law">
+<h2>세무사와 함께, 법을 지키는 자동화</h2>
+<ul>
+<li>세무 대리(신고 대행)와 세무 상담은 세무사만 할 수 있습니다(세무사법). 세무덜기는 장부 정리·자료 준비·일정 관리 도구를 제공합니다.</li>
+<li>'세무사 확인'으로 표시된 사례는 최종 판단을 반드시 세무사가 합니다.</li>
+<li>세법·기준 금액·신고 기한은 해마다 바뀔 수 있습니다. 화면의 안내는 일반 정보이며 개별 사안의 답이 아닙니다.</li>
+<li>올린 자료는 대표가 지운 즉시 삭제하며, 홈택스 비밀번호는 받지 않습니다.</li>
+</ul>
+</div></div></section>
+
+<section class="s" id="faq"><div class="w">
+<div class="sh"><h2>자주 묻는 질문</h2></div>
+<details><summary>세무사를 대신하나요?</summary><p>아닙니다. 세무덜기는 자료를 모으고 정리하는 자동화 도구입니다. 신고 대리와 세무 판단은 대표가 직접 하거나 세무사가 맡습니다.</p></details>
+<details><summary>직원 수가 바뀌면 요금은요?</summary><p>다음 달부터 바뀐 인원에 맞는 요금제로 자동 안내합니다. 언제든 해지할 수 있습니다.</p></details>
+<details><summary>지금 쓰는 회계 프로그램이 있어요.</summary><p>내려받기 파일(엑셀·CSV)로 자료를 옮길 수 있습니다. 50명 이상은 기존 프로그램 연동을 상담으로 설계합니다.</p></details>
+<details><summary>절세를 보장하나요?</summary><p>보장하지 않습니다. 놓치기 쉬운 공제 후보를 찾아 표시해 드리고, 적용 여부는 세무사가 판단합니다.</p></details>
+</div></section>
+
+<section class="s" id="ask"><div class="w">
+<div class="sh"><span class="eyebrow">CONTACT</span><h2>무료 상담 신청</h2><p>보내기를 누르면 메일 프로그램이 열립니다. 상담 전화 <a href="tel:0227833114">02-783-3114</a></p></div>
+<form class="ask" id="ask-f">
+<div><label for="a-name">이름·회사명</label><input id="a-name" required autocomplete="organization"></div>
+<div><label for="a-tel">연락처</label><input id="a-tel" required autocomplete="tel" inputmode="tel"></div>
+<div><label for="a-emp">직원 수</label><select id="a-emp"><option>1인</option><option>2~4명</option><option>5~9명</option><option>10~29명</option><option>30~49명</option><option>50명 이상</option></select></div>
+<div><label for="a-plan">관심 요금제</label><select id="a-plan"><option>아직 모름</option><option>솔로</option><option>스몰</option><option>팀</option><option>비즈</option><option>프로</option><option>엔터프라이즈</option></select></div>
+<div class="full"><label for="a-msg">가장 번거로운 세무 업무</label><textarea id="a-msg" placeholder="예) 매달 영수증 정리, 원천세 마감, 연말정산 서류 받기"></textarea></div>
+<div class="full"><label><input type="checkbox" id="a-ok" required style="width:auto"> 상담을 위해 이름·연락처를 받는 데 동의합니다(상담 후 3개월 뒤 삭제).</label></div>
+<div class="full"><button class="btn red" type="submit">상담 신청 보내기</button></div>
+</form>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<b>세무덜기 TAXAUTO</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> · 홍보 협력 국회일보사(데일리머니·경제투데이)<br>
+세무덜기는 세무 대리 기관이 아닙니다. 신고 대리·세무 상담은 세무사가 합니다. 화면의 정보는 일반 안내이며 절세·환급을 보장하지 않습니다.
+</div></footer>
+<script>
+(function(){
+var C=[{"c": "부가가치세", "t": "부가세 신고 자료 모으기", "p": "분기마다 카드·현금영수증·세금계산서를 따로 내려받아 엑셀로 합칩니다.", "a": "홈택스·카드사 내려받기 파일을 올리면 매출·매입을 한 표로 합치고 공제 가능 여부를 표시합니다.", "k": 1, "m": 1}, {"c": "부가가치세", "t": "불공제 매입 걸러내기", "p": "접대비·비영업용 승용차 같은 불공제 항목이 공제로 잘못 들어갑니다.", "a": "가맹점 업종·키워드 규칙으로 불공제 후보를 자동 표시하고 확인 목록으로 넘깁니다.", "k": 1, "m": 1}, {"c": "부가가치세", "t": "매출 누락 점검", "p": "현금 매출·계좌 입금 매출이 신고에서 빠집니다.", "a": "통장 입금 내역과 발행 증빙을 맞대어 증빙 없는 입금을 찾아 알려 줍니다.", "k": 1, "m": 1}, {"c": "부가가치세", "t": "예정 고지 금액 미리 알기", "p": "4월·10월 고지서를 받고서야 납부할 돈을 준비합니다.", "a": "지난 신고 금액으로 예상 고지액을 미리 계산해 통장 잔액 알림을 보냅니다.", "k": 0, "m": 1}, {"c": "부가가치세", "t": "간이·일반과세 전환 대비", "p": "매출이 늘어 과세 유형이 바뀌는 시점을 놓칩니다.", "a": "연 매출 누적을 매달 집계해 전환 기준에 가까워지면 미리 알립니다(기준 금액은 매년 고시 확인).", "k": 1, "m": 1}, {"c": "부가가치세", "t": "영세율 수출 매출 정리", "p": "수출 매출의 영세율 첨부 서류를 신고 때마다 찾습니다.", "a": "수출신고필증·외화 입금 내역을 거래별로 묶어 첨부 서류 목록을 자동으로 만듭니다.", "k": 1, "m": 2}, {"c": "부가가치세", "t": "의제매입세액 대상 찾기", "p": "음식점이 면세 농수산물 구매분 공제를 빠뜨립니다.", "a": "면세 계산서·영수증에서 농수산물 매입을 골라 공제 대상 후보로 모읍니다.", "k": 1, "m": 1}, {"c": "부가가치세", "t": "신용카드 매출세액공제 확인", "p": "카드 매출 공제를 챙기지 못합니다.", "a": "카드 매출 집계로 공제 대상 여부와 확인 항목을 표시합니다.", "k": 1, "m": 1}, {"c": "부가가치세", "t": "공통매입 안분", "p": "과세·면세 겸업 사업자의 공통 비용 안분이 매번 헷갈립니다.", "a": "과세·면세 매출 비율을 자동 집계해 안분 계산표 초안을 만듭니다.", "k": 1, "m": 2}, {"c": "부가가치세", "t": "수정신고·경정청구 후보", "p": "지난 신고에서 빠진 공제를 나중에 발견합니다.", "a": "지난 분기 자료를 다시 대조해 수정·경정 검토 후보 목록을 만듭니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "5월 종소세 자료 한 번에", "p": "1년치 수입·경비 자료를 5월에 몰아서 찾습니다.", "a": "월별로 자동 정리된 장부를 5월 신고용 요약표로 바로 묶어 줍니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "기장 의무 판단", "p": "간편장부인지 복식부기인지 모릅니다.", "a": "업종·수입금액으로 장부 유형 후보를 안내하고 확인 항목을 줍니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "인적공제 누락 점검", "p": "부양가족 공제를 빠뜨리거나 중복으로 넣습니다.", "a": "가족 정보와 소득 요건 체크리스트로 공제 가능 여부를 단계별로 확인합니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "노란우산공제 등 공제 챙기기", "p": "가입한 공제 상품의 소득공제를 신고에 안 넣습니다.", "a": "납입 증명서 업로드 시 공제 항목으로 자동 분류해 신고표에 표시합니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "중간예납 대비", "p": "11월 중간예납 고지를 예상하지 못합니다.", "a": "전년 세액 기준 예상액을 9월에 미리 알리고 납부 일정에 넣습니다.", "k": 0, "m": 1}, {"c": "종합소득세", "t": "부업·프리랜서 소득 합산", "p": "근로소득과 사업소득을 함께 신고해야 하는데 놓칩니다.", "a": "원천징수 영수증과 3.3% 지급 내역을 모아 합산 대상 여부를 표시합니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "성실신고 대상 여부", "p": "성실신고확인 대상인지 늦게 압니다.", "a": "업종별 수입금액 누적을 추적해 대상 가능성이 생기면 미리 알립니다(기준은 매년 확인).", "k": 1, "m": 1}, {"c": "종합소득세", "t": "추계·장부 신고 비교", "p": "어떤 방식이 유리한지 판단이 어렵습니다.", "a": "장부 자료와 경비율 자료를 나란히 보여 주는 비교표 초안을 만듭니다(최종 선택은 세무사 확인).", "k": 1, "m": 1}, {"c": "종합소득세", "t": "기부금 이월 관리", "p": "한도를 넘은 기부금 이월분을 다음 해에 잊습니다.", "a": "기부금 영수증과 사용 내역을 해마다 이어서 기록해 이월분을 자동 표시합니다.", "k": 1, "m": 1}, {"c": "종합소득세", "t": "지방소득세 함께 처리", "p": "종소세만 내고 지방소득세 신고를 놓칩니다.", "a": "국세 신고가 끝나면 지방소득세 신고·납부 할 일을 자동으로 만들어 줍니다.", "k": 0, "m": 1}, {"c": "법인세", "t": "결산 자료 준비", "p": "3월 법인세 신고 전 결산 자료 요청이 한꺼번에 몰립니다.", "a": "월 마감 체크리스트로 결산 자료를 미리 쌓아 2월에 자료 패키지를 완성합니다.", "k": 1, "m": 2}, {"c": "법인세", "t": "가지급금 관리", "p": "대표 가지급금이 쌓이는 줄 모릅니다.", "a": "대표 계좌 이체·사적 사용 의심 지출을 표시하고 잔액 추이를 매달 보여 줍니다.", "k": 1, "m": 2}, {"c": "법인세", "t": "업무용 승용차 비용 관리", "p": "운행기록부 없이 차량 비용을 처리합니다.", "a": "주유·통행료·정비 내역을 차량별로 모으고 운행 기록 입력 알림을 보냅니다.", "k": 1, "m": 2}, {"c": "법인세", "t": "접대비 한도 관리", "p": "접대비가 한도를 넘는지 연말에야 압니다.", "a": "접대비 계정을 실시간 누적해 한도 대비 사용률을 보여 줍니다(한도 계산은 세무사 확인).", "k": 1, "m": 2}, {"c": "법인세", "t": "감가상각 일정", "p": "고정자산 취득 후 상각 처리를 놓칩니다.", "a": "자산 대장에 취득 내역을 넣으면 연도별 상각 계획표를 만들어 줍니다.", "k": 1, "m": 2}, {"c": "법인세", "t": "세액공제 후보 찾기", "p": "고용·투자 관련 세액공제를 몰라서 못 받습니다.", "a": "직원 수 변화·설비 투자 기록으로 검토할 만한 공제 후보 목록을 만듭니다.", "k": 1, "m": 5}, {"c": "법인세", "t": "법인 지방소득세", "p": "법인세 신고 후 지방소득세 신고를 따로 챙겨야 합니다.", "a": "법인세 신고 완료 시 지방소득세 할 일과 마감일을 자동 생성합니다.", "k": 0, "m": 2}, {"c": "법인세", "t": "중간예납 계산 준비", "p": "8월 법인세 중간예납 준비가 늦습니다.", "a": "상반기 자료로 중간예납 검토용 표를 7월에 미리 만듭니다.", "k": 1, "m": 2}, {"c": "법인세", "t": "특수관계자 거래 표시", "p": "관계사·대표와의 거래가 섞여 있습니다.", "a": "거래처 목록에 특수관계 표시를 해 두면 관련 거래를 자동으로 모아 보여 줍니다.", "k": 1, "m": 5}, {"c": "법인세", "t": "이익잉여금·배당 계획", "p": "쌓인 잉여금 처리 방향을 정하지 못합니다.", "a": "재무 자료 추이를 정리해 세무사·대표가 검토할 자료집을 만듭니다.", "k": 1, "m": 5}, {"c": "원천세·급여·4대보험", "t": "매달 원천세 신고", "p": "매월 10일 원천세 마감을 자꾸 넘깁니다.", "a": "급여·외주비 지급 내역에서 원천세 신고 자료를 만들고 마감 3일 전 알립니다.", "k": 0, "m": 2}, {"c": "원천세·급여·4대보험", "t": "급여명세서 자동 발송", "p": "직원마다 급여명세서를 손으로 만듭니다.", "a": "급여 대장 확정 시 직원별 명세서를 만들어 동의한 메일로 보냅니다.", "k": 0, "m": 2}, {"c": "원천세·급여·4대보험", "t": "프리랜서 3.3% 처리", "p": "외주 지급 때 원천징수를 빼먹습니다.", "a": "외주 지급 요청 단계에서 원천징수 금액과 실지급액을 자동 계산합니다.", "k": 0, "m": 1}, {"c": "원천세·급여·4대보험", "t": "일용직 지급명세서", "p": "일용 근로 지급명세서 제출을 놓칩니다.", "a": "일용직 지급 기록을 모아 제출 자료와 마감일을 자동 안내합니다.", "k": 0, "m": 2}, {"c": "원천세·급여·4대보험", "t": "입사·퇴사 4대보험 신고", "p": "취득·상실 신고 기한을 넘깁니다.", "a": "인사 기록에 입·퇴사일을 넣으면 신고 할 일과 기한을 만들어 줍니다.", "k": 0, "m": 2}, {"c": "원천세·급여·4대보험", "t": "퇴직금 추계", "p": "퇴직금 지급 시점에 목돈이 부족합니다.", "a": "직원별 근속·평균임금으로 퇴직금 추계액을 매달 갱신해 보여 줍니다.", "k": 1, "m": 2}, {"c": "원천세·급여·4대보험", "t": "비과세 수당 점검", "p": "식대·차량 보조금 등 비과세 처리를 잘못합니다.", "a": "수당 항목별 비과세 요건 체크리스트로 급여 대장을 점검합니다(요건은 세무사 확인).", "k": 1, "m": 2}, {"c": "원천세·급여·4대보험", "t": "간이지급명세서 제출", "p": "제출 주기가 바뀌어 헷갈립니다.", "a": "지급 유형별 제출 주기를 달력에 넣고 자료를 미리 묶습니다(주기는 매년 국세청 공지 확인).", "k": 0, "m": 2}, {"c": "원천세·급여·4대보험", "t": "두루누리 등 지원 확인", "p": "사회보험료 지원 대상인지 모릅니다.", "a": "직원 수·급여 수준으로 검토 대상 여부를 안내하고 신청 경로를 연결합니다.", "k": 1, "m": 2}, {"c": "원천세·급여·4대보험", "t": "급여 이체 대사", "p": "급여 대장과 실제 이체 금액이 다릅니다.", "a": "급여 대장과 통장 출금 내역을 맞대어 차이를 바로 표시합니다.", "k": 0, "m": 2}, {"c": "증빙·경비", "t": "영수증 사진 자동 분류", "p": "종이 영수증이 서랍에 쌓입니다.", "a": "사진을 올리면 날짜·가맹점·금액을 읽어 계정과목 후보를 붙입니다.", "k": 0, "m": 1}, {"c": "증빙·경비", "t": "적격증빙 누락 찾기", "p": "큰 지출에 세금계산서·카드 증빙이 없습니다.", "a": "건당 3만 원 초과 지출 중 적격증빙이 없는 건을 골라 보완 알림을 보냅니다.", "k": 1, "m": 1}, {"c": "증빙·경비", "t": "개인·사업 카드 분리", "p": "개인 카드로 쓴 사업 경비가 섞입니다.", "a": "사업용 카드 등록과 개인 카드 사업 경비 표시를 분리해 장부에 반영합니다.", "k": 1, "m": 1}, {"c": "증빙·경비", "t": "가사 경비 걸러내기", "p": "생활비가 경비로 들어갑니다.", "a": "마트·병원 같은 생활 업종 지출을 확인 필요로 자동 표시합니다.", "k": 1, "m": 1}, {"c": "증빙·경비", "t": "간이영수증 관리", "p": "간이영수증 지출이 많습니다.", "a": "간이영수증 건수·금액을 따로 집계해 증빙 보완 우선순위를 알려 줍니다.", "k": 1, "m": 1}, {"c": "증빙·경비", "t": "출장비 정산", "p": "출장비 정산 서류를 매번 새로 만듭니다.", "a": "교통·숙박 영수증을 출장 건별로 묶어 정산서 초안을 만듭니다.", "k": 0, "m": 2}, {"c": "증빙·경비", "t": "법인카드 사용 규칙", "p": "법인카드 사적 사용이 걱정됩니다.", "a": "업종·시간대 규칙으로 점검이 필요한 사용 건을 대표에게 매주 요약합니다.", "k": 1, "m": 2}, {"c": "증빙·경비", "t": "구독·소프트웨어 비용", "p": "매달 빠져나가는 구독료를 놓칩니다.", "a": "정기 결제를 찾아 목록·금액·해지 후보를 매달 정리합니다.", "k": 0, "m": 1}, {"c": "증빙·경비", "t": "증빙 보관 기한", "p": "몇 년을 보관해야 하는지 모릅니다.", "a": "증빙을 연도별로 보관하고 보관 기간이 끝나기 전 정리 알림을 줍니다(기간은 세무사 확인).", "k": 0, "m": 1}, {"c": "증빙·경비", "t": "경비율 비교", "p": "같은 업종 대비 경비 구조가 적절한지 모릅니다.", "a": "계정과목별 월 추이를 그래프로 보여 이상한 변동을 표시합니다.", "k": 1, "m": 1}, {"c": "세금계산서", "t": "전자세금계산서 자동 발행", "p": "거래처마다 세금계산서를 손으로 발행합니다.", "a": "판매 확정 데이터로 발행 초안을 만들고 대표 승인 후 발행 절차로 넘깁니다.", "k": 0, "m": 1}, {"c": "세금계산서", "t": "발행 기한 알림", "p": "공급 시기와 발행 기한을 넘깁니다.", "a": "공급일 기준 발행 기한을 계산해 미발행 건을 매주 알립니다.", "k": 0, "m": 1}, {"c": "세금계산서", "t": "수정세금계산서", "p": "반품·단가 변경 때 수정 발행 사유를 헷갈립니다.", "a": "변경 사유를 고르면 필요한 수정 유형과 준비 항목을 안내합니다.", "k": 1, "m": 1}, {"c": "세금계산서", "t": "매입 세금계산서 수취 확인", "p": "거래처가 세금계산서를 안 보내 공제를 못 받습니다.", "a": "지급 내역과 수취 세금계산서를 대조해 미수취 거래처에 요청 메일 초안을 만듭니다.", "k": 0, "m": 1}, {"c": "세금계산서", "t": "월합계 세금계산서", "p": "여러 번 거래를 월 단위로 묶어야 합니다.", "a": "거래처별 월 거래를 모아 월합계 발행 자료를 만듭니다.", "k": 0, "m": 2}, {"c": "세금계산서", "t": "거래처 사업자 상태 확인", "p": "폐업한 거래처와 거래했다가 문제가 됩니다.", "a": "거래처 사업자등록번호 상태 조회 절차를 거래 등록 단계에 넣습니다.", "k": 0, "m": 1}, {"c": "세금계산서", "t": "이중 발행 방지", "p": "같은 거래를 두 번 발행합니다.", "a": "금액·날짜·거래처가 같은 발행 초안을 자동으로 막고 확인을 요청합니다.", "k": 0, "m": 1}, {"c": "세금계산서", "t": "계산서(면세) 처리", "p": "면세 품목 계산서를 과세로 발행합니다.", "a": "품목 분류표로 과세·면세 구분 후보를 표시합니다(분류는 세무사 확인).", "k": 1, "m": 1}, {"c": "세금계산서", "t": "위수탁 발행", "p": "위탁 판매 세금계산서 발행 방식이 복잡합니다.", "a": "위수탁 거래 표시와 필요한 기재 항목 체크리스트를 제공합니다.", "k": 1, "m": 2}, {"c": "세금계산서", "t": "미수금·세금계산서 대사", "p": "세금계산서는 발행했는데 돈이 안 들어왔습니다.", "a": "발행 건과 입금 내역을 맞대어 미수금 목록과 독촉 일정을 만듭니다.", "k": 0, "m": 1}, {"c": "연말정산", "t": "직원 자료 제출 받기", "p": "직원마다 공제 자료를 메일로 따로 받습니다.", "a": "제출 링크와 체크리스트로 직원별 제출 현황을 한 화면에서 관리합니다.", "k": 0, "m": 2}, {"c": "연말정산", "t": "누락 서류 독촉", "p": "몇몇 직원이 서류를 늦게 냅니다.", "a": "미제출 직원에게 마감 전 단계별 알림을 자동으로 보냅니다.", "k": 0, "m": 2}, {"c": "연말정산", "t": "부양가족 중복 공제 점검", "p": "부부가 같은 자녀를 중복 공제합니다.", "a": "가족 관계 입력으로 중복 가능성이 있는 항목을 표시합니다.", "k": 1, "m": 2}, {"c": "연말정산", "t": "중도 퇴사자 정산", "p": "퇴사자 연말정산을 깜빡합니다.", "a": "퇴사 처리 시 중도 정산 할 일과 원천징수 영수증 발급 일정을 만듭니다.", "k": 1, "m": 2}, {"c": "연말정산", "t": "지급명세서 제출", "p": "3월 지급명세서 제출 마감을 놓칩니다.", "a": "연말정산 결과로 제출 자료를 묶고 마감 알림을 보냅니다.", "k": 0, "m": 2}, {"c": "연말정산", "t": "환급·추가 납부 안내", "p": "직원 문의에 일일이 답합니다.", "a": "직원별 결과 요약과 자주 묻는 질문 답변을 자동으로 보냅니다.", "k": 0, "m": 2}, {"c": "연말정산", "t": "청년 감면 등 대상 확인", "p": "중소기업 취업자 감면 대상 직원을 놓칩니다.", "a": "입사 정보로 검토 대상 직원을 표시하고 신청 서류를 안내합니다(요건은 세무사 확인).", "k": 1, "m": 2}, {"c": "연말정산", "t": "월세 공제 자료", "p": "직원 월세 공제 자료를 받는 방법이 제각각입니다.", "a": "필요 서류 목록과 업로드 양식을 통일해 받습니다.", "k": 0, "m": 2}, {"c": "연말정산", "t": "의료비 자료 정리", "p": "의료비 자료가 누락되거나 중복됩니다.", "a": "간소화 자료와 추가 영수증을 비교해 중복·누락을 표시합니다.", "k": 1, "m": 2}, {"c": "연말정산", "t": "정산 결과 보관", "p": "지난 정산 결과를 찾기 어렵습니다.", "a": "연도별 결과를 직원별로 자동 보관하고 검색할 수 있게 합니다.", "k": 0, "m": 2}, {"c": "등록·변경·폐업", "t": "사업자등록 준비 서류", "p": "창업 때 필요한 서류를 모릅니다.", "a": "업종·형태를 고르면 필요한 서류와 순서를 체크리스트로 줍니다.", "k": 0, "m": 1}, {"c": "등록·변경·폐업", "t": "업종코드 고르기", "p": "업종코드를 잘못 골라 경비율이 달라집니다.", "a": "사업 내용 설명으로 업종 후보를 보여 주고 확인을 권합니다(최종 선택은 세무사 확인).", "k": 1, "m": 1}, {"c": "등록·변경·폐업", "t": "사업장 이전 신고", "p": "이사 후 정정 신고를 늦게 합니다.", "a": "주소 변경 입력 시 정정 신고 할 일과 기한을 만들어 줍니다.", "k": 0, "m": 1}, {"c": "등록·변경·폐업", "t": "공동사업자 손익 배분", "p": "공동사업 손익 분배 기록이 엉킵니다.", "a": "지분율대로 손익 배분표를 매달 자동 계산합니다.", "k": 1, "m": 1}, {"c": "등록·변경·폐업", "t": "개인→법인 전환 검토", "p": "법인 전환 시점을 판단하기 어렵습니다.", "a": "매출·이익 추이와 검토 항목을 묶어 세무사 상담용 자료를 만듭니다.", "k": 1, "m": 1}, {"c": "등록·변경·폐업", "t": "휴업·폐업 신고", "p": "폐업 후 마지막 부가세 신고를 잊습니다.", "a": "폐업일 입력 시 폐업 신고와 마지막 신고 할 일을 순서대로 만듭니다.", "k": 1, "m": 1}, {"c": "등록·변경·폐업", "t": "통신판매업 신고", "p": "온라인 판매 시작 전 신고를 빠뜨립니다.", "a": "판매 채널 등록 단계에서 신고 필요 여부와 절차를 안내합니다.", "k": 0, "m": 1}, {"c": "등록·변경·폐업", "t": "면세사업장 현황신고", "p": "면세사업자의 2월 현황신고를 놓칩니다.", "a": "면세사업자로 등록하면 현황신고 일정과 자료 목록을 자동 생성합니다.", "k": 0, "m": 1}, {"c": "등록·변경·폐업", "t": "지점·사업장 추가", "p": "두 번째 사업장의 등록·신고가 꼬입니다.", "a": "사업장별로 신고 일정과 장부를 나눠 관리합니다.", "k": 1, "m": 5}, {"c": "등록·변경·폐업", "t": "대표자 변경", "p": "대표 변경 후 신고·인증서 갱신을 놓칩니다.", "a": "변경 체크리스트(등록 정정·인증서·은행·거래처 통지)를 순서대로 진행합니다.", "k": 0, "m": 2}, {"c": "기한·가산세·조사 대비", "t": "세무 달력 자동 관리", "p": "신고 마감일을 머릿속으로만 기억합니다.", "a": "사업자 유형에 맞춘 1년치 신고 일정을 만들고 달력 파일로 내보냅니다.", "k": 0, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "납부 자금 미리 모으기", "p": "납부일에 돈이 부족합니다.", "a": "예상 세액을 월별로 나눠 따로 떼어 둘 금액을 알려 줍니다.", "k": 0, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "가산세 위험 미리 보기", "p": "신고·납부 지연으로 가산세가 붙습니다.", "a": "마감 임박·미완료 할 일을 위험도 순으로 매일 보여 줍니다.", "k": 0, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "세무서 안내문 정리", "p": "세무서 안내문 내용을 이해하기 어렵습니다.", "a": "안내문 사진을 올리면 핵심 요청·기한·필요 서류를 쉬운 말로 요약합니다(대응은 세무사 확인).", "k": 1, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "소명 자료 모으기", "p": "소명 요청에 맞는 자료를 찾느라 며칠을 씁니다.", "a": "요청 항목별로 장부·증빙·계약서를 자동 검색해 묶어 줍니다.", "k": 1, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "증빙 연결 상태 점검", "p": "장부 숫자와 증빙이 연결되지 않습니다.", "a": "장부 거래마다 증빙 연결 여부를 표시해 빈칸을 채우게 합니다.", "k": 0, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "현금영수증 의무 업종", "p": "현금영수증 의무 발급 업종인지 모릅니다.", "a": "업종 등록 시 의무 여부를 확인 항목으로 띄웁니다(업종 목록은 매년 확인).", "k": 1, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "사업용 계좌 관리", "p": "사업용 계좌 신고·사용 의무를 놓칩니다.", "a": "의무 대상 여부 확인 항목과 계좌 사용 비율을 보여 줍니다.", "k": 1, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "체납 방지", "p": "고지서를 못 보고 넘어갑니다.", "a": "홈택스 알림을 확인하도록 매주 점검 할 일을 만들고 납부 여부를 기록합니다.", "k": 0, "m": 1}, {"c": "기한·가산세·조사 대비", "t": "세무조사 대비 체크", "p": "조사 통지를 받으면 무엇부터 할지 모릅니다.", "a": "필요 서류 목록·보관 위치·담당자 연락 순서를 미리 정리해 둡니다(대응은 세무사).", "k": 1, "m": 2}, {"c": "온라인 판매·해외 거래", "t": "오픈마켓 정산 대사", "p": "마켓 정산금과 실제 매출이 맞지 않습니다.", "a": "마켓 정산 파일과 주문 내역을 맞대어 수수료·반품·차액을 표로 보여 줍니다.", "k": 0, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "플랫폼 수수료 증빙", "p": "플랫폼 수수료 세금계산서를 챙기지 못합니다.", "a": "플랫폼별 수수료 증빙 내려받기 일정을 매달 할 일로 만듭니다.", "k": 0, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "해외 결제 매출", "p": "페이팔·스트라이프 매출 신고 방법을 모릅니다.", "a": "해외 결제 내역을 원화로 환산해 매출 표에 넣고 확인 항목을 표시합니다(환산 기준은 세무사 확인).", "k": 1, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "수출 영세율 서류", "p": "해외 판매 영세율 증빙이 흩어져 있습니다.", "a": "판매 건별로 수출 증빙을 묶어 신고 첨부 목록을 만듭니다.", "k": 1, "m": 2}, {"c": "온라인 판매·해외 거래", "t": "해외 구독 서비스 부가세", "p": "해외 소프트웨어 구독료 처리 방법이 헷갈립니다.", "a": "해외 구독 결제를 따로 모아 처리 방식 검토 목록으로 넘깁니다.", "k": 1, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "유튜브·후원 수입", "p": "크리에이터 수입 신고를 처음 합니다.", "a": "플랫폼별 수입 내역을 월별로 모아 신고 자료로 정리합니다.", "k": 1, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "재고·원가 관리", "p": "온라인 판매 재고와 원가가 장부와 다릅니다.", "a": "입고·판매·반품으로 재고 수량과 원가를 자동 계산합니다.", "k": 1, "m": 2}, {"c": "온라인 판매·해외 거래", "t": "반품·환불 처리", "p": "환불이 매출에서 제대로 빠지지 않습니다.", "a": "환불 내역을 원 주문에 연결해 매출 차감과 수정 증빙을 안내합니다.", "k": 0, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "해외 송금 기록", "p": "해외 거래처 송금의 증빙이 부족합니다.", "a": "송금 내역·계약서·인보이스를 거래별로 묶어 보관합니다.", "k": 1, "m": 1}, {"c": "온라인 판매·해외 거래", "t": "다국어 인보이스", "p": "해외 고객용 인보이스를 매번 새로 만듭니다.", "a": "거래 정보로 영문 인보이스를 자동 작성하고 국내 장부와 연결합니다.", "k": 0, "m": 1}],CATS=["부가가치세", "종합소득세", "법인세", "원천세·급여·4대보험", "증빙·경비", "세금계산서", "연말정산", "등록·변경·폐업", "기한·가산세·조사 대비", "온라인 판매·해외 거래"],PL=[{"s": "1인", "n": "솔로", "lo": 1, "hi": 1, "pr": 29000, "f": ["영수증·카드 자동 분류", "부가세·종소세 자료 자동 정리", "세무 달력·마감 알림", "매일 아침 요약 메일"]}, {"s": "2~4명", "n": "스몰", "lo": 2, "hi": 4, "pr": 59000, "f": ["솔로의 모든 기능", "원천세·급여명세서 자동화", "입·퇴사 4대보험 할 일", "세금계산서 발행 초안"]}, {"s": "5~9명", "n": "팀", "lo": 5, "hi": 9, "pr": 99000, "f": ["스몰의 모든 기능", "연말정산 자료 수집 관리", "법인카드 사용 점검", "세무사 협업 공유함"]}, {"s": "10~29명", "n": "비즈", "lo": 10, "hi": 29, "pr": 190000, "f": ["팀의 모든 기능", "다사업장·다계좌 대사", "세액공제 후보 찾기", "월 마감 체크리스트"]}, {"s": "30~49명", "n": "프로", "lo": 30, "hi": 49, "pr": 290000, "f": ["비즈의 모든 기능", "부서별 비용 대시보드", "승인 단계 맞춤 설정", "전담 매니저 배정"]}, {"s": "50명 이상", "n": "엔터프라이즈", "lo": 50, "hi": 99999, "pr": 0, "f": ["프로의 모든 기능", "기존 회계 프로그램 연동", "맞춤 보고서·권한 관리", "도입 교육"]}];
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+// 사례 100
+var cat='',shown=10;
+function list(){
+ var q=$('cs-q').value.trim(),sz=+$('cs-size').value,re=null;
+ if(q){try{re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').split(/\s+/).join('|'),'i')}catch(e){}}
+ var r=[];C.forEach(function(o,i){o.i=i+1;if(cat&&o.c!==cat)return;if(sz&&o.m>sz)return;if(re&&!re.test(o.t+o.p+o.a+o.c))return;r.push(o)});
+ $('cs-count').textContent='해당 사례 '+r.length+'개';
+ $('cs-list').innerHTML=r.slice(0,shown).map(function(o){return '<article class="case"><span class="no">CASE '+(o.i<10?'00':o.i<100?'0':'')+o.i+' · '+esc(o.c)+'</span><h3>'+esc(o.t)+'</h3><dl><dt>이런 문제</dt><dd>'+esc(o.p)+'</dd><dt>자동화</dt><dd>'+esc(o.a)+'</dd></dl><span class="k'+(o.k?'':' ok')+'">'+(o.k?'세무사 확인 필요':'자동 처리 가능')+'</span></article>'}).join('');
+ var b=$('cs-more');b.hidden=r.length<=10;b.textContent=shown>=r.length?'접기':'더보기 ('+Math.min(shown,r.length)+'/'+r.length+')';
+}
+$('cs-q').addEventListener('input',function(){shown=10;list()});
+$('cs-size').addEventListener('change',function(){shown=10;list()});
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){cat=b.getAttribute('data-c');document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});shown=10;list()})});
+$('cs-more').addEventListener('click',function(){var n=$('cs-list').children.length;var tot=+($('cs-count').textContent.match(/\d+/)||[0])[0];if(shown>=tot){shown=10;list();$('cases').scrollIntoView();return}shown+=10;list()});
+list();
+// 세무 달력
+var EV=[];
+function pad(n){return (n<10?'0':'')+n}
+function cal(){
+ var t=$('cal-type').value,emp=$('cal-emp').checked,now=new Date(),y=now.getFullYear(),m=now.getMonth(),ev=[];
+ function add(Y,M,D,txt){var d=new Date(Y,M,D);if(d<new Date(now.getFullYear(),now.getMonth(),now.getDate()))return;if(d>new Date(y+1,m,now.getDate()))return;ev.push([d,txt])}
+ for(var Y=y;Y<=y+1;Y++){
+  if(emp)for(var M=0;M<12;M++)add(Y,M,10,'원천세 신고·납부(매월, 전월 지급분)');
+  if(t==='gen'){add(Y,0,25,'부가세 확정 신고·납부(전년 하반기)');add(Y,6,25,'부가세 확정 신고·납부(상반기)');add(Y,3,25,'부가세 예정 고지 납부(고지서 확인)');add(Y,9,25,'부가세 예정 고지 납부(고지서 확인)')}
+  if(t==='simple'){add(Y,0,25,'부가세 신고·납부(간이과세, 전년분)');add(Y,6,25,'부가세 예정 부과 납부(고지서 확인)')}
+  if(t==='free'){add(Y,1,10,'사업장 현황 신고(면세사업자, 전년분)')}
+  if(t==='corp'){add(Y,0,25,'부가세 확정 신고·납부');add(Y,3,25,'부가세 예정 신고·납부');add(Y,6,25,'부가세 확정 신고·납부');add(Y,9,25,'부가세 예정 신고·납부');add(Y,2,31,'법인세 신고·납부(12월 결산)');add(Y,3,30,'법인 지방소득세 신고·납부');add(Y,7,31,'법인세 중간예납')}
+  if(t!=='corp'){add(Y,4,31,'종합소득세·개인 지방소득세 신고·납부(성실신고 대상은 6월 30일)');add(Y,10,30,'종합소득세 중간예납(고지서 확인)')}
+  if(emp){add(Y,1,28,'근로소득 연말정산 완료(2월 급여 지급 시)');add(Y,2,10,'근로·퇴직·사업소득 지급명세서 제출')}
+ }
+ ev.sort(function(a,b){return a[0]-b[0]});EV=ev;
+ $('cal-out').innerHTML='<table>'+ev.map(function(e){var d=e[0];return '<tr><td class="mono">'+d.getFullYear()+'.'+pad(d.getMonth()+1)+'.'+pad(d.getDate())+'</td><td>'+esc(e[1])+'</td></tr>'}).join('')+'</table>';
+ $('cal-ics').hidden=!ev.length;
+}
+$('cal-go').addEventListener('click',cal);
+$('cal-ics').addEventListener('click',function(){
+ var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//TAXAUTO//KO','CALSCALE:GREGORIAN'];
+ EV.forEach(function(e,i){var d=e[0],s=d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate()),n=new Date(d.getTime()+864e5),s2=n.getFullYear()+pad(n.getMonth()+1)+pad(n.getDate());L.push('BEGIN:VEVENT','UID:taxauto-'+s+'-'+i+'@gipax.kr','DTSTAMP:'+s+'T000000Z','DTSTART;VALUE=DATE:'+s,'DTEND;VALUE=DATE:'+s2,'SUMMARY:[세무] '+e[1],'DESCRIPTION:기한이 주말·공휴일이면 다음 영업일. 홈택스 공지와 세무사 확인 필요.','BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:세무 마감 3일 전','END:VALARM','END:VEVENT')});
+ L.push('END:VCALENDAR');var b=new Blob([L.join('\r\n')],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='세무달력_12개월.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},1500);
+});
+// 경비 분류
+var R=[[/식사|식당|저녁|점심|회식|술|카페|커피/,'복리후생비 또는 접대비','거래처와 함께면 접대비(한도·증빙 확인)'],[/택시|버스|지하철|기차|ktx|항공|주차|통행/i,'여비교통비',''],[/주유|정비|세차|자동차|차량/,'차량유지비','업무용 차량 여부 확인'],[/문구|사무용품|복사|토너|용지/,'소모품비',''],[/노트북|컴퓨터|모니터|프린터|책상|의자|장비/,'비품 또는 자산','금액이 크면 자산 처리·감가상각 검토'],[/구독|클라우드|소프트웨어|호스팅|도메인|앱/,'지급수수료',''],[/광고|홍보|마케팅|인쇄/,'광고선전비',''],[/임대|월세|관리비/,'지급임차료',''],[/전기|가스|수도|통신|인터넷|전화/,'수도광열비·통신비',''],[/택배|배송|퀵/,'운반비',''],[/교육|강의|도서|책/,'교육훈련비·도서인쇄비',''],[/보험/,'보험료','']];
+$('exp-go').addEventListener('click',function(){
+ var noP=$('exp-proof').checked,rows=$('exp-in').value.split(/\n/).map(function(l){return l.trim()}).filter(Boolean),out=[],big=0;
+ rows.forEach(function(l){var m=l.match(/([\d,]+)\s*원?\s*$/),amt=m?+m[1].replace(/,/g,''):0,txt=m?l.slice(0,m.index).trim():l,hit=null;
+  for(var i=0;i<R.length;i++)if(R[i][0].test(txt)){hit=R[i];break}
+  var w=[];if(hit&&hit[2])w.push(hit[2]);if(/간이영수증/.test(txt)||(noP&&amt>30000))w.push('3만 원 초과 지출은 카드·세금계산서·현금영수증 같은 적격증빙 확인');if(amt>30000)big++;
+  out.push('<tr><td>'+esc(txt||'(내용 없음)')+'</td><td>'+(hit?esc(hit[1]):'분류 확인 필요')+'</td><td class="mono" style="text-align:right">'+(amt?amt.toLocaleString('ko-KR'):'-')+'</td></tr>'+(w.length?'<tr><td colspan="3" class="warn">'+esc(w.join(' · '))+'</td></tr>':''))});
+ $('exp-out').innerHTML='<table>'+out.join('')+'</table><p class="note">'+rows.length+'건 중 3만 원 초과 '+big+'건. 계정과목은 후보이며 최종 처리는 장부 담당자·세무사가 확인합니다.</p>';
+});
+// 요금·시간 계산
+$('pl-go').addEventListener('click',function(){
+ var n=Math.max(1,+$('pl-emp').value||1),h=Math.max(0,+$('pl-hr').value||0),w=Math.max(0,+$('pl-wage').value||0),p=PL.filter(function(x){return n>=x.lo&&n<=x.hi})[0]||PL[PL.length-1],cost=h*w;
+ document.querySelectorAll('.pl').forEach(function(a){a.classList.toggle('hit',+a.getAttribute('data-lo')===p.lo)});
+ $('pl-out').innerHTML='<p><b>맞는 요금제: '+esc(p.n)+'</b> (직원 '+esc(p.s)+') — '+(p.pr?'월 '+p.pr.toLocaleString('ko-KR')+'원(부가세 별도)':'상담 견적')+'</p><p>입력하신 숫자 기준, 지금 세무 잡무에 드는 비용은 한 달 <b>'+cost.toLocaleString('ko-KR')+'원</b>입니다.'+(p.pr?' 자동화로 줄일 수 있는 시간은 업무마다 다르니, 무료 상담에서 실제 업무를 함께 점검해 드립니다.':'')+'</p><p class="note">이 계산은 대표님이 입력한 숫자만 씁니다. 절감액을 약속하지 않습니다.</p>';
+ $('price').scrollIntoView({behavior:'smooth',block:'start'});
+});
+// 상담
+document.querySelectorAll('[data-plan]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-plan'),s=$('a-plan');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i})});
+$('ask-f').addEventListener('submit',function(e){e.preventDefault();var b=['이름·회사명: '+$('a-name').value,'연락처: '+$('a-tel').value,'직원 수: '+$('a-emp').value,'관심 요금제: '+$('a-plan').value,'번거로운 업무: '+$('a-msg').value].join('\n');location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[세무덜기] 무료 상담 신청')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+</body>
+</html>
