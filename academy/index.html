@@ -75,6 +75,26 @@ select,input{font:inherit;font-size:16px;padding:10px 12px;border:1.5px solid #C
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:8px}summary{font-weight:800;cursor:pointer}details p{margin:8px 0 0;color:#3D4760}
 .ask{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ask .full{grid-column:1/-1}
 .note{font-size:13px;color:var(--mute)}
+.ben20,.tip20{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ben20 li,.tip20 li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.ben20 i,.tip20 i{font:700 13px "Space Grotesk",sans-serif;color:var(--orange);font-style:normal;flex:none;margin-top:2px}
+.tip20 li{font-weight:500}
+.survive{background:linear-gradient(135deg,var(--navy),#1c2f6e);color:#fff;border-radius:22px;padding:34px 30px}
+.survive h2{color:#fff;font-size:clamp(28px,4vw,46px)}.survive h2 em{font-style:normal;color:var(--gold)}
+.survive p{color:#DCE4F8;font-size:16.5px;max-width:860px}.survive .sig{font-size:14px;color:#AFC0EA;margin-top:14px}
+.survive .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.survive .pts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px}.survive .pts b{display:block;color:var(--gold);font-size:17px;margin-bottom:4px}
+.cg{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 12px;background:#fff}
+.cg legend{font-weight:900;color:var(--blue);padding:0 6px}
+.cg label{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px;cursor:pointer}.cg label:last-child{border:0}.cg input{width:auto;margin-top:5px}
+.chkgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.score{position:sticky;bottom:12px;background:var(--navy);color:#fff;border-radius:16px;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-top:8px;z-index:5}
+.score b{font:700 26px "Space Grotesk",sans-serif;color:var(--gold)}
+.gate{background:#FFF4E8;border:2px solid var(--orange);border-radius:14px;padding:14px 16px;margin-bottom:14px;font-weight:700}
+.gate.ok{background:#E8F7EF;border-color:#16A37A}
+form.locked{opacity:.45;pointer-events:none}
+@media(max-width:1000px){.ben20,.tip20{grid-template-columns:repeat(2,minmax(0,1fr))}.chkgrid,.survive .pts{grid-template-columns:1fr}}
+@media(max-width:620px){.ben20,.tip20{grid-template-columns:1fr}}
 footer.ft{background:var(--navy);color:#C7D2F0;padding:30px 0 40px;font-size:13.5px}footer.ft a{color:#fff}
 @media(max-width:1000px){.hero .w{grid-template-columns:1fr}.phases{grid-template-columns:1fr 1fr}.tools,.why,.tracks{grid-template-columns:1fr 1fr}.fam{grid-template-columns:repeat(3,minmax(0,1fr))}nav.gnb{display:none}}
 @media(max-width:620px){.phases,.tools,.why,.tracks,.ask{grid-template-columns:1fr}.fam{grid-template-columns:1fr 1fr}.ask .full{grid-column:auto}.gov{font-size:13.5px}.gov th:nth-child(3),.gov td:nth-child(3){display:none}}
@@ -84,7 +104,7 @@ footer.ft{background:var(--navy);color:#C7D2F0;padding:30px 0 40px;font-size:13.
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="첫창업 아카데미 처음으로"><img src="mark.svg" alt="" width="38" height="38"><span><b>첫창업 아카데미</b><small>GIP START ACADEMY</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#curri">12주 커리큘럼</a><a href="#tools">무료 진단</a><a href="#gov">정부 지원</a><a href="#tracks">과정·수강료</a><a class="cta" href="#ask">무료 설명회 신청</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#curri">12주 커리큘럼</a><a href="#tools">무료 진단</a><a href="#gov">정부 지원</a><a href="#tracks">과정·수강료</a><a href="#check30">자격 체크 30</a><a class="cta" href="#ask">수강 신청</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -108,6 +128,31 @@ footer.ft{background:var(--navy);color:#C7D2F0;padding:30px 0 40px;font-size:13.
 <div class="card"><h3>혼자 일하는 비용은 낮아졌습니다</h3><p>예전에는 팀이 필요하던 디자인·홈페이지·마케팅·경리를 이제 AI 도구로 혼자 시작할 수 있습니다. 작게 시작해 검증하는 창업이 가능해졌습니다.</p></div>
 <div class="card"><h3>정부 지원은 준비된 사람에게</h3><p>예비창업패키지·청년창업사관학교 같은 지원은 매년 공고되지만, 사업계획서와 아이템 검증이 준비된 사람이 선정됩니다. 준비는 공고 전에 끝나야 합니다.</p></div>
 </div>
+</div></section>
+
+<section class="s" id="survive"><div class="w"><div class="survive">
+<span class="eyebrow">MUST READ · 학부모와 청년에게</span>
+<h2>미리 준비하고, <em>AI를 활용해야 살아남는다</em></h2>
+<p>신입 채용 공고가 줄고, 기업은 경력자와 AI를 함께 쓰는 쪽으로 바뀌고 있습니다. 좋은 학교와 좋은 성적만으로 첫 직장을 보장받던 공식이 흔들리고 있습니다. 학원가에서도 "시험 점수 다음에 무엇을 준비시켜야 하나"를 묻는 학부모가 늘고 있습니다.</p>
+<p>이제 경쟁력은 <b style="color:var(--gold)">AI를 써서 스스로 문제를 해결하고, 작게라도 직접 만들어 팔아 본 경험</b>에서 나옵니다. 학벌이 사라진 것은 아니지만, 학벌만으로는 부족한 시대입니다. 우리 아이와 청년이 살아남을 힘은 미리 준비하는 데서 생깁니다.</p>
+<div class="pts"><div><b>학생·청년</b>점수 다음의 경쟁력 — AI 활용 능력과 실전 경험</div><div><b>학부모</b>학원비만큼 중요한 투자 — 아이가 직접 만들고 팔아 보는 경험</div><div><b>직장인</b>회사 밖에서도 버티는 힘 — 퇴근 후 작은 사업 준비</div></div>
+<p class="sig">— 조찬우 (GIP 대표 · 40년 경제 기자 · 「조찬우의 직설」 칼럼니스트)의 생각입니다.</p>
+</div></div></section>
+
+<section class="s" id="benefit20" style="background:#fff"><div class="w">
+<div class="sh"><span class="eyebrow">20 BENEFITS</span><h2>수강하면 얻는 강점 20가지</h2></div>
+<ul class="ben20"><li><i>01</i>검증된 창업 아이템 1개</li><li><i>02</i>정부 양식에 맞춘 사업계획서 초안</li><li><i>03</i>예비창업패키지 등 공고 전에 끝내는 준비</li><li><i>04</i>고객 10명 인터뷰 기록</li><li><i>05</i>사전 신청을 받는 랜딩 페이지</li><li><i>06</i>AI로 혼자 운영하는 1인 사무실</li><li><i>07</i>무료 AI 도구 활용법</li><li><i>08</i>손익분기점·가격 계산 능력</li><li><i>09</i>사업자 등록·세금 기초</li><li><i>10</i>계약서·법률 서식 기초(헬로법 연계)</li><li><i>11</i>창업 후 세무 자동화(세무덜기 연계)</li><li><i>12</i>정책자금·보조금 지도(정책자금 연계)</li><li><i>13</i>발표 자료와 리허설 경험</li><li><i>14</i>데모데이 피드백</li><li><i>15</i>같이 준비하는 동기들</li><li><i>16</i>40년 경제 기자의 시장 읽는 법</li><li><i>17</i>실패 비용을 줄이는 작게 시작하기</li><li><i>18</i>광고 없이 첫 고객 만드는 법</li><li><i>19</i>12주 일정표로 생기는 실행 습관</li><li><i>20</i>GIP 패밀리 도구를 수강 기간 무료 체험</li></ul>
+</div></section>
+
+<section class="s" id="tips20"><div class="w">
+<div class="sh"><span class="eyebrow">20 TIPS</span><h2>AI 시대 경쟁력을 올리는 꿀팁 20가지</h2><p>학생도, 청년도, 직장인도 오늘부터 할 수 있는 것들입니다.</p></div>
+<ul class="tip20"><li><i>01</i>매일 30분, AI에게 질문하는 습관을 들이세요</li><li><i>02</i>AI 답을 그대로 믿지 말고 출처를 확인하세요</li><li><i>03</i>내가 잘하는 일 하나를 AI로 10배 빠르게 만드세요</li><li><i>04</i>글쓰기 실력이 곧 AI 실력입니다 — 질문을 구체적으로</li><li><i>05</i>보고서·기획서 초안은 AI, 판단은 사람</li><li><i>06</i>작은 결과물을 매주 하나씩 공개하세요</li><li><i>07</i>자격증보다 포트폴리오를 쌓으세요</li><li><i>08</i>영어 원문 자료를 AI 번역으로 매일 읽으세요</li><li><i>09</i>데이터를 표로 정리해 AI에게 분석을 맡겨 보세요</li><li><i>10</i>AI 도구 3개를 깊게, 30개를 얕게보다 낫습니다</li><li><i>11</i>남의 문제를 해결해 본 경험이 최고의 이력입니다</li><li><i>12</i>온라인에 내 이름으로 된 글·영상을 남기세요</li><li><i>13</i>돈의 흐름(매출·비용·세금)을 숫자로 말하는 연습</li><li><i>14</i>실패를 기록하고 다음 시도에 반영하세요</li><li><i>15</i>혼자보다 함께 — 작은 팀으로 프로젝트를 해 보세요</li><li><i>16</i>하루 한 번 뉴스 한 편을 내 말로 요약하세요</li><li><i>17</i>AI가 못 하는 것: 사람을 만나고 설득하는 힘을 기르세요</li><li><i>18</i>작게 팔아 보세요 — 1만 원짜리라도 첫 매출이 공부입니다</li><li><i>19</i>개인정보·저작권 등 AI 시대의 규칙을 지키세요</li><li><i>20</i>배움을 멈추지 않는 사람이 결국 이깁니다</li></ul>
+</div></section>
+
+<section class="s" id="check30" style="background:#fff"><div class="w">
+<div class="sh"><span class="eyebrow">ADMISSION CHECK · 30 ITEMS</span><h2>AI 시대에 사업을 잘하는 유형 체크리스트 30</h2><p>해당하는 항목을 솔직하게 고르세요. <b>30개 중 18개(60점) 이상</b>이면 12주 과정에 수강 신청할 수 있습니다. 부족하면 아래 꿀팁 20가지로 준비한 뒤 다시 해 보세요. 결과는 이 브라우저에만 남습니다.</p></div>
+<div class="chkgrid"><fieldset class="cg"><legend>태도·습관</legend><label><input type="checkbox" class="ck"> <span>1. 처음 보는 일도 일단 해 보는 편이다</span></label><label><input type="checkbox" class="ck"> <span>2. 실패해도 원인을 찾아 다시 시도한다</span></label><label><input type="checkbox" class="ck"> <span>3. 남이 시키지 않아도 스스로 일정을 세운다</span></label><label><input type="checkbox" class="ck"> <span>4. 하루 1시간 이상 꾸준히 무언가를 해 본 경험이 있다</span></label><label><input type="checkbox" class="ck"> <span>5. 돈 이야기를 피하지 않는다</span></label><label><input type="checkbox" class="ck"> <span>6. 거절당해도 크게 흔들리지 않는다</span></label><label><input type="checkbox" class="ck"> <span>7. 사람을 만나 이야기 듣는 것을 좋아한다</span></label><label><input type="checkbox" class="ck"> <span>8. 새로운 정보를 매일 찾아본다</span></label><label><input type="checkbox" class="ck"> <span>9. 약속한 마감을 지킨다</span></label><label><input type="checkbox" class="ck"> <span>10. 내 생각을 글로 정리할 수 있다</span></label></fieldset><fieldset class="cg"><legend>AI 활용</legend><label><input type="checkbox" class="ck"> <span>11. AI 챗봇에게 일을 시켜 본 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>12. AI 답에서 틀린 곳을 찾아 고친 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>13. AI로 문서·보고서 초안을 만든 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>14. AI로 이미지·디자인을 만든 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>15. AI로 번역·요약을 자주 한다</span></label><label><input type="checkbox" class="ck"> <span>16. 엑셀·표로 숫자를 정리할 수 있다</span></label><label><input type="checkbox" class="ck"> <span>17. 홈페이지나 블로그를 만들어 본 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>18. SNS에 글·영상을 올려 본 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>19. 새 앱·도구 사용법을 스스로 익힌다</span></label><label><input type="checkbox" class="ck"> <span>20. 개인정보·저작권을 지키며 AI를 쓴다</span></label></fieldset><fieldset class="cg"><legend>사업 감각</legend><label><input type="checkbox" class="ck"> <span>21. 사람들이 불편해하는 문제를 자주 발견한다</span></label><label><input type="checkbox" class="ck"> <span>22. 내 경험으로 남을 도운 적이 있다</span></label><label><input type="checkbox" class="ck"> <span>23. 무언가를 팔아 본 적이 있다(중고 거래 포함)</span></label><label><input type="checkbox" class="ck"> <span>24. 가격을 정할 때 원가와 이익을 따져 본다</span></label><label><input type="checkbox" class="ck"> <span>25. 경쟁자가 무엇을 하는지 찾아본다</span></label><label><input type="checkbox" class="ck"> <span>26. 작게 시작해 반응을 보고 키우는 편이다</span></label><label><input type="checkbox" class="ck"> <span>27. 생활비와 창업 자금을 나눠 계획할 수 있다</span></label><label><input type="checkbox" class="ck"> <span>28. 도움을 요청할 사람(멘토·동료)이 있다</span></label><label><input type="checkbox" class="ck"> <span>29. 3개월 이상 한 가지에 집중할 수 있다</span></label><label><input type="checkbox" class="ck"> <span>30. 창업하려는 이유를 한 문장으로 말할 수 있다</span></label></fieldset></div>
+<div class="score" aria-live="polite"><span>내 점수 <b id="sc">0</b> / 30 · <span id="sc-msg">18개 이상이면 수강 신청이 열립니다</span></span><a class="btn" href="#ask" id="sc-go">수강 신청하러 가기</a></div>
 </div></section>
 
 <section class="s" id="curri" style="background:#fff"><div class="w">
@@ -216,7 +261,8 @@ footer.ft{background:var(--navy);color:#C7D2F0;padding:30px 0 40px;font-size:13.
 
 <section class="s" id="ask" style="background:#fff"><div class="w">
 <div class="sh"><span class="eyebrow">APPLY</span><h2>무료 설명회 신청</h2><p>보내기를 누르면 메일 프로그램이 열립니다. 상담 전화 <a href="tel:0227833114">02-783-3114</a></p></div>
-<form class="ask" id="ask-f">
+<p class="gate" id="gate">수강 신청은 위 체크리스트 30에서 18개 이상을 통과해야 열립니다. 무료 설명회는 점수와 상관없이 전화 02-783-3114로 신청할 수 있습니다.</p>
+<form class="ask locked" id="ask-f" aria-disabled="true">
 <div><label for="a1">이름</label><input id="a1" required autocomplete="name"></div>
 <div><label for="a2">연락처</label><input id="a2" required autocomplete="tel" inputmode="tel"></div>
 <div><label for="a3">지금 상태</label><select id="a3"><option>학생·취업 준비</option><option>직장인(창업 준비)</option><option>예비 창업자</option><option>창업 3년 이내</option><option>재창업</option></select></div>
@@ -259,7 +305,9 @@ $('g-go').addEventListener('click',function(){
  if(t==='l')r.push(['정책자금(융자) 검토','매장·서비스형은 정책자금 길잡이(policyfund.co.kr)에서 융자·보증도 함께 보세요.']);
  $('g-out').innerHTML='<ul>'+r.map(function(x){return '<li><b>'+x[0]+'</b> — '+x[1]+'</li>'}).join('')+'</ul><p class="note" style="margin:6px 0 0">자격·일정은 매년 바뀝니다. K-Startup 최신 공고를 확인하세요.</p>';
 });
-$('ask-f').addEventListener('submit',function(e){e.preventDefault();var b=['이름: '+$('a1').value,'연락처: '+$('a2').value,'지금 상태: '+$('a3').value,'관심 과정: '+$('a4').value,'아이디어: '+$('a5').value].join('\n');location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[첫창업 아카데미] 설명회 신청')+'&body='+encodeURIComponent(b)});
+var PASS=18;function sc(){var c=document.querySelectorAll('.ck'),n=0;c.forEach(function(x){if(x.checked)n++});$('sc').textContent=n;var ok=n>=PASS;$('sc-msg').textContent=ok?'통과! 수강 신청이 열렸습니다':'18개 이상이면 수강 신청이 열립니다 ('+(PASS-n)+'개 남음)';var f=$('ask-f');f.classList.toggle('locked',!ok);f.setAttribute('aria-disabled',ok?'false':'true');var g=$('gate');g.classList.toggle('ok',ok);g.textContent=ok?'체크리스트 '+n+'/30 통과 — 아래에서 수강 신청을 보내세요.':'수강 신청은 위 체크리스트 30에서 18개 이상을 통과해야 열립니다(현재 '+n+'개). 무료 설명회는 전화 02-783-3114로 신청할 수 있습니다.';try{sessionStorage.setItem('acad-score',n)}catch(e){}return n}
+document.querySelectorAll('.ck').forEach(function(x){x.addEventListener('change',sc)});sc();
+$('ask-f').addEventListener('submit',function(e){e.preventDefault();var n=sc();if(n<PASS){location.hash='check30';return}var b=['체크리스트 점수: '+n+'/30','이름: '+$('a1').value,'연락처: '+$('a2').value,'지금 상태: '+$('a3').value,'관심 과정: '+$('a4').value,'아이디어: '+$('a5').value].join('\n');location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[첫창업 아카데미] 설명회 신청')+'&body='+encodeURIComponent(b)});
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
