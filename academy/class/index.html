@@ -23,6 +23,7 @@ header.top .w{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap
 .ctabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .prog{background:#fff;border-bottom:1px solid var(--line)}.prog .w{display:flex;align-items:center;gap:14px;min-height:52px;flex-wrap:wrap}
 .bar{flex:1 1 220px;height:10px;background:#E6EBF5;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--dgold),var(--gold));width:0;transition:width .3s}
+.sd{font-size:14px;color:var(--mute)}.sd input{min-height:38px;border:1px solid var(--line);border-radius:8px;padding:0 6px;margin-left:4px}.due{color:#B3261E;font-weight:800}
 .prog b{font:900 16px "Noto Serif KR",serif}.prog span{color:var(--mute);font-size:14px}
 .lay{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px;padding-top:18px;padding-bottom:40px}
 aside{background:#fff;border:1px solid var(--line);border-radius:16px;max-height:calc(100vh - 150px);overflow:auto;position:sticky;top:130px}
@@ -51,10 +52,11 @@ main{min-width:0}
 textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:10px;padding:10px;font:15px inherit;font-family:inherit}
 .sm{color:var(--mute);font-size:13.5px}
 .over{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.over div{background:var(--bg);border-radius:10px;padding:10px 12px}.over b{display:block;font:900 22px "Noto Serif KR",serif;color:var(--navy)}
+.ug{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ug label{font-weight:800;font-size:14px}.ug textarea{min-height:80px;margin-top:4px}
 .cert{display:none}.cert.show{display:block;border:3px double var(--gold)}
 footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px}footer a{color:#fff}
 .mtog{display:none}
-@media(max-width:900px){.lay{grid-template-columns:1fr}aside{position:static;max-height:none;display:none}aside.open{display:block}.mtog{display:inline-flex}.ctabs{margin-left:0;width:100%}.ctabs button{flex:1}.over{grid-template-columns:1fr 1fr}.ctl label{margin-left:0}.ph-empty img{display:none}.ph-empty p{font-size:13.5px}.ph-empty h2{font-size:20px}.ph-empty .tag{margin-bottom:6px}}
+@media(max-width:900px){.lay{grid-template-columns:1fr}aside{position:static;max-height:none;display:none}aside.open{display:block}.mtog{display:inline-flex}.ctabs{margin-left:0;width:100%}.ctabs button{flex:1}.over{grid-template-columns:1fr 1fr}.ctl label{margin-left:0}.ug{grid-template-columns:1fr}.ph-empty img{display:none}.ph-empty p{font-size:13.5px}.ph-empty h2{font-size:20px}.ph-empty .tag{margin-bottom:6px}}
 @media print{header,aside,.prog,.player,.ctl,footer,.card:not(.cert){display:none!important}.cert{display:block!important}.lay{display:block}}
 </style>
 </head>
@@ -63,7 +65,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <a class="brand" href="../"><img src="../mark.png" alt="" width="40" height="40"><span><b>AI 창업스쿨</b><small>CLASSROOM</small></span></a>
 <div class="ctabs" role="group" aria-label="과정 선택" id="ctabs"></div>
 </div></header>
-<div class="prog"><div class="w"><b id="pc-name">3개월 과정</b><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptxt">0 / 24 강의 완료</span><button class="b mtog" id="mtog" aria-expanded="false" aria-controls="side">주차 목록</button></div></div>
+<div class="prog"><div class="w"><b id="pc-name">3개월 과정</b><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptxt">0 / 24 강의 완료</span><label class="sd">개강일 <input type="date" id="sdate"></label><button class="b mtog" id="mtog" aria-expanded="false" aria-controls="side">주차 목록</button></div></div>
 <div class="w lay">
 <aside id="side" aria-label="주차별 강의 목록"></aside>
 <main>
@@ -74,8 +76,15 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <label>재생 속도 <select id="spd"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
 </div>
 <div class="card"><span class="eb" id="l-eb"></span><h1 id="l-t"></h1><p id="l-s" style="margin:0;font-size:17px"></p></div>
-<div class="card task"><h2>이번 주 실습 과제</h2><p id="l-task" style="margin:0 0 6px;font-weight:700"></p><p class="sm">과제 결과물은 수강 신청 때 안내하는 메일로 보내면 다음 주 강의 전에 피드백을 받습니다.</p></div>
+<div class="card task"><h2>이번 주 실습 과제</h2><p id="l-task" style="margin:0 0 6px;font-weight:700"></p><p class="sm" id="l-due"></p><p class="sm">과제 결과물은 수강 신청 때 안내하는 메일로 보내면 다음 주 강의 전에 피드백을 받습니다.</p></div>
 <div class="card"><h2>내 메모</h2><textarea id="memo" placeholder="강의를 들으며 떠오른 생각, 내 사업에 적용할 점을 적어 두세요. 이 기기에만 저장됩니다."></textarea><p class="sm" id="memo-st">자동 저장</p></div>
+<div class="card" id="upd"><h2>이번 주 진척 기록</h2><p class="sm">매주 같은 칸을 채우면 내 사업이 몇 주 동안 얼마나 움직였는지 한눈에 보입니다. 이 기기에만 저장됩니다.</p>
+<div class="ug"><label>이번 주에 한 일<textarea id="u1" rows="3"></textarea></label><label>숫자로 본 이번 주 (인터뷰·사전 신청·매출 등)<textarea id="u2" rows="3"></textarea></label><label>막힌 점<textarea id="u3" rows="3"></textarea></label><label>다음 주 목표 1가지<textarea id="u4" rows="3"></textarea></label></div>
+<div class="ctl"><button class="b p" id="u-save">이번 주 기록 저장</button><button class="b" id="u-dl">전체 기록 내려받기</button><span class="sm" id="u-st"></span></div></div>
+<div class="card" id="pitch"><h2>1분 피치 연습</h2><p class="sm">매주 같은 틀로 1분 발표를 연습하면 데모데이에서 흔들리지 않습니다.</p>
+<textarea id="p-t" rows="5" placeholder="1) 누구의 어떤 문제인가 2) 내 해결책 3) 지금까지의 증거(숫자) 4) 다음 목표와 필요한 도움"></textarea>
+<div class="ctl"><button class="b g" id="p-go">60초 타이머 시작</button><b id="p-c" style="font:900 28px 'Noto Serif KR',serif;color:var(--navy)">60</b><span class="sm" id="p-n"></span></div></div>
+<div class="card"><h2>동기·공동창업자 찾기</h2><p style="margin:0 0 10px">함께 할 동기나 공동창업자를 찾고 싶다면 신청하세요. 신청한 분끼리만, 서로 동의한 경우에만 연락처를 이어 드립니다.</p><a class="b p" style="display:inline-flex;align-items:center;text-decoration:none" id="mate" href="#">동기 찾기 신청 메일 쓰기</a></div>
 <div class="card"><h2 id="ov-t">과정 한눈에</h2><div class="over"><div><span class="sm">기간</span><b id="ov-w"></b></div><div><span class="sm">강의</span><b id="ov-l"></b></div><div><span class="sm">실습 과제</span><b id="ov-k"></b></div></div><p style="margin:12px 0 0" id="ov-g"></p>
 <div class="ctl"><button class="b g" id="cert-b">수료 확인서 보기·인쇄</button><button class="b" id="memo-dl">메모 전체 내려받기</button><button class="b" id="reset">이 과정 진도 초기화</button></div></div>
 <div class="card cert" id="cert"><span class="eb">AI FOUNDER SCHOOL · 학습 확인</span><h1 id="c-t"></h1><p id="c-b"></p><p class="sm">이 확인서는 수강생 기기에 저장된 학습 기록으로 만든 참고용 문서입니다. 공식 수료증은 과제 피드백을 마친 뒤 GIP에서 따로 발급합니다.</p></div>
@@ -117,7 +126,7 @@ function go(id){
   if(v&&v.yt){P.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.yt)+'?rel=0" title="'+l.t+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
   else if(v&&v.mp4){P.innerHTML='<video controls preload="metadata" playsinline src="'+v.mp4+'"></video>';P.querySelector('video').playbackRate=+$('spd').value}
   else{P.innerHTML='<div class="ph-empty"><img src="../mark-512.png" alt=""><span class="tag">'+w.n+'주차 · 강의 '+l.id.slice(-1)+'</span><h2>'+l.t+'</h2><p>강의 영상은 개강 전에 차례로 올라갑니다. 지금은 아래 강의 요약과 실습 과제로 먼저 준비할 수 있습니다.</p></div>'}
-  $('l-eb').textContent=A.phases[w.p].name+' · '+w.n+'주차 '+w.t;$('l-t').textContent=l.t;$('l-s').textContent=l.s;$('l-task').textContent=w.task;
+  $('l-eb').textContent=A.phases[w.p].name+' · '+w.n+'주차 '+w.t;$('l-t').textContent=l.t;$('l-s').textContent=l.s;$('l-task').textContent=w.task;var dd=dueOf(w.n);$('l-due').innerHTML=dd?'과제 마감: <span class="due">'+fmt(dd)+'</span> (개강일 기준 '+w.n+'주차 마지막 날)':'위에서 개강일을 넣으면 주차별 과제 마감일이 표시됩니다.';updFill();
   $('memo').value=memo[id]||'';$('memo-st').textContent='자동 저장';
   $('done').textContent=done[id]?'완료됨 ✓ (다시 누르면 취소)':'학습 완료 표시';
   document.querySelectorAll('.ls button').forEach(function(b){b.classList.toggle('on',b.dataset.l===id)});
@@ -125,6 +134,17 @@ function go(id){
   var i=idx();$('prev').disabled=i===0;$('next').disabled=i===list.length-1;
   sv('acad-last-'+C.id,id);history.replaceState(null,'','#'+C.id+'/'+id);
 }
+
+function sd(){return ld('acad-start','')}
+function dueOf(n){var s=sd();if(!s)return null;var d=new Date(s+'T00:00:00');d.setDate(d.getDate()+n*7-1);return d}
+function fmt(d){return (d.getMonth()+1)+'월 '+d.getDate()+'일'}
+$('sdate').value=sd();$('sdate').onchange=function(){sv('acad-start',this.value);go(cur)};
+function updFill(){var w=list[idx()].w.n,u=ld('acad-upd',{})[w]||{};['u1','u2','u3','u4'].forEach(function(k){$(k).value=u[k]||''});$('u-st').textContent=u.at?(w+'주차 기록 · '+u.at+' 저장'):(w+'주차 기록 전')}
+$('u-save').onclick=function(){var all=ld('acad-upd',{}),w=list[idx()].w.n,o={};['u1','u2','u3','u4'].forEach(function(k){o[k]=$(k).value});o.at=new Date().toLocaleDateString('ko-KR');all[w]=o;sv('acad-upd',all);updFill()};
+$('u-dl').onclick=function(){var all=ld('acad-upd',{}),s='AI 창업스쿨 주간 진척 기록\n\n';Object.keys(all).sort(function(a,b){return a-b}).forEach(function(w){var o=all[w];s+='['+w+'주차] '+(o.at||'')+'\n한 일: '+o.u1+'\n숫자: '+o.u2+'\n막힌 점: '+o.u3+'\n다음 목표: '+o.u4+'\n\n'});var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/plain;charset=utf-8'}));a.download='AI창업스쿨_주간기록.txt';a.click()};
+$('p-t').value=ld('acad-pitch','');$('p-t').oninput=function(){sv('acad-pitch',this.value)};
+var pt=null;$('p-go').onclick=function(){if(pt){clearInterval(pt);pt=null;this.textContent='60초 타이머 시작';return}var n=60,b=this;b.textContent='멈추기';$('p-c').textContent=n;$('p-n').textContent='소리 내어 읽어 보세요';pt=setInterval(function(){n--;$('p-c').textContent=n;if(n<=0){clearInterval(pt);pt=null;b.textContent='60초 타이머 시작';$('p-n').textContent='시간 끝! 60초 안에 끝났는지 확인하세요'}},1000)};
+$('mate').onclick=function(e){e.preventDefault();location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[AI 창업스쿨] 동기·공동창업자 찾기 신청')+'&body='+encodeURIComponent('과정: '+C.name+'\n관심 분야:\n내가 잘하는 것:\n찾는 사람:\n연락처 공개 동의: 예 / 아니오')};
 function prog(){var n=list.filter(function(x){return done[x.l.id]}).length,t=list.length;$('pbar').style.width=(t?n/t*100:0)+'%';$('ptxt').textContent=n+' / '+t+' 강의 완료 ('+Math.round(t?n/t*100:0)+'%)'}
 function refreshSide(){document.querySelectorAll('.ls li').forEach(function(li){var b=li.querySelector('button');li.classList.toggle('done',!!done[b.dataset.l])});document.querySelectorAll('details[data-w]').forEach(function(d){var ids=[].map.call(d.querySelectorAll('[data-l]'),function(b){return b.dataset.l});d.querySelector('.dn').textContent=ids.filter(function(i){return done[i]}).length+'/'+ids.length})}
 function saveMemo(){if(!cur)return;var t=$('memo').value;if(t)memo[cur]=t;else delete memo[cur];sv('acad-memo',memo)}
