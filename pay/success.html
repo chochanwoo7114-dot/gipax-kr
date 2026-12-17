@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>결제 확인 — 지팍스 결제 센터</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body{margin:0;font:16px/1.65 Pretendard,"Noto Sans KR",system-ui,sans-serif;color:#0F172A;background:#F8FAFC;word-break:keep-all}
+.c{max-width:520px;margin:48px auto;padding:0 20px}
+.box{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:26px}
+h1{font-size:22px;margin:0 0 6px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:18px 0;font-size:15px}
+dt{color:#475569}dd{margin:0;font-weight:600}
+.st{padding:12px 14px;border-radius:10px;font-size:14.5px}
+.wait{background:#FFF7ED;color:#9A3412}.ok{background:#ECFDF5;color:#065F46}.bad{background:#FEF2F2;color:#991B1B}
+a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#1E3A5F;color:#fff;text-decoration:none;font-weight:700;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="c"><div class="box">
+  <h1 id="h">결제를 확인하고 있습니다</h1>
+  <div class="st wait" id="st">잠시만 기다려 주세요. 이 창을 닫지 마세요.</div>
+  <dl><dt>상품</dt><dd id="pn">-</dd><dt>결제 금액</dt><dd id="pa">-</dd><dt>주문번호</dt><dd id="po" style="word-break:break-all">-</dd></dl>
+  <p id="dv" style="font-size:14.5px;color:#334155"></p>
+  <p style="font-size:13.5px;color:#475569">문의: 지팍스 고객센터 02-783-3114 · kjcho6024@hanmail.net</p>
+  <a class="btn" href="./">결제 센터로 돌아가기</a>
+</div></div>
+<script src="products.js"></script>
+<script>
+(async function(){
+  var q = new URLSearchParams(location.search), P = window.GIPAX_PAY;
+  var paymentKey = q.get('paymentKey'), orderId = q.get('orderId') || '', amount = Number(q.get('amount'));
+  var o = {}; try { o = JSON.parse(sessionStorage.getItem('gpx_order') || '{}'); } catch (x) {}
+  var $ = function(id){ return document.getElementById(id); };
+  $('pn').textContent = o.name || '-';
+  $('pa').textContent = amount ? amount.toLocaleString('ko-KR') + '원' : '-';
+  $('po').textContent = orderId || '-';
+  function done(cls, h, msg){ $('st').className = 'st ' + cls; $('h').textContent = h; $('st').textContent = msg; }
+  if (!paymentKey || !orderId || !amount) return done('bad', '결제 정보가 없습니다', '결제 센터에서 다시 시도해 주세요.');
+  if (o.orderId === orderId && o.price !== amount) return done('bad', '금액이 맞지 않습니다', '결제를 진행하지 않았습니다. 고객센터로 연락해 주세요.');
+  if (!P.confirmUrl) return done('wait', '결제 승인 대기', '결제 승인 서버를 연결하는 중입니다. 승인 전에는 실제로 돈이 빠져나가지 않습니다.');
+  try {
+    var r = await fetch(P.confirmUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount }) });
+    var j = await r.json().catch(function(){ return {}; });
+    if (r.ok) {
+      done('ok', '결제가 완료되었습니다', j.method === '가상계좌' ? '안내된 가상계좌로 입금하시면 결제가 완료됩니다.' : '감사합니다. 결제가 정상적으로 완료되었습니다.');
+      $('dv').textContent = o.deliver || '적어 주신 이메일로 상품을 보내 드립니다.';
+      try { sessionStorage.removeItem('gpx_order'); } catch (x) {}
+    } else done('bad', '결제가 승인되지 않았습니다', (j.message || '잠시 후 다시 시도해 주세요.') + ' 돈은 빠져나가지 않았습니다.');
+  } catch (x) { done('bad', '연결이 끊겼습니다', '결제 승인 여부를 고객센터에서 확인해 드립니다.'); }
+})();
+</script>
+</body>
+</html>

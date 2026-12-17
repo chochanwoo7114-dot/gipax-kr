@@ -1,0 +1,46 @@
+/* 지팍스 결제 승인 서버 — Cloudflare Workers(무료 요금제)용
+   배포 시 환경 변수(Secret) TOSS_SECRET_KEY 에 토스페이먼츠 시크릿 키를 넣습니다. 키는 이 파일에 절대 적지 않습니다.
+   하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출 */
+const PRICES = {
+  'LAW-LIFE': 990, 'LAW-CERT': 1900, 'LAW-SET': 15900, 'LAW-SPECIAL': 29900, 'LAW-DISPUTE': 49000,
+  'LAW-VIP': 79000, 'LAW-GLOBAL': 99000, 'LAW-PASS-7D': 19900, 'LAW-PASS-1Y': 129000, 'LAW-PASS-1YG': 199000,
+  'MTG-FULL-1': 2900, 'MTG-FULL-5': 12900, 'MTG-FULL-10': 23900
+};
+const ALLOW_ORIGINS = ['https://www.gipax.kr', 'https://gipax.kr'];
+
+function cors(origin) {
+  const o = ALLOW_ORIGINS.includes(origin) ? origin : ALLOW_ORIGINS[0];
+  return { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
+}
+function json(body, status, origin) {
+  return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...cors(origin) } });
+}
+
+export default {
+  async fetch(request, env) {
+    const origin = request.headers.get('Origin') || '';
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
+    if (request.method !== 'POST') return json({ message: '허용되지 않은 요청입니다.' }, 405, origin);
+    if (!ALLOW_ORIGINS.includes(origin)) return json({ message: '허용되지 않은 출처입니다.' }, 403, origin);
+
+    let b;
+    try { b = await request.json(); } catch { return json({ message: '요청 형식이 올바르지 않습니다.' }, 400, origin); }
+    const { paymentKey, orderId, amount } = b || {};
+    if (typeof paymentKey !== 'string' || typeof orderId !== 'string' || !Number.isInteger(amount)) return json({ message: '결제 정보가 부족합니다.' }, 400, origin);
+
+    // 주문번호 형식: GPX-<상품ID>-<시간+난수>
+    const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(orderId);
+    const price = m ? PRICES[m[1]] : undefined;
+    if (!price || price !== amount) return json({ message: '결제 금액이 상품 가격과 다릅니다.' }, 400, origin);
+    if (!env.TOSS_SECRET_KEY) return json({ message: '승인 서버 설정이 끝나지 않았습니다.' }, 503, origin);
+
+    const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
+      method: 'POST',
+      headers: { 'Authorization': 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':'), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ paymentKey, orderId, amount })
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
+    return json({ ok: true, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount }, 200, origin);
+  }
+};

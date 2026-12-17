@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지팍스 결제 센터 — 헬로법 서식·맡김AI 충전권</title>
+<meta name="description" content="지팍스(GIPAX) 결제 센터. 헬로법 표준 서식과 맡김AI 충전권을 카드·계좌이체·가상계좌로 구매할 수 있습니다.">
+<link rel="canonical" href="https://www.gipax.kr/pay/">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#0F172A;--sub:#475569;--line:#E2E8F0;--bg:#F8FAFC;--brand:#1E3A5F;--accent:#B45309;--ok:#047857}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 Pretendard,"Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--brand);text-decoration:none}
+.logo small{font-weight:600;color:var(--sub);font-size:13px;margin-left:8px}
+nav.top a{margin-left:16px;font-size:14.5px;color:var(--sub);text-decoration:none}
+nav.top a:hover{color:var(--ink)}
+.hero{padding:40px 0 18px}
+.hero h1{font-size:30px;line-height:1.3;margin:0 0 8px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--sub)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13.5px;color:var(--sub)}
+section.grp{margin:28px 0}
+.grp-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--brand);padding-bottom:8px;margin-bottom:6px}
+.grp-h h2{margin:0;font-size:21px}
+.grp-h a{font-size:14px}
+.grp-note{color:var(--sub);font-size:14px;margin:6px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card b{font-size:16px}
+.card .d{font-size:13.5px;color:var(--sub);flex:1}
+.card .p{font-size:20px;font-weight:800;color:var(--ink)}
+.card .p small{font-size:13px;font-weight:600;color:var(--sub)}
+.card button{margin-top:6px;min-height:44px;border:0;border-radius:8px;background:var(--brand);color:#fff;font:700 15px Pretendard,sans-serif;cursor:pointer}
+.card button:hover{filter:brightness(1.12)}
+.card button[disabled]{background:#94A3B8;cursor:not-allowed}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:36px 0}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.box h3{margin:0 0 10px;font-size:17px}
+.box ul,.box ol{margin:0;padding-left:20px;font-size:14.5px;color:#334155}
+.box li{margin:4px 0}
+details.terms{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+details.terms summary{font-weight:700;cursor:pointer;min-height:32px}
+details.terms div{font-size:14px;color:#334155}
+footer{margin-top:40px;background:#fff;border-top:1px solid var(--line);padding:24px 0 40px;font-size:13.5px;color:var(--sub)}
+footer b{color:var(--ink)}
+.miss{color:#B91C1C}
+/* 주문 창 */
+dialog{border:0;border-radius:16px;padding:0;max-width:460px;width:calc(100% - 24px);box-shadow:0 20px 60px rgba(15,23,42,.35)}
+dialog::backdrop{background:rgba(15,23,42,.5)}
+.dlg{padding:22px}
+.dlg h3{margin:0 0 4px;font-size:19px}
+.dlg .sum{display:flex;justify-content:space-between;background:var(--bg);border-radius:10px;padding:12px 14px;margin:12px 0;font-weight:700}
+.dlg label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+.dlg input[type=text],.dlg input[type=email]{width:100%;min-height:44px;border:1px solid #CBD5E1;border-radius:8px;padding:0 12px;font:16px Pretendard,sans-serif}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.methods label{margin:0;border:1px solid #CBD5E1;border-radius:8px;min-height:44px;display:flex;align-items:center;justify-content:center;font-weight:600;cursor:pointer}
+.methods input{position:absolute;opacity:0}
+.methods input:checked+span{color:var(--brand)}
+.methods label:has(input:checked){border:2px solid var(--brand);background:#EFF6FF}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;font-weight:500!important;color:#334155}
+.agree input{margin-top:4px;width:18px;height:18px}
+.dlg .act{display:flex;gap:8px;margin-top:16px}
+.dlg .act button{flex:1;min-height:48px;border-radius:10px;font:700 16px Pretendard,sans-serif;cursor:pointer}
+.dlg .pay{background:var(--brand);color:#fff;border:0}
+.dlg .pay[disabled]{background:#94A3B8}
+.dlg .cancel{background:#fff;border:1px solid #CBD5E1;color:var(--ink)}
+.err{color:#B91C1C;font-size:13.5px;min-height:20px;margin-top:6px}
+:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}
+@media(max-width:720px){.hero h1{font-size:24px}.info{grid-template-columns:1fr}nav.top{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/pay/">지팍스 결제 센터<small>GIPAX PAY</small></a>
+  <nav class="top"><a href="#law">헬로법 서식</a><a href="#mtg">맡김AI 충전권</a><a href="#refund">환불 규정</a><a href="#terms">이용약관</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>지팍스가 판매하는 상품을<br>한곳에서 결제합니다</h1>
+    <p>지팍스(GIPAX)는 GIP 패밀리 홈페이지의 판매·결제를 맡은 판매 대행사입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같습니다.</p>
+    <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
+  </div>
+  <div id="groups"></div>
+
+  <div class="info">
+    <div class="box" id="deliver">
+      <h3>구매 안내</h3>
+      <ol>
+        <li>상품의 「구매하기」를 누르고 이름·이메일을 적습니다.</li>
+        <li>결제 수단을 고르고 결제합니다(토스페이먼츠 결제창).</li>
+        <li>결제가 끝나면 적어 주신 이메일로 상품을 보내 드립니다. 서식은 내려받기 링크, 충전권은 맡김AI 계정 충전으로 제공합니다.</li>
+        <li>결제 내역은 결제 완료 화면과 카드사 문자로 확인할 수 있습니다.</li>
+      </ol>
+    </div>
+    <div class="box" id="refund">
+      <h3>환불 규정</h3>
+      <ul>
+        <li>결제 후 7일 안에 내려받지(사용하지) 않은 상품은 전액 환불합니다.</li>
+        <li>디지털 상품은 내려받거나 사용한 뒤에는 청약철회가 제한됩니다(전자상거래법 제17조 제2항). 구매 전 각 홈페이지의 미리보기로 내용을 확인해 주세요.</li>
+        <li>파일이 열리지 않거나 내용이 설명과 다르면 새 파일로 교체하거나 환불합니다.</li>
+        <li>이용권은 사용하지 않은 경우 7일 안에 전액 환불합니다.</li>
+        <li>환불 요청: 전화 또는 이메일(아래 고객센터). 확인 후 결제 수단으로 취소해 드립니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="terms">
+    <details class="terms"><summary>이용약관 (요약)</summary><div>
+      <p>1. 이 결제 센터는 지팍스(GIPAX)가 운영하며, 지팍스는 GIP 패밀리 홈페이지 상품의 판매·결제·환불을 맡습니다.</p>
+      <p>2. 판매 상품은 디지털 상품(표준 서식 파일, 충전권, 이용권)이며, 실물 배송은 없습니다.</p>
+      <p>3. 헬로법 서식은 표준 양식이며 개별 사건에 대한 법률 판단·자문·대리를 제공하지 않습니다. 중요한 문서는 전문가 확인을 권합니다.</p>
+      <p>4. 결제 금액은 상품에 표시된 가격과 같습니다.</p>
+      <p>5. 청약철회·환불은 위 환불 규정과 전자상거래 등에서의 소비자보호에 관한 법률을 따릅니다.</p>
+      <p>6. 분쟁이 생기면 고객센터로 먼저 연락해 주시고, 해결되지 않으면 한국소비자원(☎1372) 등 소비자 분쟁 조정 기관을 이용할 수 있습니다.</p>
+    </div></details>
+    <details class="terms"><summary>개인정보 수집·이용 안내</summary><div>
+      <p>수집 항목: 이름, 이메일 (결제 정보는 토스페이먼츠가 처리하며 지팍스는 카드번호를 받지 않습니다)</p>
+      <p>이용 목적: 상품 제공, 결제·환불 처리, 문의 응대</p>
+      <p>보관 기간: 전자상거래법에 따라 계약·결제 기록 5년, 소비자 불만·분쟁 처리 기록 3년 보관 후 파기</p>
+      <p>동의를 거부할 수 있으며, 거부하면 상품을 제공할 수 없어 구매가 제한됩니다.</p>
+    </div></details>
+  </div>
+</main>
+
+<footer><div class="wrap" id="biz"></div></footer>
+
+<dialog id="dlg"><form class="dlg" method="dialog" id="orderForm" novalidate>
+  <h3 id="dName">상품</h3>
+  <div style="font-size:13.5px;color:var(--sub)" id="dBrand"></div>
+  <div class="sum"><span>결제 금액</span><span id="dPrice"></span></div>
+  <label for="oName">이름</label>
+  <input type="text" id="oName" autocomplete="name" required maxlength="40">
+  <label for="oEmail">상품 받을 이메일</label>
+  <input type="email" id="oEmail" autocomplete="email" required maxlength="80">
+  <label>결제 수단</label>
+  <div class="methods">
+    <label><input type="radio" name="m" value="CARD" checked><span>카드</span></label>
+    <label><input type="radio" name="m" value="TRANSFER"><span>계좌이체</span></label>
+    <label><input type="radio" name="m" value="VIRTUAL_ACCOUNT"><span>가상계좌</span></label>
+  </div>
+  <label class="agree"><input type="checkbox" id="oAgree"><span>이용약관·환불 규정·개인정보 수집·이용에 동의하며, 디지털 상품은 내려받은 뒤 청약철회가 제한됨을 확인했습니다.</span></label>
+  <div class="err" id="oErr" role="alert"></div>
+  <div class="act"><button type="button" class="cancel" id="oCancel">닫기</button><button type="button" class="pay" id="oPay">결제하기</button></div>
+</form></dialog>
+
+<script src="products.js"></script>
+<script src="https://js.tosspayments.com/v2/standard"></script>
+<script>
+(function(){
+  var P = window.GIPAX_PAY, S = P.seller;
+  var won = function(n){ return n.toLocaleString('ko-KR') + '원'; };
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  var ready = !!(P.clientKey && window.TossPayments);
+  var byId = {};
+  var html = '';
+  P.groups.forEach(function(g){
+    html += '<section class="grp" id="' + g.id + '"><div class="grp-h"><h2>' + esc(g.brand) + '</h2><a href="' + g.home + '">상품 소개 보기 →</a></div>' +
+      '<p class="grp-note">' + esc(g.note) + ' ' + esc(g.deliver) + '</p><div class="grid">';
+    g.items.forEach(function(it){
+      byId[it.id] = { it: it, g: g };
+      html += '<div class="card"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + '</span>' +
+        '<button type="button" data-id="' + it.id + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div>';
+    });
+    html += '</div></section>';
+  });
+  document.getElementById('groups').innerHTML = html;
+
+  var miss = function(v, label){ return v ? esc(v) : '<span class="miss">' + label + ' 등록 예정</span>'; };
+  document.getElementById('biz').innerHTML =
+    '<b>' + esc(S.name) + '</b> · 대표 ' + esc(S.ceo) + ' · 사업자등록번호 ' + esc(S.bizNo) + '<br>' +
+    '사업장 주소 ' + miss(S.address, '주소') + ' · 통신판매업 신고 ' + miss(S.mailOrderNo, '신고번호') + '<br>' +
+    '고객센터 ' + esc(S.tel) + ' · ' + esc(S.email) + ' · 결제 대행 토스페이먼츠<br>' +
+    '© 2026 지팍스(GIPAX). GIP-QUANTUM 패밀리 판매 대행.';
+
+  var dlg = document.getElementById('dlg'), cur = null;
+  document.getElementById('groups').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-id]'); if (!b || b.disabled) return;
+    cur = byId[b.getAttribute('data-id')];
+    document.getElementById('dName').textContent = cur.it.name;
+    document.getElementById('dBrand').textContent = cur.g.brand;
+    document.getElementById('dPrice').textContent = won(cur.it.price);
+    document.getElementById('oErr').textContent = '';
+    dlg.showModal(); document.getElementById('oName').focus();
+  });
+  document.getElementById('oCancel').onclick = function(){ dlg.close(); };
+
+  function rand(){ var a = new Uint8Array(6); crypto.getRandomValues(a); return Array.prototype.map.call(a, function(x){ return ('0' + x.toString(16)).slice(-2); }).join(''); }
+
+  document.getElementById('oPay').onclick = async function(){
+    var name = document.getElementById('oName').value.trim(), email = document.getElementById('oEmail').value.trim(), err = document.getElementById('oErr'); err.textContent = '';
+    if (!name) { err.textContent = '이름을 적어 주세요.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = '이메일 주소를 확인해 주세요.'; return; }
+    if (!document.getElementById('oAgree').checked) { err.textContent = '약관·환불 규정에 동의해 주세요.'; return; }
+    if (!ready) { err.textContent = '결제 준비 중입니다. 고객센터로 문의해 주세요.'; return; }
+    var method = document.querySelector('input[name=m]:checked').value;
+    var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
+    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: cur.it.price, deliver: cur.g.deliver })); } catch (x) {}
+    var base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
+    var req = { method: method, amount: { currency: 'KRW', value: cur.it.price }, orderId: orderId, orderName: cur.it.name,
+      successUrl: base + 'success.html', failUrl: base + 'fail.html', customerEmail: email, customerName: name };
+    if (method === 'CARD') req.card = { useEscrow: false, flowMode: 'DEFAULT', useCardPoint: false, useAppCardOnly: false };
+    if (method === 'TRANSFER') req.transfer = { cashReceipt: { type: '소득공제' }, useEscrow: false };
+    if (method === 'VIRTUAL_ACCOUNT') req.virtualAccount = { cashReceipt: { type: '소득공제' }, useEscrow: false, validHours: 24 };
+    try {
+      var payment = TossPayments(P.clientKey).payment({ customerKey: TossPayments.ANONYMOUS });
+      await payment.requestPayment(req);
+    } catch (x) { err.textContent = (x && x.message) ? x.message : '결제를 시작하지 못했습니다.'; }
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>결제 실패 — 지팍스 결제 센터</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body{margin:0;font:16px/1.65 Pretendard,"Noto Sans KR",system-ui,sans-serif;color:#0F172A;background:#F8FAFC;word-break:keep-all}
+.c{max-width:520px;margin:48px auto;padding:0 20px}
+.box{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:26px}
+h1{font-size:22px;margin:0 0 10px}
+.st{background:#FEF2F2;color:#991B1B;padding:12px 14px;border-radius:10px;font-size:14.5px}
+a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#1E3A5F;color:#fff;text-decoration:none;font-weight:700;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="c"><div class="box">
+  <h1>결제가 완료되지 않았습니다</h1>
+  <div class="st" id="m">결제가 취소되었거나 실패했습니다. 돈은 빠져나가지 않았습니다.</div>
+  <p style="font-size:13.5px;color:#475569">계속 실패하면 지팍스 고객센터 02-783-3114 · kjcho6024@hanmail.net 으로 연락해 주세요.</p>
+  <a class="btn" href="./">다시 시도하기</a>
+</div></div>
+<script>
+var q = new URLSearchParams(location.search), m = q.get('message');
+if (m) document.getElementById('m').textContent = m + ' — 돈은 빠져나가지 않았습니다.';
+</script>
+</body>
+</html>
