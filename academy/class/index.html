@@ -40,6 +40,8 @@ main{min-width:0}
 .ph-empty img{width:76px;height:76px;border-radius:14px;background:#fff;margin-bottom:12px}
 .ph-empty h2{font:900 clamp(20px,2.6vw,30px) "Noto Serif KR",serif;margin:0 0 6px}.ph-empty p{margin:0;color:#C9D3EA;max-width:520px}
 .ph-empty .tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:900;border-radius:99px;padding:3px 12px;font-size:13px;margin-bottom:10px}
+.player img.sl{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}.sl-bar{position:absolute;right:12px;bottom:12px;display:flex;gap:6px;align-items:center;background:rgba(15,32,56,.85);border-radius:99px;padding:4px 8px;color:#fff;font-weight:800;font-size:14px}.sl-bar button{background:none;border:0;color:#fff;font-size:18px;min-width:40px;min-height:36px;cursor:pointer}
+.sl-cap{background:#fff;border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:12px 16px;margin:10px 0 0;font-size:16px;line-height:1.7}
 .ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
 .b{min-height:44px;padding:9px 16px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-weight:800;cursor:pointer}
 .b.p{background:var(--navy);color:#fff}.b.g{background:var(--dgold);border-color:var(--dgold);color:#fff}.b.ok{background:var(--ok);border-color:var(--ok);color:#fff}
@@ -70,6 +72,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <aside id="side" aria-label="주차별 강의 목록"></aside>
 <main>
 <div class="player" id="player"></div>
+<p class="sl-cap" id="sl-cap" hidden></p>
 <div class="ctl">
 <button class="b" id="prev">← 이전 강의</button><button class="b p" id="next">다음 강의 →</button>
 <button class="b ok" id="done">학습 완료 표시</button>
@@ -96,9 +99,10 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <footer><div class="w">AI 창업스쿨 · 운영 지팍스(GIPAX) 사업자등록번호 882-01-04477 · 문의 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> · <a href="../">AI 창업스쿨 홈</a><br>강의 내용은 창업 준비를 돕는 일반 교육이며, 개별 세무·법률·투자 자문이 아닙니다. 정부 지원 사업은 공고마다 자격과 일정이 다르니 최신 공고를 확인하세요.</div></footer>
 <script src="../courses.js"></script>
 <script src="../videos.js"></script>
+<script src="../slides.js"></script>
 <script>
 (function(){
-var A=window.ACAD,V=window.ACAD_VIDEOS||{},$=function(i){return document.getElementById(i)};
+var A=window.ACAD,V=window.ACAD_VIDEOS||{},SL=window.ACAD_SLIDES||{},$=function(i){return document.getElementById(i)};
 function ld(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var done=ld('acad-done',{}),memo=ld('acad-memo',{});
@@ -114,7 +118,7 @@ function setCourse(id,lid){
     if(w.p!==lastP){s+='<div class="phn">'+A.phases[w.p].name+'</div>';lastP=w.p}
     var dn=w.l.filter(function(l){return done[l.id]}).length;
     s+='<details data-w="'+w.n+'"><summary><span class="wn">'+w.n+'주</span>'+w.t+'<span class="dn">'+dn+'/'+w.l.length+'</span></summary><ul class="ls">';
-    w.l.forEach(function(l){s+='<li class="'+(done[l.id]?'done':'')+'"><button type="button" data-l="'+l.id+'"><span class="ck"></span><span>'+l.t+'</span><span class="vd">'+(V[l.id]?'영상':'준비 중')+'</span></button></li>'});
+    w.l.forEach(function(l){s+='<li class="'+(done[l.id]?'done':'')+'"><button type="button" data-l="'+l.id+'"><span class="ck"></span><span>'+l.t+'</span><span class="vd">'+(V[l.id]?'영상':(window.ACAD_SLIDES&&ACAD_SLIDES[l.id]?'슬라이드':'준비 중'))+'</span></button></li>'});
     s+='</ul></details>'});
   $('side').innerHTML=s;
   $('side').querySelectorAll('[data-l]').forEach(function(b){b.onclick=function(){go(b.dataset.l);if(innerWidth<900)$('side').classList.remove('open')}});
@@ -125,9 +129,10 @@ function setCourse(id,lid){
 function firstUndone(){for(var i=0;i<list.length;i++)if(!done[list[i].l.id])return list[i].l.id;return list[0].l.id}
 function idx(){for(var i=0;i<list.length;i++)if(list[i].l.id===cur)return i;return 0}
 function go(id){
-  saveMemo();cur=id;var x=list[idx()],l=x.l,w=x.w,v=V[id],P=$('player');
+  saveMemo();cur=id;if($('sl-cap'))$('sl-cap').hidden=true;var x=list[idx()],l=x.l,w=x.w,v=V[id],P=$('player');
   if(v&&v.yt){P.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.yt)+'?rel=0" title="'+l.t+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
   else if(v&&v.mp4){P.innerHTML='<video controls preload="metadata" playsinline src="'+v.mp4+'"></video>';P.querySelector('video').playbackRate=+$('spd').value}
+  else if(SL[id]){var S=SL[id],k=0;P.innerHTML='<img class="sl" alt=""><div class="sl-bar"><button type="button" class="sl-p" aria-label="이전 슬라이드">◀</button><span class="sl-n"></span><button type="button" class="sl-x" aria-label="다음 슬라이드">▶</button></div>';var cap=$('sl-cap');function sh(){P.querySelector('.sl').src=S.dir+'s'+(k<9?'0':'')+(k+1)+'.jpg';P.querySelector('.sl').alt=l.t+' 슬라이드 '+(k+1);P.querySelector('.sl-n').textContent=(k+1)+' / '+S.n;cap.textContent=S.cap[k];cap.hidden=false}P.querySelector('.sl-p').onclick=function(){if(k>0){k--;sh()}};P.querySelector('.sl-x').onclick=function(){if(k<S.n-1){k++;sh()}};sh()}
   else{P.innerHTML='<div class="ph-empty"><img src="../mark-512.png" alt=""><span class="tag">'+w.n+'주차 · 강의 '+l.id.slice(-1)+'</span><h2>'+l.t+'</h2><p>강의 영상은 개강 전에 차례로 올라갑니다. 지금은 아래 강의 요약과 실습 과제로 먼저 준비할 수 있습니다.</p></div>'}
   $('l-eb').textContent=A.phases[w.p].name+' · '+w.n+'주차 '+w.t;$('l-t').textContent=l.t;$('l-s').textContent=l.s;$('l-task').textContent=w.task;var dd=dueOf(w.n);$('l-due').innerHTML=dd?'과제 마감: <span class="due">'+fmt(dd)+'</span> (개강일 기준 '+w.n+'주차 마지막 날)':'위에서 개강일을 넣으면 주차별 과제 마감일이 표시됩니다.';updFill();
   $('memo').value=memo[id]||'';$('memo-st').textContent='자동 저장';
