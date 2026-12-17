@@ -55,6 +55,9 @@ textarea{width:100%;min-height:120px;border:1px solid var(--line);border-radius:
 .sm{color:var(--mute);font-size:13.5px}
 .over{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.over div{background:var(--bg);border-radius:10px;padding:10px 12px}.over b{display:block;font:900 22px "Noto Serif KR",serif;color:var(--navy)}
 .ug{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ug label{font-weight:800;font-size:14px}.ug textarea{min-height:80px;margin-top:4px}
+.qi{margin:0 0 12px}.qi p{font-weight:800;margin:0 0 6px}.qi label{display:block;padding:6px 10px;border:1px solid var(--line);border-radius:8px;margin:4px 0;cursor:pointer}.qi .ok{background:#E8F7EF;border-color:var(--ok)}.qi .no{background:#FDECEC;border-color:#B3261E}.qi .ex{font-size:14px;color:var(--mute)}
+.at{border-collapse:collapse;width:100%;font-size:14px}.at th,.at td{border:1px solid var(--line);padding:6px 8px;text-align:left}.at th{background:var(--bg)}.s-ok{color:var(--ok);font-weight:800}.s-late{color:#B3261E;font-weight:800}.s-no{color:var(--mute)}
+.bdg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.bdg span{background:var(--navy);color:var(--gold);font-weight:800;border-radius:99px;padding:6px 12px;font-size:13px}
 .cert{display:none}.cert.show{display:block;border:3px double var(--gold)}
 footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px}footer a{color:#fff}
 .mtog{display:none}
@@ -79,6 +82,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <label>재생 속도 <select id="spd"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
 </div>
 <div class="card"><span class="eb" id="l-eb"></span><h1 id="l-t"></h1><p id="l-s" style="margin:0;font-size:17px"></p></div>
+<div class="card" id="qz" hidden><h2>형성평가 — 이해했는지 확인</h2><div id="qz-b"></div><div class="ctl"><button class="b p" id="qz-go">채점하기</button><span class="sm" id="qz-st"></span></div></div>
 <div class="card task"><h2>이번 주 실습 과제</h2><p id="l-task" style="margin:0 0 6px;font-weight:700"></p><p class="sm" id="l-due"></p><p class="sm">과제 결과물은 수강 신청 때 안내하는 메일로 보내면 다음 주 강의 전에 피드백을 받습니다.</p></div>
 <div class="card"><h2>내 메모</h2><textarea id="memo" placeholder="강의를 들으며 떠오른 생각, 내 사업에 적용할 점을 적어 두세요. 이 기기에만 저장됩니다."></textarea><p class="sm" id="memo-st">자동 저장</p></div>
 <div class="card" id="brain"><h2>내 사업 두뇌 카드</h2><p class="sm">내 사업 정보를 한 번만 적어 두면 1분 피치 초안과 AI에 줄 설명문이 자동으로 만들어집니다. 챗GPT·제미나이·클로드 등 어떤 AI에 붙여 넣어도 매번 처음부터 설명할 필요가 없습니다. 이 기기에만 저장됩니다.</p>
@@ -91,6 +95,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <textarea id="p-t" rows="5" placeholder="1) 누구의 어떤 문제인가 2) 내 해결책 3) 지금까지의 증거(숫자) 4) 다음 목표와 필요한 도움"></textarea>
 <div class="ctl"><button class="b g" id="p-go">60초 타이머 시작</button><b id="p-c" style="font:900 28px 'Noto Serif KR',serif;color:var(--navy)">60</b><span class="sm" id="p-n"></span></div></div>
 <div class="card"><h2>동기·공동창업자 찾기</h2><p style="margin:0 0 10px">함께 할 동기나 공동창업자를 찾고 싶다면 신청하세요. 신청한 분끼리만, 서로 동의한 경우에만 연락처를 이어 드립니다.</p><a class="b p" style="display:inline-flex;align-items:center;text-decoration:none" id="mate" href="#">동기 찾기 신청 메일 쓰기</a></div>
+<div class="card" id="att"><h2>나의 출석부 · 단계 수료</h2><p class="sm">개강일 기준 주차 마감 전에 완료하면 「출석」, 마감 뒤 완료하면 「지각」으로 기록됩니다. 슬라이드 강의는 마지막 장까지 봐야 완료 표시가 열립니다.</p><div id="att-t" style="overflow:auto"></div><div id="badges" class="bdg"></div><div class="ctl"><button class="b" id="ics">주차별 마감 일정 내려받기(달력)</button><button class="b" id="att-dl">출석부 내려받기</button></div></div>
 <div class="card"><h2 id="ov-t">과정 한눈에</h2><div class="over"><div><span class="sm">기간</span><b id="ov-w"></b></div><div><span class="sm">강의</span><b id="ov-l"></b></div><div><span class="sm">실습 과제</span><b id="ov-k"></b></div></div><p style="margin:12px 0 0" id="ov-g"></p>
 <div class="ctl"><button class="b g" id="cert-b">수료 확인서 보기·인쇄</button><button class="b" id="memo-dl">메모 전체 내려받기</button><button class="b" id="reset">이 과정 진도 초기화</button></div></div>
 <div class="card cert" id="cert"><span class="eb">AI FOUNDER SCHOOL · 학습 확인</span><h1 id="c-t"></h1><p id="c-b"></p><p class="sm">이 확인서는 수강생 기기에 저장된 학습 기록으로 만든 참고용 문서입니다. 공식 수료증은 과제 피드백을 마친 뒤 GIP에서 따로 발급합니다.</p></div>
@@ -100,6 +105,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 <script src="../courses.js"></script>
 <script src="../videos.js"></script>
 <script src="../slides.js"></script>
+<script src="../quiz.js"></script>
 <script>
 (function(){
 var A=window.ACAD,V=window.ACAD_VIDEOS||{},SL=window.ACAD_SLIDES||{},$=function(i){return document.getElementById(i)};
@@ -132,11 +138,11 @@ function go(id){
   saveMemo();cur=id;if($('sl-cap'))$('sl-cap').hidden=true;var x=list[idx()],l=x.l,w=x.w,v=V[id],P=$('player');
   if(v&&v.yt){P.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.yt)+'?rel=0" title="'+l.t+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
   else if(v&&v.mp4){P.innerHTML='<video controls preload="metadata" playsinline src="'+v.mp4+'"></video>';P.querySelector('video').playbackRate=+$('spd').value}
-  else if(SL[id]){var S=SL[id],k=0;P.innerHTML='<img class="sl" alt=""><div class="sl-bar"><button type="button" class="sl-p" aria-label="이전 슬라이드">◀</button><span class="sl-n"></span><button type="button" class="sl-x" aria-label="다음 슬라이드">▶</button></div>';var cap=$('sl-cap');function sh(){P.querySelector('.sl').src=S.dir+'s'+(k<9?'0':'')+(k+1)+'.jpg';P.querySelector('.sl').alt=l.t+' 슬라이드 '+(k+1);P.querySelector('.sl-n').textContent=(k+1)+' / '+S.n;cap.textContent=S.cap[k];cap.hidden=false}P.querySelector('.sl-p').onclick=function(){if(k>0){k--;sh()}};P.querySelector('.sl-x').onclick=function(){if(k<S.n-1){k++;sh()}};sh()}
+  else if(SL[id]){var S=SL[id],k=0;P.innerHTML='<img class="sl" alt=""><div class="sl-bar"><button type="button" class="sl-p" aria-label="이전 슬라이드">◀</button><span class="sl-n"></span><button type="button" class="sl-x" aria-label="다음 슬라이드">▶</button></div>';var cap=$('sl-cap');function sh(){P.querySelector('.sl').src=S.dir+'s'+(k<9?'0':'')+(k+1)+'.jpg';P.querySelector('.sl').alt=l.t+' 슬라이드 '+(k+1);P.querySelector('.sl-n').textContent=(k+1)+' / '+S.n;cap.textContent=S.cap[k];cap.hidden=false;if((svw[id]||0)<k+1){svw[id]=k+1;sv('acad-sv',svw);if(window.__gate)window.__gate()}}P.querySelector('.sl-p').onclick=function(){if(k>0){k--;sh()}};P.querySelector('.sl-x').onclick=function(){if(k<S.n-1){k++;sh()}};sh()}
   else{P.innerHTML='<div class="ph-empty"><img src="../mark-512.png" alt=""><span class="tag">'+w.n+'주차 · 강의 '+l.id.slice(-1)+'</span><h2>'+l.t+'</h2><p>강의 영상은 개강 전에 차례로 올라갑니다. 지금은 아래 강의 요약과 실습 과제로 먼저 준비할 수 있습니다.</p></div>'}
   $('l-eb').textContent=A.phases[w.p].name+' · '+w.n+'주차 '+w.t;$('l-t').textContent=l.t;$('l-s').textContent=l.s;$('l-task').textContent=w.task;var dd=dueOf(w.n);$('l-due').innerHTML=dd?'과제 마감: <span class="due">'+fmt(dd)+'</span> (개강일 기준 '+w.n+'주차 마지막 날)':'위에서 개강일을 넣으면 주차별 과제 마감일이 표시됩니다.';updFill();
   $('memo').value=memo[id]||'';$('memo-st').textContent='자동 저장';
-  $('done').textContent=done[id]?'완료됨 ✓ (다시 누르면 취소)':'학습 완료 표시';
+  $('done').textContent=done[id]?'완료됨 ✓ (다시 누르면 취소)':'학습 완료 표시';quizFill();gate();
   document.querySelectorAll('.ls button').forEach(function(b){b.classList.toggle('on',b.dataset.l===id)});
   var d=document.querySelector('details[data-w="'+w.n+'"]');if(d){d.open=true;var on=d.querySelector('.on');if(on&&innerWidth>=900)on.scrollIntoView({block:'nearest'})}
   var i=idx();$('prev').disabled=i===0;$('next').disabled=i===list.length-1;
@@ -158,11 +164,21 @@ var BK=['b1','b2','b3','b4','b5','b6','b7','b8'],bd=ld('acad-brain',{});BK.forEa
 function brainText(){var L=['사업 이름','고객과 문제','해결책','가격·수익 방법','지금까지의 증거','말투·브랜드','지금 목표','하지 말아야 할 것'];var s='[내 사업 정보 — 앞으로 모든 답변에 이 내용을 기준으로 삼아 주세요]\n';BK.forEach(function(k,i){if(bd[k])s+='- '+L[i]+': '+bd[k]+'\n'});s+='[지금 듣는 강의] '+(list.length?list[idx()].l.t:'')+'\n[이번 주 과제] '+(list.length?list[idx()].w.task:'')+'\n위 정보를 바탕으로 이번 주 과제를 도와주세요.';return s}
 $('b-copy').onclick=function(){var t=brainText();var ok=function(){$('b-st').textContent='복사됨 — AI 대화창에 붙여 넣으세요'};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){prompt('아래 내용을 복사하세요',t)});else prompt('아래 내용을 복사하세요',t)};
 $('b-pitch').onclick=function(){var s='';if(bd.b2)s+='저는 '+bd.b2+' 문제를 풉니다. ';if(bd.b3)s+='해결책은 '+bd.b3+'입니다. ';if(bd.b5)s+='지금까지 '+bd.b5+'. ';if(bd.b4)s+='돈은 '+bd.b4+'로 법니다. ';if(bd.b7)s+='다음 목표는 '+bd.b7+'입니다.';if(!s){$('b-st').textContent='먼저 두뇌 카드 칸을 채워 주세요';return}$('p-t').value=(bd.b1?bd.b1+' — ':'')+s;sv('acad-pitch',$('p-t').value);$('pitch').scrollIntoView({behavior:'smooth'})};
-function prog(){var n=list.filter(function(x){return done[x.l.id]}).length,t=list.length;$('pbar').style.width=(t?n/t*100:0)+'%';$('ptxt').textContent=n+' / '+t+' 강의 완료 ('+Math.round(t?n/t*100:0)+'%)'}
+
+var QZ=window.ACAD_QUIZ||{},qres=ld('acad-quiz',{}),svw=ld('acad-sv',{});
+function quizFill(){var q=QZ[cur],c=$('qz');if(!q){c.hidden=true;return}c.hidden=false;$('qz-b').innerHTML=q.map(function(x,i){return '<div class="qi"><p>'+(i+1)+'. '+x.q+'</p>'+x.o.map(function(o,j){return '<label><input type="radio" name="qz'+i+'" value="'+j+'"> '+o+'</label>'}).join('')+'<div class="ex" hidden></div></div>'}).join('');$('qz-st').textContent=qres[cur]!=null?'지난 결과: '+qres[cur]+' / '+q.length:''}
+$('qz-go').onclick=function(){var q=QZ[cur],n=0;document.querySelectorAll('#qz-b .qi').forEach(function(d,i){var s=d.querySelector('input:checked'),ls=d.querySelectorAll('label');ls.forEach(function(l){l.classList.remove('ok','no')});ls[q[i].a].classList.add('ok');if(s&&+s.value===q[i].a)n++;else if(s)ls[+s.value].classList.add('no');var e=d.querySelector('.ex');e.hidden=false;e.textContent=q[i].ex});qres[cur]=n;sv('acad-quiz',qres);$('qz-st').textContent=n+' / '+q.length+' 정답'+(n===q.length?' — 훌륭합니다!':' — 해설을 확인하세요')};
+window.__gate=function(){gate()};function gate(){var S=(window.ACAD_SLIDES||{})[cur];if(!S||done[cur]){$('done').disabled=false;return}var ok=(svw[cur]||0)>=S.n;$('done').disabled=!ok;if(!ok)$('done').textContent='슬라이드를 끝까지 보면 완료 표시가 열립니다'}
+function stat(w){var ids=w.l.map(function(l){return l.id}),dn=ids.filter(function(i){return done[i]});var due=dueOf(w.n);if(dn.length<ids.length){if(due&&Date.now()>due.getTime()+86400000)return['미수강','s-no'];return[dn.length?'진행 중':'예정','s-no']}if(!due)return['완료','s-ok'];var last=Math.max.apply(null,dn.map(function(i){return typeof done[i]==='number'&&done[i]>1?done[i]:0}));return last&&last>due.getTime()+86400000?['지각','s-late']:['출석','s-ok']}
+window.attFill=attFill;function attFill(){var ws=weeksOf(C),r='<table class="at"><tr><th>주차</th><th>주제</th><th>마감</th><th>상태</th></tr>';ws.forEach(function(w){var d=dueOf(w.n),s=stat(w);r+='<tr><td>'+w.n+'</td><td>'+w.t+'</td><td>'+(d?fmt(d):'-')+'</td><td class="'+s[1]+'">'+s[0]+'</td></tr>'});$('att-t').innerHTML=r+'</table>';var b='';A.phases.forEach(function(p){if(p.e>C.weeks)return;var ids=[];A.weeks.forEach(function(w){if(w.n>=p.s&&w.n<=p.e)w.l.forEach(function(l){ids.push(l.id)})});if(ids.every(function(i){return done[i]}))b+='<span>🏅 '+p.name+' 수료</span>'});$('badges').innerHTML=b||'<span style="background:var(--bg);color:var(--mute)">단계를 모두 마치면 수료 배지가 생깁니다</span>'}
+$('ics').onclick=function(){if(!sd()){$('sdate').focus();alertMsg('먼저 위에서 개강일을 넣어 주세요');return}var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AI 창업스쿨//KO'];weeksOf(C).forEach(function(w){var d=dueOf(w.n),ds=d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');L.push('BEGIN:VEVENT','UID:acad-'+C.id+'-'+w.n+'@gipax.kr','DTSTART;VALUE=DATE:'+ds,'SUMMARY:[AI 창업스쿨] '+w.n+'주차 마감 — '+w.t,'DESCRIPTION:과제: '+w.task,'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:내일이 '+w.n+'주차 마감입니다','END:VALARM','END:VEVENT')});L.push('END:VCALENDAR');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));a.download='AI창업스쿨_'+C.name+'_일정.ics';a.click()};
+function alertMsg(t){var s=$('memo-st');$('ics').textContent=t;setTimeout(function(){$('ics').textContent='주차별 마감 일정 내려받기(달력)'},3000)}
+$('att-dl').onclick=function(){var s='주차,주제,마감,상태\n';weeksOf(C).forEach(function(w){var d=dueOf(w.n);s+=w.n+',"'+w.t+'",'+(d?fmt(d):'')+','+stat(w)[0]+'\n'});var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+s],{type:'text/csv'}));a.download='AI창업스쿨_출석부.csv';a.click()};
+function prog(){if(window.attFill)attFill();var n=list.filter(function(x){return done[x.l.id]}).length,t=list.length;$('pbar').style.width=(t?n/t*100:0)+'%';$('ptxt').textContent=n+' / '+t+' 강의 완료 ('+Math.round(t?n/t*100:0)+'%)'}
 function refreshSide(){document.querySelectorAll('.ls li').forEach(function(li){var b=li.querySelector('button');li.classList.toggle('done',!!done[b.dataset.l])});document.querySelectorAll('details[data-w]').forEach(function(d){var ids=[].map.call(d.querySelectorAll('[data-l]'),function(b){return b.dataset.l});d.querySelector('.dn').textContent=ids.filter(function(i){return done[i]}).length+'/'+ids.length})}
 function saveMemo(){if(!cur)return;var t=$('memo').value;if(t)memo[cur]=t;else delete memo[cur];sv('acad-memo',memo)}
 var mt;$('memo').addEventListener('input',function(){clearTimeout(mt);$('memo-st').textContent='저장 중…';mt=setTimeout(function(){saveMemo();$('memo-st').textContent='저장됨'},500)});
-$('done').onclick=function(){if(done[cur])delete done[cur];else done[cur]=1;sv('acad-done',done);go(cur);refreshSide();prog();if(done[cur]&&idx()<list.length-1)$('next').focus()};
+$('done').onclick=function(){if(done[cur])delete done[cur];else done[cur]=Date.now();sv('acad-done',done);go(cur);refreshSide();prog();attFill();if(done[cur]&&idx()<list.length-1)$('next').focus()};
 $('prev').onclick=function(){go(list[Math.max(0,idx()-1)].l.id)};
 $('next').onclick=function(){go(list[Math.min(list.length-1,idx()+1)].l.id)};
 $('spd').onchange=function(){var v=document.querySelector('#player video');if(v)v.playbackRate=+this.value};
