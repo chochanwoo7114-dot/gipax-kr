@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18 18:00",
- "fail": 5,
+ "at": "2026-12-18 18:03",
+ "fail": 2,
  "homes": {
   "insa": [
    {
@@ -577,7 +577,7 @@
     "n": 96,
     "name": "가로 넘침 없음(390)",
     "ok": false,
-    "info": "15"
+    "info": "15 ['DIV@top', 'H1@top', 'sub@top', 'btns@top']"
    },
    {
     "n": 97,
@@ -594,8 +594,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
-    "ok": false,
-    "info": ""
+    "ok": true,
+    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
    },
    {
     "n": 100,
@@ -1179,7 +1179,7 @@
     "n": 96,
     "name": "가로 넘침 없음(390)",
     "ok": false,
-    "info": "37"
+    "info": "37 ['DIV@top', 'H1@top', 'clockbox@top', 'LABEL@top']"
    },
    {
     "n": 97,
@@ -1196,8 +1196,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
-    "ok": false,
-    "info": ""
+    "ok": true,
+    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
    },
    {
     "n": 100,
@@ -1781,7 +1781,7 @@
     "n": 96,
     "name": "가로 넘침 없음(390)",
     "ok": true,
-    "info": "0"
+    "info": "0 []"
    },
    {
     "n": 97,
@@ -1798,8 +1798,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
-    "ok": false,
-    "info": ""
+    "ok": true,
+    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
    },
    {
     "n": 100,
