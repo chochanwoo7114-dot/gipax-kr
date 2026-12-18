@@ -116,13 +116,23 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
  #slip .printonly{display:block!important}
 }
 .printonly{display:none;font-size:13px;margin-top:8px}
+.bk-f{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) auto;gap:10px;align-items:end;margin-top:24px;background:#fff;padding:18px;border-radius:6px}.bk-f>*{min-width:0}
+@media(max-width:980px){.bk-f{grid-template-columns:1fr 1fr}}
+.bk-bar{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:16px 0 8px}.bk-bar span{font-weight:600}
+.bk-t{background:#fff;border-radius:6px;padding:6px 18px;overflow-x:auto}.bk-t table{min-width:560px}
+.bk-t button{font:500 13px "IBM Plex Sans KR",sans-serif;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:4px 8px;cursor:pointer;margin-left:4px}
+.tm-rows{display:flex;flex-direction:column;gap:8px;margin-top:12px}.tm-r{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:6px;align-items:end}.tm-r>*{min-width:0}.tm-r button{border:1px solid var(--rule);background:#fff;border-radius:6px;padding:8px;cursor:pointer}
+.paper-ct{background:#fff;border:1px solid var(--rule);padding:26px;white-space:pre-wrap;font-size:14.5px;line-height:1.9;min-height:420px}
+label.btn{cursor:pointer}
+@media print{body.pr-ct *{visibility:hidden}body.pr-ct #ct-out,body.pr-ct #ct-out *{visibility:visible}body.pr-ct #ct-out{position:absolute;left:0;top:0;width:100%;border:0}body.pr-ct #slip,body.pr-ct #slip *{visibility:hidden}}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="인사도움 처음으로"><img src="mark.png" alt="" width="38" height="38"><span><b>인사도움</b><small>HR PAY AUTO</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#top">명세서 만들기</a><a href="#calc">계산기</a><a href="#flow">채용 후 할 일</a><a href="#five">5인 기준</a><a href="#help">노무사 연결</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">명세서 만들기</a><a href="#calc">계산기</a><a href="#book">급여대장</a><a href="#contract">근로계약서</a><a href="#flow">채용 후 할 일</a><a href="#five">5인 기준</a><a href="#help">노무사 연결</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -156,7 +166,7 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
 </table>
 <div class="tot"><span>실지급액</span><b id="s-net">0원</b></div>
 <p class="note">4대보험은 2026년 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양 건강보험료의 13.14%, 고용보험 0.9%)로 어림한 값입니다. 2027년 1월부터 요율이 바뀌므로 실제 고지 금액을 확인하세요. 소득세는 <a href="https://www.nts.go.kr" target="_blank" rel="noopener">국세청 근로소득 간이세액표</a> 금액을 넣으세요.</p>
-<div class="slip-act"><button class="btn teal" type="button" id="b-print">인쇄·PDF 저장</button><button class="btn line" type="button" id="b-copy">문자로 보낼 글 복사</button></div>
+<div class="slip-act"><button class="btn teal" type="button" id="b-print">인쇄·PDF 저장</button><button class="btn line" type="button" id="b-copy">문자로 보낼 글 복사</button><button class="btn line" type="button" id="b-share">카카오톡 등으로 보내기</button></div>
 </div>
 </div></section>
 
@@ -168,6 +178,10 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
 <button role="tab" aria-selected="false" aria-controls="p-yc" id="t-yc">연차 휴가</button>
 <button role="tab" aria-selected="false" aria-controls="p-tj" id="t-tj">퇴직금</button>
 <button role="tab" aria-selected="false" aria-controls="p-mw" id="t-mw">최저임금 확인</button>
+<button role="tab" aria-selected="false" aria-controls="p-hm" id="t-hm">시급↔월급</button>
+<button role="tab" aria-selected="false" aria-controls="p-ye" id="t-ye">해고예고수당</button>
+<button role="tab" aria-selected="false" aria-controls="p-ua" id="t-ua">남은 연차수당</button>
+<button role="tab" aria-selected="false" aria-controls="p-du" id="t-du">두루누리 지원</button>
 </div>
 
 <div class="pane" role="tabpanel" id="p-ju" aria-labelledby="t-ju">
@@ -209,6 +223,36 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
 <div class="out" aria-live="polite"><div>최저임금 비교</div><div class="big" id="mw-o">-</div>
 <ul><li>2026년 최저임금 시급 10,320원</li><li>2027년 1월 1일부터 시급 10,700원, 월 209시간 기준 2,236,300원(고용노동부 고시)</li><li>업종·규모와 관계없이 모든 사업장에 같은 금액이 적용됩니다.</li></ul></div>
 </div>
+<div class="pane" role="tabpanel" id="p-hm" aria-labelledby="t-hm" hidden>
+<div class="stack">
+<label class="f">시급(원)<input id="hm-h" inputmode="numeric" value="10700"></label>
+<label class="f">1주 소정근로시간<input id="hm-w" inputmode="decimal" value="40"></label>
+</div>
+<div class="out" aria-live="polite"><div>주휴 포함 월 환산</div><div class="big" id="hm-o">-</div><ul id="hm-why"></ul></div>
+</div>
+<div class="pane" role="tabpanel" id="p-ye" aria-labelledby="t-ye" hidden>
+<div class="stack">
+<label class="f">1일 통상임금(원)<input id="ye-d" inputmode="numeric" value="85600"></label>
+<label class="f">해고를 알린 날부터 해고일까지 남은 날 수<input id="ye-n" inputmode="numeric" value="0"></label>
+<label class="f">입사 후 근무 기간<select id="ye-m"><option value="0">3개월 이상</option><option value="1">3개월 미만</option></select></label>
+</div>
+<div class="out" aria-live="polite"><div>해고예고수당</div><div class="big" id="ye-o">-</div><ul><li>해고하려면 30일 전에 알려야 하고, 그러지 못하면 30일분 이상의 통상임금을 줍니다(근로기준법 제26조).</li><li>계속 근무 3개월 미만이면 예고 의무가 없습니다.</li><li>5인 미만 사업장에도 적용됩니다.</li></ul></div>
+</div>
+<div class="pane" role="tabpanel" id="p-ua" aria-labelledby="t-ua" hidden>
+<div class="stack">
+<label class="f">쓰지 못하고 남은 연차(일)<input id="ua-n" inputmode="decimal" value="5"></label>
+<label class="f">1일 통상임금(원)<input id="ua-d" inputmode="numeric" value="85600"></label>
+</div>
+<div class="out" aria-live="polite"><div>남은 연차수당</div><div class="big" id="ua-o">-</div><ul><li>연차를 쓸 수 있는 1년이 지나도록 못 쓴 날은 돈으로 정산합니다.</li><li>회사가 법에 맞게 연차 사용을 촉진했다면 수당 지급 의무가 없어질 수 있습니다.</li><li>1일 통상임금 = 시급 × 1일 소정근로시간</li></ul></div>
+</div>
+<div class="pane" role="tabpanel" id="p-du" aria-labelledby="t-du" hidden>
+<div class="stack">
+<label class="f">상시 근로자 수(명)<input id="du-n" inputmode="numeric" value="4"></label>
+<label class="f">이 직원의 월평균 보수(원)<input id="du-p" inputmode="numeric" value="2236300"></label>
+<label class="chk"><input type="checkbox" id="du-new" checked> 새로 4대보험에 가입하는 직원(최근 6개월 안 가입 이력 없음)</label>
+</div>
+<div class="out" aria-live="polite"><div>두루누리 사회보험료 지원</div><div class="big" id="du-o">-</div><ul id="du-why"></ul></div>
+</div>
 </div></section>
 
 <section class="s" id="flow"><div class="w">
@@ -222,6 +266,60 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
 <li><span class="when">다음 해 2월</span><div><h3>연말정산</h3><p>2월 급여를 줄 때 정산하고, 3월 10일까지 지급명세서를 냅니다.</p></div></li>
 <li><span class="when">퇴사 후 14일 안</span><div><h3>퇴직금·남은 임금 정산</h3><p>1년 이상, 주 15시간 이상 일한 직원에게 퇴직금을 줍니다. 4대보험 상실 신고도 함께 합니다(건강보험 14일 안, 나머지 다음 달 15일까지).</p></div></li>
 </ol>
+<div class="btns"><button class="btn" type="button" id="b-ics">신고 일정을 내 달력에 넣기(12개월)</button></div>
+</div></section>
+
+<section class="s" id="book"><div class="w">
+<h2>급여대장, 직원별로 한 번에</h2>
+<p class="lead">직원을 한 번 넣어 두면 매달 명세서를 바로 불러옵니다. 여러 가게를 운영하면 사업장 이름으로 나눠 봅니다. 대장은 이 기기의 브라우저에만 저장됩니다.</p>
+<form class="bk-f" id="bk-f">
+<label class="f">사업장<input id="bk-site" placeholder="예) 한빛식당 본점"></label>
+<label class="f">직원 이름<input id="bk-nm" required></label>
+<label class="f">생년월일 또는 사번<input id="bk-id"></label>
+<label class="f">급여 형태<select id="bk-type"><option value="m">월급</option><option value="h">시급</option></select></label>
+<label class="f">금액(원)<input id="bk-amt" inputmode="numeric" required></label>
+<label class="f">1주 소정근로시간<input id="bk-wh" inputmode="decimal" value="40"></label>
+<button class="btn" type="submit">대장에 넣기</button>
+</form>
+<div class="bk-bar"><label class="f">사업장 보기<select id="bk-filter"><option value="">전체</option></select></label><span id="bk-sum"></span></div>
+<div class="bk-t"><table class="sl"><thead><tr><th>사업장</th><th>이름</th><th>형태</th><th style="text-align:right">월 환산 임금</th><th></th></tr></thead><tbody id="bk-b"></tbody></table></div>
+<div class="btns"><button class="btn line" type="button" id="bk-csv">엑셀용 CSV 내려받기</button><button class="btn line" type="button" id="bk-tax">세무 담당자용 요약 복사</button><button class="btn line" type="button" id="bk-save">대장 백업 파일 저장</button><label class="btn line" for="bk-load">백업 파일 불러오기<input type="file" id="bk-load" accept="application/json" hidden></label></div>
+</div></section>
+
+<section class="s" id="time"><div class="w">
+<h2>출퇴근 기록으로 시급 직원 급여 계산</h2>
+<p class="lead">날짜별 출근·퇴근 시각만 넣으면 법정 휴게시간을 빼고 근무시간, 밤 10시~아침 6시 야간시간, 주 52시간 초과 여부를 계산합니다.</p>
+<div class="two">
+<div class="panel">
+<label class="f">시급(원)<input id="tm-w" inputmode="numeric" value="10700"></label>
+<label class="chk"><input type="checkbox" id="tm-five" checked> 상시 5명 이상(야간 50% 가산)</label>
+<div id="tm-rows" class="tm-rows"></div>
+<div class="btns"><button class="btn line" type="button" id="tm-add">하루 더하기</button></div>
+</div>
+<div class="out" aria-live="polite"><div>이 기간 예상 임금(주휴수당 제외)</div><div class="big" id="tm-o">-</div><ul id="tm-why"></ul><div class="btns"><button class="btn teal" type="button" id="tm-put">명세서 기본급 칸에 넣기</button></div></div>
+</div>
+</div></section>
+
+<section class="s" id="contract"><div class="w">
+<h2>근로계약서, 그 자리에서 써서 인쇄</h2>
+<p class="lead">법에서 꼭 적으라는 항목(임금·근로시간·휴일·연차·업무 장소와 내용)을 칸으로 만들었습니다. 인쇄해 서로 서명하고 한 부씩 나눠 가지세요.</p>
+<div class="two">
+<div class="panel stack">
+<label class="f">계약 형태<select id="ct-type"><option>정규직(기간 정함 없음)</option><option>계약직(기간 정함 있음)</option><option>단시간(아르바이트)</option></select></label>
+<label class="f">사업장 이름<input id="ct-co"></label>
+<label class="f">대표자<input id="ct-ceo"></label>
+<label class="f">직원 이름<input id="ct-nm"></label>
+<label class="f">계약 시작일<input id="ct-from" type="date"></label>
+<label class="f">계약 종료일(계약직만)<input id="ct-to" type="date"></label>
+<label class="f">일하는 곳<input id="ct-place"></label>
+<label class="f">하는 일<input id="ct-job"></label>
+<label class="f">근무 요일·시간<input id="ct-hour" placeholder="예) 월~금 09:00~18:00(휴게 12:00~13:00)"></label>
+<label class="f">주휴일<input id="ct-off" value="매주 일요일"></label>
+<label class="f">임금<input id="ct-pay" placeholder="예) 월 2,236,300원 / 시급 10,700원"></label>
+<label class="f">지급일·방법<input id="ct-day" placeholder="예) 매월 10일, 본인 명의 통장"></label>
+</div>
+<div><div class="paper-ct" id="ct-out"></div><div class="btns"><button class="btn teal" type="button" id="ct-print">근로계약서 인쇄</button></div></div>
+</div>
 </div></section>
 
 <section class="s" id="five"><div class="w">
@@ -237,7 +335,7 @@ footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px sol
 <h2>도구로 안 되는 일은 사람에게</h2>
 <div class="two">
 <div class="panel"><h3>인사도움이 하는 일</h3><p>명세서 작성, 계산, 신고 일정 안내까지입니다. 도구는 모두 무료이고, 가입 없이 바로 씁니다.</p><p>정기 관리(매달 명세서 일괄 작성, 신고 일정 알림)는 결제 센터가 열리면 안내합니다.</p></div>
-<div class="panel"><h3>공인노무사가 하는 일</h3><p>노동청 신고·진정 대리, 취업규칙 작성, 해고·분쟁 상담은 공인노무사의 일입니다. 인사도움은 대신하지 않고, 필요하면 노무사를 소개합니다. 소개 수수료는 받지 않습니다.</p><p>무료로 묻고 싶다면 고용노동부 고객상담센터 <a href="tel:1350">☎1350</a></p></div>
+<div class="panel"><h3>공인노무사가 하는 일</h3><p>노동청 신고·진정 대리, 취업규칙 작성, 해고·분쟁 상담은 공인노무사의 일입니다. 인사도움은 대신하지 않고, 필요하면 노무사를 소개합니다. 소개 수수료는 받지 않습니다.</p><p>무료로 묻고 싶다면 고용노동부 고객상담센터 <a href="tel:1350">☎1350</a> · <a href="https://www.moel.go.kr" target="_blank" rel="noopener">고용노동부 누리집</a> · 두루누리 지원은 <a href="https://insurancesupport.or.kr" target="_blank" rel="noopener">두루누리 사회보험</a>에서 신청</p></div>
 </div>
 </div></section>
 
@@ -299,7 +397,7 @@ function slip(){
  $('s-body').innerHTML=h;$('s-net').textContent=won(gross-dsum);
  var pd=$('i-pay').value;$('s-ym').textContent=pd?pd.replace(/-/g,'.')+' 지급':'지급일 미입력';
  $('p-who').textContent=($('i-co').value||'회사명')+' · '+($('i-nm').value||'직원 이름')+' ('+($('i-id').value||'생년월일')+') · 지급일 '+(pd||'');
- lastText='[임금명세서] '+($('i-co').value||'')+'\n'+($('i-nm').value||'')+' ('+($('i-id').value||'')+') 지급일 '+pd+'\n'+rows.filter(function(r){return r[2]}).map(function(r){return r[0]+' '+won(r[2])+(r[1]&&r[0]!=='기본급'?' ('+r[1]+')':'')}).join('\n')+'\n임금 총액 '+won(gross)+'\n'+ded.map(function(r){return r[0]+' -'+won(r[2])}).join('\n')+'\n실지급액 '+won(gross-dsum);
+ window.__slipText=function(){return lastText};lastText='[임금명세서] '+($('i-co').value||'')+'\n'+($('i-nm').value||'')+' ('+($('i-id').value||'')+') 지급일 '+pd+'\n'+rows.filter(function(r){return r[2]}).map(function(r){return r[0]+' '+won(r[2])+(r[1]&&r[0]!=='기본급'?' ('+r[1]+')':'')}).join('\n')+'\n임금 총액 '+won(gross)+'\n'+ded.map(function(r){return r[0]+' -'+won(r[2])}).join('\n')+'\n실지급액 '+won(gross-dsum);
 }
 ['i-co','i-pay','i-nm','i-id','i-base','i-hr','i-ot','i-meal','i-etc','i-tax','i-five','i-ins'].forEach(function(i){$(i).addEventListener('input',slip);$(i).addEventListener('change',slip)});
 slip();
@@ -342,6 +440,76 @@ function mw(){var w=n($('mw-w').value),m=n($('mw-m').value);if(m)w=m/209;var o=$
 ['mw-w','mw-m'].forEach(function(i){$(i).addEventListener('input',mw)});mw();
 // 상담
 $('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n직원 수: '+$('a-emp').value+'\n번거로운 일: '+$('a-what').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[인사도움] 상담 신청')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(v){v=String(v||'').replace(/[^\d.]/g,'');return v?+v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function dl(name,data,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function flash(b,t,l){b.textContent=t;setTimeout(function(){b.textContent=l},2000)}
+// share
+$('b-share').addEventListener('click',function(){var b=this,t=document.getElementById('s-net')?document.querySelector('#slip').innerText:'';var txt=(window.__slipText&&window.__slipText())||t;if(navigator.share){navigator.share({title:'임금명세서',text:txt}).catch(function(){})}else{(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){flash(b,'복사했습니다. 카카오톡에 붙여 넣으세요','카카오톡 등으로 보내기')},function(){flash(b,'이 기기에서는 공유를 지원하지 않습니다','카카오톡 등으로 보내기')})}});
+// extra calcs
+function hm(){var h=n($('hm-h').value),w=Math.min(n($('hm-w').value),40);if(!h||!w){$('hm-o').textContent='-';return}var mh=Math.round((w+(w>=15?w/40*8:0))*365/7/12);$('hm-o').textContent=won(h*mh);$('hm-why').innerHTML='<li>월 유급시간 '+mh+'시간(주휴 포함, 1주 '+w+'시간 기준)</li><li>주 40시간이면 월 209시간입니다.</li><li>주 15시간 미만이면 주휴수당이 없어 그만큼 빠집니다.</li>'}
+['hm-h','hm-w'].forEach(function(i){$(i).addEventListener('input',hm)});hm();
+function ye(){var d=n($('ye-d').value),left=n($('ye-n').value);if($('ye-m').value==='1'){$('ye-o').textContent='지급 의무 없음';return}$('ye-o').textContent=left>=30?'지급 의무 없음(30일 전 예고)':won(d*30)}
+['ye-d','ye-n','ye-m'].forEach(function(i){$(i).addEventListener('input',ye);$(i).addEventListener('change',ye)});ye();
+function ua(){$('ua-o').textContent=won(n($('ua-n').value)*n($('ua-d').value))}
+['ua-n','ua-d'].forEach(function(i){$(i).addEventListener('input',ua)});ua();
+function du(){var c=n($('du-n').value),p=n($('du-p').value),nw=$('du-new').checked,ok=c<10&&p<2700000&&nw,why=[];
+ why.push((c<10?'충족':'미충족')+' · 상시 근로자 10명 미만');why.push((p<2700000?'충족':'미충족')+' · 월평균 보수 270만 원 미만');why.push((nw?'충족':'미충족')+' · 신규 가입 근로자');
+ why.push('지원 내용: 고용보험·국민연금 보험료의 80%, 사업주와 근로자 몫 모두, 1인 합산 최대 36개월(2026년 기준)');why.push('건강보험·산재보험은 지원 대상이 아닙니다. 기준은 해마다 바뀔 수 있으니 신청 전 근로복지공단에 확인하세요.');
+ var o=$('du-o');o.textContent=ok?'지원 대상일 가능성 높음':'지원 대상 아님';o.className='big'+(ok?'':' warn');
+ if(ok){var save=Math.floor(p*0.0475*0.8/10)*10+Math.floor(p*0.009*0.8/10)*10;why.unshift('근로자 몫 기준 월 약 '+won(save)+' 덜 냅니다(국민연금 4.75%·고용보험 0.9%의 80%, 사업주 몫도 따로 줄어듦)')}
+ $('du-why').innerHTML=why.map(function(x){return '<li>'+x+'</li>'}).join('')}
+['du-n','du-p','du-new'].forEach(function(i){$(i).addEventListener('input',du);$(i).addEventListener('change',du)});du();
+// ics
+$('b-ics').addEventListener('click',function(){var t=new Date(),L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//insa//KO','CALSCALE:GREGORIAN'];function ev(d,title,desc,id){var ds=d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2);L.push('BEGIN:VEVENT','UID:insa-'+id+'-'+ds+'@gipax.kr','DTSTAMP:'+ds+'T000000Z','DTSTART;VALUE=DATE:'+ds,'SUMMARY:'+title,'DESCRIPTION:'+desc,'BEGIN:VALARM','TRIGGER:-P2D','ACTION:DISPLAY','DESCRIPTION:'+title,'END:VALARM','END:VEVENT')}
+ for(var m=1;m<=12;m++){var d=new Date(t.getFullYear(),t.getMonth()+m,10);ev(d,'원천세 신고·납부 마감','지난달 월급에서 뗀 소득세 홈택스 신고·납부(반기 납부 승인 사업장은 1월·7월)','wh');if(d.getMonth()===2)ev(d,'근로소득 지급명세서 제출 마감','연말정산 결과 지급명세서 제출','pm')}
+ L.push('END:VCALENDAR');dl('인사도움_신고일정.ics',L.join('\r\n'),'text/calendar');flash(this,'달력 파일을 내려받았습니다','신고 일정을 내 달력에 넣기(12개월)')});
+// payroll book
+var KEY='insa-book-v1',B=[];try{B=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){B=[]}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(B))}catch(e){}}
+function monthly(r){if(r.type==='m')return r.amt;var w=Math.min(r.wh||0,40);return r.amt*Math.round((w+(w>=15?w/40*8:0))*365/7/12)}
+function draw(){var fl=$('bk-filter'),cur=fl.value,sites=[];B.forEach(function(r){if(r.site&&sites.indexOf(r.site)<0)sites.push(r.site)});fl.innerHTML='<option value="">전체</option>'+sites.map(function(x){return '<option'+(x===cur?' selected':'')+'>'+esc(x)+'</option>'}).join('');
+ var rows=B.map(function(r,i){return {r:r,i:i}}).filter(function(x){return !cur||x.r.site===cur});var tot=0;rows.forEach(function(x){tot+=monthly(x.r)});
+ $('bk-sum').textContent=rows.length+'명 · 월 임금 합계 약 '+won(tot);
+ $('bk-b').innerHTML=rows.length?rows.map(function(x){var r=x.r;return '<tr><td>'+esc(r.site||'-')+'</td><td>'+esc(r.nm)+'</td><td class="how">'+(r.type==='m'?'월급':'시급 '+n(r.amt).toLocaleString()+'원 · 주 '+r.wh+'시간')+'</td><td class="n">'+won(monthly(r))+'</td><td style="text-align:right;white-space:nowrap"><button type="button" data-use="'+x.i+'">명세서로</button><button type="button" data-del="'+x.i+'">삭제</button></td></tr>'}).join(''):'<tr><td colspan="5" class="how" style="padding:18px 0">아직 직원이 없습니다. 위에서 첫 직원을 넣어 보세요.</td></tr>'}
+$('bk-f').addEventListener('submit',function(e){e.preventDefault();B.push({site:$('bk-site').value.trim(),nm:$('bk-nm').value.trim(),id:$('bk-id').value.trim(),type:$('bk-type').value,amt:n($('bk-amt').value),wh:n($('bk-wh').value)});save();['bk-nm','bk-id','bk-amt'].forEach(function(i){$(i).value=''});draw()});
+$('bk-filter').addEventListener('change',draw);
+$('bk-b').addEventListener('click',function(e){var u=e.target.getAttribute('data-use'),d=e.target.getAttribute('data-del');if(d!==null){B.splice(+d,1);save();draw();return}if(u!==null){var r=B[+u];$('i-co').value=r.site||$('i-co').value;$('i-nm').value=r.nm;$('i-id').value=r.id||'';$('i-base').value=Math.round(monthly(r));if(r.type==='h')$('i-hr').value=r.amt;$('i-base').dispatchEvent(new Event('input'));location.hash='slip';$('i-nm').focus()}});
+$('bk-csv').addEventListener('click',function(){dl('급여대장_'+iso(new Date())+'.csv','\ufeff사업장,이름,생년월일/사번,급여형태,금액,주소정근로시간,월환산임금\n'+B.map(function(r){return ['"'+(r.site||'').replace(/"/g,'""')+'"','"'+r.nm.replace(/"/g,'""')+'"','"'+(r.id||'')+'"',r.type==='m'?'월급':'시급',r.amt,r.wh,Math.round(monthly(r))].join(',')}).join('\n'),'text/csv')});
+$('bk-tax').addEventListener('click',function(){var b=this,t='[급여 요약] '+iso(new Date())+'\n'+B.map(function(r){return (r.site?r.site+' · ':'')+r.nm+' '+won(monthly(r))}).join('\n')+'\n합계 '+won(B.reduce(function(a,r){return a+monthly(r)},0));(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){flash(b,'복사했습니다','세무 담당자용 요약 복사')},function(){flash(b,'복사하지 못했습니다','세무 담당자용 요약 복사')})});
+$('bk-save').addEventListener('click',function(){dl('인사도움_급여대장_백업_'+iso(new Date())+'.json',JSON.stringify(B),'application/json')});
+$('bk-load').addEventListener('change',function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{var x=JSON.parse(rd.result);if(Array.isArray(x)){B=x.filter(function(r){return r&&r.nm});save();draw()}}catch(e){alert('백업 파일을 읽지 못했습니다. 인사도움에서 저장한 파일인지 확인하세요.')}};rd.readAsText(f)});
+draw();
+// timesheet
+function row(d,a,b){var el=document.createElement('div');el.className='tm-r';el.innerHTML='<label class="f">날짜<input type="date" value="'+d+'"></label><label class="f">출근<input type="time" value="'+a+'"></label><label class="f">퇴근<input type="time" value="'+b+'"></label><button type="button" aria-label="이 날 지우기">지움</button>';el.querySelector('button').onclick=function(){el.remove();tm()};el.addEventListener('input',tm);$('tm-rows').appendChild(el)}
+var t0=new Date();for(var k=4;k>=0;k--){var dd=new Date(t0);dd.setDate(dd.getDate()-k);row(iso(dd),'17:00','23:00')}
+function mins(t){var p=t.split(':');return +p[0]*60+ +p[1]}
+var lastPay=0;
+function tm(){var w=n($('tm-w').value),five=$('tm-five').checked,tot=0,night=0,weeks={},why=[];
+ [].forEach.call(document.querySelectorAll('.tm-r'),function(r){var ins=r.querySelectorAll('input');if(!ins[1].value||!ins[2].value)return;var s=mins(ins[1].value),e=mins(ins[2].value);if(e<=s)e+=1440;var len=e-s,brk=len>=480?60:len>=240?30:0,work=len-brk;
+  var nm=0;for(var m=s;m<e;m++){var h=(m%1440)/60;if(h>=22||h<6)nm++}nm=Math.max(0,nm-(brk&&nm>len-brk?brk:0));
+  tot+=work;night+=Math.min(nm,work);var d=new Date(ins[0].value),mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7));var key=iso(mon);weeks[key]=(weeks[key]||0)+work});
+ var pay=tot/60*w+(five?night/60*w*0.5:0);lastPay=pay;
+ $('tm-o').textContent=won(pay);
+ why.push('근무 '+(tot/60).toFixed(1)+'시간(법정 휴게 4시간마다 30분, 8시간 이상 1시간 뺌)');
+ why.push('그중 야간(22시~6시) '+(night/60).toFixed(1)+'시간'+(five?' → 50% 가산 '+won(night/60*w*0.5):' (5인 미만은 가산 없음)'));
+ Object.keys(weeks).forEach(function(k){var h=weeks[k]/60;if(h>52)why.push('<span class="warn">'+k+' 주 '+h.toFixed(1)+'시간: 주 52시간을 넘었습니다</span>');else if(five&&h>40)why.push(k+' 주 '+h.toFixed(1)+'시간: 40시간 넘는 '+(h-40).toFixed(1)+'시간은 연장근로(50% 가산)')});
+ $('tm-why').innerHTML=why.map(function(x){return '<li>'+x+'</li>'}).join('')}
+$('tm-add').addEventListener('click',function(){row(iso(new Date()),'09:00','18:00');tm()});['tm-w','tm-five'].forEach(function(i){$(i).addEventListener('input',tm);$(i).addEventListener('change',tm)});tm();
+$('tm-put').addEventListener('click',function(){$('i-base').value=Math.round(lastPay);$('i-hr').value=n($('tm-w').value);$('i-base').dispatchEvent(new Event('input'));location.hash='slip'});
+// contract
+$('ct-from').value=iso(new Date());
+function ct(){var v=function(i){return $(i).value||'(        )'},ty=$('ct-type').value;
+ $('ct-out').textContent='근 로 계 약 서 ('+ty+')\n\n'+v('ct-co')+'(이하 "사업주")와 '+v('ct-nm')+'(이하 "근로자")는 다음과 같이 근로계약을 맺는다.\n\n1. 근로계약 기간: '+v('ct-from')+' 부터'+(ty.indexOf('계약직')===0?' '+v('ct-to')+' 까지':' 기간의 정함 없음')+'\n2. 근무 장소: '+v('ct-place')+'\n3. 업무 내용: '+v('ct-job')+'\n4. 근로시간·휴게시간: '+v('ct-hour')+'\n5. 근무일·휴일: 주휴일 '+v('ct-off')+'\n6. 임금: '+v('ct-pay')+'\n   지급일·방법: '+v('ct-day')+'\n   임금을 줄 때마다 임금명세서를 교부한다.\n7. 연차 유급휴가: 근로기준법에서 정하는 바에 따라 준다(상시 5명 이상 사업장).\n8. 사회보험: 고용보험·산재보험·국민연금·건강보험 적용\n9. 근로계약서 교부: 사업주는 계약을 맺는 즉시 이 계약서를 복사해 근로자에게 준다.\n10. 이 계약에 정하지 않은 사항은 근로기준법령에 따른다.\n\n'+iso(new Date()).replace(/-/g,'. ')+'.\n\n(사업주) 사업체명: '+v('ct-co')+'   대표자: '+v('ct-ceo')+'   (서명)\n(근로자) 성명: '+v('ct-nm')+'   (서명)'}
+['ct-type','ct-co','ct-ceo','ct-nm','ct-from','ct-to','ct-place','ct-job','ct-hour','ct-off','ct-pay','ct-day'].forEach(function(i){$(i).addEventListener('input',ct);$(i).addEventListener('change',ct)});ct();
+$('ct-print').addEventListener('click',function(){document.body.classList.add('pr-ct');window.print();setTimeout(function(){document.body.classList.remove('pr-ct')},500)});
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>

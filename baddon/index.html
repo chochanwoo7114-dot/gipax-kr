@@ -114,6 +114,23 @@ form.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
 form.ask .full{grid-column:1/-1}
 @media(max-width:640px){form.ask{grid-template-columns:1fr}}
 .chk{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
+details.more{margin-top:8px}details.more summary{cursor:pointer;color:var(--link);font-weight:700;font-size:14px}.more-in{display:grid;grid-template-columns:1fr 1.5fr auto;gap:10px;align-items:end;margin-top:10px}@media(max-width:700px){.more-in{grid-template-columns:1fr}}
+.lg-form .full{grid-column:1/-1}
+.sum input{font:900 20px "Gothic A1",sans-serif;width:150px;border:0;border-bottom:2px solid var(--gold);background:transparent;color:var(--ink);padding:0}.sum small{display:block;font-size:12px;color:var(--sub)}
+.lg-tools{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+table.lg td a.mini,table.lg td button{font:600 12.5px "Gothic A1",sans-serif;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:4px 7px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-block;margin:1px}
+table.lg tr.done td{color:#8A94A6}table.lg tr.flag td:first-child::after{content:" ⚑";color:var(--hot)}
+.payrow td{background:#FBFAF3}.payrow form{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+.aging{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:26px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:#fff}
+.aging div{padding:16px;border-left:1px solid var(--rule)}.aging div:first-child{border-left:0}.aging small{display:block;color:var(--sub);font-size:13px}.aging b{font-size:22px;font-weight:900}.aging i{display:block;height:6px;border-radius:3px;margin-top:8px;background:var(--rule)}
+@media(max-width:760px){.aging{grid-template-columns:1fr 1fr}.aging div{border-left:0;border-top:1px solid var(--rule)}}
+ol.rank{margin:0;padding-left:20px}ol.rank li{margin:6px 0;display:flex;justify-content:space-between;gap:10px}
+.mbars{display:flex;gap:10px;align-items:flex-end;height:150px;border-bottom:2px solid var(--ink)}.mbars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%;font-size:12px}.mbars i{display:block;width:100%;background:var(--gold);border-radius:4px 4px 0 0;min-height:2px}
+ul.ck{list-style:none;padding:0;margin:0}ul.ck li{margin:6px 0}ul.ck label{display:flex;gap:8px;align-items:flex-start}
+.bubble.doc{font-size:14.5px;line-height:1.85;min-height:360px}
+.msg-l button[data-d]{text-align:left;font:600 15px "Gothic A1",sans-serif;padding:12px 14px;border:2px solid var(--rule);background:#fff;border-radius:10px;cursor:pointer;color:var(--ink)}.msg-l button[data-d][aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+label.btn{cursor:pointer}
+@media print{body.pr-doc *,body.pr-lg *{visibility:hidden}body.pr-doc #d-text,body.pr-doc #d-text *{visibility:visible}body.pr-doc #d-text{position:absolute;left:0;top:0;width:100%;border:0}body.pr-lg #ledger .tbl,body.pr-lg #ledger .tbl *,body.pr-lg #ledger .sum,body.pr-lg #ledger .sum *{visibility:visible}body.pr-lg #ledger .tbl{position:absolute;left:0;top:90px;width:100%}body.pr-lg #ledger .sum{position:absolute;left:0;top:0}header.top{display:none}}
 footer.ft{background:var(--deep);color:#B7C2D2;padding:36px 0 60px;font-size:13px}
 footer.ft a{color:#DCE3EE}
 footer.ft b{color:#fff}
@@ -123,7 +140,7 @@ footer.ft b{color:#fff}
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="받을돈 지킴이 처음으로"><img src="mark-512.png" alt="" width="40" height="40"><span><b>받을돈 지킴이</b><small>RECEIVABLES AUTO</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#top">시효 계산</a><a href="#ledger">미수금 장부</a><a href="#steps">받는 순서</a><a href="#msg">독촉 문자</a><a href="#cash">현금흐름</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">시효 계산</a><a href="#ledger">미수금 장부</a><a href="#report">연체 현황</a><a href="#docs">청구서</a><a href="#steps">받는 순서</a><a href="#msg">독촉 문자</a><a href="#cash">현금흐름</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -161,10 +178,23 @@ footer.ft b{color:#fff}
 <label class="f">받기로 한 날<input id="l-due" type="date" required></label>
 <label class="f">종류<select id="l-kind"><option value="3">물건 대금 (3년)</option><option value="1">음식·숙박 대금 (1년)</option><option value="3b">공사·도급 대금 (3년)</option><option value="5">그 밖의 상거래 (5년)</option><option value="10">빌려준 돈 (10년)</option></select></label>
 <button class="btn" type="submit">장부에 넣기</button>
+<details class="more full"><summary>담당자 연락처·메모 더 넣기</summary><div class="more-in">
+<label class="f">담당자 휴대폰<input id="l-tel" inputmode="tel" autocomplete="off" placeholder="010-0000-0000"></label>
+<label class="f">메모(품목·세금계산서 번호 등)<input id="l-memo"></label>
+<label class="chk"><input type="checkbox" id="l-flag"> 늦게 주는 거래처로 표시(나만 봄)</label></div></details>
 </form>
-<div class="sum"><div>받을 돈 합계<b id="s-all">0원</b></div><div class="h">연체 중<b id="s-late">0원</b></div><div class="h">시효 6개월 안<b id="s-soon">0건</b></div></div>
-<div class="tbl"><table class="lg"><thead><tr><th>거래처</th><th style="text-align:right">금액</th><th>받기로 한 날</th><th>연체</th><th>시효까지</th><th>다음 할 일</th><th></th></tr></thead><tbody id="lg-b"></tbody></table></div>
-<div class="lg-act"><button class="btn ghost" type="button" id="lg-csv">엑셀용 CSV 내려받기</button><button class="btn ghost" type="button" id="lg-demo">예시 3건 넣어 보기</button></div>
+<div class="sum"><div>남은 받을 돈<b id="s-all">0원</b></div><div class="h">연체 중<b id="s-late">0원</b></div><div class="h">시효 6개월 안<b id="s-soon">0건</b></div><div>이번 달 받은 돈<b id="s-got">0원</b></div><div>이번 달 목표<b><input id="s-goal" inputmode="numeric" aria-label="이번 달 받을 목표 금액" placeholder="목표 금액"></b><small id="s-rate"></small></div></div>
+<div class="lg-tools"><label class="f">찾기<input id="lg-q" type="search" placeholder="거래처 이름"></label><label class="f">보기<select id="lg-view"><option value="open">받는 중</option><option value="done">다 받음</option><option value="all">전체</option></select></label></div>
+<div class="tbl"><table class="lg"><thead><tr><th>거래처</th><th style="text-align:right">남은 돈</th><th>받기로 한 날</th><th>연체</th><th>시효까지</th><th>다음 할 일</th><th>바로 하기</th></tr></thead><tbody id="lg-b"></tbody></table></div>
+<div class="lg-act"><button class="btn ghost" type="button" id="lg-csv">엑셀용 CSV 내려받기</button><button class="btn ghost" type="button" id="lg-ics">받기로 한 날을 내 달력에</button><button class="btn ghost" type="button" id="lg-print">현황표 인쇄</button><button class="btn ghost" type="button" id="lg-save">장부 백업 저장</button><label class="btn ghost" for="lg-load">백업 불러오기<input type="file" id="lg-load" accept="application/json" hidden></label><button class="btn ghost" type="button" id="lg-demo">예시 3건 넣어 보기</button></div>
+<details class="more"><summary>엑셀에서 한꺼번에 붙여 넣기</summary><div class="more-in" style="display:block"><p class="lead" style="margin:0 0 8px">한 줄에 거래처, 금액, 받기로 한 날(예: 동네마트,1850000,2026-11-30) 순서로 넣으세요.</p><textarea id="lg-paste" rows="4" style="width:100%;font:500 15px 'Gothic A1',sans-serif;padding:10px;border:1px solid var(--rule);border-radius:8px"></textarea><div class="lg-act"><button class="btn" type="button" id="lg-import">장부에 모두 넣기</button><span id="lg-imsg" class="lead" style="margin:0"></span></div></div></details>
+</div></section>
+
+<section class="s alt" id="report"><div class="w">
+<h2>얼마나 오래 묵었나, 한눈에</h2>
+<p class="lead">받기로 한 날이 지난 기간별로 남은 돈을 나눴습니다. 오래 묵을수록 받기 어려워지니 오른쪽 칸부터 챙기세요.</p>
+<div class="aging" id="ag"></div>
+<div class="info2"><div class="card"><h3>남은 돈이 많은 거래처</h3><ol class="rank" id="rk"></ol></div><div class="card"><h3>최근 6개월 받은 돈</h3><div class="mbars" id="mb"></div></div></div>
 </div></section>
 
 <section class="s alt" id="steps"><div class="w">
@@ -179,6 +209,14 @@ footer.ft b{color:#fff}
 </ol>
 </div></section>
 
+<section class="s" id="prevent"><div class="w">
+<h2>떼이지 않게, 거래 전과 법원 가기 전</h2>
+<div class="info2">
+<div class="card"><h3>외상 주기 전 다섯 가지</h3><ul class="ck" id="pv1"></ul><p id="pv1o"></p></div>
+<div class="card"><h3>지급명령 신청 전 준비물</h3><ul class="ck" id="pv2"></ul><p id="pv2o"></p></div>
+</div>
+</div></section>
+
 <section class="s" id="msg"><div class="w">
 <h2>독촉 문자, 관계는 지키면서</h2>
 <p class="lead">장부에서 거래처를 고르면 이름·금액·날짜가 채워집니다. 욕설·협박·밤늦은 연락은 오히려 법적 문제가 됩니다.</p>
@@ -190,6 +228,18 @@ footer.ft b{color:#fff}
 <label class="f">장부의 거래처<select id="m-who"><option value="">직접 입력</option></select></label>
 </div>
 <div><div class="bubble" id="m-text" aria-live="polite"></div><div class="lg-act"><button class="btn hot" type="button" id="m-copy">문자 복사</button></div></div>
+</div>
+</div></section>
+
+<section class="s" id="docs"><div class="w">
+<h2>청구서와 내용증명 초안</h2>
+<p class="lead">장부의 거래처를 고르면 금액·날짜가 채워진 문서가 바로 만들어집니다. 인쇄하거나 복사해 쓰세요.</p>
+<div class="msg">
+<div class="msg-l"><label class="f">장부의 거래처<select id="d-who"><option value="">직접 입력</option></select></label>
+<label class="f">우리 회사 이름<input id="d-me" placeholder="예) 한빛상사"></label>
+<label class="f">입금 받을 곳(은행·예금주만)<input id="d-acc" placeholder="예) ○○은행 예금주 한빛상사"></label>
+<button type="button" aria-pressed="true" data-d="bill">대금 청구서</button><button type="button" aria-pressed="false" data-d="cert">내용증명 초안</button></div>
+<div><div class="bubble doc" id="d-text"></div><div class="lg-act"><button class="btn hot" type="button" id="d-print">인쇄</button><button class="btn ghost" type="button" id="d-copy">복사</button></div><p class="lead" style="font-size:13px">계좌번호는 문서에 직접 적어 넣으세요. 내용증명은 우체국 또는 <a href="https://service.epost.go.kr" target="_blank" rel="noopener">인터넷우체국</a>에서 보냅니다.</p></div>
 </div>
 </div></section>
 
@@ -252,21 +302,23 @@ footer.ft b{color:#fff}
 function $(i){return document.getElementById(i)}
 function n(v){v=String(v||'').replace(/[^\d]/g,'');return v?+v:0}
 function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
 function dot(d){return d.getFullYear()+'.'+(d.getMonth()+1)+'.'+d.getDate()}
+function dl(name,data,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function flash(b,t,l){b.textContent=t;setTimeout(function(){b.textContent=l},2000)}
+function copy(b,t,l){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){flash(b,'복사했습니다',l)},function(){flash(b,'복사하지 못했습니다',l)})}
 var T=new Date();T.setHours(0,0,0,0);
 var YRS={'1':1,'3':3,'3b':3,'5':5,'10':10,'10j':10};
 var LAW={'1':'민법 제164조','3':'민법 제163조','3b':'민법 제163조','5':'상법 제64조','10':'민법 제162조','10j':'민법 제165조'};
+function day(s){var d=new Date(s);d.setHours(0,0,0,0);return d}
 function exp(due,k){var e=new Date(due);e.setFullYear(e.getFullYear()+YRS[k]);return e}
-function left(due,k){return Math.round((exp(due,k)-T)/864e5)}
-// 시효 시계
+// ── 시효 시계
 var d0=new Date(T);d0.setMonth(d0.getMonth()-26);$('c-due').value=iso(d0);
 function clock(){
- var k=$('c-kind').value,due=new Date($('c-due').value),D=$('c-d');
+ var k=$('c-kind').value,due=day($('c-due').value),D=$('c-d');
  if(isNaN(due)){D.textContent='-';return}
- due.setHours(0,0,0,0);var e=exp(due,k),L=Math.round((e-T)/864e5),tot=Math.round((e-due)/864e5),used=Math.min(Math.max((T-due)/864e5/tot,0),1);
- var amt=n($('c-amt').value);
+ var e=exp(due,k),L=Math.round((e-T)/864e5),tot=Math.round((e-due)/864e5),used=Math.min(Math.max((T-due)/864e5/tot,0),1),amt=n($('c-amt').value);
  D.className='dday '+(L<0?'dead':L<=180?'hot':L<=365?'warm':'safe');
  D.textContent=L<0?'시효 지남':L===0?'D-DAY':'D-'+L.toLocaleString();
  $('c-info').textContent=(L<0?dot(e)+'에 시효가 지났을 수 있습니다':dot(e)+'까지 '+(amt?won(amt)+'을 ':'')+'받을 권리가 이어집니다')+' ('+LAW[k]+', '+YRS[k]+'년)';
@@ -274,12 +326,16 @@ function clock(){
  $('c-tip').innerHTML=L<0?'<b>포기하기 전에</b> 상대가 그동안 일부를 갚았거나 빚을 인정한 적이 있다면 그날부터 다시 셉니다. 기록을 모아 대한법률구조공단(☎132)에 물어보세요.':L<=180?'<b>지금 바로 움직이세요.</b> 내용증명만으로는 6개월 안에 지급명령·소송을 내야 시효가 멈춥니다. 지급명령은 전자소송으로 신청할 수 있습니다.':'<b>시효를 다시 시작하게 하는 방법</b> 상대가 일부라도 갚거나, 빚이 있다는 확인서·문자를 남기면 그날부터 다시 셉니다.';
 }
 ['c-kind','c-due','c-amt'].forEach(function(i){$(i).addEventListener('input',clock);$(i).addEventListener('change',clock)});clock();
-// 장부
-var KEY='baddon-ledger-v1',L=[];
+// ── 장부
+var KEY='baddon-ledger-v1',L=[],OPEN=-1;
 try{L=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){L=[]}
+L.forEach(function(r){if(!r.paid)r.paid=[]});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(L))}catch(e){}}
-function stat(r){var due=new Date(r.due);due.setHours(0,0,0,0);var late=Math.round((T-due)/864e5),lf=left(due,r.kind);
- var next,cls;
+function got(r){return (r.paid||[]).reduce(function(a,p){return a+p.amt},0)}
+function rest(r){return Math.max(r.amt-got(r),0)}
+function lastPay(r){var p=(r.paid||[]).slice().sort(function(a,b){return a.d<b.d?1:-1})[0];return p&&p.d}
+function stat(r){var due=day(r.due),late=Math.round((T-due)/864e5),base=lastPay(r)&&day(lastPay(r))>due?day(lastPay(r)):due,lf=Math.round((exp(base,r.kind)-T)/864e5),next,cls;
+ if(rest(r)<=0){return {late:0,lf:lf,next:'다 받음',cls:'p-safe',done:true}}
  if(lf<0){next='시효 지남 · 상담 필요';cls='p-dead'}
  else if(lf<=180){next='지급명령 신청';cls='p-hot'}
  else if(late<=0){next='받기로 한 날 기다림';cls='p-safe'}
@@ -287,42 +343,87 @@ function stat(r){var due=new Date(r.due);due.setHours(0,0,0,0);var late=Math.rou
  else if(late<=45){next='2단계 날짜 확인';cls='p-warm'}
  else if(late<=90){next='3단계 마지막 요청';cls='p-warm'}
  else{next='내용증명 보내기';cls='p-hot'}
- return {late:late,lf:lf,next:next,cls:cls}}
+ return {late:late,lf:lf,next:next,cls:cls,done:false}}
+function stage(s){return s.late>45||s.lf<=180?2:s.late>14?1:0}
 function render(){
- var rows=L.map(function(r,i){return {r:r,i:i,s:stat(r)}}).sort(function(a,b){return a.s.lf-b.s.lf});
- var all=0,late=0,soon=0;rows.forEach(function(x){all+=x.r.amt;if(x.s.late>0)late+=x.r.amt;if(x.s.lf>=0&&x.s.lf<=180)soon++});
- $('s-all').textContent=won(all);$('s-late').textContent=won(late);$('s-soon').textContent=soon+'건';
- $('lg-b').innerHTML=rows.length?rows.map(function(x){return '<tr><td>'+esc(x.r.who)+'</td><td class="n">'+won(x.r.amt)+'</td><td>'+esc(x.r.due.replace(/-/g,'.'))+'</td><td>'+(x.s.late>0?x.s.late+'일':'-')+'</td><td>'+(x.s.lf<0?'지남':x.s.lf.toLocaleString()+'일')+'</td><td><span class="pill '+x.s.cls+'">'+x.s.next+'</span></td><td><button type="button" data-del="'+x.i+'" aria-label="'+esc(x.r.who)+' 삭제">삭제</button></td></tr>'}).join(''):'<tr><td colspan="7" class="empty">아직 장부가 비어 있습니다. 위에서 첫 거래처를 넣어 보세요.</td></tr>';
- var sel=$('m-who'),cur=sel.value;sel.innerHTML='<option value="">직접 입력</option>'+L.map(function(r,i){return '<option value="'+i+'">'+esc(r.who)+' · '+won(r.amt)+'</option>'}).join('');sel.value=cur&&L[cur]?cur:'';
- msg();cash();
+ var q=$('lg-q').value.trim(),view=$('lg-view').value;
+ var rows=L.map(function(r,i){return {r:r,i:i,s:stat(r)}});
+ var all=0,late=0,soon=0;rows.forEach(function(x){if(x.s.done)return;all+=rest(x.r);if(x.s.late>0)late+=rest(x.r);if(x.s.lf>=0&&x.s.lf<=180)soon++});
+ var m0=new Date(T.getFullYear(),T.getMonth(),1),gm=0;L.forEach(function(r){(r.paid||[]).forEach(function(p){if(day(p.d)>=m0)gm+=p.amt})});
+ $('s-all').textContent=won(all);$('s-late').textContent=won(late);$('s-soon').textContent=soon+'건';$('s-got').textContent=won(gm);
+ var goal=n($('s-goal').value);$('s-rate').textContent=goal?'목표의 '+Math.round(gm/goal*100)+'%':'';
+ var vis=rows.filter(function(x){return (view==='all'||(view==='done')===x.s.done)&&(!q||x.r.who.indexOf(q)>=0)}).sort(function(a,b){return a.s.lf-b.s.lf});
+ $('lg-b').innerHTML=vis.length?vis.map(function(x){var r=x.r,s=x.s,tel=(r.tel||'').replace(/[^\d]/g,''),sms=tel?'sms:'+tel+'?body='+encodeURIComponent(msgFor(r,stage(s))):'';
+  var h='<tr class="'+(s.done?'done':'')+(r.flag?' flag':'')+'"><td>'+esc(r.who)+(r.memo?'<br><small style="color:var(--sub)">'+esc(r.memo)+'</small>':'')+'</td><td class="n">'+won(rest(r))+(got(r)?'<br><small style="color:var(--sub);font-weight:400">'+won(r.amt)+' 중 '+won(got(r))+' 받음</small>':'')+'</td><td>'+esc(r.due.replace(/-/g,'.'))+'</td><td>'+(!s.done&&s.late>0?s.late+'일':'-')+'</td><td>'+(s.done?'-':s.lf<0?'지남':s.lf.toLocaleString()+'일')+'</td><td><span class="pill '+s.cls+'">'+s.next+'</span></td><td>'+(s.done?'':'<button type="button" data-pay="'+x.i+'">입금 기록</button>')+(tel?'<a class="mini" href="tel:'+tel+'">전화</a><a class="mini" href="'+esc(sms)+'">문자</a>':'')+'<button type="button" data-doc="'+x.i+'">청구서</button><button type="button" data-del="'+x.i+'" aria-label="'+esc(r.who)+' 삭제">삭제</button></td></tr>';
+  if(OPEN===x.i)h+='<tr class="payrow"><td colspan="7"><form data-pf="'+x.i+'"><label class="f">받은 날<input type="date" name="d" value="'+iso(T)+'" required></label><label class="f">받은 금액(원)<input name="a" inputmode="numeric" value="'+rest(r)+'" required></label><button class="btn" type="submit">기록</button><button class="btn ghost" type="button" data-cancel="1">닫기</button></form>'+((r.paid||[]).length?'<p style="margin:8px 0 0;font-size:13px;color:var(--sub)">입금 내역: '+r.paid.map(function(p){return p.d.replace(/-/g,'.')+' '+won(p.amt)}).join(' · ')+'</p>':'')+'</td></tr>';
+  return h}).join(''):'<tr><td colspan="7" class="empty">'+(L.length?'조건에 맞는 거래처가 없습니다.':'아직 장부가 비어 있습니다. 위에서 첫 거래처를 넣어 보세요.')+'</td></tr>';
+ var opts='<option value="">직접 입력</option>'+L.map(function(r,i){return rest(r)>0?'<option value="'+i+'">'+esc(r.who)+' · '+won(rest(r))+'</option>':''}).join('');
+ ['m-who','d-who'].forEach(function(id){var sel=$(id),cur=sel.value;sel.innerHTML=opts;sel.value=cur&&L[cur]&&rest(L[cur])>0?cur:''});
+ report();msg();doc();cash();
 }
-$('lg-f').addEventListener('submit',function(e){e.preventDefault();L.push({who:$('l-who').value.trim(),amt:n($('l-amt').value),due:$('l-due').value,kind:$('l-kind').value});save();this.reset();render()});
-$('lg-b').addEventListener('click',function(e){var i=e.target.getAttribute('data-del');if(i!==null){L.splice(+i,1);save();render()}});
-$('lg-demo').addEventListener('click',function(){function ago(d){var x=new Date(T);x.setDate(x.getDate()-d);return iso(x)}L.push({who:'예시) 동네마트',amt:1850000,due:ago(20),kind:'3'},{who:'예시) 단골 회식',amt:420000,due:ago(230),kind:'1'},{who:'예시) 인테리어 하도급',amt:7600000,due:ago(95),kind:'3b'});save();render()});
-$('lg-csv').addEventListener('click',function(){var c='\ufeff거래처,금액,받기로 한 날,연체일,시효까지(일),다음 할 일\n'+L.map(function(r){var s=stat(r);return ['"'+r.who.replace(/"/g,'""')+'"',r.amt,r.due,Math.max(s.late,0),s.lf,s.next].join(',')}).join('\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));a.download='미수금장부_'+iso(T)+'.csv';a.click()});
-// 문자
+$('lg-f').addEventListener('submit',function(e){e.preventDefault();L.push({who:$('l-who').value.trim(),amt:n($('l-amt').value),due:$('l-due').value,kind:$('l-kind').value,tel:$('l-tel').value.trim(),memo:$('l-memo').value.trim(),flag:$('l-flag').checked,paid:[]});save();this.reset();render()});
+$('lg-b').addEventListener('click',function(e){var t=e.target,i;
+ if((i=t.getAttribute('data-del'))!==null){if(confirm('"'+L[+i].who+'" 장부를 지울까요? 이 기기에서 바로 사라집니다.')){L.splice(+i,1);OPEN=-1;save();render()}return}
+ if((i=t.getAttribute('data-pay'))!==null){OPEN=OPEN===+i?-1:+i;render();return}
+ if((i=t.getAttribute('data-doc'))!==null){$('d-who').value=i;doc();location.hash='docs';return}
+ if(t.getAttribute('data-cancel')){OPEN=-1;render()}});
+$('lg-b').addEventListener('submit',function(e){e.preventDefault();var f=e.target,i=+f.getAttribute('data-pf'),a=n(f.a.value);if(a>0){L[i].paid.push({d:f.d.value,amt:a});save()}OPEN=-1;render()});
+['lg-q','lg-view'].forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
+try{$('s-goal').value=localStorage.getItem('baddon-goal')||''}catch(e){}
+$('s-goal').addEventListener('input',function(){try{localStorage.setItem('baddon-goal',this.value)}catch(e){}render()});
+$('lg-demo').addEventListener('click',function(){function ago(d){var x=new Date(T);x.setDate(x.getDate()-d);return iso(x)}L.push({who:'예시) 동네마트',amt:1850000,due:ago(20),kind:'3',paid:[{d:ago(5),amt:500000}]},{who:'예시) 단골 회식',amt:420000,due:ago(230),kind:'1',paid:[]},{who:'예시) 인테리어 하도급',amt:7600000,due:ago(95),kind:'3b',flag:true,paid:[]});save();render()});
+$('lg-csv').addEventListener('click',function(){var c='\ufeff거래처,원래 금액,받은 돈,남은 돈,받기로 한 날,연체일,시효까지(일),다음 할 일,메모\n'+L.map(function(r){var s=stat(r);return ['"'+r.who.replace(/"/g,'""')+'"',r.amt,got(r),rest(r),r.due,Math.max(s.late,0),s.lf,s.next,'"'+(r.memo||'').replace(/"/g,'""')+'"'].join(',')}).join('\n');dl('미수금장부_'+iso(T)+'.csv',c,'text/csv')});
+$('lg-ics').addEventListener('click',function(){var X=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//baddon//KO'];L.forEach(function(r,i){if(rest(r)<=0)return;var ds=r.due.replace(/-/g,'');X.push('BEGIN:VEVENT','UID:baddon-'+i+'-'+ds+'@gipax.kr','DTSTAMP:'+ds+'T000000Z','DTSTART;VALUE=DATE:'+ds,'SUMMARY:'+r.who+' 대금 '+won(rest(r))+' 받는 날','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:내일 받을 돈','END:VALARM','END:VEVENT')});X.push('END:VCALENDAR');dl('받을돈_달력.ics',X.join('\r\n'),'text/calendar');flash(this,'달력 파일을 내려받았습니다','받기로 한 날을 내 달력에')});
+$('lg-print').addEventListener('click',function(){var v=$('lg-view').value;$('lg-view').value='open';render();document.body.classList.add('pr-lg');window.print();setTimeout(function(){document.body.classList.remove('pr-lg');$('lg-view').value=v;render()},500)});
+$('lg-save').addEventListener('click',function(){dl('받을돈_장부백업_'+iso(T)+'.json',JSON.stringify(L),'application/json')});
+$('lg-load').addEventListener('change',function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{var x=JSON.parse(rd.result);if(Array.isArray(x)){L=x.filter(function(r){return r&&r.who&&r.due});L.forEach(function(r){if(!r.paid)r.paid=[]});save();render()}}catch(e){alert('백업 파일을 읽지 못했습니다. 받을돈 지킴이에서 저장한 파일인지 확인하세요.')}};rd.readAsText(f)});
+$('lg-import').addEventListener('click',function(){var ok=0,bad=0;$('lg-paste').value.split('\n').forEach(function(line){var p=line.split(/[,\t]/).map(function(x){return x.trim()});if(!p[0])return;var a=n(p[1]),d=(p[2]||'').replace(/[./]/g,'-');if(a&&!isNaN(new Date(d))){L.push({who:p[0],amt:a,due:iso(new Date(d)),kind:'3',paid:[]});ok++}else bad++});save();render();$('lg-imsg').textContent=ok+'건을 넣었습니다'+(bad?', '+bad+'줄은 형식이 맞지 않아 건너뛰었습니다':'')+'.';if(ok)$('lg-paste').value=''});
+// ── 연령표·랭킹·월별
+function report(){var B=[['기한 전',0],['1~30일',0],['31~60일',0],['61~90일',0],['90일 넘음',0]],max=1;
+ L.forEach(function(r){var s=stat(r);if(s.done)return;var k=s.late<=0?0:s.late<=30?1:s.late<=60?2:s.late<=90?3:4;B[k][1]+=rest(r)});B.forEach(function(b){max=Math.max(max,b[1])});
+ var col=['#8CE99A','#D3E07A','#E8A33D','#F0803C','#D9480F'];
+ $('ag').innerHTML=B.map(function(b,i){return '<div><small>'+b[0]+'</small><b>'+won(b[1])+'</b><i style="background:linear-gradient(90deg,'+col[i]+' '+(b[1]/max*100)+'%,var(--rule) 0)"></i></div>'}).join('');
+ var by={};L.forEach(function(r){if(rest(r)>0)by[r.who]=(by[r.who]||0)+rest(r)});var top=Object.keys(by).sort(function(a,b){return by[b]-by[a]}).slice(0,5);
+ $('rk').innerHTML=top.length?top.map(function(k){return '<li><span>'+esc(k)+'</span><b>'+won(by[k])+'</b></li>'}).join(''):'<li>아직 받을 돈이 없습니다.</li>';
+ var ms=[];for(var i=5;i>=0;i--){var s=new Date(T.getFullYear(),T.getMonth()-i,1),e=new Date(T.getFullYear(),T.getMonth()-i+1,1),v=0;L.forEach(function(r){(r.paid||[]).forEach(function(p){var d=day(p.d);if(d>=s&&d<e)v+=p.amt})});ms.push([(s.getMonth()+1)+'월',v])}
+ var mm=Math.max.apply(null,ms.map(function(x){return x[1]}).concat([1]));
+ $('mb').innerHTML=ms.map(function(x){return '<div><span>'+(x[1]?Math.round(x[1]/10000).toLocaleString()+'만':'')+'</span><i style="height:'+Math.max(x[1]/mm*80,1)+'%"></i><span>'+x[0]+'</span></div>'}).join('')}
+// ── 문자
 var MK=0,MS=[
 '{who} 사장님, 안녕하세요. {me}입니다.\n{due}에 받기로 한 대금 {amt}이 아직 확인되지 않아 연락드립니다. 혹시 이미 보내셨다면 이 문자는 넘겨 주세요.\n편하실 때 입금 부탁드립니다. 감사합니다.',
 '{who} 사장님, {me}입니다.\n{due} 받기로 한 {amt}이 아직 들어오지 않았습니다. 사정이 있으시면 말씀해 주세요. 나눠서 보내셔도 괜찮습니다.\n{deadline}까지 입금 또는 입금 예정일을 알려 주시면 감사하겠습니다.',
 '{who} 사장님, {me}입니다.\n{due} 받기로 한 {amt}을 여러 번 요청드렸으나 아직 받지 못했습니다.\n{deadline}까지 입금이 확인되지 않으면 부득이 내용증명을 보내고 법적 절차(지급명령)를 진행하겠습니다. 원만히 마무리되기를 바랍니다.'];
-function msg(){var i=$('m-who').value,r=i!==''?L[+i]:null,dl=new Date(T);dl.setDate(dl.getDate()+7);
- var t=MS[MK].replace(/{who}/g,r?r.who.replace(/^예시\) /,''):'(거래처)').replace(/{me}/g,'(우리 가게 이름)').replace(/{due}/g,r?r.due.replace(/-/g,'.'):'(받기로 한 날)').replace(/{amt}/g,r?won(r.amt):'(금액)').replace(/{deadline}/g,(dl.getMonth()+1)+'월 '+dl.getDate()+'일');
- $('m-text').textContent=t}
-[].forEach.call(document.querySelectorAll('#m-list button'),function(b){b.addEventListener('click',function(){MK=+b.getAttribute('data-k');[].forEach.call(document.querySelectorAll('#m-list button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});msg()})});
-$('m-who').addEventListener('change',msg);
-$('m-copy').addEventListener('click',function(){var b=this,t=$('m-text').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='복사했습니다'},function(){b.textContent='복사하지 못했습니다'});setTimeout(function(){b.textContent='문자 복사'},2000)});
-// 현금흐름
+function fill(t,r,me){var dl7=new Date(T);dl7.setDate(dl7.getDate()+7);return t.replace(/{who}/g,r?r.who.replace(/^예시\) /,''):'(거래처)').replace(/{me}/g,me||'(우리 가게 이름)').replace(/{due}/g,r?r.due.replace(/-/g,'.'):'(받기로 한 날)').replace(/{amt}/g,r?won(rest(r)):'(금액)').replace(/{deadline}/g,(dl7.getMonth()+1)+'월 '+dl7.getDate()+'일')}
+function msgFor(r,k){return fill(MS[k],r,$('d-me')&&$('d-me').value)}
+function msg(){var i=$('m-who').value;$('m-text').textContent=fill(MS[MK],i!==''?L[+i]:null,$('d-me').value)}
+function press(k){MK=k;[].forEach.call(document.querySelectorAll('#m-list button'),function(x){x.setAttribute('aria-pressed',+x.getAttribute('data-k')===k?'true':'false')});msg()}
+[].forEach.call(document.querySelectorAll('#m-list button'),function(b){b.addEventListener('click',function(){press(+b.getAttribute('data-k'))})});
+$('m-who').addEventListener('change',function(){var i=this.value;if(i!==''){var r=L[+i],s=stat(r),k=stage(s);if(r.flag&&k<2)k++;press(k)}else msg()});
+$('m-copy').addEventListener('click',function(){copy(this,$('m-text').textContent,'문자 복사')});
+// ── 청구서·내용증명
+var DK='bill';
+function doc(){var i=$('d-who').value,r=i!==''?L[+i]:null,me=$('d-me').value||'(우리 회사 이름)',acc=$('d-acc').value||'(은행·예금주)',who=r?r.who.replace(/^예시\) /,''):'(거래처)',amt=r?won(rest(r)):'(금액)',due=r?r.due.replace(/-/g,'. ')+'.':'(받기로 한 날)',today=iso(T).replace(/-/g,'. ')+'.',dl14=new Date(T);dl14.setDate(dl14.getDate()+14);var dd=iso(dl14).replace(/-/g,'. ')+'.';
+ $('d-text').textContent=DK==='bill'?'대 금 청 구 서\n\n받는 곳: '+who+' 귀중\n보내는 곳: '+me+'\n청구일: '+today+'\n\n아래 금액의 지급을 청구합니다.\n\n  청구 금액: '+amt+'\n  거래 내용: '+(r&&r.memo?r.memo:'(품목·거래 내용)')+'\n  원래 받기로 한 날: '+due+(r&&got(r)?'\n  이미 받은 금액: '+won(got(r))+' (원래 금액 '+won(r.amt)+')':'')+'\n  입금 기한: '+dd+'\n  입금 계좌: '+acc+' (계좌번호)\n\n문의: '+me+' (연락처)\n\n'+me+' (인)'
+ :'내 용 증 명\n\n발신인: '+me+' (주소)\n수신인: '+who+' (주소)\n\n제목: 미지급 대금 '+amt+' 지급 요청\n\n1. 귀하의 무궁한 발전을 기원합니다.\n2. 발신인은 수신인과의 거래에 따라 '+due+'까지 '+amt+'을 받기로 하였으나, 오늘까지 지급받지 못하였습니다.'+(r&&got(r)?' (원래 금액 '+won(r.amt)+' 중 '+won(got(r))+'은 받았습니다)':'')+'\n3. 이에 '+dd+'까지 위 금액을 아래 계좌로 지급하여 주실 것을 요청합니다.\n   입금 계좌: '+acc+' (계좌번호)\n4. 기한까지 지급되지 않을 경우, 발신인은 부득이 지급명령 신청 등 법적 절차를 진행할 예정임을 알려 드립니다.\n\n'+today+'\n발신인 '+me+' (인)\n\n※ 내용증명은 시효를 6개월 늦출 뿐입니다. 그 안에 지급명령·소송을 내야 시효가 멈춥니다.'}
+[].forEach.call(document.querySelectorAll('button[data-d]'),function(b){b.addEventListener('click',function(){DK=b.getAttribute('data-d');[].forEach.call(document.querySelectorAll('button[data-d]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});doc()})});
+['d-who','d-me','d-acc'].forEach(function(i){$(i).addEventListener('input',function(){doc();msg()});$(i).addEventListener('change',function(){doc();msg()})});
+$('d-copy').addEventListener('click',function(){copy(this,$('d-text').textContent,'복사')});
+$('d-print').addEventListener('click',function(){document.body.classList.add('pr-doc');window.print();setTimeout(function(){document.body.classList.remove('pr-doc')},500)});
+// ── 체크리스트
+function ck(id,out,items,ok,bad){$(id).innerHTML=items.map(function(t,i){return '<li><label><input type="checkbox" data-i="'+i+'"> '+t+'</label></li>'}).join('');function u(){var c=$(id).querySelectorAll('input:checked').length;$(out).textContent=c===items.length?ok:c+' / '+items.length+' · '+bad}$(id).addEventListener('change',u);u()}
+ck('pv1','pv1o',['거래 내용·금액·지급일을 적은 계약서나 발주서가 있다','처음 거래이거나 금액이 크면 선금을 받는다','세금계산서·거래명세서를 날짜에 맞춰 보낸다','거래처 사업자등록 상태(휴·폐업)를 국세청 홈택스에서 확인했다','외상 한도를 정해 두고 넘으면 다음 납품을 멈춘다'],'외상을 줘도 좋은 기본 준비가 됐습니다.','빈칸을 먼저 채우면 떼일 위험이 줄어듭니다.');
+ck('pv2','pv2o',['상대방 이름(상호)과 주소 또는 사업자 정보','받을 금액과 그 근거(계약서·세금계산서·거래명세서)','독촉한 기록(문자·내용증명 사본)','상대가 빚을 인정한 기록이 있으면 함께(일부 입금·확인 문자)','전자소송 사용을 위한 공동인증서 등 본인 인증 수단'],'준비 끝. 전자소송(ecfs.scourt.go.kr)에서 지급명령을 신청할 수 있습니다.','모자란 서류부터 모으세요.');
+// ── 현금흐름
 function cash(){
  var bal=n($('k-now').value),out=n($('k-out').value),inc=n($('k-in').value),pess=$('k-pess').checked,vals=[],labs=[];
- for(var m=0;m<3;m++){var s=new Date(T.getFullYear(),T.getMonth()+m,1),e=new Date(T.getFullYear(),T.getMonth()+m+1,1),get=0;
-  L.forEach(function(r){var d=new Date(r.due);d.setHours(0,0,0,0);if(d<T){if(m===0&&!pess)get+=r.amt}else if(d>=s&&d<e)get+=r.amt});
-  bal=bal+inc+get-out;vals.push(bal);labs.push((s.getMonth()+1)+'월 말')}
+ for(var m=0;m<3;m++){var s=new Date(T.getFullYear(),T.getMonth()+m,1),e=new Date(T.getFullYear(),T.getMonth()+m+1,1),g=0;
+  L.forEach(function(r){var left=rest(r);if(!left)return;var d=day(r.due);if(d<T){if(m===0&&!pess)g+=left}else if(d>=s&&d<e)g+=left});
+  bal=bal+inc+g-out;vals.push(bal);labs.push((s.getMonth()+1)+'월 말')}
  var mx=Math.max.apply(null,vals.map(Math.abs).concat([1]));
  $('k-bars').innerHTML=vals.map(function(v){return '<div><span>'+(v<0?'−':'')+Math.round(Math.abs(v)/10000).toLocaleString()+'만</span><i class="'+(v<0?'neg':'')+'" style="height:'+Math.max(Math.abs(v)/mx*85,1)+'%"></i></div>'}).join('');
  $('k-x').innerHTML=labs.map(function(l){return '<span>'+l+'</span>'}).join('');
  var neg=vals.findIndex(function(v){return v<0});
- $('k-say').textContent=neg<0?'세 달 동안 잔고가 바닥나지 않는 흐름입니다.':labs[neg]+'에 잔고가 모자랄 수 있습니다. 연체 거래처부터 받는 순서를 앞당기세요.';
-}
+ $('k-say').textContent=neg<0?'세 달 동안 잔고가 바닥나지 않는 흐름입니다.':labs[neg]+'에 잔고가 모자랄 수 있습니다. 연체 거래처부터 받는 순서를 앞당기세요.'}
 ['k-now','k-out','k-in','k-pess'].forEach(function(i){$(i).addEventListener('input',cash);$(i).addEventListener('change',cash)});
 render();
 $('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n미수금 규모: '+$('a-size').value+'\n거래처 수: '+$('a-cnt').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[받을돈 지킴이] 상담 신청')+'&body='+encodeURIComponent(b)});

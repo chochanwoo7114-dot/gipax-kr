@@ -115,6 +115,15 @@ ol.flow p{margin:0;padding:16px;color:var(--sub);font-size:15px}
 .links a:hover{background:var(--tint)}
 .limit{margin-top:28px;border-left:5px solid var(--gold);background:#fff;padding:16px 18px;color:var(--sub)}
 .limit b{color:var(--ink)}
+.calc>*,.dx>*,.wr>*{min-width:0}
+.today{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}.today span{border:2px solid var(--ink);background:#fff;padding:8px 14px;font-weight:700;border-radius:4px}.today span.hot{border-color:#DC2626;color:#B91C1C}
+.tblw{overflow-x:auto;margin-top:18px;background:#fff;border:2px solid var(--ink)}table.gz2{width:100%;border-collapse:collapse;font-size:14.5px;min-width:640px}table.gz2 th{background:var(--tint);text-align:left;font-weight:700;padding:10px 12px;border-bottom:1px solid var(--rule);font-size:13px}table.gz2 td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}table.gz2 td.n{text-align:right;font-weight:700}
+table.gz2 button{font:500 13px "Noto Sans KR",sans-serif;border:1px solid var(--ink);background:#fff;padding:3px 8px;border-radius:4px;cursor:pointer;margin:1px}
+.dd{font-weight:800}.dd.hot{color:#B91C1C}.dd.warm{color:#8A6A10}.dd.past{color:#8A94A6}
+.hist{display:flex;align-items:flex-end;gap:3px;height:140px;border-bottom:2px solid var(--ink);margin-bottom:12px}.hist i{flex:1;background:var(--blue);min-height:1px}.hist i.lo{background:var(--gold)}
+dl.terms{margin:0;font-size:14px}dl.terms dt{font-weight:700;margin-top:8px}dl.terms dd{margin:0;color:var(--sub)}
+ul.ck{list-style:none;padding:0;margin:8px 0 0}ul.ck li{margin:6px 0}ul.ck label{display:flex;gap:8px;align-items:flex-start}
+label.btn{cursor:pointer}
 form.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;background:#fff;border:2px solid var(--ink);padding:22px}
 form.ask .full{grid-column:1/-1}
 @media(max-width:640px){form.ask{grid-template-columns:1fr}}
@@ -137,7 +146,7 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="조달도움 처음으로"><img src="mark.png" alt="" width="40" height="40"><span><b>조달도움</b><small>PROCUREMENT AUTO</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#dx">준비도 진단</a><a href="#calc">투찰 금액</a><a href="#flow">입찰 순서</a><a href="#writer">제안서 초안</a><a href="#perks">우대 제도</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#bag">서류가방</a><a href="#dx">준비도 진단</a><a href="#calc">투찰 금액</a><a href="#sim">예가 연습</a><a href="#flow">입찰 순서</a><a href="#writer">제안서 초안</a><a href="#perks">우대 제도</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -157,6 +166,33 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 <p class="src">출처: 조달청 「2025 공공조달통계연보」(2026년 6월 발간), 계약 기준</p>
 <div class="seal" aria-hidden="true">중소기업<br>판로</div>
 </div>
+</div></section>
+
+<section class="s" id="bag"><div class="w">
+<h2>관심 조건과 내 서류가방</h2>
+<p class="lead">우리 회사에 맞는 검색 조건을 저장해 두고, 눈여겨본 공고를 서류가방에 담아 마감일까지 챙깁니다. 모두 이 기기의 브라우저에만 저장됩니다.</p>
+<div class="today" id="bg-today" aria-live="polite"></div>
+<div class="calc">
+<div class="stack"><h3>관심 조건</h3>
+<label class="f">찾을 단어(쉼표로 여러 개)<input id="wt-kw" placeholder="예) 홍보물, 디자인, 영상 제작"></label>
+<label class="f">뺄 단어<input id="wt-no" placeholder="예) 유지보수"></label>
+<label class="f">지역<input id="wt-rg" placeholder="예) 서울, 경기"></label>
+<label class="f">금액 범위(원)<input id="wt-amt" placeholder="예) 1천만~2억"></label>
+<div class="acts"><button class="btn" type="button" id="wt-go">조건 복사하고 나라장터 열기</button></div>
+<p class="fine">나라장터 검색창에 붙여 넣어 쓰세요. 맞춤 공고 알림은 나라장터의 관심 공고·알림 기능에서도 설정할 수 있습니다.</p>
+</div>
+<div class="stack"><h3>서류가방에 공고 담기</h3>
+<form id="bg-f" class="stack" style="border:0;padding:0">
+<label class="f">공고번호-차수<input id="bg-no" required placeholder="예) R26BK00000000-000"></label>
+<label class="f">공고명<input id="bg-nm" required></label>
+<label class="f">수요기관<input id="bg-org"></label>
+<label class="f">입찰 마감 일시<input id="bg-end" type="datetime-local" required></label>
+<label class="f">기초금액(원)<input id="bg-base" inputmode="numeric"></label>
+<button class="btn" type="submit">서류가방에 담기</button>
+</form></div>
+</div>
+<div class="tblw"><table class="gz2"><thead><tr><th>마감</th><th>공고</th><th>수요기관</th><th style="text-align:right">기초금액</th><th>상태</th><th></th></tr></thead><tbody id="bg-b"></tbody></table></div>
+<div class="links"><button class="btn line" type="button" id="bg-ics">마감일을 내 달력에</button><button class="btn line" type="button" id="bg-csv">CSV 내려받기</button><button class="btn line" type="button" id="bg-save">전체 백업 저장</button><label class="btn line" for="bg-load">백업 불러오기<input type="file" id="bg-load" accept="application/json" hidden></label></div>
 </div></section>
 
 <section class="s" id="dx"><div class="w">
@@ -190,14 +226,51 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 </div>
 </div></section>
 
+<section class="s" id="sim"><div class="w">
+<h2>예정가격은 어디쯤 나올까, 복수예가 연습</h2>
+<p class="lead">예정가격은 기초금액 위아래 범위에서 만든 예비가격 15개 가운데 4개를 뽑아 평균한 값입니다. 같은 방식으로 5,000번 뽑아 보면 어느 구간에 많이 몰리는지 감을 잡을 수 있습니다.</p>
+<div class="calc">
+<div class="stack"><p class="fine" style="margin:0">위 투찰 금액 계산기의 기초금액·범위·낙찰하한율·A값을 그대로 씁니다.</p><button class="btn" type="button" id="sm-run">5,000번 뽑아 보기</button>
+<h3 style="margin-top:12px">금액 이름 바로 알기</h3>
+<dl class="terms"><dt>추정가격</dt><dd>발주기관이 예산을 잡을 때 쓰는 부가세 뺀 금액. 입찰 방식·지역 제한을 정하는 기준이 됩니다.</dd><dt>기초금액</dt><dd>예정가격을 만드는 바탕 금액. 공고문에 공개됩니다.</dd><dt>예정가격</dt><dd>개찰 때 추첨으로 정해지는 금액. 낙찰하한선의 기준입니다.</dd><dt>투찰금액</dt><dd>우리가 써 내는 금액.</dd><dt>낙찰금액</dt><dd>낙찰된 업체의 투찰금액. 계약 금액이 됩니다.</dd></dl></div>
+<div class="out" aria-live="polite"><div class="hist" id="sm-h"></div><table class="cl" id="sm-t"></table><p class="fine">무작위 연습 결과입니다. 실제 개찰에서는 입찰자들이 고른 번호로 정해지므로 결과를 예측하거나 낙찰을 약속하지 않습니다.</p></div>
+</div>
+</div></section>
+
+<section class="s" id="hist"><div class="w">
+<h2>투찰 기록과 돌아보기</h2>
+<p class="lead">개찰 결과를 기록해 두면 우리 회사가 써 낸 금액이 1순위와 얼마나 차이 났는지, 사정률이 어떻게 나왔는지 쌓여 갑니다. 경쟁사 금액은 나라장터 개찰 결과에 공개된 정보만 적으세요.</p>
+<div class="calc">
+<form class="stack" id="hs-f"><h3>내 투찰 기록</h3>
+<label class="f">공고명<input id="hs-nm" required></label>
+<label class="f">기초금액(원)<input id="hs-base" inputmode="numeric" required></label>
+<label class="f">개찰 후 예정가격(원)<input id="hs-pre" inputmode="numeric" required></label>
+<label class="f">내 투찰금액(원)<input id="hs-me" inputmode="numeric" required></label>
+<label class="f">1순위 투찰금액(원)<input id="hs-top" inputmode="numeric"></label>
+<label class="f">결과<select id="hs-res"><option>낙찰</option><option>순위 밖</option><option>적격심사 탈락</option><option>유찰</option></select></label>
+<button class="btn" type="submit">기록하기</button></form>
+<div class="out" aria-live="polite"><h3>쌓인 기록</h3><table class="cl" id="hs-sum"></table><div class="tblw" style="margin-top:12px"><table class="gz2"><thead><tr><th>공고</th><th>사정률</th><th>내 투찰률</th><th>1순위와 차이</th><th>결과</th><th></th></tr></thead><tbody id="hs-b"></tbody></table></div></div>
+</div>
+<div class="calc">
+<form class="stack" id="cp-f"><h3>경쟁사 메모(공개된 개찰 결과)</h3>
+<label class="f">업체명<input id="cp-nm" required></label>
+<label class="f">공고명<input id="cp-bid"></label>
+<label class="f">그 업체 투찰률(%, 예정가격 대비)<input id="cp-rt" inputmode="decimal" required placeholder="예) 87.912"></label>
+<label class="chk"><input type="checkbox" id="cp-jv"> 공동수급 파트너 후보로 표시</label>
+<button class="btn" type="submit">메모하기</button></form>
+<div class="out" aria-live="polite"><h3>업체별 평균</h3><table class="cl" id="cp-sum"></table><p class="fine">공동수급은 실적·지역 요건을 함께 채울 때 씁니다. 파트너 후보에는 표시가 붙습니다.</p></div>
+</div>
+</div></section>
+
 <section class="s" id="flow"><div class="w">
 <h2>입찰은 이 순서로 흘러갑니다</h2>
 <ol class="flow">
-<li><h3>공고 찾기</h3><p>나라장터에서 우리 업종 공고를 검색하고, 관심 업종 알림을 걸어 둡니다.</p></li>
+<li><h3>사전규격 확인</h3><p>큰 사업은 본공고 전에 사전규격이 먼저 공개됩니다. 과업 내용을 미리 보고, 특정 업체에 유리한 조건이 있으면 기간 안에 의견을 낼 수 있습니다.</p></li>
+<li><h3>공고 찾기</h3><p>나라장터에서 우리 업종 공고를 검색하고, 관심 업종 알림을 걸어 둡니다. 정정 공고가 나오면 차수와 바뀐 내용을 꼭 다시 확인합니다.</p></li>
 <li><h3>자격·서류 확인</h3><p>공고문의 참가 자격(업종 등록, 지역 제한, 실적)과 제출 서류를 표로 정리합니다.</p></li>
 <li><h3>투찰</h3><p>마감 시각 전에 전자입찰로 금액을 넣습니다. 마감 직전은 접속이 몰리니 여유를 둡니다.</p></li>
 <li><h3>개찰</h3><p>예정가격이 정해지고 순위가 공개됩니다. 결과는 나라장터에서 바로 확인합니다.</p></li>
-<li><h3>적격심사·계약</h3><p>1순위부터 실적·경영 상태 서류를 내고 통과하면 계약합니다. 서류 기한이 짧으니 미리 준비해 둡니다.</p></li>
+<li><h3>적격심사·계약</h3><p>1순위부터 실적·경영 상태 서류를 내고 통과하면 계약합니다. 서류 기한이 짧으니 미리 준비해 둡니다. 공사 입찰은 안전관리 수준을 함께 평가하는 경우가 있어 안전 관련 서류도 챙깁니다.</p></li>
 <li><h3>납품·대금</h3><p>검수가 끝나면 대금을 청구합니다. 받은 실적은 다음 입찰의 점수가 됩니다.</p></li>
 </ol>
 </div></section>
@@ -212,8 +285,11 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 <label class="f">비슷한 일을 한 실적(줄마다 하나)<textarea id="w-rec" rows="3" placeholder="예) 2025 △△군 축제 홍보물 제작"></textarea></label>
 <label class="f">우리만의 강점<textarea id="w-str" rows="3" placeholder="예) 기획부터 인쇄까지 직접, 3일 안 시안"></textarea></label>
 <label class="f">투입 인력 수<input id="w-ppl" inputmode="numeric" value="3"></label>
+<label class="f">과업지시서 요구사항(줄마다 하나)<textarea id="w-req" rows="4" placeholder="예) 시안 3종 제출&#10;착수 후 7일 안 중간 보고"></textarea></label>
 </div>
-<div><div class="paper" id="w-out"></div><div class="acts"><button class="btn" type="button" id="w-copy">초안 복사</button><button class="btn line" type="button" id="w-ai">AI에 다듬기 요청문 복사</button></div></div>
+<div><div class="paper" id="w-out"></div><div class="acts"><button class="btn" type="button" id="w-copy">초안 복사</button><button class="btn line" type="button" id="w-ai">AI에 다듬기 요청문 복사</button></div>
+<h3 style="margin-top:22px">요구사항 대응표</h3><div class="tblw"><table class="gz2"><thead><tr><th>번호</th><th>요구사항</th><th>우리의 대응</th><th>제안서 위치</th></tr></thead><tbody id="w-req-t"></tbody></table></div>
+<h3 style="margin-top:22px">제출 전 확인</h3><ul class="ck" id="w-ck"></ul><p id="w-cko" class="fine"></p></div>
 </div>
 </div></section>
 
@@ -301,14 +377,67 @@ function calc(){var b=n($('k-base').value),r=+$('k-rng').value,low=n($('k-low').
  $('o-rng').textContent=won(lo)+' ~ '+won(hi);$('o-mid').textContent=won(Math.ceil(line(b)));$('o-safe').textContent=won(Math.ceil(line(hi)))+' 이상';$('o-min').textContent=won(Math.ceil(line(lo)))}
 ['k-base','k-rng','k-low','k-a'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});calc();
 var draft='';
-function wr(){var co=$('w-co').value||'(회사명)',bid=$('w-bid').value||'(공고명)',rec=$('w-rec').value.split('\n').filter(function(x){return x.trim()}),st=$('w-str').value||'(우리만의 강점)',p=n($('w-ppl').value)||1;
- draft='「'+bid+'」 제안서\n제출: '+co+'\n\n1. 사업 이해\n  · 발주 목적과 기대 효과를 공고문·과업지시서 문장으로 다시 정리\n  · 과업 범위와 납품물 목록\n\n2. 수행 방법\n  · 단계별 일정(착수 → 중간 보고 → 완료 보고)\n  · 품질 관리: 단계마다 발주처 확인을 받는 방식\n\n3. 수행 실적\n'+(rec.length?rec.map(function(x){return '  · '+x.trim()}).join('\n'):'  · (비슷한 일을 한 실적)')+'\n\n4. 투입 인력('+p+'명)\n  · 책임자 1명과 역할별 담당자, 경력 요약\n\n5. 차별화 제안\n  · '+st+'\n\n6. 사후 관리\n  · 납품 뒤 하자 처리 기간과 연락 창구\n\n※ 평가표 항목 순서와 쪽수 제한은 공고문을 따라 고치세요.';
- $('w-out').textContent=draft}
-['w-co','w-bid','w-rec','w-str','w-ppl'].forEach(function(i){$(i).addEventListener('input',wr)});wr();
+function wr(){var co=$('w-co').value||'(회사명)',bid=$('w-bid').value||'(공고명)',rec=$('w-rec').value.split('\n').filter(function(x){return x.trim()}),st=$('w-str').value||'[작성 필요: 우리만의 강점]',p=n($('w-ppl').value)||1,req=$('w-req').value.split('\n').filter(function(x){return x.trim()});
+ draft='「'+bid+'」 제안서\n제출: '+co+'\n\n1장. 사업 이해\n  · 발주 목적과 기대 효과를 공고문·과업지시서 문장으로 다시 정리\n  · 과업 범위와 납품물 목록\n\n2장. 수행 계획\n  · 단계별 일정(착수 → 중간 보고 → 완료 보고)\n  · 과업지시서 요구사항 '+req.length+'건 대응(요구사항 대응표 참고)\n\n3장. 조직과 투입 인력('+p+'명)\n  · 책임자 1명과 역할별 담당자, 경력 요약 [작성 필요: 실제 인력만]\n\n4장. 기업 역량과 수행 실적\n'+(rec.length?rec.map(function(x){return '  · '+x.trim()}).join('\n'):'  · [작성 필요: 증빙 가능한 실적만]')+'\n  · 차별화: '+st+'\n\n5장. 사업비\n  · 항목별 산출 근거(인건비·제작비·경비) [작성 필요]\n\n6장. 품질 관리와 위험 대응\n  · 단계마다 발주처 확인을 받는 방식, 일정 지연·인력 교체 때 대응\n  · 납품 뒤 하자 처리 기간과 연락 창구\n\n※ 평가표 항목 순서와 쪽수 제한은 공고문을 따라 고치세요. [작성 필요] 칸은 사실만 채우세요.';
+ $('w-out').textContent=draft;
+ $('w-req-t').innerHTML=req.length?req.map(function(r,i){return '<tr><td>'+(i+1)+'</td><td>'+esc(r)+'</td><td>[작성 필요]</td><td>2장</td></tr>'}).join(''):'<tr><td colspan="4" class="fine">왼쪽에 과업지시서 요구사항을 줄마다 넣으면 표가 만들어집니다.</td></tr>'}
+['w-co','w-bid','w-rec','w-str','w-ppl','w-req'].forEach(function(i){$(i).addEventListener('input',wr)});wr();
+(function(){var items=['공고문의 쪽수 제한·글자 크기·파일 형식을 지켰다','평가표 항목 순서와 목차가 같다','요구사항 대응표에 빠진 줄이 없다','일정·인력 수·금액이 장마다 같다','실적·자격증은 증빙 서류가 있는 것만 넣었다','회사 이름·대표자·날짜·서명이 맞다','정정 공고가 있었다면 바뀐 내용을 반영했다','마감 시각보다 여유 있게 올릴 계획이다'],u=$('w-ck');u.innerHTML=items.map(function(t){return '<li><label><input type="checkbox"> '+t+'</label></li>'}).join('');function c(){var k=u.querySelectorAll('input:checked').length;$('w-cko').textContent=k===items.length?'제출 준비가 끝났습니다.':k+' / '+items.length+' 확인'}u.addEventListener('change',c);c()})();
 function cp(btn,t,lab){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){btn.textContent='복사했습니다'},function(){btn.textContent='복사하지 못했습니다'});setTimeout(function(){btn.textContent=lab},2000)}
 $('w-copy').addEventListener('click',function(){cp(this,draft,'초안 복사')});
 $('w-ai').addEventListener('click',function(){cp(this,'아래는 공공기관 용역 입찰 제안서 뼈대입니다. 과업지시서 표현에 맞춰 문장을 다듬되, 실적·숫자·인력은 내가 준 것만 쓰고 새로 지어내지 마세요. 과장 표현은 빼 주세요.\n\n'+draft,'AI에 다듬기 요청문 복사')});
 $('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n업종: '+$('a-kind').value+'\n입찰 경험: '+$('a-exp').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[조달도움] 상담 신청')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(v){v=String(v||'').replace(/[^\d.]/g,'');return v?+v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function dl(name,data,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function flash(b,t,l){b.textContent=t;setTimeout(function(){b.textContent=l},2200)}
+var KEY='jodal-v1',S={watch:{},bag:[],hist:[],comp:[]};
+try{var x=JSON.parse(localStorage.getItem(KEY)||'null');if(x)S=Object.assign(S,x)}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+// 관심 조건
+['kw','no','rg','amt'].forEach(function(k){var el=$('wt-'+k);el.value=S.watch[k]||'';el.addEventListener('input',function(){S.watch[k]=el.value;save()})});
+$('wt-go').addEventListener('click',function(){var b=this,t='찾을 단어: '+($('wt-kw').value||'-')+' / 뺄 단어: '+($('wt-no').value||'-')+' / 지역: '+($('wt-rg').value||'-')+' / 금액: '+($('wt-amt').value||'-');(navigator.clipboard?navigator.clipboard.writeText($('wt-kw').value||t):Promise.reject()).catch(function(){});window.open('https://www.g2b.go.kr','_blank','noopener');flash(b,'단어를 복사했습니다. 나라장터 검색창에 붙여 넣으세요','조건 복사하고 나라장터 열기')});
+// 서류가방
+function left(b){return (new Date(b.end)-new Date())/864e5}
+function bag(){var rows=S.bag.map(function(b,i){return {b:b,i:i,l:left(b)}}).sort(function(a,c){return (a.l<0)-(c.l<0)||a.l-c.l});
+ var soon=rows.filter(function(x){return x.l>=0&&x.l<=3}).length,chg=rows.filter(function(x){return x.b.chg&&!x.b.chk&&x.l>=0}).length,live=rows.filter(function(x){return x.l>=0}).length;
+ $('bg-today').innerHTML=S.bag.length?'<span>진행 중 '+live+'건</span><span class="'+(soon?'hot':'')+'">3일 안 마감 '+soon+'건</span><span class="'+(chg?'hot':'')+'">정정 확인 필요 '+chg+'건</span>':'';
+ $('bg-b').innerHTML=rows.length?rows.map(function(x){var b=x.b,l=x.l,cls=l<0?'past':l<=1?'hot':l<=3?'warm':'',dd=l<0?'마감됨':l<1?'오늘·내일 마감':'D-'+Math.ceil(l);
+  return '<tr><td><span class="dd '+cls+'">'+dd+'</span><br><small>'+esc(b.end.replace('T',' '))+'</small></td><td>'+esc(b.nm)+'<br><small>'+esc(b.no)+'</small></td><td>'+esc(b.org||'-')+'</td><td class="n">'+(b.base?won(b.base):'-')+'</td><td>'+(b.chg?(b.chk?'정정 확인함':'<b style="color:#B91C1C">정정 확인 필요</b>'):'원공고')+'</td><td style="white-space:nowrap"><button type="button" data-chg="'+x.i+'">'+(b.chg&&!b.chk?'확인 완료':'정정 공고 나옴')+'</button><button type="button" data-use="'+x.i+'">금액 계산</button><button type="button" data-del="'+x.i+'">삭제</button></td></tr>'}).join(''):'<tr><td colspan="6" class="fine">아직 담은 공고가 없습니다. 위에서 관심 공고를 담아 보세요.</td></tr>'}
+$('bg-f').addEventListener('submit',function(e){e.preventDefault();S.bag.push({no:$('bg-no').value.trim(),nm:$('bg-nm').value.trim(),org:$('bg-org').value.trim(),end:$('bg-end').value,base:n($('bg-base').value)});save();this.reset();bag()});
+$('bg-b').addEventListener('click',function(e){var t=e.target,i;if((i=t.getAttribute('data-del'))!==null){S.bag.splice(+i,1);save();bag();return}
+ if((i=t.getAttribute('data-chg'))!==null){var b=S.bag[+i];if(b.chg&&!b.chk)b.chk=true;else{b.chg=(b.chg||0)+1;b.chk=false}save();bag();return}
+ if((i=t.getAttribute('data-use'))!==null){var bb=S.bag[+i];if(bb.base){$('k-base').value=bb.base;$('k-base').dispatchEvent(new Event('input'))}location.hash='calc'}});
+$('bg-ics').addEventListener('click',function(){var X=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//jodal//KO'];S.bag.forEach(function(b,i){var d=b.end.replace(/[-:]/g,'').slice(0,13)+'00';X.push('BEGIN:VEVENT','UID:jodal-'+i+'-'+d+'@gipax.kr','DTSTAMP:'+d,'DTSTART:'+d,'SUMMARY:입찰 마감 '+b.nm,'DESCRIPTION:공고번호 '+b.no,'BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:3일 뒤 마감','END:VALARM','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:내일 마감','END:VALARM','END:VEVENT')});X.push('END:VCALENDAR');dl('조달도움_마감일.ics',X.join('\r\n'),'text/calendar');flash(this,'달력 파일을 내려받았습니다','마감일을 내 달력에')});
+$('bg-csv').addEventListener('click',function(){dl('서류가방_'+iso(new Date())+'.csv','\ufeff공고번호,공고명,수요기관,마감,기초금액,정정\n'+S.bag.map(function(b){return ['"'+b.no+'"','"'+b.nm.replace(/"/g,'""')+'"','"'+(b.org||'')+'"',b.end,b.base||'',b.chg?'정정 '+b.chg+'회':''].join(',')}).join('\n'),'text/csv')});
+$('bg-save').addEventListener('click',function(){dl('조달도움_백업_'+iso(new Date())+'.json',JSON.stringify(S),'application/json')});
+$('bg-load').addEventListener('change',function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{var x=JSON.parse(rd.result);if(x&&Array.isArray(x.bag)){S=Object.assign({watch:{},bag:[],hist:[],comp:[]},x);save();location.reload()}}catch(e){alert('백업 파일을 읽지 못했습니다. 조달도움에서 저장한 파일인지 확인하세요.')}};rd.readAsText(f)});
+bag();
+// 복수예가 연습
+$('sm-run').addEventListener('click',function(){var b=n($('k-base').value),r=+$('k-rng').value,low=n($('k-low').value)/100,a=n($('k-a').value);if(!b)return;
+ var N=5000,v=[];for(var k=0;k<N;k++){var p=[];for(var j=0;j<15;j++)p.push(b*(1-r+Math.random()*2*r));for(var q=p.length-1;q>0;q--){var w=Math.floor(Math.random()*(q+1)),t=p[q];p[q]=p[w];p[w]=t}v.push((p[0]+p[1]+p[2]+p[3])/4)}
+ v.sort(function(x,y){return x-y});function pc(z){return v[Math.floor(z*(N-1))]}function line(pp){return a?(pp-a)*low+a:pp*low}
+ var bins=30,h=new Array(bins).fill(0),lo=b*(1-r),hi=b*(1+r);v.forEach(function(x){h[Math.min(bins-1,Math.floor((x-lo)/(hi-lo)*bins))]++});var mx=Math.max.apply(null,h);
+ $('sm-h').innerHTML=h.map(function(c,i){return '<i class="'+(i<bins/2?'lo':'')+'" style="height:'+(c/mx*100)+'%" title="'+c+'회"></i>'}).join('');
+ function rate(x){return ((x/b-1)*100).toFixed(2)+'%'}
+ $('sm-t').innerHTML='<tr><th>가장 많이 나온 가운데 값(50%)</th><td>'+won(pc(.5))+' ('+rate(pc(.5))+')</td></tr><tr><th>열 번 중 여덟 번이 들어온 범위</th><td>'+won(pc(.1))+' ~ '+won(pc(.9))+'</td></tr><tr><th>가운데 값일 때 하한선</th><td>'+won(Math.ceil(line(pc(.5))))+'</td></tr><tr><th>범위 위쪽(90%)일 때 하한선</th><td>'+won(Math.ceil(line(pc(.9))))+'</td></tr>'});
+// 투찰 기록
+function hs(){var H=S.hist;if(!H.length){$('hs-sum').innerHTML='<tr><td class="fine">아직 기록이 없습니다.</td></tr>';$('hs-b').innerHTML='';return}
+ var sr=0,mr=0,gap=0,gn=0,win=0;H.forEach(function(h){sr+=h.pre/h.base-1;mr+=h.me/h.pre;if(h.top){gap+=(h.me-h.top)/h.pre;gn++}if(h.res==='낙찰')win++});
+ $('hs-sum').innerHTML='<tr><th>기록한 입찰</th><td>'+H.length+'건 (낙찰 '+win+'건)</td></tr><tr><th>평균 사정률</th><td>'+(sr/H.length*100).toFixed(3)+'%</td></tr><tr><th>내 평균 투찰률(예정가격 대비)</th><td>'+(mr/H.length*100).toFixed(3)+'%</td></tr>'+(gn?'<tr><th>1순위와 평균 차이</th><td>'+(gap/gn*100>0?'+':'')+(gap/gn*100).toFixed(3)+'%p</td></tr>':'');
+ $('hs-b').innerHTML=H.map(function(h,i){return '<tr><td>'+esc(h.nm)+'</td><td>'+((h.pre/h.base-1)*100).toFixed(3)+'%</td><td>'+(h.me/h.pre*100).toFixed(3)+'%</td><td>'+(h.top?((h.me-h.top)/h.pre*100).toFixed(3)+'%p':'-')+'</td><td>'+esc(h.res)+'</td><td><button type="button" data-hdel="'+i+'">삭제</button></td></tr>'}).join('')}
+$('hs-f').addEventListener('submit',function(e){e.preventDefault();var h={nm:$('hs-nm').value.trim(),base:n($('hs-base').value),pre:n($('hs-pre').value),me:n($('hs-me').value),top:n($('hs-top').value),res:$('hs-res').value};if(!h.base||!h.pre||!h.me)return;S.hist.push(h);save();this.reset();hs()});
+$('hs-b').addEventListener('click',function(e){var i=e.target.getAttribute('data-hdel');if(i!==null){S.hist.splice(+i,1);save();hs()}});hs();
+function cp(){var by={};S.comp.forEach(function(c){var o=by[c.nm]||(by[c.nm]={s:0,k:0,jv:false});o.s+=c.rt;o.k++;o.jv=o.jv||c.jv});var ks=Object.keys(by).sort(function(a,b){return by[b].k-by[a].k});
+ $('cp-sum').innerHTML=ks.length?ks.map(function(k){return '<tr><th>'+esc(k)+(by[k].jv?' · 공동수급 후보':'')+'</th><td>'+(by[k].s/by[k].k).toFixed(3)+'% ('+by[k].k+'건)</td></tr>'}).join(''):'<tr><td class="fine">아직 메모가 없습니다.</td></tr>'}
+$('cp-f').addEventListener('submit',function(e){e.preventDefault();var c={nm:$('cp-nm').value.trim(),bid:$('cp-bid').value.trim(),rt:n($('cp-rt').value),jv:$('cp-jv').checked};if(!c.nm||!c.rt)return;S.comp.push(c);save();this.reset();cp()});cp();
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
