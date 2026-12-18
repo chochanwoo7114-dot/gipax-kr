@@ -165,12 +165,13 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
       '<p class="grp-note">' + esc(g.note) + ' ' + esc(g.deliver) + '</p><div class="grid">';
     g.items.forEach(function(it){
       byId[it.id] = { it: it, g: g };
-      html += '<div class="card"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + '</span>' +
+      html += '<div class="card" id="' + it.id + '"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + '</span>' +
         '<button type="button" data-id="' + it.id + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div>';
     });
     html += '</div></section>';
   });
   document.getElementById('groups').innerHTML = html;
+  if (location.hash) { var tg = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (tg) setTimeout(function(){ tg.scrollIntoView({block:'center'}); tg.style.outline='3px solid #D4AF37'; }, 60); }
 
   var miss = function(v, label){ return v ? esc(v) : '<span class="miss">' + label + ' 등록 예정</span>'; };
   document.getElementById('biz').innerHTML =
