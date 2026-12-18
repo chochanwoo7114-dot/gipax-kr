@@ -145,6 +145,8 @@ footer.ft a{color:#DCE3EE}
 footer.ft b{color:#fff}
 /* hero-minfix: 좁은 화면·대체 글꼴에서도 가로 넘침 없게 */
 .hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}
+/* input-minfix: 날짜·숫자 칸이 휴대폰 폭을 넘지 않게 */
+input,select,textarea{max-width:100%;min-width:0}main label>input,main label>select{width:100%}.row2,.two-c{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.row2>*,.two-c>*{min-width:0}
 </style>
 </head>
 <body>
