@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """안전도움(SAFETY) gipax.kr/safety 페이지 생성 — 상품 목록은 P, 스타일은 인사도움 공통 틀."""
-import os,html,json
+import os,html,json,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from guide import guide_html
+GUIDE=guide_html()
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(os.path.dirname(HERE))
 E=html.escape
 CSS=open(os.path.join(HERE,'style.css'),encoding='utf-8').read()
@@ -85,7 +88,7 @@ H=f'''<!doctype html>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="안전도움 처음으로"><img src="mark.png?v=2" alt="" width="38" height="38"><span><b>안전도움</b><small>SAFETY</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#tips">꿀팁·대응 100</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -210,6 +213,7 @@ H=f'''<!doctype html>
 <div class="btns noprint"><button class="btn" type="button" id="lg-dl">기록 전부 내려받기(백업)</button><button class="btn line" type="button" id="lg-csv">기록 목록 CSV</button></div>
 </div></section>
 
+{GUIDE}
 <section class="s" id="shop"><div class="w">
 <h2>무료로 시작하고, 필요한 만큼만</h2>
 <p class="lead">아래 두 코너는 가입 없이 언제나 무료입니다. 서식과 작성 예시가 더 필요할 때 상품을 골라 쓰세요.</p>
