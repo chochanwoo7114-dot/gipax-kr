@@ -143,6 +143,8 @@ ol.todo{margin:0;padding-left:22px}ol.todo li{margin:10px 0;line-height:1.6}
 footer.ft{background:var(--deep);color:#B7C2D2;padding:36px 0 60px;font-size:13px}
 footer.ft a{color:#DCE3EE}
 footer.ft b{color:#fff}
+/* hero-minfix: 좁은 화면·대체 글꼴에서도 가로 넘침 없게 */
+.hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>

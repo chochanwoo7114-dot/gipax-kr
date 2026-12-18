@@ -152,6 +152,8 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 .hero .sheet{color:var(--ink);box-shadow:8px 8px 0 rgba(255,255,255,.18)}
 .hero .seal{background:#fff;opacity:1}
 @media(max-width:520px){.hero .w{margin:0 12px;padding:24px 16px}}
+/* hero-minfix: 좁은 화면·대체 글꼴에서도 가로 넘침 없게 */
+.hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>

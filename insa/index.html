@@ -136,6 +136,8 @@ pre.bi{white-space:pre-wrap;font:14px/1.8 "IBM Plex Sans KR",sans-serif;margin:0
 label.btn{cursor:pointer}
 @media print{body.pr-ct *{visibility:hidden}body.pr-ct #ct-out,body.pr-ct #ct-out *{visibility:visible}body.pr-ct #ct-out{position:absolute;left:0;top:0;width:100%;border:0}body.pr-ct #slip,body.pr-ct #slip *{visibility:hidden}}
 
+/* hero-minfix: 좁은 화면·대체 글꼴에서도 가로 넘침 없게 */
+.hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
