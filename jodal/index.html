@@ -121,6 +121,16 @@ form.ask .full{grid-column:1/-1}
 .chk{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
 footer.ft{background:var(--ink);color:#C5D0E0;padding:36px 0 60px;font-size:13px}
 footer.ft a{color:#fff}footer.ft b{color:#fff}
+/* 2026-12-18: 첫 화면 상자 — 군청색 바탕, 흰 글자, 굵은 붉은 테두리 */
+.hero .w{background:linear-gradient(135deg,#0B1F4D,#132C6B);color:#fff;border:6px solid #DC2626;border-radius:18px;padding:clamp(28px,4vw,48px)}
+.hero h1{color:#fff}
+.hero p.sub{color:#E6ECF8}
+.hero .btn{background:#D4AF37;border-color:#D4AF37;color:#0B192C}
+.hero .btn.line{background:transparent;border-color:#fff;color:#fff}
+.hero .btn:focus-visible{outline-color:#fff}
+.hero .sheet{color:var(--ink);box-shadow:8px 8px 0 rgba(255,255,255,.18)}
+.hero .seal{background:#fff;opacity:1}
+@media(max-width:520px){.hero .w{margin:0 12px;padding:24px 16px}}
 </style>
 </head>
 <body>
