@@ -94,7 +94,9 @@ IR = ['문제 — 고객이 겪는 문제를 한 장으로', '해결 — 우리 
 ORG = [('K-Startup 창업지원포털', 'https://www.k-startup.go.kr/'), ('TIPS(민간투자주도형 기술창업지원)', 'https://www.jointips.or.kr/'),
        ('한국벤처투자', 'https://www.kvic.or.kr/'), ('중소벤처기업진흥공단', 'https://www.kosmes.or.kr/'), ('기술보증기금', 'https://www.kibo.or.kr/'),
        ('신용보증기금', 'https://www.kodit.co.kr/'), ('크라우드넷(크라우드펀딩 공시)', 'https://www.crowdnet.or.kr/')]
-BAL = [('BAL-1', 1, 1000), ('BAL-5', 5, 5000), ('BAL-10', 10, 10000), ('BAL-30', 30, 30000), ('BAL-100', 100, 100000)]
+BAL = [('BAL-1', 1, 1000, '감사 카드 + GIP 32개 홈 무료 상품 지도'), ('BAL-5', 5, 5000, '+ 2027 작은 회사 1년 달력(세무·노무·안전)'),
+       ('BAL-10', 10, 10000, '+ 투자 준비 IR 10장 템플릿'), ('BAL-30', 30, 30000, '+ CEO 4대 점검표 묶음(안전·노무·세무·보안)'),
+       ('BAL-100', 100, 100000, '+ 회사 맞춤 5단 성장 진단 리포트 1회')]
 
 why = ''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in WHY)
 one = ''.join(f'<li><b>{E(a)}</b><span>{E(b)}</span></li>' for a, b in ONE)
@@ -111,7 +113,7 @@ for area, items in Q:
 fund = ''.join(f'<li><em>{n + 1}</em><b>{E(a)}</b><span>{E(b)}</span><small>GIP에서 돕는 곳: {E(c)}</small></li>' for n, (a, b, c) in enumerate(FUND))
 ir = ''.join(f'<li><label><input type="checkbox" class="ir"> {E(t)}</label></li>' for t in IR)
 org = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in ORG)
-bal = ''.join(f'<a class="bl" href="https://www.gipax.kr/pay/#{i}"><span class="bb">💧×{n}</span><b>물풍선 {n}개</b><small>{won(p)}</small></a>' for i, n, p in BAL)
+bal = ''.join(f'<a class="bl" href="https://www.gipax.kr/pay/#{i}"><span class="bb">💧×{n}</span><b>물풍선 {n}개</b><small>{won(p)}</small><span class="gift">🎁 {E(g)}</span></a>' for i, n, p, g in BAL)
 
 H = f'''<!doctype html>
 <html lang="ko">
@@ -145,7 +147,7 @@ H = f'''<!doctype html>
 .fund{{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}.fund li{{background:#fff;border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:10px;padding:14px}}.fund em{{font-style:normal;font-weight:800;color:#8A6D0B}}.fund b{{display:block}}.fund span{{display:block;font-size:14px;color:var(--sub)}}.fund small{{display:block;margin-top:6px;color:#0B192C;font-size:13px}}
 .irl{{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:6px}}.irl li{{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;font-size:14.5px}}
 .org{{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0}}.org a{{display:inline-block;padding:8px 12px;border:1px solid #0B192C;border-radius:999px;text-decoration:none;color:#0B192C;font-size:14px;background:#fff}}
-.bal{{background:linear-gradient(160deg,#E0F2FE,#F0F9FF)}}.bls{{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}}.bl{{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:2px solid #0284C7;border-radius:14px;padding:16px 8px;text-decoration:none;color:#0C4A6E}}.bl:hover,.bl:focus-visible{{background:#0284C7;color:#fff}}.bl .bb{{font-size:22px}}.bl small{{font-weight:700}}
+.bal{{background:linear-gradient(160deg,#E0F2FE,#F0F9FF)}}.bls{{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}}.bl{{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:2px solid #0284C7;border-radius:14px;padding:16px 8px;text-decoration:none;color:#0C4A6E}}.bl:hover,.bl:focus-visible{{background:#0284C7;color:#fff}}.bl .bb{{font-size:22px}}.bl small{{font-weight:700}}.bl .gift{{margin-top:6px;font-size:12.5px;line-height:1.45;text-align:center;word-break:keep-all}}
 .disc{{background:#FFF8E1;border-left:5px solid var(--gold);padding:12px 16px;border-radius:8px;font-size:14px;color:#3D3A2A;margin-top:16px}}
 @media(max-width:980px){{.rm,.inv{{grid-template-columns:1fr}}.rp,.score{{position:static}}.mod{{grid-template-columns:1fr 1fr}}.lg{{grid-template-columns:1fr 1fr}}.fund{{grid-template-columns:1fr 1fr}}.fly{{grid-template-columns:1fr 1fr}}.fly li::after{{display:none}}}}
 @media(max-width:560px){{.mod,.lg,.fund,.irl{{grid-template-columns:1fr}}.bls{{grid-template-columns:1fr 1fr}}.prom{{columns:1}}#rmap .lb{{font-size:15px}}}}
@@ -208,8 +210,8 @@ H = f'''<!doctype html>
 <section class="s bal" id="balloon"><div class="w">
 <h2>💧 감사 물풍선 — 도움이 됐다면 응원 한 방울</h2>
 <p class="lead">무료로 쓰신 진단·서식·도구가 회사에 도움이 됐다면, 물풍선으로 고마운 마음을 전해 주세요. 받은 물풍선은 32개 홈의 무료 상품을 더 좋게 만드는 데 먼저 씁니다.</p>
-<div class="bls">{bal}</div>
-<p class="disc">물풍선은 기부금이 아니라 응원 결제입니다(부가세 포함, 영수증·세금계산서 발행). 세법상 기부금 공제 대상이 아니며, 결제하지 않아도 모든 무료 상품은 그대로 쓰실 수 있습니다. 결제 후 7일 안에 요청하시면 전액 환불해 드립니다. 결제는 지팍스(GIPAX) 결제 센터에서 진행됩니다.</p>
+<h3>물풍선 감사 선물 — 단계마다 하나씩 더해집니다</h3><div class="bls">{bal}</div><p class="note">감사 선물은 모두 디지털 자료(PDF)로, 결제 후 입력하신 이메일로 보내 드립니다. 위 단계 선물에는 아래 단계 선물이 모두 함께 들어갑니다. 성장 진단 리포트는 일반 경영 참고 자료이며 세무·노무·법률·투자 자문이 아닙니다.</p>
+<p class="disc">물풍선은 기부금이 아니라 응원 결제입니다(부가세 포함, 영수증·세금계산서 발행). 세법상 기부금 공제 대상이 아니며, 결제하지 않아도 모든 무료 상품은 그대로 쓰실 수 있습니다. 물풍선마다 감사 선물을 드립니다. 결제 후 7일 안에 요청하시면 전액 환불해 드립니다. 결제는 지팍스(GIPAX) 결제 센터에서 진행됩니다.</p>
 </div></section>
 </main>
 <footer class="ft"><div class="w">
