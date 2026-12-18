@@ -46,9 +46,12 @@ async def run_home(b, key, H, PR):
     pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'favicon' not in m.text and 'net::' not in m.text else None)
     if LOCAL:
         await pg.route('**/*', lambda rt: rt.continue_() if rt.request.url.startswith('file:') else rt.abort())
+    else:
+        # 도구 검사는 홈 자체 화면으로(공용 레이어의 떠 있는 버튼·레일이 클릭을 가리지 않게). 공용 레이어는 390px 화면에서 따로 검사.
+        await pg.route('**/baroapp.kr/**', lambda rt: rt.abort())
     pg.on('response', lambda resp: bad_req.append(resp.url) if resp.status >= 400 and ('gipax.kr' in resp.url or 'baroapp.kr' in resp.url) else None)
     resp = await pg.goto(url, wait_until='load', timeout=60000)
-    await pg.wait_for_timeout(1500 if LOCAL else 9000)
+    await pg.wait_for_timeout(1500 if LOCAL else 4000)
     E = pg.evaluate
     # ── 공통 40
     r.add('페이지 응답 정상', LOCAL or (resp and resp.status == 200), resp.status if resp else '')
@@ -109,16 +112,16 @@ async def run_home(b, key, H, PR):
     pm = await b.new_page(viewport={'width': 390, 'height': 844})
     pm.on('pageerror', lambda e: errs_m.append(str(e)))
     if LOCAL: await pm.route('**/*', lambda rt: rt.continue_() if rt.request.url.startswith('file:') else rt.abort())
-    await pm.goto(url, wait_until='load', timeout=60000); await pm.wait_for_timeout(1200 if LOCAL else 8000)
+    await pm.goto(url, wait_until='load', timeout=60000); await pm.wait_for_timeout(1200 if LOCAL else 14000)
     ovm = await pm.evaluate("document.documentElement.scrollWidth-innerWidth"); r.add('가로 넘침 없음(390)', ovm <= 1, ovm)
     r.add('화면 오류 없음(390)', not errs_m, errs_m[:2])
     sm = await pm.evaluate("[...document.querySelectorAll('main *')].filter(e=>{const s=getComputedStyle(e);return e.childElementCount===0&&e.innerText&&e.innerText.trim()&&parseFloat(s.fontSize)<11&&e.offsetParent}).length")
     r.add('11px 미만 글자 없음(390)', sm == 0, sm)
     if not LOCAL:
-        r.add('공용 패밀리 데스크 표시', await pm.evaluate("!!document.getElementById('gip-desk')"))
+        r.add('하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크', await pm.evaluate("(()=>{const b=document.getElementById('gip-fambanner')||document.getElementById('gip-fam30'),a=document.getElementById('gip-awards-notice'),i=document.getElementById('gip-ai100'),d=document.getElementById('gip-desk');return !!(a&&b&&i&&d&&a.nextElementSibling===b&&b.nextElementSibling===i&&i.nextElementSibling===d&&b.querySelectorAll('a[href]').length===30)})()"))
         r.add('본문 GIP 자원 404 없음', not bad_req, bad_req[:3])
     else:
-        r.add('공용 패밀리 데스크 표시(로컬 생략)', True, 'local'); r.add('본문 GIP 자원 404 없음(로컬 생략)', True, 'local')
+        r.add('하단 순서(로컬 생략)', True, 'local'); r.add('본문 GIP 자원 404 없음(로컬 생략)', True, 'local')
     await pm.close(); await pg.close()
     return r
 
