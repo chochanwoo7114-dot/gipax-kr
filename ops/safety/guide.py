@@ -224,3 +224,69 @@ def guide_html():
      f'<p class="gc-n" id="gc-n" aria-live="polite">100가지 대응책</p><ol class="cases" id="gc-l">{"".join(rows)}</ol>'
      '<p class="gc-n">일반 안내입니다. 실제 법 적용과 세부 기준은 고용노동부·안전보건공단 기준과 전문가 확인이 필요합니다.</p>'
      '</div></section>' + js)
+
+PENAL = [('사망 1명 이상', '경영책임자: 1년 이상 징역 또는 10억 원 이하 벌금', '법인: 50억 원 이하 벌금'),
+         ('같은 사고로 6개월 이상 치료가 필요한 부상자 2명 이상', '경영책임자: 7년 이하 징역 또는 1억 원 이하 벌금', '법인: 10억 원 이하 벌금'),
+         ('같은 유해요인으로 1년 안에 직업성 질병자 3명 이상', '경영책임자: 7년 이하 징역 또는 1억 원 이하 벌금', '법인: 10억 원 이하 벌금')]
+
+CAL = [('1월', '안전 목표·경영방침 다시 확인, 올해 안전 예산 정하기, 하반기 반기 점검 결과 정리'),
+       ('2월', '정기 위험성평가 계획, 해빙기 무너짐·떨어짐 위험 점검'),
+       ('3월', '해빙기 점검 마무리, 신규 채용자 교육 기록 확인'),
+       ('4월', '상반기 정기교육 진행, 협력업체 안전 능력 평가'),
+       ('5월', '폭염 대비 물·그늘·휴식 공간 준비, 건강진단 일정 확인'),
+       ('6월', '상반기 정기교육 마감, 장마 전 전기·배수 시설 점검'),
+       ('7월', '9대 조치 반기 점검, 폭염 대응 시작'),
+       ('8월', '폭염 대응, 휴가철 대체 인력 위험 안내'),
+       ('9월', '명절 전후 작업 재개 때 TBM 강화, 하반기 정기교육 시작'),
+       ('10월', '대피 훈련 등 비상 대응 훈련, 화재 예방 점검'),
+       ('11월', '한파·화재 대비, 난방기·전열기 점검'),
+       ('12월', '하반기 정기교육 마감, 1년 기록 정리, 내년 안전 예산 준비')]
+
+FAQ = [('직원이 5명 미만이면 아무것도 안 해도 되나요?', '중대재해처벌법의 중대산업재해 규정은 상시근로자 5명 미만 사업장에 적용되지 않습니다. 하지만 산업안전보건법의 위험성평가·안전보건교육·보호구 지급 같은 의무는 작은 사업장에도 적용되니 기본 안전 조치는 꼭 하세요.'),
+       ('아르바이트도 인원에 들어가나요?', '네. 상시근로자를 셀 때는 정규직뿐 아니라 계약직·단시간 근로자(아르바이트)도 포함합니다. 본사와 여러 매장·지점을 합쳐서 셉니다.'),
+       ('중대재해는 정확히 무엇인가요?', '중대산업재해는 사망자 1명 이상, 같은 사고로 6개월 이상 치료가 필요한 부상자 2명 이상, 같은 유해요인으로 1년 안에 직업성 질병자 3명 이상이 생긴 경우를 말합니다.'),
+       ('처벌은 누가 받나요?', '안전·보건 확보 의무를 지키지 않아 중대재해가 생기면 사업을 대표하고 총괄하는 경영책임자(보통 대표)가 처벌받고, 법인도 벌금을 받습니다. 고의나 중대한 과실이 있으면 손해액의 5배까지 배상 책임을 질 수 있습니다.'),
+       ('안전관리자를 꼭 뽑아야 하나요?', '50명 미만 사업장은 대부분 안전관리자 선임 의무가 없습니다. 다만 제조업 등 일부 업종의 20~49명 사업장은 안전보건관리담당자를 두어야 합니다. 업종·인원별 기준은 고용노동부 안내로 확인하세요.'),
+       ('위험성평가는 누가 하나요?', '사업주가 주관하고 관리감독자와 직원이 함께 참여합니다. 2026년부터 직원 참여와 결과 공유가 더 중요해졌으니 평가 회의에 직원을 부르고 결과를 알려 주세요. 기록은 3년간 보존합니다.'),
+       ('안전 업무를 외부에 맡기면 책임이 없어지나요?', '아닙니다. 전문기관에 안전관리 업무를 위탁할 수는 있지만, 안전·보건 확보 의무와 책임은 경영책임자에게 남습니다.'),
+       ('산재보험에 들었으면 괜찮지 않나요?', '산재보험은 다친 직원의 치료와 보상을 위한 제도이고, 중대재해처벌법의 처벌과는 별개입니다. 예방 조치와 기록이 따로 필요합니다.'),
+       ('안전도움을 쓰면 처벌을 피할 수 있나요?', '안전도움은 의무를 이해하고 기록을 만들도록 돕는 도구입니다. 처벌 면제를 약속하지 않으며, 실제로 현장의 위험을 고치고 꾸준히 기록하는 것이 가장 중요합니다.'),
+       ('입력한 우리 회사 정보는 어디에 저장되나요?', '회원 가입 없이 쓰며, 입력한 내용은 쓰는 사람의 브라우저에만 저장됩니다. 브라우저 기록을 지우면 사라지니 기록함에서 파일로 내려받아 보관하세요.')]
+
+
+def extra_html():
+    pen = ''.join(f'<tr><th scope="row">{E(a)}</th><td>{E(b)}</td><td>{E(c)}</td></tr>' for a, b, c in PENAL)
+    cal = ''.join(f'<li><b>{E(m)}</b><span>{E(t)}</span></li>' for m, t in CAL)
+    faq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}, ensure_ascii=False)
+    css = ('<style>.lw table{width:100%;border-collapse:collapse;background:#fff;margin-top:16px;font-size:15px}.lw th,.lw td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}'
+           '.lw thead th{background:#0B192C;color:#fff}.lw tbody th{background:#FFF1E8;color:#0B192C;width:34%}.lw .tw{overflow-x:auto}'
+           '.cal{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.cal li{background:#fff;border:1px solid var(--rule);border-top:4px solid #0B192C;border-radius:8px;padding:12px 14px}'
+           '.cal li.now{border-top-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}.cal b{display:block;font-size:18px;color:#0B192C}.cal span{font-size:14px;color:var(--sub);line-height:1.6}'
+           '.sos .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:14px}.sos-card{margin-top:16px;border:3px solid #C53030;border-radius:10px;background:#fff;padding:18px 20px;max-width:560px}'
+           '.sos-card h3{margin:0 0 10px;color:#C53030}.sos-card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}.sos-card dt{font-weight:700;color:#0B192C}.sos-card dd{margin:0}'
+           '.fq details{background:#fff;border:1px solid var(--rule);border-radius:8px;margin-top:8px}.fq summary{cursor:pointer;padding:14px 16px;font-weight:700;color:#0B192C}.fq details p{margin:0;padding:0 16px 14px;color:var(--sub);line-height:1.7}'
+           '@media(max-width:860px){.cal{grid-template-columns:1fr 1fr}.sos .grid2{grid-template-columns:1fr}}'
+           '@media print{body.sos-print *{visibility:hidden}body.sos-print .sos-card,body.sos-print .sos-card *{visibility:visible}body.sos-print .sos-card{position:absolute;left:0;top:0}}</style>')
+    js = ('<script>(function(){var m=new Date().getMonth();var c=document.querySelectorAll(".cal li");if(c[m])c[m].classList.add("now");'
+          'var K="safety-sos-v1",F=["co","addr","hosp","boss","mgr","office"],d={};try{d=JSON.parse(localStorage.getItem(K))||{}}catch(e){}'
+          'function g(i){return document.getElementById("sos-"+i)}function esc(s){return String(s||"").replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;","\\"":"&quot;"}[x]})}'
+          'function draw(){var v={};F.forEach(function(f){v[f]=g(f).value.trim()});try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}'
+          'document.getElementById("sos-card").innerHTML="<h3>비상 연락망 — "+esc(v.co||"우리 회사")+"</h3><dl><dt>화재·구급</dt><dd>119</dd><dt>사업장 주소</dt><dd>"+esc(v.addr||"-")+"</dd><dt>가까운 병원</dt><dd>"+esc(v.hosp||"-")+"</dd><dt>대표</dt><dd>"+esc(v.boss||"-")+"</dd><dt>안전 담당</dt><dd>"+esc(v.mgr||"-")+"</dd><dt>관할 고용노동관서</dt><dd>"+esc(v.office||"-")+"</dd><dt>고용노동부 상담</dt><dd>1350</dd></dl><p style=\\"margin:10px 0 0;font-size:13px\\">다친 사람 구호 → 작업 중지 → 현장 보존 → 보고</p>"}'
+          'F.forEach(function(f){g(f).value=d[f]||"";g(f).addEventListener("input",draw)});draw();'
+          'document.getElementById("sos-print").addEventListener("click",function(){document.body.classList.add("sos-print");window.print();setTimeout(function(){document.body.classList.remove("sos-print")},500)});})();</script>')
+    return (css +
+     '<section class="s lw" id="law"><div class="w"><h2>중대재해가 나면 어떤 책임을 지나요</h2>'
+     '<p class="lead">안전·보건 확보 의무를 지키지 않아 중대산업재해가 생기면 경영책임자와 법인이 함께 처벌받습니다.</p>'
+     f'<div class="tw"><table><thead><tr><th scope="col">중대산업재해</th><th scope="col">경영책임자</th><th scope="col">법인</th></tr></thead><tbody>{pen}</tbody></table></div>'
+     '<p class="note">고의 또는 중대한 과실로 의무를 어겨 중대재해가 생기면 손해액의 5배 이내에서 배상 책임을 질 수 있습니다. 산업안전보건법 위반 책임은 별도로 따집니다.</p></div></section>'
+     '<section class="s" id="cal"><div class="w"><h2>1년 안전 달력</h2><p class="lead">달마다 챙길 일을 정리했습니다. 이번 달은 주황색 테두리로 표시됩니다. 법정 기한이 아닌 권장 일정이니 회사 사정에 맞게 옮기세요.</p>'
+     f'<ol class="cal">{cal}</ol></div></section>'
+     '<section class="s sos" id="sos"><div class="w"><h2>비상 연락망 카드 만들기</h2><p class="lead">빈칸을 채우면 벽에 붙일 비상 연락망 카드가 바로 만들어집니다. 입력한 내용은 이 기기에만 저장됩니다.</p>'
+     '<div class="grid2"><label class="f">회사·사업장 이름<input id="sos-co" autocomplete="organization"></label><label class="f">사업장 주소(119에 알릴 주소)<input id="sos-addr" autocomplete="street-address"></label>'
+     '<label class="f">가까운 병원·응급실<input id="sos-hosp"></label><label class="f">대표 이름·전화<input id="sos-boss"></label>'
+     '<label class="f">안전 담당 이름·전화<input id="sos-mgr"></label><label class="f">관할 지방고용노동관서 전화<input id="sos-office"></label></div>'
+     '<div class="sos-card" id="sos-card" aria-live="polite"></div><div class="btns noprint"><button class="btn" type="button" id="sos-print">카드만 인쇄하기</button></div></div></section>'
+     '<section class="s fq" id="faq"><div class="w"><h2>자주 묻는 질문</h2>' + faq + '</div></section>'
+     f'<script type="application/ld+json">{ld}</script>' + js)

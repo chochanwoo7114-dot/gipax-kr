@@ -2,8 +2,8 @@
 """안전도움(SAFETY) gipax.kr/safety 페이지 생성 — 상품 목록은 P, 스타일은 인사도움 공통 틀."""
 import os,html,json,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from guide import guide_html
-GUIDE=guide_html()
+from guide import guide_html,extra_html
+GUIDE=guide_html()+extra_html()
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(os.path.dirname(HERE))
 E=html.escape
 CSS=open(os.path.join(HERE,'style.css'),encoding='utf-8').read()
@@ -88,7 +88,7 @@ H=f'''<!doctype html>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="안전도움 처음으로"><img src="mark.png?v=2" alt="" width="38" height="38"><span><b>안전도움</b><small>SAFETY</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#tips">꿀팁·대응 100</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#tips">꿀팁·대응 100</a><a href="#faq">자주 묻는 질문</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
