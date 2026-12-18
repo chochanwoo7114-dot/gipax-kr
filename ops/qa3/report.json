@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-18 17:47",
+ "fail": 3,
+ "homes": {
+  "insa": [
+   {
+    "n": 1,
+    "name": "검수 실행",
+    "ok": false,
+    "info": "Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#bk-nm\")\n    - locator resolved to <input id=\"bk-nm\" required=\"\"/>\n    - fill(\"QA직원\")\n  - attempting fill action\n    2 × waiting"
+   }
+  ],
+  "baddon": [
+   {
+    "n": 1,
+    "name": "검수 실행",
+    "ok": false,
+    "info": "Page.select_option: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#m-who\")\n    - locator resolved to <select id=\"m-who\">…</select>\n  - attempting select option action\n    2 × waiting fo"
+   }
+  ],
+  "jodal": [
+   {
+    "n": 1,
+    "name": "검수 실행",
+    "ok": false,
+    "info": "Page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#bg-f button[type=submit]\")\n    - locator resolved to <button class=\"btn\" type=\"submit\">서류가방에 담기</button>\n  - attempting click "
+   }
+  ]
+ }
+}
