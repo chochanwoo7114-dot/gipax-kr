@@ -10,7 +10,7 @@ HOMES = {
  'insa':   {'url': 'https://www.gipax.kr/insa/',   'name': '인사도움',      'en': 'HR PAY AUTO'},
  'baddon': {'url': 'https://www.gipax.kr/baddon/', 'name': '받을돈 지킴이', 'en': 'RECEIVABLES AUTO'},
  'jodal':  {'url': 'https://www.gipax.kr/jodal/',  'name': '조달도움',      'en': 'PROCUREMENT AUTO'},
- 'safety': {'url': 'https://www.gipax.kr/safety/', 'name': '안전도움',      'en': 'SAFETY AUTO'},
+ 'safety': {'url': 'https://www.gipax.kr/safety/', 'name': '안전도움',      'en': 'SAFETY'},
 }
 BANNED = ['최초', '최고', '유일', '1위', '보장합니다', '100%', '무조건', '벤치마킹']
 args = sys.argv[1:]

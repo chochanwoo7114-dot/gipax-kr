@@ -1,5 +1,5 @@
 
-:root{--paper:#F8F9FA;--card:#FFFFFF;--ink:#0B192C;--sub:#4A5668;--rule:#D5DAE1;--violet:#B86E00;--teal:#1E3A5F;--gold:#F5A524;--warn:#B4400A;--soft:#F1F3F5}
+:root{--paper:#F8F9FA;--card:#FFFFFF;--ink:#0B192C;--sub:#4A5668;--rule:#D5DAE1;--violet:#B4480F;--teal:#1E3A5F;--gold:#E25D19;--warn:#B4400A;--soft:#F1F3F5}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

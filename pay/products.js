@@ -90,7 +90,7 @@ window.GIPAX_PAY = {
         { id: 'JODAL-PROPOSAL', name: '제안서 초안 작성(용역 1건)', price: 163900, desc: '6장 구성 제안서 초안과 요구사항 대응표, 실적·숫자는 보내 주신 자료만 사용(149,000원 + 부가세)' },
         { id: 'JODAL-PRO', name: '조달도움 연간 이용권', price: 319000, desc: '서식·가이드·강의 전부와 공고 분석 리포트 4건(290,000원 + 부가세)' }
       ]},
-    { id: 'safety', brand: '안전도움 SAFETY AUTO', home: 'https://www.gipax.kr/safety/#shop',
+    { id: 'safety', brand: '안전도움 SAFETY', home: 'https://www.gipax.kr/safety/#shop',
       note: '작은 회사가 스스로 안전보건 의무를 챙기도록 돕는 서식·도구 상품입니다. 안전관리 업무 위탁(대행)과 법률 자문은 하지 않습니다.',
       deliver: '자료 상품은 결제 후 입력하신 이메일로 내려받기 링크를 보내 드립니다. 이용권은 결제 후 안내 메일로 이용 방법을 알려 드립니다. 결제 금액은 부가세 포함입니다.',
       items: [
