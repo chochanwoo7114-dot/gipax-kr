@@ -1,5 +1,5 @@
 name: qa3
-# 인사도움·받을돈 지킴이·조달도움 검수 100 × 3 — 매일 2번 (KST 08:43, 20:43)
+# 인사도움·받을돈 지킴이·조달도움·안전도움 검수 100 × 4 — 매일 2번 (KST 08:43, 20:43)
 on:
   schedule:
     - cron: '43 23 * * *'
@@ -25,11 +25,11 @@ jobs:
           git config user.name "gip-audit-bot"
           git config user.email "actions@users.noreply.github.com"
           git add ops/qa3/report.md ops/qa3/report.json
-          git diff --cached --quiet || (git commit -m "세 홈 검수 100 $(date -u +%F' '%H:%M)" && git pull --rebase -q && git push)
+          git diff --cached --quiet || (git commit -m "네 홈 검수 100 $(date -u +%F' '%H:%M)" && git pull --rebase -q && git push)
       - name: open issue on failure
         if: steps.run.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "세 홈 검수 실패 $(date -u +%F' '%H:%M)" --body-file ops/qa3/report.md --label qa3 || gh issue create --title "세 홈 검수 실패 $(date -u +%F' '%H:%M)" --body-file ops/qa3/report.md
+          gh issue create --title "네 홈 검수 실패 $(date -u +%F' '%H:%M)" --body-file ops/qa3/report.md --label qa3 || gh issue create --title "네 홈 검수 실패 $(date -u +%F' '%H:%M)" --body-file ops/qa3/report.md
           exit 1

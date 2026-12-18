@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""세 홈(인사도움·받을돈 지킴이·조달도움) 검수 100 × 3.
+"""네 홈(인사도움·받을돈 지킴이·조달도움·안전도움) 검수 100 × 4.
 사용: python3 ops/qa3/qa3.py [--local DIR] [--out ops/qa3/report]
 --local 을 주면 DIR/<home>/index.html 을 파일로 열고(공용 스크립트는 막음), 없으면 실제 사이트를 엽니다.
 종료 코드: 실패가 있으면 1."""
@@ -10,6 +10,7 @@ HOMES = {
  'insa':   {'url': 'https://www.gipax.kr/insa/',   'name': '인사도움',      'en': 'HR PAY AUTO'},
  'baddon': {'url': 'https://www.gipax.kr/baddon/', 'name': '받을돈 지킴이', 'en': 'RECEIVABLES AUTO'},
  'jodal':  {'url': 'https://www.gipax.kr/jodal/',  'name': '조달도움',      'en': 'PROCUREMENT AUTO'},
+ 'safety': {'url': 'https://www.gipax.kr/safety/', 'name': '안전도움',      'en': 'SAFETY AUTO'},
 }
 BANNED = ['최초', '최고', '유일', '1위', '보장합니다', '100%', '무조건', '벤치마킹']
 args = sys.argv[1:]
@@ -211,7 +212,51 @@ async def t_jodal(pg, r, E):
     await pg.fill('#w-req', '시안 3종'); r.add('요구사항 대응표', '시안 3종' in await val(pg, '#w-req-t')); r.add('제안서 6장', '6장' in await val(pg, '#w-out'))
     r.add('제출 전 확인 8', await E("document.querySelectorAll('#w-ck li').length") == 8)
 
-HOME_TESTS = {'insa': t_insa, 'baddon': t_baddon, 'jodal': t_jodal}
+async def t_safety(pg, r, E):
+    async def ev(x): return await E(x)
+    # 적용 진단 6
+    await pg.fill('#ap-n', '7'); await pg.select_option('#ap-ind', '제조'); r.add('진단: 7명 적용 대상', '적용 대상입니다' in await val(pg, '#ap-res'))
+    await pg.fill('#ap-n', '3'); r.add('진단: 3명 대상 아님', '대상이 아닙니다' in await val(pg, '#ap-res'))
+    r.add('진단: 공사금액 칸 숨김(제조)', await ev("document.getElementById('ap-amt-w').offsetHeight===0"))
+    await pg.select_option('#ap-ind', '건설'); r.add('진단: 공사금액 칸 표시(건설)', await ev("document.getElementById('ap-amt-w').offsetHeight>0"))
+    r.add('진단: 건설 4명은 대상 아님', (await pg.fill('#ap-n', '4')) or '대상이 아닙니다' in await val(pg, '#ap-res'))
+    await pg.fill('#ap-n', '12'); await pg.fill('#ap-amt', '30'); r.add('진단: 건설 50억 미만 안내', '50억 원 미만' in await val(pg, '#ap-res'))
+    # 9대 조치 7
+    r.add('9대 조치 9항목', await ev("document.querySelectorAll('#du-list li').length") == 9)
+    r.add('9대 조치 버튼 27개', await ev("document.querySelectorAll('#du-list button').length") == 27)
+    for i in range(9): await pg.click(f'#du-list li[data-i="{i}"] button[data-v="2"]')
+    r.add('9대 조치 모두 했다 = 100점', (await val(pg, '#du-score')) == '100점', await val(pg, '#du-score'))
+    await pg.click('#du-list li[data-i="3"] button[data-v="0"]'); r.add('9대 조치 빠진 항목 안내', '예산' in await val(pg, '#du-todo'))
+    r.add('9대 조치 점수 갱신', (await val(pg, '#du-score')) == '89점', await val(pg, '#du-score'))
+    r.add('반기 점검 달력 버튼', await ev("!!document.getElementById('du-ics')"))
+    await pg.click('#du-save'); r.add('점검 결과 기록함 저장', '9대 조치 점검' in await val(pg, '#lg-l'))
+    # 위험성평가 10
+    for ind, n in [('음식점', 5), ('건설·인테리어', 5), ('사무실', 5)]:
+        await pg.select_option('#rk-ind', ind); await pg.click('#rk-load'); r.add('위험성평가 예시: ' + ind, await ev("document.querySelectorAll('#rk-b tr').length") == n)
+    await pg.click('#rk-add'); r.add('위험성평가 한 줄 추가', await ev("document.querySelectorAll('#rk-b tr').length") == 6)
+    r.add('위험성 고 요약', '고 ' in await val(pg, '#rk-sum'))
+    await pg.select_option('#rk-b tr:first-child select[data-k=st]', '완료'); await pg.wait_for_timeout(50); r.add('진행 상태 반영', '완료 1' in await val(pg, '#rk-sum'))
+    await pg.select_option('#rk-m', 'c'); r.add('체크리스트 방식 전환', (await val(pg, '#rk-hl')) == '조치'); await pg.select_option('#rk-m', '3')
+    for b in ['rk-print', 'rk-csv', 'rk-share']: r.add('버튼 있음: ' + b, await ev("!!document.getElementById('%s')" % b))
+    # TBM 5
+    r.add('TBM 위험요인 자동 반영', '→' in await val(pg, '#tb-out'))
+    await pg.fill('#tb-w', 'QA 작업'); r.add('TBM 작업 입력 반영', 'QA 작업' in await val(pg, '#tb-out'))
+    for lang, word in [('vi', 'Tiếng Việt'), ('en', 'English'), ('zh', '中文')]:
+        await pg.select_option('#tb-l', lang); r.add('TBM 다국어: ' + lang, word in await val(pg, '#tb-out'))
+    # 직원 의견 3
+    await pg.fill('#vo-where', 'QA 계단'); await pg.fill('#vo-what', 'QA 미끄러움'); await pg.click('#vo-f button[type=submit]'); await pg.wait_for_timeout(50)
+    r.add('직원 의견 저장', 'QA 계단' in await val(pg, '#vo-l'))
+    n0 = await ev("document.querySelectorAll('#rk-b tr').length"); await pg.click('#vo-l button[data-to="0"]'); r.add('의견 → 위험성평가 추가', await ev("document.querySelectorAll('#rk-b tr').length") == n0 + 1)
+    r.add('의견 기록함 반영', '직원 의견' in await val(pg, '#lg-l'))
+    # 교육 3
+    await pg.fill('#ed-a', '2'); await pg.fill('#ed-b', '5'); await pg.fill('#ed-c', '1'); await pg.fill('#ed-n', '0/1/2')
+    o = await val(pg, '#ed-o'); r.add('교육: 반기 72시간', '72시간' in o, o[:60]); r.add('교육: 연 160시간', '160시간' in o); r.add('교육: 채용 시 20시간', '20시간' in o)
+    # 사고·지원·기록 3
+    r.add('사고 대응 5단계', await ev("document.querySelectorAll('#accident .steps li').length") == 5)
+    r.add('공공 지원 4곳 공식 주소', await ev("[...document.querySelectorAll('#sup a')].length===4 && [...document.querySelectorAll('#sup a')].every(a=>/kosha\\.or\\.kr|moel\\.go\\.kr/.test(a.href))"))
+    r.add('기록 내려받기 버튼', await ev("!!document.getElementById('lg-dl') && !!document.getElementById('lg-csv')"))
+
+HOME_TESTS = {'insa': t_insa, 'baddon': t_baddon, 'jodal': t_jodal, 'safety': t_safety}
 
 async def main():
     PR = products(); res = {}
@@ -222,7 +267,7 @@ async def main():
             except Exception as e: res[k] = [{'n': 1, 'name': '검수 실행', 'ok': False, 'info': str(e)[:200]}]
         await b.close()
     now = time.strftime('%Y-%m-%d %H:%M', time.gmtime(time.time() + 9 * 3600))
-    lines = ['# 세 홈 검수 100 — %s (KST)\n' % now]; fail = 0
+    lines = ['# 네 홈 검수 100 — %s (KST)\n' % now]; fail = 0
     for k, items in res.items():
         f = [i for i in items if not i['ok']]; fail += len(f)
         lines.append('## %s — %d / %d 통과' % (HOMES[k]['name'], len(items) - len(f), len(items)))
