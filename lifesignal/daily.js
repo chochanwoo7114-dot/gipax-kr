@@ -56,7 +56,7 @@ window.SALMUI_DAILY = { LOG: [
 /* ===== 2026-12-10 추가 기능 (모두 덧붙이기 방식, 대상 id 없으면 건너뜀) ===== */
 (function () {
   'use strict';
-  var PAGE = 'https://claude.ai/artifact/VkHuq26A8qzm6vszshmUes';
+  var PAGE = 'https://www.gipax.kr/lifesignal/';
   var E = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var byId = function (id) { return document.getElementById(id); };
   var lsGet = function (k, def) { try { var v = localStorage.getItem(k); return v == null ? def : JSON.parse(v); } catch (x) { return def; } };
