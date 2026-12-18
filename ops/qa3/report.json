@@ -1,29 +1,1811 @@
 {
- "at": "2026-12-18 17:47",
- "fail": 3,
+ "at": "2026-12-18 17:56",
+ "fail": 5,
  "homes": {
   "insa": [
    {
     "n": 1,
-    "name": "검수 실행",
+    "name": "페이지 응답 정상",
+    "ok": true,
+    "info": "200"
+   },
+   {
+    "n": 2,
+    "name": "제목에 홈 이름",
+    "ok": true,
+    "info": "인사도움 — 임금명세서·주휴·연차·퇴직금, 작은 회사 노무 도구 | GIP"
+   },
+   {
+    "n": 3,
+    "name": "설명 50~200자",
+    "ok": true,
+    "info": "90"
+   },
+   {
+    "n": 4,
+    "name": "대표 주소(canonical)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 5,
+    "name": "공유 제목(og:title)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 6,
+    "name": "공유 주소(og:url)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 7,
+    "name": "모바일 화면 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 8,
+    "name": "언어 ko",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 9,
+    "name": "파비콘 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 10,
+    "name": "큰 제목(h1) 1개",
+    "ok": true,
+    "info": "1"
+   },
+   {
+    "n": 11,
+    "name": "본문 바로가기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 12,
+    "name": "본문 영역(main)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 13,
+    "name": "사업자등록번호 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 14,
+    "name": "운영 지팍스 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 15,
+    "name": "전화 02-783-3114",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 16,
+    "name": "이메일 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 17,
+    "name": "영문 표기(로고)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 18,
+    "name": "화면 오류 없음(1280)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 19,
+    "name": "가로 넘침 없음(1280)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 20,
+    "name": "이미지 대체 글",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 21,
+    "name": "본문 이미지 열림",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 22,
+    "name": "안쪽 이동 링크 대상 있음",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 23,
+    "name": "새 창 링크 안전",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 24,
+    "name": "undefined 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 25,
+    "name": "NaN 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 26,
+    "name": "[object 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 27,
+    "name": "금지 표현 없음: 최초",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 28,
+    "name": "금지 표현 없음: 최고",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 29,
+    "name": "금지 표현 없음: 유일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 30,
+    "name": "금지 표현 없음: 1위",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 31,
+    "name": "금지 표현 없음: 보장합니다",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 32,
+    "name": "금지 표현 없음: 100%",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 33,
+    "name": "금지 표현 없음: 무조건",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 34,
+    "name": "금지 표현 없음: 벤치마킹",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 35,
+    "name": "공유 이미지(og:image)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 36,
+    "name": "테마 색 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 37,
+    "name": "구조화 데이터 읽힘",
+    "ok": true,
+    "info": "인사도움"
+   },
+   {
+    "n": 38,
+    "name": "키보드 초점 표시 CSS",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 39,
+    "name": "움직임 줄이기 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 40,
+    "name": "부가세 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 41,
+    "name": "구매 버튼이 결제 센터로",
+    "ok": true,
+    "info": "['https://www.gipax.kr/pay/#INSA-KIT', 'https://www.gipax.kr/pay/#INSA-PAYBOOK']"
+   },
+   {
+    "n": 42,
+    "name": "빈 버튼 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 43,
+    "name": "상담 신청 양식",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 44,
+    "name": "CI 소개 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 45,
+    "name": "상품 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 46,
+    "name": "무료 코너 2개",
+    "ok": true,
+    "info": "['#slip', '#plus']"
+   },
+   {
+    "n": 47,
+    "name": "무료 코너 이동 대상",
+    "ok": true,
+    "info": "['#slip', '#plus']"
+   },
+   {
+    "n": 48,
+    "name": "유료 상품 10개",
+    "ok": true,
+    "info": "10"
+   },
+   {
+    "n": 49,
+    "name": "상품 1 가격 일치(INSA-KIT)",
+    "ok": true,
+    "info": "INSA-KIT 화면 10890 / 결제표 10890"
+   },
+   {
+    "n": 50,
+    "name": "상품 2 가격 일치(INSA-PAYBOOK)",
+    "ok": true,
+    "info": "INSA-PAYBOOK 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 51,
+    "name": "상품 3 가격 일치(INSA-ONBOARD)",
+    "ok": true,
+    "info": "INSA-ONBOARD 화면 27390 / 결제표 27390"
+   },
+   {
+    "n": 52,
+    "name": "상품 4 가격 일치(INSA-OFFBOARD)",
+    "ok": true,
+    "info": "INSA-OFFBOARD 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 53,
+    "name": "상품 5 가격 일치(INSA-MW2027)",
+    "ok": true,
+    "info": "INSA-MW2027 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 54,
+    "name": "상품 6 가격 일치(INSA-FOREIGN)",
+    "ok": true,
+    "info": "INSA-FOREIGN 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 55,
+    "name": "상품 7 가격 일치(INSA-REPORT)",
+    "ok": true,
+    "info": "INSA-REPORT 화면 31900 / 결제표 31900"
+   },
+   {
+    "n": 56,
+    "name": "상품 8 가격 일치(INSA-CLASS)",
+    "ok": true,
+    "info": "INSA-CLASS 화면 42900 / 결제표 42900"
+   },
+   {
+    "n": 57,
+    "name": "상품 9 가격 일치(INSA-MONTH)",
+    "ok": true,
+    "info": "INSA-MONTH 화면 31900 / 결제표 31900"
+   },
+   {
+    "n": 58,
+    "name": "상품 10 가격 일치(INSA-PRO)",
+    "ok": true,
+    "info": "INSA-PRO 화면 108900 / 결제표 108900"
+   },
+   {
+    "n": 59,
+    "name": "명세서 실지급액 계산",
+    "ok": true,
+    "info": "1,947,310원"
+   },
+   {
+    "n": 60,
+    "name": "명세서 항목 8줄 이상",
+    "ok": true,
+    "info": "9"
+   },
+   {
+    "n": 61,
+    "name": "연장수당 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 62,
+    "name": "4대보험 끄면 공제 줄어듦",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 63,
+    "name": "인쇄 버튼",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 64,
+    "name": "공유 버튼",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 65,
+    "name": "계산기: 주휴수당",
+    "ok": true,
+    "info": "41,280원"
+   },
+   {
+    "n": 66,
+    "name": "계산기: 연차",
+    "ok": true,
+    "info": "15일"
+   },
+   {
+    "n": 67,
+    "name": "계산기: 퇴직금",
+    "ok": true,
+    "info": "6,405,378원"
+   },
+   {
+    "n": 68,
+    "name": "계산기: 최저임금",
+    "ok": true,
+    "info": "시급 10,500원 → 2026년 충족, 2027년 1월부터 미달"
+   },
+   {
+    "n": 69,
+    "name": "계산기: 시급↔월급",
+    "ok": true,
+    "info": "2,236,300원"
+   },
+   {
+    "n": 70,
+    "name": "계산기: 해고예고",
+    "ok": true,
+    "info": "2,568,000원"
+   },
+   {
+    "n": 71,
+    "name": "계산기: 남은 연차수당",
+    "ok": true,
+    "info": "428,000원"
+   },
+   {
+    "n": 72,
+    "name": "계산기: 두루누리",
+    "ok": true,
+    "info": "지원 대상일 가능성 높음"
+   },
+   {
+    "n": 73,
+    "name": "주휴 40시간 = 85,600원",
+    "ok": true,
+    "info": "85,600원"
+   },
+   {
+    "n": 74,
+    "name": "월 209시간 = 2,236,300원",
+    "ok": true,
+    "info": "2,236,300원"
+   },
+   {
+    "n": 75,
+    "name": "최저임금 미달 경고",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 76,
+    "name": "급여대장 넣기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 77,
+    "name": "급여대장 합계",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 78,
+    "name": "출퇴근 기록 계산",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 79,
+    "name": "야간시간 계산",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 80,
+    "name": "근로계약서 작성",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 81,
+    "name": "신고 일정 달력 버튼",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 82,
+    "name": "도구: 노무 건강검진",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 83,
+    "name": "도구: 진짜 비용",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 84,
+    "name": "도구: 최저임금 인상",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 85,
+    "name": "도구: 두루누리 일괄",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 86,
+    "name": "도구: 퇴사 정산서",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 87,
+    "name": "도구: 월급날 달력",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 88,
+    "name": "도구: 한·영 명세서",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 89,
+    "name": "도구: 읽어 주기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 90,
+    "name": "도구: AI 질문",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 91,
+    "name": "도구: 다음 할 일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 92,
+    "name": "최저임금 인상 계산",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 93,
+    "name": "한·영 명세서 생성",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 94,
+    "name": "AI 질문 개인정보 지움",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 95,
+    "name": "다음 할 일 추천",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 96,
+    "name": "가로 넘침 없음(390)",
     "ok": false,
-    "info": "Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#bk-nm\")\n    - locator resolved to <input id=\"bk-nm\" required=\"\"/>\n    - fill(\"QA직원\")\n  - attempting fill action\n    2 × waiting"
+    "info": "15"
+   },
+   {
+    "n": 97,
+    "name": "화면 오류 없음(390)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 98,
+    "name": "11px 미만 글자 없음(390)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 99,
+    "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
+    "ok": false,
+    "info": ""
+   },
+   {
+    "n": 100,
+    "name": "본문 GIP 자원 404 없음",
+    "ok": true,
+    "info": "[]"
    }
   ],
   "baddon": [
    {
     "n": 1,
-    "name": "검수 실행",
+    "name": "페이지 응답 정상",
+    "ok": true,
+    "info": "200"
+   },
+   {
+    "n": 2,
+    "name": "제목에 홈 이름",
+    "ok": true,
+    "info": "받을돈 지킴이 — 외상값 시효 계산·미수금 장부·독촉 문자 | GIP"
+   },
+   {
+    "n": 3,
+    "name": "설명 50~200자",
+    "ok": true,
+    "info": "94"
+   },
+   {
+    "n": 4,
+    "name": "대표 주소(canonical)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 5,
+    "name": "공유 제목(og:title)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 6,
+    "name": "공유 주소(og:url)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 7,
+    "name": "모바일 화면 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 8,
+    "name": "언어 ko",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 9,
+    "name": "파비콘 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 10,
+    "name": "큰 제목(h1) 1개",
+    "ok": true,
+    "info": "1"
+   },
+   {
+    "n": 11,
+    "name": "본문 바로가기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 12,
+    "name": "본문 영역(main)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 13,
+    "name": "사업자등록번호 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 14,
+    "name": "운영 지팍스 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 15,
+    "name": "전화 02-783-3114",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 16,
+    "name": "이메일 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 17,
+    "name": "영문 표기(로고)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 18,
+    "name": "화면 오류 없음(1280)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 19,
+    "name": "가로 넘침 없음(1280)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 20,
+    "name": "이미지 대체 글",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 21,
+    "name": "본문 이미지 열림",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 22,
+    "name": "안쪽 이동 링크 대상 있음",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 23,
+    "name": "새 창 링크 안전",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 24,
+    "name": "undefined 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 25,
+    "name": "NaN 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 26,
+    "name": "[object 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 27,
+    "name": "금지 표현 없음: 최초",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 28,
+    "name": "금지 표현 없음: 최고",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 29,
+    "name": "금지 표현 없음: 유일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 30,
+    "name": "금지 표현 없음: 1위",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 31,
+    "name": "금지 표현 없음: 보장합니다",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 32,
+    "name": "금지 표현 없음: 100%",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 33,
+    "name": "금지 표현 없음: 무조건",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 34,
+    "name": "금지 표현 없음: 벤치마킹",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 35,
+    "name": "공유 이미지(og:image)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 36,
+    "name": "테마 색 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 37,
+    "name": "구조화 데이터 읽힘",
+    "ok": true,
+    "info": "받을돈 지킴이"
+   },
+   {
+    "n": 38,
+    "name": "키보드 초점 표시 CSS",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 39,
+    "name": "움직임 줄이기 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 40,
+    "name": "부가세 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 41,
+    "name": "구매 버튼이 결제 센터로",
+    "ok": true,
+    "info": "['https://www.gipax.kr/pay/#BAD-DOCS', 'https://www.gipax.kr/pay/#BAD-XLS']"
+   },
+   {
+    "n": 42,
+    "name": "빈 버튼 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 43,
+    "name": "상담 신청 양식",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 44,
+    "name": "CI 소개 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 45,
+    "name": "상품 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 46,
+    "name": "무료 코너 2개",
+    "ok": true,
+    "info": "['#top', '#msg']"
+   },
+   {
+    "n": 47,
+    "name": "무료 코너 이동 대상",
+    "ok": true,
+    "info": "['#top', '#msg']"
+   },
+   {
+    "n": 48,
+    "name": "유료 상품 10개",
+    "ok": true,
+    "info": "10"
+   },
+   {
+    "n": 49,
+    "name": "상품 1 가격 일치(BAD-DOCS)",
+    "ok": true,
+    "info": "BAD-DOCS 화면 10890 / 결제표 10890"
+   },
+   {
+    "n": 50,
+    "name": "상품 2 가격 일치(BAD-XLS)",
+    "ok": true,
+    "info": "BAD-XLS 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 51,
+    "name": "상품 3 가격 일치(BAD-ORDER)",
+    "ok": true,
+    "info": "BAD-ORDER 화면 27390 / 결제표 27390"
+   },
+   {
+    "n": 52,
+    "name": "상품 4 가격 일치(BAD-PREVENT)",
+    "ok": true,
+    "info": "BAD-PREVENT 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 53,
+    "name": "상품 5 가격 일치(BAD-INSURE)",
+    "ok": true,
+    "info": "BAD-INSURE 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 54,
+    "name": "상품 6 가격 일치(BAD-BADDEBT)",
+    "ok": true,
+    "info": "BAD-BADDEBT 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 55,
+    "name": "상품 7 가격 일치(BAD-CASH)",
+    "ok": true,
+    "info": "BAD-CASH 화면 31900 / 결제표 31900"
+   },
+   {
+    "n": 56,
+    "name": "상품 8 가격 일치(BAD-CREDIT)",
+    "ok": true,
+    "info": "BAD-CREDIT 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 57,
+    "name": "상품 9 가격 일치(BAD-CLASS)",
+    "ok": true,
+    "info": "BAD-CLASS 화면 42900 / 결제표 42900"
+   },
+   {
+    "n": 58,
+    "name": "상품 10 가격 일치(BAD-PRO)",
+    "ok": true,
+    "info": "BAD-PRO 화면 108900 / 결제표 108900"
+   },
+   {
+    "n": 59,
+    "name": "시효 시계 표시",
+    "ok": true,
+    "info": "D-304"
+   },
+   {
+    "n": 60,
+    "name": "음식·숙박 1년 근거",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 61,
+    "name": "물건값 3년 근거",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 62,
+    "name": "장부 예시 넣기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 63,
+    "name": "남은 돈 합계",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 64,
+    "name": "연체 합계",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 65,
+    "name": "연령표 5칸",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 66,
+    "name": "거래처 순위",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 67,
+    "name": "월별 막대 6개",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 68,
+    "name": "입금 기록 창 열림",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 69,
+    "name": "입금 기록 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 70,
+    "name": "거래처 찾기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 71,
+    "name": "독촉 문자 자동 채움",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 72,
+    "name": "청구서 자동 작성",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 73,
+    "name": "내용증명 초안",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 74,
+    "name": "외상 전 체크 5",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 75,
+    "name": "지급명령 준비 5",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 76,
+    "name": "현금흐름 막대 3개",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 77,
+    "name": "버튼 있음: lg-csv",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 78,
+    "name": "버튼 있음: lg-ics",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 79,
+    "name": "버튼 있음: lg-print",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 80,
+    "name": "버튼 있음: lg-save",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 81,
+    "name": "엑셀 붙여 넣기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 82,
+    "name": "도구: 오늘 할 일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 83,
+    "name": "도구: 신용 등급",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 84,
+    "name": "도구: 버틸 수 있는 날",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 85,
+    "name": "도구: 지연손해금",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 86,
+    "name": "도구: 지급명령 비용",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 87,
+    "name": "도구: 조기 할인",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 88,
+    "name": "도구: 분할 상환",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 89,
+    "name": "도구: 잔액 확인서",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 90,
+    "name": "도구: 대손세액공제",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 91,
+    "name": "도구: 다음 할 일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 92,
+    "name": "지급명령 인지 3,800원",
+    "ok": true,
+    "info": "3,800원"
+   },
+   {
+    "n": 93,
+    "name": "지급명령 인지 23,000원",
+    "ok": true,
+    "info": "23,000원"
+   },
+   {
+    "n": 94,
+    "name": "지연손해금 이율 근거",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 95,
+    "name": "대손 근거 조문",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 96,
+    "name": "가로 넘침 없음(390)",
     "ok": false,
-    "info": "Page.select_option: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#m-who\")\n    - locator resolved to <select id=\"m-who\">…</select>\n  - attempting select option action\n    2 × waiting fo"
+    "info": "37"
+   },
+   {
+    "n": 97,
+    "name": "화면 오류 없음(390)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 98,
+    "name": "11px 미만 글자 없음(390)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 99,
+    "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
+    "ok": false,
+    "info": ""
+   },
+   {
+    "n": 100,
+    "name": "본문 GIP 자원 404 없음",
+    "ok": true,
+    "info": "[]"
    }
   ],
   "jodal": [
    {
     "n": 1,
-    "name": "검수 실행",
+    "name": "페이지 응답 정상",
+    "ok": true,
+    "info": "200"
+   },
+   {
+    "n": 2,
+    "name": "제목에 홈 이름",
+    "ok": true,
+    "info": "조달도움 — 중소기업 공공조달·나라장터 입찰 준비 | GIP"
+   },
+   {
+    "n": 3,
+    "name": "설명 50~200자",
+    "ok": true,
+    "info": "83"
+   },
+   {
+    "n": 4,
+    "name": "대표 주소(canonical)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 5,
+    "name": "공유 제목(og:title)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 6,
+    "name": "공유 주소(og:url)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 7,
+    "name": "모바일 화면 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 8,
+    "name": "언어 ko",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 9,
+    "name": "파비콘 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 10,
+    "name": "큰 제목(h1) 1개",
+    "ok": true,
+    "info": "1"
+   },
+   {
+    "n": 11,
+    "name": "본문 바로가기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 12,
+    "name": "본문 영역(main)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 13,
+    "name": "사업자등록번호 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 14,
+    "name": "운영 지팍스 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 15,
+    "name": "전화 02-783-3114",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 16,
+    "name": "이메일 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 17,
+    "name": "영문 표기(로고)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 18,
+    "name": "화면 오류 없음(1280)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 19,
+    "name": "가로 넘침 없음(1280)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 20,
+    "name": "이미지 대체 글",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 21,
+    "name": "본문 이미지 열림",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 22,
+    "name": "안쪽 이동 링크 대상 있음",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 23,
+    "name": "새 창 링크 안전",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 24,
+    "name": "undefined 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 25,
+    "name": "NaN 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 26,
+    "name": "[object 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 27,
+    "name": "금지 표현 없음: 최초",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 28,
+    "name": "금지 표현 없음: 최고",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 29,
+    "name": "금지 표현 없음: 유일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 30,
+    "name": "금지 표현 없음: 1위",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 31,
+    "name": "금지 표현 없음: 보장합니다",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 32,
+    "name": "금지 표현 없음: 100%",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 33,
+    "name": "금지 표현 없음: 무조건",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 34,
+    "name": "금지 표현 없음: 벤치마킹",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 35,
+    "name": "공유 이미지(og:image)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 36,
+    "name": "테마 색 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 37,
+    "name": "구조화 데이터 읽힘",
+    "ok": true,
+    "info": "조달도움"
+   },
+   {
+    "n": 38,
+    "name": "키보드 초점 표시 CSS",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 39,
+    "name": "움직임 줄이기 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 40,
+    "name": "부가세 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 41,
+    "name": "구매 버튼이 결제 센터로",
+    "ok": true,
+    "info": "['https://www.gipax.kr/pay/#JODAL-DOCS', 'https://www.gipax.kr/pay/#JODAL-START']"
+   },
+   {
+    "n": 42,
+    "name": "빈 버튼 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 43,
+    "name": "상담 신청 양식",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 44,
+    "name": "CI 소개 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 45,
+    "name": "상품 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 46,
+    "name": "무료 코너 2개",
+    "ok": true,
+    "info": "['#plus', '#dx']"
+   },
+   {
+    "n": 47,
+    "name": "무료 코너 이동 대상",
+    "ok": true,
+    "info": "['#plus', '#dx']"
+   },
+   {
+    "n": 48,
+    "name": "유료 상품 10개",
+    "ok": true,
+    "info": "10"
+   },
+   {
+    "n": 49,
+    "name": "상품 1 가격 일치(JODAL-DOCS)",
+    "ok": true,
+    "info": "JODAL-DOCS 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 50,
+    "name": "상품 2 가격 일치(JODAL-START)",
+    "ok": true,
+    "info": "JODAL-START 화면 27390 / 결제표 27390"
+   },
+   {
+    "n": 51,
+    "name": "상품 3 가격 일치(JODAL-CERT)",
+    "ok": true,
+    "info": "JODAL-CERT 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 52,
+    "name": "상품 4 가격 일치(JODAL-REPORT)",
+    "ok": true,
+    "info": "JODAL-REPORT 화면 31900 / 결제표 31900"
+   },
+   {
+    "n": 53,
+    "name": "상품 5 가격 일치(JODAL-HISTORY)",
+    "ok": true,
+    "info": "JODAL-HISTORY 화면 31900 / 결제표 31900"
+   },
+   {
+    "n": 54,
+    "name": "상품 6 가격 일치(JODAL-ALERT)",
+    "ok": true,
+    "info": "JODAL-ALERT 화면 42900 / 결제표 42900"
+   },
+   {
+    "n": 55,
+    "name": "상품 7 가격 일치(JODAL-CLASS)",
+    "ok": true,
+    "info": "JODAL-CLASS 화면 53900 / 결제표 53900"
+   },
+   {
+    "n": 56,
+    "name": "상품 8 가격 일치(JODAL-PPT)",
+    "ok": true,
+    "info": "JODAL-PPT 화면 108900 / 결제표 108900"
+   },
+   {
+    "n": 57,
+    "name": "상품 9 가격 일치(JODAL-PROPOSAL)",
+    "ok": true,
+    "info": "JODAL-PROPOSAL 화면 163900 / 결제표 163900"
+   },
+   {
+    "n": 58,
+    "name": "상품 10 가격 일치(JODAL-PRO)",
+    "ok": true,
+    "info": "JODAL-PRO 화면 319000 / 결제표 319000"
+   },
+   {
+    "n": 59,
+    "name": "공고 표 4줄",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 60,
+    "name": "출처 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 61,
+    "name": "공고문 읽기: 공고번호",
+    "ok": true,
+    "info": "R26BK01234567-000"
+   },
+   {
+    "n": 62,
+    "name": "공고문 읽기: 공고명",
+    "ok": true,
+    "info": "QA 홍보물"
+   },
+   {
+    "n": 63,
+    "name": "공고문 읽기: 마감",
+    "ok": true,
+    "info": "2099-12-28 10:00"
+   },
+   {
+    "n": 64,
+    "name": "공고문 읽기: 기초금액",
+    "ok": true,
+    "info": "48,500,000원"
+   },
+   {
+    "n": 65,
+    "name": "공고문 읽기: 하한율",
+    "ok": true,
+    "info": "87.745%"
+   },
+   {
+    "n": 66,
+    "name": "공고문 읽기: 범위",
+    "ok": true,
+    "info": "±2%"
+   },
+   {
+    "n": 67,
+    "name": "공고문 읽기: 계약 방법",
+    "ok": true,
+    "info": "적격심사"
+   },
+   {
+    "n": 68,
+    "name": "공고문 읽기: 지역 제한",
+    "ok": true,
+    "info": "경기도"
+   },
+   {
+    "n": 69,
+    "name": "공고문 읽기: 공동수급",
+    "ok": true,
+    "info": "불허"
+   },
+   {
+    "n": 70,
+    "name": "공고문 읽기: 업종",
+    "ok": true,
+    "info": "시각디자인업"
+   },
+   {
+    "n": 71,
+    "name": "계산기 채움",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 72,
+    "name": "서류가방 채움",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 73,
+    "name": "투찰 안전액 계산",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 74,
+    "name": "자격: 지역 불일치 잡음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 75,
+    "name": "자격: 업종 맞음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 76,
+    "name": "할까 말까 점수",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 77,
+    "name": "공고 서류 목록",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 78,
+    "name": "남는 돈 계산",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 79,
+    "name": "계약 뒤 일정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 80,
+    "name": "발표 예상 질문 10",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 81,
+    "name": "AI 요약 요청문",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 82,
+    "name": "다음 할 일 연결",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 83,
+    "name": "서류가방 담기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 84,
+    "name": "오늘 요약",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 85,
+    "name": "버튼 있음: bg-ics",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 86,
+    "name": "버튼 있음: bg-csv",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 87,
+    "name": "버튼 있음: bg-save",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 88,
+    "name": "준비도 10/10 도장",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 89,
+    "name": "복수예가 연습",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 90,
+    "name": "분포 막대 30",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 91,
+    "name": "투찰 기록",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 92,
+    "name": "경쟁사 메모",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 93,
+    "name": "요구사항 대응표",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 94,
+    "name": "제안서 6장",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 95,
+    "name": "제출 전 확인 8",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 96,
+    "name": "가로 넘침 없음(390)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 97,
+    "name": "화면 오류 없음(390)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 98,
+    "name": "11px 미만 글자 없음(390)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 99,
+    "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
     "ok": false,
-    "info": "Page.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#bg-f button[type=submit]\")\n    - locator resolved to <button class=\"btn\" type=\"submit\">서류가방에 담기</button>\n  - attempting click "
+    "info": ""
+   },
+   {
+    "n": 100,
+    "name": "본문 GIP 자원 404 없음",
+    "ok": true,
+    "info": "[]"
    }
   ]
  }

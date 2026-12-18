@@ -1,30 +1,14 @@
-# 세 홈 검수 100 — 2026-12-18 17:47 (KST)
+# 세 홈 검수 100 — 2026-12-18 17:56 (KST)
 
-## 인사도움 — 0 / 1 통과
-- 주의: 검사 항목 수 1 (100이어야 함)
-- 실패 1. 검수 실행 — Page.fill: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("#bk-nm")
-    - locator resolved to <input id="bk-nm" required=""/>
-    - fill("QA직원")
-  - attempting fill action
-    2 × waiting
+## 인사도움 — 98 / 100 통과
+- 실패 96. 가로 넘침 없음(390) — 15
+- 실패 99. 하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크 — 
 
-## 받을돈 지킴이 — 0 / 1 통과
-- 주의: 검사 항목 수 1 (100이어야 함)
-- 실패 1. 검수 실행 — Page.select_option: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("#m-who")
-    - locator resolved to <select id="m-who">…</select>
-  - attempting select option action
-    2 × waiting fo
+## 받을돈 지킴이 — 98 / 100 통과
+- 실패 96. 가로 넘침 없음(390) — 37
+- 실패 99. 하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크 — 
 
-## 조달도움 — 0 / 1 통과
-- 주의: 검사 항목 수 1 (100이어야 함)
-- 실패 1. 검수 실행 — Page.click: Timeout 30000ms exceeded.
-Call log:
-  - waiting for locator("#bg-f button[type=submit]")
-    - locator resolved to <button class="btn" type="submit">서류가방에 담기</button>
-  - attempting click 
+## 조달도움 — 99 / 100 통과
+- 실패 99. 하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크 — 
 
-**전체 실패 3건**
+**전체 실패 5건**
