@@ -131,6 +131,10 @@ ul.ck{list-style:none;padding:0;margin:0}ul.ck li{margin:6px 0}ul.ck label{displ
 .msg-l button[data-d]{text-align:left;font:600 15px "Gothic A1",sans-serif;padding:12px 14px;border:2px solid var(--rule);background:#fff;border-radius:10px;cursor:pointer;color:var(--ink)}.msg-l button[data-d][aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
 label.btn{cursor:pointer}
 @media print{body.pr-doc *,body.pr-lg *{visibility:hidden}body.pr-doc #d-text,body.pr-doc #d-text *{visibility:visible}body.pr-doc #d-text{position:absolute;left:0;top:0;width:100%;border:0}body.pr-lg #ledger .tbl,body.pr-lg #ledger .tbl *,body.pr-lg #ledger .sum,body.pr-lg #ledger .sum *{visibility:visible}body.pr-lg #ledger .tbl{position:absolute;left:0;top:90px;width:100%}body.pr-lg #ledger .sum{position:absolute;left:0;top:0}header.top{display:none}}
+.px-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:26px 0 16px}.px-tabs button{font:700 14px "Gothic A1",sans-serif;padding:9px 14px;border:2px solid var(--ink);background:#fff;border-radius:999px;cursor:pointer;color:var(--ink)}.px-tabs button[aria-selected="true"]{background:var(--ink);color:#fff;box-shadow:0 0 0 3px var(--gold) inset}
+.pane2[hidden]{display:none}.two-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px}.two-c>div{display:flex;flex-direction:column;gap:10px;min-width:0}@media(max-width:820px){.two-c{grid-template-columns:1fr}}
+.bign{font-size:clamp(28px,4vw,42px);font-weight:900;letter-spacing:-.04em;color:var(--ink)}.bign.hot{color:var(--hot)}
+ol.todo{margin:0;padding-left:22px}ol.todo li{margin:10px 0;line-height:1.6}
 footer.ft{background:var(--deep);color:#B7C2D2;padding:36px 0 60px;font-size:13px}
 footer.ft a{color:#DCE3EE}
 footer.ft b{color:#fff}
@@ -140,7 +144,7 @@ footer.ft b{color:#fff}
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="받을돈 지킴이 처음으로"><img src="mark-512.png" alt="" width="40" height="40"><span><b>받을돈 지킴이</b><small>RECEIVABLES AUTO</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#top">시효 계산</a><a href="#ledger">미수금 장부</a><a href="#report">연체 현황</a><a href="#docs">청구서</a><a href="#steps">받는 순서</a><a href="#msg">독촉 문자</a><a href="#cash">현금흐름</a><a class="cta" href="#ask">무료 상담</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">시효 계산</a><a href="#ledger">미수금 장부</a><a href="#report">연체 현황</a><a href="#plus">오늘 할 일</a><a href="#docs">청구서</a><a href="#steps">받는 순서</a><a href="#msg">독촉 문자</a><a href="#cash">현금흐름</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -207,6 +211,33 @@ footer.ft b{color:#fff}
 <li><h3>지급명령</h3><p>법원에 가지 않고 <a href="https://ecfs.scourt.go.kr" target="_blank" rel="noopener">전자소송</a>으로 신청합니다. 상대가 2주 안에 이의하지 않으면 확정되고 시효는 10년이 됩니다.</p></li>
 <li><h3>강제집행</h3><p>확정된 지급명령으로 통장·물건을 압류합니다. 여기부터는 변호사·법무사와 상의하세요.</p></li>
 </ol>
+</div></section>
+
+<section class="s alt" id="plus"><div class="w">
+<h2>장부를 넘어, 받는 판단까지</h2>
+<p class="lead">기록만 하는 장부가 아니라, 누구에게 얼마를 언제 어떻게 받을지 정하는 도구입니다. 모두 이 기기의 장부로 계산합니다.</p>
+<div class="px-tabs" role="tablist" aria-label="도구 고르기">
+<button role="tab" aria-selected="true" aria-controls="y1">오늘 할 일 3가지</button>
+<button role="tab" aria-selected="false" aria-controls="y2">거래처 신용 등급</button>
+<button role="tab" aria-selected="false" aria-controls="y3">버틸 수 있는 날</button>
+<button role="tab" aria-selected="false" aria-controls="y4">지연손해금</button>
+<button role="tab" aria-selected="false" aria-controls="y5">지급명령 비용</button>
+<button role="tab" aria-selected="false" aria-controls="y6">일찍 받는 할인</button>
+<button role="tab" aria-selected="false" aria-controls="y7">분할 상환 약정</button>
+<button role="tab" aria-selected="false" aria-controls="y8">잔액 확인서</button>
+<button role="tab" aria-selected="false" aria-controls="y9">못 받은 돈 세금</button>
+<button role="tab" aria-selected="false" aria-controls="y10">다음 할 일 연결</button>
+</div>
+<div class="pane2" role="tabpanel" id="y1"><div class="card"><p>금액이 크고, 오래 묵고, 시효가 가까운 순서로 점수를 매겨 오늘 먼저 할 일 세 가지를 골랐습니다.</p><ol class="todo" id="td"></ol></div></div>
+<div class="pane2" role="tabpanel" id="y2" hidden><div class="card"><p>장부에 쌓인 기록(늦게 준 날 수, 나눠 준 횟수, 지금 밀린 돈)으로 거래처마다 등급과 외상 방침을 제안합니다. 등급은 이 기기의 내 기록만으로 매기며 어디에도 공유하지 않습니다.</p><div class="tbl"><table class="lg" style="min-width:560px"><thead><tr><th>거래처</th><th>등급</th><th>평균 늦은 날</th><th>지금 밀린 돈</th><th>외상 방침</th></tr></thead><tbody id="cr"></tbody></table></div></div></div>
+<div class="pane2" role="tabpanel" id="y3" hidden><div class="card two-c"><div><label class="f">지금 통장 잔고(원)<input id="rw-now" inputmode="numeric" value="5000000"></label><label class="f">한 달 고정 지출(원)<input id="rw-out" inputmode="numeric" value="4000000"></label><label class="f">장부 밖 한 달 평균 입금(원)<input id="rw-in" inputmode="numeric" value="3500000"></label></div><div><div class="bign" id="rw-o">-</div><ul id="rw-why"></ul></div></div></div>
+<div class="pane2" role="tabpanel" id="y4" hidden><div class="card two-c"><div><label class="f">받을 원금(원)<input id="li-a" inputmode="numeric" value="7600000"></label><label class="f">받기로 한 날<input id="li-d" type="date"></label><label class="f">계산 기준일<input id="li-t" type="date"></label><label class="f">이율<select id="li-r"><option value="6">상거래 대금 연 6% (상법 제54조)</option><option value="5">개인 간 거래 연 5% (민법 제379조)</option><option value="0">약정 이율 직접 입력</option></select></label><label class="f">약정 이율(연 %)<input id="li-c" inputmode="decimal" placeholder="약정이 있을 때만"></label></div><div><div class="bign" id="li-o">-</div><ul id="li-why"></ul></div></div></div>
+<div class="pane2" role="tabpanel" id="y5" hidden><div class="card two-c"><div><label class="f">청구할 원금(원)<input id="pf-a" inputmode="numeric" value="7600000"></label><label class="f">상대방(채무자) 수<input id="pf-n" inputmode="numeric" value="1"></label></div><div><div class="bign" id="pf-o">-</div><ul id="pf-why"></ul></div></div></div>
+<div class="pane2" role="tabpanel" id="y6" hidden><div class="card two-c"><div><label class="f">받을 금액(원)<input id="ds-a" inputmode="numeric" value="10000000"></label><label class="f">원래 받기로 한 날까지 남은 날 수<input id="ds-d" inputmode="numeric" value="60"></label><label class="f">일찍 주면 깎아 줄 비율(%)<input id="ds-p" inputmode="decimal" value="1"></label><label class="f">우리 회사가 돈을 빌릴 때 금리(연 %)<input id="ds-r" inputmode="decimal" value="7"></label></div><div><div class="bign" id="ds-o">-</div><ul id="ds-why"></ul></div></div></div>
+<div class="pane2" role="tabpanel" id="y7" hidden><div class="card two-c"><div><label class="f">장부의 거래처<select id="in-who"></select></label><label class="f">나눌 횟수<input id="in-k" inputmode="numeric" value="4"></label><label class="f">첫 입금일<input id="in-first" type="date"></label><label class="f">간격<select id="in-gap"><option value="1">매월</option><option value="0.5">2주마다</option></select></label><div class="lg-act"><button class="btn hot" type="button" id="in-print">약정서 인쇄</button><button class="btn ghost" type="button" id="in-ics">입금일 달력 파일</button></div></div><div><div class="bubble doc" id="in-o"></div></div></div></div>
+<div class="pane2" role="tabpanel" id="y8" hidden><div class="card two-c"><div><label class="f">장부의 거래처<select id="bc-who"></select></label><p class="lead" style="font-size:14px">상대가 "이만큼 남았다"고 확인해 서명하면 빚을 인정한 기록이 되어, 소멸시효가 그날부터 다시 시작됩니다.</p><div class="lg-act"><button class="btn hot" type="button" id="bc-print">확인서 인쇄</button></div></div><div><div class="bubble doc" id="bc-o"></div></div></div></div>
+<div class="pane2" role="tabpanel" id="y9" hidden><div class="card"><h3>끝내 못 받은 돈, 부가세는 돌려받을 수 있습니다</h3><ul><li>못 받은 외상값에 이미 낸 부가가치세는 <b>대손세액공제</b>로 돌려받을 수 있습니다(부가가치세법 제45조).</li><li>인정되는 경우의 예: 소멸시효가 끝난 채권, 상대 회사의 파산·강제집행 불능, 부도 뒤 6개월이 지난 어음·수표 등</li><li>기한: 공급한 날부터 10년이 지난 날이 속하는 과세기간의 확정신고 기한까지 못 받는 것이 확정돼야 합니다.</li><li>방법: 확정신고 때 대손세액공제 신고서와 증빙(판결문·파산 결정 등)을 함께 냅니다.</li><li>장부에서 「시효 지남」으로 바뀐 거래처가 있으면 세무 담당자와 먼저 상의하세요.</li></ul><p><a class="btn ghost" href="https://www.gipax.kr/tax/">세무도움에서 정리하기</a></p></div></div>
+<div class="pane2" role="tabpanel" id="y10" hidden><div class="card"><p>장부 상태를 보고 지금 필요한 GIP 패밀리 서비스를 골라 드립니다.</p><ol class="todo" id="nx"></ol></div></div>
 </div></section>
 
 <section class="s" id="prevent"><div class="w">
@@ -427,6 +458,79 @@ function cash(){
 ['k-now','k-out','k-in','k-pess'].forEach(function(i){$(i).addEventListener('input',cash);$(i).addEventListener('change',cash)});
 render();
 $('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n미수금 규모: '+$('a-size').value+'\n거래처 수: '+$('a-cnt').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[받을돈 지킴이] 상담 신청')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(v){v=String(v||'').replace(/[^\d.]/g,'');return v?+v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function day(s){var d=new Date(s);d.setHours(0,0,0,0);return d}
+function dl(name,data,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function prt(t){var w=window.open('','_blank');if(!w)return;w.document.write('<pre style="font:16px/1.9 sans-serif;white-space:pre-wrap;padding:30px">'+esc(t)+'</pre>');w.document.close();w.print()}
+var T=new Date();T.setHours(0,0,0,0);var YRS={'1':1,'3':3,'3b':3,'5':5,'10':10,'10j':10};
+function L(){try{return JSON.parse(localStorage.getItem('baddon-ledger-v1')||'[]')}catch(e){return []}}
+function got(r){return (r.paid||[]).reduce(function(a,p){return a+p.amt},0)}
+function rest(r){return Math.max(r.amt-got(r),0)}
+function info(r){var due=day(r.due),late=Math.round((T-due)/864e5),lp=(r.paid||[]).map(function(p){return p.d}).sort().pop(),base=lp&&day(lp)>due?day(lp):due,e=new Date(base);e.setFullYear(e.getFullYear()+YRS[r.kind||'3']);return {late:late,lf:Math.round((e-T)/864e5)}}
+var tabs=[].slice.call(document.querySelectorAll('#plus [role=tab]'));
+tabs.forEach(function(t,ix){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');$(x.getAttribute('aria-controls')).hidden=x!==t});refresh()});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var k=tabs[(ix+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];k.focus();k.click()}})});
+function refresh(){var D=L();
+ // 1 오늘 할 일
+ var sc=D.map(function(r,i){var x=info(r),left=rest(r);if(!left)return null;var urg=x.lf<0?0.2:x.lf<=180?3:x.late>90?2.5:x.late>45?2:x.late>14?1.5:x.late>0?1:0.3;return {r:r,x:x,s:left/1e5*urg+(r.flag?3:0)}}).filter(Boolean).sort(function(a,b){return b.s-a.s}).slice(0,3);
+ $('td').innerHTML=sc.length?sc.map(function(o){var x=o.x,a=x.lf<0?'시효가 지났을 수 있습니다. 상대가 빚을 인정한 기록이 있는지 찾고 ☎132에 문의':x.lf<=180?'시효 '+x.lf+'일 남음: 이번 주에 전자소송으로 지급명령 신청':x.late>90?'내용증명 보내기(아래 「청구서와 내용증명 초안」)':x.late>45?'마지막 요청 문자 보내고 기한을 7일로':x.late>14?'날짜를 정해 달라는 문자 보내기':x.late>0?'안내 문자 한 통':'받기로 한 날 하루 전 미리 안내';return '<li><b>'+esc(o.r.who)+'</b> '+won(rest(o.r))+' · '+a+'</li>'}).join(''):'<li>장부에 받을 돈이 없습니다. 위 「거래처별 미수금 장부」에 넣어 보세요.</li>';
+ // 2 신용 등급
+ var by={};D.forEach(function(r){var o=by[r.who]||(by[r.who]={lates:[],parts:0,open:0,over:0});(r.paid||[]).forEach(function(p){o.lates.push(Math.max(0,Math.round((day(p.d)-day(r.due))/864e5)))});if((r.paid||[]).length>1)o.parts++;var x=info(r);if(rest(r)>0){o.open+=rest(r);if(x.late>0){o.over++;o.lates.push(x.late)}}});
+ var ks=Object.keys(by);$('cr').innerHTML=ks.length?ks.map(function(k){var o=by[k],avg=o.lates.length?o.lates.reduce(function(a,b){return a+b},0)/o.lates.length:0,g=avg<=7&&!o.over?'A':avg<=30?'B':avg<=90?'C':'D',pol={A:'지금처럼 거래',B:'외상 한도를 정하고 넘으면 납품 멈춤',C:'선금 일부 받고, 밀린 돈 정리 전 새 외상 금지',D:'현금·선결제 거래만'}[g];return '<tr><td>'+esc(k)+'</td><td><span class="pill '+({A:'p-safe',B:'p-safe',C:'p-warm',D:'p-hot'}[g])+'">'+g+'</span></td><td>'+Math.round(avg)+'일</td><td>'+won(o.open)+'</td><td>'+pol+'</td></tr>'}).join(''):'<tr><td colspan="5" class="empty">장부가 쌓이면 등급이 나옵니다.</td></tr>';
+ // 7·8 거래처 목록
+ var opts=D.map(function(r,i){return rest(r)>0?'<option value="'+i+'">'+esc(r.who)+' · '+won(rest(r))+'</option>':''}).join('')||'<option value="">장부에 받을 돈이 없습니다</option>';
+ ['in-who','bc-who'].forEach(function(id){var s=$(id),c=s.value;s.innerHTML=opts;if(c&&s.querySelector('option[value="'+c+'"]'))s.value=c});
+ rw();inst();bc();nx(D)}
+// 3 버틸 수 있는 날
+function rw(){var D=L(),now=n($('rw-now').value),out=n($('rw-out').value),inn=n($('rw-in').value),net=out-inn;var late=0,soon=0;D.forEach(function(r){var x=info(r);if(rest(r)>0){if(x.late>0)late+=rest(r);else if(x.late>-31)soon+=rest(r)}});
+ function days(b){return net<=0?Infinity:Math.floor(b/(net/30))}var d0=days(now),d1=days(now+late+soon);
+ $('rw-o').textContent=net<=0?'적자 아님':d0+'일';$('rw-o').className='bign'+(net>0&&d0<60?' hot':'');
+ $('rw-why').innerHTML=net<=0?'<li>들어오는 돈이 나가는 돈보다 많습니다.</li>':['지금 잔고만으로 약 '+d0+'일 버팁니다(한 달 '+won(net)+' 모자람).','연체된 돈 '+won(late)+'과 30일 안에 받을 돈 '+won(soon)+'을 받으면 약 '+(d1===Infinity?'-':d1)+'일로 늘어납니다.',d0<60?'두 달이 안 됩니다. 연체 거래처부터 받고, 정책자금·운전자금도 함께 알아보세요.':'당장 위험하지는 않지만 연체가 쌓이지 않게 관리하세요.'].map(function(x){return '<li>'+x+'</li>'}).join('')}
+['rw-now','rw-out','rw-in'].forEach(function(i){$(i).addEventListener('input',rw)});
+// 4 지연손해금
+var a0=new Date(T);a0.setMonth(a0.getMonth()-3);$('li-d').value=iso(a0);$('li-t').value=iso(T);
+function li(){var a=n($('li-a').value),d=day($('li-d').value),t=day($('li-t').value),r=$('li-r').value==='0'?n($('li-c').value):+$('li-r').value,days=Math.max(0,Math.round((t-d)/864e5)-1),v=a*r/100*days/365,v12=a*0.12*days/365;
+ $('li-o').textContent=won(v);$('li-why').innerHTML=['받기로 한 다음 날부터 '+days+'일 × 연 '+r+'%','원금과 합치면 '+won(a+v),'지급명령·소송에서는 정해진 시점 뒤로 연 12%(소송촉진법)가 붙을 수 있습니다. 같은 기간을 12%로 보면 '+won(v12)+'입니다.','청구서에 적을 이율은 약정이 있으면 약정 이율, 없으면 상거래 6%·개인 5%가 기본입니다.'].map(function(x){return '<li>'+x+'</li>'}).join('')}
+['li-a','li-d','li-t','li-r','li-c'].forEach(function(i){$(i).addEventListener('input',li);$(i).addEventListener('change',li)});li();
+// 5 지급명령 비용
+function pf(){var a=n($('pf-a').value),s;if(a<1e7)s=a*0.005;else if(a<1e8)s=a*0.0045+5000;else if(a<1e9)s=a*0.004+55000;else s=a*0.0035+555000;s=Math.max(s,1000);var pm=Math.max(Math.floor(s/10/100)*100,1000);
+ $('pf-o').textContent=won(pm);$('pf-why').innerHTML=['소송 인지액 '+won(Math.floor(s/100)*100)+'의 10분의 1을 붙입니다(민사소송 등 인지법 제7조).','전자소송으로 내면 인지액이 더 줄어들 수 있습니다.','송달료는 상대방 '+(n($('pf-n').value)||1)+'명마다 6회분을 따로 냅니다(단가는 법원 안내 확인).',a<=3e7?'3천만 원 이하라 상대가 이의하면 소액사건 절차로 넘어갑니다.':'상대가 이의하면 정식 소송으로 넘어가고, 그때 나머지 인지액(10분의 9)을 더 냅니다.','비용은 상대가 부담하라고 함께 청구할 수 있습니다(독촉절차비용).'].map(function(x){return '<li>'+x+'</li>'}).join('')}
+['pf-a','pf-n'].forEach(function(i){$(i).addEventListener('input',pf)});pf();
+// 6 조기 할인
+function ds(){var a=n($('ds-a').value),d=n($('ds-d').value),p=n($('ds-p').value),r=n($('ds-r').value),cost=a*p/100,save=a*r/100*d/365;
+ $('ds-o').textContent=save>cost?'할인해 주는 편이 이득':'할인하지 않는 편이 이득';$('ds-o').className='bign'+(save>cost?'':' hot');
+ $('ds-why').innerHTML=['깎아 주는 돈 '+won(cost),'그 돈을 '+d+'일 일찍 받아 대출 이자를 아끼는 효과 '+won(save),'연 이율로 바꾸면 할인은 연 '+(d?(p/d*365).toFixed(1):'-')+'% 짜리 돈을 쓰는 셈입니다.','떼일 위험이 큰 거래처라면 조금 손해여도 일찍 받는 편이 안전합니다.'].map(function(x){return '<li>'+x+'</li>'}).join('')}
+['ds-a','ds-d','ds-p','ds-r'].forEach(function(i){$(i).addEventListener('input',ds)});ds();
+// 7 분할 상환 약정
+var f0=new Date(T);f0.setDate(f0.getDate()+7);$('in-first').value=iso(f0);var plan=[];
+function inst(){var D=L(),i=$('in-who').value,r=D[+i];if(!r){$('in-o').textContent='장부에서 거래처를 고르세요.';return}var left=rest(r),k=Math.max(1,Math.min(36,n($('in-k').value)||1)),g=+$('in-gap').value,f=day($('in-first').value),per=Math.floor(left/k/100)*100;plan=[];
+ for(var j=0;j<k;j++){var d=new Date(f);if(g===1)d.setMonth(d.getMonth()+j);else d.setDate(d.getDate()+14*j);plan.push([iso(d),j===k-1?left-per*(k-1):per])}
+ var who=r.who.replace(/^예시\) /,'');
+ $('in-o').textContent='분 할 상 환 약 정 서\n\n채권자: (우리 회사 이름)\n채무자: '+who+'\n\n1. 채무자는 '+r.due.replace(/-/g,'. ')+'.까지 지급하기로 한 대금 중 '+iso(T).replace(/-/g,'. ')+'. 현재 남은 금액이 '+won(left)+'임을 확인한다.\n2. 채무자는 위 금액을 아래와 같이 나누어 지급한다.\n'+plan.map(function(p,j){return '   '+(j+1)+'회 '+p[0].replace(/-/g,'. ')+'. '+won(p[1])}).join('\n')+'\n3. 채무자가 2회 이상 지급을 미루면 남은 금액 전부를 즉시 지급한다(기한의 이익 상실).\n4. 입금 계좌: (은행·예금주·계좌번호)\n\n'+iso(T).replace(/-/g,'. ')+'.\n채권자 (서명)      채무자 '+who+' (서명)\n\n※ 상대가 서명하면 빚을 인정한 기록이 되어 소멸시효가 다시 시작됩니다.'}
+['in-who','in-k','in-first','in-gap'].forEach(function(i){$(i).addEventListener('input',inst);$(i).addEventListener('change',inst)});
+$('in-print').addEventListener('click',function(){prt($('in-o').textContent)});
+$('in-ics').addEventListener('click',function(){if(!plan.length)return;var X=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//baddon-plan//KO'],who=(L()[+$('in-who').value]||{}).who||'';plan.forEach(function(p,j){var ds=p[0].replace(/-/g,'');X.push('BEGIN:VEVENT','UID:bd-plan-'+j+'-'+ds+'@gipax.kr','DTSTAMP:'+ds+'T000000Z','DTSTART;VALUE=DATE:'+ds,'SUMMARY:'+who+' 분할 '+(j+1)+'회 '+won(p[1]),'END:VEVENT')});X.push('END:VCALENDAR');dl('분할상환_일정.ics',X.join('\r\n'),'text/calendar')});
+// 8 잔액 확인서
+function bc(){var D=L(),r=D[+$('bc-who').value];if(!r){$('bc-o').textContent='장부에서 거래처를 고르세요.';return}var who=r.who.replace(/^예시\) /,'');
+ $('bc-o').textContent='채 무 잔 액 확 인 서\n\n수신: (우리 회사 이름)\n\n'+who+'(이하 "확인인")은 (우리 회사 이름)에 대하여 '+iso(T).replace(/-/g,'. ')+'. 현재 아래 금액을 지급할 의무가 있음을 확인합니다.\n\n  거래 내용: '+(r.memo||'(품목·거래 내용)')+'\n  원래 금액: '+won(r.amt)+'\n  지급한 금액: '+won(got(r))+'\n  남은 금액: '+won(rest(r))+'\n  원래 지급일: '+r.due.replace(/-/g,'. ')+'.\n\n확인인은 남은 금액을 (     년   월   일)까지 지급하겠습니다.\n\n'+iso(T).replace(/-/g,'. ')+'.\n확인인 '+who+'   대표자            (서명 또는 인)'}
+$('bc-who').addEventListener('change',bc);$('bc-print').addEventListener('click',function(){prt($('bc-o').textContent)});
+// 10 다음 할 일
+function nx(D){var soon=0,dead=0,big=0;D.forEach(function(r){var x=info(r);if(rest(r)>0){if(x.lf<0)dead++;else if(x.lf<=180)soon++;if(rest(r)>=3e7)big++}});var o=[];
+ if(soon)o.push(['헬로법 서식 백화점','시효가 가까운 '+soon+'건 — 지급명령 신청서·내용증명 서식','https://www.gipax.kr/hellawyer/']);
+ if(dead)o.push(['세무도움','시효 지난 '+dead+'건 — 대손세액공제 상의','https://www.gipax.kr/tax/']);
+ if(big)o.push(['변호사·법률구조공단 상담','3천만 원 넘는 '+big+'건 — 정식 소송 가능성, ☎132','tel:132']);
+ o.push(['정책자금 길잡이','외상이 묶여 자금이 모자랄 때 운전자금·매출채권보험 지원 찾기','https://policyfund.co.kr/']);
+ o.push(['맡김AI','매달 독촉·입금 확인 같은 반복 업무를 AI 비서에게','https://matgimai.com/']);
+ $('nx').innerHTML=o.map(function(x){return '<li><a href="'+x[2]+'">'+esc(x[0])+'</a> · '+esc(x[1])+'</li>'}).join('')}
+window.addEventListener('storage',refresh);document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#ledger'))setTimeout(refresh,50)});document.addEventListener('submit',function(){setTimeout(refresh,50)},true);
+refresh();
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
