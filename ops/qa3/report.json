@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18 18:07",
- "fail": 1,
+ "at": "2026-12-18 18:12",
+ "fail": 0,
  "homes": {
   "insa": [
    {
@@ -1178,8 +1178,8 @@
    {
     "n": 96,
     "name": "가로 넘침 없음(390)",
-    "ok": false,
-    "info": "13 ['LABEL@top', 'c-due@top', 'LABEL@top', 'c-amt@top']"
+    "ok": true,
+    "info": "0 []"
    },
    {
     "n": 97,
