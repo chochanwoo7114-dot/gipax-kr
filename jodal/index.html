@@ -10,11 +10,11 @@
 <meta property="og:description" content="입찰 준비도 진단, 투찰 금액 계산기, 제안서 초안 도우미.">
 <meta property="og:url" content="https://www.gipax.kr/jodal/">
 <link rel="canonical" href="https://www.gipax.kr/jodal/">
-<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="icon" type="image/png" href="mark.png"><link rel="apple-touch-icon" href="mark-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-:root{--paper:#FFFFFF;--grid:#E6ECF5;--ink:#0F2747;--sub:#4A5B73;--blue:#2557A7;--seal:#B91C1C;--tint:#F3F6FB;--rule:#C9D4E5}
+:root{--paper:#FFFFFF;--grid:#EEF0F4;--ink:#0B192C;--sub:#4A5668;--blue:#1E3A5F;--seal:#8A6A10;--gold:#D4AF37;--tint:#F7F5EC;--rule:#D3D8E0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
@@ -24,10 +24,10 @@ a{color:var(--blue)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .w{max-width:1140px;margin:0 auto;padding:0 20px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
-header.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:3px double var(--ink)}
+header.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:3px double var(--ink);box-shadow:0 2px 0 var(--gold)}
 header.top .w{display:flex;align-items:center;gap:16px;min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{width:36px;height:36px}.brand b{font-family:"Nanum Myeongjo",serif;font-size:22px;font-weight:800}
+.brand img{width:40px;height:40px}.brand b{display:block;font-family:"Noto Sans KR",sans-serif;font-size:21px;font-weight:700;line-height:1.1}.brand small{display:block;font-size:10.5px;letter-spacing:.12em;color:var(--seal);font-weight:700}
 nav.gnb{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
 nav.gnb a{padding:8px 10px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500}
 nav.gnb a:hover{text-decoration:underline}
@@ -57,7 +57,7 @@ table.gz th{background:var(--tint);text-align:left;font-weight:500;width:48%}
 table.gz td{text-align:right;font-weight:700;font-size:17px}
 table.gz tr.hl td{color:var(--seal)}
 .src{font-size:12.5px;color:var(--sub);margin:12px 0 0}
-.seal{position:absolute;right:-18px;top:-30px;width:92px;height:92px;border:3px solid var(--seal);color:var(--seal);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.2 "Nanum Myeongjo",serif;transform:rotate(-9deg);opacity:.85;background:rgba(255,255,255,.6)}
+.seal{position:absolute;right:-18px;top:-30px;width:92px;height:92px;border:3px solid var(--gold);color:var(--seal);border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font:800 17px/1.2 "Nanum Myeongjo",serif;transform:rotate(-9deg);opacity:.85;background:rgba(255,255,255,.6)}
 @media(max-width:520px){.seal{display:none}.sheet{padding:20px 16px}}
 /* diagnosis */
 .dx{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;margin-top:30px;align-items:start}
@@ -75,7 +75,7 @@ table.gz tr.hl td{color:var(--seal)}
 .res .sc small{font-size:22px;color:var(--sub)}
 .res ul{padding-left:18px;margin:12px 0 0;font-size:14.5px}
 .res li{margin:6px 0}
-.res .okseal{display:inline-block;margin-top:14px;border:3px solid var(--seal);color:var(--seal);padding:6px 14px;font:800 20px "Nanum Myeongjo",serif;transform:rotate(-6deg);border-radius:6px}
+.res .okseal{display:inline-block;margin-top:14px;border:3px solid var(--gold);color:var(--seal);padding:6px 14px;font:800 20px "Nanum Myeongjo",serif;transform:rotate(-6deg);border-radius:6px}
 .res .okseal[hidden]{display:none}.res .okseal.on{animation:stamp .35s ease-out}
 @keyframes stamp{from{transform:rotate(-6deg) scale(1.6);opacity:0}to{transform:rotate(-6deg) scale(1);opacity:1}}
 /* calc */
@@ -113,7 +113,7 @@ ol.flow p{margin:0;padding:16px;color:var(--sub);font-size:15px}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .links a{border:1px solid var(--ink);padding:10px 14px;background:#fff;text-decoration:none;color:var(--ink);font-weight:500;border-radius:4px}
 .links a:hover{background:var(--tint)}
-.limit{margin-top:28px;border-left:5px solid var(--seal);background:#fff;padding:16px 18px;color:var(--sub)}
+.limit{margin-top:28px;border-left:5px solid var(--gold);background:#fff;padding:16px 18px;color:var(--sub)}
 .limit b{color:var(--ink)}
 form.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;background:#fff;border:2px solid var(--ink);padding:22px}
 form.ask .full{grid-column:1/-1}
@@ -126,7 +126,7 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
-<a class="brand" href="#top" aria-label="조달도움 처음으로"><img src="mark.svg" alt="" width="36" height="36"><b>조달도움</b></a>
+<a class="brand" href="#top" aria-label="조달도움 처음으로"><img src="mark.png" alt="" width="40" height="40"><span><b>조달도움</b><small>PROCUREMENT AUTO</small></span></a>
 <nav class="gnb" aria-label="주 메뉴"><a href="#dx">준비도 진단</a><a href="#calc">투찰 금액</a><a href="#flow">입찰 순서</a><a href="#writer">제안서 초안</a><a href="#perks">우대 제도</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
@@ -227,6 +227,19 @@ footer.ft a{color:#fff}footer.ft b{color:#fff}
 <p class="limit"><b>조달도움이 하지 않는 일</b> 대신 투찰하거나 이름을 빌려 주는 일은 불법이며 하지 않습니다. 낙찰과 수주를 약속하지 않습니다. 준비·계산·문서 초안까지만 돕고, 제출과 투찰은 사장님이 직접 합니다.</p>
 </div></section>
 
+<section class="s" id="ci"><div class="w"><div class="ci">
+<img src="logo.jpg" width="297" height="390" alt="조달도움 PROCUREMENT AUTO 로고 — 방패 안의 U자 받침과 열쇠, 우상향 화살표" loading="lazy">
+<div><h2>공공 판로의 문을 여는 열쇠</h2>
+<p class="lead">공공조달은 중소기업에 가장 든든한 판로지만, 입찰 규정과 공고 분석, 적격심사의 문턱이 높습니다. 조달도움의 마크는 그 문턱을 함께 넘는다는 뜻을 담았습니다.</p>
+<ul><li><b>방패</b> 입찰 규정을 지키고 기업의 정당한 권리를 보호합니다.</li>
+<li><b>U자 받침</b> 판로를 아래에서 받쳐 주는 기반이자, 조달 시장의 기회를 담는 그릇입니다.</li>
+<li><b>열쇠</b> 닫혀 있던 공공조달의 문을 여는 열쇠, 가운데 원은 준비를 한곳에 모으는 자동화의 중심입니다.</li>
+<li><b>우상향 화살표와 별</b> 수주와 매출 성장, 판로 확장을 향한 방향입니다.</li>
+<li><b>조달도움 · PROCUREMENT AUTO</b> 공공 비즈니스에 맞는 묵직함과 전문 조달 플랫폼의 정체성입니다.</li></ul>
+<p class="cc"><span style="background:#0B192C"></span>딥 네이비 #0B192C <span style="background:#D4AF37"></span>클래식 골드 #D4AF37 <span style="background:#FFFFFF;border:1px solid #ccc"></span>순백색 #FFFFFF</p>
+</div></div>
+<style>#ci .ci{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:36px;align-items:center;background:#fff;border:2px solid var(--ink);border-top:6px solid var(--gold);padding:28px}#ci img{width:100%;height:auto}#ci ul{padding-left:18px;margin:14px 0 0}#ci li{margin:6px 0}#ci li b{margin-right:6px}#ci .cc{font-size:13px;color:var(--sub);margin-top:12px}#ci .cc span{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin:0 4px 0 10px}@media(max-width:700px){#ci .ci{grid-template-columns:1fr}#ci img{max-width:220px;margin:0 auto}}</style>
+</div></section>
 <section class="s" id="ask"><div class="w">
 <h2>무료 상담 신청</h2>
 <p class="lead">보내기를 누르면 메일 프로그램이 열립니다. 전화 <a href="tel:0227833114">02-783-3114</a></p>
