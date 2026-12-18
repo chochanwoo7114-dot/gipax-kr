@@ -6,7 +6,7 @@
 <title>강의실 — AI 창업스쿨 3개월·6개월·1년 과정 | GIP</title>
 <meta name="description" content="AI 창업스쿨 온라인 강의실. 3개월·6개월·1년 과정의 주차별 동영상 강의, 요약, 실습 과제, 진도 관리와 메모.">
 <link rel="canonical" href="https://www.gipax.kr/academy/class/">
-<link rel="icon" href="../mark.png"><link rel="apple-touch-icon" href="../mark-512.png">
+<link rel="icon" href="../mark.png?v=2"><link rel="apple-touch-icon" href="../mark-512.png?v=2">
 <meta property="og:title" content="AI 창업스쿨 강의실"><meta property="og:image" content="https://www.gipax.kr/academy/mark-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+KR:wght@700;900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
@@ -67,7 +67,7 @@ footer{background:var(--navy);color:#C7D2F0;font-size:13.5px;padding:24px 0 34px
 </head>
 <body>
 <header class="top"><div class="w">
-<a class="brand" href="../"><img src="../mark.png" alt="" width="40" height="40"><span><b>AI 창업스쿨</b><small>CLASSROOM</small></span></a>
+<a class="brand" href="../"><img src="../mark.png?v=2" alt="" width="40" height="40"><span><b>AI 창업스쿨</b><small>CLASSROOM</small></span></a>
 <div class="ctabs" role="group" aria-label="과정 선택" id="ctabs"></div>
 </div></header>
 <div class="prog"><div class="w"><b id="pc-name">3개월 과정</b><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span id="ptxt">0 / 24 강의 완료</span><label class="sd">개강일 <input type="date" id="sdate"></label><button class="b mtog" id="mtog" aria-expanded="false" aria-controls="side">주차 목록</button></div></div>
@@ -139,7 +139,7 @@ function go(id){
   if(v&&v.yt){P.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.yt)+'?rel=0" title="'+l.t+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
   else if(v&&v.mp4){P.innerHTML='<video controls preload="metadata" playsinline src="'+v.mp4+'"></video>';P.querySelector('video').playbackRate=+$('spd').value}
   else if(SL[id]){var S=SL[id],k=0;P.innerHTML='<img class="sl" alt=""><div class="sl-bar"><button type="button" class="sl-p" aria-label="이전 슬라이드">◀</button><span class="sl-n"></span><button type="button" class="sl-x" aria-label="다음 슬라이드">▶</button></div>';var cap=$('sl-cap');function sh(){P.querySelector('.sl').src=S.dir+'s'+(k<9?'0':'')+(k+1)+'.jpg';P.querySelector('.sl').alt=l.t+' 슬라이드 '+(k+1);P.querySelector('.sl-n').textContent=(k+1)+' / '+S.n;cap.textContent=S.cap[k];cap.hidden=false;if((svw[id]||0)<k+1){svw[id]=k+1;sv('acad-sv',svw);if(window.__gate)window.__gate()}}P.querySelector('.sl-p').onclick=function(){if(k>0){k--;sh()}};P.querySelector('.sl-x').onclick=function(){if(k<S.n-1){k++;sh()}};sh()}
-  else{P.innerHTML='<div class="ph-empty"><img src="../mark-512.png" alt=""><span class="tag">'+w.n+'주차 · 강의 '+l.id.slice(-1)+'</span><h2>'+l.t+'</h2><p>강의 영상은 개강 전에 차례로 올라갑니다. 지금은 아래 강의 요약과 실습 과제로 먼저 준비할 수 있습니다.</p></div>'}
+  else{P.innerHTML='<div class="ph-empty"><img src="../mark-512.png?v=2" alt=""><span class="tag">'+w.n+'주차 · 강의 '+l.id.slice(-1)+'</span><h2>'+l.t+'</h2><p>강의 영상은 개강 전에 차례로 올라갑니다. 지금은 아래 강의 요약과 실습 과제로 먼저 준비할 수 있습니다.</p></div>'}
   $('l-eb').textContent=A.phases[w.p].name+' · '+w.n+'주차 '+w.t;$('l-t').textContent=l.t;$('l-s').textContent=l.s;$('l-task').textContent=w.task;var dd=dueOf(w.n);$('l-due').innerHTML=dd?'과제 마감: <span class="due">'+fmt(dd)+'</span> (개강일 기준 '+w.n+'주차 마지막 날)':'위에서 개강일을 넣으면 주차별 과제 마감일이 표시됩니다.';updFill();
   $('memo').value=memo[id]||'';$('memo-st').textContent='자동 저장';
   $('done').textContent=done[id]?'완료됨 ✓ (다시 누르면 취소)':'학습 완료 표시';quizFill();gate();
