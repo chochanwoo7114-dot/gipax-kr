@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18 18:12",
+ "at": "2026-12-18 20:33",
  "fail": 0,
  "homes": {
   "insa": [
@@ -1774,6 +1774,608 @@
    {
     "n": 95,
     "name": "제출 전 확인 8",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 96,
+    "name": "가로 넘침 없음(390)",
+    "ok": true,
+    "info": "0 []"
+   },
+   {
+    "n": 97,
+    "name": "화면 오류 없음(390)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 98,
+    "name": "11px 미만 글자 없음(390)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 99,
+    "name": "하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크",
+    "ok": true,
+    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
+   },
+   {
+    "n": 100,
+    "name": "본문 GIP 자원 404 없음",
+    "ok": true,
+    "info": "[]"
+   }
+  ],
+  "safety": [
+   {
+    "n": 1,
+    "name": "페이지 응답 정상",
+    "ok": true,
+    "info": "200"
+   },
+   {
+    "n": 2,
+    "name": "제목에 홈 이름",
+    "ok": true,
+    "info": "안전도움 — 중대재해처벌법·위험성평가, 작은 회사 안전 도구 | GIP"
+   },
+   {
+    "n": 3,
+    "name": "설명 50~200자",
+    "ok": true,
+    "info": "92"
+   },
+   {
+    "n": 4,
+    "name": "대표 주소(canonical)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 5,
+    "name": "공유 제목(og:title)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 6,
+    "name": "공유 주소(og:url)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 7,
+    "name": "모바일 화면 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 8,
+    "name": "언어 ko",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 9,
+    "name": "파비콘 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 10,
+    "name": "큰 제목(h1) 1개",
+    "ok": true,
+    "info": "1"
+   },
+   {
+    "n": 11,
+    "name": "본문 바로가기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 12,
+    "name": "본문 영역(main)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 13,
+    "name": "사업자등록번호 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 14,
+    "name": "운영 지팍스 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 15,
+    "name": "전화 02-783-3114",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 16,
+    "name": "이메일 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 17,
+    "name": "영문 표기(로고)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 18,
+    "name": "화면 오류 없음(1280)",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 19,
+    "name": "가로 넘침 없음(1280)",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 20,
+    "name": "이미지 대체 글",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 21,
+    "name": "본문 이미지 열림",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 22,
+    "name": "안쪽 이동 링크 대상 있음",
+    "ok": true,
+    "info": "[]"
+   },
+   {
+    "n": 23,
+    "name": "새 창 링크 안전",
+    "ok": true,
+    "info": "0"
+   },
+   {
+    "n": 24,
+    "name": "undefined 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 25,
+    "name": "NaN 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 26,
+    "name": "[object 글자 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 27,
+    "name": "금지 표현 없음: 최초",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 28,
+    "name": "금지 표현 없음: 최고",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 29,
+    "name": "금지 표현 없음: 유일",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 30,
+    "name": "금지 표현 없음: 1위",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 31,
+    "name": "금지 표현 없음: 보장합니다",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 32,
+    "name": "금지 표현 없음: 100%",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 33,
+    "name": "금지 표현 없음: 무조건",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 34,
+    "name": "금지 표현 없음: 벤치마킹",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 35,
+    "name": "공유 이미지(og:image)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 36,
+    "name": "테마 색 지정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 37,
+    "name": "구조화 데이터 읽힘",
+    "ok": true,
+    "info": "안전도움"
+   },
+   {
+    "n": 38,
+    "name": "키보드 초점 표시 CSS",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 39,
+    "name": "움직임 줄이기 설정",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 40,
+    "name": "부가세 표기",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 41,
+    "name": "구매 버튼이 결제 센터로",
+    "ok": true,
+    "info": "['https://www.gipax.kr/pay/#SAFE-RISK', 'https://www.gipax.kr/pay/#SAFE-SYSTEM']"
+   },
+   {
+    "n": 42,
+    "name": "빈 버튼 없음",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 43,
+    "name": "상담 신청 양식",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 44,
+    "name": "CI 소개 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 45,
+    "name": "상품 상자",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 46,
+    "name": "무료 코너 2개",
+    "ok": true,
+    "info": "['#top', '#risk']"
+   },
+   {
+    "n": 47,
+    "name": "무료 코너 이동 대상",
+    "ok": true,
+    "info": "['#top', '#risk']"
+   },
+   {
+    "n": 48,
+    "name": "유료 상품 10개",
+    "ok": true,
+    "info": "10"
+   },
+   {
+    "n": 49,
+    "name": "상품 1 가격 일치(SAFE-RISK)",
+    "ok": true,
+    "info": "SAFE-RISK 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 50,
+    "name": "상품 2 가격 일치(SAFE-SYSTEM)",
+    "ok": true,
+    "info": "SAFE-SYSTEM 화면 42900 / 결제표 42900"
+   },
+   {
+    "n": 51,
+    "name": "상품 3 가격 일치(SAFE-MANUAL)",
+    "ok": true,
+    "info": "SAFE-MANUAL 화면 21890 / 결제표 21890"
+   },
+   {
+    "n": 52,
+    "name": "상품 4 가격 일치(SAFE-EDU)",
+    "ok": true,
+    "info": "SAFE-EDU 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 53,
+    "name": "상품 5 가격 일치(SAFE-TBM)",
+    "ok": true,
+    "info": "SAFE-TBM 화면 10890 / 결제표 10890"
+   },
+   {
+    "n": 54,
+    "name": "상품 6 가격 일치(SAFE-SUB)",
+    "ok": true,
+    "info": "SAFE-SUB 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 55,
+    "name": "상품 7 가격 일치(SAFE-PPE)",
+    "ok": true,
+    "info": "SAFE-PPE 화면 10890 / 결제표 10890"
+   },
+   {
+    "n": 56,
+    "name": "상품 8 가격 일치(SAFE-CHECK)",
+    "ok": true,
+    "info": "SAFE-CHECK 화면 16390 / 결제표 16390"
+   },
+   {
+    "n": 57,
+    "name": "상품 9 가격 일치(SAFE-YEAR)",
+    "ok": true,
+    "info": "SAFE-YEAR 화면 108900 / 결제표 108900"
+   },
+   {
+    "n": 58,
+    "name": "상품 10 가격 일치(SAFE-PRO)",
+    "ok": true,
+    "info": "SAFE-PRO 화면 163900 / 결제표 163900"
+   },
+   {
+    "n": 59,
+    "name": "진단: 7명 적용 대상",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 60,
+    "name": "진단: 3명 대상 아님",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 61,
+    "name": "진단: 공사금액 칸 숨김(제조)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 62,
+    "name": "진단: 공사금액 칸 표시(건설)",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 63,
+    "name": "진단: 건설 4명은 대상 아님",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 64,
+    "name": "진단: 건설 50억 미만 안내",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 65,
+    "name": "9대 조치 9항목",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 66,
+    "name": "9대 조치 버튼 27개",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 67,
+    "name": "9대 조치 모두 했다 = 100점",
+    "ok": true,
+    "info": "100점"
+   },
+   {
+    "n": 68,
+    "name": "9대 조치 빠진 항목 안내",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 69,
+    "name": "9대 조치 점수 갱신",
+    "ok": true,
+    "info": "89점"
+   },
+   {
+    "n": 70,
+    "name": "반기 점검 달력 버튼",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 71,
+    "name": "점검 결과 기록함 저장",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 72,
+    "name": "위험성평가 예시: 음식점",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 73,
+    "name": "위험성평가 예시: 건설·인테리어",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 74,
+    "name": "위험성평가 예시: 사무실",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 75,
+    "name": "위험성평가 한 줄 추가",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 76,
+    "name": "위험성 고 요약",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 77,
+    "name": "진행 상태 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 78,
+    "name": "체크리스트 방식 전환",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 79,
+    "name": "버튼 있음: rk-print",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 80,
+    "name": "버튼 있음: rk-csv",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 81,
+    "name": "버튼 있음: rk-share",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 82,
+    "name": "TBM 위험요인 자동 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 83,
+    "name": "TBM 작업 입력 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 84,
+    "name": "TBM 다국어: vi",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 85,
+    "name": "TBM 다국어: en",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 86,
+    "name": "TBM 다국어: zh",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 87,
+    "name": "직원 의견 저장",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 88,
+    "name": "의견 → 위험성평가 추가",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 89,
+    "name": "의견 기록함 반영",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 90,
+    "name": "교육: 반기 72시간",
+    "ok": true,
+    "info": "반기마다 정기교육 72시간 (사무·판매 2명 × 6시간 + 그 밖 5명 × 12시간)\n1년 합계: 정기교육 "
+   },
+   {
+    "n": 91,
+    "name": "교육: 연 160시간",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 92,
+    "name": "교육: 채용 시 20시간",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 93,
+    "name": "사고 대응 5단계",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 94,
+    "name": "공공 지원 4곳 공식 주소",
+    "ok": true,
+    "info": ""
+   },
+   {
+    "n": 95,
+    "name": "기록 내려받기 버튼",
     "ok": true,
     "info": ""
    },
