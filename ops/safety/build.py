@@ -96,7 +96,7 @@ H=f'''<!doctype html>
 <h1>직원 5명부터,<br>중대재해처벌법<br>대상입니다</h1>
 <p class="sub">우리 회사가 대상인지, 무엇부터 해야 하는지 1분이면 보입니다. 위험성평가와 작업 전 안전점검 회의 기록까지 이 화면에서 바로 만듭니다.</p>
 <p class="law"><b>2024년 1월 27일부터 전면 적용.</b> 상시근로자 5명 이상인 개인사업주와 5~49명 법인 사업장, 공사금액 50억 원 미만 건설공사도 중대재해처벌법이 적용됩니다. 인원은 본사와 모든 사업장의 상시근로자를 합해 셉니다.</p>
-<div class="btns"><a class="btn" href="#risk">위험성평가 만들기</a><a class="btn line" href="#duty">9대 조치 점검</a></div>
+<div class="btns"><a class="btn" href="#risk">위험성평가 만들기</a><a class="btn line" href="#duty">9대 조치 점검</a><a class="btn line" href="#shop">무료 2 · 유료 상품 10</a></div>
 </div>
 <div class="diag" id="apply" aria-label="적용 진단">
 <h2>우리 회사 적용 진단</h2>
@@ -213,7 +213,6 @@ H=f'''<!doctype html>
 <div class="btns noprint"><button class="btn" type="button" id="lg-dl">기록 전부 내려받기(백업)</button><button class="btn line" type="button" id="lg-csv">기록 목록 CSV</button></div>
 </div></section>
 
-{GUIDE}
 <section class="s" id="shop"><div class="w">
 <h2>무료로 시작하고, 필요한 만큼만</h2>
 <p class="lead">아래 두 코너는 가입 없이 언제나 무료입니다. 서식과 작성 예시가 더 필요할 때 상품을 골라 쓰세요.</p>
@@ -225,6 +224,7 @@ H=f'''<!doctype html>
 @media(max-width:640px){{#shop .fcs{{grid-template-columns:1fr}}}}</style>
 </div></section>
 
+{GUIDE}
 <section class="s" id="ci"><div class="w"><div class="ci">
 <img src="logo.jpg?v=2" width="290" height="375" alt="안전도움 SAFETY 로고 — 십자와 현장 구조물을 품은 방패" loading="lazy">
 <div><h2>미리 지키고, 기록으로 남깁니다</h2>
