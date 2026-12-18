@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: pip install playwright -q && python3 -m playwright install --with-deps chromium >/dev/null
+      - run: sudo apt-get install -y -q fonts-noto-cjk >/dev/null && pip install playwright -q && python3 -m playwright install --with-deps chromium >/dev/null
       - id: run
         run: python3 ops/qa3/qa3.py --out ops/qa3/report
         continue-on-error: true

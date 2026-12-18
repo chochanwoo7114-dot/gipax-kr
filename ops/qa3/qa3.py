@@ -113,12 +113,16 @@ async def run_home(b, key, H, PR):
     pm.on('pageerror', lambda e: errs_m.append(str(e)))
     if LOCAL: await pm.route('**/*', lambda rt: rt.continue_() if rt.request.url.startswith('file:') else rt.abort())
     await pm.goto(url, wait_until='load', timeout=60000); await pm.wait_for_timeout(1200 if LOCAL else 14000)
-    ovm = await pm.evaluate("document.documentElement.scrollWidth-innerWidth"); r.add('가로 넘침 없음(390)', ovm <= 1, ovm)
+    ovm = await pm.evaluate("document.documentElement.scrollWidth-innerWidth")
+    wide = await pm.evaluate("(()=>{const W=document.documentElement.clientWidth,o=[];document.querySelectorAll('body *').forEach(e=>{const r=e.getBoundingClientRect();if(r.right>W+1&&r.width>0&&getComputedStyle(e).position!=='fixed'){let p=e.parentElement,c=false;while(p&&p!==document.body){if(getComputedStyle(p).overflowX!=='visible'&&p.getBoundingClientRect().right<=W+1){c=true;break}p=p.parentElement}if(!c)o.push((e.id||String(e.className)||e.tagName).slice(0,30)+'@'+((e.parentElement.closest('[id]')||{}).id||''))}});return o.slice(0,4)})()") if ovm > 1 else []
+    r.add('가로 넘침 없음(390)', ovm <= 1, '%s %s' % (ovm, wide))
     r.add('화면 오류 없음(390)', not errs_m, errs_m[:2])
     sm = await pm.evaluate("[...document.querySelectorAll('main *')].filter(e=>{const s=getComputedStyle(e);return e.childElementCount===0&&e.innerText&&e.innerText.trim()&&parseFloat(s.fontSize)<11&&e.offsetParent}).length")
     r.add('11px 미만 글자 없음(390)', sm == 0, sm)
     if not LOCAL:
-        r.add('하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크', await pm.evaluate("(()=>{const b=document.getElementById('gip-fambanner')||document.getElementById('gip-fam30'),a=document.getElementById('gip-awards-notice'),i=document.getElementById('gip-ai100'),d=document.getElementById('gip-desk');return !!(a&&b&&i&&d&&a.nextElementSibling===b&&b.nextElementSibling===i&&i.nextElementSibling===d&&b.querySelectorAll('a[href]').length===30)})()"))
+        try: await pm.wait_for_function("(()=>{const b=document.getElementById('gip-fambanner')||document.getElementById('gip-fam30'),a=document.getElementById('gip-awards-notice'),i=document.getElementById('gip-ai100');return !!(a&&b&&i&&a.nextElementSibling===b&&b.nextElementSibling===i)})()", timeout=25000)
+        except Exception: pass
+        r.add('하단 순서: 어워즈→30곳 배너→AI 100→안내 데스크', await pm.evaluate("(()=>{const b=document.getElementById('gip-fambanner')||document.getElementById('gip-fam30'),a=document.getElementById('gip-awards-notice'),i=document.getElementById('gip-ai100'),d=document.getElementById('gip-desk');return !!(a&&b&&i&&d&&a.nextElementSibling===b&&b.nextElementSibling===i&&i.nextElementSibling===d&&b.querySelectorAll('a[href]').length===30)})()"), await pm.evaluate("(()=>{const f=id=>{const e=document.getElementById(id);return e?(e.nextElementSibling||{}).id||'끝':'없음'};return 'aw→'+f('gip-awards-notice')+' 배너→'+f('gip-fambanner')+'/'+f('gip-fam30')+' ai→'+f('gip-ai100')})()"))
         r.add('본문 GIP 자원 404 없음', not bad_req, bad_req[:3])
     else:
         r.add('하단 순서(로컬 생략)', True, 'local'); r.add('본문 GIP 자원 404 없음(로컬 생략)', True, 'local')
