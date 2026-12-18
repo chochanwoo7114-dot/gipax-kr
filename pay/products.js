@@ -30,7 +30,7 @@ window.GIPAX_PAY = {
         { id: 'LAW-PASS-1Y', name: '1년 전관 이용권', price: 129000, desc: '1F~13F 전부 · 법령 개정판 자동 교체' },
         { id: 'LAW-PASS-1YG', name: '1년 전관 + 글로벌', price: 199000, desc: '1F~14F 전부(해외 거래 한·영 계약서 포함)' }
       ]},
-    { id: 'tax', brand: '세무덜기 TAXAUTO · 신고 시즌 이용권', home: 'https://www.gipax.kr/tax/shop/',
+    { id: 'tax', brand: '세무도움 TAXAUTO · 신고 시즌 이용권', home: 'https://www.gipax.kr/tax/shop/',
       note: '세무 신고를 직접 하는 1인 사업자를 위한 자료·점검표 상품입니다. 세무 상담·신고 대리는 포함되지 않습니다.',
       deliver: '결제 후 입력하신 이메일로 누락 점검표(PDF)와 홈택스 직접 신고 도우미 안내를 보내 드립니다. 결제 금액은 부가세 포함입니다.',
       items: [
