@@ -438,7 +438,7 @@ body[data-v=travel] [data-view=travel]{display:block}body[data-v=travel] .fab{di
       <div class="md-2"><label>생년월일<input class="inp" name="date" type="date" min="1920-01-01" max="2026-12-31" required></label><label>양력/음력<select class="inp" name="cal"><option value="S">양력</option><option value="L">음력</option><option value="LL">음력 윤달</option></select></label></div>
       <div class="md-2"><label>휴대폰<input class="inp" name="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" required autocomplete="tel"></label><label>이메일<input class="inp" name="email" type="email" placeholder="you@example.com" required autocomplete="email"></label></div>
       <label class="md-agree"><input type="checkbox" required> [필수] 일진 풀이 제공을 위한 이름·생년월일시·성별·휴대폰·이메일 수집·이용에 동의합니다(보관 1년 또는 삭제 요청 시까지).</label>
-      <label class="md-agree"><input type="checkbox" name="mk" value="1"> [선택] 지팍스·국회일보사 GIP 패밀리 30개 서비스의 새 소식·혜택(광고성 정보)을 이메일로 받겠습니다. 언제든 수신 거부할 수 있고, 동의하지 않아도 풀이를 받을 수 있습니다.</label>
+      <label class="md-agree"><input type="checkbox" name="mk" value="1"> [선택] 지팍스·국회일보사 GIP 패밀리 32개 서비스의 새 소식·혜택(광고성 정보)을 이메일로 받겠습니다. 언제든 수신 거부할 수 있고, 동의하지 않아도 풀이를 받을 수 있습니다.</label>
       <p id="ijMsg" class="small" style="color:#b3261e;min-height:1.2em"></p>
       <button class="btn" type="submit">등록하고 내 일진 풀이 보기 (무료)</button>
     </form>
@@ -2744,7 +2744,7 @@ const IJ = (() => {
     const mk = !!fd.get('mk');
     prof = { name, email, c, hour: hSel, mk, sol };
     try { localStorage.setItem('salmui_profile', JSON.stringify({ name, email, phone, date: fd.get('date'), cal: fd.get('cal'), g: fd.get('g'), hour: hSel, mk })); } catch (x) {}
-    saveLead({ at: new Date().toISOString(), src: '오늘의 일진', name, phone, email, birth: `${sol.y}-${sol.m}-${sol.d}`, hour: hSel >= 0 ? BR[hSel] + '시' : '모름', marketing: mk, marketingText: mk ? 'GIP 패밀리 30개 서비스 소식·혜택 이메일 수신 동의(선택)' : '' });
+    saveLead({ at: new Date().toISOString(), src: '오늘의 일진', name, phone, email, birth: `${sol.y}-${sol.m}-${sol.d}`, hour: hSel >= 0 ? BR[hSel] + '시' : '모름', marketing: mk, marketingText: mk ? 'GIP 패밀리 32개 서비스 소식·혜택 이메일 수신 동의(선택)' : '' });
     $('#zdDate').value = `${sol.y}-${String(sol.m).padStart(2, '0')}-${String(sol.d).padStart(2, '0')}`;
     e.target.hidden = true; render(); $('#ijOut').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
