@@ -9,13 +9,25 @@
   function src(i) { return 'dosa/d' + nn(i) + '.mp4'; }
   function poster(i) { return 'dosa/d' + nn(i) + '.jpg'; }
   function esc(x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  /* 2026-12-19: 숏폼처럼 이어 보기 + 본 영상 표시(이 기기만, localStorage try/catch) */
+  var SEEN = 'ls_dv_seen';
+  function seen() { try { return JSON.parse(localStorage.getItem(SEEN) || '[]') || []; } catch (e) { return []; } }
+  function markSeen(i) { try { var a = seen(); if (a.indexOf(i) < 0) { a.push(i); localStorage.setItem(SEEN, JSON.stringify(a.slice(-30))); } } catch (e) {} }
+  function seenMark() {
+    var a = seen();
+    [].forEach.call(D.querySelectorAll('#mGrid .dv-btn'), function (b) {
+      var on = a.indexOf(+b.getAttribute('data-dv')) >= 0, t = on ? '▶ 소개 영상 ✓ 봤어요' : '▶ 소개 영상';
+      if (b.textContent !== t) b.textContent = t;
+    });
+  }
   function openVideo(i) {
     var M = window.LS_M || [], m = M[i] || ['도사'], sheet = D.getElementById('sheet'), modal = D.getElementById('modal');
     if (!sheet || !modal) return;
     sheet.innerHTML = '<h2 id="mTitle" style="font-size:22px;margin:0 0 8px">' + esc(m[0]) + ' · 소개 영상</h2>' +
       '<video src="' + src(i) + '" poster="' + poster(i) + '" controls autoplay playsinline style="width:100%;max-width:360px;display:block;margin:0 auto;border-radius:16px;background:#3d0b12"></video>' +
-      '<p class="small" style="text-align:center">가상 캐릭터 · AI 생성 참고용 콘텐츠</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn" type="button" data-dv-ask="' + i + '">' + esc(m[0]) + '에게 고민 보기</button><button class="btn ghost" type="button" data-close>닫기</button></div>';
-    modal.classList.add('on');
+      '<p class="small" style="text-align:center">가상 캐릭터 · AI 생성 참고용 콘텐츠</p><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn" type="button" data-dv-ask="' + i + '">' + esc(m[0]) + '에게 고민 보기</button>' +
+      (M.length > 1 ? '<button class="btn ghost" type="button" data-dv="' + ((i + 1) % M.length) + '">다음 도사 영상 ▶</button>' : '') + '<button class="btn ghost" type="button" data-close>닫기</button></div>';
+    modal.classList.add('on'); markSeen(i); seenMark();
   }
   function addButtons() {
     [].forEach.call(D.querySelectorAll('#mGrid [data-mi]'), function (card) {
@@ -23,6 +35,7 @@
       var b = D.createElement('button'); b.type = 'button'; b.className = 'dv-btn'; b.setAttribute('data-dv', card.getAttribute('data-mi'));
       b.textContent = '▶ 소개 영상'; card.appendChild(b);
     });
+    seenMark();
   }
   function weekVideos() {
     var M = window.LS_M; if (!M) return;

@@ -3,9 +3,11 @@ import asyncio,json,sys,os,subprocess,html
 from playwright.async_api import async_playwright
 D=json.load(open('./dosa_work/dosa.json'))
 W,H,FPS,DUR=540,960,24,8.0
+# 주간 인사(선택): ./dosa_work/greet.json = {"week":"12/14~12/20","3":"인사 한 줄",...} — 없으면 기본 인사
+G=json.load(open('./dosa_work/greet.json',encoding='utf-8')) if os.path.exists('./dosa_work/greet.json') else {}
 def page(x):
     e=html.escape
-    line1=f"안녕하세요, {x['name']}입니다."
+    line1=G.get(str(x['i'])) or f"안녕하세요, {x['name']}입니다."
     line2=x['desc']
     line3="당신의 운명을 삶의 신호에서 확인하세요."
     return f"""<!doctype html><html lang=ko><meta charset=utf-8><style>
@@ -31,7 +33,7 @@ body{{background:radial-gradient(700px 520px at 50% 28%,#7a1621,#3d0b12 70%);fon
 .ai{{position:absolute;bottom:20px;left:0;right:0;text-align:center;font-size:12px;color:#fbeee299}}
 </style><body><div class=fr></div>
 <div class=top><img src="mark.png" alt="">삶의 신호 · LIFE SIGNAL</div>
-<div class=no>도사 30인 · {x['i']+1:02d}번 · {e(x['cat'])}</div>
+<div class=no>도사 30인 · {x['i']+1:02d}번 · {e(x['cat'])}{(' · 이번 주 '+e(G['week'])) if G.get('week') and str(x['i']) in G else ''}</div>
 <div class="av talking">{x['svg']}</div>
 <div class=nm>{e(x['name'])}</div>
 <div class=rl><b>{e(x['role'])}</b> · {e(x['yrs'])}</div>
@@ -40,7 +42,7 @@ body{{background:radial-gradient(700px 520px at 50% 28%,#7a1621,#3d0b12 70%);fon
 </body></html>"""
 async def one(b,x):
     f=f'./dosa_work/p{x["i"]:02d}.html'; open(f,'w',encoding='utf-8').write(page(x))
-    pg=await b.new_page(viewport={'width':W,'height':H}); await pg.goto('file://'+f); await pg.wait_for_timeout(300)
+    pg=await b.new_page(viewport={'width':W,'height':H}); await pg.goto('file://'+os.path.abspath(f)); await pg.wait_for_timeout(300)
     await pg.evaluate("document.getAnimations().forEach(a=>a.pause())")
     out=f'./dosa_work/f{x["i"]:02d}'; os.makedirs(out,exist_ok=True)
     n=int(DUR*FPS)
