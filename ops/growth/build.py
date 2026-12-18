@@ -113,6 +113,8 @@ for area, items in Q:
 fund = ''.join(f'<li><em>{n + 1}</em><b>{E(a)}</b><span>{E(b)}</span><small>GIP에서 돕는 곳: {E(c)}</small></li>' for n, (a, b, c) in enumerate(FUND))
 ir = ''.join(f'<li><label><input type="checkbox" class="ir"> {E(t)}</label></li>' for t in IR)
 org = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in ORG)
+BUND = [('ALL-CEO3', '올인원 3종', '인사·세무·안전', 179000, 250580), ('ALL-CEO6', '올인원 5종', '인사·세무·법률·받을돈·안전', 349000, 488480), ('ALL-CEOPRO', '올인원 PRO', '5종 + 조달도움', 549000, 807480)]
+bund = ''.join(f'<a class="bl" style="border-color:#0B192C;color:#0B192C" href="https://www.gipax.kr/pay/#{i}"><b>{E(n)}</b><span class="gift">{E(d)} 1년</span><small>{won(p)}</small><span class="gift">따로 사면 {won(o)}</span></a>' for i, n, d, p, o in BUND)
 bal = ''.join(f'<a class="bl" href="https://www.gipax.kr/pay/#{i}"><span class="bb">💧×{n}</span><b>물풍선 {n}개</b><small>{won(p)}</small><span class="gift">🎁 {E(g)}</span></a>' for i, n, p, g in BAL)
 
 H = f'''<!doctype html>
@@ -157,7 +159,7 @@ H = f'''<!doctype html>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="brand" href="#top" aria-label="GIP 모멘텀 처음으로"><img src="https://baroapp.kr/brand/family/gip.webp" alt="" width="38" height="38"><span><b>GIP 모멘텀</b><small>중소기업 지원 백화점</small></span></a>
-<nav class="gnb" aria-label="주 메뉴"><a href="#why">왜 백화점인가</a><a href="#road">5단 로드맵</a><a href="#model">성장 모델</a><a href="#invest">유니콘 성장 지원</a><a href="#balloon">감사 물풍선</a><a class="cta" href="#invest">투자 준비 진단</a></nav>
+<nav class="gnb" aria-label="주 메뉴"><a href="#why">왜 백화점인가</a><a href="#road">5단 로드맵</a><a href="#model">성장 모델</a><a href="#invest">유니콘 성장 지원</a><a href="#bundle">올인원 이용권</a><a href="#balloon">감사 물풍선</a><a class="cta" href="#invest">투자 준비 진단</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
@@ -205,6 +207,13 @@ H = f'''<!doctype html>
 <ul class="org">{org}</ul>
 <div class="btns"><a class="btn" href="mailto:news@dailypress.co.kr?subject=%5BGIP%20%EB%AA%A8%EB%A9%98%ED%85%80%5D%20%ED%88%AC%EC%9E%90%20%EC%A4%80%EB%B9%84%20%EC%83%81%EB%8B%B4">투자 준비 상담 신청</a><a class="btn line" href="https://www.gipax.kr/unicorn/">유니콘패스 보기</a></div>
 <p class="disc">GIP·지팍스는 투자중개업자·투자자문업자가 아니며, 특정 투자자를 알선하거나 투자를 권유하지 않습니다. 투자 유치는 회사가 직접 공식 기관·등록된 투자사와 진행하며, 진단 결과는 준비 상태를 스스로 점검하는 참고용입니다. 투자 성공이나 기업가치를 약속하지 않습니다.</p>
+</div></section>
+
+<section class="s" id="bundle"><div class="w">
+<h2>작은 회사 올인원 이용권 — 한 번 결제로 1년</h2>
+<p class="lead">인사·세무·법률·받을돈·안전·조달을 홈마다 따로 결제하지 않아도 됩니다. 자주 함께 쓰는 연간 이용권을 묶었습니다.</p>
+<div class="bls" style="grid-template-columns:repeat(3,minmax(0,1fr))">{bund}</div>
+<p class="note">각 홈의 업무 대행(노무·세무·법률·추심·투찰·안전관리)은 포함하지 않으며, 스스로 처리하도록 돕는 서식·도구·업데이트 이용권입니다. 부가세 포함.</p>
 </div></section>
 
 <section class="s bal" id="balloon"><div class="w">
