@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>받을돈 지킴이 — 외상값 시효 계산·미수금 장부·독촉 문자 | GIP</title>
+<meta name="description" content="외상값도 시간이 지나면 받을 권리가 사라집니다. 소멸시효가 며칠 남았는지 바로 계산하고, 거래처별 미수금 장부와 단계별 독촉 문자·내용증명·지급명령 순서까지 안내합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="받을돈 지킴이 — 외상값, 시효 끝나기 전에">
+<meta property="og:description" content="소멸시효 계산, 미수금 장부, 단계별 독촉, 3개월 현금흐름 예보.">
+<meta property="og:url" content="https://www.gipax.kr/baddon/">
+<link rel="canonical" href="https://www.gipax.kr/baddon/">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&display=swap">
+<style>
+:root{--bg:#F2F4F1;--ink:#1E2522;--sub:#56615B;--rule:#CDD5CF;--hot:#D9480F;--warm:#E8A33D;--safe:#2B8A3E;--white:#FFFFFF;--deep:#1E2522}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Gothic A1",system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+a{color:var(--safe)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+header.top{position:sticky;top:0;z-index:40;background:var(--deep);color:#fff}
+header.top .w{display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand img{width:34px;height:34px;background:#F2F4F1;border-radius:50%;padding:2px}
+.brand b{font-size:19px;font-weight:900;letter-spacing:-.03em}
+nav.gnb{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+nav.gnb a{padding:8px 10px;color:#DDE3DF;text-decoration:none;font-size:14px;font-weight:500;border-radius:6px}
+nav.gnb a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav.gnb a.cta{background:var(--hot);color:#fff;font-weight:700}
+@media(max-width:860px){nav.gnb a:not(.cta){display:none}}
+h1,h2,h3{margin:0;line-height:1.2;letter-spacing:-.035em}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:900}
+.lead{color:var(--sub);max-width:58ch;margin:10px 0 0}
+section.s{padding:76px 0}
+section.s.alt{background:#fff}
+/* hero: the countdown is the signature */
+.hero{background:var(--deep);color:#fff;padding:44px 0 56px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+@media(max-width:940px){.hero .w{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,4.4vw,54px);font-weight:900}
+.hero p{color:#C9D2CC;font-size:17px;max-width:40ch;margin:16px 0 0}
+.clockbox{background:#28312D;border-radius:14px;padding:24px}
+.clockbox label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#B8C3BC;margin-bottom:12px}
+.clockbox select,.clockbox input{font:500 16px "Gothic A1",sans-serif;padding:10px 12px;border-radius:8px;border:1px solid #46524C;background:#1E2522;color:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.dday{font-size:clamp(64px,10vw,124px);font-weight:900;letter-spacing:-.06em;line-height:.95;margin:8px 0 4px}
+.dday.safe{color:#8CE99A}.dday.warm{color:var(--warm)}.dday.hot{color:#FF8A4C}.dday.dead{color:#ADB5BD;text-decoration:line-through}
+.dinfo{font-size:15px;color:#DDE3DF}
+.bar{height:12px;border-radius:999px;background:#3A4540;margin:16px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8CE99A,#E8A33D 70%,#FF6B2C);transition:width .4s}
+.bar-l{display:flex;justify-content:space-between;font-size:12px;color:#9AA7A0}
+.tip{margin-top:14px;font-size:14px;color:#DDE3DF;border-top:1px solid #46524C;padding-top:12px}
+.tip b{color:#fff}
+/* ledger */
+.lg-form{display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1.6fr auto;gap:10px;margin-top:26px;align-items:end}
+.lg-form>*{min-width:0}@media(max-width:900px){.lg-form{grid-template-columns:1fr 1fr}}@media(max-width:560px){.lg-form{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--sub)}
+label.f input,label.f select,label.f textarea{font:500 15px "Gothic A1",sans-serif;padding:10px 12px;border-radius:8px;border:1px solid var(--rule);background:#fff;color:var(--ink);min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--ink);color:#fff;font:700 15px "Gothic A1",sans-serif;cursor:pointer;text-decoration:none}
+.btn.hot{background:var(--hot)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.sum{display:flex;gap:28px;flex-wrap:wrap;margin:26px 0 12px;font-size:14px;color:var(--sub)}
+.sum b{display:block;font-size:26px;color:var(--ink);font-weight:900;letter-spacing:-.03em}
+.sum .h b{color:var(--hot)}
+.tbl{overflow-x:auto;background:#fff;border-radius:10px;border:1px solid var(--rule)}
+table.lg{width:100%;border-collapse:collapse;font-size:14.5px;min-width:760px}
+table.lg th{text-align:left;font-size:12.5px;color:var(--sub);font-weight:700;padding:10px 12px;border-bottom:2px solid var(--ink)}
+table.lg td{padding:11px 12px;border-bottom:1px solid var(--rule)}
+table.lg td.n{text-align:right;font-weight:700}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.p-safe{background:#E3F4E6;color:#1F6E31}.p-warm{background:#FFF1D6;color:#8A5300}.p-hot{background:#FFE4D6;color:#A6350A}.p-dead{background:#E9ECEF;color:#495057}
+table.lg button{font:600 13px "Gothic A1",sans-serif;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:5px 8px;cursor:pointer}
+.empty{padding:28px;text-align:center;color:var(--sub)}
+.lg-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+/* steps: real sequence */
+ol.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s}
+ol.steps li{counter-increment:s;padding:20px 18px 20px 0;border-top:6px solid var(--rule);position:relative}
+ol.steps li:nth-child(1){border-color:#8CE99A}ol.steps li:nth-child(2){border-color:#D3E07A}ol.steps li:nth-child(3){border-color:var(--warm)}ol.steps li:nth-child(4){border-color:#F0803C}ol.steps li:nth-child(5){border-color:var(--hot)}
+ol.steps li::before{content:counter(s);font-weight:900;font-size:30px;display:block;line-height:1;margin-bottom:8px}
+ol.steps h3{font-size:17px}
+ol.steps p{font-size:14px;color:var(--sub);margin:6px 0 0}
+@media(max-width:900px){ol.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){ol.steps{grid-template-columns:1fr}}
+/* message templates */
+.msg{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;margin-top:28px}
+@media(max-width:820px){.msg{grid-template-columns:1fr}}
+.msg-l{display:flex;flex-direction:column;gap:8px}
+.msg-l button{text-align:left;font:600 15px "Gothic A1",sans-serif;padding:14px;border:2px solid var(--rule);background:#fff;border-radius:10px;cursor:pointer;color:var(--ink)}
+.msg-l button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+.msg-l button small{display:block;font-weight:400;font-size:12.5px;opacity:.75}
+.bubble{background:#fff;border:1px solid var(--rule);border-radius:16px 16px 16px 4px;padding:20px;white-space:pre-wrap;font-size:15.5px;min-height:180px}
+/* cash */
+.cash{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;margin-top:28px}
+@media(max-width:820px){.cash{grid-template-columns:1fr}}
+.bars{display:flex;align-items:flex-end;gap:18px;height:220px;padding:0 6px;border-bottom:2px solid var(--ink)}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.bars i{display:block;width:100%;border-radius:6px 6px 0 0;background:var(--safe);min-height:2px}
+.bars i.neg{background:var(--hot)}
+.bars span{font-size:13px;font-weight:700}
+.bars-x{display:flex;gap:18px;padding:6px 6px 0;font-size:13px;color:var(--sub)}
+.bars-x span{flex:1;text-align:center}
+.info2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+@media(max-width:820px){.info2{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:10px;padding:24px;border:1px solid var(--rule)}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0 0 10px;color:var(--sub)}
+form.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+form.ask .full{grid-column:1/-1}
+@media(max-width:640px){form.ask{grid-template-columns:1fr}}
+.chk{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
+footer.ft{background:var(--deep);color:#AEB9B2;padding:36px 0 60px;font-size:13px}
+footer.ft a{color:#DDE3DF}
+footer.ft b{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="w">
+<a class="brand" href="#top" aria-label="받을돈 지킴이 처음으로"><img src="mark.svg" alt="" width="34" height="34"><b>받을돈 지킴이</b></a>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">시효 계산</a><a href="#ledger">미수금 장부</a><a href="#steps">받는 순서</a><a href="#msg">독촉 문자</a><a href="#cash">현금흐름</a><a class="cta" href="#ask">무료 상담</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="w">
+<div>
+<h1>외상값도<br>시간이 지나면<br>못 받습니다</h1>
+<p>음식·숙박 대금은 1년, 물건값은 3년이 지나면 받을 권리가 사라질 수 있습니다. 받기로 한 날만 넣으면 남은 날짜가 바로 보입니다.</p>
+</div>
+<div class="clockbox" aria-label="소멸시효 계산기">
+<label>어떤 돈인가요?<select id="c-kind">
+<option value="1">음식·숙박·오락 이용 대금 (1년)</option>
+<option value="3" selected>상인이 판 물건 대금 (3년)</option>
+<option value="3b">공사·도급 대금 (3년)</option>
+<option value="5">그 밖의 상거래 대금 (5년)</option>
+<option value="10">개인 간 빌려준 돈 (10년)</option>
+<option value="10j">판결·지급명령으로 확정된 돈 (10년)</option>
+</select></label>
+<div class="row2">
+<label>받기로 한 날<input type="date" id="c-due"></label>
+<label>금액(원)<input id="c-amt" inputmode="numeric" placeholder="예) 3,200,000"></label>
+</div>
+<div class="dday" id="c-d" aria-live="polite">-</div>
+<div class="dinfo" id="c-info"></div>
+<div class="bar" aria-hidden="true"><i id="c-bar"></i></div>
+<div class="bar-l"><span id="c-from"></span><span id="c-to"></span></div>
+<p class="tip" id="c-tip"></p>
+</div>
+</div></section>
+
+<section class="s" id="ledger"><div class="w">
+<h2>거래처별 미수금 장부</h2>
+<p class="lead">급한 것부터 위로 올라옵니다. 장부는 이 기기의 브라우저에만 저장되고 서버로 보내지 않습니다.</p>
+<form class="lg-form" id="lg-f">
+<label class="f">거래처<input id="l-who" required placeholder="예) 동네마트"></label>
+<label class="f">금액(원)<input id="l-amt" required inputmode="numeric"></label>
+<label class="f">받기로 한 날<input id="l-due" type="date" required></label>
+<label class="f">종류<select id="l-kind"><option value="3">물건 대금 (3년)</option><option value="1">음식·숙박 대금 (1년)</option><option value="3b">공사·도급 대금 (3년)</option><option value="5">그 밖의 상거래 (5년)</option><option value="10">빌려준 돈 (10년)</option></select></label>
+<button class="btn" type="submit">장부에 넣기</button>
+</form>
+<div class="sum"><div>받을 돈 합계<b id="s-all">0원</b></div><div class="h">연체 중<b id="s-late">0원</b></div><div class="h">시효 6개월 안<b id="s-soon">0건</b></div></div>
+<div class="tbl"><table class="lg"><thead><tr><th>거래처</th><th style="text-align:right">금액</th><th>받기로 한 날</th><th>연체</th><th>시효까지</th><th>다음 할 일</th><th></th></tr></thead><tbody id="lg-b"></tbody></table></div>
+<div class="lg-act"><button class="btn ghost" type="button" id="lg-csv">엑셀용 CSV 내려받기</button><button class="btn ghost" type="button" id="lg-demo">예시 3건 넣어 보기</button></div>
+</div></section>
+
+<section class="s alt" id="steps"><div class="w">
+<h2>받는 순서는 이렇게</h2>
+<p class="lead">앞 단계에서 해결되면 멈추면 됩니다. 시효가 6개월도 안 남았다면 바로 3단계로 가세요.</p>
+<ol class="steps">
+<li><h3>정중한 안내</h3><p>받기로 한 날 다음 날 문자 한 통. 깜빡한 경우가 가장 많습니다.</p></li>
+<li><h3>날짜를 정한 독촉</h3><p>2~4주 뒤에도 안 들어오면 언제까지 보내 달라고 날짜를 못 박습니다.</p></li>
+<li><h3>내용증명</h3><p>보낸 사실과 내용이 기록에 남습니다. 시효를 6개월 늦추지만, 그 안에 4단계를 해야 효력이 이어집니다. <a href="https://www.gipax.kr/hellawyer/">헬로법 무료 서식</a></p></li>
+<li><h3>지급명령</h3><p>법원에 가지 않고 <a href="https://ecfs.scourt.go.kr" target="_blank" rel="noopener">전자소송</a>으로 신청합니다. 상대가 2주 안에 이의하지 않으면 확정되고 시효는 10년이 됩니다.</p></li>
+<li><h3>강제집행</h3><p>확정된 지급명령으로 통장·물건을 압류합니다. 여기부터는 변호사·법무사와 상의하세요.</p></li>
+</ol>
+</div></section>
+
+<section class="s" id="msg"><div class="w">
+<h2>독촉 문자, 관계는 지키면서</h2>
+<p class="lead">장부에서 거래처를 고르면 이름·금액·날짜가 채워집니다. 욕설·협박·밤늦은 연락은 오히려 법적 문제가 됩니다.</p>
+<div class="msg">
+<div class="msg-l" id="m-list">
+<button type="button" aria-pressed="true" data-k="0">1단계 · 안내<small>받기로 한 날 다음 날</small></button>
+<button type="button" aria-pressed="false" data-k="1">2단계 · 날짜 확인<small>2~4주 연체</small></button>
+<button type="button" aria-pressed="false" data-k="2">3단계 · 마지막 요청<small>내용증명 보내기 전</small></button>
+<label class="f">장부의 거래처<select id="m-who"><option value="">직접 입력</option></select></label>
+</div>
+<div><div class="bubble" id="m-text" aria-live="polite"></div><div class="lg-act"><button class="btn hot" type="button" id="m-copy">문자 복사</button></div></div>
+</div>
+</div></section>
+
+<section class="s alt" id="cash"><div class="w">
+<h2>3개월 통장 예보</h2>
+<p class="lead">장부의 받을 돈이 제때 들어온다고 볼 때와, 연체분이 안 들어온다고 볼 때를 비교합니다.</p>
+<div class="cash">
+<div style="display:flex;flex-direction:column;gap:12px">
+<label class="f">지금 통장 잔고(원)<input id="k-now" inputmode="numeric" value="5000000"></label>
+<label class="f">한 달 고정 지출(인건비·임대료 등, 원)<input id="k-out" inputmode="numeric" value="4000000"></label>
+<label class="f">장부 밖 한 달 평균 입금(원)<input id="k-in" inputmode="numeric" value="3500000"></label>
+<label class="chk"><input type="checkbox" id="k-pess"> 연체 중인 돈은 안 들어온다고 보기</label>
+</div>
+<div><div class="bars" id="k-bars" aria-label="월말 잔고 예상 막대그래프"></div><div class="bars-x" id="k-x"></div><p class="lead" id="k-say"></p></div>
+</div>
+</div></section>
+
+<section class="s" id="more"><div class="w">
+<h2>떼일 걱정을 줄이는 제도</h2>
+<div class="info2">
+<div class="card"><h3>매출채권보험</h3><p>외상으로 팔았는데 거래처 부도 등으로 못 받으면 손실 일부를 신용보증기금이 보상하는 공적 보험입니다. 지자체가 보험료 일부를 지원하는 해도 있습니다.</p><p><a href="https://www.kodit.co.kr" target="_blank" rel="noopener">신용보증기금 매출채권보험 알아보기</a> · 정부 지원은 <a href="https://bojo24.co.kr/">보조24</a>·<a href="https://policyfund.co.kr/">정책자금</a>에서 확인</p></div>
+<div class="card"><h3>받을돈 지킴이가 하지 않는 일</h3><p>돈을 대신 받아 주는 채권 추심은 허가받은 신용정보회사만 할 수 있습니다. 받을돈 지킴이는 사장님이 직접 받도록 계산·기록·문서 준비를 돕습니다.</p><p>법률 판단이 필요하면 대한법률구조공단 <a href="tel:132">☎132</a>(무료 상담)</p></div>
+</div>
+</div></section>
+
+<section class="s alt" id="ask"><div class="w">
+<h2>무료 상담 신청</h2>
+<p class="lead">보내기를 누르면 메일 프로그램이 열립니다. 전화 <a href="tel:0227833114">02-783-3114</a></p>
+<form class="ask" id="ask-f">
+<label class="f">이름·회사명<input id="a-name" required autocomplete="organization"></label>
+<label class="f">연락처<input id="a-tel" required autocomplete="tel" inputmode="tel"></label>
+<label class="f">미수금 규모<select id="a-size"><option>500만 원 미만</option><option>500만~3천만 원</option><option>3천만 원 이상</option></select></label>
+<label class="f">거래처 수<select id="a-cnt"><option>1~5곳</option><option>6~20곳</option><option>21곳 이상</option></select></label>
+<label class="f full">상황<textarea id="a-msg" rows="4"></textarea></label>
+<label class="chk full"><input type="checkbox" id="a-ok" required> 상담을 위해 이름·연락처를 받는 데 동의합니다(상담 후 3개월 뒤 삭제).</label>
+<div class="full"><button class="btn hot" type="submit">상담 신청 보내기</button></div>
+</form>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<b>받을돈 지킴이</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+받을돈 지킴이는 채권추심 회사나 법률 사무소가 아닙니다. 소멸시효는 일반 기준이며, 상대가 빚을 인정했거나 일부를 갚은 경우 등에는 달라집니다. 개별 사건은 변호사·법무사·대한법률구조공단에 확인하세요.
+</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(v){v=String(v||'').replace(/[^\d]/g,'');return v?+v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function dot(d){return d.getFullYear()+'.'+(d.getMonth()+1)+'.'+d.getDate()}
+var T=new Date();T.setHours(0,0,0,0);
+var YRS={'1':1,'3':3,'3b':3,'5':5,'10':10,'10j':10};
+var LAW={'1':'민법 제164조','3':'민법 제163조','3b':'민법 제163조','5':'상법 제64조','10':'민법 제162조','10j':'민법 제165조'};
+function exp(due,k){var e=new Date(due);e.setFullYear(e.getFullYear()+YRS[k]);return e}
+function left(due,k){return Math.round((exp(due,k)-T)/864e5)}
+// 시효 시계
+var d0=new Date(T);d0.setMonth(d0.getMonth()-26);$('c-due').value=iso(d0);
+function clock(){
+ var k=$('c-kind').value,due=new Date($('c-due').value),D=$('c-d');
+ if(isNaN(due)){D.textContent='-';return}
+ due.setHours(0,0,0,0);var e=exp(due,k),L=Math.round((e-T)/864e5),tot=Math.round((e-due)/864e5),used=Math.min(Math.max((T-due)/864e5/tot,0),1);
+ var amt=n($('c-amt').value);
+ D.className='dday '+(L<0?'dead':L<=180?'hot':L<=365?'warm':'safe');
+ D.textContent=L<0?'시효 지남':L===0?'D-DAY':'D-'+L.toLocaleString();
+ $('c-info').textContent=(L<0?dot(e)+'에 시효가 지났을 수 있습니다':dot(e)+'까지 '+(amt?won(amt)+'을 ':'')+'받을 권리가 이어집니다')+' ('+LAW[k]+', '+YRS[k]+'년)';
+ $('c-bar').style.width=(used*100)+'%';$('c-from').textContent=dot(due);$('c-to').textContent=dot(e);
+ $('c-tip').innerHTML=L<0?'<b>포기하기 전에</b> 상대가 그동안 일부를 갚았거나 빚을 인정한 적이 있다면 그날부터 다시 셉니다. 기록을 모아 대한법률구조공단(☎132)에 물어보세요.':L<=180?'<b>지금 바로 움직이세요.</b> 내용증명만으로는 6개월 안에 지급명령·소송을 내야 시효가 멈춥니다. 지급명령은 전자소송으로 신청할 수 있습니다.':'<b>시효를 다시 시작하게 하는 방법</b> 상대가 일부라도 갚거나, 빚이 있다는 확인서·문자를 남기면 그날부터 다시 셉니다.';
+}
+['c-kind','c-due','c-amt'].forEach(function(i){$(i).addEventListener('input',clock);$(i).addEventListener('change',clock)});clock();
+// 장부
+var KEY='baddon-ledger-v1',L=[];
+try{L=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){L=[]}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(L))}catch(e){}}
+function stat(r){var due=new Date(r.due);due.setHours(0,0,0,0);var late=Math.round((T-due)/864e5),lf=left(due,r.kind);
+ var next,cls;
+ if(lf<0){next='시효 지남 · 상담 필요';cls='p-dead'}
+ else if(lf<=180){next='지급명령 신청';cls='p-hot'}
+ else if(late<=0){next='받기로 한 날 기다림';cls='p-safe'}
+ else if(late<=14){next='1단계 안내 문자';cls='p-safe'}
+ else if(late<=45){next='2단계 날짜 확인';cls='p-warm'}
+ else if(late<=90){next='3단계 마지막 요청';cls='p-warm'}
+ else{next='내용증명 보내기';cls='p-hot'}
+ return {late:late,lf:lf,next:next,cls:cls}}
+function render(){
+ var rows=L.map(function(r,i){return {r:r,i:i,s:stat(r)}}).sort(function(a,b){return a.s.lf-b.s.lf});
+ var all=0,late=0,soon=0;rows.forEach(function(x){all+=x.r.amt;if(x.s.late>0)late+=x.r.amt;if(x.s.lf>=0&&x.s.lf<=180)soon++});
+ $('s-all').textContent=won(all);$('s-late').textContent=won(late);$('s-soon').textContent=soon+'건';
+ $('lg-b').innerHTML=rows.length?rows.map(function(x){return '<tr><td>'+esc(x.r.who)+'</td><td class="n">'+won(x.r.amt)+'</td><td>'+esc(x.r.due.replace(/-/g,'.'))+'</td><td>'+(x.s.late>0?x.s.late+'일':'-')+'</td><td>'+(x.s.lf<0?'지남':x.s.lf.toLocaleString()+'일')+'</td><td><span class="pill '+x.s.cls+'">'+x.s.next+'</span></td><td><button type="button" data-del="'+x.i+'" aria-label="'+esc(x.r.who)+' 삭제">삭제</button></td></tr>'}).join(''):'<tr><td colspan="7" class="empty">아직 장부가 비어 있습니다. 위에서 첫 거래처를 넣어 보세요.</td></tr>';
+ var sel=$('m-who'),cur=sel.value;sel.innerHTML='<option value="">직접 입력</option>'+L.map(function(r,i){return '<option value="'+i+'">'+esc(r.who)+' · '+won(r.amt)+'</option>'}).join('');sel.value=cur&&L[cur]?cur:'';
+ msg();cash();
+}
+$('lg-f').addEventListener('submit',function(e){e.preventDefault();L.push({who:$('l-who').value.trim(),amt:n($('l-amt').value),due:$('l-due').value,kind:$('l-kind').value});save();this.reset();render()});
+$('lg-b').addEventListener('click',function(e){var i=e.target.getAttribute('data-del');if(i!==null){L.splice(+i,1);save();render()}});
+$('lg-demo').addEventListener('click',function(){function ago(d){var x=new Date(T);x.setDate(x.getDate()-d);return iso(x)}L.push({who:'예시) 동네마트',amt:1850000,due:ago(20),kind:'3'},{who:'예시) 단골 회식',amt:420000,due:ago(230),kind:'1'},{who:'예시) 인테리어 하도급',amt:7600000,due:ago(95),kind:'3b'});save();render()});
+$('lg-csv').addEventListener('click',function(){var c='\ufeff거래처,금액,받기로 한 날,연체일,시효까지(일),다음 할 일\n'+L.map(function(r){var s=stat(r);return ['"'+r.who.replace(/"/g,'""')+'"',r.amt,r.due,Math.max(s.late,0),s.lf,s.next].join(',')}).join('\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));a.download='미수금장부_'+iso(T)+'.csv';a.click()});
+// 문자
+var MK=0,MS=[
+'{who} 사장님, 안녕하세요. {me}입니다.\n{due}에 받기로 한 대금 {amt}이 아직 확인되지 않아 연락드립니다. 혹시 이미 보내셨다면 이 문자는 넘겨 주세요.\n편하실 때 입금 부탁드립니다. 감사합니다.',
+'{who} 사장님, {me}입니다.\n{due} 받기로 한 {amt}이 아직 들어오지 않았습니다. 사정이 있으시면 말씀해 주세요. 나눠서 보내셔도 괜찮습니다.\n{deadline}까지 입금 또는 입금 예정일을 알려 주시면 감사하겠습니다.',
+'{who} 사장님, {me}입니다.\n{due} 받기로 한 {amt}을 여러 번 요청드렸으나 아직 받지 못했습니다.\n{deadline}까지 입금이 확인되지 않으면 부득이 내용증명을 보내고 법적 절차(지급명령)를 진행하겠습니다. 원만히 마무리되기를 바랍니다.'];
+function msg(){var i=$('m-who').value,r=i!==''?L[+i]:null,dl=new Date(T);dl.setDate(dl.getDate()+7);
+ var t=MS[MK].replace(/{who}/g,r?r.who.replace(/^예시\) /,''):'(거래처)').replace(/{me}/g,'(우리 가게 이름)').replace(/{due}/g,r?r.due.replace(/-/g,'.'):'(받기로 한 날)').replace(/{amt}/g,r?won(r.amt):'(금액)').replace(/{deadline}/g,(dl.getMonth()+1)+'월 '+dl.getDate()+'일');
+ $('m-text').textContent=t}
+[].forEach.call(document.querySelectorAll('#m-list button'),function(b){b.addEventListener('click',function(){MK=+b.getAttribute('data-k');[].forEach.call(document.querySelectorAll('#m-list button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});msg()})});
+$('m-who').addEventListener('change',msg);
+$('m-copy').addEventListener('click',function(){var b=this,t=$('m-text').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='복사했습니다'},function(){b.textContent='복사하지 못했습니다'});setTimeout(function(){b.textContent='문자 복사'},2000)});
+// 현금흐름
+function cash(){
+ var bal=n($('k-now').value),out=n($('k-out').value),inc=n($('k-in').value),pess=$('k-pess').checked,vals=[],labs=[];
+ for(var m=0;m<3;m++){var s=new Date(T.getFullYear(),T.getMonth()+m,1),e=new Date(T.getFullYear(),T.getMonth()+m+1,1),get=0;
+  L.forEach(function(r){var d=new Date(r.due);d.setHours(0,0,0,0);if(d<T){if(m===0&&!pess)get+=r.amt}else if(d>=s&&d<e)get+=r.amt});
+  bal=bal+inc+get-out;vals.push(bal);labs.push((s.getMonth()+1)+'월 말')}
+ var mx=Math.max.apply(null,vals.map(Math.abs).concat([1]));
+ $('k-bars').innerHTML=vals.map(function(v){return '<div><span>'+(v<0?'−':'')+Math.round(Math.abs(v)/10000).toLocaleString()+'만</span><i class="'+(v<0?'neg':'')+'" style="height:'+Math.max(Math.abs(v)/mx*85,1)+'%"></i></div>'}).join('');
+ $('k-x').innerHTML=labs.map(function(l){return '<span>'+l+'</span>'}).join('');
+ var neg=vals.findIndex(function(v){return v<0});
+ $('k-say').textContent=neg<0?'세 달 동안 잔고가 바닥나지 않는 흐름입니다.':labs[neg]+'에 잔고가 모자랄 수 있습니다. 연체 거래처부터 받는 순서를 앞당기세요.';
+}
+['k-now','k-out','k-in','k-pess'].forEach(function(i){$(i).addEventListener('input',cash);$(i).addEventListener('change',cash)});
+render();
+$('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n미수금 규모: '+$('a-size').value+'\n거래처 수: '+$('a-cnt').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[받을돈 지킴이] 상담 신청')+'&body='+encodeURIComponent(b)});
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+</body>
+</html>
