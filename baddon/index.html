@@ -9,6 +9,11 @@
 <meta property="og:title" content="받을돈 지킴이 — 외상값, 시효 끝나기 전에">
 <meta property="og:description" content="소멸시효 계산, 미수금 장부, 단계별 독촉, 3개월 현금흐름 예보.">
 <meta property="og:url" content="https://www.gipax.kr/baddon/">
+<meta property="og:image" content="https://www.gipax.kr/baddon/mark-512.png">
+<meta property="og:site_name" content="GIP 지팍스">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B192C">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "받을돈 지킴이", "url": "https://www.gipax.kr/baddon/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "외상값 장부, 소멸시효 시계, 독촉 문자·청구서·내용증명 초안, 지급명령 비용 계산까지 받을 돈 관리 도구.", "inLanguage": "ko", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "지팍스", "url": "https://www.gipax.kr/", "telephone": "02-783-3114"}}</script>
 <link rel="canonical" href="https://www.gipax.kr/baddon/">
 <link rel="icon" type="image/png" href="mark.png"><link rel="apple-touch-icon" href="mark-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -511,7 +516,7 @@ function li(){var a=n($('li-a').value),d=day($('li-d').value),t=day($('li-t').va
  $('li-o').textContent=won(v);$('li-why').innerHTML=['받기로 한 다음 날부터 '+days+'일 × 연 '+r+'%','원금과 합치면 '+won(a+v),'지급명령·소송에서는 정해진 시점 뒤로 연 12%(소송촉진법)가 붙을 수 있습니다. 같은 기간을 12%로 보면 '+won(v12)+'입니다.','청구서에 적을 이율은 약정이 있으면 약정 이율, 없으면 상거래 6%·개인 5%가 기본입니다.'].map(function(x){return '<li>'+x+'</li>'}).join('')}
 ['li-a','li-d','li-t','li-r','li-c'].forEach(function(i){$(i).addEventListener('input',li);$(i).addEventListener('change',li)});li();
 // 5 지급명령 비용
-function pf(){var a=n($('pf-a').value),s;if(a<1e7)s=a*0.005;else if(a<1e8)s=a*0.0045+5000;else if(a<1e9)s=a*0.004+55000;else s=a*0.0035+555000;s=Math.max(s,1000);var pm=Math.max(Math.floor(s/10/100)*100,1000);
+function pf(){var a=n($('pf-a').value),s;if(a<1e7)s=a*50/1e4;else if(a<1e8)s=a*45/1e4+5000;else if(a<1e9)s=a*40/1e4+55000;else s=a*35/1e4+555000;s=Math.round(s*100)/100;s=Math.max(s,1000);var pm=Math.max(Math.floor(s/10/100)*100,1000);
  $('pf-o').textContent=won(pm);$('pf-why').innerHTML=['소송 인지액 '+won(Math.floor(s/100)*100)+'의 10분의 1을 붙입니다(민사소송 등 인지법 제7조).','전자소송으로 내면 인지액이 더 줄어들 수 있습니다.','송달료는 상대방 '+(n($('pf-n').value)||1)+'명마다 6회분을 따로 냅니다(단가는 법원 안내 확인).',a<=3e7?'3천만 원 이하라 상대가 이의하면 소액사건 절차로 넘어갑니다.':'상대가 이의하면 정식 소송으로 넘어가고, 그때 나머지 인지액(10분의 9)을 더 냅니다.','비용은 상대가 부담하라고 함께 청구할 수 있습니다(독촉절차비용).'].map(function(x){return '<li>'+x+'</li>'}).join('')}
 ['pf-a','pf-n'].forEach(function(i){$(i).addEventListener('input',pf)});pf();
 // 6 조기 할인
