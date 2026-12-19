@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19 01:59",
- "fail": 1,
+ "at": "2026-12-19 09:14",
+ "fail": 0,
  "homes": {
   "insa": [
    {
@@ -594,8 +594,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→32곳 배너→AI 100→안내 데스크",
-    "ok": false,
-    "info": "aw→없음 배너→없음/gip-ai100 ai→gip-desk"
+    "ok": true,
+    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
    },
    {
     "n": 100,
