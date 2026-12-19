@@ -1,0 +1,466 @@
+{
+ "categories": [
+  {
+   "id": "drama",
+   "ko": "K-드라마",
+   "en": "K-Drama",
+   "gip": [
+    [
+     "다국어 영상",
+     "https://www.gipax.kr/dub"
+    ],
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "kpop",
+   "ko": "K-팝",
+   "en": "K-Pop",
+   "gip": [
+    [
+     "크리에이터스쿨",
+     "https://www.gipax.kr/creator"
+    ],
+    [
+     "다국어 영상",
+     "https://www.gipax.kr/dub"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "film",
+   "ko": "K-영화",
+   "en": "K-Film",
+   "gip": [
+    [
+     "다국어 영상",
+     "https://www.gipax.kr/dub"
+    ],
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "variety",
+   "ko": "K-예능",
+   "en": "K-Variety",
+   "gip": [
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "크리에이터스쿨",
+     "https://www.gipax.kr/creator"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "webtoon",
+   "ko": "K-웹툰",
+   "en": "K-Webtoon",
+   "gip": [
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "마이이북스토어",
+     "https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "books",
+   "ko": "K-문학",
+   "en": "K-Books",
+   "gip": [
+    [
+     "마이이북스토어",
+     "https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어"
+    ],
+    [
+     "사장님 공부방",
+     "https://www.gipax.kr/ceoclass/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "music",
+   "ko": "국악·K-클래식",
+   "en": "Korean Traditional & Classical Music",
+   "gip": [
+    [
+     "크리에이터스쿨",
+     "https://www.gipax.kr/creator"
+    ],
+    [
+     "다국어 영상",
+     "https://www.gipax.kr/dub"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "food",
+   "ko": "K-푸드",
+   "en": "K-Food",
+   "gip": [
+    [
+     "수출길",
+     "https://www.gipax.kr/export/"
+    ],
+    [
+     "함께사요",
+     "https://www.gipax.kr/together/"
+    ],
+    [
+     "남는장사",
+     "https://www.gipax.kr/margin/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "drinks",
+   "ko": "K-음료·전통주",
+   "en": "K-Drinks",
+   "gip": [
+    [
+     "수출길",
+     "https://www.gipax.kr/export/"
+    ],
+    [
+     "재고현금",
+     "https://www.gipax.kr/stock/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "beauty",
+   "ko": "K-뷰티",
+   "en": "K-Beauty",
+   "gip": [
+    [
+     "뷰티수출관",
+     "https://www.gipax.kr/kbeauty"
+    ],
+    [
+     "수출길",
+     "https://www.gipax.kr/export/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "fashion",
+   "ko": "K-패션",
+   "en": "K-Fashion",
+   "gip": [
+    [
+     "수출길",
+     "https://www.gipax.kr/export/"
+    ],
+    [
+     "평판도움",
+     "https://www.gipax.kr/review/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "design",
+   "ko": "K-디자인",
+   "en": "K-Design",
+   "gip": [
+    [
+     "AI 웹스튜디오",
+     "https://bizauto.co.kr/#webmall"
+    ],
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "art",
+   "ko": "K-아트",
+   "en": "K-Art",
+   "gip": [
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "다국어 영상",
+     "https://www.gipax.kr/dub"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "heritage",
+   "ko": "K-문화유산",
+   "en": "K-Heritage",
+   "gip": [
+    [
+     "키즈머니",
+     "https://kidsmoneyai.com/"
+    ],
+    [
+     "마이이북스토어",
+     "https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "travel",
+   "ko": "K-여행",
+   "en": "K-Travel",
+   "gip": [
+    [
+     "K-메디투어",
+     "https://www.gipax.kr/meditour"
+    ],
+    [
+     "바로앱",
+     "https://baroapp.kr/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "medical",
+   "ko": "K-의료·웰니스",
+   "en": "K-Medical",
+   "gip": [
+    [
+     "K-메디투어",
+     "https://www.gipax.kr/meditour"
+    ],
+    [
+     "뷰티수출관",
+     "https://www.gipax.kr/kbeauty"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "games",
+   "ko": "K-게임·e스포츠",
+   "en": "K-Games",
+   "gip": [
+    [
+     "바로앱",
+     "https://baroapp.kr/"
+    ],
+    [
+     "키즈머니",
+     "https://kidsmoneyai.com/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "sports",
+   "ko": "K-스포츠",
+   "en": "K-Sports",
+   "gip": [
+    [
+     "크리에이터스쿨",
+     "https://www.gipax.kr/creator"
+    ],
+    [
+     "안전도움",
+     "https://www.gipax.kr/safety/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "tech",
+   "ko": "K-테크",
+   "en": "K-Tech",
+   "gip": [
+    [
+     "GIP-AITX",
+     "https://www.gipax.kr/"
+    ],
+    [
+     "인텔코어",
+     "https://intelcore.kr/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "startup",
+   "ko": "K-스타트업",
+   "en": "K-Startup",
+   "gip": [
+    [
+     "AI 창업스쿨",
+     "https://www.gipax.kr/academy/"
+    ],
+    [
+     "정책자금",
+     "https://policyfund.co.kr/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "brands",
+   "ko": "K-브랜드",
+   "en": "K-Brands",
+   "gip": [
+    [
+     "수출길",
+     "https://www.gipax.kr/export/"
+    ],
+    [
+     "평판도움",
+     "https://www.gipax.kr/review/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "character",
+   "ko": "K-캐릭터·애니",
+   "en": "K-Character",
+   "gip": [
+    [
+     "콘텐츠팩토리",
+     "https://www.gipax.kr/content"
+    ],
+    [
+     "키즈머니",
+     "https://kidsmoneyai.com/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "hangul",
+   "ko": "한글·한국어",
+   "en": "Hangul & Korean",
+   "gip": [
+    [
+     "키즈머니",
+     "https://kidsmoneyai.com/"
+    ],
+    [
+     "마이이북스토어",
+     "https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  },
+  {
+   "id": "life",
+   "ko": "K-라이프",
+   "en": "K-Life",
+   "gip": [
+    [
+     "삶의 신호",
+     "https://www.gipax.kr/lifesignal/"
+    ],
+    [
+     "바로앱",
+     "https://baroapp.kr/"
+    ],
+    [
+     "한류지금",
+     "https://www.gipax.kr/kwave/"
+    ]
+   ]
+  }
+ ],
+ "items": {},
+ "updated": "2026-12-20"
+}

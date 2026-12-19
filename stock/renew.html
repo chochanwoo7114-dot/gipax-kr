@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재고현금 — 창고에 잠든 재고를 현금으로 | GIP</title>
+<meta name="description" content="남은 재고를 계속 들고 있을 때와 지금 할인해 팔 때를 숫자로 비교하고, 기업 간 묶음 처분으로 현금을 돌립니다. 판매가 안 되면 수수료 0원.">
+<meta property="og:title" content="재고현금 — 잠든 재고를 현금으로"><meta property="og:description" content="보유 비용 계산기 · 기업 간 묶음 처분"><meta property="og:url" content="https://www.gipax.kr/stock/"><meta property="og:image" content="https://www.gipax.kr/stock/mark-512.png"><meta property="og:type" content="website"><meta property="og:site_name" content="GIP 지팍스"><meta name="theme-color" content="#14213D">
+<link rel="canonical" href="https://www.gipax.kr/stock/">
+<link rel="icon" type="image/png" href="mark.png?v=3"><link rel="apple-touch-icon" href="mark-180.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--asph:#14213D;--yel:#F2B01E;--box:#1E8C4E;--box-l:#E2F2E8;--wh:#FFFFFF;--bg:#F2F2EF;--sub:#5B5E63;--red:#C62828}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--asph);font:400 16.5px/1.75 "IBM Plex Sans KR",system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+a{color:var(--asph)}:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 6px var(--asph)}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+.dh{font-family:"Do Hyeon",sans-serif;font-weight:400}
+.hazard{height:12px;background:repeating-linear-gradient(-45deg,var(--yel) 0 14px,var(--asph) 14px 28px)}
+header.top{background:var(--asph);color:#fff}
+header.top .w{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-width:0}.brand img{width:40px;height:40px}
+.brand b{font:400 26px/1 "Do Hyeon",sans-serif;color:var(--yel)}.brand small{display:block;font-size:12px;color:#c7c9cc}
+nav.gnb{margin-left:auto;display:flex;gap:2px}nav.gnb a{color:#fff;text-decoration:none;padding:8px 12px;font-weight:500}nav.gnb a:hover{color:var(--yel)}
+@media (max-width:760px){nav.gnb{display:none}}
+.hero{background:var(--asph);color:#fff;padding:48px 0 56px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:end}
+.hero h1{margin:0 0 14px;font:400 clamp(44px,7vw,92px)/1 "Do Hyeon",sans-serif;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--yel)}
+.hero p{margin:0 0 22px;color:#d6d8db;font-size:18px;max-width:30em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;font:700 16px "IBM Plex Sans KR",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.y{background:var(--yel);color:var(--asph)}.btn.k{background:var(--asph);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+/* 재고 라벨 */
+.tag{background:var(--wh);color:var(--asph);padding:18px 20px 16px;border:3px solid var(--asph);box-shadow:8px 8px 0 var(--yel);position:relative}
+.tag .bc{height:46px;background:repeating-linear-gradient(90deg,var(--asph) 0 2px,transparent 2px 4px,var(--asph) 4px 7px,transparent 7px 9px,var(--asph) 9px 10px,transparent 10px 13px);margin:10px 0 6px}
+.tag dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:15px}.tag dt{color:var(--sub)}.tag dd{margin:0;font-weight:700}
+.tag .age{position:absolute;top:-16px;right:14px;background:var(--red);color:#fff;font:400 18px "Do Hyeon",sans-serif;padding:4px 12px;transform:rotate(3deg)}
+@media (max-width:900px){.hero .w{grid-template-columns:1fr}}
+section.s{padding:60px 0}
+.s h2{margin:0 0 8px;font:400 clamp(30px,4vw,46px)/1.15 "Do Hyeon",sans-serif}
+.s .lead{margin:0 0 24px;color:var(--sub);max-width:42em}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;border:3px solid var(--asph);background:var(--wh)}
+.calc .in{padding:20px;border-right:3px solid var(--asph)}
+.calc label{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed #c9c9c4;font-weight:500}
+.calc input{width:140px;border:2px solid var(--asph);padding:7px 10px;font:700 16px "IBM Plex Sans KR",sans-serif;text-align:right}
+.calc input:focus{outline:none;background:#FFF8CC}
+.calc .out{padding:20px;background:var(--box-l)}
+.calc .out h3{margin:0 0 10px;font:400 26px "Do Hyeon",sans-serif}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:7.5em 1fr;align-items:center;gap:10px;font-size:15px}
+.bar i{display:block;height:28px;background:var(--asph);min-width:2px;transition:width .3s}
+.bar i.y{background:var(--yel);box-shadow:inset 0 0 0 2px var(--asph)}
+.bar b{font-variant-numeric:tabular-nums}
+.verdict{margin-top:16px;padding:14px;background:var(--asph);color:#fff;font-size:17px}
+.verdict strong{color:var(--yel);font:400 24px "Do Hyeon",sans-serif}
+@media (max-width:900px){.calc{grid-template-columns:1fr}.calc .in{border-right:0;border-bottom:3px solid var(--asph)}.calc input{width:120px}}
+.lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--asph)}
+.lanes div{padding:20px;background:var(--wh)}.lanes div+div{border-left:3px solid var(--asph)}
+.lanes b{display:block;font:400 24px "Do Hyeon",sans-serif}.lanes span{color:var(--sub);font-size:15px}
+@media (max-width:800px){.lanes{grid-template-columns:1fr}.lanes div+div{border-left:0;border-top:3px solid var(--asph)}}
+form.reg{background:var(--wh);border:3px solid var(--asph);padding:22px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.fg .full{grid-column:1/-1}.fg>div{min-width:0}
+@media (max-width:700px){.fg{grid-template-columns:1fr}}
+form.reg label{display:block;font-weight:700;font-size:14.5px;margin-bottom:4px}
+form.reg input,form.reg textarea,form.reg select{width:100%;border:2px solid var(--asph);padding:10px 12px;font:500 16px "IBM Plex Sans KR",sans-serif;background:#fff;color:var(--asph)}
+form.reg textarea{min-height:90px}
+.agree{display:flex;gap:8px;font-size:14px;color:var(--sub);margin:12px 0}.agree input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--asph)}
+.gf-msg{margin-top:8px;font-weight:700}.gf-msg.ok{color:#1B5E20}.gf-msg.er{color:var(--red)}
+.fee{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.fee div{flex:1 1 240px;border:3px solid var(--asph);background:var(--yel);padding:16px}
+.fee b{display:block;font:400 24px "Do Hyeon",sans-serif}
+.note{font-size:13.5px;color:var(--sub)}
+footer.ft{background:var(--asph);color:#c7c9cc;padding:28px 0 36px;font-size:13.5px;line-height:1.8}footer.ft a{color:var(--yel)}footer.ft b{color:#fff}
+</style>
+<style id="brand-ci-css">header.top{margin-bottom:19px}.brand.brand-ci{display:flex;align-items:center;min-width:0}.brand.brand-ci img{height:56px;width:auto;max-width:100%;display:block;border-radius:0!important;background:none!important;box-shadow:none!important}@media (max-width:600px){.brand.brand-ci img{height:44px}}</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none}</style><div id="gip-hook39" role="note"><div class="hk"><b>재고는 들고 있는 동안에도 돈이 듭니다</b><a href="#calc">보유 비용 계산 →</a></div></div>
+<header class="top"><div class="w">
+  <a class="brand brand-ci" href="/stock/" aria-label="재고현금 처음으로"><picture><source srcset="logo-ci.webp?v=2" type="image/webp"><img src="logo-ci.png?v=2" alt="재고현금 STOCK CASH — 잠든 재고를 현금으로" width="500" height="140"></picture></a>
+  <nav class="gnb" aria-label="주요 메뉴"><a href="#calc">계산</a><a href="#way">처분 길</a><a href="#reg">재고 등록</a><a href="#fee">비용</a></nav>
+</div></header>
+<div class="hazard" aria-hidden="true"></div>
+<main id="main">
+<section class="hero"><div class="w">
+  <div>
+    <h1>창고에 잠든 재고<span>오늘 현금으로</span></h1>
+    <p>안 팔린 재고는 자리값·관리비를 먹고, 시간이 갈수록 값이 떨어집니다. 지금 팔 때와 더 들고 있을 때를 숫자로 비교하고, 필요한 회사에 묶음으로 넘겨 현금을 돌립니다.</p>
+    <a class="btn y" href="#calc">보유 비용 계산하기</a> <a class="btn o" href="#reg">재고 등록하기</a>
+  </div>
+  <div class="tag" aria-label="재고 라벨 예시">
+    <span class="age">보관 14개월째</span>
+    <div class="dh" style="font-size:26px">LOT 2025-11 · 포장 완충재</div>
+    <div class="bc" aria-hidden="true"></div>
+    <dl><dt>수량</dt><dd>팔레트 18개</dd><dt>장부 원가</dt><dd>7,200,000원</dd><dt>월 보관비</dt><dd>360,000원</dd><dt>상태</dt><dd>미개봉 · 규격 변경으로 사용 중단</dd></dl>
+  </div>
+</div></section>
+
+<section class="s" id="calc"><div class="w">
+  <h2>더 들고 있으면 얼마가 나갈까</h2>
+  <p class="lead">장부 원가, 한 달 보관비, 한 달에 떨어지는 가치, 지금 팔 때 깎아 줘야 하는 비율을 넣어 보세요. 몇 달 뒤 팔 때와 지금 팔 때를 나란히 비교합니다.</p>
+  <div class="calc">
+    <div class="in">
+      <label for="k-cost">장부 원가(원)<input id="k-cost" inputmode="numeric" value="7,200,000"></label>
+      <label for="k-store">한 달 보관비(원)<input id="k-store" inputmode="numeric" value="360,000"></label>
+      <label for="k-decay">한 달 가치 하락(%)<input id="k-decay" inputmode="decimal" value="3"></label>
+      <label for="k-disc">지금 팔 때 할인(%)<input id="k-disc" inputmode="decimal" value="35"></label>
+      <label for="k-later">몇 달 뒤 판다면(개월)<input id="k-later" inputmode="numeric" value="6"></label>
+      <label for="k-ldisc">그때 할인(%)<input id="k-ldisc" inputmode="decimal" value="20"></label>
+    </div>
+    <div class="out" aria-live="polite">
+      <h3>손에 남는 현금</h3>
+      <div class="bars">
+        <div class="bar"><span>지금 판다</span><div><i class="y" id="b-now"></i><b id="v-now"></b></div></div>
+        <div class="bar"><span id="l-later">6개월 뒤</span><div><i id="b-later"></i><b id="v-later"></b></div></div>
+      </div>
+      <div class="verdict" id="k-verdict"></div>
+      <p class="note">몇 달 뒤 값 = 원가 × (1 − 월 하락률)^개월 × (1 − 그때 할인) − 보관비 × 개월. 모든 숫자는 직접 넣은 값입니다.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="way" style="background:var(--wh)"><div class="w">
+  <h2>처분하는 세 가지 길</h2>
+  <p class="lead">재고 성격에 따라 맞는 길이 다릅니다. 브랜드 가치를 지켜야 하는지, 빨리 비워야 하는지부터 정합니다.</p>
+  <div class="lanes">
+    <div><b>원재료·부품으로</b><span>같은 재료를 쓰는 다른 제조사에 묶음으로. GIP 서로사줘 회원사부터 찾습니다.</span></div>
+    <div><b>기업 판촉·복지용으로</b><span>사은품·직원 복지용 대량 구매처에. 일반 소비자 시장에 풀리지 않아 가격이 흔들리지 않습니다.</span></div>
+    <div><b>정리 판매로</b><span>유통기한·계절 상품은 정리 판매 채널로. 판매 조건과 노출 범위를 미리 정합니다.</span></div>
+  </div>
+  <p class="note" style="margin-top:14px">공공 판로 지원(한국중소벤처기업유통원 판매상담회, 중소벤처기업진흥공단 B2B 플랫폼 고비즈코리아 등)이 맞는 경우 함께 안내합니다.</p>
+</div></section>
+
+<section class="s" id="reg"><div class="w">
+  <h2>재고 등록</h2>
+  <p class="lead">등록 내용은 담당자만 봅니다. 맞는 매수처를 찾으면 조건을 먼저 보여 드리고, 동의하신 경우에만 연결합니다.</p>
+  <form class="reg" data-gform="재고현금" data-ok="등록했습니다. 맞는 매수처를 찾으면 조건을 먼저 보여 드리겠습니다.">
+    <div class="fg">
+      <div><label for="s-item">품목</label><input id="s-item" name="item" data-title required placeholder="예: 포장 완충재(에어캡)"></div>
+      <div><label for="s-qty">수량·단위</label><input id="s-qty" name="qty" required placeholder="예: 팔레트 18개"></div>
+      <div><label for="s-cost">장부 원가(선택)</label><input id="s-cost" name="cost" inputmode="numeric"></div>
+      <div><label for="s-state">상태</label><select id="s-state" name="state"><option>미개봉 새 상품</option><option>개봉·일부 사용</option><option>규격 외·B급</option><option>유통기한 있음</option></select></div>
+      <div><label for="s-where">보관 장소</label><input id="s-where" name="where" placeholder="예: 경기 김포 물류창고"></div>
+      <div><label for="s-cond">판매 조건</label><select id="s-cond" name="cond"><option>일반 시장에는 풀지 않음</option><option>상관없음</option><option>상표 제거 후 판매</option></select></div>
+      <div class="full"><label for="s-memo">덧붙일 말</label><textarea id="s-memo" name="memo" placeholder="예: 규격 변경으로 사용 중단, 일괄 인수 시 운반비 부담 가능"></textarea></div>
+      <div><label for="s-co">회사 이름</label><input id="s-co" name="company" required autocomplete="organization"></div>
+      <div><label for="s-tel">담당자 연락처</label><input id="s-tel" name="contact" required autocomplete="tel"></div>
+    </div>
+    <label class="agree"><input type="checkbox" id="s-ok" name="agree" value="동의" required><span>매수처 연결을 위해 회사 이름·연락처·재고 정보를 받습니다. 매수 후보에게는 동의 전까지 회사 이름을 알리지 않고, 요청하시면 지체 없이 지웁니다.</span></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn k" type="submit">재고 등록하기</button>
+    <p class="gf-msg" data-msg role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section class="s" id="fee" style="background:var(--wh)"><div class="w">
+  <h2>비용은 팔린 뒤에</h2>
+  <div class="fee">
+    <div><b>등록·계산·상담</b>무료</div>
+    <div><b>처분 성사 수수료</b>실제 판매 금액의 8%(부가세 별도). 팔리지 않으면 0원.</div>
+    <div><b>대금</b>매수처가 판매 회사에 직접 결제합니다. 재고현금이 대금을 받아 두지 않습니다.</div>
+  </div>
+  <p class="note" style="margin-top:12px">재고 처분 손실의 회계·세무 처리는 담당 세무사와 확인하세요. 필요하면 GIP 세무도움을 안내해 드립니다.</p>
+</div></section>
+<!--gbm-->
+<section id="mark" class="gbm" style="--gm:#1E8C4E;--ga:#F2B01E" aria-labelledby="gbm-h">
+<style>
+.gbm{padding:64px 0;background:#fff;border-top:1px solid #E4E8EE}
+.gbm .gbm-w{max-width:1120px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
+.gbm figure{margin:0;border:1px solid #E4E8EE;border-radius:14px;padding:18px;background:#fff;position:sticky;top:90px}
+.gbm figure img{width:100%;height:auto;display:block}
+.gbm figcaption{margin-top:10px;font-size:13px;color:#5A6472;text-align:center}
+.gbm h2{margin:0 0 6px;font-size:clamp(24px,3vw,32px);color:var(--gm);letter-spacing:-.02em}
+.gbm .gbm-lead{margin:0 0 26px;color:#4A5463;font-size:16px}
+.gbm h3{margin:28px 0 12px;font-size:17px;color:#1B2230;padding-left:10px;border-left:4px solid var(--ga)}
+.gbm ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.gbm li{display:grid;gap:3px;line-height:1.65;font-size:15.5px;color:#2A3240}
+.gbm li b{color:#141A24;font-size:15px}
+.gbm .gbm-c li{grid-template-columns:34px 1fr;column-gap:12px}
+.gbm .gbm-c li i{grid-row:span 2;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.gbm .gbm-u li{background:#F6F8FA;border-radius:10px;padding:12px 14px}
+@media (max-width:860px){.gbm .gbm-w{grid-template-columns:1fr;gap:26px}.gbm figure{position:static;max-width:320px;margin:0 auto}}
+</style>
+<div class="gbm-w">
+<figure><img src="ci-full.webp?v=3" alt="재고현금 · STOCK CASH (잠든 재고를 현금으로) 마크와 로고" width="1024" height="1024" loading="lazy"><figcaption>재고현금 · STOCK CASH (잠든 재고를 현금으로)</figcaption></figure>
+<div>
+<h2 id="gbm-h">마크 이야기</h2>
+<p class="gbm-lead">재고현금 · STOCK CASH (잠든 재고를 현금으로) 마크에 담은 뜻과 색, 그리고 쓰이는 곳입니다.</p>
+<h3>마크 및 로고 의미</h3><ul><li><b>큐브·박스 프레임과 상승 화살표</b><span>창고에 묶여 있던 실물 재고(박스)가 플랫폼을 통과해 빠른 유동성과 현금 흐름(상승 곡선)으로 전환되는 과정을 직관적으로 표현했습니다.</span></li><li><b>워드마크</b><span>STOCK CASH와 재고현금의 직선적이고 단단한 조합으로, 자산 회수 및 정산의 명확성을 보여줍니다.</span></li></ul>
+<h3>CI 색과 의미</h3><ul class="gbm-c"><li><i style="background:#1E8C4E"></i><b>에메랄드/포레스트 그린(주조색)</b><span>현금화, 수익 회복, 재고 순환(ESG·자원 절감).</span></li><li><i style="background:#F2B01E"></i><b>골드/앰버(포인트색)</b><span>자산 가치, 정산 대금, 수익 창출.</span></li><li><i style="background:#14213D"></i><b>딥 네이비(기본색)</b><span>기업 재무 관리의 안정감과 신뢰성.</span></li></ul>
+<h3>활용 가이드</h3><ul class="gbm-u"><li><b>웹·앱</b><span>재고 매입 견적서 헤더, 실시간 현금화 대시보드 아이콘, 정산 완료 알림 배지.</span></li><li><b>오프라인·인쇄</b><span>물류창고 실사 체크리스트 표지, 제휴 창고 부착용 스티커, B2B 영업 제안서.</span></li></ul>
+</div></div></section>
+<!--/gbm-->
+</main>
+<div class="hazard" aria-hidden="true"></div>
+<footer class="ft"><div class="w">
+<a href="#mark">마크 이야기</a> · <b>재고현금</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 사업장 주소 서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩) · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+재고현금은 판매 회사와 매수 회사를 연결하는 서비스이며, 상품의 판매자가 아닙니다. 판매 가격과 시점은 계산이 아니라 실제 매수 제안으로 정해집니다.
+</div></footer>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function n(v){var x=parseFloat(String(v||'').replace(/[^0-9.]/g,''));return isFinite(x)?x:0}
+  function won(v){return (v<0?'-':'')+Math.round(Math.abs(v)).toLocaleString('ko-KR')+'원'}
+  function calc(){
+    var c=n($('k-cost').value),s=n($('k-store').value),d=n($('k-decay').value)/100,dn=n($('k-disc').value)/100,m=Math.round(n($('k-later').value)),dl=n($('k-ldisc').value)/100;
+    var now=c*(1-dn), later=c*Math.pow(1-d,m)*(1-dl)-s*m, mx=Math.max(Math.abs(now),Math.abs(later),1);
+    $('b-now').style.width=Math.max(0,now)/mx*100+'%';$('b-later').style.width=Math.max(0,later)/mx*100+'%';
+    $('v-now').textContent=won(now);$('v-later').textContent=won(later);$('l-later').textContent=m+'개월 뒤';
+    var diff=now-later;
+    $('k-verdict').innerHTML=diff>=0?'지금 팔면 <strong>'+won(diff)+'</strong> 더 남습니다.':m+'개월 기다리면 <strong>'+won(-diff)+'</strong> 더 남습니다. 단, 그때 그 값에 살 곳이 있는지가 관건입니다.';
+  }
+  ['k-cost','k-store','k-decay','k-disc','k-later','k-ldisc'].forEach(function(i){$(i).addEventListener('input',function(){if(i==='k-cost'||i==='k-store'){var c=this.value.replace(/[^0-9]/g,'');if(c)this.value=Number(c).toLocaleString('ko-KR')}calc()})});
+  calc();
+})();
+</script>
+<script src="/lib/gform.js?v=1" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+<script src="/lib/c24hero.js?v=4" defer></script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style id="rn-css">/* GIP 리뉴얼 디자인 시스템 R1 (2026-12-20)
+   벤치마킹: 카페24·가비아(탭형 정리·명확한 CTA) · 웹어워드코리아 2026 수상작(여백·정보 위계) · 30대 그룹 대표 사이트(절제된 색·큰 타이포) */
+:root{--rn-navy:#0B1F3A;--rn-accent:#D4AF37;--rn-ink:#111827;--rn-sub:#4B5563;--rn-line:#E5E7EB;--rn-bg:#F5F7FB;--rn-card:#fff;--rn-r:20px;--rn-gap:88px}
+html.rn{scroll-behavior:smooth}
+html.rn body{background:var(--rn-bg)!important;color:var(--rn-ink);font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif!important;-webkit-font-smoothing:antialiased;word-break:keep-all}
+/* 상단: 군청 메뉴 바 + 흰 글자 */
+#rn-top{position:sticky;top:0;z-index:2147482000;background:var(--rn-navy);color:#fff;box-shadow:0 2px 18px rgba(11,31,58,.18)}
+#rn-top .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 20px;height:64px}
+#rn-top .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}
+#rn-top .brand img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:9px;padding:3px}
+#rn-top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+#rn-top nav::-webkit-scrollbar{display:none}
+#rn-top nav a{color:#fff;opacity:.88;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:10px;white-space:nowrap}
+#rn-top nav a:hover,#rn-top nav a[aria-current]{opacity:1;background:rgba(255,255,255,.12)}
+#rn-top .cta{background:var(--rn-accent);color:var(--rn-navy);font-weight:800;font-size:14px;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+#rn-top a:focus-visible{outline:3px solid var(--rn-accent);outline-offset:2px}
+/* 첫 화면 */
+#rn-hero{max-width:1200px;margin:28px auto 0;padding:0 20px}
+#rn-hero .frame{background:var(--rn-card);border-radius:28px;overflow:hidden;box-shadow:0 20px 60px rgba(11,31,58,.10);border:1px solid var(--rn-line)}
+#rn-hero .lead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:22px 28px;background:linear-gradient(120deg,var(--rn-navy),color-mix(in srgb,var(--rn-navy) 70%,var(--rn-accent)));color:#fff}
+#rn-hero .lead b{font-size:clamp(20px,2.6vw,28px);font-weight:900;letter-spacing:-.02em}
+#rn-hero .lead span{opacity:.85;font-size:15px}
+/* 탭 상자 */
+.rn-box{max-width:1200px;margin:var(--rn-gap) auto 0;padding:0 20px}
+.rn-box>h2.rn-h{font-size:clamp(24px,3vw,34px);font-weight:900;letter-spacing:-.03em;margin:0 0 6px;color:var(--rn-navy)}
+.rn-box>p.rn-d{margin:0 0 18px;color:var(--rn-sub);font-size:16px}
+.rn-tabs{display:flex;gap:0;background:var(--rn-navy);border-radius:16px 16px 0 0;overflow-x:auto;scrollbar-width:none}
+.rn-tabs::-webkit-scrollbar{display:none}
+.rn-tabs button{flex:1 0 auto;min-height:56px;padding:0 22px;border:0;background:transparent;color:#fff;opacity:.78;font:800 15.5px/1.2 inherit;cursor:pointer;border-bottom:4px solid transparent;white-space:nowrap}
+.rn-tabs button[aria-selected="true"]{opacity:1;border-bottom-color:var(--rn-accent);background:rgba(255,255,255,.08)}
+.rn-tabs button:focus-visible{outline:3px solid var(--rn-accent);outline-offset:-3px}
+.rn-panels{background:var(--rn-card);border:1px solid var(--rn-line);border-top:0;border-radius:0 0 22px 22px;box-shadow:0 14px 40px rgba(11,31,58,.07)}
+.rn-panel{padding:8px 0}
+.rn-panel[hidden]{display:none!important}
+.rn-panel>*{margin-left:auto!important;margin-right:auto!important}
+/* 옮겨 온 원래 구역 정리: 여백·카드·버튼 통일 (내용은 그대로) */
+html.rn .rn-panel section,html.rn #rn-hero section{max-width:none}
+html.rn .rn-panel h2{font-weight:900;letter-spacing:-.02em;color:var(--rn-navy)}
+html.rn .rn-panel a.btn,html.rn .rn-panel .btn,html.rn .rn-panel button.cta{border-radius:999px}
+html.rn img{max-width:100%;height:auto}
+/* 원래 상단·중복 띠 숨김 (새 상단이 대신함) */
+html.rn .rn-old{display:none!important}
+/* 바닥 */
+html.rn footer{margin-top:var(--rn-gap)}
+@media(max-width:760px){:root{--rn-gap:60px}#rn-top .in{height:56px;gap:10px}#rn-top nav{display:none}#rn-top .brand span{font-size:16px}#rn-hero{margin-top:16px;padding:0 12px}.rn-box{padding:0 12px}.rn-tabs button{min-height:50px;padding:0 16px;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){html.rn{scroll-behavior:auto}}
+
+html.rn body{overflow-x:clip}
+#rn-hero .frame{width:100%;box-sizing:border-box}#rn-hero .lead{width:100%;box-sizing:border-box}#rn-hero .frame>section{margin:0!important;max-width:none!important;border-radius:0!important}
+</style><script>window.RN_CFG={"name": "재고현금", "color": "#0F294A", "accent": "#D4AF37", "copy": "잠든 재고를 현금으로"};</script><script id="rn-js">/* GIP 리뉴얼 엔진 R1 — 내용은 그대로 두고 '구성'만 다시 짠다.
+   1) 군청 상단 메뉴 바  2) 첫 화면(원래 첫 구역)을 큰 액자로  3) 나머지 구역을 5~7개 탭 상자 2~3개로 묶음
+   원래 요소를 옮기기만 하므로 계산기·결제·진단 같은 기능과 문구는 그대로 남는다. */
+(function () {
+  var C = window.RN_CFG || {}, D = document;
+  var FAM = /gip-(cross|fambanner|syn|eco|curator|banners|awards|topics|family|bizinfo)|gbw|gst-|gcu|baroapp|glm|gsn/i;
+  function txt(e) { return (e && e.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function head(e) { var h = e.querySelector('h1,h2,h3'); return h ? (h.innerText || h.textContent || '').replace(/\s+/g, ' ').trim() : ''; }
+  function label(s) { s = s.replace(/[—–|:·,.!?].*$/, '').trim(); if (s.length > 12) { var c = s.lastIndexOf(' ', 12); s = (c > 5 ? s.slice(0, c) : s.slice(0, 11)); } return s; }
+  function isFam(e) { return FAM.test((e.id || '') + ' ' + (e.className || '')); }
+
+  function run() {
+    if (D.documentElement.classList.contains('rn')) return;
+    D.documentElement.classList.add('rn');
+    if (C.color) D.documentElement.style.setProperty('--rn-navy', C.color);
+    if (C.accent) D.documentElement.style.setProperty('--rn-accent', C.accent);
+
+    // 구역 수집: 다른 구역 안에 들어 있지 않은 section (머리글·바닥글 제외)
+    var all = [].slice.call(D.querySelectorAll('body section'));
+    var secs = all.filter(function (s) {
+      if (s.closest('footer,header,nav,#rn-top')) return false;
+      var p = s.parentElement && s.parentElement.closest('section');
+      return !p && (head(s) || isFam(s) || s.offsetHeight > 40);
+    });
+    if (!secs.length) return;
+
+    // 원래 상단(머리글·안내 띠) 숨김 → 새 상단이 대신
+    var oldHead = D.querySelector('body > header, body > .top, #gip-hook39, header.gg-head');
+    var logo = D.querySelector('header img, .brand img, .logo img');
+    var hook = D.getElementById('gip-hook39');
+    [].forEach.call(D.querySelectorAll('body > header, #gip-hook39, body > div > header:first-child'), function (h) { h.classList.add('rn-old'); });
+
+    // 첫 구역보다 앞에 있는 사이트 자체 메뉴 줄(헤더·내비)도 숨김 — 공통 줄(gip-*)은 유지
+    var firstSec = secs.filter(function (s) { return !isFam(s); })[0] || secs[0];
+    [].forEach.call(D.querySelectorAll('header, nav, [role=banner], [class*="gnb"], [class*="topbar"], [class*="site-head"], [class*="navbar"]'), function (h) {
+      if (/^gip-|^rn-/.test(h.id || '') || h.closest('#rn-top,footer,section') ) return;
+      if (h.compareDocumentPosition(firstSec) & Node.DOCUMENT_POSITION_FOLLOWING && h.querySelectorAll('a').length >= 3 && h.offsetHeight < 200) h.classList.add('rn-old');
+    });
+    // 첫 화면
+    var heroSec = secs.filter(function (s) { return !isFam(s); })[0] || secs[0];
+    var hero = D.createElement('div'); hero.id = 'rn-hero';
+    hero.innerHTML = '<div class="frame"><div class="lead"><b></b><span></span></div></div>';
+    hero.querySelector('b').textContent = C.copy || head(heroSec) || C.name || D.title;
+    hero.querySelector('span').textContent = hook ? txt(hook.querySelector('b')) : (C.sub || '');
+    var first = heroSec;
+    first.parentNode.insertBefore(hero, first);
+    hero.querySelector('.frame').appendChild(first);
+
+    // 나머지 구역 → 상자(핵심 / 패밀리)
+    var core = [], fam = [];
+    secs.forEach(function (s) { if (s !== heroSec) (isFam(s) ? fam : core).push(s); });
+    var anchor = D.querySelector('footer') ;
+    var boxes = [];
+    function groupsOf(list, fallback) {
+      var groups = [], cur = null;
+      list.forEach(function (s) {
+        var h = head(s);
+        if (h || !cur) { cur = { label: label(h || fallback), items: [] }; groups.push(cur); }
+        cur.items.push(s);
+      });
+      return groups;
+    }
+    function squeeze(groups, n) { // 탭이 n개를 넘으면 이웃한 구역을 한 탭으로 합침
+      if (groups.length <= n) return groups;
+      var out = [], per = groups.length / n;
+      for (var i = 0; i < n; i++) {
+        var part = groups.slice(Math.round(i * per), Math.round((i + 1) * per));
+        out.push({ label: part[0].label, items: [].concat.apply([], part.map(function (g) { return g.items; })) });
+      }
+      return out;
+    }
+    function makeBox(title, desc, part) {
+      if (!part.length) return;
+      var n = boxes.length;
+      var box = D.createElement('div'); box.className = 'rn-box'; box.id = 'rn-box' + n;
+      box.innerHTML = '<h2 class="rn-h"></h2>' + (desc ? '<p class="rn-d"></p>' : '') + '<div class="rn-tabs" role="tablist"></div><div class="rn-panels"></div>';
+      box.querySelector('.rn-h').textContent = title;
+      if (desc) box.querySelector('.rn-d').textContent = desc;
+      var tl = box.querySelector('.rn-tabs'), pl = box.querySelector('.rn-panels');
+      part.forEach(function (g, k) {
+        var b = D.createElement('button'), p = D.createElement('div'), id = 'rn' + n + '-' + k;
+        b.type = 'button'; b.setAttribute('role', 'tab'); b.id = id + 't'; b.textContent = g.label;
+        b.setAttribute('aria-controls', id); b.setAttribute('aria-selected', k ? 'false' : 'true'); b.tabIndex = k ? -1 : 0;
+        p.className = 'rn-panel'; p.id = id; p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', id + 't'); if (k) p.hidden = true;
+        g.items.forEach(function (s) { p.appendChild(s); });
+        tl.appendChild(b); pl.appendChild(p);
+      });
+      tl.addEventListener('click', function (e) { var b = e.target.closest('[role=tab]'); if (b) pick(b); });
+      tl.addEventListener('keydown', function (e) {
+        var t = [].slice.call(this.children), i = t.indexOf(D.activeElement);
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); var j = (i + (e.key === 'ArrowRight' ? 1 : -1) + t.length) % t.length; t[j].focus(); pick(t[j]); }
+      });
+      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor); else D.body.appendChild(box);
+      boxes.push({ el: box, nav: title.split(' · ')[0] });
+    }
+    var cg = groupsOf(core, C.name || '서비스');
+    if (cg.length > 7) { // 핵심은 상자 2개(각 7탭 이하)
+      var half = Math.ceil(cg.length / 2);
+      makeBox(C.boxTitle || '서비스 · ' + (C.name || ''), C.boxDesc || '', squeeze(cg.slice(0, half), 7));
+      makeBox('이용 안내 · 가격·질문', '', squeeze(cg.slice(half), 7));
+    } else makeBox(C.boxTitle || '서비스 · ' + (C.name || ''), C.boxDesc || '', cg);
+    makeBox('GIP 패밀리 · 함께 쓰기', '39개 홈을 오가며 함께 쓰면 좋은 상품과 소식', squeeze(groupsOf(fam, '패밀리'), 6));
+
+    function pick(b) {
+      var tl = b.parentNode;
+      [].forEach.call(tl.children, function (x) { var on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; D.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+      try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+    }
+    // #링크가 숨은 탭 안을 가리키면 그 탭을 열어 줌
+    function reveal(id) {
+      var t = id && D.getElementById(id); if (!t) return;
+      var p = t.closest('.rn-panel'); if (p && p.hidden) pick(D.getElementById(p.id + 't'));
+    }
+    D.addEventListener('click', function (e) { var a = e.target.closest('a[href^="#"]'); if (a) reveal(decodeURIComponent(a.getAttribute('href').slice(1))); }, true);
+    window.addEventListener('hashchange', function () { reveal(location.hash.slice(1)); });
+    if (location.hash) reveal(location.hash.slice(1));
+    if (C.focus) setTimeout(function () { reveal(C.focus); var f = D.getElementById(C.focus); if (f) f.scrollIntoView(); }, 200);
+
+    // 새 상단
+    var top = D.createElement('div'); top.id = 'rn-top';
+    top.innerHTML = '<div class="in"><a class="brand" href="./"></a><nav aria-label="주요 메뉴"></nav></div>';
+    var br = top.querySelector('.brand');
+    if (logo) { var im = D.createElement('img'); im.src = logo.currentSrc || logo.src; im.alt = ''; br.appendChild(im); }
+    var bn = D.createElement('span'); bn.textContent = C.name || D.title.split(/[—|·]/)[0].trim(); br.appendChild(bn);
+    var nav = top.querySelector('nav');
+    [{ t: '처음', h: '#rn-hero' }].concat(boxes.map(function (b) { return { t: b.nav, h: '#' + b.el.id }; }))
+      .forEach(function (x) { var a = D.createElement('a'); a.href = x.h; a.textContent = x.t; nav.appendChild(a); });
+    var ctaSrc = [].slice.call(D.querySelectorAll('a[href]')).filter(function (a) { return /무료|진단|조회|시작|체험/.test(txt(a)) && !a.closest('#rn-top') && txt(a).length < 24; })[0];
+    if (ctaSrc || C.cta) {
+      var c = D.createElement('a'); c.className = 'cta';
+      c.href = C.ctaHref || (ctaSrc && ctaSrc.getAttribute('href')) || '#rn-hero';
+      c.textContent = C.cta || txt(ctaSrc).replace(/[→›»]/g, '').trim();
+      top.querySelector('.in').appendChild(c);
+    }
+    D.body.insertBefore(top, D.body.firstChild);
+  }
+  if (D.readyState === 'complete') setTimeout(run, 300); else window.addEventListener('load', function () { setTimeout(run, 300); });
+})();
+</script><meta name="robots" content="noindex"></body>
+</html>

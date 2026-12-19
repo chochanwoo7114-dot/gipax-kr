@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안전도움 — 중대재해처벌법·위험성평가, 작은 회사 안전 도구 | GIP</title>
+<meta name="description" content="직원 5명 이상이면 중대재해처벌법 대상입니다. 적용 진단, 9대 조치 점검, 위험성평가 작성, 작업 전 안전점검 회의 일지, 교육 시간 계산까지 무료로 바로 씁니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="안전도움 — 직원 5명부터 중대재해처벌법 대상">
+<meta property="og:description" content="적용 진단·9대 조치 점검·위험성평가·TBM 일지·교육 시간 계산을 무료로.">
+<meta property="og:url" content="https://www.gipax.kr/safety/">
+<meta property="og:image" content="https://www.gipax.kr/safety/mark-512.png">
+<meta property="og:site_name" content="GIP 지팍스">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B192C">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "안전도움", "url": "https://www.gipax.kr/safety/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "중대재해처벌법 적용 진단, 안전보건관리체계 9대 조치 점검, 위험성평가 작성, TBM 일지, 안전보건교육 시간 계산까지 작은 회사 안전 도구.", "inLanguage": "ko", "isAccessibleForFree": true, "provider": {"@type": "Organization", "name": "지팍스", "url": "https://www.gipax.kr/", "telephone": "02-783-3114"}}</script>
+<link rel="canonical" href="https://www.gipax.kr/safety/">
+<link rel="icon" type="image/png" href="mark.png?v=2"><link rel="apple-touch-icon" href="mark-512.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+:root{--paper:#F8F9FA;--card:#FFFFFF;--ink:#0B192C;--sub:#4A5668;--rule:#D5DAE1;--violet:#B4480F;--teal:#1E3A5F;--gold:#E25D19;--warn:#B4400A;--soft:#F1F3F5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 "IBM Plex Sans KR",system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+a{color:var(--violet)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+header.top{position:sticky;top:0;z-index:40;background:rgba(248,249,250,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+header.top .w{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:38px;height:38px}.brand b{font-size:19px;font-weight:700;letter-spacing:-.02em}.brand small{display:block;font-size:11px;color:var(--sub);line-height:1}
+nav.gnb{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.gnb a{padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:500}
+nav.gnb a:hover{background:#fff}
+nav.gnb a.cta{background:var(--ink);color:#fff}
+@media(max-width:860px){nav.gnb a:not(.cta){display:none}}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.25;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:700}
+.lead{color:var(--sub);max-width:60ch;margin:10px 0 0}
+section.s{padding:72px 0;border-top:1px solid var(--rule)}
+/* hero */
+.hero{padding:48px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+@media(max-width:960px){.hero .w{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:700;letter-spacing:-.045em}
+.hero p.sub{font-size:18px;color:var(--sub);margin:18px 0 22px;max-width:34ch}
+.law{border-left:4px solid var(--gold);background:#fff;padding:12px 14px;font-size:14px;color:var(--sub);max-width:42ch}
+.law b{color:var(--ink)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:600 15px "IBM Plex Sans KR",sans-serif;text-decoration:none;cursor:pointer}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.teal{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+/* payslip: the one bold element */
+.slip{position:relative;background:var(--card);border-radius:6px;padding:26px 26px 22px 44px;box-shadow:0 1px 0 var(--rule),0 18px 40px -24px rgba(27,36,48,.45)}
+.slip::before{content:"";position:absolute;left:12px;top:14px;bottom:14px;width:14px;background:radial-gradient(circle,var(--paper) 5px,transparent 5.5px) 0 0/14px 26px repeat-y}
+.slip::after{content:"";position:absolute;left:32px;top:0;bottom:0;border-left:2px dashed var(--rule)}
+.slip-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.slip-h h2{font-size:22px}
+.slip-h .stamp{font-size:12px;color:var(--violet);border:2px solid var(--gold);padding:2px 8px;border-radius:4px;transform:rotate(-4deg);font-weight:700;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:14px}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}.slip{padding-left:38px}}
+label.f{display:flex;flex-direction:column;font-size:12.5px;color:var(--sub);gap:3px}
+label.f input,label.f select{font:500 15px "IBM Plex Sans KR",sans-serif;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--soft);color:var(--ink);min-width:0}
+label.f input:focus{background:#fff}
+.chk{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub);margin-top:8px}
+table.sl{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
+table.sl th{text-align:left;font-weight:600;color:var(--sub);font-size:12px;padding:6px 0;border-bottom:1px solid var(--rule)}
+table.sl td{padding:6px 0;border-bottom:1px dotted var(--rule);vertical-align:top}
+table.sl td.n{text-align:right;font-weight:600;white-space:nowrap}
+table.sl td.how{color:var(--sub);font-size:12px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:12px;border-top:2px solid var(--ink)}
+.tot b{font-size:clamp(26px,3vw,34px);letter-spacing:-.03em}
+.note{font-size:12.5px;color:var(--sub);margin-top:10px}
+.slip-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+/* tools */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:28px 0 0}
+.tabs button{font:600 15px "IBM Plex Sans KR",sans-serif;padding:10px 16px;border:2px solid var(--ink);background:transparent;border-radius:999px;cursor:pointer;color:var(--ink)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.pane{background:#fff;border-radius:6px;padding:26px;margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.pane[hidden]{display:none}
+@media(max-width:820px){.pane{grid-template-columns:1fr}}
+.out{background:var(--soft);border-radius:6px;padding:20px}
+.out .big{font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.04em;color:var(--teal);line-height:1.1}
+.out .warn{color:var(--warn)}
+.out ul{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--sub)}
+.stack{display:flex;flex-direction:column;gap:12px}
+/* obligations timeline: real sequence */
+ol.flow{list-style:none;margin:32px 0 0;padding:0;counter-reset:f;display:grid;gap:0}
+ol.flow li{counter-increment:f;display:grid;grid-template-columns:120px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--rule)}
+ol.flow li .when{font-weight:700;color:var(--violet)}
+ol.flow li h3{font-size:18px}
+ol.flow li p{margin:4px 0 0;color:var(--sub);font-size:15px}
+@media(max-width:600px){ol.flow li{grid-template-columns:1fr;gap:4px}}
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;background:#fff;border-radius:6px;overflow:hidden}
+.cmp>div{padding:24px}
+.cmp>div+div{border-left:1px solid var(--rule)}
+.cmp h3{font-size:17px;margin-bottom:10px}
+.cmp ul{margin:0;padding-left:18px}
+.cmp li{margin:4px 0}
+@media(max-width:720px){.cmp{grid-template-columns:1fr}.cmp>div+div{border-left:0;border-top:1px solid var(--rule)}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.panel{background:#fff;border-radius:6px;padding:24px}
+.panel h3{font-size:19px;margin-bottom:8px}
+.panel p{margin:0 0 10px;color:var(--sub)}
+form.ask{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;background:#fff;padding:24px;border-radius:6px}
+form.ask .full{grid-column:1/-1}
+@media(max-width:640px){form.ask{grid-template-columns:1fr}}
+form.ask textarea{min-height:90px}
+footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px solid var(--rule)}
+@media print{
+ body{background:#fff}
+ body *{visibility:hidden}
+ #slip,#slip *{visibility:visible}
+ #slip{position:absolute;left:0;top:0;width:100%;box-shadow:none;padding:10px}
+ #slip::before,#slip::after,#slip .slip-act,#slip .grid2,#slip .chk{display:none}
+ #slip .printonly{display:block!important}
+}
+.printonly{display:none;font-size:13px;margin-top:8px}
+.px-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:26px 0 0}.px-tabs button{font:600 14px "IBM Plex Sans KR",sans-serif;padding:9px 14px;border:2px solid var(--ink);background:#fff;border-radius:999px;cursor:pointer;color:var(--ink)}.px-tabs button[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 0 0 3px var(--gold) inset}
+.hq{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dotted var(--rule);font-size:14.5px}.yn2{display:flex;flex-shrink:0;border:1px solid var(--ink);border-radius:6px;overflow:hidden}.yn2 button{font:600 13px "IBM Plex Sans KR",sans-serif;border:0;background:#fff;padding:6px 10px;cursor:pointer}.yn2 button+button{border-left:1px solid var(--ink)}.yn2 button[aria-pressed="true"]{background:var(--ink);color:#fff}
+pre.bi{white-space:pre-wrap;font:14px/1.8 "IBM Plex Sans KR",sans-serif;margin:0;min-height:120px}
+#plus .pane{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+
+.bk-f{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) auto;gap:10px;align-items:end;margin-top:24px;background:#fff;padding:18px;border-radius:6px}.bk-f>*{min-width:0}
+@media(max-width:980px){.bk-f{grid-template-columns:1fr 1fr}}
+.bk-bar{display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin:16px 0 8px}.bk-bar span{font-weight:600}
+.bk-t{background:#fff;border-radius:6px;padding:6px 18px;overflow-x:auto}.bk-t table{min-width:560px}
+.bk-t button{font:500 13px "IBM Plex Sans KR",sans-serif;border:1px solid var(--rule);background:#fff;border-radius:6px;padding:4px 8px;cursor:pointer;margin-left:4px}
+.tm-rows{display:flex;flex-direction:column;gap:8px;margin-top:12px}.tm-r{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:6px;align-items:end}.tm-r>*{min-width:0}.tm-r button{border:1px solid var(--rule);background:#fff;border-radius:6px;padding:8px;cursor:pointer}
+.paper-ct{background:#fff;border:1px solid var(--rule);padding:26px;white-space:pre-wrap;font-size:14.5px;line-height:1.9;min-height:420px}
+label.btn{cursor:pointer}
+@media print{body.pr-ct *{visibility:hidden}body.pr-ct #ct-out,body.pr-ct #ct-out *{visibility:visible}body.pr-ct #ct-out{position:absolute;left:0;top:0;width:100%;border:0}body.pr-ct #slip,body.pr-ct #slip *{visibility:hidden}}
+
+/* hero-minfix: 좁은 화면·대체 글꼴에서도 가로 넘침 없게 */
+.hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}
+/* input-minfix: 날짜·숫자 칸이 휴대폰 폭을 넘지 않게 */
+input,select,textarea{max-width:100%;min-width:0}main label>input,main label>select{width:100%}.row2,.two-c{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.row2>*,.two-c>*{min-width:0}
+
+.hero{background:linear-gradient(160deg,#0B192C,#16294A);color:#F8F9FA}html body .hero p.sub{color:#D3DCEA}html body .hero .law{color:#F4E3D6}html body .hero .law b{color:#FF9A5C}.f[hidden]{display:none!important}.hero h1{color:#fff}.hero .sub{color:#C9D3E3}.hero .law{background:rgba(226,93,25,.12);border-left:4px solid var(--gold);color:#F4E3D6}.hero .btn{background:var(--gold);color:#0B192C}.hero .btn.line{background:transparent;color:#fff;border-color:#E25D19}
+.diag{background:#fff;color:var(--ink);border-radius:14px;border-top:6px solid var(--gold);padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.25)}.diag h2{margin:0 0 10px;font-size:21px}
+.res{margin-top:14px;padding:14px;border-radius:10px;background:var(--soft)}.res b.big2{display:block;font-size:22px;margin-bottom:4px}.res.yes{background:#FFF4DE;border-left:5px solid var(--gold)}.res.no{background:#EAF6EE;border-left:5px solid #2F855A}
+.duty{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}.duty li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:12px 14px}.duty li span{display:block;font-size:14px;color:var(--sub)}.duty li.na{opacity:.6}
+.yn{display:flex;gap:4px}.yn button{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--rule);background:#fff;border-radius:8px;cursor:pointer}.yn button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.meter{height:14px;background:var(--soft);border-radius:99px;overflow:hidden;margin:10px 0}.meter i{display:block;height:100%;background:linear-gradient(90deg,#E25D19,#2F855A);width:0}
+.rk{width:100%;border-collapse:collapse;font-size:14px;background:#fff}.rk th,.rk td{border:1px solid var(--rule);padding:6px;vertical-align:top}.rk th{background:var(--ink);color:#fff;font-weight:600}.rk input,.rk select,.rk textarea{width:100%;min-width:0;font:inherit;font-size:13.5px;border:1px solid transparent;background:transparent;padding:4px}.rk input:focus,.rk select:focus,.rk textarea:focus{border-color:var(--gold);background:#FFFBF2}
+.rk tr.L-고 td:first-child{box-shadow:inset 5px 0 0 #C53030}.rk tr.L-중 td:first-child{box-shadow:inset 5px 0 0 #E25D19}.rk tr.L-저 td:first-child{box-shadow:inset 5px 0 0 #2F855A}
+.tw{overflow-x:auto;margin-top:12px;border-radius:10px}.tw table{min-width:880px}
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sum span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:14px}
+.cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}.cards3 > div{background:#fff;border:1px solid var(--rule);border-top:5px solid var(--gold);border-radius:10px;padding:16px}.cards3 h3{margin:0 0 6px;font-size:18px}.cards3 ul{margin:0;padding-left:18px;font-size:14.5px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}.steps li{counter-increment:s;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:12px 14px 12px 52px;position:relative}.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.tbm-out{background:#fff;border:1px dashed var(--ink);border-radius:10px;padding:16px;white-space:pre-wrap;font-size:14.5px;margin-top:12px}
+.logl{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:6px}.logl li{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;font-size:14px;display:flex;justify-content:space-between;gap:10px}.logl li small{color:var(--sub);white-space:nowrap}
+.sup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:16px}.sup a{display:block;background:#fff;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink)}.sup a b{display:block;font-size:17px}.sup a span{font-size:14px;color:var(--sub)}
+.hero .w>*{min-width:0}.hero h1,.hero p,.hero label{overflow-wrap:anywhere}input,select,textarea{max-width:100%;min-width:0}main label>input,main label>select{width:100%}.row2,.two-c{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.row2>*,.two-c>*{min-width:0}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)!important}}@media(max-width:560px){.duty li{grid-template-columns:1fr}}
+@media print{header.top,.hero,.btns,#shop,#ask,#ci,.ft,.noprint{display:none!important}.s{padding:8px 0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="w">
+<a class="brand" href="#top" aria-label="안전도움 처음으로"><img src="mark.png?v=2" alt="" width="38" height="38"><span><b>안전도움</b><small>SAFETY</small></span></a>
+<nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#tips">꿀팁·대응 100</a><a href="#faq">자주 묻는 질문</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="w">
+<div>
+<h1>직원 5명부터,<br>중대재해처벌법<br>대상입니다</h1>
+<p class="sub">우리 회사가 대상인지, 무엇부터 해야 하는지 1분이면 보입니다. 위험성평가와 작업 전 안전점검 회의 기록까지 이 화면에서 바로 만듭니다.</p>
+<p class="law"><b>2024년 1월 27일부터 전면 적용.</b> 상시근로자 5명 이상인 개인사업주와 5~49명 법인 사업장, 공사금액 50억 원 미만 건설공사도 중대재해처벌법이 적용됩니다. 인원은 본사와 모든 사업장의 상시근로자를 합해 셉니다.</p>
+<div class="btns"><a class="btn" href="#risk">위험성평가 만들기</a><a class="btn line" href="#duty">9대 조치 점검</a><a class="btn line" href="#shop">무료 2 · 유료 상품 10</a></div>
+</div>
+<div class="diag" id="apply" aria-label="적용 진단">
+<h2>우리 회사 적용 진단</h2>
+<div class="grid2">
+<label class="f">상시근로자 수(본사+모든 사업장 합계)<input id="ap-n" inputmode="numeric" value="7"></label>
+<label class="f">업종<select id="ap-ind"><option>제조</option><option>음식점</option><option value="건설">건설·인테리어</option><option>물류·창고</option><option>사무실</option><option>미용·서비스</option><option>기타</option></select></label>
+<label class="f" id="ap-amt-w" hidden>공사금액(억 원)<input id="ap-amt" inputmode="decimal" value="10"></label>
+<label class="f">사업 형태<select id="ap-type"><option value="p">개인사업자</option><option value="c">법인</option></select></label>
+</div>
+<div class="res" id="ap-res" role="status"></div>
+</div>
+</div></section>
+
+<section class="s" id="duty"><div class="w">
+<h2>안전보건관리체계 9대 조치 점검</h2>
+<p class="lead">중대재해처벌법 시행령 제4조가 정한 9가지 조치입니다. 사고가 나면 이 조치마다 사고 전에 만든 기록이 있는지를 봅니다. 솔직하게 고르면 고칠 순서가 나옵니다.</p>
+<div class="meter" aria-hidden="true"><i id="du-bar"></i></div>
+<p><b id="du-score">0점</b> <span id="du-sum"></span></p>
+<ul class="duty" id="du-list"><li data-i="0"><div><b>1. 목표·경영방침</b><span>안전·보건에 관한 목표와 경영방침을 정하고 직원에게 알렸다</span></div><div class="yn" role="group" aria-label="목표·경영방침"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="1"><div><b>2. 전담 조직</b><span>상시근로자 500명 이상 등 일정 규모 이상에만 해당 — 작은 회사는 대부분 해당 없음</span></div><div class="yn" role="group" aria-label="전담 조직"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="2"><div><b>3. 유해·위험요인 확인·개선</b><span>위험요인을 찾고 고치는 절차가 있고 반기 1회 이상 점검한다(위험성평가로 할 수 있음)</span></div><div class="yn" role="group" aria-label="유해·위험요인 확인·개선"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="3"><div><b>4. 예산</b><span>안전 인력·시설·장비·보호구에 쓸 예산을 정하고 그대로 썼다</span></div><div class="yn" role="group" aria-label="예산"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="4"><div><b>5. 책임자 권한·평가</b><span>현장 책임자에게 권한과 예산을 주고 반기 1회 이상 일을 평가한다</span></div><div class="yn" role="group" aria-label="책임자 권한·평가"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="5"><div><b>6. 안전 인력 배치</b><span>법이 정한 안전관리자 등을 두었거나 위탁했고, 겸직이면 일할 시간을 보장한다</span></div><div class="yn" role="group" aria-label="안전 인력 배치"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="6"><div><b>7. 직원 의견 청취</b><span>직원 의견을 듣는 절차가 있고 반기 1회 이상 점검·개선한다</span></div><div class="yn" role="group" aria-label="직원 의견 청취"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="7"><div><b>8. 비상 대응 매뉴얼</b><span>작업 중지·대피·구호·추가 피해 방지 매뉴얼이 있고 반기 1회 이상 점검한다</span></div><div class="yn" role="group" aria-label="비상 대응 매뉴얼"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li><li data-i="8"><div><b>9. 도급·용역 기준</b><span>일을 맡길 때 업체의 안전 능력을 보는 기준·절차가 있고 반기 1회 이상 점검한다</span></div><div class="yn" role="group" aria-label="도급·용역 기준"><button type="button" data-v="2">했다</button><button type="button" data-v="1">일부</button><button type="button" data-v="0">아직</button></div></li></ul>
+<div class="out" id="du-todo"></div>
+<div class="btns noprint"><button class="btn" type="button" id="du-ics">반기 점검 일정 달력에 넣기</button><button class="btn line" type="button" id="du-save">점검 결과 기록함에 저장</button></div>
+<p class="note">반기 1회 이상 점검 대상: 3·5·7·8·9호. 달력 파일(.ics)은 휴대폰·PC 달력에 바로 추가됩니다.</p>
+</div></section>
+
+<section class="s" id="risk"><div class="w">
+<h2>위험성평가 바로 만들기</h2>
+<p class="lead">2023년 개정된 고용노동부 위험성평가 지침은 숫자 계산 없이도 할 수 있게 위험성 수준 3단계(저·중·고) 판단법과 체크리스트법을 인정합니다. 업종을 고르면 흔한 위험요인 예시가 채워지고, 우리 현장에 맞게 고치면 됩니다.</p>
+<div class="grid2 noprint">
+<label class="f">업종 예시 불러오기<select id="rk-ind"><option>제조</option><option>음식점</option><option>건설·인테리어</option><option>물류·창고</option><option>사무실</option><option>미용·서비스</option></select></label>
+<label class="f">평가 방법<select id="rk-m"><option value="3">위험성 수준 3단계(저·중·고)</option><option value="c">체크리스트(조치 됨/안 됨)</option></select></label>
+<label class="f">사업장 이름<input id="rk-co" placeholder="예) 한빛식당"></label>
+<label class="f">평가일<input id="rk-d" type="date"></label>
+</div>
+<div class="btns noprint"><button class="btn line" type="button" id="rk-load">예시 채우기</button><button class="btn line" type="button" id="rk-add">한 줄 추가</button></div>
+<div class="sum" id="rk-sum"></div>
+<div class="tw"><table class="rk"><thead><tr><th style="width:12%">작업</th><th style="width:20%">위험요인</th><th style="width:9%">사고 유형</th><th style="width:18%">현재 조치</th><th style="width:8%" id="rk-hl">위험성</th><th style="width:18%">개선 대책</th><th style="width:7%">담당</th><th style="width:10%">진행</th></tr></thead><tbody id="rk-b"></tbody></table></div>
+<div class="btns noprint"><button class="btn" type="button" id="rk-print">인쇄·PDF</button><button class="btn line" type="button" id="rk-csv">엑셀(CSV) 내려받기</button><button class="btn line" type="button" id="rk-save">기록함에 저장</button><button class="btn line" type="button" id="rk-share">직원 공유 문구 복사</button></div>
+<p class="note">진행 칸은 발견 → 조치 중 → 완료 → 재확인 순서로 바꿉니다. 결과는 3년간 보존해야 하며, 처음 평가는 사업장을 연 뒤 1개월 이내에 시작합니다. 평가에는 직원이 참여하고 결과를 함께 공유해야 합니다.</p>
+</div></section>
+
+<section class="s" id="tbm"><div class="w">
+<h2>작업 전 안전점검 회의(TBM) 일지</h2>
+<p class="lead">매일 작업 시작 전 5~10분, 오늘 위험한 곳을 함께 확인한 기록입니다. 위험성평가에서 '고'로 표시한 위험요인이 자동으로 들어갑니다. 외국인 직원을 위해 안내 문장을 4개 언어로 함께 보여 줍니다.</p>
+<div class="grid2">
+<label class="f">날짜<input id="tb-d" type="date"></label>
+<label class="f">오늘 작업<input id="tb-w" placeholder="예) 2층 창고 선반 정리"></label>
+<label class="f">참석자(쉼표로 구분)<input id="tb-p" placeholder="예) 김하나, 박둘, Nguyen"></label>
+<label class="f">함께 볼 언어<select id="tb-l"><option value="">한국어만</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="zh">中文</option><option value="th">ไทย</option></select></label>
+<label class="f full">오늘 특히 조심할 점<textarea id="tb-x" placeholder="예) 바닥이 젖어 있음"></textarea></label>
+</div>
+<div class="tbm-out" id="tb-out"></div>
+<div class="btns noprint"><button class="btn" type="button" id="tb-save">오늘 TBM 기록 저장</button><button class="btn line" type="button" id="tb-copy">단체 대화방에 보낼 글 복사</button><button class="btn line" type="button" id="tb-print">인쇄</button></div>
+</div></section>
+
+<section class="s" id="voice"><div class="w">
+<h2>직원 의견·위험 제보 받기</h2>
+<p class="lead">직원이 본 위험을 바로 적어 두면 위험성평가에 한 줄로 옮길 수 있습니다. 9대 조치 7호(직원 의견 청취)의 기록이 됩니다. 이름 없이 남겨도 됩니다.</p>
+<form class="grid2" id="vo-f">
+<label class="f">어디서<input id="vo-where" placeholder="예) 주방 뒷문 계단" required></label>
+<label class="f">무엇이 위험한가요<input id="vo-what" placeholder="예) 계단 끝이 미끄러움" required></label>
+<label class="f">남긴 사람(선택)<input id="vo-who" placeholder="비워 두어도 됩니다"></label>
+<div class="f" style="align-self:end"><button class="btn" type="submit">의견 남기기</button></div>
+</form>
+<ul class="logl" id="vo-l"></ul>
+</div></section>
+
+<section class="s" id="edu"><div class="w">
+<h2>안전보건교육 시간 계산</h2>
+<p class="lead">산업안전보건법 시행규칙 별표 4 기준입니다. 사무직·판매직은 매반기 6시간 이상, 그 밖의 직원은 매반기 12시간 이상, 관리감독자는 연간 16시간 이상입니다.</p>
+<div class="grid2">
+<label class="f">사무직·판매직 직원 수<input id="ed-a" inputmode="numeric" value="2"></label>
+<label class="f">그 밖의 직원 수(현장·조리·생산 등)<input id="ed-b" inputmode="numeric" value="5"></label>
+<label class="f">관리감독자 수<input id="ed-c" inputmode="numeric" value="1"></label>
+<label class="f">이번 달 새로 뽑은 직원(일용·1주 이하 / 1개월 이하 / 그 밖)<input id="ed-n" placeholder="예) 0/1/2" value="0/0/1"></label>
+</div>
+<div class="out" id="ed-o"></div>
+<div class="btns noprint"><button class="btn line" type="button" id="ed-ics">교육 일정 달력에 넣기</button></div>
+<p class="note">채용 시 교육: 일용·1주 이하 기간제 1시간 이상, 1개월 이하 기간제 4시간 이상, 그 밖의 직원 8시간 이상. 업종·규모·무재해 여부에 따라 면제·감면이 있을 수 있으니 고용노동부 기준을 확인하세요.</p>
+</div></section>
+
+<section class="s" id="accident"><div class="w">
+<h2>사고가 났을 때 첫 1시간</h2>
+<ol class="steps">
+<li><b>119 신고·구호</b> 다친 사람을 먼저 구하고, 추가로 다칠 사람이 없게 위험한 곳에서 대피시킵니다.</li>
+<li><b>작업 중지</b> 같은 위험이 남아 있으면 그 작업을 멈춥니다. 직원도 급박한 위험이 있으면 스스로 작업을 멈출 수 있습니다.</li>
+<li><b>현장 보존</b> 원인 조사 전까지 현장을 그대로 두고 사진으로 남깁니다.</li>
+<li><b>보고</b> 중대재해는 지체 없이 관할 지방고용노동관서에 알립니다. 3일 이상 쉬어야 하는 부상은 1개월 안에 산업재해조사표를 냅니다.</li>
+<li><b>기록·재발 방지</b> 원인과 대책을 위험성평가에 반영하고 직원에게 공유합니다.</li>
+</ol>
+<div class="cards3" id="cases">
+<div><h3>떨어짐(추락)</h3><ul><li>사다리 최상부 발판에 서지 않기</li><li>높은 곳은 안전난간·안전대 먼저</li><li>바닥 구멍은 덮개 고정·표지</li></ul></div>
+<div><h3>끼임</h3><ul><li>정비·청소 때 전원 차단·잠금 표시</li><li>회전부 덮개를 떼고 쓰지 않기</li><li>비상 정지 스위치 위치 알리기</li></ul></div>
+<div><h3>부딪힘</h3><ul><li>지게차·차량과 사람 통로 나누기</li><li>후진 때 유도자·경보</li><li>통로에 물건 쌓지 않기</li></ul></div>
+</div>
+<p class="note">추락·끼임·부딪힘은 일터 사망사고에서 가장 많이 나는 사고 유형으로, 위험성평가에서 낮게 평가하지 않도록 주의합니다.</p>
+</div></section>
+
+<section class="s" id="support"><div class="w">
+<h2>무료로 받을 수 있는 공공 지원</h2>
+<p class="lead">아래는 고용노동부·안전보건공단이 운영하는 무료 지원입니다. 지원 내용과 대상은 해마다 공고에 따라 달라지니 신청 전 공식 안내를 확인하세요.</p>
+<div class="sup" id="sup">
+<a href="https://kras.kosha.or.kr" target="_blank" rel="noopener"><b>위험성평가 지원시스템(KRAS)</b><span>3단계 판단법·체크리스트 등 평가 틀과 고위험요인 자료</span></a>
+<a href="https://www.kosha.or.kr" target="_blank" rel="noopener"><b>안전보건공단 기술지도·컨설팅</b><span>소규모 사업장 위험성평가 컨설팅, 클린사업장 조성 지원</span></a>
+<a href="https://www.kosha.or.kr" target="_blank" rel="noopener"><b>산업안전대진단</b><span>안전보건관리체계 자가진단 후 맞춤 지원 연결</span></a>
+<a href="https://www.moel.go.kr" target="_blank" rel="noopener"><b>공동안전관리자 지원</b><span>지역·업종 협회와 함께 안전관리자를 함께 쓰는 지원사업</span></a>
+</div>
+<div class="out" id="sp-o"></div>
+</div></section>
+
+<section class="s" id="log"><div class="w">
+<h2>기록함</h2>
+<p class="lead">점검·위험성평가·TBM·직원 의견을 날짜와 함께 이 기기에만 저장합니다. 서버로 보내지 않습니다. 사고 전에 만든 기록이 증거가 되므로, 정기적으로 내려받아 보관하세요.</p>
+<ul class="logl" id="lg-l"></ul>
+<div class="btns noprint"><button class="btn" type="button" id="lg-dl">기록 전부 내려받기(백업)</button><button class="btn line" type="button" id="lg-csv">기록 목록 CSV</button></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+<h2>무료로 시작하고, 필요한 만큼만</h2>
+<p class="lead">아래 두 코너는 가입 없이 언제나 무료입니다. 서식과 작성 예시가 더 필요할 때 상품을 골라 쓰세요.</p>
+<div class="fcs"><a class="fc" href="#top"><span class="fc-t">무료</span><b>우리 회사 적용 진단</b><span>인원·업종·사업 형태로 중대재해처벌법 적용 여부와 첫 할 일 확인</span></a><a class="fc" href="#risk"><span class="fc-t">무료</span><b>위험성평가 바로 만들기</b><span>업종 예시로 채우고 고쳐서 인쇄·엑셀·기록 저장</span></a></div>
+<ul class="pcs"><li class="pc"><b>업종별 위험성평가 서식 묶음</b><p>제조·음식점·건설·물류·사무실·미용 등 업종별 위험요인 예시와 3단계·체크리스트 서식(HWP·DOCX·엑셀)</p><div class="pp"><strong>19,900원</strong><small>부가세 별도 · 결제 21,890원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-RISK">결제 센터에서 보기</a></li><li class="pc"><b>안전보건관리체계 9대 조치 문서 세트</b><p>경영방침·목표, 예산, 유해위험 확인 절차, 의견 청취, 비상 대응, 도급 기준까지 9가지 조치 서식과 작성 예시</p><div class="pp"><strong>39,000원</strong><small>부가세 별도 · 결제 42,900원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-SYSTEM">결제 센터에서 보기</a></li><li class="pc"><b>중대재해 대비 비상 대응 매뉴얼 세트</b><p>추락·끼임·화재·질식 상황별 대응 순서, 비상 연락망, 훈련 기록지</p><div class="pp"><strong>19,900원</strong><small>부가세 별도 · 결제 21,890원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-MANUAL">결제 센터에서 보기</a></li><li class="pc"><b>안전보건교육 일지·교안 묶음</b><p>정기·채용 시·작업 변경 교육 일지와 업종별 교안, 서명부</p><div class="pp"><strong>14,900원</strong><small>부가세 별도 · 결제 16,390원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-EDU">결제 센터에서 보기</a></li><li class="pc"><b>작업 전 안전점검 회의(TBM) 일지·카드 묶음</b><p>매일 쓰는 TBM 일지, 위험요인 카드, 외국인 직원용 4개 언어 안내</p><div class="pp"><strong>9,900원</strong><small>부가세 별도 · 결제 10,890원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-TBM">결제 센터에서 보기</a></li><li class="pc"><b>도급·용역 안전 평가표·계약 부속 서식</b><p>협력업체 안전관리 능력 평가표, 안전보건 협의 기록, 계약서에 붙이는 안전 조항 예시</p><div class="pp"><strong>14,900원</strong><small>부가세 별도 · 결제 16,390원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-SUB">결제 센터에서 보기</a></li><li class="pc"><b>보호구 지급 대장·점검표</b><p>보호구 지급·교체 대장, 기계·설비 일일 점검표, 정리정돈 점검표</p><div class="pp"><strong>9,900원</strong><small>부가세 별도 · 결제 10,890원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-PPE">결제 센터에서 보기</a></li><li class="pc"><b>반기 점검 보고서 서식(대표 보고용)</b><p>9대 조치 이행 점검을 반기마다 정리하는 보고서 서식과 작성 예시</p><div class="pp"><strong>14,900원</strong><small>부가세 별도 · 결제 16,390원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-CHECK">결제 센터에서 보기</a></li><li class="pc"><b>안전도움 연간 이용권</b><p>서식 전부와 법령 개정 반영 업데이트 1년, 반기 점검 일정 안내</p><div class="pp"><strong>99,000원</strong><small>부가세 별도 · 결제 108,900원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-YEAR">결제 센터에서 보기</a></li><li class="pc"><b>안전도움 PRO 이용권</b><p>연간 이용권에 업종 맞춤 위험성평가 작성 지원 2회(사업장이 보낸 자료 기준, 현장 방문·대행 제외)</p><div class="pp"><strong>149,000원</strong><small>부가세 별도 · 결제 163,900원</small></div><a class="pbtn" href="https://www.gipax.kr/pay/#SAFE-PRO">결제 센터에서 보기</a></li></ul>
+<p class="pnote">안전도움은 서식·도구·교육을 제공합니다. 안전관리 업무 위탁은 고용노동부 지정 전문기관의 업무이며, 법률 판단은 변호사·노무사와 상담하세요. 결제 금액은 부가세 포함입니다.</p>
+<style>#shop .fcs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}#shop .fc{display:flex;flex-direction:column;gap:4px;padding:20px 22px;border:2px solid #0B192C;border-left:8px solid #E25D19;background:#fff;text-decoration:none;color:#0B192C;border-radius:10px}#shop .fc:hover{background:#FFF1E8}#shop .fc-t{align-self:flex-start;font-size:12px;font-weight:700;background:#0B192C;color:#fff;padding:2px 10px;border-radius:999px}#shop .fc b{font-size:19px}#shop .fc span:last-child{color:#4A5668;font-size:14.5px}
+#shop .pcs{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}#shop .pc{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #D3D8E0;border-top:4px solid #0B192C;border-radius:10px;padding:18px}#shop .pc b{font-size:16.5px;color:#0B192C;line-height:1.35}#shop .pc p{margin:0;font-size:13.5px;color:#4A5668;flex:1}#shop .pp strong{font-size:24px;color:#0B192C;letter-spacing:-.02em}#shop .pp small{display:block;font-size:12px;color:#6B7585}#shop .pbtn{display:block;text-align:center;margin-top:6px;padding:10px;border-radius:8px;background:#E25D19;color:#0B192C;font-weight:700;text-decoration:none}#shop .pbtn:hover{background:#C84E12}#shop .pnote{font-size:13.5px;color:#4A5668;margin-top:16px;max-width:none}
+@media(max-width:640px){#shop .fcs{grid-template-columns:1fr}}</style>
+</div></section>
+
+<style>.gd ol,.gd ul{list-style:none;padding:0;margin:18px 0 0}.gd .tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;counter-reset:t}.gd .tips li{counter-increment:t;background:#fff;border:1px solid var(--rule);border-left:5px solid var(--gold);border-radius:8px;padding:14px 16px 14px 52px;position:relative}.gd .tips li::before{content:counter(t);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:#0B192C;color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}.gd li b{display:block;color:#0B192C;font-size:16px;margin-bottom:3px}.gd li span{color:var(--sub);font-size:14.5px;line-height:1.6}.gd .rules{display:grid;gap:10px;counter-reset:r}.gd .rules li{counter-increment:r;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:14px 16px;display:grid;grid-template-columns:200px 1fr;gap:14px}.gd .rules li b::before{content:"수칙 " counter(r) " · ";color:var(--gold)}.gd .rules li b{margin:0}.gd .diff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gd .diff a{display:block;height:100%;background:#0B192C;color:#fff;border-radius:10px;padding:16px;text-decoration:none;border-top:4px solid var(--gold)}.gd .diff a b{color:#fff}.gd .diff a span{color:#C9D3E3}.gd .diff a:hover,.gd .diff a:focus-visible{background:#16294A}.gc-f{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}.gc-c{border:1px solid #0B192C;background:#fff;color:#0B192C;border-radius:999px;padding:7px 13px;font:inherit;font-size:14px;cursor:pointer}.gc-c.on{background:#0B192C;color:#fff}.gc-q{flex:1 1 220px;min-width:0;padding:9px 12px;border:1px solid var(--rule);border-radius:8px;font:inherit}.gd .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gd .cases li{display:flex;gap:12px;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 14px}.gd .cases li[hidden]{display:none}.gd .cases em{font-style:normal;font-weight:700;color:#B4480F;min-width:28px}.gd .cases small{display:block;color:#6B7585;font-size:12px;margin-top:4px}.gc-n{font-size:14px;color:var(--sub);margin-top:10px}@media(max-width:860px){.gd .tips,.gd .cases{grid-template-columns:1fr}.gd .diff{grid-template-columns:1fr 1fr}.gd .rules li{grid-template-columns:1fr;gap:4px}}@media(max-width:520px){.gd .diff{grid-template-columns:1fr}}</style><section class="s gd" id="tips"><div class="w"><h2>중대재해처벌법 대비 꿀팁 20가지</h2><p class="lead">돈과 사람이 넉넉하지 않은 작은 회사가 먼저 하면 효과가 큰 일부터 골랐습니다.</p><ol class="tips"><li><b>인원부터 정확히 세세요</b><span>상시근로자는 정규직·계약직·단시간 근로자를 합해 셉니다. 본사와 지점을 합쳐 5명이 넘으면 중대재해처벌법 대상입니다.</span></li><li><b>위험성평가 하나로 여러 의무를 채우세요</b><span>위험성평가를 제대로 하고 반기마다 점검하면 시행령 제4조의 ‘유해·위험요인 확인·개선’ 의무를 이행한 것으로 봅니다.</span></li><li><b>경영방침은 한 장이면 됩니다</b><span>“우리 회사는 이렇게 안전을 지킨다”를 쉬운 말로 적고 대표가 서명해 게시하세요. 직원이 볼 수 있어야 의미가 있습니다.</span></li><li><b>안전 예산은 금액보다 ‘쓴 기록’</b><span>보호구·방호장치·교육에 쓸 돈을 정하고, 실제로 쓴 영수증과 사진을 같은 폴더에 모으세요.</span></li><li><b>매일 5분 TBM이 가장 싼 안전 투자</b><span>작업 전에 오늘 위험한 일 하나와 막는 방법 하나를 말하고 서명받으세요. 쌓이면 그대로 의견 청취와 교육 기록이 됩니다.</span></li><li><b>직원 의견은 받은 날짜와 처리 결과까지</b><span>건의함·단체 대화방·종이 무엇이든 좋습니다. 무엇을 듣고 어떻게 고쳤는지 남겨야 반기 점검 때 보여 줄 수 있습니다.</span></li><li><b>반기 점검일을 달력에 고정하세요</b><span>1월·7월처럼 날짜를 정해 9대 조치를 한 번에 점검하면 빠뜨리는 항목이 줄어듭니다.</span></li><li><b>3대 사고부터 막으세요</b><span>작은 사업장 사망사고는 떨어짐·끼임·부딪힘이 큰 비중을 차지합니다. 위험성평가도 이 셋부터 시작하세요.</span></li><li><b>정비할 때는 반드시 전원 차단과 잠금 표시</b><span>기계 끼임 사고는 “잠깐 손만 넣었다가” 일어납니다. 전원을 끄고 열쇠·표지로 다시 켜지지 않게 하세요.</span></li><li><b>높이 2m가 넘으면 발판·난간·안전대</b><span>사다리 대신 작업발판을 쓰고, 끝부분에는 안전난간을, 어쩔 수 없을 때는 안전대를 걸 곳부터 만드세요.</span></li><li><b>지게차와 사람의 길을 나누세요</b><span>바닥 선과 칸막이로 통로를 나누고, 후방 경보·안전띠를 확인하세요. 무자격 운전은 금지입니다.</span></li><li><b>밀폐공간은 들어가기 전에 측정</b><span>맨홀·탱크·정화조는 산소·유해가스를 재고 환기한 뒤 감시인을 두고 들어갑니다. 구하러 들어가다 함께 쓰러지는 사고가 많습니다.</span></li><li><b>화학제품은 MSDS를 게시하고 교육</b><span>세척제·도료·접착제도 해당됩니다. 물질안전보건자료를 작업장에 두고, 보호구와 환기 방법을 알려 주세요.</span></li><li><b>외국인 직원에게는 그 나라 말로</b><span>안전 수칙과 TBM 내용을 직원의 언어로 전하고, 그림 표지를 함께 쓰세요. 이해했다는 서명도 받습니다.</span></li><li><b>새로 온 사람과 일이 바뀐 사람을 챙기세요</b><span>사고는 입사 초기와 작업이 바뀐 직후에 몰립니다. 채용 시 교육과 작업 변경 교육을 꼭 하고 기록하세요.</span></li><li><b>일을 맡길 때는 업체의 안전 능력도 보세요</b><span>도급·용역 업체를 고를 때 안전관리 능력을 평가하고, 우리 사업장에서 일하는 협력업체 직원도 위험 안내를 받게 하세요.</span></li><li><b>비상 연락망은 벽에 붙여 두세요</b><span>119·병원·대표·관할 고용노동관서 번호를 한 장에 적어 게시하고, 반기마다 대피 훈련을 한 번 해 보세요.</span></li><li><b>기록은 한곳에, 날짜와 함께</b><span>위험성평가·교육·점검·TBM 기록을 날짜순으로 모으세요. 위험성평가 기록은 3년간 보존해야 합니다.</span></li><li><b>공공 무료 지원을 먼저 쓰세요</b><span>안전보건공단의 소규모 사업장 컨설팅, 산업안전대진단 자가진단, 클린사업장 조성지원 같은 공공 지원을 먼저 확인하세요.</span></li><li><b>대표가 직접 한 번 둘러보세요</b><span>대표가 정기적으로 현장을 돌고 고칠 점을 지시한 기록은 경영책임자가 의무를 챙겼다는 가장 분명한 흔적이 됩니다.</span></li></ol></div></section><section class="s gd" id="rules"><div class="w"><h2>작은 회사가 더 약한 10가지, 이렇게 대응하세요</h2><p class="lead">안전 담당자, 기록, 교육 시간이 부족한 것은 작은 회사의 공통된 약점입니다. 약점마다 지킬 수칙을 하나씩 정리했습니다.</p><ol class="rules"><li><b>안전 담당자가 따로 없다</b><span>대표나 현장 책임자 한 명을 안전 담당으로 정하고, 할 일 목록과 쓸 시간을 문서로 주세요. 제조업 등 일부 업종 20~49명 사업장은 안전보건관리담당자를 두어야 합니다.</span></li><li><b>위험성평가를 해 본 적이 없다</b><span>업종 예시에서 시작해 우리 현장 작업을 하나씩 적으세요. 처음 평가 뒤에는 매년 정기평가, 기계·작업이 바뀌면 수시평가를 합니다.</span></li><li><b>직원 참여 기록이 없다</b><span>2026년부터 위험성평가에 근로자 참여와 결과 공유가 더 엄격해졌습니다. 평가 회의에 직원을 부르고 결과를 게시·서명으로 남기세요.</span></li><li><b>교육할 시간과 강사가 없다</b><span>정기교육은 공단 온라인 교육과 사내 TBM 기록을 함께 활용하고, 교육 일지에 시간·내용·서명을 남기세요.</span></li><li><b>협력업체·용역에 일을 많이 맡긴다</b><span>맡기기 전 안전 능력 평가표를 받고, 함께 일하는 날은 위험 정보를 알려 주고 합동 점검한 기록을 남기세요.</span></li><li><b>외국인·고령 직원이 많다</b><span>모국어 안내와 그림 표지, 무리한 중량 작업 줄이기, 짝 지어 일하기를 기본 수칙으로 정하세요.</span></li><li><b>기계·설비가 오래됐다</b><span>방호장치 상태를 먼저 점검하고, 고칠 때까지 해당 작업을 멈추거나 사람을 바꾸는 임시 조치를 기록하세요.</span></li><li><b>사고 나면 무엇부터 할지 모른다</b><span>구호 → 작업 중지 → 현장 보존 → 보고 순서를 매뉴얼 한 장으로 만들고 반기마다 훈련하세요. 사망 등 중대재해는 지체 없이 관할 고용노동관서에 보고합니다.</span></li><li><b>서류가 흩어져 있다</b><span>9대 조치 항목별 폴더를 만들고 같은 이름 규칙으로 저장하세요. 반기 점검 때 폴더만 열면 이행 상태가 보입니다.</span></li><li><b>법이 자주 바뀐다</b><span>2026년 10월 국회를 통과한 산업안전보건법 개정(반복 사망사고 과징금, 작업중지 범위 확대 등)처럼 기준이 계속 바뀝니다. 시행일과 세부 기준은 고용노동부 발표로 확인하세요.</span></li></ol></div></section><section class="s gd" id="diff"><div class="w"><h2>안전도움이 다르게 돕는 12가지</h2><p class="lead">설명만 하지 않고, 이 화면에서 바로 만들고 기록으로 남기게 돕습니다. 눌러서 해당 도구로 이동하세요.</p><ul class="diff"><li><a href="#top"><b>1분 적용 진단</b><span>직원 수·업종·사업 형태만 넣으면 대상 여부와 첫 할 일을 바로 보여 줍니다.</span></a></li><li><a href="#duty"><b>9대 조치 점수와 빈칸 목록</b><span>시행령 제4조 9가지를 ‘했다·일부·안 했다’로 눌러 18점 만점 점수와 채워야 할 항목을 바로 봅니다.</span></a></li><li><a href="#duty"><b>반기 점검을 달력에</b><span>반기 점검 일정을 달력 파일로 받아 휴대폰 일정에 넣습니다.</span></a></li><li><a href="#risk"><b>업종별 위험 예시로 시작하는 위험성평가</b><span>제조·음식점·건설·물류·사무실·서비스 예시를 불러와 우리 현장에 맞게 고칩니다. 3단계와 체크리스트 방식을 바꿔 쓸 수 있습니다.</span></a></li><li><a href="#risk"><b>발견부터 재확인까지 한 줄로</b><span>위험마다 발견 → 조치 중 → 완료 → 재확인 상태와 기한을 붙여, 고쳤는지 끝까지 따라갑니다.</span></a></li><li><a href="#tbm"><b>5개 언어 TBM 일지</b><span>높은 위험 항목으로 오늘의 TBM을 만들고 한국어·영어·베트남어·중국어·태국어로 바로 바꿉니다.</span></a></li><li><a href="#voice"><b>직원 의견이 바로 위험성평가로</b><span>직원이 낸 의견을 눌러 위험성평가 표에 옮깁니다. 근로자 참여 기록이 자연스럽게 남습니다.</span></a></li><li><a href="#edu"><b>교육 시간 자동 계산</b><span>업무 종류와 인원을 넣으면 반기·연간 교육 시간과 채용 시 교육 시간을 계산하고 일정 파일로 줍니다.</span></a></li><li><a href="#accident"><b>사고 대응 5단계 카드</b><span>구호·작업 중지·현장 보존·보고·재발 방지 순서를 한 화면에 정리했습니다.</span></a></li><li><a href="#log"><b>날짜가 찍히는 기록함</b><span>진단·점검·평가·TBM을 저장하면 날짜와 함께 쌓이고, 파일로 내려받아 보관합니다.</span></a></li><li><a href="#log"><b>가입 없이, 우리 회사 정보는 내 기기에</b><span>회원 가입 없이 쓰고, 입력한 내용은 쓰는 사람의 브라우저에만 저장됩니다.</span></a></li><li><a href="#support"><b>공공 무료 지원으로 바로 연결</b><span>안전보건공단 컨설팅·자가진단·지원 사업으로 이어지는 길을 회사 조건에 맞춰 보여 줍니다.</span></a></li></ul></div></section><section class="s gd" id="cases100"><div class="w"><h2>사고 유형별 대응책 100가지</h2><p class="lead">현장에서 자주 생기는 상황과 바로 할 수 있는 대응을 10가지 유형으로 묶었습니다. 우리 회사에 해당하는 것을 위험성평가에 옮겨 쓰세요.</p><div class="gc-f" role="group" aria-label="사고 유형 고르기"><button type="button" class="gc-c on" data-c="all" aria-pressed="true">전체 100</button><button type="button" class="gc-c" data-c="0" aria-pressed="false">떨어짐(추락) 10</button><button type="button" class="gc-c" data-c="1" aria-pressed="false">끼임 10</button><button type="button" class="gc-c" data-c="2" aria-pressed="false">부딪힘·운반(지게차 등) 10</button><button type="button" class="gc-c" data-c="3" aria-pressed="false">화재·폭발 10</button><button type="button" class="gc-c" data-c="4" aria-pressed="false">질식·밀폐공간 10</button><button type="button" class="gc-c" data-c="5" aria-pressed="false">화학물질·건강 10</button><button type="button" class="gc-c" data-c="6" aria-pressed="false">폭염·한파·날씨 10</button><button type="button" class="gc-c" data-c="7" aria-pressed="false">사무·서비스·근골격계 10</button><button type="button" class="gc-c" data-c="8" aria-pressed="false">도급·협력업체·사람 10</button><button type="button" class="gc-c" data-c="9" aria-pressed="false">사고 뒤·점검·서류 10</button><input class="gc-q" id="gc-q" type="search" placeholder="상황 검색 (예: 지게차, 사다리)" aria-label="대응책 검색"></div><p class="gc-n" id="gc-n" aria-live="polite">100가지 대응책</p><ol class="cases" id="gc-l"><li data-c="0"><em>1</em><div><b>사다리 위에서 천장 작업</b><span>이동식 작업대(말비계)로 바꾸고, 사다리를 쓸 때는 2인 1조로 아래에서 잡게 합니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>2</em><div><b>지붕 위 보수 작업</b><span>채광창·썩은 슬레이트를 밟지 않도록 덮개와 안전망을 먼저 설치합니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>3</em><div><b>창고 선반 위 물건 꺼내기</b><span>선반을 밟고 올라가지 않게 발판 사다리를 비치하고 높은 곳에는 가벼운 물건만 둡니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>4</em><div><b>개구부·맨홀 뚜껑이 열린 채 작업</b><span>덮개를 고정하거나 난간·출입 금지 표지를 세웁니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>5</em><div><b>화물차 적재함 위 작업</b><span>적재함에서 뛰어내리지 않도록 승강 발판을 쓰고 적재함 가장자리 작업을 줄입니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>6</em><div><b>간판·외벽 작업</b><span>고소작업대를 쓰고 작업대 안에서도 안전대를 겁니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>7</em><div><b>계단에서 짐을 들고 이동</b><span>양손이 묶이는 운반은 엘리베이터·대차로 바꾸고 계단 미끄럼 방지 테이프를 붙입니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>8</em><div><b>비계 위 작업</b><span>작업발판을 빈틈없이 깔고 안전난간과 발끝막이판을 설치합니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>9</em><div><b>젖은 바닥에서 미끄러짐</b><span>물기 즉시 제거, 미끄럼 방지 신발 지급, 청소 중 표지를 세웁니다.</span><small>떨어짐(추락)</small></div></li><li data-c="0"><em>10</em><div><b>안전대 걸 곳이 없음</b><span>작업 전에 안전대 부착 설비(생명줄)를 먼저 설치하고, 설치 전에는 작업을 시작하지 않습니다.</span><small>떨어짐(추락)</small></div></li><li data-c="1"><em>11</em><div><b>컨베이어 걸림 제거</b><span>전원을 끄고 잠금·표지를 단 뒤 제거하고, 비상정지 스위치를 손 닿는 곳에 둡니다.</span><small>끼임</small></div></li><li data-c="1"><em>12</em><div><b>프레스·절곡기 작업</b><span>양손 조작식·광전자식 방호장치가 작동하는지 매일 확인합니다.</span><small>끼임</small></div></li><li data-c="1"><em>13</em><div><b>식품 혼합기·분쇄기 청소</b><span>덮개를 열면 멈추는 연동장치를 확인하고, 청소는 전원 차단 후에 합니다.</span><small>끼임</small></div></li><li data-c="1"><em>14</em><div><b>롤러기 투입</b><span>손 대신 밀대를 쓰고 롤러 앞에 울을 설치합니다.</span><small>끼임</small></div></li><li data-c="1"><em>15</em><div><b>지게차 포크 밑 작업</b><span>포크 아래로 들어가지 않고 받침대로 고정한 뒤 정비합니다.</span><small>끼임</small></div></li><li data-c="1"><em>16</em><div><b>자동 셔터·문</b><span>감지 센서와 비상정지 버튼을 점검하고 사람이 지나는 시간에는 수동 운전합니다.</span><small>끼임</small></div></li><li data-c="1"><em>17</em><div><b>목공 기계 사용</b><span>날 접촉 예방장치와 반발 예방장치를 달고 장갑 착용 금지 구역을 표시합니다.</span><small>끼임</small></div></li><li data-c="1"><em>18</em><div><b>포장기·랩핑기 정비</b><span>정비 담당자만 열쇠를 갖는 잠금 장치를 씁니다.</span><small>끼임</small></div></li><li data-c="1"><em>19</em><div><b>헐렁한 옷·장갑이 말림</b><span>회전체 작업은 소매를 조이고 면장갑을 끼지 않도록 수칙을 게시합니다.</span><small>끼임</small></div></li><li data-c="1"><em>20</em><div><b>두 사람이 함께 하는 정비</b><span>운전 신호를 정하고, 확인 신호 없이는 기계를 켜지 않습니다.</span><small>끼임</small></div></li><li data-c="2"><em>21</em><div><b>지게차와 보행자 충돌</b><span>보행 통로를 선으로 나누고 교차 지점에 반사경·경광등을 둡니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>22</em><div><b>후진하는 화물차</b><span>유도자를 두고 후방 카메라·경보음을 점검합니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>23</em><div><b>지게차 짐이 시야를 가림</b><span>높이 쌓아 운반하지 않고, 시야가 가리면 후진 운전하거나 유도자를 둡니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>24</em><div><b>무자격자 지게차 운전</b><span>열쇠를 관리자가 보관하고 운전 자격자 명단을 게시합니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>25</em><div><b>지게차 전도</b><span>경사로·급회전을 피하고 좌석 안전띠를 반드시 매게 합니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>26</em><div><b>대차·핸드카 운반</b><span>바퀴·브레이크를 점검하고 짐 높이를 정해 둡니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>27</em><div><b>크레인으로 물건 인양</b><span>줄걸이 상태를 확인하고 인양물 아래 출입을 막습니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>28</em><div><b>적재물 무너짐</b><span>쌓는 높이와 방법을 정하고 기울어진 더미는 바로 다시 쌓습니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>29</em><div><b>배달 오토바이 사고</b><span>헬멧 착용, 무리한 배달 시간 요구 금지, 악천후 배달 중지 기준을 정합니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="2"><em>30</em><div><b>주차장 차량과 직원 충돌</b><span>직원 이동 동선과 차량 동선을 나누고 속도 제한 표지를 붙입니다.</span><small>부딪힘·운반(지게차 등)</small></div></li><li data-c="3"><em>31</em><div><b>용접·절단 불티</b><span>작업 전 주변 가연물을 치우고 소화기와 화재감시자를 둡니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>32</em><div><b>인화성 물질 보관</b><span>지정 장소에 소량만 두고 환기와 정전기 방지 조치를 합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>33</em><div><b>주방 기름 화재</b><span>주방용(K급) 소화기를 두고 후드 기름때를 정기 청소합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>34</em><div><b>문어발 전기 배선</b><span>멀티탭 연결을 금지하고 누전차단기 작동을 매달 시험합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>35</em><div><b>가스 누출</b><span>가스 경보기 설치, 사용 후 밸브 잠금 확인 표를 씁니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>36</em><div><b>분진 폭발(목재·밀가루·금속 가루)</b><span>가루가 쌓이지 않게 자주 청소하고 집진기 점검과 정전기 접지를 합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>37</em><div><b>배터리 충전 중 발화</b><span>전동 지게차·킥보드 충전 구역을 따로 정하고 밤새 충전을 피합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>38</em><div><b>비상구 막힘</b><span>비상구·통로에 물건 적치를 금지하고 매주 확인합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>39</em><div><b>대피 경로 모름</b><span>대피도를 게시하고 반기마다 대피 훈련을 합니다.</span><small>화재·폭발</small></div></li><li data-c="3"><em>40</em><div><b>샌드위치 패널 건물</b><span>불이 빨리 번지므로 화기 작업 허가 절차를 두고 초기 대피를 우선합니다.</span><small>화재·폭발</small></div></li><li data-c="4"><em>41</em><div><b>정화조·맨홀 청소</b><span>산소·황화수소 농도를 측정하고 환기한 뒤 감시인을 두고 들어갑니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>42</em><div><b>쓰러진 동료 구조</b><span>보호구 없이 들어가지 않고 119에 먼저 신고합니다. 구조용 공기호흡기를 준비합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>43</em><div><b>탱크 내부 도장</b><span>강제 환기와 송기 마스크를 쓰고 작업 내내 농도를 잽니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>44</em><div><b>발효·저장 창고</b><span>곡물·과일 저장고는 산소가 부족할 수 있어 출입 전 측정합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>45</em><div><b>지하 기계실 작업</b><span>환기 장치를 먼저 켜고 2인 1조로 들어갑니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>46</em><div><b>냉동 창고에 갇힘</b><span>안에서 여는 장치와 비상벨을 점검합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>47</em><div><b>질소·이산화탄소 사용 설비</b><span>가스 누출 경보기를 달고 밸브 표시를 분명히 합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>48</em><div><b>밀폐공간이 어디인지 모름</b><span>사업장 안 밀폐공간 목록을 만들고 출입구에 경고 표지를 붙입니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>49</em><div><b>측정기가 없음</b><span>측정기를 갖추기 전에는 해당 작업을 맡기지 않거나 전문 업체에 맡기고 출입을 통제합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="4"><em>50</em><div><b>밀폐공간 작업 계획 없음</b><span>작업 허가서(측정 결과·환기·감시인·구조 장비)를 쓰고 대표가 확인합니다.</span><small>질식·밀폐공간</small></div></li><li data-c="5"><em>51</em><div><b>세척제 증기</b><span>국소 배기 장치를 켜고 MSDS의 보호구를 지급합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>52</em><div><b>MSDS가 없음</b><span>납품 업체에 물질안전보건자료를 받아 작업장에 비치하고 교육합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>53</em><div><b>용기 표시 없음</b><span>옮겨 담은 용기에도 경고 표지를 붙입니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>54</em><div><b>피부에 화학물질 접촉</b><span>세안·샤워 설비를 가까이 두고 응급 조치 방법을 게시합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>55</em><div><b>소음이 큰 작업장</b><span>귀마개를 지급하고 소음 작업이면 작업환경측정과 특수건강진단 대상인지 확인합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>56</em><div><b>건강진단 누락</b><span>일반건강진단 주기(사무직 2년 1회, 그 밖 1년 1회)를 직원 명단과 함께 관리합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>57</em><div><b>분진 작업</b><span>방진 마스크를 맞춰 지급하고 물 뿌리기·집진으로 가루를 줄입니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>58</em><div><b>미용실 염모제·약제</b><span>환기, 장갑 착용, 사용 약제 MSDS 비치를 기본으로 합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>59</em><div><b>임산부 직원</b><span>유해 화학물질·무거운 물건 작업에서 빼고 업무를 조정합니다.</span><small>화학물질·건강</small></div></li><li data-c="5"><em>60</em><div><b>직업성 질병 의심</b><span>증상을 기록하고 진료를 받게 하며, 같은 증상이 반복되면 작업 방법을 다시 평가합니다.</span><small>화학물질·건강</small></div></li><li data-c="6"><em>61</em><div><b>한여름 실외 작업</b><span>물·그늘·휴식을 제공하고, 체감온도에 따른 휴식 기준은 고용노동부 폭염 지침으로 확인합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>62</em><div><b>에어컨 없는 실내 작업장</b><span>이동식 냉방기와 환기를 갖추고 가장 더운 시간대 작업을 줄입니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>63</em><div><b>온열질환 증상</b><span>어지럼·두통이 있으면 즉시 작업을 멈추고 시원한 곳에서 쉬게 하며 119 신고 기준을 정합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>64</em><div><b>새로 온 사람의 더위 적응</b><span>첫 주는 작업량을 줄이고 짝을 지어 일하게 합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>65</em><div><b>한파 속 작업</b><span>방한복·따뜻한 휴게 공간을 제공하고 빙판 제거를 먼저 합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>66</em><div><b>강풍 시 고소·크레인 작업</b><span>풍속 기준을 정해 넘으면 작업을 중지합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>67</em><div><b>폭우·침수</b><span>전기 설비 주변 침수 시 전원을 차단하고 지하 작업을 멈춥니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>68</em><div><b>낙뢰</b><span>실외 고소 작업을 중지하고 건물 안으로 대피합니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>69</em><div><b>미세먼지 나쁨</b><span>실외 작업자에게 보건용 마스크를 지급하고 고강도 작업을 줄입니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="6"><em>70</em><div><b>휴게시설 부족</b><span>일정 규모 이상 사업장은 휴게시설 설치 의무가 있으니 기준을 확인하고 쉴 공간을 만듭니다.</span><small>폭염·한파·날씨</small></div></li><li data-c="7"><em>71</em><div><b>무거운 물건 반복 들기</b><span>대차·리프트를 쓰고 2인이 함께 들며 중량 표시를 붙입니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>72</em><div><b>같은 자세로 오래 일함</b><span>작업대 높이를 맞추고 1시간마다 스트레칭 시간을 둡니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>73</em><div><b>근골격계 부담 작업</b><span>해당 작업이 있으면 유해요인 조사를 3년마다 하고 개선합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>74</em><div><b>주방 칼·화상</b><span>베임 방지 장갑, 손잡이 달린 냄비, 뜨거운 물 운반 동선을 정합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>75</em><div><b>바닥 기름·물기로 넘어짐</b><span>미끄럼 방지 매트와 신발, 청소 순서를 정합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>76</em><div><b>고객 폭언·폭행</b><span>고객 응대 직원 보호 조치(응대 중단 권한, 상담 지원)를 정하고 안내문을 게시합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>77</em><div><b>혼자 하는 야간 근무</b><span>비상벨·연락 체계를 두고 정해진 시간마다 안부를 확인합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>78</em><div><b>사무실 전열기·전선</b><span>발에 걸리는 전선을 정리하고 퇴근 때 전열기 전원을 끕니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>79</em><div><b>장시간 운전 업무</b><span>휴식 시간을 정하고 졸음 운전 위험 시간대 운행을 줄입니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="7"><em>80</em><div><b>직무 스트레스</b><span>업무량을 점검하고 상담할 수 있는 창구를 안내합니다.</span><small>사무·서비스·근골격계</small></div></li><li data-c="8"><em>81</em><div><b>수리 업체가 와서 작업</b><span>우리 사업장의 위험 정보를 알려 주고 작업 구역을 함께 확인한 기록을 남깁니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>82</em><div><b>공사를 맡김</b><span>안전관리 능력을 평가해 업체를 고르고 공사 기간과 비용을 무리하게 줄이지 않습니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>83</em><div><b>여러 업체가 동시에 작업</b><span>작업 순서와 구역을 조정하는 협의를 하고 기록합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>84</em><div><b>파견·단기 아르바이트</b><span>첫날 위험 안내와 보호구 지급을 하고 채용 시 교육을 기록합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>85</em><div><b>일용직이 매일 바뀜</b><span>매일 아침 TBM으로 위험을 알리고 서명을 받습니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>86</em><div><b>외국인 직원이 수칙을 이해 못 함</b><span>모국어 TBM 카드와 그림 표지로 다시 알리고 이해 여부를 확인합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>87</em><div><b>고령 직원</b><span>높은 곳·무거운 작업을 줄이고 짝을 지어 일하게 합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>88</em><div><b>신입이 혼자 기계 작업</b><span>숙련자가 함께하는 기간을 정하고 기간 동안 혼자 작업을 금지합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>89</em><div><b>작업 방법이 바뀜</b><span>바뀐 작업에 대해 수시 위험성평가와 작업 변경 교육을 합니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="8"><em>90</em><div><b>직원이 위험하다며 작업을 거부</b><span>직원은 급박한 위험이 있으면 작업을 멈출 수 있습니다. 불이익을 주지 말고 위험을 확인해 고칩니다.</span><small>도급·협력업체·사람</small></div></li><li data-c="9"><em>91</em><div><b>사람이 다침</b><span>응급 조치와 119 신고를 먼저 하고, 같은 위험이 남아 있으면 작업을 중지합니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>92</em><div><b>사망사고 발생</b><span>현장을 보존하고 지체 없이 관할 고용노동관서에 보고하며, 변호사 등 전문가 도움을 받습니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>93</em><div><b>3일 이상 쉬는 재해</b><span>발생 1개월 안에 산업재해조사표를 제출하고 재발 방지 대책을 기록합니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>94</em><div><b>아차 사고(다칠 뻔함)</b><span>아차 사고도 기록해 위험성평가에 반영합니다. 큰 사고를 미리 막는 가장 좋은 자료입니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>95</em><div><b>근로감독 예정 통보</b><span>9대 조치 폴더와 위험성평가·교육·TBM 기록을 날짜순으로 정리합니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>96</em><div><b>기록이 하나도 없음</b><span>오늘부터 쓰기 시작하세요. 진단 → 위험성평가 → TBM 순으로 한 주 안에 기본 기록을 만들 수 있습니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>97</em><div><b>반기 점검을 놓침</b><span>즉시 점검하고 늦어진 이유와 앞으로의 점검일을 함께 기록합니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>98</em><div><b>대표가 현장을 잘 모름</b><span>반기마다 대표 보고서를 받고 현장을 직접 한 번 돕니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>99</em><div><b>같은 사고가 또 남</b><span>원인을 사람 탓이 아닌 작업 방법·설비에서 찾고, 고친 뒤 재확인 날짜를 정합니다.</span><small>사고 뒤·점검·서류</small></div></li><li data-c="9"><em>100</em><div><b>직원이 다친 사실을 숨김</b><span>다친 일을 알리면 불이익이 없다는 원칙을 알리고 보고 창구를 쉽게 만듭니다.</span><small>사고 뒤·점검·서류</small></div></li></ol><p class="gc-n">일반 안내입니다. 실제 법 적용과 세부 기준은 고용노동부·안전보건공단 기준과 전문가 확인이 필요합니다.</p></div></section><script>(function(){var b=document.querySelectorAll(".gc-c"),q=document.getElementById("gc-q"),L=document.querySelectorAll("#gc-l li"),n=document.getElementById("gc-n"),cur="all";function run(){var t=(q.value||"").trim(),k=0;L.forEach(function(li){var ok=(cur==="all"||li.dataset.c===cur)&&(!t||li.textContent.indexOf(t)>-1);li.hidden=!ok;if(ok)k++});n.textContent=k+"가지 대응책";}b.forEach(function(x){x.addEventListener("click",function(){cur=x.dataset.c;b.forEach(function(y){var on=y===x;y.classList.toggle("on",on);y.setAttribute("aria-pressed",on?"true":"false")});run()})});q.addEventListener("input",run);run();})();</script><style>.lw table{width:100%;border-collapse:collapse;background:#fff;margin-top:16px;font-size:15px}.lw th,.lw td{border:1px solid var(--rule);padding:12px 14px;text-align:left;vertical-align:top}.lw thead th{background:#0B192C;color:#fff}.lw tbody th{background:#FFF1E8;color:#0B192C;width:34%}.lw .tw{overflow-x:auto}.cal{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.cal li{background:#fff;border:1px solid var(--rule);border-top:4px solid #0B192C;border-radius:8px;padding:12px 14px}.cal li.now{border-top-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}.cal b{display:block;font-size:18px;color:#0B192C}.cal span{font-size:14px;color:var(--sub);line-height:1.6}.sos .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:14px}.sos-card{margin-top:16px;border:3px solid #C53030;border-radius:10px;background:#fff;padding:18px 20px;max-width:560px}.sos-card h3{margin:0 0 10px;color:#C53030}.sos-card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}.sos-card dt{font-weight:700;color:#0B192C}.sos-card dd{margin:0}.fq details{background:#fff;border:1px solid var(--rule);border-radius:8px;margin-top:8px}.fq summary{cursor:pointer;padding:14px 16px;font-weight:700;color:#0B192C}.fq details p{margin:0;padding:0 16px 14px;color:var(--sub);line-height:1.7}@media(max-width:860px){.cal{grid-template-columns:1fr 1fr}.sos .grid2{grid-template-columns:1fr}}@media print{body.sos-print *{visibility:hidden}body.sos-print .sos-card,body.sos-print .sos-card *{visibility:visible}body.sos-print .sos-card{position:absolute;left:0;top:0}}</style><section class="s lw" id="law"><div class="w"><h2>중대재해가 나면 어떤 책임을 지나요</h2><p class="lead">안전·보건 확보 의무를 지키지 않아 중대산업재해가 생기면 경영책임자와 법인이 함께 처벌받습니다.</p><div class="tw"><table><thead><tr><th scope="col">중대산업재해</th><th scope="col">경영책임자</th><th scope="col">법인</th></tr></thead><tbody><tr><th scope="row">사망 1명 이상</th><td>경영책임자: 1년 이상 징역 또는 10억 원 이하 벌금</td><td>법인: 50억 원 이하 벌금</td></tr><tr><th scope="row">같은 사고로 6개월 이상 치료가 필요한 부상자 2명 이상</th><td>경영책임자: 7년 이하 징역 또는 1억 원 이하 벌금</td><td>법인: 10억 원 이하 벌금</td></tr><tr><th scope="row">같은 유해요인으로 1년 안에 직업성 질병자 3명 이상</th><td>경영책임자: 7년 이하 징역 또는 1억 원 이하 벌금</td><td>법인: 10억 원 이하 벌금</td></tr></tbody></table></div><p class="note">고의 또는 중대한 과실로 의무를 어겨 중대재해가 생기면 손해액의 5배 이내에서 배상 책임을 질 수 있습니다. 산업안전보건법 위반 책임은 별도로 따집니다.</p></div></section><section class="s" id="cal"><div class="w"><h2>1년 안전 달력</h2><p class="lead">달마다 챙길 일을 정리했습니다. 이번 달은 주황색 테두리로 표시됩니다. 법정 기한이 아닌 권장 일정이니 회사 사정에 맞게 옮기세요.</p><ol class="cal"><li><b>1월</b><span>안전 목표·경영방침 다시 확인, 올해 안전 예산 정하기, 하반기 반기 점검 결과 정리</span></li><li><b>2월</b><span>정기 위험성평가 계획, 해빙기 무너짐·떨어짐 위험 점검</span></li><li><b>3월</b><span>해빙기 점검 마무리, 신규 채용자 교육 기록 확인</span></li><li><b>4월</b><span>상반기 정기교육 진행, 협력업체 안전 능력 평가</span></li><li><b>5월</b><span>폭염 대비 물·그늘·휴식 공간 준비, 건강진단 일정 확인</span></li><li><b>6월</b><span>상반기 정기교육 마감, 장마 전 전기·배수 시설 점검</span></li><li><b>7월</b><span>9대 조치 반기 점검, 폭염 대응 시작</span></li><li><b>8월</b><span>폭염 대응, 휴가철 대체 인력 위험 안내</span></li><li><b>9월</b><span>명절 전후 작업 재개 때 TBM 강화, 하반기 정기교육 시작</span></li><li><b>10월</b><span>대피 훈련 등 비상 대응 훈련, 화재 예방 점검</span></li><li><b>11월</b><span>한파·화재 대비, 난방기·전열기 점검</span></li><li><b>12월</b><span>하반기 정기교육 마감, 1년 기록 정리, 내년 안전 예산 준비</span></li></ol></div></section><section class="s sos" id="sos"><div class="w"><h2>비상 연락망 카드 만들기</h2><p class="lead">빈칸을 채우면 벽에 붙일 비상 연락망 카드가 바로 만들어집니다. 입력한 내용은 이 기기에만 저장됩니다.</p><div class="grid2"><label class="f">회사·사업장 이름<input id="sos-co" autocomplete="organization"></label><label class="f">사업장 주소(119에 알릴 주소)<input id="sos-addr" autocomplete="street-address"></label><label class="f">가까운 병원·응급실<input id="sos-hosp"></label><label class="f">대표 이름·전화<input id="sos-boss"></label><label class="f">안전 담당 이름·전화<input id="sos-mgr"></label><label class="f">관할 지방고용노동관서 전화<input id="sos-office"></label></div><div class="sos-card" id="sos-card" aria-live="polite"></div><div class="btns noprint"><button class="btn" type="button" id="sos-print">카드만 인쇄하기</button></div></div></section><section class="s fq" id="faq"><div class="w"><h2>자주 묻는 질문</h2><details><summary>직원이 5명 미만이면 아무것도 안 해도 되나요?</summary><p>중대재해처벌법의 중대산업재해 규정은 상시근로자 5명 미만 사업장에 적용되지 않습니다. 하지만 산업안전보건법의 위험성평가·안전보건교육·보호구 지급 같은 의무는 작은 사업장에도 적용되니 기본 안전 조치는 꼭 하세요.</p></details><details><summary>아르바이트도 인원에 들어가나요?</summary><p>네. 상시근로자를 셀 때는 정규직뿐 아니라 계약직·단시간 근로자(아르바이트)도 포함합니다. 본사와 여러 매장·지점을 합쳐서 셉니다.</p></details><details><summary>중대재해는 정확히 무엇인가요?</summary><p>중대산업재해는 사망자 1명 이상, 같은 사고로 6개월 이상 치료가 필요한 부상자 2명 이상, 같은 유해요인으로 1년 안에 직업성 질병자 3명 이상이 생긴 경우를 말합니다.</p></details><details><summary>처벌은 누가 받나요?</summary><p>안전·보건 확보 의무를 지키지 않아 중대재해가 생기면 사업을 대표하고 총괄하는 경영책임자(보통 대표)가 처벌받고, 법인도 벌금을 받습니다. 고의나 중대한 과실이 있으면 손해액의 5배까지 배상 책임을 질 수 있습니다.</p></details><details><summary>안전관리자를 꼭 뽑아야 하나요?</summary><p>50명 미만 사업장은 대부분 안전관리자 선임 의무가 없습니다. 다만 제조업 등 일부 업종의 20~49명 사업장은 안전보건관리담당자를 두어야 합니다. 업종·인원별 기준은 고용노동부 안내로 확인하세요.</p></details><details><summary>위험성평가는 누가 하나요?</summary><p>사업주가 주관하고 관리감독자와 직원이 함께 참여합니다. 2026년부터 직원 참여와 결과 공유가 더 중요해졌으니 평가 회의에 직원을 부르고 결과를 알려 주세요. 기록은 3년간 보존합니다.</p></details><details><summary>안전 업무를 외부에 맡기면 책임이 없어지나요?</summary><p>아닙니다. 전문기관에 안전관리 업무를 위탁할 수는 있지만, 안전·보건 확보 의무와 책임은 경영책임자에게 남습니다.</p></details><details><summary>산재보험에 들었으면 괜찮지 않나요?</summary><p>산재보험은 다친 직원의 치료와 보상을 위한 제도이고, 중대재해처벌법의 처벌과는 별개입니다. 예방 조치와 기록이 따로 필요합니다.</p></details><details><summary>안전도움을 쓰면 처벌을 피할 수 있나요?</summary><p>안전도움은 의무를 이해하고 기록을 만들도록 돕는 도구입니다. 처벌 면제를 약속하지 않으며, 실제로 현장의 위험을 고치고 꾸준히 기록하는 것이 가장 중요합니다.</p></details><details><summary>입력한 우리 회사 정보는 어디에 저장되나요?</summary><p>회원 가입 없이 쓰며, 입력한 내용은 쓰는 사람의 브라우저에만 저장됩니다. 브라우저 기록을 지우면 사라지니 기록함에서 파일로 내려받아 보관하세요.</p></details></div></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "직원이 5명 미만이면 아무것도 안 해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "중대재해처벌법의 중대산업재해 규정은 상시근로자 5명 미만 사업장에 적용되지 않습니다. 하지만 산업안전보건법의 위험성평가·안전보건교육·보호구 지급 같은 의무는 작은 사업장에도 적용되니 기본 안전 조치는 꼭 하세요."}}, {"@type": "Question", "name": "아르바이트도 인원에 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 상시근로자를 셀 때는 정규직뿐 아니라 계약직·단시간 근로자(아르바이트)도 포함합니다. 본사와 여러 매장·지점을 합쳐서 셉니다."}}, {"@type": "Question", "name": "중대재해는 정확히 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "중대산업재해는 사망자 1명 이상, 같은 사고로 6개월 이상 치료가 필요한 부상자 2명 이상, 같은 유해요인으로 1년 안에 직업성 질병자 3명 이상이 생긴 경우를 말합니다."}}, {"@type": "Question", "name": "처벌은 누가 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "안전·보건 확보 의무를 지키지 않아 중대재해가 생기면 사업을 대표하고 총괄하는 경영책임자(보통 대표)가 처벌받고, 법인도 벌금을 받습니다. 고의나 중대한 과실이 있으면 손해액의 5배까지 배상 책임을 질 수 있습니다."}}, {"@type": "Question", "name": "안전관리자를 꼭 뽑아야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "50명 미만 사업장은 대부분 안전관리자 선임 의무가 없습니다. 다만 제조업 등 일부 업종의 20~49명 사업장은 안전보건관리담당자를 두어야 합니다. 업종·인원별 기준은 고용노동부 안내로 확인하세요."}}, {"@type": "Question", "name": "위험성평가는 누가 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사업주가 주관하고 관리감독자와 직원이 함께 참여합니다. 2026년부터 직원 참여와 결과 공유가 더 중요해졌으니 평가 회의에 직원을 부르고 결과를 알려 주세요. 기록은 3년간 보존합니다."}}, {"@type": "Question", "name": "안전 업무를 외부에 맡기면 책임이 없어지나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 전문기관에 안전관리 업무를 위탁할 수는 있지만, 안전·보건 확보 의무와 책임은 경영책임자에게 남습니다."}}, {"@type": "Question", "name": "산재보험에 들었으면 괜찮지 않나요?", "acceptedAnswer": {"@type": "Answer", "text": "산재보험은 다친 직원의 치료와 보상을 위한 제도이고, 중대재해처벌법의 처벌과는 별개입니다. 예방 조치와 기록이 따로 필요합니다."}}, {"@type": "Question", "name": "안전도움을 쓰면 처벌을 피할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "안전도움은 의무를 이해하고 기록을 만들도록 돕는 도구입니다. 처벌 면제를 약속하지 않으며, 실제로 현장의 위험을 고치고 꾸준히 기록하는 것이 가장 중요합니다."}}, {"@type": "Question", "name": "입력한 우리 회사 정보는 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "회원 가입 없이 쓰며, 입력한 내용은 쓰는 사람의 브라우저에만 저장됩니다. 브라우저 기록을 지우면 사라지니 기록함에서 파일로 내려받아 보관하세요."}}]}</script><script>(function(){var m=new Date().getMonth();var c=document.querySelectorAll(".cal li");if(c[m])c[m].classList.add("now");var K="safety-sos-v1",F=["co","addr","hosp","boss","mgr","office"],d={};try{d=JSON.parse(localStorage.getItem(K))||{}}catch(e){}function g(i){return document.getElementById("sos-"+i)}function esc(s){return String(s||"").replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[x]})}function draw(){var v={};F.forEach(function(f){v[f]=g(f).value.trim()});try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}document.getElementById("sos-card").innerHTML="<h3>비상 연락망 — "+esc(v.co||"우리 회사")+"</h3><dl><dt>화재·구급</dt><dd>119</dd><dt>사업장 주소</dt><dd>"+esc(v.addr||"-")+"</dd><dt>가까운 병원</dt><dd>"+esc(v.hosp||"-")+"</dd><dt>대표</dt><dd>"+esc(v.boss||"-")+"</dd><dt>안전 담당</dt><dd>"+esc(v.mgr||"-")+"</dd><dt>관할 고용노동관서</dt><dd>"+esc(v.office||"-")+"</dd><dt>고용노동부 상담</dt><dd>1350</dd></dl><p style=\"margin:10px 0 0;font-size:13px\">다친 사람 구호 → 작업 중지 → 현장 보존 → 보고</p>"}F.forEach(function(f){g(f).value=d[f]||"";g(f).addEventListener("input",draw)});draw();document.getElementById("sos-print").addEventListener("click",function(){document.body.classList.add("sos-print");window.print();setTimeout(function(){document.body.classList.remove("sos-print")},500)});})();</script>
+<section class="s" id="ci"><div class="w"><div class="ci">
+<img src="logo.jpg?v=2" width="290" height="375" alt="안전도움 SAFETY 로고 — 십자와 현장 구조물을 품은 방패" loading="lazy">
+<div><h2>미리 지키고, 기록으로 남깁니다</h2>
+<p class="lead">안전도움의 마크는 경영책임자와 현장이 함께 세우는 안전 관리 체계를 담았습니다.</p>
+<ul><li><b>방패</b> 경영책임자와 현장 관리 체계가 함께 세우는 방어선, 사고를 미리 막겠다는 의지입니다.</li>
+<li><b>십자와 세로 기둥</b> 산업보건·응급 대응·안전 관리를 원칙대로, 체계 있게 운영한다는 뜻입니다.</li>
+<li><b>아래쪽 구조 선</b> 건설·플랜트·제조 현장의 구조물을 받치듯 일하는 사람을 지키는 모습입니다.</li>
+<li><b>SAFETY · 안전도움</b> 위험성평가부터 의무 이행 점검까지, 중대재해 예방 전반을 돕는 이름입니다.</li></ul>
+<p class="cc"><span style="background:#0B192C"></span>딥 네이비 #0B192C — 공신력과 안정감 <span style="background:#E25D19"></span>세이프티 오렌지 #E25D19 — 현장의 경각심과 주의 <span style="background:#FFFFFF;border:1px solid #ccc"></span>화이트 — 판독성과 명료함</p>
+</div></div>
+<style>#ci .ci{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:36px;align-items:center;background:#fff;border-top:6px solid var(--gold);border-radius:6px;padding:28px}#ci img{width:100%;height:auto}#ci ul{padding-left:18px;margin:14px 0 0}#ci li{margin:6px 0}#ci li b{margin-right:6px}#ci .cc{font-size:13px;color:var(--sub);margin-top:12px}#ci .cc span{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin:0 4px 0 10px}@media(max-width:700px){#ci .ci{grid-template-columns:1fr}#ci img{max-width:220px;margin:0 auto}}</style>
+</div></section>
+
+<section class="s" id="ask"><div class="w">
+<h2>무료 상담 신청</h2>
+<p class="lead">보내기를 누르면 메일 프로그램이 열립니다. 전화 <a href="tel:0227833114">02-783-3114</a></p>
+<form class="ask" id="ask-f">
+<label class="f">이름·회사명<input id="a-name" required autocomplete="organization"></label>
+<label class="f">연락처<input id="a-tel" required autocomplete="tel" inputmode="tel"></label>
+<label class="f">직원 수<select id="a-emp"><option>1~4명</option><option>5~9명</option><option>10~29명</option><option>30~49명</option><option>50명 이상</option></select></label>
+<label class="f">가장 걱정되는 일<select id="a-what"><option>적용 대상인지</option><option>위험성평가</option><option>9대 조치 서류</option><option>안전보건교육</option><option>기타</option></select></label>
+<label class="f full">하고 싶은 말<textarea id="a-msg"></textarea></label>
+<label class="chk full"><input type="checkbox" id="a-ok" required> 상담을 위해 이름·연락처를 받는 데 동의합니다(상담 후 3개월 뒤 삭제).</label>
+<div class="full"><button class="btn" type="submit">상담 신청 보내기</button></div>
+</form>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<b>안전도움</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 사업장 주소 서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩) · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+안전도움은 안전관리전문기관이나 법률사무소가 아닙니다. 화면의 진단과 서식은 일반 안내용이며, 실제 법 적용과 의무 이행은 고용노동부·안전보건공단 기준과 전문가 확인이 필요합니다.
+</div></footer>
+<script>
+var D={"EX": {"제조": [["기계 가공", "회전부에 손·옷이 말려 들어감", "끼임", "방호 덮개 설치, 정비 때 전원 차단·잠금 표시"], ["지게차 운반", "지게차와 보행자 충돌", "부딪힘", "보행 통로 분리, 후방 경보·유도자 배치"], ["원료 투입", "높은 투입구 작업 중 떨어짐", "추락", "안전난간·작업발판 설치"], ["제품 적재", "적재물이 무너져 깔림", "물체에 맞음", "적재 높이 제한, 결속 확인"], ["세척", "바닥 물기로 미끄러짐", "넘어짐", "배수·미끄럼 방지 매트, 정리정돈"]], "음식점": [["조리", "뜨거운 기름·물에 데임", "화상", "긴 장갑·앞치마, 기름 교체 순서 지키기"], ["칼 작업", "칼에 베임", "베임", "칼 보관대, 베임 방지 장갑"], ["주방 바닥", "물기·기름에 미끄러짐", "넘어짐", "미끄럼 방지 신발·매트, 즉시 닦기"], ["가스 사용", "가스 누출·화재", "화재·폭발", "누출 경보기, 사용 후 중간 밸브 잠금"], ["식자재 운반", "무거운 상자 들다 허리 다침", "근골격계", "대차 사용, 2인 운반"]], "건설·인테리어": [["사다리 작업", "사다리에서 떨어짐", "추락", "A형 사다리 아웃트리거, 2인 1조, 최상부 발판 사용 금지"], ["비계·발판", "발판 틈·난간 없음", "추락", "안전난간·발판 고정, 안전대 걸기"], ["개구부", "바닥 구멍에 빠짐", "추락", "덮개 고정·표지"], ["전동 공구", "절단기에 베임·감전", "베임·감전", "누전 차단기, 덮개 확인"], ["자재 양중", "자재가 떨어져 맞음", "물체에 맞음", "하부 출입 통제, 결속 확인"]], "물류·창고": [["지게차", "지게차 전도·보행자 충돌", "부딪힘", "제한 속도, 보행 통로, 좌석 안전띠"], ["랙 적재", "높은 랙에서 물건 떨어짐", "물체에 맞음", "적재 하중 표시, 무거운 물건은 아래 칸"], ["상하차", "차량 이동 중 끼임", "끼임", "고임목, 상하차 중 시동 끄기"], ["컨베이어", "벨트에 손이 말림", "끼임", "비상 정지 스위치, 덮개"], ["반복 운반", "허리·어깨 통증", "근골격계", "운반 보조 기구, 작업 교대"]], "사무실": [["전기·멀티탭", "문어발 배선 과열·화재", "화재", "정격 용량 확인, 사용 후 끄기"], ["통로", "전선·상자에 걸려 넘어짐", "넘어짐", "통로 정리, 전선 덮개"], ["장시간 컴퓨터", "목·허리·손목 통증", "근골격계", "모니터 높이 조절, 50분마다 휴식"], ["계단", "계단에서 미끄러짐", "넘어짐", "미끄럼 방지 테이프, 난간 잡기"], ["비상구", "비상구 앞 물건 적치", "대피 지연", "비상구 앞 비우기, 대피도 게시"]], "미용·서비스": [["열기구", "고데기·드라이어에 데임", "화상", "거치대 사용, 사용 후 전원 끄기"], ["약제", "염색·펌 약제가 눈·피부에 닿음", "화학물질", "보호 장갑, 물질안전보건자료 비치, 환기"], ["가위·면도", "가위·면도날에 베임", "베임", "사용 후 날 덮개, 전용 폐기통"], ["바닥", "머리카락·물기에 미끄러짐", "넘어짐", "즉시 쓸고 닦기"], ["오래 서서 일함", "다리·허리 통증", "근골격계", "피로 방지 매트, 교대 휴식"]]}, "TBM": {"ko": ["한국어", ["오늘 작업과 위험한 곳을 함께 확인합니다.", "보호구를 바르게 착용했는지 서로 확인합니다.", "위험하면 작업을 멈추고 바로 알려 주세요.", "몸이 아프거나 피곤하면 미리 말해 주세요."]], "en": ["English", ["Let's check today's work and the dangerous spots together.", "Check each other that protective equipment is worn correctly.", "If it is dangerous, stop work and tell us right away.", "If you feel sick or tired, please tell us before starting."]], "vi": ["Tiếng Việt", ["Chúng ta cùng kiểm tra công việc hôm nay và những chỗ nguy hiểm.", "Kiểm tra cho nhau xem đã đeo đồ bảo hộ đúng cách chưa.", "Nếu nguy hiểm, hãy dừng việc và báo ngay.", "Nếu thấy mệt hoặc không khỏe, hãy nói trước khi làm."]], "zh": ["中文", ["我们一起确认今天的工作和危险的地方。", "互相检查是否正确佩戴防护用品。", "如果有危险，请停止作业并立即报告。", "如果身体不舒服或疲劳，请在开始前告知。"]], "th": ["ไทย", ["มาตรวจสอบงานวันนี้และจุดที่อันตรายด้วยกัน", "ตรวจสอบกันว่าสวมอุปกรณ์ป้องกันถูกต้อง", "ถ้าอันตราย ให้หยุดงานและแจ้งทันที", "ถ้ารู้สึกไม่สบายหรือเหนื่อย กรุณาแจ้งก่อนเริ่มงาน"]]}};
+(function(){
+function $(i){return document.getElementById(i)}
+function n(v){v=String(v||'').replace(/[^\d.]/g,'');return v?+v:0}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+var today=new Date();
+function load(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function dl(name,text,type){var b=new Blob([text],{type:type||'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+function ics(title,events){var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GIP//safety//KO'];events.forEach(function(e,i){var d=e[0].replace(/-/g,'');L.push('BEGIN:VEVENT','UID:safety-'+d+'-'+i+'@gipax.kr','DTSTAMP:'+iso(today).replace(/-/g,'')+'T000000Z','DTSTART;VALUE=DATE:'+d,'SUMMARY:'+e[1],'DESCRIPTION:'+(e[2]||''),'END:VEVENT')});L.push('END:VCALENDAR');dl(title+'.ics',L.join('\r\n'),'text/calendar;charset=utf-8')}
+function flash(b,t){var o=b.textContent;b.textContent=t;setTimeout(function(){b.textContent=o},1800)}
+var LOG=load('safety-log-v1',[]);
+function addLog(kind,title,data){LOG.unshift({at:new Date().toISOString(),kind:kind,title:title,data:data});LOG=LOG.slice(0,300);save('safety-log-v1',LOG);drawLog()}
+function drawLog(){var l=$('lg-l');if(!LOG.length){l.innerHTML='<li>아직 저장한 기록이 없습니다. 점검·위험성평가·TBM을 저장하면 여기에 쌓입니다.</li>';return}l.innerHTML=LOG.slice(0,30).map(function(r){return '<li><span><b>'+esc(r.kind)+'</b> '+esc(r.title)+'</span><small>'+esc(r.at.slice(0,16).replace('T',' '))+'</small></li>'}).join('')}
+// ── 적용 진단
+function ap(){var c=n($('ap-n').value),ind=$('ap-ind').value,t=$('ap-type').value,amt=parseFloat($('ap-amt').value)||0;$('ap-amt-w').hidden=ind!=='건설';var r=$('ap-res'),yes,why=[],todo=[];
+ if(c>=5){yes=true;why.push('상시근로자 '+c+'명: 5명 이상이라 적용 대상입니다.');}
+ else{yes=false;why.push('상시근로자 '+c+'명: 5명 미만은 중대재해처벌법(중대산업재해) 적용 대상이 아닙니다.');}
+ if(ind==='건설'&&c>=5)why.push(amt>=50?'공사금액 50억 원 이상 공사는 2022년 1월 27일부터 이미 적용되고 있습니다.':'공사금액 50억 원 미만 공사도 2024년 1월 27일부터 적용됩니다.');
+ if(t==='c'&&c>=50&&ind!=='건설')why.push('50명 이상 법인은 2022년 1월 27일부터 이미 적용되고 있습니다.');
+ if(yes){todo=['9대 조치 점검으로 빠진 서류 찾기','위험성평가 한 번 만들고 직원과 공유','매일 작업 전 안전점검 회의(TBM) 기록'];}else{todo=['산업안전보건법은 5명 미만에도 적용되는 의무가 있으니 위험성평가부터','직원이 늘면 다시 진단'];}
+ r.className='res '+(yes?'yes':'no');r.innerHTML='<b class="big2">'+(yes?'적용 대상입니다':'적용 대상이 아닙니다')+'</b><ul>'+why.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><b>먼저 할 일</b><ol>'+todo.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol><small>인원은 사업장별이 아니라 회사 전체(본사+모든 사업장) 상시근로자를 합해 셉니다.</small>';
+ var di=$('du-list').children[1];if(di){var na=c<500;di.classList.toggle('na',na);if(na&&DU[1]==null){DU[1]=2;markDu()}}
+ sp(c,ind);
+}
+['ap-n','ap-ind','ap-type','ap-amt'].forEach(function(i){$(i).addEventListener('input',ap);$(i).addEventListener('change',ap)});
+// ── 9대 조치
+var DU=load('safety-duty-v1',[null,null,null,null,null,null,null,null,null]);
+function markDu(){[].forEach.call($('du-list').children,function(li,i){[].forEach.call(li.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',DU[i]!=null&&String(DU[i])===b.dataset.v?'true':'false')})});
+ var done=DU.filter(function(v){return v!=null}).length,sc=DU.reduce(function(a,v){return a+(v||0)},0),pct=Math.round(sc/18*100);$('du-bar').style.width=pct+'%';$('du-score').textContent=pct+'점';$('du-sum').textContent='(답한 항목 '+done+'/9)';
+ var names=[].map.call($('du-list').children,function(li){return li.querySelector('b').textContent});var gap=[];DU.forEach(function(v,i){if(v!==2)gap.push(names[i]+(v===1?' — 일부만 됨':v===0?' — 아직':' — 답하지 않음'))});
+ $('du-todo').innerHTML=gap.length?'<b>고칠 순서</b><ol>'+gap.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol>':'<b>9가지 모두 했다고 답했습니다.</b> 반기마다 다시 점검하고 기록을 남기세요.';save('safety-duty-v1',DU)}
+$('du-list').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var i=+b.closest('li').dataset.i;DU[i]=+b.dataset.v;markDu()});
+$('du-ics').addEventListener('click',function(){var y=today.getFullYear(),m=today.getMonth(),ev=[];[[y,5,30],[y,11,20],[y+1,5,30],[y+1,11,20]].forEach(function(t){var d=new Date(t[0],t[1],t[2]);if(d>=today)ev.push([iso(d),'[안전도움] 반기 점검 — 9대 조치 3·5·7·8·9호','위험요인 확인 절차, 책임자 평가, 직원 의견 청취, 비상 대응 매뉴얼, 도급 기준 점검 후 기록']);});ics('안전도움_반기점검',ev.slice(0,2))});
+$('du-save').addEventListener('click',function(){addLog('9대 조치 점검',$('du-score').textContent+' '+$('du-sum').textContent,DU.slice());flash(this,'저장했습니다')});
+// ── 위험성평가
+var RK=load('safety-risk-v1',null),ST=['발견','조치 중','완료','재확인'];
+$('rk-d').value=iso(today);
+function rowHtml(r,i){var m=$('rk-m').value;var lv=m==='3'?'<select data-k="lv" aria-label="위험성"><option'+(r.lv==='고'?' selected':'')+'>고</option><option'+(r.lv==='중'?' selected':'')+'>중</option><option'+(r.lv==='저'?' selected':'')+'>저</option></select>':'<select data-k="lv" aria-label="조치 여부"><option value="고"'+(r.lv==='고'?' selected':'')+'>조치 안 됨</option><option value="저"'+(r.lv!=='고'?' selected':'')+'>조치 됨</option></select>';
+ return '<tr class="L-'+esc(r.lv)+'" data-i="'+i+'"><td><input data-k="job" value="'+esc(r.job)+'" aria-label="작업"></td><td><textarea data-k="haz" rows="2" aria-label="위험요인">'+esc(r.haz)+'</textarea></td><td><input data-k="type" value="'+esc(r.type)+'" aria-label="사고 유형"></td><td><textarea data-k="now" rows="2" aria-label="현재 조치">'+esc(r.now)+'</textarea></td><td>'+lv+'</td><td><textarea data-k="fix" rows="2" aria-label="개선 대책">'+esc(r.fix)+'</textarea></td><td><input data-k="who" value="'+esc(r.who)+'" aria-label="담당"></td><td><select data-k="st" aria-label="진행">'+ST.map(function(s){return '<option'+(r.st===s?' selected':'')+'>'+s+'</option>'}).join('')+'</select><input data-k="due" type="date" value="'+esc(r.due)+'" aria-label="기한"></td></tr>'}
+function exRows(ind){return (D.EX[ind]||[]).map(function(x,k){return {job:x[0],haz:x[1],type:x[2],now:'',lv:(/추락|끼임|부딪힘/.test(x[2])?'고':'중'),fix:x[3],who:'',st:'발견',due:''}})}
+if(!RK)RK=exRows($('rk-ind').value);
+function drawRk(){$('rk-hl').textContent=$('rk-m').value==='3'?'위험성':'조치';$('rk-b').innerHTML=RK.map(rowHtml).join('');sumRk();save('safety-risk-v1',RK)}
+function sumRk(){var c={고:0,중:0,저:0},s={};RK.forEach(function(r){c[r.lv]=(c[r.lv]||0)+1;s[r.st]=(s[r.st]||0)+1});$('rk-sum').innerHTML='<span>위험요인 '+RK.length+'개</span><span>고 '+c['고']+'</span><span>중 '+c['중']+'</span><span>저 '+c['저']+'</span>'+ST.map(function(x){return '<span>'+x+' '+(s[x]||0)+'</span>'}).join('');tbm()}
+$('rk-b').addEventListener('input',function(e){var t=e.target,tr=t.closest('tr');if(!tr||!t.dataset.k)return;var r=RK[+tr.dataset.i];r[t.dataset.k]=t.value;if(t.dataset.k==='lv')tr.className='L-'+t.value;if(t.dataset.k==='st'&&t.value==='완료'&&!r.done)r.done=iso(new Date());save('safety-risk-v1',RK);sumRk()});
+$('rk-b').addEventListener('change',function(e){$('rk-b').dispatchEvent(new Event('input'));});
+$('rk-load').addEventListener('click',function(){RK=exRows($('rk-ind').value);drawRk()});
+$('rk-add').addEventListener('click',function(){RK.push({job:'',haz:'',type:'',now:'',lv:'중',fix:'',who:'',st:'발견',due:''});drawRk()});
+$('rk-m').addEventListener('change',drawRk);
+$('rk-print').addEventListener('click',function(){window.print()});
+function csvCell(v){v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}
+$('rk-csv').addEventListener('click',function(){var h=['사업장','평가일','작업','위험요인','사고 유형','현재 조치','위험성','개선 대책','담당','진행','기한'];var rows=RK.map(function(r){return [$('rk-co').value,$('rk-d').value,r.job,r.haz,r.type,r.now,r.lv,r.fix,r.who,r.st,r.due]});dl('위험성평가_'+$('rk-d').value+'.csv','\ufeff'+[h].concat(rows).map(function(r){return r.map(csvCell).join(',')}).join('\r\n'),'text/csv;charset=utf-8')});
+$('rk-save').addEventListener('click',function(){addLog('위험성평가',($('rk-co').value||'사업장')+' '+$('rk-d').value+' · '+RK.length+'개 요인',{co:$('rk-co').value,d:$('rk-d').value,rows:RK});flash(this,'저장했습니다')});
+function shareText(){var hi=RK.filter(function(r){return r.lv==='고'});return '[위험성평가 공유] '+($('rk-co').value||'')+' '+$('rk-d').value+'\n'+(hi.length?hi:RK.slice(0,3)).map(function(r,i){return (i+1)+'. '+r.job+' — '+r.haz+' → '+r.fix}).join('\n')+'\n위험하면 작업을 멈추고 바로 알려 주세요.'}
+$('rk-share').addEventListener('click',function(){var b=this,t=shareText();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){flash(b,'복사했습니다')},function(){flash(b,'복사하지 못했습니다')})});
+// ── TBM
+$('tb-d').value=iso(today);
+function tbm(){var hi=RK.filter(function(r){return r.lv==='고'&&r.haz});if(!hi.length)hi=RK.filter(function(r){return r.lv==='중'&&r.haz});hi=hi.slice(0,3);var L=$('tb-l').value,t='[작업 전 안전점검 회의] '+$('tb-d').value+'\n오늘 작업: '+($('tb-w').value||'(입력)')+'\n참석: '+($('tb-p').value||'(입력)')+'\n\n오늘 위험한 곳\n'+(hi.length?hi.map(function(r,i){return (i+1)+'. '+r.haz+' → '+r.fix}).join('\n'):'(위험성평가에서 \'고\'로 표시한 요인이 여기에 들어갑니다)')+($('tb-x').value?'\n특히 조심: '+$('tb-x').value:'')+'\n\n'+D.TBM.ko[1].map(function(x){return '· '+x}).join('\n');
+ if(L&&D.TBM[L])t+='\n\n['+D.TBM[L][0]+']\n'+D.TBM[L][1].map(function(x){return '· '+x}).join('\n');$('tb-out').textContent=t;return t}
+['tb-d','tb-w','tb-p','tb-l','tb-x'].forEach(function(i){$(i).addEventListener('input',tbm);$(i).addEventListener('change',tbm)});
+$('tb-save').addEventListener('click',function(){addLog('TBM',$('tb-d').value+' '+($('tb-w').value||''),tbm());flash(this,'저장했습니다')});
+$('tb-copy').addEventListener('click',function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText(tbm()):Promise.reject()).then(function(){flash(b,'복사했습니다')},function(){flash(b,'복사하지 못했습니다')})});
+$('tb-print').addEventListener('click',function(){window.print()});
+// ── 직원 의견
+var VO=load('safety-voice-v1',[]);
+function drawVo(){$('vo-l').innerHTML=VO.length?VO.map(function(v,i){return '<li><span><b>'+esc(v.where)+'</b> '+esc(v.what)+(v.who?' · '+esc(v.who):'')+'</span><span><small>'+esc(v.at)+'</small> <button type="button" class="btn line" data-to="'+i+'" style="padding:2px 8px;font-size:13px">위험성평가에 추가</button></span></li>'}).join(''):'<li>아직 남긴 의견이 없습니다.</li>'}
+$('vo-f').addEventListener('submit',function(e){e.preventDefault();var v={where:$('vo-where').value,what:$('vo-what').value,who:$('vo-who').value,at:iso(new Date())};VO.unshift(v);save('safety-voice-v1',VO);addLog('직원 의견',v.where+' — '+v.what,v);this.reset();drawVo()});
+$('vo-l').addEventListener('click',function(e){var b=e.target.closest('button[data-to]');if(!b)return;var v=VO[+b.dataset.to];RK.push({job:v.where,haz:v.what,type:'',now:'',lv:'중',fix:'',who:'',st:'발견',due:''});drawRk();flash(b,'추가했습니다')});
+// ── 교육 시간
+function ed(){var a=n($('ed-a').value),b=n($('ed-b').value),c=n($('ed-c').value),p=String($('ed-n').value).split('/').map(n),half=a*6+b*12,year=half*2+c*16,hire=(p[0]||0)*1+(p[1]||0)*4+(p[2]||0)*8;
+ $('ed-o').innerHTML='<b class="big">반기마다 정기교육 '+half+'시간</b> (사무·판매 '+a+'명 × 6시간 + 그 밖 '+b+'명 × 12시간)<br>1년 합계: 정기교육 '+(half*2)+'시간 + 관리감독자 '+c+'명 × 16시간 = <b>'+year+'시간</b><br>이번 달 채용 시 교육: <b>'+hire+'시간</b>';return [half,year,hire]}
+['ed-a','ed-b','ed-c','ed-n'].forEach(function(i){$(i).addEventListener('input',ed)});
+$('ed-ics').addEventListener('click',function(){var y=today.getFullYear();var ev=[[y,5,15],[y,11,10],[y+1,5,15],[y+1,11,10]].map(function(t){return new Date(t[0],t[1],t[2])}).filter(function(d){return d>=today}).slice(0,2).map(function(d){return [iso(d),'[안전도움] 반기 정기 안전보건교육 확인','사무·판매직 6시간, 그 밖 12시간 이상 이수 여부 확인·일지 작성']});ics('안전도움_교육일정',ev)});
+// ── 지원 추천
+function sp(c,ind){var t=[];if(c>=5&&c<50)t.push('5~49명 사업장: 산업안전대진단 자가진단과 소규모 사업장 위험성평가 컨설팅을 먼저 살펴보세요.');if(c<5)t.push('5명 미만: 위험성평가 지원시스템(KRAS)의 쉬운 틀로 시작해 보세요.');if(ind==='건설')t.push('건설·인테리어: 추락 예방 시설(안전난간·발판) 지원 사업 공고를 확인하세요.');if(ind==='제조'||ind==='물류·창고')t.push('제조·물류: 끼임·부딪힘 위험 설비 개선 지원(클린사업장 등) 공고를 확인하세요.');t.push('지원 내용과 대상은 해마다 바뀌니 공식 공고를 확인하세요.');$('sp-o').innerHTML='<b>우리 회사에 맞는 지원 찾기</b><ul>'+t.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+// ── 기록함 내려받기
+$('lg-dl').addEventListener('click',function(){dl('안전도움_기록_'+iso(today)+'.json',JSON.stringify({exported:new Date().toISOString(),log:LOG,risk:RK,duty:DU,voice:VO},null,1),'application/json')});
+$('lg-csv').addEventListener('click',function(){dl('안전도움_기록목록_'+iso(today)+'.csv','\ufeff'+[['저장 시각','종류','내용']].concat(LOG.map(function(r){return [r.at,r.kind,r.title]})).map(function(r){return r.map(csvCell).join(',')}).join('\r\n'),'text/csv;charset=utf-8')});
+// ── 상담
+$('ask-f').addEventListener('submit',function(e){e.preventDefault();var b='이름·회사: '+$('a-name').value+'\n연락처: '+$('a-tel').value+'\n직원 수: '+$('a-emp').value+'\n걱정: '+$('a-what').value+'\n\n'+$('a-msg').value;location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[안전도움 상담] '+$('a-name').value)+'&body='+encodeURIComponent(b)});
+drawRk();markDu();ap();drawVo();drawLog();ed();tbm();
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+<script src="/lib/c24hero.js?v=4" defer></script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style id="rn-css">/* GIP 리뉴얼 디자인 시스템 R1 (2026-12-20)
+   벤치마킹: 카페24·가비아(탭형 정리·명확한 CTA) · 웹어워드코리아 2026 수상작(여백·정보 위계) · 30대 그룹 대표 사이트(절제된 색·큰 타이포) */
+:root{--rn-navy:#0B1F3A;--rn-accent:#D4AF37;--rn-ink:#111827;--rn-sub:#4B5563;--rn-line:#E5E7EB;--rn-bg:#F5F7FB;--rn-card:#fff;--rn-r:20px;--rn-gap:88px}
+html.rn{scroll-behavior:smooth}
+html.rn body{background:var(--rn-bg)!important;color:var(--rn-ink);font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,sans-serif!important;-webkit-font-smoothing:antialiased;word-break:keep-all}
+/* 상단: 군청 메뉴 바 + 흰 글자 */
+#rn-top{position:sticky;top:0;z-index:2147482000;background:var(--rn-navy);color:#fff;box-shadow:0 2px 18px rgba(11,31,58,.18)}
+#rn-top .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 20px;height:64px}
+#rn-top .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;white-space:nowrap}
+#rn-top .brand img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:9px;padding:3px}
+#rn-top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+#rn-top nav::-webkit-scrollbar{display:none}
+#rn-top nav a{color:#fff;opacity:.88;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:10px;white-space:nowrap}
+#rn-top nav a:hover,#rn-top nav a[aria-current]{opacity:1;background:rgba(255,255,255,.12)}
+#rn-top .cta{background:var(--rn-accent);color:var(--rn-navy);font-weight:800;font-size:14px;padding:10px 18px;border-radius:999px;text-decoration:none;white-space:nowrap}
+#rn-top a:focus-visible{outline:3px solid var(--rn-accent);outline-offset:2px}
+/* 첫 화면 */
+#rn-hero{max-width:1200px;margin:28px auto 0;padding:0 20px}
+#rn-hero .frame{background:var(--rn-card);border-radius:28px;overflow:hidden;box-shadow:0 20px 60px rgba(11,31,58,.10);border:1px solid var(--rn-line)}
+#rn-hero .lead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:22px 28px;background:linear-gradient(120deg,var(--rn-navy),color-mix(in srgb,var(--rn-navy) 70%,var(--rn-accent)));color:#fff}
+#rn-hero .lead b{font-size:clamp(20px,2.6vw,28px);font-weight:900;letter-spacing:-.02em}
+#rn-hero .lead span{opacity:.85;font-size:15px}
+/* 탭 상자 */
+.rn-box{max-width:1200px;margin:var(--rn-gap) auto 0;padding:0 20px}
+.rn-box>h2.rn-h{font-size:clamp(24px,3vw,34px);font-weight:900;letter-spacing:-.03em;margin:0 0 6px;color:var(--rn-navy)}
+.rn-box>p.rn-d{margin:0 0 18px;color:var(--rn-sub);font-size:16px}
+.rn-tabs{display:flex;gap:0;background:var(--rn-navy);border-radius:16px 16px 0 0;overflow-x:auto;scrollbar-width:none}
+.rn-tabs::-webkit-scrollbar{display:none}
+.rn-tabs button{flex:1 0 auto;min-height:56px;padding:0 22px;border:0;background:transparent;color:#fff;opacity:.78;font:800 15.5px/1.2 inherit;cursor:pointer;border-bottom:4px solid transparent;white-space:nowrap}
+.rn-tabs button[aria-selected="true"]{opacity:1;border-bottom-color:var(--rn-accent);background:rgba(255,255,255,.08)}
+.rn-tabs button:focus-visible{outline:3px solid var(--rn-accent);outline-offset:-3px}
+.rn-panels{background:var(--rn-card);border:1px solid var(--rn-line);border-top:0;border-radius:0 0 22px 22px;box-shadow:0 14px 40px rgba(11,31,58,.07)}
+.rn-panel{padding:8px 0}
+.rn-panel[hidden]{display:none!important}
+.rn-panel>*{margin-left:auto!important;margin-right:auto!important}
+/* 옮겨 온 원래 구역 정리: 여백·카드·버튼 통일 (내용은 그대로) */
+html.rn .rn-panel section,html.rn #rn-hero section{max-width:none}
+html.rn .rn-panel h2{font-weight:900;letter-spacing:-.02em;color:var(--rn-navy)}
+html.rn .rn-panel a.btn,html.rn .rn-panel .btn,html.rn .rn-panel button.cta{border-radius:999px}
+html.rn img{max-width:100%;height:auto}
+/* 원래 상단·중복 띠 숨김 (새 상단이 대신함) */
+html.rn .rn-old{display:none!important}
+/* 바닥 */
+html.rn footer{margin-top:var(--rn-gap)}
+@media(max-width:760px){:root{--rn-gap:60px}#rn-top .in{height:56px;gap:10px}#rn-top nav{display:none}#rn-top .brand span{font-size:16px}#rn-hero{margin-top:16px;padding:0 12px}.rn-box{padding:0 12px}.rn-tabs button{min-height:50px;padding:0 16px;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){html.rn{scroll-behavior:auto}}
+
+html.rn body{overflow-x:clip}
+#rn-hero .frame{width:100%;box-sizing:border-box}#rn-hero .lead{width:100%;box-sizing:border-box}#rn-hero .frame>section{margin:0!important;max-width:none!important;border-radius:0!important}
+</style><script>window.RN_CFG={"name": "안전도움", "color": "#C81E2B", "accent": "#F3D98B", "copy": "현장 안전 점검 기준"};</script><script id="rn-js">/* GIP 리뉴얼 엔진 R1 — 내용은 그대로 두고 '구성'만 다시 짠다.
+   1) 군청 상단 메뉴 바  2) 첫 화면(원래 첫 구역)을 큰 액자로  3) 나머지 구역을 5~7개 탭 상자 2~3개로 묶음
+   원래 요소를 옮기기만 하므로 계산기·결제·진단 같은 기능과 문구는 그대로 남는다. */
+(function () {
+  var C = window.RN_CFG || {}, D = document;
+  var FAM = /gip-(cross|fambanner|syn|eco|curator|banners|awards|topics|family|bizinfo)|gbw|gst-|gcu|baroapp|glm|gsn/i;
+  function txt(e) { return (e && e.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function head(e) { var h = e.querySelector('h1,h2,h3'); return h ? (h.innerText || h.textContent || '').replace(/\s+/g, ' ').trim() : ''; }
+  function label(s) { s = s.replace(/[—–|:·,.!?].*$/, '').trim(); if (s.length > 12) { var c = s.lastIndexOf(' ', 12); s = (c > 5 ? s.slice(0, c) : s.slice(0, 11)); } return s; }
+  function isFam(e) { return FAM.test((e.id || '') + ' ' + (e.className || '')); }
+
+  function run() {
+    if (D.documentElement.classList.contains('rn')) return;
+    D.documentElement.classList.add('rn');
+    if (C.color) D.documentElement.style.setProperty('--rn-navy', C.color);
+    if (C.accent) D.documentElement.style.setProperty('--rn-accent', C.accent);
+
+    // 구역 수집: 다른 구역 안에 들어 있지 않은 section (머리글·바닥글 제외)
+    var all = [].slice.call(D.querySelectorAll('body section'));
+    var secs = all.filter(function (s) {
+      if (s.closest('footer,header,nav,#rn-top')) return false;
+      var p = s.parentElement && s.parentElement.closest('section');
+      return !p && (head(s) || isFam(s) || s.offsetHeight > 40);
+    });
+    if (!secs.length) return;
+
+    // 원래 상단(머리글·안내 띠) 숨김 → 새 상단이 대신
+    var oldHead = D.querySelector('body > header, body > .top, #gip-hook39, header.gg-head');
+    var logo = D.querySelector('header img, .brand img, .logo img');
+    var hook = D.getElementById('gip-hook39');
+    [].forEach.call(D.querySelectorAll('body > header, #gip-hook39, body > div > header:first-child'), function (h) { h.classList.add('rn-old'); });
+
+    // 첫 구역보다 앞에 있는 사이트 자체 메뉴 줄(헤더·내비)도 숨김 — 공통 줄(gip-*)은 유지
+    var firstSec = secs.filter(function (s) { return !isFam(s); })[0] || secs[0];
+    [].forEach.call(D.querySelectorAll('header, nav, [role=banner], [class*="gnb"], [class*="topbar"], [class*="site-head"], [class*="navbar"]'), function (h) {
+      if (/^gip-|^rn-/.test(h.id || '') || h.closest('#rn-top,footer,section') ) return;
+      if (h.compareDocumentPosition(firstSec) & Node.DOCUMENT_POSITION_FOLLOWING && h.querySelectorAll('a').length >= 3 && h.offsetHeight < 200) h.classList.add('rn-old');
+    });
+    // 첫 화면
+    var heroSec = secs.filter(function (s) { return !isFam(s); })[0] || secs[0];
+    var hero = D.createElement('div'); hero.id = 'rn-hero';
+    hero.innerHTML = '<div class="frame"><div class="lead"><b></b><span></span></div></div>';
+    hero.querySelector('b').textContent = C.copy || head(heroSec) || C.name || D.title;
+    hero.querySelector('span').textContent = hook ? txt(hook.querySelector('b')) : (C.sub || '');
+    var first = heroSec;
+    first.parentNode.insertBefore(hero, first);
+    hero.querySelector('.frame').appendChild(first);
+
+    // 나머지 구역 → 상자(핵심 / 패밀리)
+    var core = [], fam = [];
+    secs.forEach(function (s) { if (s !== heroSec) (isFam(s) ? fam : core).push(s); });
+    var anchor = D.querySelector('footer') ;
+    var boxes = [];
+    function groupsOf(list, fallback) {
+      var groups = [], cur = null;
+      list.forEach(function (s) {
+        var h = head(s);
+        if (h || !cur) { cur = { label: label(h || fallback), items: [] }; groups.push(cur); }
+        cur.items.push(s);
+      });
+      return groups;
+    }
+    function squeeze(groups, n) { // 탭이 n개를 넘으면 이웃한 구역을 한 탭으로 합침
+      if (groups.length <= n) return groups;
+      var out = [], per = groups.length / n;
+      for (var i = 0; i < n; i++) {
+        var part = groups.slice(Math.round(i * per), Math.round((i + 1) * per));
+        out.push({ label: part[0].label, items: [].concat.apply([], part.map(function (g) { return g.items; })) });
+      }
+      return out;
+    }
+    function makeBox(title, desc, part) {
+      if (!part.length) return;
+      var n = boxes.length;
+      var box = D.createElement('div'); box.className = 'rn-box'; box.id = 'rn-box' + n;
+      box.innerHTML = '<h2 class="rn-h"></h2>' + (desc ? '<p class="rn-d"></p>' : '') + '<div class="rn-tabs" role="tablist"></div><div class="rn-panels"></div>';
+      box.querySelector('.rn-h').textContent = title;
+      if (desc) box.querySelector('.rn-d').textContent = desc;
+      var tl = box.querySelector('.rn-tabs'), pl = box.querySelector('.rn-panels');
+      part.forEach(function (g, k) {
+        var b = D.createElement('button'), p = D.createElement('div'), id = 'rn' + n + '-' + k;
+        b.type = 'button'; b.setAttribute('role', 'tab'); b.id = id + 't'; b.textContent = g.label;
+        b.setAttribute('aria-controls', id); b.setAttribute('aria-selected', k ? 'false' : 'true'); b.tabIndex = k ? -1 : 0;
+        p.className = 'rn-panel'; p.id = id; p.setAttribute('role', 'tabpanel'); p.setAttribute('aria-labelledby', id + 't'); if (k) p.hidden = true;
+        g.items.forEach(function (s) { p.appendChild(s); });
+        tl.appendChild(b); pl.appendChild(p);
+      });
+      tl.addEventListener('click', function (e) { var b = e.target.closest('[role=tab]'); if (b) pick(b); });
+      tl.addEventListener('keydown', function (e) {
+        var t = [].slice.call(this.children), i = t.indexOf(D.activeElement);
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); var j = (i + (e.key === 'ArrowRight' ? 1 : -1) + t.length) % t.length; t[j].focus(); pick(t[j]); }
+      });
+      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor); else D.body.appendChild(box);
+      boxes.push({ el: box, nav: title.split(' · ')[0] });
+    }
+    var cg = groupsOf(core, C.name || '서비스');
+    if (cg.length > 7) { // 핵심은 상자 2개(각 7탭 이하)
+      var half = Math.ceil(cg.length / 2);
+      makeBox(C.boxTitle || '서비스 · ' + (C.name || ''), C.boxDesc || '', squeeze(cg.slice(0, half), 7));
+      makeBox('이용 안내 · 가격·질문', '', squeeze(cg.slice(half), 7));
+    } else makeBox(C.boxTitle || '서비스 · ' + (C.name || ''), C.boxDesc || '', cg);
+    makeBox('GIP 패밀리 · 함께 쓰기', '39개 홈을 오가며 함께 쓰면 좋은 상품과 소식', squeeze(groupsOf(fam, '패밀리'), 6));
+
+    function pick(b) {
+      var tl = b.parentNode;
+      [].forEach.call(tl.children, function (x) { var on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; D.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+      try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+    }
+    // #링크가 숨은 탭 안을 가리키면 그 탭을 열어 줌
+    function reveal(id) {
+      var t = id && D.getElementById(id); if (!t) return;
+      var p = t.closest('.rn-panel'); if (p && p.hidden) pick(D.getElementById(p.id + 't'));
+    }
+    D.addEventListener('click', function (e) { var a = e.target.closest('a[href^="#"]'); if (a) reveal(decodeURIComponent(a.getAttribute('href').slice(1))); }, true);
+    window.addEventListener('hashchange', function () { reveal(location.hash.slice(1)); });
+    if (location.hash) reveal(location.hash.slice(1));
+    if (C.focus) setTimeout(function () { reveal(C.focus); var f = D.getElementById(C.focus); if (f) f.scrollIntoView(); }, 200);
+
+    // 새 상단
+    var top = D.createElement('div'); top.id = 'rn-top';
+    top.innerHTML = '<div class="in"><a class="brand" href="./"></a><nav aria-label="주요 메뉴"></nav></div>';
+    var br = top.querySelector('.brand');
+    if (logo) { var im = D.createElement('img'); im.src = logo.currentSrc || logo.src; im.alt = ''; br.appendChild(im); }
+    var bn = D.createElement('span'); bn.textContent = C.name || D.title.split(/[—|·]/)[0].trim(); br.appendChild(bn);
+    var nav = top.querySelector('nav');
+    [{ t: '처음', h: '#rn-hero' }].concat(boxes.map(function (b) { return { t: b.nav, h: '#' + b.el.id }; }))
+      .forEach(function (x) { var a = D.createElement('a'); a.href = x.h; a.textContent = x.t; nav.appendChild(a); });
+    var ctaSrc = [].slice.call(D.querySelectorAll('a[href]')).filter(function (a) { return /무료|진단|조회|시작|체험/.test(txt(a)) && !a.closest('#rn-top') && txt(a).length < 24; })[0];
+    if (ctaSrc || C.cta) {
+      var c = D.createElement('a'); c.className = 'cta';
+      c.href = C.ctaHref || (ctaSrc && ctaSrc.getAttribute('href')) || '#rn-hero';
+      c.textContent = C.cta || txt(ctaSrc).replace(/[→›»]/g, '').trim();
+      top.querySelector('.in').appendChild(c);
+    }
+    D.body.insertBefore(top, D.body.firstChild);
+  }
+  if (D.readyState === 'complete') setTimeout(run, 300); else window.addEventListener('load', function () { setTimeout(run, 300); });
+})();
+</script><meta name="robots" content="noindex"></body>
+</html>
