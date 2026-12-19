@@ -14,6 +14,10 @@ window.GIPAX_PAY = {
   clientKey: '',
   // 결제 승인 서버 주소 — worker/confirm.js 배포 후 입력
   confirmUrl: '',
+  // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
+  // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
+  online: ['ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
       note: '재고 처분 준비·판로 연결 상품입니다. 판매 성사와 처분 가격을 약속하지 않습니다. 팔린 뒤 받는 처분 수수료(판매 금액의 8%)는 이 상품들과 별개입니다.',
