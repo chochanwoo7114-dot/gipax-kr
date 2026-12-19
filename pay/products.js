@@ -35,7 +35,7 @@ window.GIPAX_PAY = {
       items: [
         { id: 'RV-MONTH', name: '리뷰 답글 대행 월 구독(1개월)', price: 108900, desc: '답글 초안 매일 작성 + 월간 불만 유형 보고서 · 공급가 99,000원 + 부가세' }
       ]},
-    { id: 'ieum', brand: '이음 · 중소기업 기업승계', home: 'https://www.gipax.kr/ieum/',
+    { id: 'ieum', brand: '승계 이음 · 중소기업 기업승계', home: 'https://www.gipax.kr/ieum/',
       note: '승계 준비 진단 상품입니다. 세무·법률 자문이나 투자 권유가 아니며, 세금·계약 판단은 전문가가 합니다.',
       deliver: '결제 후 2영업일 안에 담당자가 연락해 일정과 준비 자료를 정합니다. 작업을 시작하기 전에 취소하면 전액 환불합니다. 결제 금액은 부가세 포함입니다.',
       items: [

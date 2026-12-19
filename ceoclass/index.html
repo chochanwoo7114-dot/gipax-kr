@@ -166,7 +166,7 @@ footer.ft{background:var(--board-d);color:#B9C9C2;padding:28px 0 36px;font-size:
          ['tax','세금이 부담된다','세금 달력 만들기',['세무도움','https://www.gipax.kr/tax/']],
          ['risk','사고·분쟁이 걱정된다','회사를 지키는 다섯 가지 점검',['안전도움','https://www.gipax.kr/safety/']],
          ['ai','AI를 어디에 써야 할지 모른다','AI 첫걸음 · 한 달 정리',['일터새단장','https://www.gipax.kr/']],
-         ['next','물려줄 사람이 없다','승계, 일찍 시작할수록 쉽다',['이음','https://www.gipax.kr/ieum/']]];
+         ['next','물려줄 사람이 없다','승계, 일찍 시작할수록 쉽다',['승계 이음','https://www.gipax.kr/ieum/']]];
   var box=document.querySelector('.pains'),order=[];
   P.forEach(function(p){var l=document.createElement('label');l.innerHTML='<input type="checkbox" value="'+p[0]+'"> '+p[1];box.appendChild(l)});
   box.addEventListener('change',function(e){var v=e.target.value;if(e.target.checked){order.push(v)}else{order=order.filter(function(x){return x!==v})}draw()});
