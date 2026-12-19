@@ -1,6 +1,6 @@
 {
- "at": "2026-12-19 11:40",
- "fail": 0,
+ "at": "2026-12-19 21:15",
+ "fail": 4,
  "homes": {
   "insa": [
    {
@@ -594,8 +594,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→32곳 배너→AI 100→안내 데스크",
-    "ok": true,
-    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
+    "ok": false,
+    "info": "aw→gip-ai100 배너→없음/없음 ai→gip-desk"
    },
    {
     "n": 100,
@@ -1196,8 +1196,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→32곳 배너→AI 100→안내 데스크",
-    "ok": true,
-    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
+    "ok": false,
+    "info": "aw→gip-ai100 배너→없음/없음 ai→gip-desk"
    },
    {
     "n": 100,
@@ -1798,8 +1798,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→32곳 배너→AI 100→안내 데스크",
-    "ok": true,
-    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
+    "ok": false,
+    "info": "aw→gip-ai100 배너→없음/없음 ai→gip-desk"
    },
    {
     "n": 100,
@@ -2400,8 +2400,8 @@
    {
     "n": 99,
     "name": "하단 순서: 어워즈→32곳 배너→AI 100→안내 데스크",
-    "ok": true,
-    "info": "aw→gip-fam30 배너→없음/gip-ai100 ai→gip-desk"
+    "ok": false,
+    "info": "aw→gip-ai100 배너→없음/없음 ai→gip-desk"
    },
    {
     "n": 100,
