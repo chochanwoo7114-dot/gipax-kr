@@ -5,7 +5,7 @@ window.GIPAX_PAY = {
     name: '지팍스(GIPAX)',
     ceo: '조광진',
     bizNo: '882-01-04477',
-    address: '', // 사업자등록증 기재 사업장 주소 — 입력 예정
+    address: '서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩)',
     tel: '02-783-3114',
     email: 'kjcho6024@hanmail.net',
     mailOrderNo: '' // 통신판매업 신고번호 — 신고 후 입력
