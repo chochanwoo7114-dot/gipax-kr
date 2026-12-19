@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사장님 공부방 — 대표 전용 AI 경영 학교 | GIP</title>
+<meta name="description" content="하루 10분, 대표가 직접 쓰는 AI와 경영 기본기. 매출·원가·사람·세금·승계까지 내 고민에 맞춰 4주 수업표를 짜 드립니다. 40년 경제기자 「조찬우의 직설」 경영 칼럼과 함께.">
+<meta property="og:title" content="사장님 공부방 — 대표 전용 AI 경영 학교"><meta property="og:description" content="내 고민 맞춤 4주 수업표 · 하루 10분 AI 실습 · 경영 칼럼"><meta property="og:url" content="https://www.gipax.kr/ceoclass/"><meta property="og:image" content="https://www.gipax.kr/ceoclass/mark-512.png"><meta property="og:type" content="website"><meta property="og:site_name" content="GIP 지팍스"><meta name="theme-color" content="#22433A">
+<link rel="canonical" href="https://www.gipax.kr/ceoclass/">
+<link rel="icon" type="image/png" href="mark.png?v=1"><link rel="apple-touch-icon" href="mark-180.png?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbit&family=Gothic+A1:wght@400;600;800&display=swap">
+<style>
+:root{--board:#22433A;--board-d:#183129;--chalk:#F4F3EE;--yellow:#F6D365;--pink:#F2A7A0;--ink:#1F2A26;--sub:#5C6A64;--line:#D7DED9;--bg:#FBFCFA}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.8 "Gothic A1",system-ui,sans-serif;word-break:keep-all}
+a{color:var(--board)}:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+.ob{font-family:"Orbit",sans-serif;font-weight:400}
+header.top{background:var(--board-d);color:var(--chalk)}
+header.top .w{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--chalk);text-decoration:none;min-width:0}.brand img{width:40px;height:40px}
+.brand b{font:400 22px/1 "Orbit",sans-serif}.brand small{display:block;font-size:12px;color:#B9C9C2;margin-top:3px}
+nav.gnb{margin-left:auto;display:flex;gap:4px}nav.gnb a{color:var(--chalk);text-decoration:none;padding:8px 12px;font-weight:600}nav.gnb a:hover{color:var(--yellow)}
+@media (max-width:760px){nav.gnb{display:none}}
+.hero{background:var(--board);color:var(--chalk);padding:56px 0 60px;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:6px 6px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero h1{margin:0 0 16px;font:400 clamp(36px,5.4vw,64px)/1.2 "Orbit",sans-serif}
+.hero h1 u{text-decoration:none;box-shadow:inset 0 -.32em 0 rgba(246,211,101,.45)}
+.hero p{margin:0 0 24px;color:#CFDCD6;font-size:18px;max-width:30em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:6px;font:800 16px "Gothic A1",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.y{background:var(--yellow);color:var(--ink)}.btn.b{background:var(--board);color:#fff}.btn.c{background:transparent;color:var(--chalk);box-shadow:inset 0 0 0 2px var(--chalk)}
+/* 시간표 */
+.tt{border:3px solid #6E5A3E;background:var(--board-d);padding:14px;border-radius:4px;box-shadow:inset 0 0 0 2px #2E5649}
+.tt table{width:100%;border-collapse:collapse;font-size:13.5px;color:var(--chalk)}
+.tt th,.tt td{border:1px dashed rgba(244,243,238,.35);padding:8px 6px;text-align:center}
+.tt th{font:400 14px "Orbit",sans-serif;color:var(--yellow)}
+.tt td.k{font-family:"Orbit",sans-serif;color:#B9C9C2}
+.tt .p{color:var(--pink)}
+.tt caption{caption-side:bottom;font-size:12.5px;color:#A9BDB5;padding-top:8px;text-align:left}
+@media (max-width:900px){.hero .w{grid-template-columns:1fr}}
+section.s{padding:62px 0}
+.s h2{margin:0 0 8px;font:400 clamp(28px,3.6vw,42px)/1.25 "Orbit",sans-serif;color:var(--board)}
+.s .lead{margin:0 0 24px;color:var(--sub);max-width:42em}
+.picker{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+@media (max-width:900px){.picker{grid-template-columns:1fr}}
+.pains{display:grid;gap:8px}
+.pains label{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff;cursor:pointer;font-weight:600}
+.pains label:has(input:checked){border-color:var(--board);background:#EEF4F1}
+.pains input{width:20px;height:20px;accent-color:var(--board)}
+.plan{background:var(--board);color:var(--chalk);border-radius:10px;padding:22px;min-height:320px}
+.plan h3{margin:0 0 10px;font:400 22px "Orbit",sans-serif;color:var(--yellow)}
+.wk{display:grid;grid-template-columns:4.2em 1fr;gap:4px 12px;padding:10px 0;border-top:1px dashed rgba(244,243,238,.35)}
+.wk b{font:400 16px "Orbit",sans-serif;color:var(--yellow)}
+.wk a{color:var(--chalk)}
+.wk small{color:#B9C9C2}
+.lessons{columns:2;column-gap:32px}
+.lessons li{break-inside:avoid;margin:0 0 12px}
+.lessons b{display:block}
+.lessons span{color:var(--sub);font-size:15px}
+@media (max-width:700px){.lessons{columns:1}}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.price div{border:2px solid var(--board);border-radius:10px;padding:20px;background:#fff}
+.price div.hl{background:var(--yellow);border-color:var(--ink)}
+.price strong{display:block;font:400 28px "Orbit",sans-serif;margin:6px 0 2px}
+.price small{color:var(--sub)}
+@media (max-width:820px){.price{grid-template-columns:1fr}}
+form.reg{background:#fff;border:2px solid var(--line);border-radius:10px;padding:22px;margin-top:22px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.fg .full{grid-column:1/-1}.fg>div{min-width:0}
+@media (max-width:700px){.fg{grid-template-columns:1fr}}
+form.reg label{display:block;font-weight:800;font-size:14.5px;margin-bottom:4px}
+form.reg input,form.reg select{width:100%;border:2px solid var(--line);border-radius:8px;padding:10px 12px;font:500 16px "Gothic A1",sans-serif;background:#fff;color:var(--ink)}
+.agree{display:flex;gap:8px;font-size:14px;color:var(--sub);margin:12px 0}.agree input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--board)}
+.gf-msg{margin-top:8px;font-weight:800}.gf-msg.ok{color:var(--board)}.gf-msg.er{color:#B42318}
+footer.ft{background:var(--board-d);color:#B9C9C2;padding:28px 0 36px;font-size:13.5px;line-height:1.8}footer.ft a{color:#fff}footer.ft b{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none}</style><div id="gip-hook39" role="note"><div class="hk"><b>대표님 고민 세 개만 고르면 4주 수업표가 나옵니다</b><a href="#pick">수업표 짜기 →</a></div></div>
+<header class="top"><div class="w">
+  <a class="brand" href="/ceoclass/"><img src="mark.png?v=1" alt="" width="40" height="40"><span><b>사장님 공부방</b><small>GIP 패밀리 · 대표 전용 AI 경영 학교</small></span></a>
+  <nav class="gnb" aria-label="주요 메뉴"><a href="#pick">내 수업표</a><a href="#lessons">수업 목록</a><a href="#price">회비</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="w">
+  <div>
+    <h1>대표가 배우면<br><u>회사가 바뀝니다</u></h1>
+    <p>직원 교육은 많은데 대표를 위한 수업은 드뭅니다. 하루 10분, 대표가 직접 AI를 손에 쥐고 매출·원가·사람·세금을 다시 보는 공부방입니다.</p>
+    <a class="btn y" href="#pick">내 수업표 짜기</a> <a class="btn c" href="#lessons">수업 목록 보기</a>
+  </div>
+  <div class="tt">
+    <table aria-label="주간 수업 시간표 예시">
+      <caption>하루 10분 · 출근 전이나 점심 뒤 아무 때나</caption>
+      <tr><th></th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr>
+      <tr><td class="k">1주</td><td>AI 첫걸음</td><td>매출 표</td><td class="p">실습</td><td>원가</td><td>칼럼</td></tr>
+      <tr><td class="k">2주</td><td>고객 질문</td><td>가격</td><td class="p">실습</td><td>자금</td><td>칼럼</td></tr>
+      <tr><td class="k">3주</td><td>채용</td><td>대화법</td><td class="p">실습</td><td>세금</td><td>칼럼</td></tr>
+      <tr><td class="k">4주</td><td>위험</td><td>승계</td><td class="p">실습</td><td>정리</td><td>칼럼</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section class="s" id="pick"><div class="w">
+  <h2>내 고민으로 짜는 4주 수업표</h2>
+  <p class="lead">지금 가장 급한 고민을 골라 주세요. 고른 순서대로 주차를 배정하고, 각 주에 바로 써먹을 GIP 도구를 붙여 드립니다.</p>
+  <div class="picker">
+    <div class="pains" role="group" aria-label="고민 고르기"></div>
+    <div class="plan" aria-live="polite"><h3>나의 4주 수업표</h3><div id="pl"></div></div>
+  </div>
+</div></section>
+
+<section class="s" id="lessons" style="background:#fff"><div class="w">
+  <h2>수업 목록</h2>
+  <p class="lead">한 수업은 10분 영상·글 한 편과 AI 실습 한 개로 이뤄집니다. 매주 금요일에는 40년 경제기자의 「조찬우의 직설」 경영 칼럼으로 한 주를 정리합니다.</p>
+  <ol class="lessons">
+    <li><b>AI 첫걸음 — 대표가 직접 쓰는 질문 3개</b><span>검색창처럼 쓰지 않고 업무 하나를 끝까지 맡기는 법</span></li>
+    <li><b>매출 표를 AI에게 읽히기</b><span>엑셀 매출 자료에서 이상 신호 찾기</span></li>
+    <li><b>원가를 숫자로 말하기</b><span>원재료·에너지 비중 정리와 납품단가 연동 준비</span></li>
+    <li><b>가격 올리기 전에 할 일</b><span>고객이 떠나지 않는 가격 조정 순서</span></li>
+    <li><b>자금 흐름 한 장</b><span>통장에 돈이 안 남는 이유 찾기와 정책자금 고르기</span></li>
+    <li><b>고객 질문으로 마케팅하기</b><span>자주 받는 질문을 홈페이지·블로그 글로</span></li>
+    <li><b>채용 공고와 면접 질문</b><span>사람 못 구하는 회사의 공고 고쳐 쓰기</span></li>
+    <li><b>직원과 나누는 어려운 대화</b><span>평가·연봉·퇴사 이야기 준비</span></li>
+    <li><b>세금 달력 만들기</b><span>신고 일정과 증빙을 미리 챙기는 습관</span></li>
+    <li><b>회사를 지키는 다섯 가지 점검</b><span>안전·보안·계약·미수금·개인정보</span></li>
+    <li><b>승계, 일찍 시작할수록 쉽다</b><span>자녀·직원·제3자 승계 길 비교</span></li>
+    <li><b>한 달 정리 — 다음 달 할 일 세 개</b><span>AI와 함께 쓰는 월간 경영 일지</span></li>
+  </ol>
+</div></section>
+
+<section class="s" id="price"><div class="w">
+  <h2>회비</h2>
+  <div class="price">
+    <div><b>맛보기</b><strong>무료</strong><small>첫 주 수업 5편 + 내 수업표</small><p style="margin:10px 0 0"><a href="#pick">지금 시작</a></p></div>
+    <div class="hl"><b>월 회원</b><strong>31,900원</strong><small>공급가 29,000원 + 부가세 · 1개월 · 자동 재결제 없음</small><p style="margin:10px 0 0"><a href="https://www.gipax.kr/pay/#CC-MONTH">결제하기</a></p></div>
+    <div><b>1년 회원</b><strong>319,000원</strong><small>공급가 290,000원 + 부가세 · 10개월 가격으로 12개월</small><p style="margin:10px 0 0"><a href="https://www.gipax.kr/pay/#CC-YEAR">결제하기</a></p></div>
+  </div>
+  <form class="reg" data-gform="사장님 공부방" data-ok="신청했습니다. 첫 주 무료 수업 안내를 보내 드리겠습니다.">
+    <h3 style="margin:0 0 8px;font:400 20px Orbit,sans-serif">무료 첫 주 · 회사 단체 수업 신청</h3>
+    <div class="fg">
+      <div><label for="cc-kind">신청</label><select id="cc-kind" name="kind" data-title><option>무료 첫 주 수업</option><option>회사·협회 단체 수업 문의</option></select></div>
+      <div><label for="cc-co">회사 이름</label><input id="cc-co" name="company" autocomplete="organization"></div>
+      <div><label for="cc-name">성함</label><input id="cc-name" name="name" required autocomplete="name"></div>
+      <div><label for="cc-tel">연락처(문자 또는 이메일)</label><input id="cc-tel" name="contact" required></div>
+    </div>
+    <label class="agree"><input type="checkbox" id="cc-ok" name="agree" value="동의" required><span>수업 안내를 위해 성함·연락처를 받습니다. 수업 안내 외 목적으로 쓰지 않으며, 요청하시면 지체 없이 지웁니다.</span></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn b" type="submit">신청하기</button>
+    <p class="gf-msg" data-msg role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<b>사장님 공부방</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+수업 내용은 일반 경영 교육이며 투자 권유나 세무·법률 자문이 아닙니다.
+</div></footer>
+<script>
+(function(){
+  var P=[['sales','매출이 줄었다','매출 표를 AI에게 읽히기 · 고객 질문으로 마케팅하기',['콘텐츠방앗간','https://www.gipax.kr/content']],
+         ['cost','원가가 너무 올랐다','원가를 숫자로 말하기 · 가격 올리기 전에 할 일',['남는장사','https://www.gipax.kr/margin/']],
+         ['money','자금이 빠듯하다','자금 흐름 한 장 · 정책자금 고르기',['정책자금','https://policyfund.co.kr/']],
+         ['people','사람을 못 구한다','채용 공고와 면접 질문 · 어려운 대화',['인사도움','https://www.gipax.kr/insa/']],
+         ['tax','세금이 부담된다','세금 달력 만들기',['세무도움','https://www.gipax.kr/tax/']],
+         ['risk','사고·분쟁이 걱정된다','회사를 지키는 다섯 가지 점검',['안전도움','https://www.gipax.kr/safety/']],
+         ['ai','AI를 어디에 써야 할지 모른다','AI 첫걸음 · 한 달 정리',['일터새단장','https://www.gipax.kr/']],
+         ['next','물려줄 사람이 없다','승계, 일찍 시작할수록 쉽다',['이음','https://www.gipax.kr/ieum/']]];
+  var box=document.querySelector('.pains'),order=[];
+  P.forEach(function(p){var l=document.createElement('label');l.innerHTML='<input type="checkbox" value="'+p[0]+'"> '+p[1];box.appendChild(l)});
+  box.addEventListener('change',function(e){var v=e.target.value;if(e.target.checked){order.push(v)}else{order=order.filter(function(x){return x!==v})}draw()});
+  function draw(){var pl=document.getElementById('pl');
+    if(!order.length){pl.innerHTML='<p style="color:#B9C9C2;margin:0">고민을 고르면 1주부터 채워집니다. 아무것도 고르지 않으면 기본 과정(AI 첫걸음부터)으로 시작합니다.</p>';return}
+    var list=order.slice(0,3).map(function(k){return P.filter(function(p){return p[0]===k})[0]});
+    var weeks=[['1주',P[6]]].concat(list.map(function(p,i){return [(i+2)+'주',p]}));
+    while(weeks.length<4)weeks.push([(weeks.length+1)+'주',['','한 달 정리','한 달 정리 — 다음 달 할 일 세 개',['GIP AI 비서실','#gip-bdy']]]);
+    pl.innerHTML=weeks.slice(0,4).map(function(w){var p=w[1];return '<div class="wk"><b>'+w[0]+'</b><div>'+p[2]+'<br><small>바로 써 보기: <a href="'+p[3][1]+'">'+p[3][0]+'</a></small></div></div>'}).join('')+(order.length>3?'<p style="color:#B9C9C2;font-size:14px;margin:8px 0 0">고르신 나머지 고민은 5주차부터 이어집니다.</p>':'');}
+  draw();
+})();
+</script>
+<script src="/lib/gform.js?v=1" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+</body>
+</html>

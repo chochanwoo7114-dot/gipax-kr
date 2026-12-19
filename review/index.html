@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평판도움 — 리뷰 하나에도 정성껏, 사장님 대신 답글 | GIP</title>
+<meta name="description" content="네이버 별점이 다시 보이는 지금, 리뷰 답글 초안 만들기, 불만 유형 정리, 리뷰 이벤트 법 점검까지. 작은 가게와 회사의 온라인 평판을 지킵니다.">
+<meta property="og:title" content="평판도움 — 리뷰 답글·평판 관리"><meta property="og:description" content="답글 초안 · 불만 유형 정리 · 리뷰 이벤트 점검"><meta property="og:url" content="https://www.gipax.kr/review/"><meta property="og:image" content="https://www.gipax.kr/review/mark-512.png"><meta property="og:type" content="website"><meta property="og:site_name" content="GIP 지팍스"><meta name="theme-color" content="#2B2D7C">
+<link rel="canonical" href="https://www.gipax.kr/review/">
+<link rel="icon" type="image/png" href="mark.png?v=1"><link rel="apple-touch-icon" href="mark-180.png?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--indigo:#2B2D7C;--star:#F5A524;--lilac:#EEF0FB;--ink:#1A1B3A;--sub:#5D6080;--line:#D9DCF0;--white:#fff;--bad:#C2410C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--white);color:var(--ink);font:400 16.5px/1.8 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all}
+a{color:var(--indigo)}:focus-visible{outline:3px solid var(--star);outline-offset:2px}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+header.top{background:var(--white);border-bottom:1px solid var(--line)}
+header.top .w{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;min-width:0}.brand img{width:40px;height:40px}
+.brand b{font:800 22px/1 "Hahmlet",serif;color:var(--indigo)}.brand small{display:block;font-size:12px;color:var(--sub);margin-top:2px}
+nav.gnb{margin-left:auto;display:flex;gap:4px}nav.gnb a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:600;font-size:15px}nav.gnb a:hover{background:var(--lilac)}
+@media (max-width:760px){nav.gnb{display:none}}
+.hero{background:var(--lilac);padding:60px 0 52px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.hero h1{margin:0 0 16px;font:800 clamp(36px,5.2vw,62px)/1.2 "Hahmlet",serif;letter-spacing:-.04em;color:var(--indigo)}
+.hero p{margin:0 0 24px;color:var(--sub);font-size:18px;max-width:30em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font:700 16px "Pretendard Variable",Pretendard,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.i{background:var(--indigo);color:#fff}.btn.s{background:var(--star);color:var(--ink)}.btn.l{background:#fff;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
+/* 리뷰 스레드 */
+.thread{display:grid;gap:12px}
+.bub{background:#fff;border-radius:22px 22px 22px 6px;padding:16px 18px;box-shadow:0 1px 0 var(--line)}
+.bub .who{display:flex;justify-content:space-between;font-size:13px;color:var(--sub)}
+.stars{color:var(--star);letter-spacing:2px;font-size:16px}.stars .off{color:#D5D7E6}
+.bub p{margin:6px 0 0}
+.bub.me{background:var(--indigo);color:#fff;border-radius:22px 22px 6px 22px;margin-left:12%}
+.bub.me .who{color:#C9CBF0}
+@media (max-width:900px){.hero .w{grid-template-columns:1fr}}
+section.s{padding:64px 0}
+.s h2{margin:0 0 8px;font:800 clamp(28px,3.6vw,42px)/1.25 "Hahmlet",serif;letter-spacing:-.04em;color:var(--indigo)}
+.s .lead{margin:0 0 24px;color:var(--sub);max-width:42em}
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.news div{border:1px solid var(--line);border-radius:18px;padding:20px}
+.news b{display:block;font:700 19px "Hahmlet",serif;margin-bottom:6px}.news small{display:block;color:var(--sub);font-size:13px;margin-top:8px}
+@media (max-width:860px){.news{grid-template-columns:1fr}}
+.maker{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media (max-width:900px){.maker{grid-template-columns:1fr}}
+.panel{background:var(--lilac);border-radius:22px;padding:22px}
+.panel label{display:block;font-weight:700;font-size:15px;margin:10px 0 4px}
+.panel textarea,.panel input,.panel select{width:100%;border:1px solid #BFC3E6;border-radius:14px;padding:11px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
+.panel textarea{min-height:120px}
+.rate{display:flex;gap:4px}.rate button{border:0;background:none;font-size:30px;line-height:1;color:#C7CAE3;cursor:pointer;padding:2px}.rate button.on{color:var(--star)}
+.out{background:#fff;border:2px solid var(--indigo);border-radius:22px;padding:20px;min-height:200px}
+.out h3{margin:0 0 6px;font:700 20px "Hahmlet",serif}
+.out pre{white-space:pre-wrap;font:500 16px/1.8 "Pretendard Variable",Pretendard,sans-serif;margin:10px 0}
+.chip{display:inline-block;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;margin:2px 4px 2px 0;background:var(--lilac);color:var(--indigo)}
+.chip.bad{background:#FFEDD5;color:var(--bad)}
+.law{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.law div{padding:20px}.law .no{background:#FFF7ED}.law .ok{background:#F0FDF4}
+.law b{font:700 19px "Hahmlet",serif}.law ul{margin:8px 0 0;padding-left:20px}
+@media (max-width:700px){.law{grid-template-columns:1fr}}
+.plan{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:var(--indigo);color:#fff;border-radius:24px;padding:26px}
+.plan strong{font:800 34px "Hahmlet",serif;color:var(--star)}.plan small{color:#C9CBF0}
+form.reg{background:var(--lilac);border-radius:22px;padding:24px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.fg .full{grid-column:1/-1}.fg>div{min-width:0}
+@media (max-width:700px){.fg{grid-template-columns:1fr}}
+form.reg label{display:block;font-weight:700;font-size:14.5px;margin-bottom:4px}
+form.reg input,form.reg textarea{width:100%;border:1px solid #BFC3E6;border-radius:12px;padding:10px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
+.agree{display:flex;gap:8px;font-size:14px;color:var(--sub);margin:12px 0}.agree input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--indigo)}
+.gf-msg{margin-top:8px;font-weight:700}.gf-msg.ok{color:#15803D}.gf-msg.er{color:#B42318}
+.note{font-size:13.5px;color:var(--sub)}
+footer.ft{background:var(--ink);color:#B9BCDA;padding:28px 0 36px;font-size:13.5px;line-height:1.8}footer.ft a{color:#fff}footer.ft b{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none}</style><div id="gip-hook39" role="note"><div class="hk"><b>네이버 별점이 다시 보입니다 — 답글이 곧 평판입니다</b><a href="#maker">답글 초안 만들기 →</a></div></div>
+<header class="top"><div class="w">
+  <a class="brand" href="/review/"><img src="mark.png?v=1" alt="" width="40" height="40"><span><b>평판도움</b><small>GIP 패밀리 · 리뷰 답글·평판 관리</small></span></a>
+  <nav class="gnb" aria-label="주요 메뉴"><a href="#now">달라진 점</a><a href="#maker">답글 만들기</a><a href="#law">이벤트 점검</a><a href="#plan">대행</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="w">
+  <div>
+    <h1>별점 하나에<br>밤잠 설치는 사장님께</h1>
+    <p>좋은 리뷰에는 고마움을, 아픈 리뷰에는 사과와 해결책을. 평판도움이 답글 초안을 쓰고, 자주 나오는 불만을 정리해 다음 달 고칠 것을 알려 드립니다.</p>
+    <a class="btn i" href="#maker">답글 초안 만들기</a> <a class="btn l" href="#plan">답글 대행 보기</a>
+  </div>
+  <div class="thread" aria-label="리뷰와 답글 예시">
+    <div class="bub"><div class="who"><span>방문자 리뷰</span><span class="stars">★★<span class="off">★★★</span></span></div><p>음식은 괜찮았는데 주문하고 40분 기다렸어요. 안내라도 해 주셨으면…</p></div>
+    <div class="bub me"><div class="who"><span>사장님 답글</span><span>평판도움 초안</span></div><p>오래 기다리시게 해 죄송합니다. 그날 주문이 몰렸는데 미리 말씀드리지 못했습니다. 이제 주문 때 예상 시간을 먼저 안내하겠습니다. 다음 방문 때 꼭 나아진 모습 보여 드리겠습니다.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="now"><div class="w">
+  <h2>2026년, 리뷰 판이 달라졌습니다</h2>
+  <div class="news">
+    <div><b>별점이 돌아왔습니다</b>네이버가 2026년 4월 6일 방문분부터 리뷰에 별점을 다시 받기 시작했습니다. 평균 별점은 별점 리뷰가 10명 넘게 쌓이고 사업자가 공개를 켠 경우에만 보입니다.<small>아이보스 정리 기사(2026.8)</small></div>
+    <div><b>남발은 막고, 수정은 3개월까지</b>7월 개편으로 3점 미만 별점 남발이 금지되고, 작성 3개월이 지난 리뷰는 내용·별점을 고칠 수 없습니다. 리뷰 작성자의 평균 별점도 공개됩니다.<small>네이버 2026년 6월 발표 내용 정리(아이보스)</small></div>
+    <div><b>리뷰는 작은 가게에 더 큽니다</b>리뷰가 많을수록 업체 페이지 조회·길찾기·전화 같은 행동이 늘었고, 그 상승폭은 중소업체가 프랜차이즈보다 평균 1.5배 컸습니다.<small>서울대 유병준 교수 연구팀, 네이버 플레이스 10만 9,463곳 분석(세계일보 2023.3)</small></div>
+  </div>
+</div></section>
+
+<section class="s" id="maker" style="background:var(--lilac)"><div class="w">
+  <h2>답글 초안 만들기</h2>
+  <p class="lead">리뷰를 붙여 넣고 별점을 고르면, 불만 유형을 찾아 답글 초안을 씁니다. 리뷰 내용은 이 화면에서만 처리되고 어디에도 보내지 않습니다.</p>
+  <div class="maker">
+    <div class="panel" style="background:#fff">
+      <label for="r-txt">받은 리뷰</label>
+      <textarea id="r-txt">음식은 괜찮았는데 주문하고 40분 기다렸어요. 안내라도 해 주셨으면…</textarea>
+      <label id="r-rl">별점</label>
+      <div class="rate" role="radiogroup" aria-labelledby="r-rl"></div>
+      <label for="r-name">가게·회사 이름(선택)</label><input id="r-name" placeholder="예: 소담식당">
+      <label for="r-tone">말투</label><select id="r-tone"><option value="warm">따뜻하게</option><option value="formal">정중하게</option><option value="short">짧게</option></select>
+    </div>
+    <div class="out" aria-live="polite">
+      <h3>답글 초안</h3>
+      <div id="r-chips"></div>
+      <pre id="r-out"></pre>
+      <button class="btn i" type="button" id="r-copy">답글 복사</button>
+      <p class="note" style="margin-top:10px">초안입니다. 사실과 다른 약속(환불·보상 등)은 실제로 할 수 있을 때만 남겨 두세요. 개인정보(전화번호·주소)는 답글에 쓰지 마세요.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="law"><div class="w">
+  <h2>리뷰 이벤트, 이것만은 지키세요</h2>
+  <p class="lead">리뷰 이벤트 자체는 괜찮지만, 방식에 따라 문제가 될 수 있습니다.</p>
+  <div class="law">
+    <div class="no"><b>하지 마세요</b><ul><li>별점 5점이나 특정 문구를 조건으로 거는 이벤트</li><li>대가를 줬는데 그 사실을 표시하지 않은 리뷰</li><li>직원·지인에게 손님인 척 리뷰 쓰게 하기</li><li>나쁜 리뷰를 쓴 손님 개인정보 공개</li></ul></div>
+    <div class="ok"><b>이렇게 하세요</b><ul><li>별점·내용은 손님 자유, 참여에만 작은 감사 표시</li><li>"이벤트 참여 리뷰입니다" 같은 표시 안내</li><li>나쁜 리뷰에는 24시간 안에 사과·해결책 답글</li><li>악성·허위 리뷰는 플랫폼 신고 절차로</li></ul></div>
+  </div>
+  <p class="note" style="margin-top:12px">대가를 받은 추천·후기는 그 사실을 밝혀야 한다는 공정거래위원회 추천·보증 심사지침의 취지를 바탕으로 정리했습니다. 개별 사안은 전문가 확인이 필요합니다.</p>
+</div></section>
+
+<section class="s" id="plan" style="background:var(--lilac)"><div class="w">
+  <div class="plan">
+    <div><b style="font:800 24px Hahmlet,serif">답글 대행 월 구독</b><br><small>네이버·구글·배달앱 리뷰 답글 초안 매일 작성(사장님 확인 후 게시) + 월간 불만 유형 보고서</small></div>
+    <div style="text-align:right"><strong>108,900원</strong><br><small>공급가 99,000원 + 부가세 · 1개월 · 자동 재결제 없음</small><br><a class="btn s" style="margin-top:8px" href="https://www.gipax.kr/pay/#RV-MONTH">결제하기</a></div>
+  </div>
+  <form class="reg" data-gform="평판도움" data-ok="신청했습니다. 영업일 기준 1일 안에 연락드립니다." style="margin-top:22px">
+    <h3 style="margin:0 0 10px;font:700 20px Hahmlet,serif">무료 평판 점검 신청</h3>
+    <div class="fg">
+      <div><label for="v-shop">가게·회사 이름</label><input id="v-shop" name="shop" data-title required></div>
+      <div><label for="v-where">리뷰가 쌓이는 곳</label><input id="v-where" name="where" placeholder="예: 네이버 플레이스, 배달앱"></div>
+      <div><label for="v-name">담당자</label><input id="v-name" name="name" required autocomplete="name"></div>
+      <div><label for="v-tel">연락처</label><input id="v-tel" name="contact" required autocomplete="tel"></div>
+    </div>
+    <label class="agree"><input type="checkbox" id="v-ok" name="agree" value="동의" required><span>점검을 위해 가게 이름·담당자·연락처를 받습니다. 요청하시면 지체 없이 지웁니다.</span></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn i" type="submit">무료 점검 신청</button>
+    <p class="gf-msg" data-msg role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+<b>평판도움</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+평판도움은 리뷰를 대신 쓰거나 별점을 조작하지 않습니다. 답글은 사업자 확인 후 게시하며, 리뷰 삭제·노출 순위는 각 플랫폼이 정합니다.
+</div></footer>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var R=2, rate=document.querySelector('.rate');
+  for(var i=1;i<=5;i++){(function(k){var b=document.createElement('button');b.type='button';b.textContent='★';b.setAttribute('role','radio');b.setAttribute('aria-label',k+'점');b.addEventListener('click',function(){R=k;paint();make()});rate.appendChild(b)})(i)}
+  function paint(){[].forEach.call(rate.children,function(b,k){b.classList.toggle('on',k<R);b.setAttribute('aria-checked',k+1===R?'true':'false')})}
+  var T=[['기다림',/기다|늦|오래|지연|시간/,'오래 기다리시게 해 죄송합니다','주문이 몰릴 때는 예상 시간을 먼저 안내하겠습니다'],['맛·품질',/맛|짜|싱겁|식었|품질|불량|고장/,'기대에 못 미친 점 죄송합니다','조리·검수 과정을 다시 점검하겠습니다'],['친절',/불친절|태도|말투|무시|퉁명/,'불편한 응대로 마음 상하게 해 드려 죄송합니다','응대 방식을 직원 모두와 다시 이야기하겠습니다'],['가격',/비싸|가격|양이 적|가성비/,'가격에 비해 아쉬우셨던 점 귀담아듣겠습니다','양과 구성을 다시 살펴보겠습니다'],['청결',/더럽|청결|위생|머리카락|벌레/,'위생 문제로 불쾌하셨을 텐데 정말 죄송합니다','바로 점검했고 청소 기준을 강화하겠습니다'],['배송·포장',/배송|포장|파손|누락|빠졌/,'배송·포장 때문에 불편을 드려 죄송합니다','포장과 출고 확인을 한 번 더 하겠습니다']];
+  var POS=/맛있|좋|친절|최고|감사|재방문|또 올|추천|깔끔/;
+  function make(){
+    var t=$('r-txt').value.trim(),nm=$('r-name').value.trim(),tone=$('r-tone').value,hit=T.filter(function(x){return x[1].test(t)}),pos=POS.test(t);
+    $('r-chips').innerHTML=(hit.length?hit.map(function(x){return '<span class="chip bad">'+x[0]+'</span>'}).join(''):'')+(pos?'<span class="chip">칭찬 있음</span>':'')+'<span class="chip">별점 '+R+'점</span>';
+    var g=tone==='formal'?'고객님':'손님', L=[];
+    if(R>=4&&!hit.length){L.push((tone==='formal'?'소중한 후기 남겨 주셔서 감사합니다.':'따뜻한 리뷰 정말 고맙습니다!'));if(tone!=='short')L.push('말씀해 주신 점은 '+(nm?nm+' ':'')+'식구들과 함께 나누겠습니다. 다음에도 그 마음 그대로 맞이하겠습니다.');}
+    else{if(pos&&tone!=='short')L.push('좋게 봐 주신 부분도 함께 적어 주셔서 감사합니다.');
+      if(hit.length){L.push(hit[0][2]+'.');if(tone!=='short')hit.slice(1).forEach(function(x){L.push(x[2]+'.')});L.push(hit.map(function(x){return x[3]}).slice(0,2).join(', 그리고 ')+'.');}
+      else L.push(g+'께서 아쉬우셨던 점 진심으로 죄송합니다. 어떤 부분이 불편하셨는지 더 들을 수 있다면 꼭 고치겠습니다.');
+      if(tone!=='short')L.push('다음 방문 때 '+(nm?nm+'이(가) ':'')+'나아진 모습 보여 드리겠습니다.');}
+    $('r-out').textContent=L.join(' ');
+  }
+  ['r-txt','r-name','r-tone'].forEach(function(i){$(i).addEventListener('input',make)});
+  $('r-copy').addEventListener('click',function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText($('r-out').textContent).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='답글 복사'},1500)},function(){})});
+  paint();make();
+})();
+</script>
+<script src="/lib/gform.js?v=1" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+</body>
+</html>

@@ -2,6 +2,7 @@
    배포 시 환경 변수(Secret) TOSS_SECRET_KEY 에 토스페이먼츠 시크릿 키를 넣습니다. 키는 이 파일에 절대 적지 않습니다.
    하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출 */
 const PRICES = {
+  'HD-DIAG': 429000, 'HD-MONTH': 1639000, 'EX-KIT': 319000, 'EX-MATCH': 539000, 'RV-MONTH': 108900, 'IE-CHECK': 209000, 'CC-MONTH': 31900, 'CC-YEAR': 319000,
   'MG-LINK': 319000, 'MG-WATCH': 53900,
   'CEO-CHECK': 53900, 'CEO-DESK': 99000, 'CEO-SALES90': 1089000,
   'LAW-LIFE': 990, 'LAW-CERT': 1900, 'LAW-SET': 15900, 'LAW-SPECIAL': 29900, 'LAW-DISPUTE': 49000,
