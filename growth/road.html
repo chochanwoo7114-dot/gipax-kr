@@ -236,13 +236,22 @@ var D={"fam": [["GIP 지주", "https://globalinvestpartner.com/"], ["인텔코�
 (function(){
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var rp=document.getElementById('rp');
+/* 2026-12-20: 칸을 누르면 그 홈의 그 상품 위치로 바로 이동(상품 이름으로 페이지 안 위치 찾기), 홈 이름을 누르면 그 홈으로 이동. 마우스를 올리면 오른쪽에 상품 목록 */
+function deep(x){var n=String(x[0]).replace(/\(.*$/,'').trim();return x[2].replace(/#.*$/,'')+'#:~:text='+encodeURIComponent(n)}
+function go(u){var a=document.createElement('a');a.href=u;a.target='_top';document.body.appendChild(a);a.click();a.remove()}
+window.gipRoadShow=function(k,s){show(k,s)};
 function show(k,s){var f=D.fam[k],c=D.cells[k],h='<h3><a href="'+esc(f[1])+'">'+esc(f[0])+'</a></h3>';
-for(var i=0;i<5;i++){if(s!=null&&s!==i)continue;var L=c[i];h+='<h4>'+esc(D.st[i])+' · '+L.length+'개</h4>'+(L.length?'<ul>'+L.map(function(x){return '<li><a href="'+esc(x[2])+'">'+esc(x[0])+'</a> <small>'+esc(x[1])+'</small></li>'}).join('')+'</ul>':'<p class="note">이 단계 상품은 다른 홈에서 이어집니다.</p>')}
+for(var i=0;i<5;i++){if(s!=null&&s!==i)continue;var L=c[i];h+='<h4>'+esc(D.st[i])+' · '+L.length+'개</h4>'+(L.length?'<ul>'+L.map(function(x){return '<li><a target="_top" href="'+esc(deep(x))+'">'+esc(x[0])+'</a> <small>'+esc(x[1])+'</small></li>'}).join('')+'</ul>':'<p class="note">이 단계 상품은 다른 홈에서 이어집니다.</p>')}
 if(s!=null)h+='<p><button type="button" class="btn line" id="rp-all">이 홈 전체 단계 보기</button></p>';
 rp.innerHTML=h;var b=document.getElementById('rp-all');if(b)b.onclick=function(){show(k,null)};
 document.querySelectorAll('#rmap .cell').forEach(function(e){e.classList.toggle('on',+e.dataset.k===k&&(s==null||+e.dataset.s===s))});document.querySelectorAll('#rmap .lb').forEach(function(e){e.classList.toggle('on',+e.dataset.k===k)})}
-document.querySelectorAll('#rmap .cell').forEach(function(e){e.addEventListener('click',function(){show(+e.dataset.k,+e.dataset.s)})});
-document.querySelectorAll('#rmap .lb').forEach(function(e){e.addEventListener('click',function(){show(+e.dataset.k,null)})});
+document.querySelectorAll('#rmap .cell').forEach(function(e){var k=+e.dataset.k,s=+e.dataset.s;
+ e.addEventListener('mouseenter',function(){show(k,s)});e.addEventListener('focus',function(){show(k,s)});
+ e.setAttribute('tabindex','0');e.setAttribute('role','link');
+ function nav(){var L=D.cells[k][s];go(L&&L.length?deep(L[0]):D.fam[k][1])}
+ e.addEventListener('click',nav);e.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();nav()}})});
+document.querySelectorAll('#rmap .lb').forEach(function(e){var k=+e.dataset.k;e.style.cursor='pointer';
+ e.addEventListener('mouseenter',function(){show(k,null)});e.addEventListener('click',function(){go(D.fam[k][1])})});
 var K='gip-growth-q1',Qs=[].slice.call(document.querySelectorAll('.q')),IRs=[].slice.call(document.querySelectorAll('.ir')),st={};try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 Qs.forEach(function(q,i){q.checked=!!(st.q&&st.q[i])});IRs.forEach(function(q,i){q.checked=!!(st.ir&&st.ir[i])});
 function calc(){var n=0,miss={};Qs.forEach(function(q){if(q.checked)n++;else miss[q.dataset.a]=(miss[q.dataset.a]||0)+1});
@@ -255,7 +264,7 @@ Qs.concat(IRs).forEach(function(q){q.addEventListener('change',calc)});calc();
 })();
 </script>
 
-<style id="road-embed">html,body{background:#fff!important;margin:0!important;padding:0!important}#road-only{padding:8px 4px 16px}#road-only>section{margin:0!important}</style>
+<style id="road-embed">html,body{background:#fff!important;margin:0!important;padding:0!important}#road-only{padding:8px 4px 16px}#road-only>section{margin:0!important}#road-guide{margin-top:14px;padding:12px 14px;border-top:1px solid #e5e7eb;font-size:14px;color:#475569}#road-guide .road-how{font-weight:800;color:#0B192C;margin:0 0 8px}#road-only h2{font-size:20px!important;margin:4px 0 8px!important}</style>
 <script>
 (function(){
   function fit(){try{parent.postMessage({gipRoadH:document.documentElement.scrollHeight},'*')}catch(e){}}
@@ -267,7 +276,14 @@ Qs.concat(IRs).forEach(function(q){q.addEventListener('change',calc)});calc();
     var u=(new URLSearchParams(location.search).get('u')||'').replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/$/,'');
     var fam=(window.D&&D.fam)||[], best=-1, len=0;
     fam.forEach(function(f,i){ var x=f[1].replace(/^https?:\/\/(www\.)?/,'').replace(/[?#].*$/,'').replace(/\/$/,''); if(x && u.indexOf(x)===0 && x.length>len){best=i;len=x.length;} });
-    if(best>=0){ var c=document.querySelector('#rmap .cell[data-k="'+best+'"][data-s="0"]'); if(c){ c.dispatchEvent(new MouseEvent('click',{bubbles:true})); } }
+    if(best>=0 && window.gipRoadShow){ gipRoadShow(best,null); }
+    // 연동 표기 안내는 그림 아래로 (설명 문단·5단 범례를 지도 아래로 옮김)
+    var w0=r.querySelector('.w'), rm=r.querySelector('.rm');
+    if(w0&&rm){ var g=document.createElement('div'); g.id='road-guide';
+      var t=document.createElement('p'); t.className='road-how'; t.textContent='칸을 누르면 그 홈의 그 상품으로 바로 갑니다 · 홈 이름을 누르면 그 홈으로 갑니다 · 마우스를 올리면 단계별 상품 목록이 보입니다.'; g.appendChild(t);
+      [].slice.call(w0.querySelectorAll(':scope > p.lead, :scope > ul.lg')).forEach(function(x){ g.appendChild(x); });
+      rm.parentNode.insertBefore(g, rm.nextSibling);
+      var h2=w0.querySelector(':scope > h2'); if(h2) h2.style.display='none'; }
     fit(); setTimeout(fit,600);
     document.addEventListener('click',function(){setTimeout(fit,80)});
     addEventListener('resize',fit);
