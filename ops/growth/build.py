@@ -9,17 +9,17 @@ sh = open(f'{ROOT}/baroapp-kr/shared/gip-shared.js', encoding='utf-8').read(); j
 src = open(f'{ROOT}/baroapp-kr/ops/growth24/products.py', encoding='utf-8').read(); i = src.index('P = ['); ns = {}; exec(src[:src.index('\n]\n', i) + 3], ns); P = ns['P']
 sys.path.insert(0, f'{ROOT}/baroapp-kr/ops/marketing30'); from profiles import H30
 PAY = json.loads(subprocess.check_output(['node', '-e', "global.window={};require(process.argv[1]);console.log(JSON.stringify(window.GIPAX_PAY.groups))", f'{GX}/pay/products.js']))
-MAP = {'GIP 지주': 0, '인텔코어': 1, '큐렌즈': 2, 'ALL-ACCESS': 3, '뉴스엔진': 4, '마이이북스토어': 5, '바로앱': 6, '핀게임': 7, '키즈머니': 8, '보조24': 9,
+MAP = {'GIP 지주': 0, '인텔코어': 1, '큐렌즈': 2, 'ALL-ACCESS': 3, '뉴스엔진': 4, '마이이북스토어': 5, '바로앱': 6, '키즈머니': 8, '보조24': 9,
        '정책자금': 10, '나홀로사장': 11, '비즈오토': 12, 'GIP-AITX': 13, '에이전트빌드': 14, '콘텐츠팩토리': 15, '크리에이터스쿨': 16, 'K-메디투어': 17,
        '삶의 신호': 18, '뷰티수출관': 19, '다국어 영상': 20, '맡김AI': 21, 'GIP 보안관': 22, 'AI 웹스튜디오': 23}
-PAYMAP = {'law': 25, 'tax': 26, 'insa': 27, 'baddon': 28, 'jodal': 29, 'safety': 31, 'mtg': 21}
+PAYMAP = {'law': 25, 'tax': 26, 'insa': 27, 'baddon': 28, 'jodal': 29, 'safety': 31, 'mtg': 21, 'margin': 7, 'ceo': 13, 'together': 32, 'stock': 33, 'halfday': 34, 'export': 35, 'review': 36, 'ieum': 37, 'ceoclass': 38}
 STAGES = [('1단 무료로 시작', '써 보고 믿게 되는 단계 — 무료 상품', '#0E7C66'),
           ('2단 첫 구매', '당장 필요한 문제 하나를 작은 금액으로 해결', '#1F4FD1'),
           ('3단 반복 이용', '이용권·구독으로 매달 일이 줄어드는 단계', '#6D28D9'),
           ('4단 성장 구축', '자동화·홈페이지·상담원 등 회사 체계를 세우는 단계', '#B4400A'),
           ('5단 도약', '해외·IR·투자 준비로 다음 단계를 여는 단계', '#C9A227')]
 LEAP = re.compile(r'IR|투자|수출|해외|다국어|유니콘|M&A|승계|글로벌|더빙|보도자료')
-REP = re.compile(r'구독|이용권|월 |멤버십|PASS|패스')
+REP = re.compile(r'구독|이용권|월 |멤버십|PASS|패스|회원')
 def clean(t): return re.sub(r'\s*\((신상품)\)', '', str(t)).strip()
 def stage(name, kind, price):
     if LEAP.search(name): return 4
@@ -30,6 +30,13 @@ won = lambda n: format(int(n), ',') + '원'
 cells = {k: [[] for _ in range(5)] for k in range(len(FAM))}
 for h in H30:
     if h[1] < len(FAM): cells[h[1]][0].append((clean(h[6]), '무료', FAM[h[1]][0]))
+# 2026-12-19: 핀게임 자리(7)는 남는장사, 32~38은 신규 7곳 — 무료 상품
+FREE_NEW = {7: '납품대금 연동 계산·고정비 진단', 32: '묶음 견적 요청서 만들기', 33: '재고 보유 비용 계산', 34: '임원 연봉과 반나절 비교', 35: '수출 준비도 1분 진단', 36: '리뷰 답글 초안 만들기', 37: '승계 준비 진단 10문항', 38: '내 고민 4주 수업표'}
+for k, t in FREE_NEW.items():
+    if k < len(FAM): cells[k][0] = [(t, '무료', FAM[k][0])]
+# 서로사줘·고정비 절감·공동구매·재고 처분은 성과 수수료형(결제 상품 아님)
+for k, t, lab in [(7, '서로사줘 거래 연결', '성사 금액의 3%'), (7, '고정비 절감 대행', '절감액의 30%·12개월'), (32, '공동구매 묶음 견적', '회원 수수료 0원'), (33, '기업 간 재고 처분', '판매 금액의 8%')]:
+    if k < len(FAM): cells[k][1].append((t, lab, FAM[k][0]))
 for home, name, kind, bill, price, label, memo in P:
     k = MAP.get(home)
     if k is None: continue
@@ -41,7 +48,7 @@ for g in PAY:
         if g['id'] == 'mtg' and '충전권' in it['name']: continue
         cells[k][stage(it['name'], '', it['price'])].append((it['name'], won(it['price']) + ' 결제', 'https://www.gipax.kr/pay/#' + it['id']))
 TOTAL = sum(len(c) for v in cells.values() for c in v[1:]); FREE = sum(len(v[0]) for v in cells.values())
-# ── 5단 원형 시너지 로드맵(SVG): 가운데 GIP, 바깥으로 1~5단, 32개 부채꼴 = 32개 홈
+# ── 5단 원형 시너지 로드맵(SVG): 가운데 GIP, 바깥으로 1~5단, N개 부채꼴 = N개 홈
 C, R0, RW = 450, 78, 62; N = len(FAM)
 def arc(r1, r2, a1, a2):
     p = lambda r, a: (C + r * math.cos(a), C + r * math.sin(a))
@@ -59,23 +66,23 @@ for k, m in enumerate(FAM):
 for s in range(5):
     r = R0 + s * RW + RW / 2
     svg.append(f'<text x="{C}" y="{C - r + 4:.0f}" class="sl">{s + 1}단</text>')
-svg.append(f'<circle cx="{C}" cy="{C}" r="{R0 - 4}" fill="#0B192C"/><text x="{C}" y="{C - 6}" class="ct">GIP</text><text x="{C}" y="{C + 16}" class="ct2">32개 홈</text>')
-SVG = f'<svg viewBox="-70 -40 1040 980" role="img" aria-label="32개 홈 상품 5단 원형 시너지 로드맵" id="rmap">{"".join(svg)}</svg>'
+svg.append(f'<circle cx="{C}" cy="{C}" r="{R0 - 4}" fill="#0B192C"/><text x="{C}" y="{C - 6}" class="ct">GIP</text><text x="{C}" y="{C + 16}" class="ct2">39개 홈</text>')
+SVG = f'<svg viewBox="-70 -40 1040 980" role="img" aria-label="39개 홈 상품 5단 원형 시너지 로드맵" id="rmap">{"".join(svg)}</svg>'
 DATA = json.dumps({'fam': [[m[3], m[0]] for m in FAM], 'st': [s[0] for s in STAGES], 'cells': {k: v for k, v in cells.items()}}, ensure_ascii=False)
 
-WHY = [('찾아다니는 시간이 사라집니다', '세무·노무·법률·안전·자금·마케팅을 따로 찾지 않아도 32개 홈이 한 창구로 이어집니다.'),
+WHY = [('찾아다니는 시간이 사라집니다', '세무·노무·법률·안전·자금·마케팅을 따로 찾지 않아도 39개 홈이 한 창구로 이어집니다.'),
        ('작은 회사에 맞춘 크기', '큰 회사용 솔루션이 아니라 직원 몇 명인 회사가 오늘 바로 쓰는 도구와 서식입니다.'),
        ('무료로 먼저 써 봅니다', '홈마다 무료 상품이 있어 결과를 먼저 확인하고, 필요할 때만 결제합니다.'),
        ('한 번 입력, 여러 홈에서 이어서', '한 홈의 결과가 다음 홈의 출발점이 되도록 길을 이어 두었습니다.'),
        ('법의 선을 지킵니다', '노무 대리·세무 대리·법률 사무·채권추심·투자 중개는 하지 않고, 스스로 할 수 있게 돕습니다.')]
-ONE = [('창구 하나', '안내 데스크 전화 02-783-3114 하나로 32개 홈 문의'), ('결제 하나', '결제 센터 한 곳에서 모든 홈 상품 결제·영수증'),
+ONE = [('창구 하나', '안내 데스크 전화 02-783-3114 하나로 39개 홈 문의'), ('결제 하나', '결제 센터 한 곳에서 모든 홈 상품 결제·영수증'),
        ('기록 하나', '진단·점검 결과를 내 기기에 남기고 다음 홈에서 이어서'), ('길 하나', '무료 → 첫 구매 → 반복 이용 → 성장 → 도약, 5단 성장 길'),
        ('약속 하나', '지어낸 숫자·후기 없이, 근거와 기준일을 함께')]
-MOD = [('무료로 시작', '32개 홈의 무료 상품으로 회사의 현재를 진단합니다.', '신뢰'), ('첫 구매', '가장 급한 문제 하나를 작은 금액으로 해결합니다.', '해결'),
+MOD = [('무료로 시작', '39개 홈의 무료 상품으로 회사의 현재를 진단합니다.', '신뢰'), ('첫 구매', '가장 급한 문제 하나를 작은 금액으로 해결합니다.', '해결'),
        ('반복 이용', '이용권·구독으로 매달 반복되는 일을 덜어 냅니다.', '시간'), ('성장 구축', '자동화·홈페이지·상담원·보안으로 회사 체계를 세웁니다.', '체계'),
        ('도약', '해외 판로·IR 자료·투자 준비로 다음 무대를 엽니다.', '확장')]
 FLY = [('CEO의 성과', '한 회사가 시간을 아끼고 매출 길을 넓힙니다.'), ('동의받은 사례', '그 경험을 동의받아 실제 사례로 소개합니다.'),
-       ('새로운 CEO', '사례를 본 다른 CEO가 무료 상품으로 시작합니다.'), ('32개 홈 개선', '이용 의견과 물풍선 응원으로 무료 상품이 더 좋아집니다.')]
+       ('새로운 CEO', '사례를 본 다른 CEO가 무료 상품으로 시작합니다.'), ('39개 홈 개선', '이용 의견과 물풍선 응원으로 무료 상품이 더 좋아집니다.')]
 PROM = ['지어낸 숫자·후기·이용자 수를 쓰지 않습니다', '투자 권유·수익 약속을 하지 않습니다', '전문 자격이 필요한 일은 전문가에게 연결합니다',
         '가격과 포함 내용을 결제 전에 모두 공개합니다', '무료 상품은 결제 없이 끝까지 쓸 수 있게 둡니다', '받은 의견과 응원은 무료 상품 개선에 먼저 씁니다']
 Q = [('팀', ['창업자(대표)가 이 일에 전업으로 매달리고 있다', '핵심 역할(제품·영업·운영)을 맡을 사람이 정해져 있다', '지분 구조와 공동 창업자 약정이 문서로 있다', '외부 자문·멘토가 1명 이상 있다']),
@@ -94,7 +101,7 @@ IR = ['문제 — 고객이 겪는 문제를 한 장으로', '해결 — 우리 
 ORG = [('K-Startup 창업지원포털', 'https://www.k-startup.go.kr/'), ('TIPS(민간투자주도형 기술창업지원)', 'https://www.jointips.or.kr/'),
        ('한국벤처투자', 'https://www.kvic.or.kr/'), ('중소벤처기업진흥공단', 'https://www.kosmes.or.kr/'), ('기술보증기금', 'https://www.kibo.or.kr/'),
        ('신용보증기금', 'https://www.kodit.co.kr/'), ('크라우드넷(크라우드펀딩 공시)', 'https://www.crowdnet.or.kr/')]
-BAL = [('BAL-1', 1, 1000, '감사 카드 + GIP 32개 홈 무료 상품 지도'), ('BAL-5', 5, 5000, '+ 2027 작은 회사 1년 달력(세무·노무·안전)'),
+BAL = [('BAL-1', 1, 1000, '감사 카드 + GIP 39개 홈 무료 상품 지도'), ('BAL-5', 5, 5000, '+ 2027 작은 회사 1년 달력(세무·노무·안전)'),
        ('BAL-10', 10, 10000, '+ 투자 준비 IR 10장 템플릿'), ('BAL-30', 30, 30000, '+ CEO 4대 점검표 묶음(안전·노무·세무·보안)'),
        ('BAL-100', 100, 100000, '+ 회사 맞춤 5단 성장 진단 리포트 1회')]
 
@@ -122,10 +129,10 @@ H = f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GIP 모멘텀 — 중소기업 지원 백화점, 32개 홈으로 CEO와 함께 크는 유니콘 성장 지원 | GIP</title>
-<meta name="description" content="세무·노무·법률·안전·자금·마케팅·해외까지 중소기업에 필요한 32개 서비스를 한곳에. 5단 성장 로드맵, 투자 준비 진단, 감사 물풍선까지 GIP 32개 홈이 CEO와 함께 성장합니다.">
+<title>GIP 모멘텀 — 중소기업 지원 백화점, 39개 홈으로 CEO와 함께 크는 유니콘 성장 지원 | GIP</title>
+<meta name="description" content="세무·노무·법률·안전·자금·마케팅·해외까지 중소기업에 필요한 39개 서비스를 한곳에. 5단 성장 로드맵, 투자 준비 진단, 감사 물풍선까지 GIP 39개 홈이 CEO와 함께 성장합니다.">
 <meta property="og:type" content="website"><meta property="og:title" content="GIP 모멘텀 — 중소기업 지원 백화점">
-<meta property="og:description" content="중소기업에 필요한 32개 서비스를 한곳에서, 무료로 시작해 도약까지.">
+<meta property="og:description" content="중소기업에 필요한 39개 서비스를 한곳에서, 무료로 시작해 도약까지.">
 <meta property="og:url" content="https://www.gipax.kr/growth/"><meta property="og:image" content="https://baroapp.kr/brand/family/gip.webp"><meta property="og:site_name" content="GIP 지팍스">
 <meta name="theme-color" content="#0B192C">
 <link rel="canonical" href="https://www.gipax.kr/growth/">
@@ -163,9 +170,9 @@ H = f'''<!doctype html>
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="w">
-<span class="kick">GIP 32개 홈 · 중소기업 지원 백화점</span>
-<h1>사장님 혼자 다 찾아다니지 마세요.<br>필요한 32가지가 한곳에 있습니다.</h1>
-<p class="sub">세금·직원·계약·안전·자금·홍보·해외 진출까지, 작은 회사가 부딪히는 문제마다 따로 업체를 찾던 시간을 없앴습니다. 무료로 먼저 써 보고, 필요한 만큼만, 한 창구에서. 회사가 크는 만큼 GIP 32개 홈이 함께 다음 단계를 엽니다.</p>
+<span class="kick">GIP 39개 홈 · 중소기업 지원 백화점</span>
+<h1>사장님 혼자 다 찾아다니지 마세요.<br>필요한 39가지가 한곳에 있습니다.</h1>
+<p class="sub">세금·직원·계약·안전·자금·홍보·해외 진출까지, 작은 회사가 부딪히는 문제마다 따로 업체를 찾던 시간을 없앴습니다. 무료로 먼저 써 보고, 필요한 만큼만, 한 창구에서. 회사가 크는 만큼 GIP 39개 홈이 함께 다음 단계를 엽니다.</p>
 <div class="btns"><a class="btn" href="#road">우리 회사 성장 길 보기</a><a class="btn line" href="#invest">투자 준비 진단</a><a class="btn line" href="#balloon">감사 물풍선</a></div>
 </div></section>
 
@@ -178,7 +185,7 @@ H = f'''<!doctype html>
 </div></section>
 
 <section class="s" id="road"><div class="w">
-<h2>32개 홈 상품 5단 원형 시너지 로드맵</h2>
+<h2>39개 홈 상품 5단 원형 시너지 로드맵</h2>
 <p class="lead">가운데 GIP에서 바깥으로 갈수록 회사가 한 단계씩 자랍니다. 부채꼴 하나가 홈 하나이고, 칸 색이 진할수록 그 단계 상품이 많습니다. 칸이나 홈 이름을 누르면 오른쪽에 상품이 보입니다. 무료 상품 {FREE}개, 유료 상품 {TOTAL}개.</p>
 <ul class="lg">{legend}</ul>
 <div class="rm">{SVG}<aside class="rp" id="rp" aria-live="polite"><h3>홈을 골라 보세요</h3><p class="note">회사에 지금 필요한 단계의 칸을 누르면 그 단계에서 쓸 수 있는 상품이 나옵니다.</p></aside></div>
@@ -218,7 +225,7 @@ H = f'''<!doctype html>
 
 <section class="s bal" id="balloon"><div class="w">
 <h2>💧 감사 물풍선 — 도움이 됐다면 응원 한 방울</h2>
-<p class="lead">무료로 쓰신 진단·서식·도구가 회사에 도움이 됐다면, 물풍선으로 고마운 마음을 전해 주세요. 받은 물풍선은 32개 홈의 무료 상품을 더 좋게 만드는 데 먼저 씁니다.</p>
+<p class="lead">무료로 쓰신 진단·서식·도구가 회사에 도움이 됐다면, 물풍선으로 고마운 마음을 전해 주세요. 받은 물풍선은 39개 홈의 무료 상품을 더 좋게 만드는 데 먼저 씁니다.</p>
 <h3>물풍선 감사 선물 — 단계마다 하나씩 더해집니다</h3><div class="bls">{bal}</div><p class="note">감사 선물은 모두 디지털 자료(PDF)로, 결제 후 입력하신 이메일로 보내 드립니다. 위 단계 선물에는 아래 단계 선물이 모두 함께 들어갑니다. 성장 진단 리포트는 일반 경영 참고 자료이며 세무·노무·법률·투자 자문이 아닙니다.</p>
 <p class="disc">물풍선은 기부금이 아니라 응원 결제입니다(부가세 포함, 영수증·세금계산서 발행). 세법상 기부금 공제 대상이 아니며, 결제하지 않아도 모든 무료 상품은 그대로 쓰실 수 있습니다. 물풍선마다 감사 선물을 드립니다. 결제 후 7일 안에 요청하시면 전액 환불해 드립니다. 결제는 지팍스(GIPAX) 결제 센터에서 진행됩니다.</p>
 </div></section>
