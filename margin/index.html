@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남는장사 — 오른 원가는 단가에, 새는 고정비는 막고, 회원사끼리 서로 사 주기 | GIP</title>
+<meta name="description" content="납품대금 연동 계산(12월 3일부터 전기료·가스비 포함), 고정비 절감 진단(절감 없으면 0원), 중소기업끼리 서로 사 주는 거래 연결까지. 작은 회사의 남는 돈을 지키는 곳.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="남는장사 — 작은 회사의 남는 돈을 지키는 곳">
+<meta property="og:description" content="단가 연동 계산 · 고정비 절감 진단 · 서로사줘 거래 연결">
+<meta property="og:url" content="https://www.gipax.kr/margin/">
+<meta property="og:image" content="https://www.gipax.kr/margin/mark-512.png">
+<meta property="og:site_name" content="GIP 지팍스">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#14213D">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"남는장사","url":"https://www.gipax.kr/margin/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"납품대금 연동 계산, 고정비 절감 진단, 중소기업 간 거래 연결.","inLanguage":"ko","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"지팍스","url":"https://www.gipax.kr/","telephone":"02-783-3114"}}</script>
+<link rel="canonical" href="https://www.gipax.kr/margin/">
+<link rel="icon" type="image/png" href="mark.png?v=1"><link rel="apple-touch-icon" href="mark-180.png?v=1">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;900&display=swap">
+<style>
+:root{
+  --paper:#EEF2F4;   /* 장부 종이 */
+  --sheet:#FFFFFF;
+  --ink:#14213D;     /* 명세표 남색 잉크 */
+  --sub:#4B5870;
+  --rule:#2F5D8A;    /* 명세표 파란 괘선 */
+  --rule-l:#BFD0E0;
+  --seal:#C8102E;    /* 인감 빨강 */
+  --plus:#1F7A4D;    /* 남는 돈 */
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.75 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+a{color:var(--rule)}
+:focus-visible{outline:3px solid var(--seal);outline-offset:2px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+.serif{font-family:"Noto Serif KR",serif}
+
+/* 머리글 */
+header.top{background:var(--sheet);border-bottom:2px solid var(--ink)}
+header.top .w{display:flex;align-items:center;gap:16px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0}.brand span{min-width:0}
+.brand img{width:40px;height:40px}
+.brand b{display:block;font:900 21px/1.1 "Noto Serif KR",serif;letter-spacing:-.02em}
+.brand small{display:block;font-size:12px;color:var(--sub);line-height:1.2}
+nav.gnb{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+nav.gnb a{padding:8px 11px;border-radius:6px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600}
+nav.gnb a:hover{background:var(--paper)}
+@media (max-width:760px){nav.gnb{display:none}.brand small{white-space:normal}}
+
+/* 첫 화면 */
+.hero{padding:56px 0 40px}
+.hero .w{display:grid;grid-template-columns:1fr minmax(0,500px);gap:48px;align-items:start}
+.hero h1{margin:0 0 18px;font:900 clamp(34px,5vw,56px)/1.18 "Noto Serif KR",serif;letter-spacing:-.035em}
+.hero p.lead{margin:0 0 26px;font-size:18px;color:var(--sub);max-width:34em}
+.three{list-style:none;margin:0 0 28px;padding:0;border-top:1px solid var(--rule-l)}
+.three li{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule-l)}
+.three b{font-weight:700}
+.three span{color:var(--sub)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px "Pretendard Variable",Pretendard,sans-serif;text-decoration:none;border:2px solid var(--ink);cursor:pointer}
+.btn.p{background:var(--ink);color:#fff}.btn.p:hover{background:#0c1530}
+.btn.g{background:var(--sheet);color:var(--ink)}.btn.g:hover{background:var(--paper)}
+@media (max-width:900px){.hero .w{grid-template-columns:1fr;gap:32px}.hero{padding:36px 0 24px}}
+
+/* 명세표 */
+.slip{position:relative;background:var(--sheet);border:2px solid var(--rule);border-radius:4px;box-shadow:6px 6px 0 var(--rule-l)}
+.slip .st{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px;border-bottom:2px solid var(--rule)}
+.slip .st b{font:900 20px "Noto Serif KR",serif;letter-spacing:.3em;color:var(--rule)}
+.slip .st small{color:var(--sub);font-size:12.5px}
+.slip table{width:100%;border-collapse:collapse}
+.slip th,.slip td{border-bottom:1px solid var(--rule-l);padding:9px 14px;text-align:left;vertical-align:middle;font-size:15px}
+.slip th{width:48%;font-weight:600;color:var(--rule);background:#F6F9FC;border-right:1px solid var(--rule-l)}
+.slip td input{width:100%;border:0;border-bottom:1px dashed var(--rule-l);background:transparent;font:600 17px "Pretendard Variable",Pretendard,sans-serif;color:var(--ink);text-align:right;padding:4px 2px;font-variant-numeric:tabular-nums}
+.slip td input:focus{outline:none;border-bottom:2px solid var(--seal)}
+.slip td .u{display:inline-block;min-width:2em;color:var(--sub);font-size:13px;margin-left:6px}
+.slip .ip{display:flex;align-items:center}
+.slip tr.sum th,.slip tr.sum td{border-top:2px solid var(--rule);font-weight:700}
+.slip tr.sum td{text-align:right;font-size:19px}
+.slip tr.big td{font:900 26px "Noto Serif KR",serif;color:var(--plus);text-align:right}
+.slip .ft{padding:10px 14px;font-size:12.5px;color:var(--sub)}
+.seal{position:absolute;right:18px;bottom:62px;width:92px;height:92px;border:4px solid var(--seal);border-radius:10px;color:var(--seal);display:grid;place-items:center;text-align:center;font:900 19px/1.15 "Noto Serif KR",serif;transform:rotate(-9deg) scale(.6);opacity:0;pointer-events:none;mix-blend-mode:multiply;transition:opacity .25s,transform .25s}
+.seal.on{opacity:.9;transform:rotate(-9deg) scale(1)}
+.seal i{font-style:normal;display:block;font-size:11px;font-weight:600;font-family:"Pretendard Variable",Pretendard,sans-serif;margin-top:2px}
+
+/* 본문 구역 */
+section.blk{padding:64px 0;border-top:2px solid var(--ink)}
+section.blk:nth-of-type(even){background:var(--sheet)}
+.blk h2{margin:0 0 10px;font:900 clamp(26px,3.4vw,38px)/1.25 "Noto Serif KR",serif;letter-spacing:-.03em}
+.blk .intro{max-width:44em;color:var(--sub);margin:0 0 28px;font-size:17px}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:start}
+@media (max-width:900px){.cols{grid-template-columns:1fr;gap:28px}}
+.facts{margin:0;padding:0;list-style:none}
+.facts li{padding:14px 0 14px 18px;border-bottom:1px solid var(--rule-l);position:relative}
+.facts li:before{content:"";position:absolute;left:0;top:24px;width:8px;height:8px;background:var(--seal)}
+.facts small{display:block;color:var(--sub);font-size:13px}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule-l)}
+.steps li:before{content:counter(s);width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:900 17px "Noto Serif KR",serif}
+.note{font-size:13.5px;color:var(--sub);margin-top:14px}
+.offer{margin-top:24px;border:2px solid var(--ink);border-radius:4px;background:var(--sheet)}
+.offer div{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--rule-l)}
+.offer div:last-child{border-bottom:0}
+.offer b{display:block}.offer span{color:var(--sub);font-size:14px}
+.offer strong{font:900 18px "Noto Serif KR",serif;white-space:nowrap}
+.offer a{font-weight:700;font-size:14px}
+
+/* 고정비 장부 */
+.ledger{background:var(--sheet);border:2px solid var(--ink);border-radius:4px}
+.ledger .row{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--rule-l)}
+.ledger .row label{font-weight:600}
+.ledger .row small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.ledger input{width:100%;border:1px solid var(--rule-l);border-radius:4px;padding:8px 10px;font:600 16px "Pretendard Variable",Pretendard,sans-serif;text-align:right;color:var(--ink)}
+.ledger input:focus{outline:none;border-color:var(--seal);box-shadow:0 0 0 2px #f6d3d9}
+.ledger .tot{display:grid;grid-template-columns:1fr auto;padding:14px;font-weight:700;border-top:2px solid var(--ink)}
+.ledger .tot strong{font:900 22px "Noto Serif KR",serif}
+.check{margin-top:16px}
+.check h3{margin:0 0 8px;font-size:17px}
+.check ul{margin:0;padding-left:20px}
+.check li{margin:6px 0}
+.promise{position:relative;margin-top:24px;padding:20px 22px;border:2px dashed var(--seal);border-radius:4px;background:#FFF8F8}
+.promise h3{margin:0 0 6px;font:900 21px "Noto Serif KR",serif;color:var(--seal)}
+.promise p{margin:0}
+
+/* 서로사줘 */
+.board{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink);border-radius:4px;background:var(--sheet);overflow:hidden}
+.board > div{padding:18px}
+.board > div + div{border-left:2px solid var(--ink)}
+.board h3{margin:0 0 6px;font:900 22px "Noto Serif KR",serif}
+.board .sell h3{color:var(--rule)}.board .buy h3{color:var(--plus)}
+.board ul{margin:0;padding-left:18px;color:var(--sub)}
+@media (max-width:700px){.board{grid-template-columns:1fr}.board > div + div{border-left:0;border-top:2px solid var(--ink)}}
+form.reg{margin-top:22px;background:var(--sheet);border:2px solid var(--ink);border-radius:4px;padding:20px}
+form.reg h3{margin:0 0 12px;font-size:19px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+@media (max-width:700px){.fg{grid-template-columns:1fr}}
+.fg .full{grid-column:1/-1}
+form.reg label{display:block;font-weight:600;font-size:14.5px;margin-bottom:4px}
+form.reg input[type=text],form.reg input[type=email],form.reg input[type=tel],form.reg textarea,form.reg select{width:100%;border:1px solid #9fb3c8;border-radius:4px;padding:10px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;color:var(--ink);background:#fff}
+form.reg textarea{min-height:96px;resize:vertical}
+.fg > div{min-width:0}.seg{display:inline-flex;max-width:100%;border:2px solid var(--ink);border-radius:6px;overflow:hidden}@media (max-width:520px){.seg{display:flex}.seg label{flex:1;justify-content:center;padding:10px 8px;font-size:14px}}
+.seg label{margin:0;padding:10px 18px;cursor:pointer;font-weight:700;display:flex;align-items:center;gap:6px}
+.seg label + label{border-left:2px solid var(--ink)}
+.seg input{accent-color:var(--seal)}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--sub);margin:14px 0}
+.agree input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--ink)}
+.msg{margin-top:10px;font-weight:600}
+.msg.ok{color:var(--plus)}.msg.er{color:var(--seal)}
+
+/* 자주 묻는 질문 */
+.faq details{border-bottom:1px solid var(--rule-l);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:before{content:"+";display:inline-block;width:1.4em;color:var(--seal);font-weight:900}
+.faq details[open] summary:before{content:"–"}
+.faq p{margin:8px 0 0 1.4em;color:var(--sub)}
+
+footer.ft{border-top:2px solid var(--ink);background:var(--sheet);padding:28px 0 36px;font-size:13.5px;color:var(--sub);line-height:1.8}
+footer.ft b{color:var(--ink)}
+@media print{header.top,nav,.cta,form.reg{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800;line-height:1.4}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none;white-space:nowrap}@media(max-width:600px){#gip-hook39 .hk{padding:8px 64px 8px 12px;justify-content:flex-start}#gip-hook39 b{font-size:13px}}</style><div id="gip-hook39" role="note"><div class="hk"><b>12월 3일부터 전기료·가스비도 납품단가에 반영할 수 있습니다</b><a href="#link">내 단가 계산 →</a></div></div>
+
+<header class="top"><div class="w">
+  <a class="brand" href="/margin/" aria-label="남는장사 처음으로"><img src="mark.png?v=1" alt="" width="40" height="40"><span><b>남는장사</b><small>GIP 패밀리 · 작은 회사의 남는 돈 지키기</small></span></a>
+  <nav class="gnb" aria-label="주요 메뉴"><a href="#link">단가 지키기</a><a href="#save">새는 돈 막기</a><a href="#trade">서로사줘</a><a href="#fee">비용</a><a href="#faq">묻고 답하기</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero"><div class="w">
+  <div>
+    <h1>원가는 올랐는데<br>단가는 그대로라면</h1>
+    <p class="lead">남는장사는 오른 원가를 납품단가에 반영하도록 근거를 만들고, 매달 새는 고정비를 찾아 막고, 중소기업끼리 서로 사 주도록 연결합니다.</p>
+    <ul class="three">
+      <li><b>단가 지키기</b><span>원재료·에너지값 오른 만큼 납품대금 조정 근거 만들기</span></li>
+      <li><b>새는 돈 막기</b><span>전기·통신·카드 수수료 점검, 절감이 없으면 0원</span></li>
+      <li><b>서로사줘</b><span>GIP 32개 홈 회원사끼리 사고팔 상대 연결</span></li>
+    </ul>
+    <div class="cta"><a class="btn p" href="#link">내 단가 계산하기</a><a class="btn g" href="#save">고정비 진단하기</a></div>
+  </div>
+
+  <div class="slip" id="calc" aria-label="납품대금 연동 계산 명세표">
+    <div class="st"><b>연동 계산서</b><small>입력하면 바로 계산됩니다</small></div>
+    <table>
+      <tr><th scope="row"><label for="c-price">개당 납품단가</label></th><td><div class="ip"><input id="c-price" inputmode="numeric" value="12,000"><span class="u">원</span></div></td></tr>
+      <tr><th scope="row"><label for="c-qty">월 납품 수량</label></th><td><div class="ip"><input id="c-qty" inputmode="numeric" value="5,000"><span class="u">개</span></div></td></tr>
+      <tr><th scope="row"><label for="c-mat">단가 중 원재료 비중</label></th><td><div class="ip"><input id="c-mat" inputmode="decimal" value="40"><span class="u">%</span></div></td></tr>
+      <tr><th scope="row"><label for="c-matx">원재료값 변동률</label></th><td><div class="ip"><input id="c-matx" inputmode="decimal" value="15"><span class="u">%</span></div></td></tr>
+      <tr><th scope="row"><label for="c-en">단가 중 전기·가스비 비중</label></th><td><div class="ip"><input id="c-en" inputmode="decimal" value="8"><span class="u">%</span></div></td></tr>
+      <tr><th scope="row"><label for="c-enx">전기·가스비 변동률</label></th><td><div class="ip"><input id="c-enx" inputmode="decimal" value="10"><span class="u">%</span></div></td></tr>
+      <tr><th scope="row"><label for="c-share">약정 반영 비율</label></th><td><div class="ip"><input id="c-share" inputmode="decimal" value="100"><span class="u">%</span></div></td></tr>
+      <tr class="sum"><th scope="row">개당 조정액</th><td id="o-unit" aria-live="polite">-</td></tr>
+      <tr class="sum"><th scope="row">한 달 조정액</th><td id="o-month">-</td></tr>
+      <tr class="big"><th scope="row">1년이면</th><td id="o-year">-</td></tr>
+    </table>
+    <div class="seal" id="seal" aria-hidden="true">남는<br>장사<i>근거 확인</i></div>
+    <p class="ft">조정액 = 단가 × (원재료 비중 × 변동률 + 전기·가스비 비중 × 변동률) × 반영 비율. 실제 조정 방식과 기준은 거래 상대와 맺는 약정으로 정합니다.</p>
+  </div>
+</div></section>
+
+<section class="blk" id="link"><div class="w">
+  <h2>단가 지키기 — 오른 원가를 납품대금에</h2>
+  <p class="intro">원가가 오를 때마다 "말해 봐야 소용없다"며 혼자 감당해 왔다면, 이제는 법에 근거한 제도가 있습니다. 남는장사는 계산부터 약정서, 협상 자료까지 한 번에 준비합니다.</p>
+  <div class="cols">
+    <div>
+      <ul class="facts">
+        <li>납품대금 연동제는 주요 원재료 가격이 일정 수준 이상 오르내리면 그 변동분을 납품대금에 반영하도록 하는 제도입니다.<small>2023년 10월 시행 · 대·중소기업 상생협력 촉진에 관한 법률</small></li>
+        <li>2026년 12월 3일부터 전기료·가스비 같은 에너지경비도 연동 대상에 들어갔습니다. 주조·금형·용접처럼 에너지를 많이 쓰는 공정일수록 영향이 큽니다.<small>중소벤처기업부 발표(2026.12)</small></li>
+        <li>연동 여부와 방식은 거래하는 두 회사가 약정으로 정합니다. 그래서 내 원가 구조를 숫자로 보여 주는 준비가 협상의 출발점입니다.<small>국회예산정책처 나보포커스 제169호(2026.7)</small></li>
+      </ul>
+      <p class="note">정부 공식 안내와 모의 계산기: <a href="https://xn--jj0bw3cmvc3yat57dm5c403a.kr/" target="_blank" rel="noopener">납품대금연동제.kr</a></p>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><div><b>원가 구조 정리</b><br>품목별 원재료·전기·가스비 비중을 장부에서 뽑아 표로 만듭니다.</div></li>
+        <li><div><b>기준 지표 정하기</b><br>원재료 가격을 무엇으로 볼지(공식 시세·구매 단가) 근거를 정합니다.</div></li>
+        <li><div><b>약정서 초안</b><br>조정 요건·주기·계산식을 담은 연동 약정서 초안을 씁니다.</div></li>
+        <li><div><b>협상 자료</b><br>상대 회사 담당자가 내부 결재에 바로 쓸 수 있는 한 장 요약을 만듭니다.</div></li>
+        <li><div><b>매달 감시</b><br>가격이 기준을 넘으면 조정 요청서를 바로 낼 수 있게 알려 드립니다.</div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="offer" aria-label="단가 지키기 상품">
+    <div><p style="margin:0"><b>납품단가 연동 준비 패키지</b><span>원가 구조표 + 연동 약정서 초안 + 협상용 한 장 요약</span></p><p style="margin:0;text-align:right"><strong>319,000원</strong><br><a href="https://www.gipax.kr/pay/#MG-LINK">결제하기</a></p></div>
+    <div><p style="margin:0"><b>단가 감시 월 구독</b><span>주요 원재료·에너지 가격 월간 점검 + 조정 요청 시점 알림</span></p><p style="margin:0;text-align:right"><strong>53,900원</strong><br><a href="https://www.gipax.kr/pay/#MG-WATCH">결제하기</a></p></div>
+  </div>
+  <p class="note">가격은 부가세 포함입니다. 남는장사는 법률사무소가 아니며, 약정의 법적 검토가 필요하면 변호사 확인을 안내해 드립니다. 상대 회사의 단가 인상 수용을 약속하지 않습니다.</p>
+</div></section>
+
+<section class="blk" id="save"><div class="w">
+  <h2>새는 돈 막기 — 절감이 없으면 0원</h2>
+  <p class="intro">매달 자동으로 빠져나가는 돈은 한 번 정해 두면 몇 년씩 그대로입니다. 지난달 고지서 금액만 적어 보세요. 어디부터 볼지 바로 알려 드립니다.</p>
+  <div class="cols">
+    <div class="ledger" aria-label="월 고정비 장부">
+      <div class="row"><label for="f-elec">전기요금<small>계약전력·요금제가 실제 사용량에 맞는지</small></label><input id="f-elec" inputmode="numeric" placeholder="0" data-k="elec"></div>
+      <div class="row"><label for="f-gas">가스·연료비<small>사용 시간대·설비 효율</small></label><input id="f-gas" inputmode="numeric" placeholder="0" data-k="gas"></div>
+      <div class="row"><label for="f-tel">통신비<small>인터넷·전화·휴대폰 약정 만료 여부</small></label><input id="f-tel" inputmode="numeric" placeholder="0" data-k="tel"></div>
+      <div class="row"><label for="f-card">카드 결제 수수료<small>매출 구간별 우대 수수료율 해당 여부</small></label><input id="f-card" inputmode="numeric" placeholder="0" data-k="card"></div>
+      <div class="row"><label for="f-ins">보험료<small>중복 보장·사업장 변경 반영 여부</small></label><input id="f-ins" inputmode="numeric" placeholder="0" data-k="ins"></div>
+      <div class="row"><label for="f-rent">렌탈·리스<small>정수기·복합기·차량 계약 조건</small></label><input id="f-rent" inputmode="numeric" placeholder="0" data-k="rent"></div>
+      <div class="row"><label for="f-sub">각종 구독·회비<small>쓰지 않는 프로그램·서비스</small></label><input id="f-sub" inputmode="numeric" placeholder="0" data-k="sub"></div>
+      <div class="tot"><span>한 달 고정비 합계<br><small style="font-weight:400;color:var(--sub)">1년이면 <b id="f-year">0원</b></small></span><strong id="f-total">0원</strong></div>
+    </div>
+    <div>
+      <div class="check" id="f-check" aria-live="polite"><h3>먼저 볼 곳</h3><p style="margin:0;color:var(--sub)">금액을 적으면 큰 항목부터 점검 순서를 정해 드립니다.</p></div>
+      <div class="promise">
+        <h3>성과 보수 약속</h3>
+        <p>점검과 진단은 무료입니다. 실제 고지서로 확인된 절감액의 30%만 12개월 동안 받습니다. 절감이 없으면 0원입니다.</p>
+      </div>
+      <div class="cta" style="margin-top:16px"><a class="btn p" href="#ask" data-topic="고정비 절감 진단">무료 절감 진단 신청</a></div>
+    </div>
+  </div>
+  <p class="note">절감 금액은 고지서와 계약서를 본 뒤에만 말씀드립니다. 미리 "얼마 줄여 준다"고 약속하지 않습니다.</p>
+</div></section>
+
+<section class="blk" id="trade"><div class="w">
+  <h2>서로사줘 — 중소기업끼리 먼저 사 주기</h2>
+  <p class="intro">GIP 32개 홈을 찾는 회사들은 서로의 고객이자 거래처가 될 수 있습니다. 파는 것과 사는 것을 등록하면 담당자가 맞는 상대를 찾아 양쪽에 알려 드립니다.</p>
+  <div class="board">
+    <div class="sell"><h3>팝니다</h3><ul><li>만드는 제품·부품, 하는 서비스</li><li>남는 설비 가동 시간, 재고</li><li>공급 가능한 수량과 지역</li></ul></div>
+    <div class="buy"><h3>삽니다</h3><ul><li>정기적으로 사는 원자재·소모품</li><li>맡기고 싶은 가공·인쇄·포장·물류</li><li>필요한 시기와 예산 범위</li></ul></div>
+  </div>
+  <form class="reg" id="ask" novalidate>
+    <h3>등록·신청하기</h3>
+    <div class="fg">
+      <div class="full"><span style="display:block;font-weight:600;font-size:14.5px;margin-bottom:4px">신청 내용</span>
+        <div class="seg" role="radiogroup" aria-label="신청 내용">
+          <label><input type="radio" name="kind" value="팝니다" checked> 팝니다</label>
+          <label><input type="radio" name="kind" value="삽니다"> 삽니다</label>
+          <label><input type="radio" name="kind" value="상담"> 단가·절감 상담</label>
+        </div></div>
+      <div><label for="r-co">회사 이름</label><input type="text" id="r-co" name="company" autocomplete="organization" required></div>
+      <div><label for="r-ind">업종·지역</label><input type="text" id="r-ind" name="industry" placeholder="예: 금형 제조 · 경기 시흥"></div>
+      <div class="full"><label for="r-item">품목과 조건</label><textarea id="r-item" name="item" placeholder="예: 알루미늄 다이캐스팅 부품, 월 3만 개까지 공급 가능, 납기 2주" required></textarea></div>
+      <div><label for="r-name">담당자</label><input type="text" id="r-name" name="name" autocomplete="name" required></div>
+      <div><label for="r-tel">연락처(전화 또는 이메일)</label><input type="text" id="r-tel" name="contact" autocomplete="tel" required></div>
+    </div>
+    <label class="agree"><input type="checkbox" id="r-ok" required><span>연결과 상담을 위해 회사 이름·담당자·연락처·신청 내용을 받습니다. 상담이 끝나거나 요청하시면 지체 없이 지웁니다. 상대 회사에는 양쪽이 동의한 뒤에만 연락처를 전합니다.</span></label>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    <button class="btn p" type="submit">등록하기</button>
+    <p class="msg" id="r-msg" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section class="blk" id="fee"><div class="w">
+  <h2>비용은 결과가 날 때만</h2>
+  <p class="intro">남는장사의 원칙은 하나입니다. 회사에 돈이 남을 때 함께 나눕니다.</p>
+  <div class="offer">
+    <div><p style="margin:0"><b>연동 계산·고정비 진단·서로사줘 등록</b><span>이 페이지의 계산과 진단, 거래 등록</span></p><strong>무료</strong></div>
+    <div><p style="margin:0"><b>고정비 절감 대행</b><span>고지서로 확인된 절감액의 30%, 12개월</span></p><strong>절감 없으면 0원</strong></div>
+    <div><p style="margin:0"><b>서로사줘 거래 연결</b><span>거래가 성사된 금액의 3%(부가세 별도)</span></p><strong>성사 없으면 0원</strong></div>
+    <div><p style="margin:0"><b>납품단가 연동 준비 패키지</b><span>원가 구조표 + 약정서 초안 + 협상 요약</span></p><strong>319,000원</strong></div>
+    <div><p style="margin:0"><b>단가 감시 월 구독</b><span>월간 가격 점검 + 조정 시점 알림</span></p><strong>53,900원</strong></div>
+  </div>
+  <p class="note">고정 가격 상품은 부가세 포함입니다. 성과 보수는 계약서로 정하며, 절감·거래 금액은 고지서·세금계산서로 확인합니다.</p>
+</div></section>
+
+<section class="blk faq" id="faq"><div class="w">
+  <h2>묻고 답하기</h2>
+  <details><summary>우리 회사도 납품대금 연동제를 쓸 수 있나요?</summary><p>다른 회사의 주문을 받아 만들어 납품하는 수탁 거래라면 검토해 볼 수 있습니다. 연동 여부는 거래 상대와의 약정으로 정하므로, 먼저 위 계산서로 조정 규모를 확인하고 상담을 신청해 주세요. 정부 누리집의 안내도 함께 보시면 좋습니다.</p></details>
+  <details><summary>원청에 단가 이야기를 꺼내기가 부담됩니다.</summary><p>그래서 숫자와 공식 근거로 말하는 자료를 만듭니다. 감정이 아니라 원가 구조표와 약정 초안으로 이야기하면 상대 담당자도 내부 보고가 쉬워집니다.</p></details>
+  <details><summary>고정비 절감은 정말 절감이 없으면 무료인가요?</summary><p>네. 점검과 진단은 무료이고, 실제 고지서로 확인된 절감액이 있을 때만 그 30%를 12개월 동안 받습니다.</p></details>
+  <details><summary>서로사줘에 등록하면 바로 공개되나요?</summary><p>아니요. 등록 내용은 담당자만 봅니다. 맞는 상대를 찾으면 양쪽 동의를 받은 뒤에 서로 연락처를 전해 드립니다.</p></details>
+  <details><summary>문의는 어디로 하나요?</summary><p>대표전화 02-783-3114, 이메일 news@dailypress.co.kr 로 연락 주세요.</p></details>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+<b>남는장사</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+남는장사는 법률사무소·회계법인이 아닙니다. 화면의 계산은 일반 안내용이며, 실제 조정은 거래 당사자 간 약정과 전문가 확인이 필요합니다.
+</div></footer>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function num(v){v=String(v||'').replace(/[^0-9.\-]/g,'');var n=parseFloat(v);return isFinite(n)?n:0}
+  function won(n){n=Math.round(n);return (n<0?'-':'')+Math.abs(n).toLocaleString('ko-KR')+'원'}
+  function fmt(el){var c=el.value.replace(/[^0-9]/g,'');if(c==='')return;el.value=Number(c).toLocaleString('ko-KR')}
+  /* 연동 계산 */
+  var ids=['c-price','c-qty','c-mat','c-matx','c-en','c-enx','c-share'];
+  function calc(){
+    var p=num($('c-price').value),q=num($('c-qty').value),m=num($('c-mat').value)/100,mx=num($('c-matx').value)/100,e=num($('c-en').value)/100,ex=num($('c-enx').value)/100,s=num($('c-share').value)/100;
+    var unit=p*(m*mx+e*ex)*s, mon=unit*q, yr=mon*12;
+    $('o-unit').textContent=won(unit);$('o-month').textContent=won(mon);$('o-year').textContent=won(yr);
+    $('seal').classList.toggle('on',yr>0);
+  }
+  ids.forEach(function(i){var el=$(i);el.addEventListener('input',function(){if(i==='c-price'||i==='c-qty')fmt(el);calc()})});
+  calc();
+  /* 고정비 장부 */
+  var ITEMS={elec:['전기요금','계약전력이 최대 사용량보다 크게 잡혀 있지 않은지, 산업용·일반용 요금제가 맞는지 확인하세요. 한전 사이버지점에서 월별 사용량을 볼 수 있습니다.'],gas:['가스·연료비','사용 시간대와 오래된 설비(보일러·건조기)의 효율을 점검하고, 에너지 효율 개선 지원사업이 있는지 확인하세요.'],tel:['통신비','약정이 끝났는데 그대로 내고 있는 회선, 쓰지 않는 번호·부가서비스가 없는지 확인하세요.'],card:['카드 결제 수수료','연 매출 구간에 따라 영세·중소가맹점 우대 수수료율이 적용되는지 여신금융협회 조회로 확인하세요.'],ins:['보험료','같은 위험을 두 번 보장받는 계약, 사업장 이전·인원 변동이 반영되지 않은 계약이 없는지 보세요.'],rent:['렌탈·리스','만기 후 자동 연장된 계약, 실제 사용 대수보다 많은 장비가 없는지 확인하세요.'],sub:['각종 구독·회비','최근 3개월 아무도 쓰지 않은 프로그램·서비스부터 해지 후보로 표시하세요.']};
+  var fin=[].slice.call(document.querySelectorAll('.ledger input'));
+  function led(){
+    var t=0,arr=[];fin.forEach(function(el){var v=num(el.value);t+=v;if(v>0)arr.push([v,el.getAttribute('data-k')])});
+    $('f-total').textContent=won(t);$('f-year').textContent=won(t*12);
+    var box=$('f-check');
+    if(!arr.length){box.innerHTML='<h3>먼저 볼 곳</h3><p style="margin:0;color:var(--sub)">금액을 적으면 큰 항목부터 점검 순서를 정해 드립니다.</p>';return}
+    arr.sort(function(a,b){return b[0]-a[0]});
+    var h='<h3>먼저 볼 곳 — 금액이 큰 순서</h3><ul>';
+    arr.forEach(function(a){var it=ITEMS[a[1]];h+='<li><b>'+it[0]+' '+won(a[0])+'</b> — '+it[1]+'</li>'});
+    box.innerHTML=h+'</ul>';
+  }
+  fin.forEach(function(el){el.addEventListener('input',function(){fmt(el);led()})});
+  /* 신청 버튼 → 상담 선택 */
+  [].forEach.call(document.querySelectorAll('[data-topic]'),function(a){a.addEventListener('click',function(){var r=document.querySelector('input[name=kind][value="상담"]');if(r)r.checked=true;var t=$('r-item');if(t&&!t.value)t.value=a.getAttribute('data-topic')+' 신청: ';setTimeout(function(){t&&t.focus()},400)})});
+  /* 등록 */
+  var f=$('ask'),msg=$('r-msg');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();msg.className='msg';
+    if(f._honey.value)return;
+    var need=[['r-co','회사 이름'],['r-item','품목과 조건'],['r-name','담당자'],['r-tel','연락처']];
+    for(var i=0;i<need.length;i++){if(!$(need[i][0]).value.trim()){msg.className='msg er';msg.textContent=need[i][1]+' 칸을 채워 주세요.';$(need[i][0]).focus();return}}
+    if(!$('r-ok').checked){msg.className='msg er';msg.textContent='개인정보 수집 안내에 동의해 주세요.';$('r-ok').focus();return}
+    var kind=(f.querySelector('input[name=kind]:checked')||{}).value||'';
+    var data={_subject:'[GIP 접수][남는장사·'+(kind==='상담'?'단가·절감 상담':'서로사줘 '+kind)+'] '+$('r-co').value.trim(),_template:'table',_captcha:'false','신청 내용':kind,'회사 이름':$('r-co').value.trim(),'업종·지역':$('r-ind').value.trim(),'품목과 조건':$('r-item').value.trim(),'담당자':$('r-name').value.trim(),'연락처':$('r-tel').value.trim(),'접수 페이지':location.href};
+    var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='보내는 중';
+    fetch('https://formsubmit.co/ajax/chochanwoo7114@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){msg.className='msg ok';msg.textContent='등록했습니다. 영업일 기준 2일 안에 담당자가 연락드립니다.';f.reset()}else throw 0})
+      .catch(function(){msg.className='msg er';msg.textContent='보내지 못했습니다. 잠시 뒤 다시 누르시거나 02-783-3114로 전화 주세요.'})
+      .then(function(){b.disabled=false;b.textContent='등록하기'});
+  });
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+</body>
+</html>
