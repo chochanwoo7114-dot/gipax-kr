@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>평판도움 — 리뷰 하나에도 정성껏, 사장님 대신 답글 | GIP</title>
 <meta name="description" content="네이버 별점이 다시 보이는 지금, 리뷰 답글 초안 만들기, 불만 유형 정리, 리뷰 이벤트 법 점검까지. 작은 가게와 회사의 온라인 평판을 지킵니다.">
-<meta property="og:title" content="평판도움 — 리뷰 답글·평판 관리"><meta property="og:description" content="답글 초안 · 불만 유형 정리 · 리뷰 이벤트 점검"><meta property="og:url" content="https://www.gipax.kr/review/"><meta property="og:image" content="https://www.gipax.kr/review/mark-512.png"><meta property="og:type" content="website"><meta property="og:site_name" content="GIP 지팍스"><meta name="theme-color" content="#2B2D7C">
+<meta property="og:title" content="평판도움 — 리뷰 답글·평판 관리"><meta property="og:description" content="답글 초안 · 불만 유형 정리 · 리뷰 이벤트 점검"><meta property="og:url" content="https://www.gipax.kr/review/"><meta property="og:image" content="https://www.gipax.kr/review/mark-512.png"><meta property="og:type" content="website"><meta property="og:site_name" content="GIP 지팍스"><meta name="theme-color" content="#138F7F">
 <link rel="canonical" href="https://www.gipax.kr/review/">
-<link rel="icon" type="image/png" href="mark.png?v=1"><link rel="apple-touch-icon" href="mark-180.png?v=1">
+<link rel="icon" type="image/png" href="mark.png?v=3"><link rel="apple-touch-icon" href="mark-180.png?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--indigo:#2B2D7C;--star:#F5A524;--lilac:#EEF0FB;--ink:#1A1B3A;--sub:#5D6080;--line:#D9DCF0;--white:#fff;--bad:#C2410C}
+:root{--indigo:#138F7F;--star:#F86868;--lilac:#E7F4F2;--ink:#17263A;--sub:#56657A;--line:#D4E4E1;--white:#fff;--bad:#C2410C}
 *{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 body{margin:0;background:var(--white);color:var(--ink);font:400 16.5px/1.8 "Pretendard Variable",Pretendard,system-ui,sans-serif;word-break:keep-all}
 a{color:var(--indigo)}:focus-visible{outline:3px solid var(--star);outline-offset:2px}
@@ -37,7 +37,7 @@ nav.gnb{margin-left:auto;display:flex;gap:4px}nav.gnb a{color:var(--ink);text-de
 .stars{color:var(--star);letter-spacing:2px;font-size:16px}.stars .off{color:#D5D7E6}
 .bub p{margin:6px 0 0}
 .bub.me{background:var(--indigo);color:#fff;border-radius:22px 22px 6px 22px;margin-left:12%}
-.bub.me .who{color:#C9CBF0}
+.bub.me .who{color:#CFEDE8}
 @media (max-width:900px){.hero .w{grid-template-columns:1fr}}
 section.s{padding:64px 0}
 .s h2{margin:0 0 8px;font:800 clamp(28px,3.6vw,42px)/1.25 "Hahmlet",serif;letter-spacing:-.04em;color:var(--indigo)}
@@ -50,9 +50,9 @@ section.s{padding:64px 0}
 @media (max-width:900px){.maker{grid-template-columns:1fr}}
 .panel{background:var(--lilac);border-radius:22px;padding:22px}
 .panel label{display:block;font-weight:700;font-size:15px;margin:10px 0 4px}
-.panel textarea,.panel input,.panel select{width:100%;border:1px solid #BFC3E6;border-radius:14px;padding:11px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
+.panel textarea,.panel input,.panel select{width:100%;border:1px solid #B8D6D1;border-radius:14px;padding:11px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
 .panel textarea{min-height:120px}
-.rate{display:flex;gap:4px}.rate button{border:0;background:none;font-size:30px;line-height:1;color:#C7CAE3;cursor:pointer;padding:2px}.rate button.on{color:var(--star)}
+.rate{display:flex;gap:4px}.rate button{border:0;background:none;font-size:30px;line-height:1;color:#C3D3D0;cursor:pointer;padding:2px}.rate button.on{color:var(--star)}
 .out{background:#fff;border:2px solid var(--indigo);border-radius:22px;padding:20px;min-height:200px}
 .out h3{margin:0 0 6px;font:700 20px "Hahmlet",serif}
 .out pre{white-space:pre-wrap;font:500 16px/1.8 "Pretendard Variable",Pretendard,sans-serif;margin:10px 0}
@@ -63,23 +63,23 @@ section.s{padding:64px 0}
 .law b{font:700 19px "Hahmlet",serif}.law ul{margin:8px 0 0;padding-left:20px}
 @media (max-width:700px){.law{grid-template-columns:1fr}}
 .plan{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;background:var(--indigo);color:#fff;border-radius:24px;padding:26px}
-.plan strong{font:800 34px "Hahmlet",serif;color:var(--star)}.plan small{color:#C9CBF0}
+.plan strong{font:800 34px "Hahmlet",serif;color:var(--star)}.plan small{color:#CFEDE8}
 form.reg{background:var(--lilac);border-radius:22px;padding:24px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.fg .full{grid-column:1/-1}.fg>div{min-width:0}
 @media (max-width:700px){.fg{grid-template-columns:1fr}}
 form.reg label{display:block;font-weight:700;font-size:14.5px;margin-bottom:4px}
-form.reg input,form.reg textarea{width:100%;border:1px solid #BFC3E6;border-radius:12px;padding:10px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
+form.reg input,form.reg textarea{width:100%;border:1px solid #B8D6D1;border-radius:12px;padding:10px 12px;font:500 16px "Pretendard Variable",Pretendard,sans-serif;background:#fff;color:var(--ink)}
 .agree{display:flex;gap:8px;font-size:14px;color:var(--sub);margin:12px 0}.agree input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--indigo)}
 .gf-msg{margin-top:8px;font-weight:700}.gf-msg.ok{color:#15803D}.gf-msg.er{color:#B42318}
 .note{font-size:13.5px;color:var(--sub)}
-footer.ft{background:var(--ink);color:#B9BCDA;padding:28px 0 36px;font-size:13.5px;line-height:1.8}footer.ft a{color:#fff}footer.ft b{color:#fff}
+footer.ft{background:var(--ink);color:#B8C6C4;padding:28px 0 36px;font-size:13.5px;line-height:1.8}footer.ft a{color:#fff}footer.ft b{color:#fff}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
 <style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none}</style><div id="gip-hook39" role="note"><div class="hk"><b>네이버 별점이 다시 보입니다 — 답글이 곧 평판입니다</b><a href="#maker">답글 초안 만들기 →</a></div></div>
 <header class="top"><div class="w">
-  <a class="brand" href="/review/"><img src="mark.png?v=1" alt="" width="40" height="40"><span><b>평판도움</b><small>GIP 패밀리 · 리뷰 답글·평판 관리</small></span></a>
+  <a class="brand" href="/review/"><img src="mark.png?v=3" alt="" width="40" height="40"><span><b>평판도움</b><small>GIP 패밀리 · 리뷰 답글·평판 관리</small></span></a>
   <nav class="gnb" aria-label="주요 메뉴"><a href="#now">달라진 점</a><a href="#maker">답글 만들기</a><a href="#law">이벤트 점검</a><a href="#plan">대행</a></nav>
 </div></header>
 <main id="main">
