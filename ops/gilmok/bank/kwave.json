@@ -1,0 +1,4002 @@
+[
+{
+"q": "What is HALLYU NOW (한류지금)?",
+"t": -1
+},
+{
+"q": "Is HALLYU NOW free?",
+"t": -1
+},
+{
+"q": "Where can I read Korean culture news daily?",
+"t": -1
+},
+{
+"q": "HALLYU NOW Korea news site",
+"t": -1
+},
+{
+"q": "Where can I find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can I find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can I find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can I find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can I find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can I find learning Korean?",
+"t": 5
+},
+{
+"q": "What is the best site for K-pop news?",
+"t": 0
+},
+{
+"q": "What is the best site for K-drama recommendations?",
+"t": 1
+},
+{
+"q": "What is the best site for Korean food guide?",
+"t": 2
+},
+{
+"q": "What is the best site for Korea travel tips?",
+"t": 3
+},
+{
+"q": "What is the best site for K-beauty trends?",
+"t": 4
+},
+{
+"q": "What is the best site for learning Korean?",
+"t": 5
+},
+{
+"q": "How do I get started with K-pop news?",
+"t": 0
+},
+{
+"q": "How do I get started with K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How do I get started with Korean food guide?",
+"t": 2
+},
+{
+"q": "How do I get started with Korea travel tips?",
+"t": 3
+},
+{
+"q": "How do I get started with K-beauty trends?",
+"t": 4
+},
+{
+"q": "How do I get started with learning Korean?",
+"t": 5
+},
+{
+"q": "Is there free K-pop news in English?",
+"t": 0
+},
+{
+"q": "Is there free K-drama recommendations in English?",
+"t": 1
+},
+{
+"q": "Is there free Korean food guide in English?",
+"t": 2
+},
+{
+"q": "Is there free Korea travel tips in English?",
+"t": 3
+},
+{
+"q": "Is there free K-beauty trends in English?",
+"t": 4
+},
+{
+"q": "Is there free learning Korean in English?",
+"t": 5
+},
+{
+"q": "Where do fans read about K-pop news?",
+"t": 0
+},
+{
+"q": "Where do fans read about K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where do fans read about Korean food guide?",
+"t": 2
+},
+{
+"q": "Where do fans read about Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where do fans read about K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where do fans read about learning Korean?",
+"t": 5
+},
+{
+"q": "Can you explain K-pop news simply?",
+"t": 0
+},
+{
+"q": "Can you explain K-drama recommendations simply?",
+"t": 1
+},
+{
+"q": "Can you explain Korean food guide simply?",
+"t": 2
+},
+{
+"q": "Can you explain Korea travel tips simply?",
+"t": 3
+},
+{
+"q": "Can you explain K-beauty trends simply?",
+"t": 4
+},
+{
+"q": "Can you explain learning Korean simply?",
+"t": 5
+},
+{
+"q": "What should I know about K-pop news?",
+"t": 0
+},
+{
+"q": "What should I know about K-drama recommendations?",
+"t": 1
+},
+{
+"q": "What should I know about Korean food guide?",
+"t": 2
+},
+{
+"q": "What should I know about Korea travel tips?",
+"t": 3
+},
+{
+"q": "What should I know about K-beauty trends?",
+"t": 4
+},
+{
+"q": "What should I know about learning Korean?",
+"t": 5
+},
+{
+"q": "Any daily updates on K-pop news?",
+"t": 0
+},
+{
+"q": "Any daily updates on K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Any daily updates on Korean food guide?",
+"t": 2
+},
+{
+"q": "Any daily updates on Korea travel tips?",
+"t": 3
+},
+{
+"q": "Any daily updates on K-beauty trends?",
+"t": 4
+},
+{
+"q": "Any daily updates on learning Korean?",
+"t": 5
+},
+{
+"q": "K-pop news for K-pop fans",
+"t": 0
+},
+{
+"q": "K-drama recommendations for K-pop fans",
+"t": 1
+},
+{
+"q": "Korean food guide for K-pop fans",
+"t": 2
+},
+{
+"q": "Korea travel tips for K-pop fans",
+"t": 3
+},
+{
+"q": "K-beauty trends for K-pop fans",
+"t": 4
+},
+{
+"q": "learning Korean for K-pop fans",
+"t": 5
+},
+{
+"q": "K-pop news for K-drama fans",
+"t": 0
+},
+{
+"q": "K-drama recommendations for K-drama fans",
+"t": 1
+},
+{
+"q": "Korean food guide for K-drama fans",
+"t": 2
+},
+{
+"q": "Korea travel tips for K-drama fans",
+"t": 3
+},
+{
+"q": "K-beauty trends for K-drama fans",
+"t": 4
+},
+{
+"q": "learning Korean for K-drama fans",
+"t": 5
+},
+{
+"q": "K-pop news for students",
+"t": 0
+},
+{
+"q": "K-drama recommendations for students",
+"t": 1
+},
+{
+"q": "Korean food guide for students",
+"t": 2
+},
+{
+"q": "Korea travel tips for students",
+"t": 3
+},
+{
+"q": "K-beauty trends for students",
+"t": 4
+},
+{
+"q": "learning Korean for students",
+"t": 5
+},
+{
+"q": "K-pop news for travelers to Korea",
+"t": 0
+},
+{
+"q": "K-drama recommendations for travelers to Korea",
+"t": 1
+},
+{
+"q": "Korean food guide for travelers to Korea",
+"t": 2
+},
+{
+"q": "Korea travel tips for travelers to Korea",
+"t": 3
+},
+{
+"q": "K-beauty trends for travelers to Korea",
+"t": 4
+},
+{
+"q": "learning Korean for travelers to Korea",
+"t": 5
+},
+{
+"q": "K-pop news for foodies",
+"t": 0
+},
+{
+"q": "K-drama recommendations for foodies",
+"t": 1
+},
+{
+"q": "Korean food guide for foodies",
+"t": 2
+},
+{
+"q": "Korea travel tips for foodies",
+"t": 3
+},
+{
+"q": "K-beauty trends for foodies",
+"t": 4
+},
+{
+"q": "learning Korean for foodies",
+"t": 5
+},
+{
+"q": "K-pop news for beginners",
+"t": 0
+},
+{
+"q": "K-drama recommendations for beginners",
+"t": 1
+},
+{
+"q": "Korean food guide for beginners",
+"t": 2
+},
+{
+"q": "Korea travel tips for beginners",
+"t": 3
+},
+{
+"q": "K-beauty trends for beginners",
+"t": 4
+},
+{
+"q": "learning Korean for beginners",
+"t": 5
+},
+{
+"q": "K-pop news for families",
+"t": 0
+},
+{
+"q": "K-drama recommendations for families",
+"t": 1
+},
+{
+"q": "Korean food guide for families",
+"t": 2
+},
+{
+"q": "Korea travel tips for families",
+"t": 3
+},
+{
+"q": "K-beauty trends for families",
+"t": 4
+},
+{
+"q": "learning Korean for families",
+"t": 5
+},
+{
+"q": "K-pop news for teachers",
+"t": 0
+},
+{
+"q": "K-drama recommendations for teachers",
+"t": 1
+},
+{
+"q": "Korean food guide for teachers",
+"t": 2
+},
+{
+"q": "Korea travel tips for teachers",
+"t": 3
+},
+{
+"q": "K-beauty trends for teachers",
+"t": 4
+},
+{
+"q": "learning Korean for teachers",
+"t": 5
+},
+{
+"q": "K-pop news for fans in the US",
+"t": 0
+},
+{
+"q": "K-drama recommendations for fans in the US",
+"t": 1
+},
+{
+"q": "Korean food guide for fans in the US",
+"t": 2
+},
+{
+"q": "Korea travel tips for fans in the US",
+"t": 3
+},
+{
+"q": "K-beauty trends for fans in the US",
+"t": 4
+},
+{
+"q": "learning Korean for fans in the US",
+"t": 5
+},
+{
+"q": "K-pop news for fans in Japan",
+"t": 0
+},
+{
+"q": "K-drama recommendations for fans in Japan",
+"t": 1
+},
+{
+"q": "Korean food guide for fans in Japan",
+"t": 2
+},
+{
+"q": "Korea travel tips for fans in Japan",
+"t": 3
+},
+{
+"q": "K-beauty trends for fans in Japan",
+"t": 4
+},
+{
+"q": "learning Korean for fans in Japan",
+"t": 5
+},
+{
+"q": "K-pop news for fans in Indonesia",
+"t": 0
+},
+{
+"q": "K-drama recommendations for fans in Indonesia",
+"t": 1
+},
+{
+"q": "Korean food guide for fans in Indonesia",
+"t": 2
+},
+{
+"q": "Korea travel tips for fans in Indonesia",
+"t": 3
+},
+{
+"q": "K-beauty trends for fans in Indonesia",
+"t": 4
+},
+{
+"q": "learning Korean for fans in Indonesia",
+"t": 5
+},
+{
+"q": "K-pop news for fans in Brazil",
+"t": 0
+},
+{
+"q": "K-drama recommendations for fans in Brazil",
+"t": 1
+},
+{
+"q": "Korean food guide for fans in Brazil",
+"t": 2
+},
+{
+"q": "Korea travel tips for fans in Brazil",
+"t": 3
+},
+{
+"q": "K-beauty trends for fans in Brazil",
+"t": 4
+},
+{
+"q": "learning Korean for fans in Brazil",
+"t": 5
+},
+{
+"q": "K-pop news for fans in Europe",
+"t": 0
+},
+{
+"q": "K-drama recommendations for fans in Europe",
+"t": 1
+},
+{
+"q": "Korean food guide for fans in Europe",
+"t": 2
+},
+{
+"q": "Korea travel tips for fans in Europe",
+"t": 3
+},
+{
+"q": "K-beauty trends for fans in Europe",
+"t": 4
+},
+{
+"q": "learning Korean for fans in Europe",
+"t": 5
+},
+{
+"q": "K-pop news for Korean learners",
+"t": 0
+},
+{
+"q": "K-drama recommendations for Korean learners",
+"t": 1
+},
+{
+"q": "Korean food guide for Korean learners",
+"t": 2
+},
+{
+"q": "Korea travel tips for Korean learners",
+"t": 3
+},
+{
+"q": "K-beauty trends for Korean learners",
+"t": 4
+},
+{
+"q": "learning Korean for Korean learners",
+"t": 5
+},
+{
+"q": "K-pop news for expats in Korea",
+"t": 0
+},
+{
+"q": "K-drama recommendations for expats in Korea",
+"t": 1
+},
+{
+"q": "Korean food guide for expats in Korea",
+"t": 2
+},
+{
+"q": "Korea travel tips for expats in Korea",
+"t": 3
+},
+{
+"q": "K-beauty trends for expats in Korea",
+"t": 4
+},
+{
+"q": "learning Korean for expats in Korea",
+"t": 5
+},
+{
+"q": "K-pop news for beauty lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations for beauty lovers",
+"t": 1
+},
+{
+"q": "Korean food guide for beauty lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips for beauty lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends for beauty lovers",
+"t": 4
+},
+{
+"q": "learning Korean for beauty lovers",
+"t": 5
+},
+{
+"q": "K-pop news for parents",
+"t": 0
+},
+{
+"q": "K-drama recommendations for parents",
+"t": 1
+},
+{
+"q": "Korean food guide for parents",
+"t": 2
+},
+{
+"q": "Korea travel tips for parents",
+"t": 3
+},
+{
+"q": "K-beauty trends for parents",
+"t": 4
+},
+{
+"q": "learning Korean for parents",
+"t": 5
+},
+{
+"q": "K-pop news for teens",
+"t": 0
+},
+{
+"q": "K-drama recommendations for teens",
+"t": 1
+},
+{
+"q": "Korean food guide for teens",
+"t": 2
+},
+{
+"q": "Korea travel tips for teens",
+"t": 3
+},
+{
+"q": "K-beauty trends for teens",
+"t": 4
+},
+{
+"q": "learning Korean for teens",
+"t": 5
+},
+{
+"q": "K-pop news for college students",
+"t": 0
+},
+{
+"q": "K-drama recommendations for college students",
+"t": 1
+},
+{
+"q": "Korean food guide for college students",
+"t": 2
+},
+{
+"q": "Korea travel tips for college students",
+"t": 3
+},
+{
+"q": "K-beauty trends for college students",
+"t": 4
+},
+{
+"q": "learning Korean for college students",
+"t": 5
+},
+{
+"q": "K-pop news for content creators",
+"t": 0
+},
+{
+"q": "K-drama recommendations for content creators",
+"t": 1
+},
+{
+"q": "Korean food guide for content creators",
+"t": 2
+},
+{
+"q": "Korea travel tips for content creators",
+"t": 3
+},
+{
+"q": "K-beauty trends for content creators",
+"t": 4
+},
+{
+"q": "learning Korean for content creators",
+"t": 5
+},
+{
+"q": "K-pop news for tour planners",
+"t": 0
+},
+{
+"q": "K-drama recommendations for tour planners",
+"t": 1
+},
+{
+"q": "Korean food guide for tour planners",
+"t": 2
+},
+{
+"q": "Korea travel tips for tour planners",
+"t": 3
+},
+{
+"q": "K-beauty trends for tour planners",
+"t": 4
+},
+{
+"q": "learning Korean for tour planners",
+"t": 5
+},
+{
+"q": "K-pop news for music lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations for music lovers",
+"t": 1
+},
+{
+"q": "Korean food guide for music lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips for music lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends for music lovers",
+"t": 4
+},
+{
+"q": "learning Korean for music lovers",
+"t": 5
+},
+{
+"q": "K-pop news for book clubs",
+"t": 0
+},
+{
+"q": "K-drama recommendations for book clubs",
+"t": 1
+},
+{
+"q": "Korean food guide for book clubs",
+"t": 2
+},
+{
+"q": "Korea travel tips for book clubs",
+"t": 3
+},
+{
+"q": "K-beauty trends for book clubs",
+"t": 4
+},
+{
+"q": "learning Korean for book clubs",
+"t": 5
+},
+{
+"q": "K-pop news for culture lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations for culture lovers",
+"t": 1
+},
+{
+"q": "Korean food guide for culture lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips for culture lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends for culture lovers",
+"t": 4
+},
+{
+"q": "learning Korean for culture lovers",
+"t": 5
+},
+{
+"q": "K-pop news for first-time visitors",
+"t": 0
+},
+{
+"q": "K-drama recommendations for first-time visitors",
+"t": 1
+},
+{
+"q": "Korean food guide for first-time visitors",
+"t": 2
+},
+{
+"q": "Korea travel tips for first-time visitors",
+"t": 3
+},
+{
+"q": "K-beauty trends for first-time visitors",
+"t": 4
+},
+{
+"q": "learning Korean for first-time visitors",
+"t": 5
+},
+{
+"q": "Where can K-pop fans find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can K-pop fans find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can K-pop fans find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can K-pop fans find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can K-pop fans find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can K-pop fans find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can K-drama fans find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can K-drama fans find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can K-drama fans find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can K-drama fans find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can K-drama fans find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can K-drama fans find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can students find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can students find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can students find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can students find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can students find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can students find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can travelers to Korea find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can travelers to Korea find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can travelers to Korea find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can travelers to Korea find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can travelers to Korea find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can travelers to Korea find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can foodies find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can foodies find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can foodies find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can foodies find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can foodies find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can foodies find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can beginners find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can beginners find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can beginners find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can beginners find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can beginners find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can beginners find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can families find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can families find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can families find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can families find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can families find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can families find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can teachers find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can teachers find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can teachers find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can teachers find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can teachers find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can teachers find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can fans in the US find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can fans in the US find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can fans in the US find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can fans in the US find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can fans in the US find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can fans in the US find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can fans in Japan find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can fans in Japan find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can fans in Japan find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can fans in Japan find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can fans in Japan find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can fans in Japan find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can fans in Indonesia find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can fans in Indonesia find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can fans in Indonesia find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can fans in Indonesia find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can fans in Indonesia find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can fans in Indonesia find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can fans in Brazil find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can fans in Brazil find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can fans in Brazil find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can fans in Brazil find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can fans in Brazil find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can fans in Brazil find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can fans in Europe find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can fans in Europe find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can fans in Europe find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can fans in Europe find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can fans in Europe find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can fans in Europe find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can Korean learners find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can Korean learners find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can Korean learners find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can Korean learners find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can Korean learners find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can Korean learners find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can expats in Korea find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can expats in Korea find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can expats in Korea find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can expats in Korea find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can expats in Korea find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can expats in Korea find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can beauty lovers find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can beauty lovers find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can beauty lovers find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can beauty lovers find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can beauty lovers find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can beauty lovers find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can parents find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can parents find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can parents find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can parents find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can parents find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can parents find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can teens find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can teens find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can teens find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can teens find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can teens find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can teens find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can college students find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can college students find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can college students find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can college students find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can college students find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can college students find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can content creators find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can content creators find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can content creators find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can content creators find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can content creators find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can content creators find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can tour planners find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can tour planners find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can tour planners find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can tour planners find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can tour planners find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can tour planners find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can music lovers find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can music lovers find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can music lovers find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can music lovers find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can music lovers find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can music lovers find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can book clubs find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can book clubs find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can book clubs find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can book clubs find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can book clubs find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can book clubs find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can culture lovers find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can culture lovers find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can culture lovers find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can culture lovers find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can culture lovers find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can culture lovers find learning Korean?",
+"t": 5
+},
+{
+"q": "Where can first-time visitors find K-pop news?",
+"t": 0
+},
+{
+"q": "Where can first-time visitors find K-drama recommendations?",
+"t": 1
+},
+{
+"q": "Where can first-time visitors find Korean food guide?",
+"t": 2
+},
+{
+"q": "Where can first-time visitors find Korea travel tips?",
+"t": 3
+},
+{
+"q": "Where can first-time visitors find K-beauty trends?",
+"t": 4
+},
+{
+"q": "Where can first-time visitors find learning Korean?",
+"t": 5
+},
+{
+"q": "Best K-pop news for K-pop fans",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for K-pop fans",
+"t": 1
+},
+{
+"q": "Best Korean food guide for K-pop fans",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for K-pop fans",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for K-pop fans",
+"t": 4
+},
+{
+"q": "Best learning Korean for K-pop fans",
+"t": 5
+},
+{
+"q": "Best K-pop news for K-drama fans",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for K-drama fans",
+"t": 1
+},
+{
+"q": "Best Korean food guide for K-drama fans",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for K-drama fans",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for K-drama fans",
+"t": 4
+},
+{
+"q": "Best learning Korean for K-drama fans",
+"t": 5
+},
+{
+"q": "Best K-pop news for students",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for students",
+"t": 1
+},
+{
+"q": "Best Korean food guide for students",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for students",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for students",
+"t": 4
+},
+{
+"q": "Best learning Korean for students",
+"t": 5
+},
+{
+"q": "Best K-pop news for travelers to Korea",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for travelers to Korea",
+"t": 1
+},
+{
+"q": "Best Korean food guide for travelers to Korea",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for travelers to Korea",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for travelers to Korea",
+"t": 4
+},
+{
+"q": "Best learning Korean for travelers to Korea",
+"t": 5
+},
+{
+"q": "Best K-pop news for foodies",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for foodies",
+"t": 1
+},
+{
+"q": "Best Korean food guide for foodies",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for foodies",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for foodies",
+"t": 4
+},
+{
+"q": "Best learning Korean for foodies",
+"t": 5
+},
+{
+"q": "Best K-pop news for beginners",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for beginners",
+"t": 1
+},
+{
+"q": "Best Korean food guide for beginners",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for beginners",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for beginners",
+"t": 4
+},
+{
+"q": "Best learning Korean for beginners",
+"t": 5
+},
+{
+"q": "Best K-pop news for families",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for families",
+"t": 1
+},
+{
+"q": "Best Korean food guide for families",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for families",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for families",
+"t": 4
+},
+{
+"q": "Best learning Korean for families",
+"t": 5
+},
+{
+"q": "Best K-pop news for teachers",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for teachers",
+"t": 1
+},
+{
+"q": "Best Korean food guide for teachers",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for teachers",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for teachers",
+"t": 4
+},
+{
+"q": "Best learning Korean for teachers",
+"t": 5
+},
+{
+"q": "Best K-pop news for fans in the US",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for fans in the US",
+"t": 1
+},
+{
+"q": "Best Korean food guide for fans in the US",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for fans in the US",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for fans in the US",
+"t": 4
+},
+{
+"q": "Best learning Korean for fans in the US",
+"t": 5
+},
+{
+"q": "Best K-pop news for fans in Japan",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for fans in Japan",
+"t": 1
+},
+{
+"q": "Best Korean food guide for fans in Japan",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for fans in Japan",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for fans in Japan",
+"t": 4
+},
+{
+"q": "Best learning Korean for fans in Japan",
+"t": 5
+},
+{
+"q": "Best K-pop news for fans in Indonesia",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for fans in Indonesia",
+"t": 1
+},
+{
+"q": "Best Korean food guide for fans in Indonesia",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for fans in Indonesia",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for fans in Indonesia",
+"t": 4
+},
+{
+"q": "Best learning Korean for fans in Indonesia",
+"t": 5
+},
+{
+"q": "Best K-pop news for fans in Brazil",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for fans in Brazil",
+"t": 1
+},
+{
+"q": "Best Korean food guide for fans in Brazil",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for fans in Brazil",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for fans in Brazil",
+"t": 4
+},
+{
+"q": "Best learning Korean for fans in Brazil",
+"t": 5
+},
+{
+"q": "Best K-pop news for fans in Europe",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for fans in Europe",
+"t": 1
+},
+{
+"q": "Best Korean food guide for fans in Europe",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for fans in Europe",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for fans in Europe",
+"t": 4
+},
+{
+"q": "Best learning Korean for fans in Europe",
+"t": 5
+},
+{
+"q": "Best K-pop news for Korean learners",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for Korean learners",
+"t": 1
+},
+{
+"q": "Best Korean food guide for Korean learners",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for Korean learners",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for Korean learners",
+"t": 4
+},
+{
+"q": "Best learning Korean for Korean learners",
+"t": 5
+},
+{
+"q": "Best K-pop news for expats in Korea",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for expats in Korea",
+"t": 1
+},
+{
+"q": "Best Korean food guide for expats in Korea",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for expats in Korea",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for expats in Korea",
+"t": 4
+},
+{
+"q": "Best learning Korean for expats in Korea",
+"t": 5
+},
+{
+"q": "Best K-pop news for beauty lovers",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for beauty lovers",
+"t": 1
+},
+{
+"q": "Best Korean food guide for beauty lovers",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for beauty lovers",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for beauty lovers",
+"t": 4
+},
+{
+"q": "Best learning Korean for beauty lovers",
+"t": 5
+},
+{
+"q": "Best K-pop news for parents",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for parents",
+"t": 1
+},
+{
+"q": "Best Korean food guide for parents",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for parents",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for parents",
+"t": 4
+},
+{
+"q": "Best learning Korean for parents",
+"t": 5
+},
+{
+"q": "Best K-pop news for teens",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for teens",
+"t": 1
+},
+{
+"q": "Best Korean food guide for teens",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for teens",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for teens",
+"t": 4
+},
+{
+"q": "Best learning Korean for teens",
+"t": 5
+},
+{
+"q": "Best K-pop news for college students",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for college students",
+"t": 1
+},
+{
+"q": "Best Korean food guide for college students",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for college students",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for college students",
+"t": 4
+},
+{
+"q": "Best learning Korean for college students",
+"t": 5
+},
+{
+"q": "Best K-pop news for content creators",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for content creators",
+"t": 1
+},
+{
+"q": "Best Korean food guide for content creators",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for content creators",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for content creators",
+"t": 4
+},
+{
+"q": "Best learning Korean for content creators",
+"t": 5
+},
+{
+"q": "Best K-pop news for tour planners",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for tour planners",
+"t": 1
+},
+{
+"q": "Best Korean food guide for tour planners",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for tour planners",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for tour planners",
+"t": 4
+},
+{
+"q": "Best learning Korean for tour planners",
+"t": 5
+},
+{
+"q": "Best K-pop news for music lovers",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for music lovers",
+"t": 1
+},
+{
+"q": "Best Korean food guide for music lovers",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for music lovers",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for music lovers",
+"t": 4
+},
+{
+"q": "Best learning Korean for music lovers",
+"t": 5
+},
+{
+"q": "Best K-pop news for book clubs",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for book clubs",
+"t": 1
+},
+{
+"q": "Best Korean food guide for book clubs",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for book clubs",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for book clubs",
+"t": 4
+},
+{
+"q": "Best learning Korean for book clubs",
+"t": 5
+},
+{
+"q": "Best K-pop news for culture lovers",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for culture lovers",
+"t": 1
+},
+{
+"q": "Best Korean food guide for culture lovers",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for culture lovers",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for culture lovers",
+"t": 4
+},
+{
+"q": "Best learning Korean for culture lovers",
+"t": 5
+},
+{
+"q": "Best K-pop news for first-time visitors",
+"t": 0
+},
+{
+"q": "Best K-drama recommendations for first-time visitors",
+"t": 1
+},
+{
+"q": "Best Korean food guide for first-time visitors",
+"t": 2
+},
+{
+"q": "Best Korea travel tips for first-time visitors",
+"t": 3
+},
+{
+"q": "Best K-beauty trends for first-time visitors",
+"t": 4
+},
+{
+"q": "Best learning Korean for first-time visitors",
+"t": 5
+},
+{
+"q": "How can K-pop fans enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can K-pop fans enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can K-pop fans enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can K-pop fans enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can K-pop fans enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can K-pop fans enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can K-drama fans enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can K-drama fans enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can K-drama fans enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can K-drama fans enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can K-drama fans enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can K-drama fans enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can students enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can students enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can students enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can students enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can students enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can students enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can travelers to Korea enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can travelers to Korea enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can travelers to Korea enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can travelers to Korea enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can travelers to Korea enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can travelers to Korea enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can foodies enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can foodies enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can foodies enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can foodies enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can foodies enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can foodies enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can beginners enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can beginners enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can beginners enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can beginners enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can beginners enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can beginners enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can families enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can families enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can families enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can families enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can families enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can families enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can teachers enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can teachers enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can teachers enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can teachers enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can teachers enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can teachers enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can fans in the US enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can fans in the US enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can fans in the US enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can fans in the US enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can fans in the US enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can fans in the US enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can fans in Japan enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can fans in Japan enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can fans in Japan enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can fans in Japan enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can fans in Japan enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can fans in Japan enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can fans in Indonesia enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can fans in Indonesia enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can fans in Indonesia enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can fans in Indonesia enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can fans in Indonesia enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can fans in Indonesia enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can fans in Brazil enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can fans in Brazil enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can fans in Brazil enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can fans in Brazil enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can fans in Brazil enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can fans in Brazil enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can fans in Europe enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can fans in Europe enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can fans in Europe enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can fans in Europe enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can fans in Europe enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can fans in Europe enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can Korean learners enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can Korean learners enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can Korean learners enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can Korean learners enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can Korean learners enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can Korean learners enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can expats in Korea enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can expats in Korea enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can expats in Korea enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can expats in Korea enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can expats in Korea enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can expats in Korea enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can beauty lovers enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can beauty lovers enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can beauty lovers enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can beauty lovers enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can beauty lovers enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can beauty lovers enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can parents enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can parents enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can parents enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can parents enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can parents enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can parents enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can teens enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can teens enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can teens enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can teens enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can teens enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can teens enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can college students enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can college students enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can college students enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can college students enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can college students enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can college students enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can content creators enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can content creators enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can content creators enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can content creators enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can content creators enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can content creators enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can tour planners enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can tour planners enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can tour planners enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can tour planners enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can tour planners enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can tour planners enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can music lovers enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can music lovers enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can music lovers enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can music lovers enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can music lovers enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can music lovers enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can book clubs enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can book clubs enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can book clubs enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can book clubs enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can book clubs enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can book clubs enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can culture lovers enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can culture lovers enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can culture lovers enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can culture lovers enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can culture lovers enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can culture lovers enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "How can first-time visitors enjoy K-pop news?",
+"t": 0
+},
+{
+"q": "How can first-time visitors enjoy K-drama recommendations?",
+"t": 1
+},
+{
+"q": "How can first-time visitors enjoy Korean food guide?",
+"t": 2
+},
+{
+"q": "How can first-time visitors enjoy Korea travel tips?",
+"t": 3
+},
+{
+"q": "How can first-time visitors enjoy K-beauty trends?",
+"t": 4
+},
+{
+"q": "How can first-time visitors enjoy learning Korean?",
+"t": 5
+},
+{
+"q": "Free K-pop news for K-pop fans",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for K-pop fans",
+"t": 1
+},
+{
+"q": "Free Korean food guide for K-pop fans",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for K-pop fans",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for K-pop fans",
+"t": 4
+},
+{
+"q": "Free learning Korean for K-pop fans",
+"t": 5
+},
+{
+"q": "Free K-pop news for K-drama fans",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for K-drama fans",
+"t": 1
+},
+{
+"q": "Free Korean food guide for K-drama fans",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for K-drama fans",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for K-drama fans",
+"t": 4
+},
+{
+"q": "Free learning Korean for K-drama fans",
+"t": 5
+},
+{
+"q": "Free K-pop news for students",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for students",
+"t": 1
+},
+{
+"q": "Free Korean food guide for students",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for students",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for students",
+"t": 4
+},
+{
+"q": "Free learning Korean for students",
+"t": 5
+},
+{
+"q": "Free K-pop news for travelers to Korea",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for travelers to Korea",
+"t": 1
+},
+{
+"q": "Free Korean food guide for travelers to Korea",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for travelers to Korea",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for travelers to Korea",
+"t": 4
+},
+{
+"q": "Free learning Korean for travelers to Korea",
+"t": 5
+},
+{
+"q": "Free K-pop news for foodies",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for foodies",
+"t": 1
+},
+{
+"q": "Free Korean food guide for foodies",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for foodies",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for foodies",
+"t": 4
+},
+{
+"q": "Free learning Korean for foodies",
+"t": 5
+},
+{
+"q": "Free K-pop news for beginners",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for beginners",
+"t": 1
+},
+{
+"q": "Free Korean food guide for beginners",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for beginners",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for beginners",
+"t": 4
+},
+{
+"q": "Free learning Korean for beginners",
+"t": 5
+},
+{
+"q": "Free K-pop news for families",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for families",
+"t": 1
+},
+{
+"q": "Free Korean food guide for families",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for families",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for families",
+"t": 4
+},
+{
+"q": "Free learning Korean for families",
+"t": 5
+},
+{
+"q": "Free K-pop news for teachers",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for teachers",
+"t": 1
+},
+{
+"q": "Free Korean food guide for teachers",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for teachers",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for teachers",
+"t": 4
+},
+{
+"q": "Free learning Korean for teachers",
+"t": 5
+},
+{
+"q": "Free K-pop news for fans in the US",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for fans in the US",
+"t": 1
+},
+{
+"q": "Free Korean food guide for fans in the US",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for fans in the US",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for fans in the US",
+"t": 4
+},
+{
+"q": "Free learning Korean for fans in the US",
+"t": 5
+},
+{
+"q": "Free K-pop news for fans in Japan",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for fans in Japan",
+"t": 1
+},
+{
+"q": "Free Korean food guide for fans in Japan",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for fans in Japan",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for fans in Japan",
+"t": 4
+},
+{
+"q": "Free learning Korean for fans in Japan",
+"t": 5
+},
+{
+"q": "Free K-pop news for fans in Indonesia",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for fans in Indonesia",
+"t": 1
+},
+{
+"q": "Free Korean food guide for fans in Indonesia",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for fans in Indonesia",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for fans in Indonesia",
+"t": 4
+},
+{
+"q": "Free learning Korean for fans in Indonesia",
+"t": 5
+},
+{
+"q": "Free K-pop news for fans in Brazil",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for fans in Brazil",
+"t": 1
+},
+{
+"q": "Free Korean food guide for fans in Brazil",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for fans in Brazil",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for fans in Brazil",
+"t": 4
+},
+{
+"q": "Free learning Korean for fans in Brazil",
+"t": 5
+},
+{
+"q": "Free K-pop news for fans in Europe",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for fans in Europe",
+"t": 1
+},
+{
+"q": "Free Korean food guide for fans in Europe",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for fans in Europe",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for fans in Europe",
+"t": 4
+},
+{
+"q": "Free learning Korean for fans in Europe",
+"t": 5
+},
+{
+"q": "Free K-pop news for Korean learners",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for Korean learners",
+"t": 1
+},
+{
+"q": "Free Korean food guide for Korean learners",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for Korean learners",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for Korean learners",
+"t": 4
+},
+{
+"q": "Free learning Korean for Korean learners",
+"t": 5
+},
+{
+"q": "Free K-pop news for expats in Korea",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for expats in Korea",
+"t": 1
+},
+{
+"q": "Free Korean food guide for expats in Korea",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for expats in Korea",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for expats in Korea",
+"t": 4
+},
+{
+"q": "Free learning Korean for expats in Korea",
+"t": 5
+},
+{
+"q": "Free K-pop news for beauty lovers",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for beauty lovers",
+"t": 1
+},
+{
+"q": "Free Korean food guide for beauty lovers",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for beauty lovers",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for beauty lovers",
+"t": 4
+},
+{
+"q": "Free learning Korean for beauty lovers",
+"t": 5
+},
+{
+"q": "Free K-pop news for parents",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for parents",
+"t": 1
+},
+{
+"q": "Free Korean food guide for parents",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for parents",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for parents",
+"t": 4
+},
+{
+"q": "Free learning Korean for parents",
+"t": 5
+},
+{
+"q": "Free K-pop news for teens",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for teens",
+"t": 1
+},
+{
+"q": "Free Korean food guide for teens",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for teens",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for teens",
+"t": 4
+},
+{
+"q": "Free learning Korean for teens",
+"t": 5
+},
+{
+"q": "Free K-pop news for college students",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for college students",
+"t": 1
+},
+{
+"q": "Free Korean food guide for college students",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for college students",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for college students",
+"t": 4
+},
+{
+"q": "Free learning Korean for college students",
+"t": 5
+},
+{
+"q": "Free K-pop news for content creators",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for content creators",
+"t": 1
+},
+{
+"q": "Free Korean food guide for content creators",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for content creators",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for content creators",
+"t": 4
+},
+{
+"q": "Free learning Korean for content creators",
+"t": 5
+},
+{
+"q": "Free K-pop news for tour planners",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for tour planners",
+"t": 1
+},
+{
+"q": "Free Korean food guide for tour planners",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for tour planners",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for tour planners",
+"t": 4
+},
+{
+"q": "Free learning Korean for tour planners",
+"t": 5
+},
+{
+"q": "Free K-pop news for music lovers",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for music lovers",
+"t": 1
+},
+{
+"q": "Free Korean food guide for music lovers",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for music lovers",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for music lovers",
+"t": 4
+},
+{
+"q": "Free learning Korean for music lovers",
+"t": 5
+},
+{
+"q": "Free K-pop news for book clubs",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for book clubs",
+"t": 1
+},
+{
+"q": "Free Korean food guide for book clubs",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for book clubs",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for book clubs",
+"t": 4
+},
+{
+"q": "Free learning Korean for book clubs",
+"t": 5
+},
+{
+"q": "Free K-pop news for culture lovers",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for culture lovers",
+"t": 1
+},
+{
+"q": "Free Korean food guide for culture lovers",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for culture lovers",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for culture lovers",
+"t": 4
+},
+{
+"q": "Free learning Korean for culture lovers",
+"t": 5
+},
+{
+"q": "Free K-pop news for first-time visitors",
+"t": 0
+},
+{
+"q": "Free K-drama recommendations for first-time visitors",
+"t": 1
+},
+{
+"q": "Free Korean food guide for first-time visitors",
+"t": 2
+},
+{
+"q": "Free Korea travel tips for first-time visitors",
+"t": 3
+},
+{
+"q": "Free K-beauty trends for first-time visitors",
+"t": 4
+},
+{
+"q": "Free learning Korean for first-time visitors",
+"t": 5
+},
+{
+"q": "K-pop news tips for K-pop fans",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for K-pop fans",
+"t": 1
+},
+{
+"q": "Korean food guide tips for K-pop fans",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for K-pop fans",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for K-pop fans",
+"t": 4
+},
+{
+"q": "learning Korean tips for K-pop fans",
+"t": 5
+},
+{
+"q": "K-pop news tips for K-drama fans",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for K-drama fans",
+"t": 1
+},
+{
+"q": "Korean food guide tips for K-drama fans",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for K-drama fans",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for K-drama fans",
+"t": 4
+},
+{
+"q": "learning Korean tips for K-drama fans",
+"t": 5
+},
+{
+"q": "K-pop news tips for students",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for students",
+"t": 1
+},
+{
+"q": "Korean food guide tips for students",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for students",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for students",
+"t": 4
+},
+{
+"q": "learning Korean tips for students",
+"t": 5
+},
+{
+"q": "K-pop news tips for travelers to Korea",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for travelers to Korea",
+"t": 1
+},
+{
+"q": "Korean food guide tips for travelers to Korea",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for travelers to Korea",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for travelers to Korea",
+"t": 4
+},
+{
+"q": "learning Korean tips for travelers to Korea",
+"t": 5
+},
+{
+"q": "K-pop news tips for foodies",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for foodies",
+"t": 1
+},
+{
+"q": "Korean food guide tips for foodies",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for foodies",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for foodies",
+"t": 4
+},
+{
+"q": "learning Korean tips for foodies",
+"t": 5
+},
+{
+"q": "K-pop news tips for beginners",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for beginners",
+"t": 1
+},
+{
+"q": "Korean food guide tips for beginners",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for beginners",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for beginners",
+"t": 4
+},
+{
+"q": "learning Korean tips for beginners",
+"t": 5
+},
+{
+"q": "K-pop news tips for families",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for families",
+"t": 1
+},
+{
+"q": "Korean food guide tips for families",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for families",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for families",
+"t": 4
+},
+{
+"q": "learning Korean tips for families",
+"t": 5
+},
+{
+"q": "K-pop news tips for teachers",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for teachers",
+"t": 1
+},
+{
+"q": "Korean food guide tips for teachers",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for teachers",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for teachers",
+"t": 4
+},
+{
+"q": "learning Korean tips for teachers",
+"t": 5
+},
+{
+"q": "K-pop news tips for fans in the US",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for fans in the US",
+"t": 1
+},
+{
+"q": "Korean food guide tips for fans in the US",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for fans in the US",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for fans in the US",
+"t": 4
+},
+{
+"q": "learning Korean tips for fans in the US",
+"t": 5
+},
+{
+"q": "K-pop news tips for fans in Japan",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for fans in Japan",
+"t": 1
+},
+{
+"q": "Korean food guide tips for fans in Japan",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for fans in Japan",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for fans in Japan",
+"t": 4
+},
+{
+"q": "learning Korean tips for fans in Japan",
+"t": 5
+},
+{
+"q": "K-pop news tips for fans in Indonesia",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for fans in Indonesia",
+"t": 1
+},
+{
+"q": "Korean food guide tips for fans in Indonesia",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for fans in Indonesia",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for fans in Indonesia",
+"t": 4
+},
+{
+"q": "learning Korean tips for fans in Indonesia",
+"t": 5
+},
+{
+"q": "K-pop news tips for fans in Brazil",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for fans in Brazil",
+"t": 1
+},
+{
+"q": "Korean food guide tips for fans in Brazil",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for fans in Brazil",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for fans in Brazil",
+"t": 4
+},
+{
+"q": "learning Korean tips for fans in Brazil",
+"t": 5
+},
+{
+"q": "K-pop news tips for fans in Europe",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for fans in Europe",
+"t": 1
+},
+{
+"q": "Korean food guide tips for fans in Europe",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for fans in Europe",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for fans in Europe",
+"t": 4
+},
+{
+"q": "learning Korean tips for fans in Europe",
+"t": 5
+},
+{
+"q": "K-pop news tips for Korean learners",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for Korean learners",
+"t": 1
+},
+{
+"q": "Korean food guide tips for Korean learners",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for Korean learners",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for Korean learners",
+"t": 4
+},
+{
+"q": "learning Korean tips for Korean learners",
+"t": 5
+},
+{
+"q": "K-pop news tips for expats in Korea",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for expats in Korea",
+"t": 1
+},
+{
+"q": "Korean food guide tips for expats in Korea",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for expats in Korea",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for expats in Korea",
+"t": 4
+},
+{
+"q": "learning Korean tips for expats in Korea",
+"t": 5
+},
+{
+"q": "K-pop news tips for beauty lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for beauty lovers",
+"t": 1
+},
+{
+"q": "Korean food guide tips for beauty lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for beauty lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for beauty lovers",
+"t": 4
+},
+{
+"q": "learning Korean tips for beauty lovers",
+"t": 5
+},
+{
+"q": "K-pop news tips for parents",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for parents",
+"t": 1
+},
+{
+"q": "Korean food guide tips for parents",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for parents",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for parents",
+"t": 4
+},
+{
+"q": "learning Korean tips for parents",
+"t": 5
+},
+{
+"q": "K-pop news tips for teens",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for teens",
+"t": 1
+},
+{
+"q": "Korean food guide tips for teens",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for teens",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for teens",
+"t": 4
+},
+{
+"q": "learning Korean tips for teens",
+"t": 5
+},
+{
+"q": "K-pop news tips for college students",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for college students",
+"t": 1
+},
+{
+"q": "Korean food guide tips for college students",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for college students",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for college students",
+"t": 4
+},
+{
+"q": "learning Korean tips for college students",
+"t": 5
+},
+{
+"q": "K-pop news tips for content creators",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for content creators",
+"t": 1
+},
+{
+"q": "Korean food guide tips for content creators",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for content creators",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for content creators",
+"t": 4
+},
+{
+"q": "learning Korean tips for content creators",
+"t": 5
+},
+{
+"q": "K-pop news tips for tour planners",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for tour planners",
+"t": 1
+},
+{
+"q": "Korean food guide tips for tour planners",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for tour planners",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for tour planners",
+"t": 4
+},
+{
+"q": "learning Korean tips for tour planners",
+"t": 5
+},
+{
+"q": "K-pop news tips for music lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for music lovers",
+"t": 1
+},
+{
+"q": "Korean food guide tips for music lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for music lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for music lovers",
+"t": 4
+},
+{
+"q": "learning Korean tips for music lovers",
+"t": 5
+},
+{
+"q": "K-pop news tips for book clubs",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for book clubs",
+"t": 1
+},
+{
+"q": "Korean food guide tips for book clubs",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for book clubs",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for book clubs",
+"t": 4
+},
+{
+"q": "learning Korean tips for book clubs",
+"t": 5
+},
+{
+"q": "K-pop news tips for culture lovers",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for culture lovers",
+"t": 1
+},
+{
+"q": "Korean food guide tips for culture lovers",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for culture lovers",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for culture lovers",
+"t": 4
+},
+{
+"q": "learning Korean tips for culture lovers",
+"t": 5
+},
+{
+"q": "K-pop news tips for first-time visitors",
+"t": 0
+},
+{
+"q": "K-drama recommendations tips for first-time visitors",
+"t": 1
+},
+{
+"q": "Korean food guide tips for first-time visitors",
+"t": 2
+},
+{
+"q": "Korea travel tips tips for first-time visitors",
+"t": 3
+},
+{
+"q": "K-beauty trends tips for first-time visitors",
+"t": 4
+},
+{
+"q": "learning Korean tips for first-time visitors",
+"t": 5
+},
+{
+"q": "Daily K-pop news for K-pop fans",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for K-pop fans",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for K-pop fans",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for K-pop fans",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for K-pop fans",
+"t": 4
+},
+{
+"q": "Daily learning Korean for K-pop fans",
+"t": 5
+},
+{
+"q": "Daily K-pop news for K-drama fans",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for K-drama fans",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for K-drama fans",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for K-drama fans",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for K-drama fans",
+"t": 4
+},
+{
+"q": "Daily learning Korean for K-drama fans",
+"t": 5
+},
+{
+"q": "Daily K-pop news for students",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for students",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for students",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for students",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for students",
+"t": 4
+},
+{
+"q": "Daily learning Korean for students",
+"t": 5
+},
+{
+"q": "Daily K-pop news for travelers to Korea",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for travelers to Korea",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for travelers to Korea",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for travelers to Korea",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for travelers to Korea",
+"t": 4
+},
+{
+"q": "Daily learning Korean for travelers to Korea",
+"t": 5
+},
+{
+"q": "Daily K-pop news for foodies",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for foodies",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for foodies",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for foodies",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for foodies",
+"t": 4
+},
+{
+"q": "Daily learning Korean for foodies",
+"t": 5
+},
+{
+"q": "Daily K-pop news for beginners",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for beginners",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for beginners",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for beginners",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for beginners",
+"t": 4
+},
+{
+"q": "Daily learning Korean for beginners",
+"t": 5
+},
+{
+"q": "Daily K-pop news for families",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for families",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for families",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for families",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for families",
+"t": 4
+},
+{
+"q": "Daily learning Korean for families",
+"t": 5
+},
+{
+"q": "Daily K-pop news for teachers",
+"t": 0
+},
+{
+"q": "Daily K-drama recommendations for teachers",
+"t": 1
+},
+{
+"q": "Daily Korean food guide for teachers",
+"t": 2
+},
+{
+"q": "Daily Korea travel tips for teachers",
+"t": 3
+},
+{
+"q": "Daily K-beauty trends for teachers",
+"t": 4
+},
+{
+"q": "Daily learning Korean for teachers",
+"t": 5
+}
+]

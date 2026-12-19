@@ -1,0 +1,27 @@
+name: AI 질문 길목 매일 갱신
+# 매일 07:41 KST: 39개 홈 질문 은행(홈별 1,000개)에서 그날의 질문을 골라 /ask/ 페이지·sitemap 갱신
+# → 08:17 바로앱 IndexNow 핑이 빙(ChatGPT·Copilot 검색)·네이버에 알림
+on:
+  schedule:
+    - cron: '41 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gilmok
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: python3 ops/gilmok/build.py
+      - name: commit
+        run: |
+          git config user.name "gip-gilmok-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ask sitemap.xml
+          git diff --cached --quiet || (git commit -m "AI 질문 길목 매일 갱신 $(TZ=Asia/Seoul date +%F)" && git pull --rebase -q && git push)
