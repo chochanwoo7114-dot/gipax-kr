@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -305,6 +305,14 @@ window.GIPAX_PAY = {
         { id: 'MTG-FULL-5', name: '충전권 전체(100%) 5장', price: 12900, desc: '5회분 묶음' },
         { id: 'MTG-FULL-10', name: '충전권 전체(100%) 10장', price: 23900, desc: '10회분 묶음' }
       ]},
+    { id: 'carecenter', brand: '돌봄센터 도우미 CARE CENTER AI · 방문요양센터', home: 'https://www.gipax.kr/carecenter/',
+      note: '재가 장기요양기관 운영 도구·서식 상품입니다. 수급자 소개·알선과 법률·노무 판단은 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. AI 응대는 개통 일정을 이메일로 안내합니다.',
+      items: [
+        { id: 'CTR-MONTH', name: '보호자 문의 AI 응대 월 이용권(센터 단위)', price: 10890, desc: '밤·주말 보호자 문의를 AI가 먼저 받아 안내하고 다음 날 아침 문의 목록을 보냅니다.(9,900원 + 부가세)' },
+        { id: 'CTR-EVAL', name: '공단 정기평가 대비 서식·점검표 묶음', price: 33000, desc: '지표별 서류 목록, 월간 점검표, 교육·소통 기록지(한글·엑셀·PDF)(30,000원 + 부가세)' },
+        { id: 'CTR-HIRE', name: '요양보호사 채용·신입 교육 키트', price: 54890, desc: '구인 공고 예시 10종, 면접 질문지, 근로계약서·급여대장 서식, 신입 교육 자료(49,900원 + 부가세)' }
+      ] },
     { id: 'workcare', brand: '일하며 돌봄 WORK & CARE · 직원 돌봄', home: 'https://www.gipax.kr/workcare/',
       note: '제도 정보·서식·상담 창구 상품입니다. 개별 노무 판단과 대리는 포함되지 않습니다.',
       deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 상담 창구는 개통 일정을 이메일로 안내합니다.',

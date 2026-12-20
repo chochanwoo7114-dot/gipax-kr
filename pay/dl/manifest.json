@@ -769,6 +769,24 @@
    "bytes": 7089,
    "sha256": "5510cd2c09ae168e70c5060cb1ac84cd7d2ad2c1a2195d367ab2e10436d4adc3"
   },
+  "CTR-MONTH": {
+   "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
+   "group": "carecenter",
+   "bytes": 7672,
+   "sha256": "d6bff0036decd7404a4f12c59b0f8e2e27b5337c994dcf24e27722d7751a8f2d"
+  },
+  "CTR-EVAL": {
+   "name": "공단 정기평가 대비 서식·점검표 묶음",
+   "group": "carecenter",
+   "bytes": 7669,
+   "sha256": "0c01e39adfb226dbce922989eea330ea99cb1aa9bf338b4f3760854f2c3bd179"
+  },
+  "CTR-HIRE": {
+   "name": "요양보호사 채용·신입 교육 키트",
+   "group": "carecenter",
+   "bytes": 7680,
+   "sha256": "4f5064f1486b07ef4aa3bf7eab75c3e7787a465d1d0c78433af5140ef948ed65"
+  },
   "WC-MONTH": {
    "name": "직원 돌봄 상담 월 이용권(회사 단위)",
    "group": "workcare",
