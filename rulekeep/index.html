@@ -86,7 +86,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <span class="kick">무료 상품 · 기관 운영자용 점검</span>
   <h1>모르고 한 실수도<br>환수 대상이 됩니다</h1>
   <p>정부 돈을 받는 기관은 기록·결제·회계·게시 기준이 까다롭고 해마다 바뀝니다. 30문항 공통 점검과 분야별 8문항 점검으로 우리 기관의 빈틈을 먼저 찾으세요.</p>
-  <a class="btn" href="#tool">무료 공통 점검 30문항 →</a><a class="btn ghost" href="#sector">분야별 점검</a>
+  <a class="btn" href="#tool">무료 공통 점검 30문항 →</a><a class="btn ghost" href="#tools">무료 도구 3종</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
 </div></div>
 <main>
@@ -101,12 +101,12 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 <div class="grid2" style="margin-top:14px"><div class="card" id="skQ"></div><div class="card side" aria-live="polite"><p class="verdict" id="skV">분야를 고르세요.</p><div id="skN" class="note"></div></div></div>
 <script>(function(){
 var S=[
-{k:'voucher',n:'바우처 제공기관',d:'장애인활동지원·지역사회서비스·발달재활·산모신생아·가사간병',q:['서비스를 제공한 날에만 결제한다','이용자 카드를 기관이나 제공인력이 보관하지 않는다','서비스 시작·종료 때 이용자 승인(QR 등)을 받는다','결제 시간과 실제 제공 시간이 같다','한 제공인력이 같은 시간에 두 이용자를 결제하지 않는다','가족 제공 제한 등 사업별 지침을 확인했다','제공인력 자격·교육 기록이 있다','부정수급 예방 교육을 직원에게 했다'],t:'허위청구와 카드 보관은 가장 흔한 적발 유형입니다. 결제는 반드시 제공한 시간 그대로, 이용자 승인으로 하세요.'},
+{k:'voucher',n:'바우처 제공기관',d:'장애인활동지원·지역사회서비스·발달재활·산모신생아·가사간병',q:['서비스를 제공한 날에만 결제한다','이용자 카드를 기관이나 제공인력이 보관하지 않는다','서비스 시작·종료 때 이용자 승인(QR 등)을 받는다','결제 시간과 실제 제공 시간이 같다','한 제공인력이 같은 시간에 두 이용자를 결제하지 않는다','가족 제공 제한 등 사업별 지침을 확인했다','제공인력 자격·교육 기록이 있다','부정수급 예방 교육을 직원에게 했다'],t:'허위청구와 카드 보관은 가장 흔한 적발 유형입니다. 결제는 반드시 제공한 시간 그대로, 이용자 승인으로 하세요.',l:'#vc',lt:'결제 전 점검기 열기'},
 {k:'daycare',n:'어린이집',d:'국공립·민간·가정 어린이집',q:['보육교직원 임면을 기한 안에 보고한다','교사 근무시간 기록이 실제와 같다','아동 출석 기록이 실제 등원과 같다','재무회계규칙대로 장부와 증빙을 남긴다','교사 급여를 되돌려받는 일이 없다','급식·위생 점검 기록이 있다','안전교육·소방훈련 기록이 있다','CCTV·차량 안전 기준을 확인했다'],t:'출석·근무시간 기록과 회계 증빙, 교직원 임면 보고가 점검의 중심입니다. 기록은 실제와 같아야 합니다.'},
 {k:'kids',n:'지역아동센터',d:'지역아동센터·방과후 돌봄',q:['아동 출결 기록이 실제와 같다','종사자 근무 기록이 실제와 같다','보조금 전용 통장·카드로만 쓴다','지출마다 증빙을 남긴다','프로그램 운영 기록과 사진이 있다','급식 제공 기록이 있다','안전·아동학대 예방 교육을 했다','연간 사업계획과 정산을 기한 안에 낸다'],t:'출결 기록과 보조금 증빙이 어긋나면 개선명령과 사업 배제로 이어질 수 있습니다.'},
-{k:'academy',n:'학원·교습소',d:'학원·교습소·유아 대상 학원',q:['교습비를 교육청에 등록한 금액대로 받는다','교습비를 바꾸면 먼저 변경 등록한다','교습비 게시표를 잘 보이는 곳에 붙였다','교습비 외 비용을 따로 받지 않는다','광고에 학원 명칭·등록번호·교습비를 표시한다','등록하지 않은 과정을 운영하지 않는다','강사 채용·해임을 통보했다','강사 성범죄 경력을 조회했다'],t:'교습비 변경 미등록과 게시 위반이 가장 많이 적발됩니다. 과징금 신설과 신고포상금 인상이 추진되고 있습니다.'},
-{k:'grant',n:'보조금 사업자',d:'국고·지방보조금을 받는 기업·단체',q:['보조금 전용 계좌·카드로만 집행한다','사업계획에 없는 곳에 쓰지 않는다','인건비를 다른 재원과 중복 지급하지 않는다','증빙을 거짓 없이 원본으로 남긴다','변경이 필요하면 먼저 승인을 받는다','정산 보고를 기한 안에 낸다','남은 보조금과 이자를 반환한다','관련 장부를 정해진 기간 보관한다'],t:'2026년 국고보조금 부정수급 근절대책으로 점검과 제재부가금, 신고포상금이 크게 강화됐습니다.'},
-{k:'care',n:'요양기관',d:'방문요양·주야간보호·요양원',q:['요양보호사 근무 기록이 실제와 같다','RFID 태그를 수급자 집에서만 찍는다','청구 시간이 실제 제공 시간과 같다','인력배치·가산 기준을 매달 확인한다','자격·신고가 안 된 사람이 서비스하지 않는다','본인부담금을 면제·할인하지 않는다','올해 고시 개정 내용을 확인했다','청구 전에 기록을 점검한다'],t:'실수로 기준을 어겨도 환수 대상입니다. 돌봄센터 도우미의 청구 전 점검기로 급여 기록을 미리 확인하세요.',l:'https://www.gipax.kr/carecenter/#claim'}];
+{k:'academy',n:'학원·교습소',d:'학원·교습소·유아 대상 학원',q:['교습비를 교육청에 등록한 금액대로 받는다','교습비를 바꾸면 먼저 변경 등록한다','교습비 게시표를 잘 보이는 곳에 붙였다','교습비 외 비용을 따로 받지 않는다','광고에 학원 명칭·등록번호·교습비를 표시한다','등록하지 않은 과정을 운영하지 않는다','강사 채용·해임을 통보했다','강사 성범죄 경력을 조회했다'],t:'교습비 변경 미등록과 게시 위반이 가장 많이 적발됩니다. 과징금 신설과 신고포상금 인상이 추진되고 있습니다.',l:'#ac',lt:'교습비 게시표 만들기'},
+{k:'grant',n:'보조금 사업자',d:'국고·지방보조금을 받는 기업·단체',q:['보조금 전용 계좌·카드로만 집행한다','사업계획에 없는 곳에 쓰지 않는다','인건비를 다른 재원과 중복 지급하지 않는다','증빙을 거짓 없이 원본으로 남긴다','변경이 필요하면 먼저 승인을 받는다','정산 보고를 기한 안에 낸다','남은 보조금과 이자를 반환한다','관련 장부를 정해진 기간 보관한다'],t:'2026년 국고보조금 부정수급 근절대책으로 점검과 제재부가금, 신고포상금이 크게 강화됐습니다.',l:'#gs',lt:'보조금 정산 점검표 열기'},
+{k:'care',n:'요양기관',d:'방문요양·주야간보호·요양원',q:['요양보호사 근무 기록이 실제와 같다','RFID 태그를 수급자 집에서만 찍는다','청구 시간이 실제 제공 시간과 같다','인력배치·가산 기준을 매달 확인한다','자격·신고가 안 된 사람이 서비스하지 않는다','본인부담금을 면제·할인하지 않는다','올해 고시 개정 내용을 확인했다','청구 전에 기록을 점검한다'],t:'실수로 기준을 어겨도 환수 대상입니다. 돌봄센터 도우미의 청구 전 점검기로 급여 기록을 미리 확인하세요.',l:'https://www.gipax.kr/carecenter/#claim',lt:'청구 전 점검기 열기'}];
 var K='gip-rulekeep-sector',st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 var cur=null;function $(i){return document.getElementById(i)}
 function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
@@ -117,13 +117,106 @@ function show(){var s=S[cur],a=st[s.k]||[];
  $('skQ').querySelectorAll('input').forEach(function(c){c.onchange=function(){a[+c.dataset.i]=c.checked;st[s.k]=a;save();verdict()}});verdict()}
 function verdict(){var s=S[cur],a=st[s.k]||[],y=s.q.filter(function(_,i){return a[i]}).length,miss=s.q.filter(function(_,i){return !a[i]});
  $('skV').textContent=s.n+' · '+y+' / '+s.q.length+' 갖춤'+(y===s.q.length?' — 기본 기준은 갖췄습니다':' — 빈 곳 '+miss.length+'개');
- $('skN').innerHTML='<p>'+s.t+'</p>'+(miss.length?'<p><b>먼저 챙길 곳</b><br>'+miss.slice(0,3).map(function(m){return '· '+m}).join('<br>')+'</p>':'')+(s.l?'<p><a class="btn" href="'+s.l+'">청구 전 점검기 열기</a></p>':'<p><a class="btn" href="#shop">분야별 서식·점검표 보기</a></p>');
+ $('skN').innerHTML='<p>'+s.t+'</p>'+(miss.length?'<p><b>먼저 챙길 곳</b><br>'+miss.slice(0,3).map(function(m){return '· '+m}).join('<br>')+'</p>':'')+(s.l?'<p><a class="btn" href="'+s.l+'">'+s.lt+'</a></p>':'<p><a class="btn" href="#shop">분야별 서식·점검표 보기</a></p>');
  try{track('sector_'+s.k)}catch(e){}}
 cur=0;tabs();show();
 })();</script>
 <p class="note" style="margin-top:14px">GIP는 기준을 지키도록 돕는 도구와 서식을 제공합니다. 행정처분·환수 대응 같은 법률 판단은 변호사·행정사 등 전문가에게 받으세요. 이 점검은 기록을 바꾸지 않으며, 기록은 언제나 사실대로 남겨야 합니다.</p>
 </div></section>
-<section class="s" id="why"><div class="w"><h2>점검이 강해지고 있습니다</h2><div class="g3">
+<style>#tools label.f{display:block;margin-top:10px;font-weight:600}#tools input:not([type=file]){display:block;width:100%;box-sizing:border-box;padding:9px;font:inherit;border:1px solid #cbd5e1;border-radius:8px}#acSheet{overflow-x:auto}#acSheet table{min-width:480px}#acSheet td,#acSheet th{word-break:keep-all}</style><section class="s" id="tools"><div class="w"><h2>무료 도구 3종</h2>
+<p class="lead">파일과 입력 내용은 서버로 가지 않고 이 브라우저 안에서만 처리합니다. 이용자·학생·직원 이름 대신 번호나 이니셜을 쓰세요.</p>
+<div class="ab" role="tablist" style="flex-wrap:wrap;gap:8px"><button type="button" class="nx2" data-t="vc">바우처 결제 전 점검기</button><button type="button" class="nx2" data-t="ac">학원 교습비 게시표 만들기</button><button type="button" class="nx2" data-t="gs">보조금 정산 점검표</button></div>
+
+<div class="tp" id="tp-vc" style="margin-top:14px"><div class="grid2"><div class="card">
+<p class="note"><b>바우처 결제 전 점검기</b> — 장애인활동지원·지역사회서비스·발달재활·산모신생아·가사간병 등. 첫 줄 열 이름: 날짜, 이용자, 제공인력, 사업, 시작, 종료, 결제분, 이용자승인, 가족여부</p>
+<input type="file" id="vcFile" accept=".csv,.txt" aria-label="바우처 결제 기록 CSV"><textarea id="vcText" rows="7" style="width:100%;font:13px/1.5 monospace;margin-top:8px" aria-label="바우처 결제 기록 붙여 넣기"></textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="vcRun">점검하기</button> <button type="button" class="nx2" id="vcDemo">예시 불러오기</button></div></div>
+<div class="card side" aria-live="polite"><p class="verdict" id="vcSum">예시를 불러오거나 기록을 넣으세요.</p><div id="vcOut"></div></div></div>
+<p class="note">점검 8가지: 제공인력 시간 겹침, 이용자 시간 겹침, 시간 입력 오류, 결제 시간이 실제보다 김, 이용자 승인 없는 결제, 같은 날 같은 짝 반복 결제, 밤 10시~새벽 6시 결제(사유 확인), 가족 제공(사업별 지침 확인). 정부는 결제 위치정보 확인과 QR·생체인증 결제를 넓히고 있습니다.</p></div>
+
+<div class="tp" id="tp-ac" style="margin-top:14px" hidden><div class="grid2"><div class="card">
+<p class="note"><b>학원 교습비 게시표 만들기</b> — 교육청에 등록한 금액 그대로 넣으세요.</p>
+<label class="f" for="acName">학원·교습소 이름</label><input id="acName" maxlength="40" value="예시수학학원">
+<label class="f" for="acNo">등록번호</label><input id="acNo" maxlength="30" value="제0000호">
+<label class="f" for="acRows">과정 (한 줄에 하나: 과정명, 교습시간, 월 교습비)</label><textarea id="acRows" rows="4" style="width:100%;font:inherit">중등 수학 A반, 주 3회 120분, 280000
+고등 수학 B반, 주 3회 150분, 350000</textarea>
+<label class="f" for="acEtc">기타경비 (한 줄에 하나: 항목, 금액)</label><textarea id="acEtc" rows="3" style="width:100%;font:inherit">모의고사비, 15000
+교재비(실비), 0</textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="acGo">게시표 만들기</button> <button type="button" class="nx2" id="acPrint">인쇄하기</button></div></div>
+<div class="card side"><div id="acOut"></div><p class="note" style="margin-top:10px">게시표는 학원 안 잘 보이는 곳과 홈페이지에 붙이고, 광고에도 등록번호와 교습비를 표시하세요. 금액을 바꾸려면 먼저 교육청에 변경 등록하세요. 등록한 금액 외의 돈은 받을 수 없습니다.</p></div></div></div>
+
+<div class="tp" id="tp-gs" style="margin-top:14px" hidden><div class="grid2"><div class="card">
+<p class="note"><b>보조금 정산 점검표</b> — e나라도움·지자체 시스템에서 내려받은 집행내역. 첫 줄 열 이름: 일자, 비목, 거래처, 금액, 증빙, 결제수단, 대상자</p>
+<label class="f" for="gsBud">비목별 예산 (한 줄에 하나: 비목, 금액 — 비워 두면 예산 점검은 건너뜀)</label><textarea id="gsBud" rows="3" style="width:100%;font:inherit">인건비, 3000000
+운영비, 1000000</textarea>
+<input type="file" id="gsFile" accept=".csv,.txt" aria-label="보조금 집행내역 CSV" style="margin-top:8px"><textarea id="gsText" rows="6" style="width:100%;font:13px/1.5 monospace;margin-top:8px" aria-label="보조금 집행내역 붙여 넣기"></textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="gsRun">점검하기</button> <button type="button" class="nx2" id="gsDemo">예시 불러오기</button></div></div>
+<div class="card side" aria-live="polite"><p class="verdict" id="gsSum">예시를 불러오거나 집행내역을 넣으세요.</p><div id="gsOut"></div></div></div>
+<p class="note">점검 8가지: 증빙 빈칸, 전용카드·계좌이체가 아닌 결제, 같은 날 같은 거래처 같은 금액 중복, 같은 날 같은 거래처 여러 건(쪼개기 결제 확인), 주말 집행(사유 확인), 같은 사람 같은 달 인건비 2회 이상, 비목 예산 초과, 예산에 없는 비목. 최종 판단은 해당 사업 지침과 담당 기관을 따르세요.</p></div>
+
+<script>(function(){
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function split(l){var o=[],c='',q=false;for(var i=0;i<l.length;i++){var ch=l[i];if(ch=='"'){q=!q}else if((ch==','||ch=='\t')&&!q){o.push(c.trim());c=''}else c+=ch}o.push(c.trim());return o}
+function tm(s){var m=/^(\d{1,2}):(\d{2})$/.exec(s||'');return m?(+m[1])*60+(+m[2]):null}
+function num(s){var n=parseFloat(String(s||'').replace(/[^0-9.\-]/g,''));return isNaN(n)?null:n}
+function table(txt,need){var ls=txt.replace(/\r/g,'').split('\n').filter(function(x){return x.trim()});if(ls.length<2)return {err:'첫 줄 열 이름과 기록 줄을 넣어 주세요.'};var hd=split(ls[0]);var miss=need.filter(function(h){return hd.indexOf(h)<0});if(miss.length)return {err:'필수 열이 없습니다: '+miss.join(', ')};
+ return {rows:ls.slice(1).map(function(l,k){var c=split(l),o={n:k+2};hd.forEach(function(h,i){o[h]=c[i]||''});return o})}}
+function render(sumId,outId,T,A,F,n){var tot=0,h='';F.forEach(function(f,i){tot+=f.length;h+='<div class="res '+(f.length?'bad':'good')+'" style="margin:6px 0"><b>'+(i+1)+'. '+T[i]+' — '+(f.length?f.length+'건':'문제 없음')+'</b>'+(f.length?'<br>'+f.slice(0,6).map(esc).join('<br>')+(f.length>6?'<br>외 '+(f.length-6)+'건':'')+'<br><span class="note">'+A[i]+'</span>':'')+'</div>'});
+ $(sumId).textContent=n+'줄 점검 · 확인할 곳 '+tot+'건'+(tot?' — 결제·정산 전에 바로잡으세요':' — 걸린 곳이 없습니다');$(outId).innerHTML=h}
+function file(inp,ta,run){$(inp).onchange=function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){var b=rd.result,t=new TextDecoder('utf-8').decode(b);if(t.indexOf('\ufffd')>=0){try{t=new TextDecoder('euc-kr').decode(b)}catch(e){}}t=t.replace(/^\ufeff/,'');$(ta).value=t;run()};rd.readAsArrayBuffer(f)}}
+function overlap(R,key,F,i){var g={};R.forEach(function(r){if(r.s==null||r.e==null||r.e<=r.s)return;var k=r[key]+'|'+r['날짜'];(g[k]=g[k]||[]).push(r)});Object.keys(g).forEach(function(k){var a=g[k].sort(function(x,y){return x.s-y.s});for(var x=1;x<a.length;x++)for(var y=0;y<x;y++)if(a[x].s<a[y].e)F[i].push(a[y].n+'·'+a[x].n+'행 ('+k.replace('|',', ')+')')})}
+/* 바우처 */
+var VD='날짜,이용자,제공인력,사업,시작,종료,결제분,이용자승인,가족여부\n2027-01-04,U01,W1,활동지원,09:00,13:00,240,Y,N\n2027-01-04,U02,W1,활동지원,12:00,15:00,180,Y,N\n2027-01-04,U01,W2,활동지원,10:00,11:00,60,Y,N\n2027-01-05,U03,W3,가사간병,23:00,23:50,50,N,N\n2027-01-06,U04,W4,발달재활,14:00,14:50,60,Y,N\n2027-01-06,U04,W4,발달재활,16:00,16:50,50,Y,N\n2027-01-07,U05,W5,활동지원,15:00,14:00,60,Y,Y';
+function vc(){var t=table($('vcText').value,['날짜','이용자','제공인력','시작','종료']);if(t.err){$('vcSum').textContent=t.err;$('vcOut').innerHTML='';return}
+ var R=t.rows;R.forEach(function(r){r.s=tm(r['시작']);r.e=tm(r['종료'])});var F=[[],[],[],[],[],[],[],[]];
+ overlap(R,'제공인력',F,0);overlap(R,'이용자',F,1);var pair={};
+ R.forEach(function(r){var ok=r.s!=null&&r.e!=null&&r.e>r.s;if(!ok)F[2].push(r.n+'행 ('+r['시작']+'~'+r['종료']+')');
+  var m=num(r['결제분']);if(ok&&m!=null&&m>r.e-r.s)F[3].push(r.n+'행 (실제 '+(r.e-r.s)+'분, 결제 '+m+'분)');
+  if(r['이용자승인']&&!/^(Y|예|QR|생체)$/i.test(r['이용자승인']))F[4].push(r.n+'행 ('+r['이용자']+')');
+  var k=r['날짜']+'|'+r['이용자']+'|'+r['제공인력'];(pair[k]=pair[k]||[]).push(r.n);
+  if(r.s!=null&&(r.s>=1320||r.s<360))F[6].push(r.n+'행 ('+r['시작']+' 시작)');
+  if(/^(Y|예|가족)$/i.test(r['가족여부']))F[7].push(r.n+'행 ('+r['이용자']+'·'+r['제공인력']+')')});
+ Object.keys(pair).forEach(function(k){if(pair[k].length>1)F[5].push(pair[k].join('·')+'행 ('+k.split('|').join(', ')+')')});
+ render('vcSum','vcOut',['제공인력 시간 겹침','이용자 시간 겹침','시간 입력 오류','결제 시간이 실제보다 김','이용자 승인 없는 결제','같은 날 같은 짝 반복 결제','밤·새벽 결제','가족 제공'],
+ ['한 사람이 동시에 두 곳에서 일할 수 없습니다.','같은 시간에 두 서비스를 결제할 수 없습니다.','시작·종료를 실제대로 바로잡으세요.','제공한 시간만 결제할 수 있습니다.','이용자 카드를 기관·제공인력이 갖고 결제하면 부정수급입니다. 이용자 승인으로 결제하세요.','나눠 제공한 것이 맞는지 기록으로 확인하세요.','실제 제공 사유와 기록을 남기세요.','가족 제공은 사업별로 제한·조건이 다릅니다. 지침을 확인하세요.'],F,R.length);try{track('vouchercheck')}catch(e){}}
+$('vcRun').onclick=vc;$('vcDemo').onclick=function(){$('vcText').value=VD;vc()};file('vcFile','vcText',vc);
+/* 학원 게시표 */
+function won(n){return (n||0).toLocaleString('ko-KR')+'원'}
+function ac(){var rows=$('acRows').value.split('\n').map(split).filter(function(c){return c[0]}),etc=$('acEtc').value.split('\n').map(split).filter(function(c){return c[0]});
+ var et=etc.reduce(function(a,c){return a+(num(c[1])||0)},0);
+ var h='<div id="acSheet" style="border:2px solid #1E3A8A;border-radius:12px;padding:16px;background:#fff"><h3 style="margin:0 0 4px">교습비 등 게시표</h3><p class="note" style="margin:0 0 10px">'+esc($('acName').value)+' · 등록번호 '+esc($('acNo').value)+'</p><table style="width:100%;border-collapse:collapse;font-size:14px"><tr><th style="text-align:left;border-bottom:1px solid #ccc;padding:6px">과정</th><th style="border-bottom:1px solid #ccc;padding:6px">교습시간</th><th style="text-align:right;border-bottom:1px solid #ccc;padding:6px">교습비(월)</th><th style="text-align:right;border-bottom:1px solid #ccc;padding:6px">기타경비</th><th style="text-align:right;border-bottom:1px solid #ccc;padding:6px">합계</th></tr>';
+ rows.forEach(function(c){var f=num(c[2])||0;h+='<tr><td style="padding:6px;border-bottom:1px solid #eee">'+esc(c[0])+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:center">'+esc(c[1]||'')+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right">'+won(f)+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right">'+won(et)+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right"><b>'+won(f+et)+'</b></td></tr>'});
+ h+='</table>'+(etc.length?'<p class="note" style="margin-top:8px">기타경비 내역: '+etc.map(function(c){return esc(c[0])+' '+won(num(c[1]))}).join(' · ')+'</p>':'')+'<p class="note" style="margin-top:6px">위 금액 외에 다른 비용을 받지 않습니다.</p></div>';
+ $('acOut').innerHTML=h;try{track('academysheet')}catch(e){}}
+$('acGo').onclick=ac;$('acPrint').onclick=function(){if(!$('acSheet'))ac();var w=window.open('','_blank');if(!w){window.print();return}w.document.write('<html><head><meta charset="utf-8"><title>교습비 게시표</title></head><body style="font-family:sans-serif;padding:24px">'+$('acSheet').outerHTML+'</body></html>');w.document.close();w.focus();w.print()};
+/* 보조금 정산 */
+var GD='일자,비목,거래처,금액,증빙,결제수단,대상자\n2027-03-02,운영비,문구상사,120000,세금계산서,전용카드,\n2027-03-02,운영비,문구상사,120000,세금계산서,전용카드,\n2027-03-06,운영비,식당A,85000,영수증,현금,\n2027-03-10,인건비,,1500000,급여대장,계좌이체,K\n2027-03-25,인건비,,1500000,급여대장,계좌이체,K\n2027-03-12,홍보비,인쇄소,300000,,전용카드,\n2027-03-13,운영비,전자상가,450000,세금계산서,전용카드,\n2027-03-13,운영비,전자상가,480000,세금계산서,전용카드,';
+function gs(){var t=table($('gsText').value,['일자','비목','금액']);if(t.err){$('gsSum').textContent=t.err;$('gsOut').innerHTML='';return}
+ var R=t.rows,F=[[],[],[],[],[],[],[],[]],bud={};$('gsBud').value.split('\n').map(split).forEach(function(c){var v=num(c[1]);if(c[0]&&v!=null)bud[c[0]]=v});
+ var dup={},day={},pay={},sum={};
+ R.forEach(function(r){var a=num(r['금액'])||0;
+  if('증빙' in r&&!r['증빙'])F[0].push(r.n+'행 ('+r['비목']+' '+won(a)+')');
+  if(r['결제수단']&&!/(전용카드|보조금카드|계좌이체|이체)/.test(r['결제수단']))F[1].push(r.n+'행 ('+r['결제수단']+' '+won(a)+')');
+  var k=r['일자']+'|'+r['거래처']+'|'+a;if(r['거래처'])(dup[k]=dup[k]||[]).push(r.n);
+  var d=r['일자']+'|'+r['거래처'];if(r['거래처'])(day[d]=day[d]||[]).push(r.n);
+  var dt=new Date(r['일자']+'T00:00:00');if(!isNaN(dt)&&(dt.getDay()==0||dt.getDay()==6))F[4].push(r.n+'행 ('+r['일자']+')');
+  if(/인건비/.test(r['비목'])&&r['대상자']){var p=r['대상자']+'|'+r['일자'].slice(0,7);(pay[p]=pay[p]||[]).push(r.n)}
+  sum[r['비목']]=(sum[r['비목']]||0)+a});
+ Object.keys(dup).forEach(function(k){if(dup[k].length>1)F[2].push(dup[k].join('·')+'행 ('+k.split('|').slice(0,2).join(', ')+')')});
+ Object.keys(day).forEach(function(k){if(day[k].length>1)F[3].push(day[k].join('·')+'행 ('+k.replace('|',', ')+')')});
+ Object.keys(pay).forEach(function(k){if(pay[k].length>1)F[5].push(pay[k].join('·')+'행 ('+k.replace('|',' ')+')')});
+ if(Object.keys(bud).length){Object.keys(sum).forEach(function(b){if(bud[b]==null)F[7].push(b+' '+won(sum[b]));else if(sum[b]>bud[b])F[6].push(b+' 집행 '+won(sum[b])+' / 예산 '+won(bud[b]))})}
+ render('gsSum','gsOut',['증빙 빈칸','전용카드·이체가 아닌 결제','같은 날 같은 거래처 같은 금액 중복','같은 날 같은 거래처 여러 건','주말 집행','같은 사람 같은 달 인건비 2회 이상','비목 예산 초과','예산에 없는 비목'],
+ ['모든 지출에는 증빙 원본이 있어야 합니다.','보조금은 전용카드·계좌이체로 집행하는 것이 원칙입니다. 사업 지침을 확인하세요.','중복 결제인지 확인하고 하나는 취소·반환하세요.','한도를 피하려고 쪼갠 결제로 보일 수 있습니다. 사유를 남기세요.','사업 목적에 맞는 집행인지 사유를 남기세요.','인건비 중복 지급은 대표적인 부정수급 유형입니다.','비목 간 변경은 먼저 승인을 받으세요.','사업계획에 없는 비목은 집행할 수 없습니다.'],F,R.length);try{track('grantcheck')}catch(e){}}
+$('gsRun').onclick=gs;$('gsDemo').onclick=function(){$('gsText').value=GD;gs()};file('gsFile','gsText',gs);
+/* 탭 */
+var bs=document.querySelectorAll('#tools [data-t]');function sel(t){bs.forEach(function(b){var on=b.dataset.t===t;b.setAttribute('aria-selected',on);b.style.outline=on?'3px solid currentColor':'';$('tp-'+b.dataset.t).hidden=!on})}
+bs.forEach(function(b){b.onclick=function(){sel(b.dataset.t)}});var hs=(location.hash||'').replace('#','');sel(['vc','ac','gs'].indexOf(hs)>=0?hs:'vc');if(['vc','ac','gs'].indexOf(hs)>=0)setTimeout(function(){$('tools').scrollIntoView()},50);
+window.addEventListener('hashchange',function(){var h=location.hash.replace('#','');if(['vc','ac','gs'].indexOf(h)>=0){sel(h);$('tools').scrollIntoView()}});
+ac();
+})();</script>
+</div></section><section class="s" id="why"><div class="w"><h2>점검이 강해지고 있습니다</h2><div class="g3">
 <div class="card"><b>바우처</b><p class="note">2025년 사회서비스 전자바우처 부정수급 적발액 478억 원. 결제 위치정보 확인과 QR·생체인증 결제가 확대됩니다.</p></div>
 <div class="card"><b>요양기관</b><p class="note">2025년 부당청구 적발 기관 1,064곳, 적발액 298억 원. 단순 실수도 부당청구에 포함됩니다.</p></div>
 <div class="card"><b>보조금</b><p class="note">2026년 국고보조금 부정수급 근절대책으로 보조사업 1만 3천여 건 현장점검, 제재와 신고포상금이 강화됐습니다.</p></div>
@@ -133,7 +226,7 @@ cur=0;tabs();show();
 </div></div></section>
 <section class="s" id="how"><div class="w">
   <h2>쓰는 법 3단계</h2>
-  <div class="g3"><div class="card"><b>1. 공통 점검</b><p class="note">30문항으로 인력·기록·청구·회계·게시·대응의 빈틈을 찾습니다.</p></div><div class="card"><b>2. 분야별 점검</b><p class="note">우리 분야 8문항으로 자주 적발되는 곳을 확인합니다.</p></div><div class="card"><b>3. 서식 갖추기</b><p class="note">분야별 서식·점검표로 매달 같은 방식으로 기록합니다.</p></div><div class="card"><b>4. 해마다 갱신</b><p class="note">지침·고시가 바뀌면 점검표를 새로 받습니다.</p></div></div>
+  <div class="g3"><div class="card"><b>1. 공통 점검</b><p class="note">30문항으로 인력·기록·청구·회계·게시·대응의 빈틈을 찾습니다.</p></div><div class="card"><b>2. 분야별 점검</b><p class="note">우리 분야 8문항으로 자주 적발되는 곳을 확인합니다.</p></div><div class="card"><b>3. 서식 갖추기</b><p class="note">분야별 서식·점검표로 매달 같은 방식으로 기록합니다.</p></div><div class="card"><b>4. 결제·정산 전 점검</b><p class="note">바우처 결제, 교습비 게시, 보조금 정산을 무료 도구로 미리 확인합니다.</p></div><div class="card"><b>5. 해마다 갱신</b><p class="note">지침·고시가 바뀌면 점검표를 새로 받습니다.</p></div></div>
 </div></section>
 <section class="s" id="shop" style="background:#fff"><div class="w">
   <h2>더 편하게 쓰는 상품</h2>
