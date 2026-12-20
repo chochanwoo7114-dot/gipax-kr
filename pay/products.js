@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -305,6 +305,14 @@ window.GIPAX_PAY = {
         { id: 'MTG-FULL-5', name: '충전권 전체(100%) 5장', price: 12900, desc: '5회분 묶음' },
         { id: 'MTG-FULL-10', name: '충전권 전체(100%) 10장', price: 23900, desc: '10회분 묶음' }
       ]},
+    { id: 'rulekeep', brand: '기준지킴 RULE KEEPER · 정부 지원 기관 기준 점검', home: 'https://www.gipax.kr/rulekeep/',
+      note: '기준 준수를 돕는 정보·서식 상품입니다. 행정처분·환수 대응의 법률 판단과 대리는 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 보고서는 자료를 받은 뒤 5영업일 안에 드립니다.',
+      items: [
+        { id: 'RK-MONTH', name: '기준 변경 알림·월간 자체 점검 이용권(기관 단위)', price: 10890, desc: '분야별 지침·고시 변경 소식과 매달 자체 점검 목록을 이메일로 보내 드립니다.(9,900원 + 부가세)' },
+        { id: 'RK-KIT', name: '분야별 기준 서식·점검표 묶음', price: 33000, desc: '고른 분야의 기록지, 월간 점검표, 점검 대응 서류 목록(한글·엑셀·PDF)(30,000원 + 부가세)' },
+        { id: 'RK-AUDIT', name: '우리 기관 맞춤 자체 점검 보고서', price: 54890, desc: '운영 자료(개인정보 제외)로 빈틈과 고칠 순서를 정리한 PDF 보고서(49,900원 + 부가세)' }
+      ] },
     { id: 'carecenter', brand: '돌봄센터 도우미 CARE CENTER AI · 방문요양센터', home: 'https://www.gipax.kr/carecenter/',
       note: '재가 장기요양기관 운영 도구·서식 상품입니다. 수급자 소개·알선과 법률·노무 판단은 포함되지 않습니다.',
       deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. AI 응대는 개통 일정을 이메일로 안내합니다.',

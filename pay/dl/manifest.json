@@ -769,6 +769,24 @@
    "bytes": 7089,
    "sha256": "5510cd2c09ae168e70c5060cb1ac84cd7d2ad2c1a2195d367ab2e10436d4adc3"
   },
+  "RK-MONTH": {
+   "name": "기준 변경 알림·월간 자체 점검 이용권(기관 단위)",
+   "group": "rulekeep",
+   "bytes": 7615,
+   "sha256": "4e935ec12b06ba1c054d93b175636e99a0fd2b54d03fb8ac0db73710848f1ddb"
+  },
+  "RK-KIT": {
+   "name": "분야별 기준 서식·점검표 묶음",
+   "group": "rulekeep",
+   "bytes": 7575,
+   "sha256": "af45408d905e84d9b7f0fbb5302a2fc02ba59b4987dab652349d8eba5233a573"
+  },
+  "RK-AUDIT": {
+   "name": "우리 기관 맞춤 자체 점검 보고서",
+   "group": "rulekeep",
+   "bytes": 7592,
+   "sha256": "67dd15677d9a06a6b9af47ef2b3f939326dcbf572d0b5be86221be4d25977279"
+  },
   "CTR-MONTH": {
    "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
    "group": "carecenter",
