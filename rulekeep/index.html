@@ -86,7 +86,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <span class="kick">무료 상품 · 기관 운영자용 점검</span>
   <h1>모르고 한 실수도<br>환수 대상이 됩니다</h1>
   <p>정부 돈을 받는 기관은 기록·결제·회계·게시 기준이 까다롭고 해마다 바뀝니다. 30문항 공통 점검과 분야별 8문항 점검으로 우리 기관의 빈틈을 먼저 찾으세요.</p>
-  <a class="btn" href="#tool">무료 공통 점검 30문항 →</a><a class="btn ghost" href="#tools">무료 도구 3종</a>
+  <a class="btn" href="#tool">무료 공통 점검 30문항 →</a><a class="btn ghost" href="#tools">무료 도구 6종</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
 </div></div>
 <main>
@@ -106,9 +106,9 @@ var S=[
 {k:'kids',n:'지역아동센터',d:'지역아동센터·방과후 돌봄',q:['아동 출결 기록이 실제와 같다','종사자 근무 기록이 실제와 같다','보조금 전용 통장·카드로만 쓴다','지출마다 증빙을 남긴다','프로그램 운영 기록과 사진이 있다','급식 제공 기록이 있다','안전·아동학대 예방 교육을 했다','연간 사업계획과 정산을 기한 안에 낸다'],t:'출결 기록과 보조금 증빙이 어긋나면 개선명령과 사업 배제로 이어질 수 있습니다.'},
 {k:'academy',n:'학원·교습소',d:'학원·교습소·유아 대상 학원',q:['교습비를 교육청에 등록한 금액대로 받는다','교습비를 바꾸면 먼저 변경 등록한다','교습비 게시표를 잘 보이는 곳에 붙였다','교습비 외 비용을 따로 받지 않는다','광고에 학원 명칭·등록번호·교습비를 표시한다','등록하지 않은 과정을 운영하지 않는다','강사 채용·해임을 통보했다','강사 성범죄 경력을 조회했다'],t:'교습비 변경 미등록과 게시 위반이 가장 많이 적발됩니다. 과징금 신설과 신고포상금 인상이 추진되고 있습니다.',l:'#ac',lt:'교습비 게시표 만들기'},
 {k:'grant',n:'보조금 사업자',d:'국고·지방보조금을 받는 기업·단체',q:['보조금 전용 계좌·카드로만 집행한다','사업계획에 없는 곳에 쓰지 않는다','인건비를 다른 재원과 중복 지급하지 않는다','증빙을 거짓 없이 원본으로 남긴다','변경이 필요하면 먼저 승인을 받는다','정산 보고를 기한 안에 낸다','남은 보조금과 이자를 반환한다','관련 장부를 정해진 기간 보관한다'],t:'2026년 국고보조금 부정수급 근절대책으로 점검과 제재부가금, 신고포상금이 크게 강화됐습니다.',l:'#gs',lt:'보조금 정산 점검표 열기'},
-{k:'rnd',n:'R&D·기업 지원사업',d:'중기부·산업부·과기부 R&D, 기업 지원금 수행 기업',q:['참여연구원이 실제로 과제에 참여한다','인건비를 연구원 본인 계좌로 지급하고 되돌려받지 않는다','연구재료비는 실제 구매·검수 기록이 있다','납품업체와 대가를 주고받지 않는다','과제와 관계없는 비용을 넣지 않는다','이미 개발된 제품을 새 과제로 신청하지 않았다','연구비 관리 시스템에 증빙을 제때 올린다','협약 변경이 필요하면 먼저 승인을 받는다'],t:'가짜 연구원 등록, 허위 재료비 정산, 이미 개발된 제품 재신청이 대표적인 적발 유형입니다. 참여 제한과 제재부가금이 함께 올 수 있습니다.',l:'#gs',lt:'보조금 정산 점검표 열기'},
-{k:'employ',n:'고용장려금 사업주',d:'청년일자리·고용유지·장애인 고용 등 고용 지원금을 받는 사업주',q:['신규 채용으로 신청한 직원이 실제로 새로 채용한 사람이다','기존 직원을 퇴사·재입사시켜 신청하지 않았다','휴직 지원금은 계획대로 실제 휴직시켰다(휴직 중 근무 없음)','근로계약서·급여 이체 기록이 신청 내용과 같다','지원 기간 중 감원 제한 등 조건을 확인했다','친인척 채용 제한 여부를 확인했다','출퇴근 기록이 남아 있다','지원 요건이 바뀌면 바로 신고한다'],t:'기존 직원을 신규 채용처럼 꾸미거나 휴직 중 일을 시키면 지원금 전액 반환과 추가징수가 올 수 있습니다. 조사 전 자진신고하면 추가징수가 면제될 수 있습니다.',l:'https://www.gipax.kr/insa/',lt:'인사도움 열기'},
-{k:'vehicle',n:'친환경차·유가보조금 운수사업자',d:'전기·수소차 구매보조금, 화물·버스·택시 유가보조금 수령 사업자',q:['보조금 받은 차량을 의무운행기간 안에 팔거나 수출하지 않는다','명의 이전·폐차 전에 보조금 조건을 확인한다','유가보조금 카드는 해당 차량 주유에만 쓴다','한 번 주유량이 차량 연료탱크 용량을 넘지 않는다','실제 주유량과 결제 금액이 같다','휴업·운행 중지 기간에 유가보조금을 받지 않는다','주유 영수증·운행 기록을 보관한다','차량 변경 사항을 바로 신고한다'],t:'친환경자동차보조금은 최근 환수가 가장 빠르게 늘어난 항목입니다. 의무운행기간과 주유 기록 관리가 핵심입니다.'},
+{k:'rnd',n:'R&D·기업 지원사업',d:'중기부·산업부·과기부 R&D, 기업 지원금 수행 기업',q:['참여연구원이 실제로 과제에 참여한다','인건비를 연구원 본인 계좌로 지급하고 되돌려받지 않는다','연구재료비는 실제 구매·검수 기록이 있다','납품업체와 대가를 주고받지 않는다','과제와 관계없는 비용을 넣지 않는다','이미 개발된 제품을 새 과제로 신청하지 않았다','연구비 관리 시스템에 증빙을 제때 올린다','협약 변경이 필요하면 먼저 승인을 받는다'],t:'가짜 연구원 등록, 허위 재료비 정산, 이미 개발된 제품 재신청이 대표적인 적발 유형입니다. 참여 제한과 제재부가금이 함께 올 수 있습니다.',l:'#rd',lt:'R&D 정산 사전 점검 열기'},
+{k:'employ',n:'고용장려금 사업주',d:'청년일자리·고용유지·장애인 고용 등 고용 지원금을 받는 사업주',q:['신규 채용으로 신청한 직원이 실제로 새로 채용한 사람이다','기존 직원을 퇴사·재입사시켜 신청하지 않았다','휴직 지원금은 계획대로 실제 휴직시켰다(휴직 중 근무 없음)','근로계약서·급여 이체 기록이 신청 내용과 같다','지원 기간 중 감원 제한 등 조건을 확인했다','친인척 채용 제한 여부를 확인했다','출퇴근 기록이 남아 있다','지원 요건이 바뀌면 바로 신고한다'],t:'기존 직원을 신규 채용처럼 꾸미거나 휴직 중 일을 시키면 지원금 전액 반환과 추가징수가 올 수 있습니다. 조사 전 자진신고하면 추가징수가 면제될 수 있습니다.',l:'#em',lt:'고용장려금 요건 점검표 열기'},
+{k:'vehicle',n:'친환경차·유가보조금 운수사업자',d:'전기·수소차 구매보조금, 화물·버스·택시 유가보조금 수령 사업자',q:['보조금 받은 차량을 의무운행기간 안에 팔거나 수출하지 않는다','명의 이전·폐차 전에 보조금 조건을 확인한다','유가보조금 카드는 해당 차량 주유에만 쓴다','한 번 주유량이 차량 연료탱크 용량을 넘지 않는다','실제 주유량과 결제 금액이 같다','휴업·운행 중지 기간에 유가보조금을 받지 않는다','주유 영수증·운행 기록을 보관한다','차량 변경 사항을 바로 신고한다'],t:'친환경자동차보조금은 최근 환수가 가장 빠르게 늘어난 항목입니다. 의무운행기간과 주유 기록 관리가 핵심입니다.',l:'#fu',lt:'주유 기록 점검기 열기'},
 {k:'care',n:'요양기관',d:'방문요양·주야간보호·요양원',q:['요양보호사 근무 기록이 실제와 같다','RFID 태그를 수급자 집에서만 찍는다','청구 시간이 실제 제공 시간과 같다','인력배치·가산 기준을 매달 확인한다','자격·신고가 안 된 사람이 서비스하지 않는다','본인부담금을 면제·할인하지 않는다','올해 고시 개정 내용을 확인했다','청구 전에 기록을 점검한다'],t:'실수로 기준을 어겨도 환수 대상입니다. 돌봄센터 도우미의 청구 전 점검기로 급여 기록을 미리 확인하세요.',l:'https://www.gipax.kr/carecenter/#claim',lt:'청구 전 점검기 열기'}];
 var K='gip-rulekeep-sector',st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 var cur=null;function $(i){return document.getElementById(i)}
@@ -126,7 +126,7 @@ cur=0;tabs();show();
 })();</script>
 <p class="note" style="margin-top:14px">GIP는 기준을 지키도록 돕는 도구와 서식을 제공합니다. 행정처분·환수 대응 같은 법률 판단은 변호사·행정사 등 전문가에게 받으세요. 이 점검은 기록을 바꾸지 않으며, 기록은 언제나 사실대로 남겨야 합니다.</p>
 </div></section>
-<style>#tools label.f{display:block;margin-top:10px;font-weight:600}#tools input:not([type=file]){display:block;width:100%;box-sizing:border-box;padding:9px;font:inherit;border:1px solid #cbd5e1;border-radius:8px}#acSheet{overflow-x:auto}#acSheet table{min-width:480px}#acSheet td,#acSheet th{word-break:keep-all}</style><section class="s" id="tools"><div class="w"><span id="vc"></span><span id="ac"></span><span id="gs"></span><h2>무료 도구 3종</h2>
+<style>#tools label.f,#tools2 label.f{display:block;margin-top:10px;font-weight:600}#tools2 select{display:block;width:100%;padding:9px;font:inherit;border:1px solid #cbd5e1;border-radius:8px}#tools input:not([type=file]),#tools2 input:not([type=file]){display:block;width:100%;box-sizing:border-box;padding:9px;font:inherit;border:1px solid #cbd5e1;border-radius:8px}#acSheet{overflow-x:auto}#acSheet table{min-width:480px}#acSheet td,#acSheet th{word-break:keep-all}</style><section class="s" id="tools"><div class="w"><span id="vc"></span><span id="ac"></span><span id="gs"></span><h2>무료 도구 3종</h2>
 <p class="lead">파일과 입력 내용은 서버로 가지 않고 이 브라우저 안에서만 처리합니다. 이용자·학생·직원 이름 대신 번호나 이니셜을 쓰세요.</p>
 <div class="ab" role="tablist" style="flex-wrap:wrap;gap:8px"><button type="button" class="nx2" data-t="vc">바우처 결제 전 점검기</button><button type="button" class="nx2" data-t="ac">학원 교습비 게시표 만들기</button><button type="button" class="nx2" data-t="gs">보조금 정산 점검표</button></div>
 
@@ -219,6 +219,101 @@ bs.forEach(function(b){b.onclick=function(){sel(b.dataset.t)}});var hs=(location
 window.addEventListener('hashchange',function(){var h=location.hash.replace('#','');if(['vc','ac','gs'].indexOf(h)>=0){sel(h);$('tools').scrollIntoView()}});
 ac();
 })();</script>
+</div></section><section class="s" id="tools2" style="background:#fff"><div class="w"><span id="rd"></span><span id="em"></span><span id="fu"></span><h2>기업·사업주용 무료 도구 3종</h2>
+<p class="lead">기업 지원사업·R&D, 고용장려금, 유가보조금을 받는 사업자를 위한 점검 도구입니다. 파일은 서버로 가지 않고 이 브라우저 안에서만 처리합니다.</p>
+<div class="ab" role="tablist" style="flex-wrap:wrap;gap:8px"><button type="button" class="nx2" data-u="rd">R&D·지원사업 정산 사전 점검</button><button type="button" class="nx2" data-u="em">고용장려금 요건 점검표</button><button type="button" class="nx2" data-u="fu">유가보조금 주유 기록 점검기</button></div>
+
+<div class="tp2" id="tp2-rd" style="margin-top:14px"><div class="grid2"><div class="card">
+<p class="note"><b>R&D·지원사업 정산 사전 점검</b> — RCMS·이지바로·e나라도움 등에서 내려받은 집행내역. 첫 줄 열 이름: 일자, 비목, 거래처, 금액, 증빙, 대상자, 본인계좌, 검수, 특수관계</p>
+<label class="f" for="rdS">협약 기간 시작</label><input id="rdS" type="date" value="2027-01-01"><label class="f" for="rdE">협약 기간 끝</label><input id="rdE" type="date" value="2027-12-31">
+<label class="f" for="rdP">참여율 (한 줄에 하나: 연구원, 이 과제 참여율%, 다른 과제 참여율% 합계)</label><textarea id="rdP" rows="3" style="width:100%;font:inherit">R1, 50, 40
+R2, 70, 50</textarea>
+<input type="file" id="rdFile" accept=".csv,.txt" aria-label="R&D 집행내역 CSV" style="margin-top:8px"><textarea id="rdText" rows="6" style="width:100%;font:13px/1.5 monospace;margin-top:8px" aria-label="R&D 집행내역 붙여 넣기"></textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="rdRun">점검하기</button> <button type="button" class="nx2" id="rdDemo">예시 불러오기</button></div></div>
+<div class="card side" aria-live="polite"><p class="verdict" id="rdSum">예시를 불러오거나 집행내역을 넣으세요.</p><div id="rdOut"></div></div></div>
+<p class="note">점검 8가지: 협약 기간 밖 집행, 증빙 빈칸, 인건비를 본인 계좌로 주지 않음, 재료비·장비 검수 기록 없음, 특수관계 거래처, 같은 거래처 같은 금액 반복, 연구원 참여율 합계 100% 초과, 같은 연구원 같은 달 인건비 2회 이상. 가짜 연구원 등록, 허위 재료비 정산, 이미 개발된 제품 재신청은 대표적인 적발 유형입니다.</p></div>
+
+<div class="tp2" id="tp2-em" style="margin-top:14px" hidden><div class="grid2"><div class="card">
+<p class="note"><b>고용장려금 요건 점검표</b> — 지원금을 신청했거나 신청할 직원을 이름 없이 넣으세요. 첫 줄 열 이름: 직원, 지원금, 입사일, 보험취득일, 이전재직, 친인척, 휴직중근무일, 급여이체</p>
+<label class="f" for="emCut">지원 기간 중 감원(권고사직·해고)이 있었나요?</label><select id="emCut"><option value="N">없음</option><option value="Y">있음</option></select>
+<input type="file" id="emFile" accept=".csv,.txt" aria-label="고용장려금 직원 목록 CSV" style="margin-top:8px"><textarea id="emText" rows="6" style="width:100%;font:13px/1.5 monospace;margin-top:8px" aria-label="고용장려금 직원 목록 붙여 넣기"></textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="emRun">점검하기</button> <button type="button" class="nx2" id="emDemo">예시 불러오기</button></div></div>
+<div class="card side" aria-live="polite"><p class="verdict" id="emSum">예시를 불러오거나 직원 목록을 넣으세요.</p><div id="emOut"></div></div></div>
+<p class="note">점검 7가지: 이전에 다니던 직원의 신규 채용 신청, 친인척 채용, 휴직 중 근무, 입사일과 4대보험 취득일 불일치, 급여를 계좌로 주지 않음, 입사일 빈칸, 지원 기간 중 감원. 지원금마다 세부 요건이 다르니 고용24 공고와 관할 고용센터 안내를 꼭 확인하세요. 조사 전에 스스로 신고하면 추가징수가 면제될 수 있습니다.</p></div>
+
+<div class="tp2" id="tp2-fu" style="margin-top:14px" hidden><div class="grid2"><div class="card">
+<p class="note"><b>유가보조금 주유 기록 점검기</b> — 화물·버스·택시 유가보조금 카드 주유 내역. 첫 줄 열 이름: 일자, 시각, 차량번호, 카드차량, 주유량, 금액, 탱크용량, 운행</p>
+<input type="file" id="fuFile" accept=".csv,.txt" aria-label="주유 내역 CSV"><textarea id="fuText" rows="7" style="width:100%;font:13px/1.5 monospace;margin-top:8px" aria-label="주유 내역 붙여 넣기"></textarea>
+<div class="ab" style="margin-top:8px"><button type="button" class="nx2" id="fuRun">점검하기</button> <button type="button" class="nx2" id="fuDemo">예시 불러오기</button></div></div>
+<div class="card side" aria-live="polite"><p class="verdict" id="fuSum">예시를 불러오거나 주유 내역을 넣으세요.</p><div id="fuOut"></div></div></div>
+<p class="note">점검 6가지: 탱크 용량보다 많은 주유, 다른 차량 카드 사용, 같은 차량 3시간 안 재주유, 리터당 단가가 다른 주유보다 크게 다름, 운행하지 않은 날 주유, 주유량·금액 빈칸. 최종 판단은 관할 지자체 유가보조금 지침을 따르세요.</p></div>
+
+<script>(function(){
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function split(l){var o=[],c='',q=false;for(var i=0;i<l.length;i++){var ch=l[i];if(ch=='"'){q=!q}else if((ch==','||ch=='\t')&&!q){o.push(c.trim());c=''}else c+=ch}o.push(c.trim());return o}
+function num(s){var n=parseFloat(String(s||'').replace(/[^0-9.\-]/g,''));return isNaN(n)?null:n}
+function won(n){return (n||0).toLocaleString('ko-KR')+'원'}
+function Y(v){return /^(Y|예|있음|O)$/i.test(String(v||'').trim())}
+function table(txt,need){var ls=txt.replace(/\r/g,'').split('\n').filter(function(x){return x.trim()});if(ls.length<2)return {err:'첫 줄 열 이름과 기록 줄을 넣어 주세요.'};var hd=split(ls[0]);var miss=need.filter(function(h){return hd.indexOf(h)<0});if(miss.length)return {err:'필수 열이 없습니다: '+miss.join(', ')};return {rows:ls.slice(1).map(function(l,k){var c=split(l),o={n:k+2};hd.forEach(function(h,i){o[h]=c[i]||''});return o}),hd:hd}}
+function render(sumId,outId,T,A,F,n,tail){var tot=0,h='';F.forEach(function(f,i){tot+=f.length;h+='<div class="res '+(f.length?'bad':'good')+'" style="margin:6px 0"><b>'+(i+1)+'. '+T[i]+' — '+(f.length?f.length+'건':'문제 없음')+'</b>'+(f.length?'<br>'+f.slice(0,6).map(esc).join('<br>')+(f.length>6?'<br>외 '+(f.length-6)+'건':'')+'<br><span class="note">'+A[i]+'</span>':'')+'</div>'});
+ $(sumId).textContent=n+'줄 점검 · 확인할 곳 '+tot+'건'+(tot?' — '+tail:' — 걸린 곳이 없습니다');$(outId).innerHTML=h}
+function file(inp,ta,run){$(inp).onchange=function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){var b=rd.result,t=new TextDecoder('utf-8').decode(b);if(t.indexOf('\ufffd')>=0){try{t=new TextDecoder('euc-kr').decode(b)}catch(e){}}t=t.replace(/^\ufeff/,'');$(ta).value=t;run()};rd.readAsArrayBuffer(f)}}
+/* R&D */
+var RD='일자,비목,거래처,금액,증빙,대상자,본인계좌,검수,특수관계\n2026-12-28,연구재료비,부품상사,500000,세금계산서,,,,N\n2027-02-10,인건비,,2000000,급여명세,R1,Y,,N\n2027-02-25,인건비,,2000000,급여명세,R1,Y,,N\n2027-03-05,연구재료비,부품상사,800000,세금계산서,,,N,N\n2027-03-05,연구재료비,부품상사,800000,세금계산서,,,Y,N\n2027-03-20,인건비,,1800000,급여명세,R2,N,,N\n2027-04-02,연구활동비,가족회사,1200000,,,,,Y';
+function rd(){var t=table($('rdText').value,['일자','비목','금액']);if(t.err){$('rdSum').textContent=t.err;$('rdOut').innerHTML='';return}
+ var R=t.rows,F=[[],[],[],[],[],[],[],[]],S=$('rdS').value,E=$('rdE').value,dup={},pay={};
+ R.forEach(function(r){var a=num(r['금액'])||0;
+  if(S&&E&&(r['일자']<S||r['일자']>E))F[0].push(r.n+'행 ('+r['일자']+' '+r['비목']+')');
+  if('증빙' in r&&!r['증빙'])F[1].push(r.n+'행 ('+r['비목']+' '+won(a)+')');
+  if(/인건비/.test(r['비목'])&&r['본인계좌']&&!Y(r['본인계좌']))F[2].push(r.n+'행 ('+r['대상자']+')');
+  if(/재료비|장비|기자재/.test(r['비목'])&&r['검수']!==undefined&&!Y(r['검수']))F[3].push(r.n+'행 ('+r['거래처']+' '+won(a)+')');
+  if(Y(r['특수관계']))F[4].push(r.n+'행 ('+r['거래처']+')');
+  if(r['거래처']){var k=r['거래처']+'|'+a;(dup[k]=dup[k]||[]).push(r.n)}
+  if(/인건비/.test(r['비목'])&&r['대상자']){var p=r['대상자']+'|'+r['일자'].slice(0,7);(pay[p]=pay[p]||[]).push(r.n)}});
+ Object.keys(dup).forEach(function(k){if(dup[k].length>1)F[5].push(dup[k].join('·')+'행 ('+k.split('|')[0]+' '+won(+k.split('|')[1])+')')});
+ $('rdP').value.split('\n').map(split).forEach(function(c){var a=num(c[1]),b=num(c[2]);if(c[0]&&a!=null&&a+(b||0)>100)F[6].push(c[0]+' — 합계 '+(a+(b||0))+'%')});
+ Object.keys(pay).forEach(function(k){if(pay[k].length>1)F[7].push(pay[k].join('·')+'행 ('+k.replace('|',' ')+')')});
+ render('rdSum','rdOut',['협약 기간 밖 집행','증빙 빈칸','인건비를 본인 계좌로 주지 않음','재료비·장비 검수 기록 없음','특수관계 거래처','같은 거래처 같은 금액 반복','참여율 합계 100% 초과','같은 연구원 같은 달 인건비 2회 이상'],
+ ['협약 기간 밖 집행은 인정되지 않는 것이 원칙입니다.','증빙 원본을 갖추세요.','인건비는 연구원 본인 계좌로 지급해야 합니다.','실제 구매·납품을 확인한 검수 기록을 남기세요.','가족·관계 회사와의 거래는 승인·공정 가격 근거를 남기세요.','중복 결제인지 확인하세요.','참여율 합계가 100%를 넘으면 인건비가 인정되지 않을 수 있습니다.','중복 지급인지 확인하세요.'],F,R.length,'정산 전에 바로잡으세요');try{track('rndcheck')}catch(e){}}
+$('rdRun').onclick=rd;$('rdDemo').onclick=function(){$('rdText').value=RD;rd()};file('rdFile','rdText',rd);
+/* 고용장려금 */
+var EM='직원,지원금,입사일,보험취득일,이전재직,친인척,휴직중근무일,급여이체\nA,신규고용장려금,2027-01-02,2027-01-02,N,N,0,Y\nB,신규고용장려금,2027-01-10,2027-02-01,Y,N,0,Y\nC,고용유지지원금,2023-05-01,2023-05-01,N,N,3,Y\nD,신규고용장려금,2027-02-01,2027-02-01,N,Y,0,N\nE,신규고용장려금,,2027-03-01,N,N,0,Y';
+function em(){var t=table($('emText').value,['직원','입사일']);if(t.err){$('emSum').textContent=t.err;$('emOut').innerHTML='';return}
+ var R=t.rows,F=[[],[],[],[],[],[],[]];
+ R.forEach(function(r){var w=r['직원']+(r['지원금']?' · '+r['지원금']:'');
+  if(Y(r['이전재직']))F[0].push(r.n+'행 ('+w+')');
+  if(Y(r['친인척']))F[1].push(r.n+'행 ('+w+')');
+  if((num(r['휴직중근무일'])||0)>0)F[2].push(r.n+'행 ('+w+', '+r['휴직중근무일']+'일)');
+  if(r['입사일']&&r['보험취득일']&&r['입사일']!==r['보험취득일'])F[3].push(r.n+'행 ('+r['직원']+' 입사 '+r['입사일']+' / 취득 '+r['보험취득일']+')');
+  if(r['급여이체']&&!Y(r['급여이체']))F[4].push(r.n+'행 ('+r['직원']+')');
+  if(!r['입사일'])F[5].push(r.n+'행 ('+r['직원']+')')});
+ if($('emCut').value==='Y')F[6].push('지원 기간 중 감원 있음');
+ render('emSum','emOut',['이전 재직자를 신규 채용으로 신청','친인척 채용','휴직 중 근무','입사일과 4대보험 취득일 불일치','급여를 계좌로 주지 않음','입사일 빈칸','지원 기간 중 감원'],
+ ['예전에 다니던 직원을 새로 채용한 것처럼 신청하면 환수·제재 대상이 될 수 있습니다.','친인척은 지원 대상에서 빠지는 경우가 많습니다. 공고 요건을 확인하세요.','휴직 지원금은 실제로 휴직해야 합니다. 휴직 중 일을 시키면 지원금 전체가 문제 될 수 있습니다.','실제 입사일과 신고일을 맞추세요.','계좌 이체 기록이 근무·지급의 증거가 됩니다.','입사일을 채우세요.','감원이 있으면 지원이 제한될 수 있습니다. 관할 고용센터에 확인하세요.'],F,R.length,'신청·유지 전에 확인하세요');try{track('employcheck')}catch(e){}}
+$('emRun').onclick=em;$('emDemo').onclick=function(){$('emText').value=EM;em()};$('emCut').onchange=function(){if($('emText').value)em()};file('emFile','emText',em);
+/* 유가보조금 */
+var FU='일자,시각,차량번호,카드차량,주유량,금액,탱크용량,운행\n2027-01-04,07:10,12가3456,12가3456,180,297000,200,Y\n2027-01-04,08:40,12가3456,12가3456,60,99000,200,Y\n2027-01-05,09:00,12가3456,98나7654,150,247500,200,Y\n2027-01-06,10:00,34다5678,34다5678,260,429000,240,Y\n2027-01-07,11:00,34다5678,34다5678,100,240000,240,Y\n2027-01-08,12:00,34다5678,34다5678,90,148500,240,N';
+function fu(){var t=table($('fuText').value,['일자','차량번호','주유량']);if(t.err){$('fuSum').textContent=t.err;$('fuOut').innerHTML='';return}
+ var R=t.rows,F=[[],[],[],[],[],[]],up=[];
+ R.forEach(function(r){var l=num(r['주유량']),a=num(r['금액']),cap=num(r['탱크용량']);
+  if(l!=null&&cap!=null&&l>cap)F[0].push(r.n+'행 ('+r['차량번호']+' '+l+'L / 탱크 '+cap+'L)');
+  if(r['카드차량']&&r['카드차량']!==r['차량번호'])F[1].push(r.n+'행 (차량 '+r['차량번호']+' / 카드 '+r['카드차량']+')');
+  if(r['운행']&&!Y(r['운행']))F[4].push(r.n+'행 ('+r['차량번호']+' '+r['일자']+')');
+  if(l==null||a==null)F[5].push(r.n+'행');
+  if(l&&a){r.u=a/l;up.push(r.u)}
+  var m=/^(\d{1,2}):(\d{2})$/.exec(r['시각']||'');r.t=m?new Date(r['일자']+'T'+(m[1].length<2?'0'+m[1]:m[1])+':'+m[2]+':00').getTime():null});
+ var g={};R.forEach(function(r){if(r.t!=null)(g[r['차량번호']]=g[r['차량번호']]||[]).push(r)});
+ Object.keys(g).forEach(function(k){var a=g[k].sort(function(x,y){return x.t-y.t});for(var i=1;i<a.length;i++)if(a[i].t-a[i-1].t<3*3600e3)F[2].push(a[i-1].n+'·'+a[i].n+'행 ('+k+')')});
+ if(up.length>=3){var s=up.slice().sort(function(a,b){return a-b}),med=s[Math.floor(s.length/2)];R.forEach(function(r){if(r.u&&Math.abs(r.u-med)/med>0.2)F[3].push(r.n+'행 (리터당 '+Math.round(r.u).toLocaleString('ko-KR')+'원 / 보통 '+Math.round(med).toLocaleString('ko-KR')+'원)')})}
+ render('fuSum','fuOut',['탱크 용량보다 많은 주유','다른 차량 카드 사용','같은 차량 3시간 안 재주유','리터당 단가가 크게 다름','운행하지 않은 날 주유','주유량·금액 빈칸'],
+ ['한 번에 탱크 용량보다 많이 넣을 수 없습니다. 다른 차량 주유가 아닌지 확인하세요.','유가보조금 카드는 등록된 차량에만 쓸 수 있습니다.','실제 운행 기록과 맞는지 확인하세요.','주유량을 부풀리거나 다른 물품을 결제하지 않았는지 확인하세요.','휴업·운행 중지일에는 보조금을 받을 수 없습니다.','영수증대로 채우세요.'],F,R.length,'신청 전에 확인하세요');try{track('fuelcheck')}catch(e){}}
+$('fuRun').onclick=fu;$('fuDemo').onclick=function(){$('fuText').value=FU;fu()};file('fuFile','fuText',fu);
+var bs=document.querySelectorAll('#tools2 [data-u]');function sel(t){bs.forEach(function(b){var on=b.dataset.u===t;b.setAttribute('aria-selected',on);b.style.outline=on?'3px solid currentColor':'';$('tp2-'+b.dataset.u).hidden=!on})}
+bs.forEach(function(b){b.onclick=function(){sel(b.dataset.u)}});
+function fromHash(){var h=location.hash.replace('#','');if(['rd','em','fu'].indexOf(h)>=0){sel(h);setTimeout(function(){$('tools2').scrollIntoView()},50)}}
+sel('rd');fromHash();window.addEventListener('hashchange',fromHash);
+})();</script>
 </div></section><section class="s" id="why"><div class="w"><h2>점검이 강해지고 있습니다</h2><div class="g3">
 <div class="card"><b>바우처</b><p class="note">2025년 사회서비스 전자바우처 부정수급 적발액 478억 원. 결제 위치정보 확인과 QR·생체인증 결제가 확대됩니다.</p></div>
 <div class="card"><b>요양기관</b><p class="note">2025년 부당청구 적발 기관 1,064곳, 적발액 298억 원. 단순 실수도 부당청구에 포함됩니다.</p></div>
@@ -236,9 +331,9 @@ ac();
 <section class="s" id="shop" style="background:#fff"><div class="w">
   <h2>더 편하게 쓰는 상품</h2>
   <p class="lead">공통 점검과 분야별 점검은 계속 무료입니다. 서식·점검표와 맞춤 점검이 필요하면 아래 상품을 쓰세요.</p>
-  <div class="prod" style="--pc:4">
+  <div class="prod" style="--pc:8">
     <div class="card free"><h3>무료 상품</h3><div class="price">0원</div><p class="note">이 페이지의 기관 공통 점검 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
-    <div class="card"><h3>기준 변경 알림·월간 자체 점검 이용권(기관 단위)</h3><div class="price">5,500원 <small>/ 월(부가세 포함)</small></div><p class="note">우리 분야의 지침·고시 변경 소식과 매달 할 자체 점검 목록을 이메일로 보내 드립니다. 개통 일정은 결제 후 이메일로 안내합니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-MONTH">신청하기</a></div><div class="card"><h3>분야별 기준 서식·점검표 묶음</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">바우처·어린이집·지역아동센터·학원·보조금·R&amp;D·고용장려금·친환경차·유가보조금·요양 가운데 고른 분야의 기록지, 월간 점검표, 점검 대응 서류 목록(한글·엑셀·PDF)입니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-KIT">신청하기</a></div><div class="card"><h3>우리 기관 맞춤 자체 점검 보고서</h3><div class="price">54,890원 <small>(부가세 포함)</small></div><p class="note">보내 주신 운영 자료(개인정보 제외, 기록·집행 100건 이내)로 분야 기준에 맞춰 빈틈과 고칠 순서를 정리한 보고서(PDF)를 5영업일 안에 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-AUDIT">신청하기</a></div>
+    <div class="card"><h3>기준 변경 알림·월간 자체 점검 이용권(기관 단위)</h3><div class="price">5,500원 <small>/ 월(부가세 포함)</small></div><p class="note">우리 분야의 지침·고시 변경 소식과 매달 할 자체 점검 목록을 이메일로 보내 드립니다. 개통 일정은 결제 후 이메일로 안내합니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-MONTH">신청하기</a></div><div class="card"><h3>분야별 기준 서식·점검표 묶음</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">바우처·어린이집·지역아동센터·학원·보조금·R&amp;D·고용장려금·친환경차·유가보조금·요양 가운데 고른 분야의 기록지, 월간 점검표, 점검 대응 서류 목록(한글·엑셀·PDF)입니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-KIT">신청하기</a></div><div class="card"><h3>R&amp;D·지원사업 정산 사전 점검 보고서(100건 이내)</h3><div class="price">54,890원 <small>(부가세 포함)</small></div><p class="note">보내 주신 집행내역(개인정보 제외)을 증빙·비목·참여율·기간 기준으로 점검해, 정산 전에 고칠 곳을 정리한 보고서(PDF)를 5영업일 안에 드립니다. 회계감사·정산 대행은 포함되지 않습니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RND-CHECK">신청하기</a></div><div class="card"><h3>R&amp;D·지원사업 정산 점검 100건 추가</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">집행내역이 100건을 넘을 때 100건마다 추가하는 점검권입니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RND-ADD">신청하기</a></div><div class="card"><h3>고용장려금 요건 점검표·서식 묶음</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">지원금 신청·유지 때 쓰는 직원별 요건 점검표, 근무·휴직 기록지, 자체 점검 순서(한글·엑셀·PDF)입니다.</p><a class="btn" href="https://www.gipax.kr/pay/#EMP-KIT">신청하기</a></div><div class="card"><h3>유가보조금 월간 주유 기록 점검 보고서(차량 5대까지)</h3><div class="price">10,890원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 보내 주신 주유 내역을 점검해 확인할 곳을 정리한 보고서를 이메일로 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#FUEL-MONTH">신청하기</a></div><div class="card"><h3>우리 기관 맞춤 자체 점검 보고서</h3><div class="price">54,890원 <small>(부가세 포함)</small></div><p class="note">보내 주신 운영 자료(개인정보 제외, 기록·집행 100건 이내)로 분야 기준에 맞춰 빈틈과 고칠 순서를 정리한 보고서(PDF)를 5영업일 안에 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RK-AUDIT">신청하기</a></div>
   </div>
   <div class="card link"><h3>돌봄센터 도우미 — 청구 전 점검기 — 무료</h3><p class="note">요양기관이라면 급여 기록을 넣어 환수로 이어지기 쉬운 10가지를 바로 점검하세요.</p><a class="btn" href="https://www.gipax.kr/carecenter/#claim">점검기 열기</a></div>
   <p class="note">GIP는 기준 준수를 돕는 정보·도구·서식을 제공합니다. 행정처분·환수 대응의 법률 판단과 대리는 변호사·행정사 등 전문가에게 받으세요.</p>
