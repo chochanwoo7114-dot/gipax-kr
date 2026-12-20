@@ -1,0 +1,546 @@
+{
+ "updated": "2026-12-20",
+ "template": "cashflow/index.html",
+ "homes": [
+  {
+   "no": 1,
+   "cat": "A",
+   "name": "금리 갈아타기 도움",
+   "pain": "고금리 대출을 언제·어디로 바꿀지",
+   "slug": "refi",
+   "url": "https://www.gipax.kr/refi/",
+   "status": "todo"
+  },
+  {
+   "no": 2,
+   "cat": "A",
+   "name": "사업자 신용 키우기",
+   "pain": "신용 점수가 낮아 금리가 높음",
+   "slug": "bizcredit",
+   "url": "https://www.gipax.kr/bizcredit/",
+   "status": "todo"
+  },
+  {
+   "no": 3,
+   "cat": "A",
+   "name": "13주 자금표",
+   "pain": "다음 달 돈이 모자라는 걸 늦게 앎",
+   "slug": "cashflow",
+   "url": "https://www.gipax.kr/cashflow/",
+   "status": "live"
+  },
+  {
+   "no": 4,
+   "cat": "A",
+   "name": "매출 연동 자금",
+   "pain": "담보가 없어 대출이 안 됨",
+   "slug": "rbf",
+   "url": "https://www.gipax.kr/rbf/",
+   "status": "todo"
+  },
+  {
+   "no": 5,
+   "cat": "A",
+   "name": "납품대금 빨리 받기",
+   "pain": "납품 대금이 60~90일 뒤 들어옴",
+   "slug": "invoice",
+   "url": "https://www.gipax.kr/invoice/",
+   "status": "todo"
+  },
+  {
+   "no": 6,
+   "cat": "A",
+   "name": "지급 날짜 늦추기",
+   "pain": "원자재 대금을 먼저 내야 해 돈이 묶임",
+   "slug": "paylater",
+   "url": "https://www.gipax.kr/paylater/",
+   "status": "todo"
+  },
+  {
+   "no": 7,
+   "cat": "A",
+   "name": "법인카드·경비 통제",
+   "pain": "직원 지출이 새고 증빙이 엉망",
+   "slug": "spend",
+   "url": "https://www.gipax.kr/spend/",
+   "status": "todo"
+  },
+  {
+   "no": 8,
+   "cat": "A",
+   "name": "대금 지급 자동화",
+   "pain": "거래처 대금 지급이 수작업",
+   "slug": "payables",
+   "url": "https://www.gipax.kr/payables/",
+   "status": "todo"
+  },
+  {
+   "no": 9,
+   "cat": "A",
+   "name": "보증서 도움",
+   "pain": "신용·기술보증 서류가 어려움",
+   "slug": "guarantee",
+   "url": "https://www.gipax.kr/guarantee/",
+   "status": "todo"
+  },
+  {
+   "no": 10,
+   "cat": "A",
+   "name": "이자 부담 진단",
+   "pain": "빚 구조를 한눈에 못 봄",
+   "slug": "debtcheck",
+   "url": "https://www.gipax.kr/debtcheck/",
+   "status": "todo"
+  },
+  {
+   "no": 11,
+   "cat": "A",
+   "name": "환율 위험 관리",
+   "pain": "수입 원자재 값이 환율 따라 출렁",
+   "slug": "fx",
+   "url": "https://www.gipax.kr/fx/",
+   "status": "todo"
+  },
+  {
+   "no": 12,
+   "cat": "A",
+   "name": "연말 정산 절세 점검",
+   "pain": "받을 수 있는 세액공제를 놓침",
+   "slug": "taxcredit",
+   "url": "https://www.gipax.kr/taxcredit/",
+   "status": "todo"
+  },
+  {
+   "no": 13,
+   "cat": "B",
+   "name": "원자재 공동구매 조합",
+   "pain": "소량 구매라 단가 협상력이 없음",
+   "slug": "coop",
+   "url": "https://www.gipax.kr/coop/",
+   "status": "todo"
+  },
+  {
+   "no": 14,
+   "cat": "B",
+   "name": "납품단가 연동 도움",
+   "pain": "원자재가 올라도 납품가를 못 올림",
+   "slug": "costlink",
+   "url": "https://www.gipax.kr/costlink/",
+   "status": "todo"
+  },
+  {
+   "no": 15,
+   "cat": "B",
+   "name": "에너지 요금 절감",
+   "pain": "전기요금이 원가를 잠식",
+   "slug": "energy",
+   "url": "https://www.gipax.kr/energy/",
+   "status": "todo"
+  },
+  {
+   "no": 16,
+   "cat": "B",
+   "name": "지붕 태양광·전력 구매",
+   "pain": "공장 지붕은 놀고 전기값은 오름",
+   "slug": "solar",
+   "url": "https://www.gipax.kr/solar/",
+   "status": "todo"
+  },
+  {
+   "no": 17,
+   "cat": "B",
+   "name": "임대료·상가 협상",
+   "pain": "임대료 인상·재계약 협상이 불리",
+   "slug": "lease",
+   "url": "https://www.gipax.kr/lease/",
+   "status": "todo"
+  },
+  {
+   "no": 18,
+   "cat": "B",
+   "name": "물류비 줄이기",
+   "pain": "택배·화물 단가가 계속 오름",
+   "slug": "logistics",
+   "url": "https://www.gipax.kr/logistics/",
+   "status": "todo"
+  },
+  {
+   "no": 19,
+   "cat": "B",
+   "name": "구독·고정비 다이어트",
+   "pain": "안 쓰는 소프트웨어·통신비가 샘",
+   "slug": "subcut",
+   "url": "https://www.gipax.kr/subcut/",
+   "status": "todo"
+  },
+  {
+   "no": 20,
+   "cat": "B",
+   "name": "보험료 다시 짜기",
+   "pain": "보험이 겹치고 비쌈",
+   "slug": "insure",
+   "url": "https://www.gipax.kr/insure/",
+   "status": "todo"
+  },
+  {
+   "no": 21,
+   "cat": "B",
+   "name": "원가 계산기",
+   "pain": "제품별로 얼마 남는지 모름",
+   "slug": "unitcost",
+   "url": "https://www.gipax.kr/unitcost/",
+   "status": "todo"
+  },
+  {
+   "no": 22,
+   "cat": "B",
+   "name": "중고 설비·유휴 장비 거래",
+   "pain": "설비는 비싸고 놀리는 장비는 많음",
+   "slug": "usedmachine",
+   "url": "https://www.gipax.kr/usedmachine/",
+   "status": "todo"
+  },
+  {
+   "no": 23,
+   "cat": "C",
+   "name": "작은 회사 복지 연합",
+   "pain": "혼자서는 복지를 못 줘 사람이 떠남",
+   "slug": "benefits",
+   "url": "https://www.gipax.kr/benefits/",
+   "status": "todo"
+  },
+  {
+   "no": 24,
+   "cat": "C",
+   "name": "채용 공고 대행",
+   "pain": "공고를 올려도 지원자가 없음",
+   "slug": "hire",
+   "url": "https://www.gipax.kr/hire/",
+   "status": "todo"
+  },
+  {
+   "no": 25,
+   "cat": "C",
+   "name": "외국인 근로자 관리",
+   "pain": "비자·고용허가·숙소·통역이 복잡",
+   "slug": "foreign",
+   "url": "https://www.gipax.kr/foreign/",
+   "status": "todo"
+  },
+  {
+   "no": 26,
+   "cat": "C",
+   "name": "시니어 숙련공 연결",
+   "pain": "경력자는 있는데 연결 통로가 없음",
+   "slug": "senior",
+   "url": "https://www.gipax.kr/senior/",
+   "status": "todo"
+  },
+  {
+   "no": 27,
+   "cat": "C",
+   "name": "근무표·교대 관리",
+   "pain": "교대 근무 짜기와 대타 구하기",
+   "slug": "shift",
+   "url": "https://www.gipax.kr/shift/",
+   "status": "todo"
+  },
+  {
+   "no": 28,
+   "cat": "C",
+   "name": "급여 미리 받기 제도",
+   "pain": "직원이 급전 때문에 그만둠",
+   "slug": "ewa",
+   "url": "https://www.gipax.kr/ewa/",
+   "status": "todo"
+  },
+  {
+   "no": 29,
+   "cat": "C",
+   "name": "신입 3개월 정착",
+   "pain": "입사 직후 그만두는 비율이 높음",
+   "slug": "onboard",
+   "url": "https://www.gipax.kr/onboard/",
+   "status": "todo"
+  },
+  {
+   "no": 30,
+   "cat": "C",
+   "name": "직무 교육 쇼츠",
+   "pain": "가르칠 사람도 시간도 없음",
+   "slug": "trainshort",
+   "url": "https://www.gipax.kr/trainshort/",
+   "status": "todo"
+  },
+  {
+   "no": 31,
+   "cat": "C",
+   "name": "성과급·지분 나눔 설계",
+   "pain": "핵심 인재를 붙잡을 보상 수단이 없음",
+   "slug": "equity",
+   "url": "https://www.gipax.kr/equity/",
+   "status": "todo"
+  },
+  {
+   "no": 32,
+   "cat": "C",
+   "name": "노사 소통 창구",
+   "pain": "불만이 쌓이다 한꺼번에 터짐",
+   "slug": "voice",
+   "url": "https://www.gipax.kr/voice/",
+   "status": "todo"
+  },
+  {
+   "no": 33,
+   "cat": "D",
+   "name": "B2B 도매 장터",
+   "pain": "소매점·식당에 납품할 통로가 없음",
+   "slug": "wholesale",
+   "url": "https://www.gipax.kr/wholesale/",
+   "status": "todo"
+  },
+  {
+   "no": 34,
+   "cat": "D",
+   "name": "단골 다시 부르기",
+   "pain": "한 번 온 손님이 다시 오지 않음",
+   "slug": "regulars",
+   "url": "https://www.gipax.kr/regulars/",
+   "status": "todo"
+  },
+  {
+   "no": 35,
+   "cat": "D",
+   "name": "동네 일감 연결",
+   "pain": "수리·시공 업체가 일감을 못 찾음",
+   "slug": "localjobs",
+   "url": "https://www.gipax.kr/localjobs/",
+   "status": "todo"
+  },
+  {
+   "no": 36,
+   "cat": "D",
+   "name": "현장 서비스 운영",
+   "pain": "견적·일정·청구가 종이와 전화로 뒤엉킴",
+   "slug": "fieldops",
+   "url": "https://www.gipax.kr/fieldops/",
+   "status": "todo"
+  },
+  {
+   "no": 37,
+   "cat": "D",
+   "name": "식당 운영 묶음",
+   "pain": "주문·재고·직원·배달앱이 따로 놂",
+   "slug": "restaurant",
+   "url": "https://www.gipax.kr/restaurant/",
+   "status": "todo"
+  },
+  {
+   "no": 38,
+   "cat": "D",
+   "name": "정기구독 상품 만들기",
+   "pain": "매달 매출이 들쭉날쭉",
+   "slug": "subscribe",
+   "url": "https://www.gipax.kr/subscribe/",
+   "status": "todo"
+  },
+  {
+   "no": 39,
+   "cat": "D",
+   "name": "영업 대행 AI",
+   "pain": "영업사원이 없어 신규 거래처를 못 뚫음",
+   "slug": "salesai",
+   "url": "https://www.gipax.kr/salesai/",
+   "status": "todo"
+  },
+  {
+   "no": 40,
+   "cat": "D",
+   "name": "박람회·전시 묶음 참가",
+   "pain": "혼자 부스를 내기 비쌈",
+   "slug": "expo",
+   "url": "https://www.gipax.kr/expo/",
+   "status": "todo"
+  },
+  {
+   "no": 41,
+   "cat": "D",
+   "name": "대기업 협력사 등록",
+   "pain": "대기업 공급망 진입 절차를 모름",
+   "slug": "supplier",
+   "url": "https://www.gipax.kr/supplier/",
+   "status": "todo"
+  },
+  {
+   "no": 42,
+   "cat": "D",
+   "name": "온라인 판매 대행",
+   "pain": "스마트스토어·쿠팡 운영 인력이 없음",
+   "slug": "shopops",
+   "url": "https://www.gipax.kr/shopops/",
+   "status": "todo"
+  },
+  {
+   "no": 43,
+   "cat": "E",
+   "name": "경영 건강검진",
+   "pain": "위험 신호를 늦게 알아차림",
+   "slug": "healthcheck",
+   "url": "https://www.gipax.kr/healthcheck/",
+   "status": "todo"
+  },
+  {
+   "no": 44,
+   "cat": "E",
+   "name": "회생·채무조정 안내",
+   "pain": "빚이 통제를 벗어났는데 길을 모름",
+   "slug": "rescue",
+   "url": "https://www.gipax.kr/rescue/",
+   "status": "todo"
+  },
+  {
+   "no": 45,
+   "cat": "E",
+   "name": "업종 전환 도움",
+   "pain": "지금 업종으로는 안 되는데 다음이 보이지 않음",
+   "slug": "pivot",
+   "url": "https://www.gipax.kr/pivot/",
+   "status": "todo"
+  },
+  {
+   "no": 46,
+   "cat": "E",
+   "name": "사업 일부 매각",
+   "pain": "전체를 접기엔 아까운 사업부가 있음",
+   "slug": "carveout",
+   "url": "https://www.gipax.kr/carveout/",
+   "status": "todo"
+  },
+  {
+   "no": 47,
+   "cat": "E",
+   "name": "점포 넘기기·권리금 회수",
+   "pain": "폐업해도 권리금·원상복구비가 무거움",
+   "slug": "storehandover",
+   "url": "https://www.gipax.kr/storehandover/",
+   "status": "todo"
+  },
+  {
+   "no": 48,
+   "cat": "E",
+   "name": "폐업 정리 한 번에",
+   "pain": "세금·직원·계약·대출 정리가 오래 걸림",
+   "slug": "winddown",
+   "url": "https://www.gipax.kr/winddown/",
+   "status": "todo"
+  },
+  {
+   "no": 49,
+   "cat": "E",
+   "name": "재창업 학교",
+   "pain": "다시 시작하고 싶지만 또 실패할까 두려움",
+   "slug": "restart",
+   "url": "https://www.gipax.kr/restart/",
+   "status": "todo"
+  },
+  {
+   "no": 50,
+   "cat": "E",
+   "name": "사장님 마음 건강",
+   "pain": "혼자 버티다 번아웃",
+   "slug": "ceocare",
+   "url": "https://www.gipax.kr/ceocare/",
+   "status": "todo"
+  },
+  {
+   "no": 51,
+   "cat": "F",
+   "name": "ESG·탄소 보고 대행",
+   "pain": "대기업·수출처가 탄소 자료를 요구",
+   "slug": "esg",
+   "url": "https://www.gipax.kr/esg/",
+   "status": "todo"
+  },
+  {
+   "no": 52,
+   "cat": "F",
+   "name": "개인정보 준수 점검",
+   "pain": "고객 정보 관리가 법 기준에 맞는지 모름",
+   "slug": "privacy",
+   "url": "https://www.gipax.kr/privacy/",
+   "status": "todo"
+  },
+  {
+   "no": 53,
+   "cat": "F",
+   "name": "인증 취득 도움",
+   "pain": "인증 없이 납품이 안 됨",
+   "slug": "certify",
+   "url": "https://www.gipax.kr/certify/",
+   "status": "todo"
+  },
+  {
+   "no": 54,
+   "cat": "F",
+   "name": "특허·상표 지키기",
+   "pain": "기술·브랜드를 베끼거나 먼저 등록당함",
+   "slug": "ipguard",
+   "url": "https://www.gipax.kr/ipguard/",
+   "status": "todo"
+  },
+  {
+   "no": 55,
+   "cat": "F",
+   "name": "보조금 사후관리",
+   "pain": "지원금 정산·보고가 어려움",
+   "slug": "grantcare",
+   "url": "https://www.gipax.kr/grantcare/",
+   "status": "todo"
+  },
+  {
+   "no": 56,
+   "cat": "F",
+   "name": "작은 공장 스마트화",
+   "pain": "설비 가동률·불량을 종이로 기록",
+   "slug": "smartfactory",
+   "url": "https://www.gipax.kr/smartfactory/",
+   "status": "todo"
+  },
+  {
+   "no": 57,
+   "cat": "F",
+   "name": "재고·발주 자동화",
+   "pain": "재고가 남거나 동나서 돈이 묶임",
+   "slug": "reorder",
+   "url": "https://www.gipax.kr/reorder/",
+   "status": "todo"
+  },
+  {
+   "no": 58,
+   "cat": "F",
+   "name": "전자 계약·문서 보관",
+   "pain": "계약서·영수증 찾느라 시간이 샘",
+   "slug": "esign",
+   "url": "https://www.gipax.kr/esign/",
+   "status": "todo"
+  },
+  {
+   "no": 59,
+   "cat": "F",
+   "name": "회사 맞춤 AI 비서 교육",
+   "pain": "AI를 쓰고 싶지만 직원이 쓸 줄 모름",
+   "slug": "aiedu",
+   "url": "https://www.gipax.kr/aiedu/",
+   "status": "todo"
+  },
+  {
+   "no": 60,
+   "cat": "F",
+   "name": "중소기업 외주 IT팀",
+   "pain": "전산 담당자가 없어 PC·백업이 방치됨",
+   "slug": "itteam",
+   "url": "https://www.gipax.kr/itteam/",
+   "status": "todo"
+  }
+ ]
+}
