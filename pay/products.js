@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -279,6 +279,14 @@ window.GIPAX_PAY = {
         { id: 'MTG-FULL-5', name: '충전권 전체(100%) 5장', price: 12900, desc: '5회분 묶음' },
         { id: 'MTG-FULL-10', name: '충전권 전체(100%) 10장', price: 23900, desc: '10회분 묶음' }
       ]},
+    { id: 'workcare', brand: '일하며 돌봄 WORK & CARE · 직원 돌봄', home: 'https://www.gipax.kr/workcare/',
+      note: '제도 정보·서식·상담 창구 상품입니다. 개별 노무 판단과 대리는 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 상담 창구는 개통 일정을 이메일로 안내합니다.',
+      items: [
+        { id: 'WC-MONTH', name: '직원 돌봄 상담 월 이용권(회사 단위)', price: 10890, desc: '직원이 이름 없이 24시간 AI에게 돌봄 제도·근무 조정·쉼 정보를 묻고, 회사는 월 1회 이름 없는 집계 보고서를 받습니다. 개통 일정은 결제 후 이메일로 안내합니다.(9,900원 + 부가세)' },
+        { id: 'WC-RULE', name: '가족돌봄 사내 규정·서식 묶음', price: 33000, desc: '취업규칙 반영 예시 문구, 가족돌봄휴가·휴직·근로시간 단축 신청서와 승인서, 관리자 안내문을 묶은 서식(한글·워드·PDF)입니다.(30,000원 + 부가세)' },
+        { id: 'WC-PLAN', name: '돌봄 직원 근무 조정 계획표', price: 54890, desc: '직원별 시차출퇴근·재택·단축 근무, 업무 백업, 복귀 일정을 정리한 계획표(엑셀·PDF)를 만들어 드립니다.(49,900원 + 부가세)' }
+      ] },
     { id: 'insa', brand: '인사도움 HR PAY AUTO', home: 'https://www.gipax.kr/insa/#shop',
       note: '작은 회사 급여·노무 실무 자료와 교육 상품입니다. 노동청 신고 대행·노무 상담 대리는 하지 않습니다(공인노무사법).',
       deliver: '자료 상품은 결제 후 입력하신 이메일로 내려받기 링크를 보내 드립니다. 리포트·강의는 결제 후 안내 메일로 진행 순서를 알려 드립니다. 결제 금액은 부가세 포함입니다.',

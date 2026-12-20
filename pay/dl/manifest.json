@@ -703,6 +703,24 @@
    "bytes": 7089,
    "sha256": "5510cd2c09ae168e70c5060cb1ac84cd7d2ad2c1a2195d367ab2e10436d4adc3"
   },
+  "WC-MONTH": {
+   "name": "직원 돌봄 상담 월 이용권(회사 단위)",
+   "group": "workcare",
+   "bytes": 7729,
+   "sha256": "d21e1acd4cb7a7e55ad416473a1ad6f13a4182ab1a986c2a15be24d09eb1b81a"
+  },
+  "WC-RULE": {
+   "name": "가족돌봄 사내 규정·서식 묶음",
+   "group": "workcare",
+   "bytes": 7719,
+   "sha256": "7db984684975741ba64bf06a0135174cf49140e5bd807fbc68810beb6d2cb6c1"
+  },
+  "WC-PLAN": {
+   "name": "돌봄 직원 근무 조정 계획표",
+   "group": "workcare",
+   "bytes": 7641,
+   "sha256": "17378a423ebd3c4795b6d169f26e50ebad065c35f7e6ea3666c78fe18fa3ea5a"
+  },
   "INSA-KIT": {
    "name": "근로계약서·임금명세서 서식 묶음",
    "group": "insa",

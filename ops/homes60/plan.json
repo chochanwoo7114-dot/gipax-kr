@@ -203,11 +203,11 @@
   {
    "no": 23,
    "cat": "C",
-   "name": "작은 회사 복지 연합",
-   "pain": "혼자서는 복지를 못 줘 사람이 떠남",
-   "slug": "benefits",
-   "url": "https://www.gipax.kr/benefits/",
-   "status": "todo"
+   "name": "일하며 돌봄",
+   "pain": "부모 돌봄 때문에 좋은 직원이 떠남",
+   "slug": "workcare",
+   "url": "https://www.gipax.kr/workcare/",
+   "status": "live"
   },
   {
    "no": 24,
