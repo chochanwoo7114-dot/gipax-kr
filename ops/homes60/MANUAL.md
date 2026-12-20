@@ -8,7 +8,7 @@
   4. 쓰는 법 3단계 · 유료 상품 3개(pay/products.js 와 pay/worker/confirm.js 에 같은 가격으로 함께 추가, 링크 https://www.gipax.kr/pay/#<ID>) · 자주 묻는 질문 4개
   5. 다음 단계 연결: 같은 고민의 기존 홈 2~4곳 링크
   6. 바닥글: 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 882-01-04477) · 02-783-3114 · news@dailypress.co.kr · 개인정보처리방침·이용약관 링크
-  7. 공용 레이어: `<script src="https://baroapp.kr/shared/gip-shared.js?v=28" defer></script>`, body 에 overflow-x:clip
+  7. 공용 레이어: `<script src="https://baroapp.kr/shared/gip-shared.js?v=29" defer></script>`, body 에 overflow-x:clip
 - 가격 원칙(대표 확인 전 기본값): 월 이용권 9,900원 + 부가세, 자료·보고서 30,000원 + 부가세, 맞춤 실행표 49,900원 + 부가세. 다른 가격이 필요하면 만들지 말고 '대표 확인 필요'로 기록.
 - 금지: 대출·투자 중개, 법률·세무·노무 대리 표현, 최초·최고·유일·1위·보장·100%·무조건·벤치마킹·무료 미끼, 지어낸 숫자·후기, 다른 회사 이름(미국 모델 이름은 내부 참고용), 내부 작업 기록.
 - 등록: baroapp-kr shared/call-kb.json 의 가장 가까운 기존 홈 ps 에 무료·유료 상품 추가(call-kb ?v 올리고 gip-call ?v 올림), gipax-kr sitemap.xml 추가, portal/index.html 의 DATA 에서 그 항목 live:1·u 채우기.

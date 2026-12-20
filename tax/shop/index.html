@@ -68,6 +68,6 @@ footer.ft{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;
 var bs=document.querySelectorAll('.filters button');bs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
 document.querySelectorAll('.pd').forEach(function(p){var id=p.id.slice(2),show=!f||(f==='ok'?!!p.querySelector('em.ok'):M[id]===f);p.hidden=!show})})})})();
 </script>
-<script src="https://baroapp.kr/shared/gip-shared.js?v=28" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=29" defer></script>
 <script id="tax-desk-bottom">(function(){var n=0;function f(){var d=document.getElementById('gip-desk'),h=document.getElementById('grn-help'),ft=document.querySelector('footer');if(d&&ft&&ft.parentNode){var ref=ft;if(h&&h.parentNode===ft.parentNode&&h.nextElementSibling!==d){ft.parentNode.insertBefore(d,ref);}else if(!h&&d.nextElementSibling!==ft){ft.parentNode.insertBefore(d,ref);}}if(++n<20)setTimeout(f,500);}if(document.readyState!=='loading')f();else document.addEventListener('DOMContentLoaded',f);})();</script>
 </body></html>
