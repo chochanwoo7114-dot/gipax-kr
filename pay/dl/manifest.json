@@ -772,8 +772,8 @@
   "CTR-MONTH": {
    "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
    "group": "carecenter",
-   "bytes": 7672,
-   "sha256": "d6bff0036decd7404a4f12c59b0f8e2e27b5337c994dcf24e27722d7751a8f2d"
+   "bytes": 7748,
+   "sha256": "913e8c26ace6b2e7b73b2ab34db713cae71f2623e697754f71d9e48fb93980b3"
   },
   "CTR-EVAL": {
    "name": "공단 정기평가 대비 서식·점검표 묶음",
@@ -784,8 +784,8 @@
   "CTR-HIRE": {
    "name": "요양보호사 채용·신입 교육 키트",
    "group": "carecenter",
-   "bytes": 7680,
-   "sha256": "4f5064f1486b07ef4aa3bf7eab75c3e7787a465d1d0c78433af5140ef948ed65"
+   "bytes": 7678,
+   "sha256": "90491cd7bff06ce79b79d19db73d951e8c32e6a881da6c795978da2e14509b39"
   },
   "WC-MONTH": {
    "name": "직원 돌봄 상담 월 이용권(회사 단위)",
