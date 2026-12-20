@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -279,6 +279,14 @@ window.GIPAX_PAY = {
       items: [
         { id: 'REM-AGREE', name: '재혼 전 재산 약정 서식 묶음', price: 33000, desc: '재산·빚 목록표, 생활비 분담 합의서, 부부재산약정 작성 전 정리표와 안내(PDF·HWP). 법률 자문이 아니며 약정 체결·등기는 전문가와 상의하셔야 합니다.(30,000원 + 부가세)' },
         { id: 'REM-PLAN', name: '재혼 가족 준비 실행표', price: 54890, desc: '체크리스트 결과를 보내 주시면 자녀·주거·재산·양가 일정을 순서와 기한으로 정리한 실행표(엑셀·PDF)를 만들어 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'taxpro', brand: '세무도움 · 세무사 사무소용 AI 기장 비서', home: 'https://www.gipax.kr/tax/pro/',
+      note: '세무사 사무소 직원이 쓰는 업무 보조 도구입니다. 세무 판단·신고 대리는 세무사가 하며, GIP는 거래처 소개·알선 대가를 받지 않습니다.',
+      deliver: '결제 후 사무소 이메일로 이용 안내와 서식 파일을 보내 드립니다. 맞춤 설정은 자료를 받은 뒤 5영업일 안에 마칩니다.',
+      items: [
+        { id: 'TXP-MONTH', name: 'AI 기장 비서 월 이용권(거래처 30곳)', price: 10890, desc: '자료 회수 문자 초안·분류 초안·누락 찾기·마감 진행판(9,900원 + 부가세)' },
+        { id: 'TXP-KIT', name: '거래처 자료 요청 서식 묶음', price: 33000, desc: '세목별 자료 목록·요청·독촉 문자·안내문 서식(한글·워드·엑셀)(30,000원 + 부가세)' },
+        { id: 'TXP-SETUP', name: '세무사 사무소 맞춤 설정', price: 54890, desc: '사무소 계정과목 기준·문자 말투·거래처 목록을 넣어 바로 쓰게 맞춤(1회)(49,900원 + 부가세)' }
       ] },
     { id: 'tax', brand: '세무도움 TAXAUTO · 신고 시즌 이용권', home: 'https://www.gipax.kr/tax/shop/',
       note: '세무 신고를 직접 하는 1인 사업자를 위한 자료·점검표 상품입니다. 세무 상담·신고 대리는 포함되지 않습니다.',

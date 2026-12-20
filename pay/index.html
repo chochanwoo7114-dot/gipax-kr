@@ -229,6 +229,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     var base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
     var req = { method: method, amount: { currency: 'KRW', value: cur.it.price }, orderId: orderId, orderName: cur.it.name,
       successUrl: base + 'success.html', failUrl: base + 'fail.html', customerEmail: email, customerName: name };
+    try { var rf = JSON.parse(localStorage.getItem('gip-ref') || 'null'); if (rf && /^[A-Za-z0-9_-]{2,24}$/.test(rf.c)) req.metadata = { ref: rf.c }; } catch (x) {}
     if (method === 'CARD') req.card = { useEscrow: false, flowMode: 'DEFAULT', useCardPoint: false, useAppCardOnly: false };
     if (method === 'TRANSFER') req.transfer = { cashReceipt: { type: '소득공제' }, useEscrow: false };
     if (method === 'VIRTUAL_ACCOUNT') req.virtualAccount = { cashReceipt: { type: '소득공제' }, useEscrow: false, validHours: 24 };

@@ -709,6 +709,24 @@
    "bytes": 7649,
    "sha256": "b6d7f3608277fac3e1ba7067534038a486f23b5699c38c1b75af788fa5879d98"
   },
+  "TXP-MONTH": {
+   "name": "AI 기장 비서 월 이용권(거래처 30곳)",
+   "group": "taxpro",
+   "bytes": 7566,
+   "sha256": "dcd5108d1c62ace5d80aca8db7c8efe44752f40147ad1b474e9ed0c96754d931"
+  },
+  "TXP-KIT": {
+   "name": "거래처 자료 요청 서식 묶음",
+   "group": "taxpro",
+   "bytes": 7536,
+   "sha256": "9225229de0020c67789ac675ca69b46d949aa3f7f4a52f62c9eb7a581d03e11e"
+  },
+  "TXP-SETUP": {
+   "name": "세무사 사무소 맞춤 설정",
+   "group": "taxpro",
+   "bytes": 7562,
+   "sha256": "2d07fb97ccde32e070d7971d20cc10147d211e7c72d307a7b943848b5b4a925b"
+  },
   "TAX-SEASON-VAT": {
    "name": "부가세 신고 시즌 이용권",
    "group": "tax",
