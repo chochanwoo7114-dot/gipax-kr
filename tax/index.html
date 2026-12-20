@@ -428,7 +428,7 @@ document.querySelectorAll('[data-plan]').forEach(function(a){a.addEventListener(
 $('ask-f').addEventListener('submit',function(e){e.preventDefault();var b=['이름·회사명: '+$('a-name').value,'연락처: '+$('a-tel').value,'직원 수: '+$('a-emp').value,'관심 요금제: '+$('a-plan').value,'번거로운 업무: '+$('a-msg').value].join('\n');location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[세무도움] 무료 상담 신청')+'&body='+encodeURIComponent(b)});
 })();
 </script>
-<script src="https://baroapp.kr/shared/gip-shared.js?v=27" defer></script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=28" defer></script>
 <script id="tax-desk-bottom">(function(){var n=0;function f(){var d=document.getElementById('gip-desk'),h=document.getElementById('grn-help'),ft=document.querySelector('footer');if(d&&ft&&ft.parentNode){var ref=ft;if(h&&h.parentNode===ft.parentNode&&h.nextElementSibling!==d){ft.parentNode.insertBefore(d,ref);}else if(!h&&d.nextElementSibling!==ft){ft.parentNode.insertBefore(d,ref);}}if(++n<20)setTimeout(f,500);}if(document.readyState!=='loading')f();else document.addEventListener('DOMContentLoaded',f);})();</script>
 </body>
 </html>
