@@ -529,6 +529,48 @@
    "bytes": 7527,
    "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
   },
+  "BAE-MONTH": {
+   "name": "시니어 배움터 월 수강권",
+   "group": "baeum",
+   "bytes": 7532,
+   "sha256": "15725b46ecafc5e870bc073a6eff62f8d4e4f00320aa572d1df4670a9a1a50e5"
+  },
+  "BAE-KIT": {
+   "name": "집에서 보는 큰 글씨 교재 묶음",
+   "group": "baeum",
+   "bytes": 7593,
+   "sha256": "b267574fb87bc568020899ea4ff12f1b1243341a99f049c25ec2fec69f008c6c"
+  },
+  "BAE-ORG": {
+   "name": "복지관·지자체 단체 수업 프로그램",
+   "group": "baeum",
+   "bytes": 7625,
+   "sha256": "5ab7022f0b43975f8675acd24c73648c843bb886b6d2a55372c6281e7e26d7de"
+  },
+  "DONG-NOTE": {
+   "name": "큰 글씨 진료 준비 노트 묶음",
+   "group": "donghaeng",
+   "bytes": 7548,
+   "sha256": "546cd2544e43fa931a9db4e6ca24fa341178a1bc0fb7fb4e54257cb230b9cf4e"
+  },
+  "DONG-PLAN": {
+   "name": "부모님 병원 관리 가족 계획표",
+   "group": "donghaeng",
+   "bytes": 7558,
+   "sha256": "788a33afd2bde7b8ccc9fff0093cc28514aaedf38f84467667799fc47af2afe9"
+  },
+  "HOME-REPORT": {
+   "name": "우리 집 안전 진단 리포트",
+   "group": "safehome",
+   "bytes": 7609,
+   "sha256": "5f62a29e87255f55d07973e322e9fd86ac134ff71b564829307b1f414bd37d14"
+  },
+  "HOME-PLAN": {
+   "name": "집 개조 실행표·견적 비교표",
+   "group": "safehome",
+   "bytes": 7583,
+   "sha256": "657f7a18b4a170bf19ea89486c827e67e935232d3cc804a01953803c717338fd"
+  },
   "EXP-PROFILE": {
    "name": "시니어 전문가 경력 프로필·자문 메뉴 정리",
    "group": "seniorpro",
