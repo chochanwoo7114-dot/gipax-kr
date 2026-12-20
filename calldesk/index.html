@@ -20,7 +20,7 @@ a{color:var(--ink)}:focus-visible{outline:3px solid var(--amb);outline-offset:2p
 .w{max-width:1140px;margin:0 auto;padding:0 20px}
 .skip{position:absolute;top:-60px;left:12px;background:#fff;padding:8px 12px;z-index:99}.skip:focus{top:12px}
 header.site-head{background:#fff;border-bottom:1px solid var(--line)}header.site-head .w{display:flex;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand i{width:42px;height:42px;border-radius:12px;background:var(--ink);display:grid;place-items:center;font-style:normal;font-size:22px}.brand b{display:block;font:400 24px/1 "Do Hyeon",sans-serif;letter-spacing:-.01em}.brand small{display:block;font-size:12px;color:var(--sub);letter-spacing:.12em;font-weight:700}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand i{width:42px;height:42px;border-radius:12px;background:var(--ink);display:grid;place-items:center;font-style:normal;font-size:22px}.brand b{display:block;font:400 24px/1 "Do Hyeon",sans-serif;letter-spacing:-.01em}.brand b .wm{display:block;height:28px;width:auto;margin:0 0 3px}.brand small{display:block;font-size:12px;color:var(--sub);letter-spacing:.12em;font-weight:700}
 nav.gnb{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav.gnb a{padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15px}nav.gnb a:hover{background:var(--bg)}
 .cty{display:flex;align-items:center;gap:6px}.cty select{font:700 14.5px inherit;font-family:inherit;padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:#fff}
 .hero{background:radial-gradient(circle at 85% 20%,rgba(0,180,216,.25),transparent 40%),linear-gradient(160deg,#1B365D,#163052);color:#fff;border-radius:28px;margin:19px auto 0;max-width:1180px;padding:56px 40px;position:relative;overflow:hidden}
@@ -58,7 +58,7 @@ footer.ft{margin-top:56px;padding:28px 0 90px;border-top:1px solid var(--line);f
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="site-head"><div class="w">
-  <a class="brand" href="./"><img src="mark-192.png" alt="GIP CALL DESK 마크" width="46" height="46" style="width:46px;height:46px"><span><b data-t="title">AI 전화상담원</b><small>GIP CALLDESK</small></span></a>
+  <a class="brand" href="./"><img src="mark-192.png" alt="GIP CALL DESK 마크" width="46" height="46" style="width:46px;height:46px"><span><b data-t="title"><img class="wm" src="wordmark-ko.png" alt="AI 전화상담원" width="146" height="28"></b><small>GIP CALLDESK</small></span></a>
   <nav class="gnb" aria-label="주요 메뉴"><a href="#f20">20가지 기능</a><a href="#free" data-t="free_h">무료 기능 2가지</a><a href="#plans" data-t="paid_h">유료 상품 10가지</a><a href="#how" data-t="how_h">이렇게 동작합니다</a></nav>
   <label class="cty"><span aria-hidden="true">🌐</span><select id="cty" aria-label="나라 선택"></select></label>
 </div></header>
@@ -172,7 +172,7 @@ footer.ft{margin-top:56px;padding:28px 0 90px;border-top:1px solid var(--line);f
   var sel = D.getElementById('cty'); sel.innerHTML = C.map(function (x) { return '<option value="' + x[0] + '"' + (x === ctry ? ' selected' : '') + '>' + x[1] + ' ' + x[2] + '</option>'; }).join('');
   sel.onchange = function () { location.search = this.value === 'KR' ? '' : '?c=' + this.value; };
   // 문장 넣기
-  [].forEach.call(D.querySelectorAll('[data-t]'), function (e) { var k = e.getAttribute('data-t'), v = /^s\d$/.test(k) ? S.s[+k[1]] : S[k]; if (v) e.textContent = v; });
+  [].forEach.call(D.querySelectorAll('[data-t]'), function (e) { var k = e.getAttribute('data-t'), v = /^s\d$/.test(k) ? S.s[+k[1]] : S[k]; if (v && !(lang === 'ko' && e.querySelector('.wm'))) e.textContent = v; });
   [].forEach.call(D.querySelectorAll('[data-u]'), function (e) { var v = UU[e.getAttribute('data-u')]; if (v) e.textContent = v; });
   if (lang !== 'ko') D.title = S.title + ' — GIP CALLDESK';
   // 유료 10
