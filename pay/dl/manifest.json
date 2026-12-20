@@ -529,6 +529,24 @@
    "bytes": 7527,
    "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
   },
+  "SEN-GUIDE": {
+   "name": "요양·재활·장례 가족 안내서",
+   "group": "senior",
+   "bytes": 7761,
+   "sha256": "2c66876fdfe215617ae0a4267ef02093e5b095706fda48873c821c9047fd5833"
+  },
+  "SEN-AFTER": {
+   "name": "임종 후 행정 처리 맞춤 순서표",
+   "group": "senior",
+   "bytes": 7877,
+   "sha256": "3f148513f2a1ff4ce90be0a32d0bb27d3c3b7a6e736e7d9e52fdc0065a447e7f"
+  },
+  "SEN-PLAN": {
+   "name": "부모님 돌봄 경로 맞춤 실행표",
+   "group": "senior",
+   "bytes": 7894,
+   "sha256": "5370f8a969ab89e4f945071bbfc49b2c663ba357a4e7d752a4b882905eda2468"
+  },
   "ANSIM-REPORT": {
    "name": "부모님 생활 안심 점검 리포트",
    "group": "ansim",
