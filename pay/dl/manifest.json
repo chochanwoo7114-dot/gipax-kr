@@ -778,8 +778,8 @@
   "RK-KIT": {
    "name": "분야별 기준 서식·점검표 묶음",
    "group": "rulekeep",
-   "bytes": 7575,
-   "sha256": "af45408d905e84d9b7f0fbb5302a2fc02ba59b4987dab652349d8eba5233a573"
+   "bytes": 7873,
+   "sha256": "6c034ed2b66ebb2b4bb9600f8d0e106b0bdcc634e084c548313882e73db9e3e5"
   },
   "RK-AUDIT": {
    "name": "우리 기관 맞춤 자체 점검 보고서",
