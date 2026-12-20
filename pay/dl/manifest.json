@@ -547,6 +547,24 @@
    "bytes": 7625,
    "sha256": "5ab7022f0b43975f8675acd24c73648c843bb886b6d2a55372c6281e7e26d7de"
   },
+  "CARE-MONTH": {
+   "name": "돌봄 가족 안부 전화 월 이용권",
+   "group": "carer",
+   "bytes": 7676,
+   "sha256": "a1efdf3200451c3d2d30ebe6d39492ed53a368573134b5af0fb0f692ebfdbcce"
+  },
+  "CARE-GUIDE": {
+   "name": "돌봄 가족 쉼 제도 안내서",
+   "group": "carer",
+   "bytes": 7771,
+   "sha256": "ed44c836d3f0e2bc4b0167d3b42cfbb8af28a03039830d807b757768e0f9ffcc"
+  },
+  "CARE-PLAN": {
+   "name": "가족 돌봄 분담 계획표",
+   "group": "carer",
+   "bytes": 7644,
+   "sha256": "eb5d3d39c805f08091531af50f0c0c2ff935856ecf1ab1f3715fd153880fd909"
+  },
   "DONG-NOTE": {
    "name": "큰 글씨 진료 준비 노트 묶음",
    "group": "donghaeng",
