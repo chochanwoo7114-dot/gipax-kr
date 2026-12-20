@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13주 자금표 — 통장에 돈이 언제 바닥나는지 13주 앞을 미리 봅니다 | GIP</title>
+<meta name="description" content="중소기업·소상공인 사장님을 위한 무료 13주 현금흐름 예측표. 잔액·매출·고정비를 넣으면 돈이 모자라는 주를 미리 알려 주고, 받을 돈 당기기·지급일 조정·고정비 줄이기 순서를 안내합니다.">
+<link rel="canonical" href="https://www.gipax.kr/cashflow/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="13주 자금표 — 돈이 바닥나는 주를 미리 봅니다">
+<meta property="og:description" content="잔액·매출·고정비만 넣으면 13주 동안의 통장 잔액을 예측합니다. 입력한 숫자는 사장님 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/cashflow/og.png">
+<meta property="og:url" content="https://www.gipax.kr/cashflow/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"13주 자금표 CASH13","url":"https://www.gipax.kr/cashflow/","applicationCategory":"BusinessApplication","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"GIP-QUANTUM · 국회일보사","telephone":"02-783-3114"}}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+#chart svg{width:100%;height:auto;display:block}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr 40px;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.items td{border:0;padding:0}.items td:nth-child(1){grid-column:1/3}.items td:nth-child(5){grid-row:1;grid-column:3}.items td:nth-child(4){grid-column:1/3}.row2{grid-template-columns:1fr}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=28" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="13주 자금표 마크" width="40" height="40"><span><b>13주 자금표</b><small>CASH13</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 예측표</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>통장에 돈이 언제 바닥나는지,<br>13주 앞을 미리 봅니다</h1>
+  <p>지금 잔액과 들어올 돈·나갈 돈만 넣으면 앞으로 13주 동안 주마다 남는 돈을 계산합니다. 모자라는 주가 보이면 무엇부터 할지 순서도 알려 드립니다.</p>
+  <a class="btn" href="#tool">무료로 13주 예측하기 →</a><a class="btn ghost" href="#shop">매주 자동 알림 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 숫자는 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 13주 자금표</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 사장님 회사 숫자로 바꾸면 아래 결과가 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <div class="row2">
+        <div><label class="f" for="start">지금 통장 잔액(원)</label><input id="start" inputmode="numeric" value="12,000,000"></div>
+        <div><label class="f" for="floor">꼭 남겨 둘 최소 잔액(원)</label><input id="floor" inputmode="numeric" value="5,000,000"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="d0">시작일(월요일 기준)</label><input id="d0" type="date"></div>
+        <div><label class="f" for="csv">통장 거래내역 불러오기(CSV, 선택)</label><input id="csv" type="file" accept=".csv,text/csv"></div>
+      </div>
+      <p class="note" id="csvmsg">은행에서 내려받은 거래내역 CSV(날짜·입금·출금 열)를 넣으면 최근 8주 평균으로 '매주 매출 입금'과 '매주 기타 지출'을 채웁니다.</p>
+      <div class="scroll"><table class="items" aria-label="들어올 돈과 나갈 돈">
+        <thead><tr><th>항목</th><th>구분</th><th class="num">금액(원)</th><th>언제</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <button class="add" id="addRow" type="button">+ 항목 추가</button>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div id="chart" role="img" aria-label="13주 주말 잔액 그래프"></div>
+      <div class="next" id="next"></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pr" type="button">인쇄·PDF 저장</button></p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px"><div class="scroll"><table aria-label="주차별 예측">
+    <thead><tr><th>주차</th><th>기간</th><th class="num">들어올 돈</th><th class="num">나갈 돈</th><th class="num">주말 잔액</th><th>상태</th></tr></thead>
+    <tbody id="weeks"></tbody>
+  </table></div></div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid2" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="card"><b>1. 잔액 넣기</b><p class="note">오늘 기준 사업용 통장 잔액과, 절대 밑으로 내려가면 안 되는 최소 잔액(보통 한 달 고정비)을 넣습니다.</p></div>
+    <div class="card"><b>2. 들어올 돈·나갈 돈</b><p class="note">매주·매월 반복되는 매출 입금, 월급, 임대료, 카드대금, 대출 이자와 부가세 같은 한 번짜리 지출을 넣습니다.</p></div>
+    <div class="card"><b>3. 모자라는 주 대비</b><p class="note">최소 잔액 아래로 내려가는 첫 주가 표시됩니다. 그 주 4주 전부터 아래 순서대로 준비합니다.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 예측표는 계속 무료입니다. 매주 다시 계산하고, 은행에 낼 자료가 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod">
+    <div class="card free"><h3>무료 13주 자금표</h3><div class="price">0원</div><p class="note">이 페이지의 예측표 · 엑셀 내려받기 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
+    <div class="card"><h3>13주 자금표 월 이용권</h3><div class="price">10,890원 <small>/ 월(부가세 포함)</small></div><p class="note">매주 월요일 13주 예측을 다시 계산하고, 잔액 부족 4주 전에 알림 메일을 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#CASH-WEEKLY">신청하기</a></div>
+    <div class="card"><h3>금융기관 제출용 자금계획서</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">입력한 13주 자금표를 은행·보증기관 상담 때 쓰는 자금계획서(PDF·엑셀)로 정리해 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#CASH-REPORT">신청하기</a></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">13주 생존 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">모자라는 주를 메우는 순서표를 회사 숫자에 맞춰 만들어 드립니다. 받을 돈 당기기, 지급일 조정, 고정비 줄이기, 정책자금 점검 순서와 각 단계에 쓸 서식이 들어 있습니다.</p><a class="btn" href="https://www.gipax.kr/pay/#CASH-PLAN">신청하기</a></div>
+  <p class="note">대출 중개·투자 권유·세무 대리는 하지 않습니다. 예측은 입력한 숫자에 따른 계산이며 실제 잔액과 다를 수 있습니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 숫자가 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다.</p></details>
+  <details><summary>왜 13주인가요?</summary><p>13주는 약 3개월로, 부가세·분기 지급처럼 큰 지출이 한 번은 들어오는 기간입니다. 은행과 회생 실무에서도 단기 자금 계획을 13주 단위로 많이 봅니다.</p></details>
+  <details><summary>모자라는 주가 나오면 무엇부터 해야 하나요?</summary><p>먼저 받을 돈을 당기고(받을돈 지킴이), 줄 돈의 지급일을 조정하고, 고정비를 줄인 뒤(남는장사), 그래도 모자라면 정책자금·대환을 점검합니다(정책자금). 새 빚은 마지막에 검토하세요.</p></details>
+  <details><summary>CSV는 어떤 형식이어야 하나요?</summary><p>첫 줄에 '날짜', '입금', '출금'(또는 '맡기신금액', '찾으신금액') 같은 열 이름이 있는 은행 거래내역 CSV면 됩니다. 열 이름을 못 찾으면 직접 입력하시면 됩니다.</p></details>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  13주 자금표 CASH13 · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://www.gipax.kr/growth/">40개 홈 무료 상품 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+  var D=document,$=function(i){return D.getElementById(i)};
+  var KEY='gip-cash13-v1';
+  var DEF=[
+    ['매주 매출 입금','in',7000000,'w'],
+    ['매주 기타 지출','out',1800000,'w'],
+    ['직원 월급','out',18000000,'m:10'],
+    ['임대료','out',3500000,'m:1'],
+    ['카드대금','out',6000000,'m:15'],
+    ['대출 이자','out',1200000,'m:25'],
+    ['부가세 납부','out',8000000,'d:2027-01-25'],
+    ['거래처 미수금 입금','in',12000000,'d:2027-02-10']
+  ];
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v||'').replace(/[^0-9\-]/g,'');return v?parseInt(v,10):0};
+  function monday(d){d=new Date(d);var k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);d.setHours(0,0,0,0);return d}
+  function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  function md(d){return (d.getMonth()+1)+'/'+d.getDate()}
+  function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.rows)return s}catch(e){}return null}
+  function save(st){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+  function whenSel(v){
+    var t=v.split(':')[0],x=v.slice(t.length+1);
+    return '<select class="wt"><option value="w"'+(t==='w'?' selected':'')+'>매주</option><option value="b"'+(t==='b'?' selected':'')+'>2주마다</option><option value="m"'+(t==='m'?' selected':'')+'>매월</option><option value="d"'+(t==='d'?' selected':'')+'>한 번(날짜)</option></select>'+
+      '<input class="wx" aria-label="매월 날짜 또는 지급일" style="margin-top:6px" value="'+(t==='m'?x:t==='d'?x:'')+'" placeholder="'+(t==='m'?'매월 며칠(1~31)':t==='d'?'YYYY-MM-DD':'')+'"'+(t==='w'||t==='b'?' hidden':'')+'>';
+  }
+  function addRow(r){
+    var tr=D.createElement('tr');
+    tr.innerHTML='<td><input class="nm" aria-label="항목 이름" value="'+(r[0]||'').replace(/"/g,'&quot;')+'"></td>'+
+      '<td><select class="io" aria-label="구분"><option value="in"'+(r[1]==='in'?' selected':'')+'>들어올 돈</option><option value="out"'+(r[1]!=='in'?' selected':'')+'>나갈 돈</option></select></td>'+
+      '<td><input class="am" aria-label="금액" inputmode="numeric" value="'+won(r[2]||0)+'" style="text-align:right"></td>'+
+      '<td>'+whenSel(r[3]||'w')+'</td><td><button class="del" type="button" aria-label="항목 삭제">×</button></td>';
+    $('rows').appendChild(tr);
+  }
+  function rows(){return [].map.call(D.querySelectorAll('#rows tr'),function(tr){
+    var t=tr.querySelector('.wt').value,x=tr.querySelector('.wx').value.trim();
+    return [tr.querySelector('.nm').value,tr.querySelector('.io').value,num(tr.querySelector('.am').value),t==='m'||t==='d'?t+':'+x:t];
+  })}
+  function hits(when,ws,we,wi){
+    var t=when.split(':')[0],x=when.slice(t.length+1);
+    if(t==='w')return 1;
+    if(t==='b')return wi%2===0?1:0;
+    if(t==='m'){var day=parseInt(x,10)||1,c=0;for(var d=new Date(ws);d<=we;d.setDate(d.getDate()+1)){var last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();if(d.getDate()===Math.min(day,last))c++}return c}
+    if(t==='d'){var dd=new Date(x+'T00:00:00');return dd>=ws&&dd<=we?1:0}
+    return 0;
+  }
+  function calc(){
+    var start=num($('start').value),floor=num($('floor').value),d0=monday($('d0').value||new Date());
+    var R=rows(),bal=start,W=[],first=-1,low={v:Infinity,i:0};
+    for(var i=0;i<13;i++){
+      var ws=new Date(d0);ws.setDate(ws.getDate()+i*7);var we=new Date(ws);we.setDate(we.getDate()+6);
+      var inn=0,out=0;R.forEach(function(r){var k=hits(r[3],ws,we,i);if(!k)return;if(r[1]==='in')inn+=r[2]*k;else out+=r[2]*k});
+      bal+=inn-out;W.push({i:i+1,ws:ws,we:we,inn:inn,out:out,bal:bal});
+      if(first<0&&bal<floor)first=i;if(bal<low.v)low={v:bal,i:i};
+    }
+    return {start:start,floor:floor,W:W,first:first,low:low,d0:d0,R:R};
+  }
+  function chart(c){
+    var w=560,h=220,pl=64,pr=10,pt=14,pb=30,vals=c.W.map(function(x){return x.bal}).concat([c.floor,0,c.start]);
+    var mx=Math.max.apply(null,vals),mn=Math.min.apply(null,vals);if(mx===mn)mx=mn+1;
+    var y=function(v){return pt+(mx-v)/(mx-mn)*(h-pt-pb)},x=function(i){return pl+i*(w-pl-pr)/12};
+    var s='<svg viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans KR,sans-serif" font-size="11">';
+    [mx,(mx+mn)/2,mn].forEach(function(v){s+='<line x1="'+pl+'" x2="'+(w-pr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#E2E8F0"/><text x="'+(pl-6)+'" y="'+(y(v)+4)+'" text-anchor="end" fill="#64748B">'+won(v/10000)+'만</text>'});
+    s+='<line x1="'+pl+'" x2="'+(w-pr)+'" y1="'+y(c.floor)+'" y2="'+y(c.floor)+'" stroke="#B45309" stroke-dasharray="5 4"/><text x="'+(w-pr)+'" y="'+(y(c.floor)-5)+'" text-anchor="end" fill="#B45309">최소 잔액</text>';
+    if(mn<0)s+='<line x1="'+pl+'" x2="'+(w-pr)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#94A3B8"/>';
+    s+='<polyline fill="none" stroke="#0E8A7E" stroke-width="2.5" points="'+c.W.map(function(p,i){return x(i)+','+y(p.bal)}).join(' ')+'"/>';
+    c.W.forEach(function(p,i){var bad=p.bal<c.floor;s+='<circle cx="'+x(i)+'" cy="'+y(p.bal)+'" r="'+(bad?5:3.5)+'" fill="'+(bad?'#C2410C':'#0E8A7E')+'"/>';if(i%2===0)s+='<text x="'+x(i)+'" y="'+(h-10)+'" text-anchor="middle" fill="#64748B">'+p.i+'주</text>'});
+    return s+'</svg>';
+  }
+  function render(){
+    var c=calc(),tb='';
+    c.W.forEach(function(p){var st=p.bal<0?'<span class="badge bad">잔액 마이너스</span>':p.bal<c.floor?'<span class="badge warn">최소 잔액 아래</span>':'<span class="badge ok">여유</span>';
+      tb+='<tr><td>'+p.i+'주</td><td>'+md(p.ws)+'~'+md(p.we)+'</td><td class="num">'+won(p.inn)+'</td><td class="num">'+won(p.out)+'</td><td class="num"><b>'+won(p.bal)+'</b></td><td>'+st+'</td></tr>'});
+    $('weeks').innerHTML=tb;$('chart').innerHTML=chart(c);
+    if(c.first<0){$('verdict').textContent='13주 동안 최소 잔액 아래로 내려가는 주가 없습니다';$('vsub').textContent='가장 낮은 때는 '+(c.low.i+1)+'주차('+md(c.W[c.low.i].ws)+'~) '+won(c.low.v)+'원입니다. 매주 숫자를 다시 넣어 확인하세요.'}
+    else{var f=c.W[c.first],gap=c.floor-c.low.v;$('verdict').textContent=(c.first+1)+'주차('+md(f.ws)+'~'+md(f.we)+')에 최소 잔액 아래로 내려갑니다';
+      $('vsub').textContent='가장 모자라는 때는 '+(c.low.i+1)+'주차, 최소 잔액보다 '+won(gap)+'원 부족합니다. 남은 시간은 약 '+(c.first)+'주입니다.'}
+    var n='<b>모자라는 돈을 메우는 순서</b><ol>'+
+      '<li>받을 돈 당기기 — 미수금 독촉·조기 입금 할인 <a href="https://www.gipax.kr/baddon/">받을돈 지킴이</a></li>'+
+      '<li>줄 돈 지급일 조정 — 거래처와 지급일 협의, 카드 결제일 변경</li>'+
+      '<li>고정비 줄이기 — 안 쓰는 구독·보험·통신비 정리 <a href="https://www.gipax.kr/margin/">남는장사</a></li>'+
+      '<li>재고를 현금으로 — 남는 재고 처분 <a href="https://www.gipax.kr/stock/">재고현금</a></li>'+
+      '<li>정책자금·대환 점검 — 새 빚은 마지막에 <a href="https://policyfund.co.kr/">정책자금</a></li></ol>';
+    $('next').innerHTML=c.first<0?'<b>여유가 있을 때 할 일</b><ol><li>부가세·종소세 날짜를 표에 미리 넣기 <a href="https://www.gipax.kr/tax/">세무도움</a></li><li>남는 돈의 일부를 비상금 통장으로 나누기</li></ol>':n;
+    save({start:$('start').value,floor:$('floor').value,d0:$('d0').value,rows:c.R});
+    window.__cash13=c;
+  }
+  function init(){
+    var st=load();
+    $('d0').value=ymd(monday(st&&st.d0?st.d0:new Date()));
+    if(st){$('start').value=st.start;$('floor').value=st.floor;st.rows.forEach(addRow)}else DEF.forEach(addRow);
+    D.addEventListener('input',function(e){if(e.target.matches('#start,#floor,.am')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}render()});
+    D.addEventListener('change',function(e){if(e.target.classList.contains('wt')){var x=e.target.parentNode.querySelector('.wx'),t=e.target.value;x.hidden=(t==='w'||t==='b');x.placeholder=t==='m'?'매월 며칠(1~31)':'YYYY-MM-DD';if(t==='d'&&!/\d{4}-/.test(x.value))x.value=ymd(new Date());if(t==='m'&&!/^\d+$/.test(x.value))x.value='25'}render()});
+    D.addEventListener('click',function(e){if(e.target.classList.contains('del')){e.target.closest('tr').remove();render()}});
+    $('addRow').onclick=function(){addRow(['새 항목','out',0,'m:25']);render()};
+    $('pr').onclick=function(){window.print()};
+    $('dl').onclick=function(){var c=window.__cash13,L=[['주차','시작','끝','들어올 돈','나갈 돈','주말 잔액']];c.W.forEach(function(p){L.push([p.i,ymd(p.ws),ymd(p.we),p.inn,p.out,p.bal])});
+      var b=new Blob(['\ufeff'+L.map(function(r){return r.join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download='13주_자금표_'+ymd(new Date())+'.csv';D.body.appendChild(a);a.click();a.remove()};
+    $('csv').onchange=function(){var f=this.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{importCsv(String(rd.result))}catch(e){$('csvmsg').textContent='파일을 읽지 못했습니다. 직접 입력해 주세요.'}};rd.readAsText(f,'utf-8')};
+    render();
+  }
+  function importCsv(t){
+    var L=t.replace(/\r/g,'').split('\n').filter(Boolean).map(function(l){return l.split(',').map(function(x){return x.replace(/^"|"$/g,'').trim()})});
+    var hi=L.findIndex(function(r){return r.some(function(c){return /날짜|일자|거래일/.test(c)})});if(hi<0)throw 0;
+    var H=L[hi],di=H.findIndex(function(c){return /날짜|일자|거래일/.test(c)}),ii=H.findIndex(function(c){return /입금|맡기신/.test(c)}),oi=H.findIndex(function(c){return /출금|찾으신/.test(c)});
+    if(ii<0||oi<0)throw 0;
+    var cut=new Date();cut.setDate(cut.getDate()-56);var sin=0,sout=0,n=0;
+    L.slice(hi+1).forEach(function(r){var d=new Date(String(r[di]).replace(/\./g,'-').slice(0,10));if(isNaN(d)||d<cut)return;sin+=num(r[ii]);sout+=num(r[oi]);n++});
+    if(!n){$('csvmsg').textContent='최근 8주 거래를 찾지 못했습니다. 직접 입력해 주세요.';return}
+    var trs=D.querySelectorAll('#rows tr');
+    [].forEach.call(trs,function(tr){var nm=tr.querySelector('.nm').value;if(nm==='매주 매출 입금')tr.querySelector('.am').value=won(sin/8);if(nm==='매주 기타 지출')tr.querySelector('.am').value=won(sout/8)});
+    $('csvmsg').textContent='최근 8주 거래 '+n+'건으로 주 평균 입금 '+won(sin/8)+'원, 출금 '+won(sout/8)+'원을 채웠습니다. 월급·임대료처럼 따로 적은 항목과 겹치지 않게 확인하세요.';
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>
