@@ -272,7 +272,7 @@ Qs.concat(IRs).forEach(function(q){q.addEventListener('change',calc)});calc();
 <style id="road-embed">html,body{background:#fff!important;margin:0!important;padding:0!important}#road-only{padding:8px 4px 16px}#road-only>section{margin:0!important}#road-guide{margin-top:14px;padding:12px 14px;border-top:1px solid #e5e7eb;font-size:14px;color:#475569}#road-guide .road-how{font-weight:800;color:#0B192C;margin:0 0 8px}#road-only h2{font-size:20px!important;margin:4px 0 8px!important}</style>
 <script>
 (function(){
-  function fit(){try{parent.postMessage({gipRoadH:document.documentElement.scrollHeight},'*')}catch(e){}}
+  function cbH(){var m=0,a=document.body.querySelectorAll('*');for(var i=0;i<a.length;i++){var e=a[i];if(e.children.length&&e.tagName!=='svg')continue;var r=e.getBoundingClientRect();if(r.height>0&&r.width>0&&r.bottom>m)m=r.bottom}return Math.ceil(m+scrollY+1)}function fit(){try{parent.postMessage({gipRoadH:Math.min(document.documentElement.scrollHeight,cbH())},'*')}catch(e){}}
   function go(){
     var r=document.getElementById('road'); if(!r) return;
     var w=document.createElement('div'); w.id='road-only'; document.body.insertBefore(w,document.body.firstChild); w.appendChild(r);
