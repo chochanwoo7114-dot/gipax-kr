@@ -90,7 +90,7 @@ function draw(){
     :'<div class="empty">맞는 분야를 찾지 못했습니다. 다른 말로 찾아보시거나 대표전화 02-783-3114로 물어봐 주세요.</div>';
 }
 function ga(n,p){try{if(typeof gtag==='function')gtag('event',n,p)}catch(e){}}
-$('sf').onsubmit=function(e){e.preventDefault();q=$('q').value;setCat('all');if(q.trim())ga('portal_search',{search_term:q.trim().slice(0,60)})};
+$('sf').onsubmit=function(e){e.preventDefault();q=$('q').value;setCat('all');if(q.trim())ga('search',{search_term:q.trim().slice(0,60)})};
 $('grid').addEventListener('click',function(e){var c=e.target.closest('.card');if(c)ga('portal_card',{card_name:(c.querySelector('h3')||{}).textContent||'',card_live:c.classList.contains('live')?1:0})});
 var u=new URLSearchParams(location.search).get('q');if(u){q=u;$('q').value=u}
 setCat('all');
