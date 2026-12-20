@@ -529,6 +529,60 @@
    "bytes": 7527,
    "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
   },
+  "ANSIM-REPORT": {
+   "name": "부모님 생활 안심 점검 리포트",
+   "group": "ansim",
+   "bytes": 7804,
+   "sha256": "1883e28ca555747d59cb5a565024e1dfa0f90ae5973886e688b88bcbd2c623df"
+  },
+  "ANSIM-PLAN": {
+   "name": "형제자매 돌봄 분담 실행표",
+   "group": "ansim",
+   "bytes": 7794,
+   "sha256": "b82b0f973862a96d8614dfccf04f4a1a419e05435d52b49ff0aa209ef48387df"
+  },
+  "END-NOTE": {
+   "name": "마무리 노트 서식 묶음",
+   "group": "ending",
+   "bytes": 7658,
+   "sha256": "91ba1f1f67605023d45eba25c9554002bd375489adcdb41cc3849900b586eda0"
+  },
+  "END-PLAN": {
+   "name": "가족 마무리 준비 맞춤 실행표",
+   "group": "ending",
+   "bytes": 7702,
+   "sha256": "61a521a9aef4e16cb24d023feeab1b7d4cfba6715cef3da904c5d49d14406892"
+  },
+  "DIG-MONTH": {
+   "name": "폰 도우미 월 이용권",
+   "group": "digital",
+   "bytes": 7733,
+   "sha256": "701483e57f4f3a8c22f4594ed8c1ddd424e8a2d02378c007b23481e89d68f80a"
+  },
+  "DIG-GUIDE": {
+   "name": "큰 글씨 스마트폰 따라하기 책자",
+   "group": "digital",
+   "bytes": 7700,
+   "sha256": "c866cfde18d3ee20a67738170445396d5c2c343c3b4d9fe5ca19f1011c61ebbe"
+  },
+  "DIG-CLASS": {
+   "name": "경로당·복지관 사기 예방 교육 키트",
+   "group": "digital",
+   "bytes": 7739,
+   "sha256": "29f78bed13b1edada049f00631d8f28b8ce9d673541fd0d2fd4f948ecce633b3"
+  },
+  "REM-AGREE": {
+   "name": "재혼 전 재산 약정 서식 묶음",
+   "group": "remarry",
+   "bytes": 7730,
+   "sha256": "f9f8f44c99a93513f74a2df95689326116699ff6133601667944a52ce45231c5"
+  },
+  "REM-PLAN": {
+   "name": "재혼 가족 준비 실행표",
+   "group": "remarry",
+   "bytes": 7649,
+   "sha256": "b6d7f3608277fac3e1ba7067534038a486f23b5699c38c1b75af788fa5879d98"
+  },
   "TAX-SEASON-VAT": {
    "name": "부가세 신고 시즌 이용권",
    "group": "tax",
