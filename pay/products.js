@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -197,6 +197,14 @@ window.GIPAX_PAY = {
         { id: 'BAE-MONTH', name: '시니어 배움터 월 수강권', price: 10890, desc: '한 달 동안 화상 수업 주 2회와 큰 글씨 교재를 드립니다. 수업 일정은 결제 후 이메일로 안내합니다.(9,900원 + 부가세)' },
         { id: 'BAE-KIT', name: '집에서 보는 큰 글씨 교재 묶음', price: 33000, desc: '폰 기초·영상통화·사진·금융 앱 안전·건강 생활 5과목 따라하기 교재(인쇄용 PDF)입니다.(30,000원 + 부가세)' },
         { id: 'BAE-ORG', name: '복지관·지자체 단체 수업 프로그램', price: 54890, desc: '강사용 교안, 수강생 교재, 출석·만족도 양식을 묶은 8회 과정 운영 키트(PDF·PPTX)입니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'dfamily', brand: '치매 가족 지원 찾기 DEMENTIA FAMILY · 생활 지원', home: 'https://www.gipax.kr/dfamily/',
+      note: '정부 지원 정보·신청 순서 안내 상품입니다. 등급 판정·급여 지급, 의료 상담, 기관 소개는 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다.',
+      items: [
+        { id: 'DF-GUIDE', name: '치매 가족 지원 제도 안내서', price: 33000, desc: '장기요양등급·가족휴가제·가족 요양·치료관리비·조호물품·배회감지기·지문 등록·통합돌봄·가족돌봄휴가의 신청처와 서류를 한 권으로 정리한 인쇄용 안내서(PDF)입니다.(30,000원 + 부가세)' },
+        { id: 'DF-PLAN', name: '우리 가족 치매 지원 맞춤 신청 순서표', price: 54890, desc: '부모님 등급·지역·가족 상황을 받아, 받을 수 있는 지원과 신청 순서·서류·담당 가족을 정리한 계획표(엑셀·PDF)를 만들어 드립니다.(49,900원 + 부가세)' },
+        { id: 'DF-ORG', name: '통합돌봄 지역특화서비스 제안 키트', price: 54890, desc: '지자체·치매안심센터용. 돌봄 가족 안부·다국어 안부·가족휴가제 이용 도움 특화서비스의 사업 개요, 운영 절차, 성과지표, 3개월 실증 계획서 양식(한글·워드·PDF)입니다.(49,900원 + 부가세)' }
       ] },
     { id: 'carer', brand: '돌봄 가족 안부 CARER CALL · 생활 지원', home: 'https://www.gipax.kr/carer/',
       note: '돌봄 정보와 안부 확인 상품입니다. 의료·심리 상담과 치료는 포함되지 않습니다.',

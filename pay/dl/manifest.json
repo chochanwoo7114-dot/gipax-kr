@@ -547,6 +547,24 @@
    "bytes": 7625,
    "sha256": "5ab7022f0b43975f8675acd24c73648c843bb886b6d2a55372c6281e7e26d7de"
   },
+  "DF-GUIDE": {
+   "name": "치매 가족 지원 제도 안내서",
+   "group": "dfamily",
+   "bytes": 7816,
+   "sha256": "bcfd721519f3272c170ee7fb7237090e69d5ca967273c329f4cde517ccb7ba17"
+  },
+  "DF-PLAN": {
+   "name": "우리 가족 치매 지원 맞춤 신청 순서표",
+   "group": "dfamily",
+   "bytes": 7773,
+   "sha256": "6512f66c3f2fddc5408e555947f91a5b4a9609834ebc31119caad823f1be423f"
+  },
+  "DF-ORG": {
+   "name": "통합돌봄 지역특화서비스 제안 키트",
+   "group": "dfamily",
+   "bytes": 7921,
+   "sha256": "22e4a81a88aaf038f5d352a7e80d989a99cd43ddd38aa1a29d2895338f39fa06"
+  },
   "CARE-MONTH": {
    "name": "돌봄 가족 안부 전화 월 이용권",
    "group": "carer",
