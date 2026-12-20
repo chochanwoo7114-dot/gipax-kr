@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -197,6 +197,14 @@ window.GIPAX_PAY = {
         { id: 'BAE-MONTH', name: '시니어 배움터 월 수강권', price: 10890, desc: '한 달 동안 화상 수업 주 2회와 큰 글씨 교재를 드립니다. 수업 일정은 결제 후 이메일로 안내합니다.(9,900원 + 부가세)' },
         { id: 'BAE-KIT', name: '집에서 보는 큰 글씨 교재 묶음', price: 33000, desc: '폰 기초·영상통화·사진·금융 앱 안전·건강 생활 5과목 따라하기 교재(인쇄용 PDF)입니다.(30,000원 + 부가세)' },
         { id: 'BAE-ORG', name: '복지관·지자체 단체 수업 프로그램', price: 54890, desc: '강사용 교안, 수강생 교재, 출석·만족도 양식을 묶은 8회 과정 운영 키트(PDF·PPTX)입니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'cdoutcome', brand: 'AI 전화상담원 GIP CALL DESK · 해결 건당 요금', home: 'https://www.gipax.kr/calldesk/#outcome',
+      note: 'AI 상담원이 사람 연결 없이 끝낸 상담만 1건으로 셉니다. 사람에게 넘긴 상담과 무응답·스팸은 세지 않습니다. 의료 상담·결제·환불 처리는 하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 설정 파일을 보내 드립니다. 전화 연결은 통신사 착신 전환이 필요해 신청 순서대로 개통하고, 업종 맞춤 설정은 자료를 받은 뒤 5영업일 안에 마칩니다.',
+      items: [
+        { id: 'CDR-BASE', name: 'AI 상담원 월 기본 이용권(해결 30건 포함)', price: 10890, desc: '홈페이지·전화 AI 상담원 1개, 매달 해결 30건 포함, 월간 해결 리포트를 드립니다.(9,900원 + 부가세)' },
+        { id: 'CDR-100', name: '해결 100건 충전', price: 33000, desc: '해결 1건당 330원. 남은 건수는 충전일부터 12개월 동안 다음 달로 넘어갑니다.(30,000원 + 부가세)' },
+        { id: 'CDR-SETUP', name: '업종 맞춤 설정(병원·식당·쇼핑몰 등)', price: 54890, desc: '업종 질문 자료, 사람 연결 기준, 인사말을 우리 가게에 맞춰 넣어 드립니다. 1회.(49,900원 + 부가세)' }
       ] },
     { id: 'dfamily', brand: '치매 가족 지원 찾기 DEMENTIA FAMILY · 생활 지원', home: 'https://www.gipax.kr/dfamily/',
       note: '정부 지원 정보·신청 순서 안내 상품입니다. 등급 판정·급여 지급, 의료 상담, 기관 소개는 포함되지 않습니다.',

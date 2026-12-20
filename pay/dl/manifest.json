@@ -547,6 +547,24 @@
    "bytes": 7625,
    "sha256": "5ab7022f0b43975f8675acd24c73648c843bb886b6d2a55372c6281e7e26d7de"
   },
+  "CDR-BASE": {
+   "name": "AI 상담원 월 기본 이용권(해결 30건 포함)",
+   "group": "cdoutcome",
+   "bytes": 7752,
+   "sha256": "0d38abdf54ecd6d467543cc4a27aa029e417e7756d99ca719e927976ee3a6786"
+  },
+  "CDR-100": {
+   "name": "해결 100건 충전",
+   "group": "cdoutcome",
+   "bytes": 7727,
+   "sha256": "b05aa40f3964e00a1c14dd02b59e3124cd886a0d9d8c0e2a29797d21e737440d"
+  },
+  "CDR-SETUP": {
+   "name": "업종 맞춤 설정(병원·식당·쇼핑몰 등)",
+   "group": "cdoutcome",
+   "bytes": 7829,
+   "sha256": "741aa7a874e85419bc1c9e84871c6d4996a387dda5a6029bbb09637b913fb563"
+  },
   "DF-GUIDE": {
    "name": "치매 가족 지원 제도 안내서",
    "group": "dfamily",
