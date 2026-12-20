@@ -65,18 +65,24 @@
     return { y: y, m: m, gz: gz, r: r, s: Math.max(45, Math.min(95, s)) };
   }
 
-  /* ---------- 가격대 6단계 ---------- */
+  /* ---------- 가격대 10단계 (2026-12-20 7→10) ---------- */
   var TIERS = [
     { id: 't0', n: '무료 체험', p: '0원', pg: '화면 1장', inc: ['오늘의 신호 점수', '3일 미리보기 달력', '오늘의 행운 미션'], next: 't1' },
     { id: 't1', n: '영역별 정밀 리포트', p: '1,000원', pg: 'A4 3쪽', inc: ['2027 영역 1개 정밀 풀이', '7일 신호 달력', '행운 미션 7일', '질문 노트'], next: 't3' },
     { id: 't2', n: '꿈 해몽 정밀 풀이', p: '3,000원', pg: 'A4 3쪽', inc: ['상징별 풀이·감정 해석', '7일 신호 달력', '꿈 기록장(재방문 비교)', '질문 노트'], next: 't3' },
     { id: 't3', n: '2027 토정비결', p: '5,000원', pg: 'A4 8쪽', inc: ['괘 풀이·월별 시', '30일 신호 달력', '30일 개운 실천표', '이번 주 핵심 3일'], next: 't4' },
     { id: 't4', n: '이달의 띠 종합', p: '10,000원', pg: 'A4 12쪽', inc: ['30일 신호 달력', '30일 개운 실천표', '이번 주 핵심 3일', '다음 달 미리보기', '매월 1일 새 달 갱신'], next: 't5' },
+    { id: 't7', n: '시험·합격운 리포트', p: '30,000원(정가 60,000원)', pg: '맞춤 리포트', inc: ['합격에 유리한 시기', '나에게 맞는 공부 리듬', '면접·시험 길일', '30일 신호 달력'], next: 't5' },
+    { id: 't8', n: 'AI 도사 음성 상담 30분권', p: '30,000원(정가 60,000원)', pg: '상담 30분', inc: ['원하는 도사 선택', '음성·채팅 상담 30분', '상담 요약 리포트', '질문 노트 연결'], next: 't5' },
     { id: 't5', n: '평생 종합 사주 마스터', p: '39,900원(정가 79,600원)', pg: 'A4 40쪽', inc: ['원국·격국·용신·대운 전체', '12개월 액션 캘린더', '반복 실수·개운 루틴', '30일 실천표', '가족·친구 궁합 초대'], next: 't6' },
+    { id: 't9', n: '궁합 정밀 리포트(2인)', p: '49,900원(정가 99,800원)', pg: '2인 리포트', inc: ['일주·오행·합충 궁합 점수', '갈등 포인트와 푸는 법', '관계 처방', '두 사람 길일 맞추기'], next: 't6' },
     { id: 't6', n: '종합사주 100쪽 리포트', p: '99,000원', pg: 'A5 100쪽', inc: ['20장 전체 집필', '12개월 액션 캘린더', '10년 대운 행동 계획', '반복 실수·개운 루틴', '도사 질문권 3회', '분기마다 갱신본'], next: null }
   ];
   function tierOf(text) {
     if (/99,000|100쪽/.test(text)) return 't6';
+    if (/49,900|궁합 정밀/.test(text)) return 't9';
+    if (/음성 상담|30분권/.test(text)) return 't8';
+    if (/합격운|시험·합격/.test(text)) return 't7';
     if (/39,900|평생 종합|79,600|종합 사주 리포트|사주 마스터/.test(text)) return 't5';
     if (/10,000원|이달의 띠|이달의 운세/.test(text)) return 't4';
     if (/5,000원|토정비결/.test(text)) return 't3';
@@ -238,7 +244,7 @@
     '.rp-12{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rp-12 div{border:1px solid #e2d3c0;border-radius:10px;padding:8px}.rp-12 small{display:block;opacity:.75;font-size:12px}.rp-12 p{font-size:13.5px;margin:4px 0 0}.rp-12 .g{border-color:#2e8b57}.rp-12 .w{border-color:#d0392b}' +
     '.rp-l{margin:4px 0;padding-left:20px}.rp-l li{margin:4px 0}.rp-chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.rp-chk label{display:flex;gap:6px;align-items:center;min-height:36px}' +
     '.rp-note textarea{width:100%;box-sizing:border-box;border-radius:10px;border:1px solid #e2d3c0;padding:8px;font:inherit}.rp-note ul{margin:6px 0 0;padding-left:18px;font-size:14px}' +
-    '#rpTiers .rp-ts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.rp-t{border:1px solid var(--line,#e2d3c0);border-radius:14px;padding:12px;background:var(--card,#fff)}.rp-t small{display:block;color:#7a1621;font-weight:700}.rp-t b{display:block;font-size:17px;margin:2px 0}.rp-t ul{margin:6px 0 0;padding-left:18px;font-size:14px}' +
+    '#rpTiers .rp-ts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}@media(min-width:1100px){.rp-ts{grid-template-columns:repeat(5,minmax(0,1fr))}}.rp-t{border:1px solid var(--line,#e2d3c0);border-radius:14px;padding:12px;background:var(--card,#fff)}.rp-t small{display:block;color:#7a1621;font-weight:700}.rp-t b{display:block;font-size:17px;margin:2px 0}.rp-t ul{margin:6px 0 0;padding-left:18px;font-size:14px}' +
     '.rp-12w{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px;padding:0;list-style:none}.rp-12w li{border:1px solid var(--line,#e2d3c0);border-radius:12px;padding:10px;background:var(--card,#fff)}.rp-12w span{display:block;font-size:14px;opacity:.8}' +
     '.rp-stamp{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border:2px solid #e9b949;border-radius:16px;padding:12px 14px;background:light-dark(#fff8e6,#2a1d10)}.rp-stamp span{display:block;font-size:14px}.rp-today{flex-basis:100%}' +
     '.rp-week{margin-top:22px}.rp-week small{font-size:13px;font-weight:400;opacity:.8}.rp-wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.rp-wk a{display:block;border:2px solid #e9b949;border-radius:14px;padding:12px;text-decoration:none;color:inherit;background:light-dark(#fff8e6,#2a1d10)}.rp-wk b{display:block;font-size:18px}.rp-wk small{display:block;color:#7a1621}.rp-wk span{display:block;font-size:14px;margin-top:4px}' +
