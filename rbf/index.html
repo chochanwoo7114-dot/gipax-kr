@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>매출 연동 자금 — 담보 없이 매출로 갚는 자금, 계약 전에 실제 비용을 계산합니다 | GIP</title>
+<meta name="description" content="담보가 없어 대출이 어려운 사장님을 위한 무료 매출 연동 자금 비용 계산기. 받는 돈·총 상환액·매출 공제율과 월 매출을 넣으면 다 갚는 데 걸리는 개월, 실질 연 비용, 매출이 줄 때의 부담을 고정 분할 상환과 비교해 보여 줍니다.">
+<link rel="canonical" href="https://www.gipax.kr/rbf/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="매출 연동 자금 — 계약 전 실제 비용을 봅니다">
+<meta property="og:description" content="총 상환액과 매출 공제율을 실질 연 비용으로 바꿔 고정 분할 상환과 비교합니다. 입력한 숫자는 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/rbf/og.png">
+<meta property="og:url" content="https://www.gipax.kr/rbf/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "매출 연동 자금 REVENUE LINK", "url": "https://www.gipax.kr/rbf/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+#chart svg{width:100%;height:auto;display:block}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr 40px;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.items td{border:0;padding:0}.items td:nth-child(1){grid-column:1/3}.items td:nth-child(5){grid-row:1;grid-column:3}.items td:nth-child(4){grid-column:1/3}.row2{grid-template-columns:1fr}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.kpi{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi small{display:block;color:var(--sub);font-size:13px;font-weight:700}.kpi b{font-size:19px;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}}
+.q{border-bottom:1px solid var(--line);padding:10px 0}.q:last-child{border:0}.q p{margin:0 0 6px;font-weight:700}.opts{display:flex;flex-wrap:wrap;gap:6px}.opts label{display:inline-flex;align-items:center;gap:6px;border:1px solid #B8C6D3;border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer;background:#fff}.opts input{width:auto;margin:0}.opts label:has(input:checked){background:#CCFBF1;border-color:var(--teal);font-weight:700}
+.chk li{margin:6px 0}
+#cmp td:first-child{min-width:9em}@media(max-width:600px){.scroll>table{min-width:500px}}
+.sales{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}@media(max-width:600px){.sales{grid-template-columns:1fr 1fr}}.sales label.f{font-size:13px}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="매출 연동 자금 마크" width="40" height="40"><span><b>매출 연동 자금</b><small>REVENUE LINK</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>담보가 없어 대출이 안 될 때,<br>매출 연동 자금의 실제 비용부터 봅니다</h1>
+  <p>매출의 일정 비율로 갚는 자금은 담보 없이도 상담할 수 있지만, 수수료를 연 금리로 바꿔 보면 비용이 크게 다를 수 있습니다. 받는 돈·총 상환액·공제율·월 매출을 넣으면 다 갚는 데 걸리는 기간과 실질 연 비용을 계산합니다.</p>
+  <a class="btn" href="#tool">무료로 실제 비용 계산하기 →</a><a class="btn ghost" href="#shop">매달 다시 계산 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 숫자는 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 매출 연동 자금 비용 계산기</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 사장님 회사 숫자로 바꾸면 결과가 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <div class="row2">
+        <div><label class="f" for="amt">받는 돈(원)</label><input id="amt" class="money" inputmode="numeric" value="30,000,000"></div>
+        <div><label class="f" for="mult">총 상환액(받는 돈의 몇 배)</label><input id="mult" inputmode="decimal" value="1.15"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="rate">매출 공제율(매출의 %)</label><input id="rate" inputmode="decimal" value="8"></div>
+        <div><label class="f" for="fee">처음에 떼는 수수료(원)</label><input id="fee" class="money" inputmode="numeric" value="0"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="fr">비교할 고정 분할 상환 금리(연 %)</label><input id="fr" inputmode="decimal" value="9.5"></div>
+        <div><label class="f" for="fn">비교할 상환 기간(개월)</label><input id="fn" inputmode="numeric" value="12"></div>
+      </div>
+      <p class="note" style="margin:4px 0 8px"><b>앞으로 12개월 예상 매출</b> — 계절에 따라 다르게 넣으세요. 13개월째부터는 12개월 평균으로 계산합니다.</p>
+      <div class="sales"><div><label class="f" for="s0">1개월째 매출(만원)</label><input id="s0" class="sale money" inputmode="numeric" value="4,000"></div><div><label class="f" for="s1">2개월째 매출(만원)</label><input id="s1" class="sale money" inputmode="numeric" value="3,800"></div><div><label class="f" for="s2">3개월째 매출(만원)</label><input id="s2" class="sale money" inputmode="numeric" value="4,200"></div><div><label class="f" for="s3">4개월째 매출(만원)</label><input id="s3" class="sale money" inputmode="numeric" value="4,500"></div><div><label class="f" for="s4">5개월째 매출(만원)</label><input id="s4" class="sale money" inputmode="numeric" value="4,300"></div><div><label class="f" for="s5">6개월째 매출(만원)</label><input id="s5" class="sale money" inputmode="numeric" value="3,600"></div><div><label class="f" for="s6">7개월째 매출(만원)</label><input id="s6" class="sale money" inputmode="numeric" value="3,500"></div><div><label class="f" for="s7">8개월째 매출(만원)</label><input id="s7" class="sale money" inputmode="numeric" value="4,000"></div><div><label class="f" for="s8">9개월째 매출(만원)</label><input id="s8" class="sale money" inputmode="numeric" value="4,400"></div><div><label class="f" for="s9">10개월째 매출(만원)</label><input id="s9" class="sale money" inputmode="numeric" value="4,800"></div><div><label class="f" for="s10">11개월째 매출(만원)</label><input id="s10" class="sale money" inputmode="numeric" value="5,200"></div><div><label class="f" for="s11">12개월째 매출(만원)</label><input id="s11" class="sale money" inputmode="numeric" value="4,600"></div></div>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpis">
+        <div class="kpi"><small>다 갚는 데 걸리는 기간</small><b id="k0"></b></div>
+        <div class="kpi"><small>실질 연 비용</small><b id="k1"></b></div>
+        <div class="kpi"><small>총 비용(상환액−받은 돈)</small><b id="k2"></b></div>
+      </div>
+      <div id="chart" role="img" aria-label="월별 상환액 비교 그래프"></div>
+      <div class="scroll"><table aria-label="매출 변화에 따른 비교">
+        <thead><tr><th>경우</th><th class="num">다 갚는 기간</th><th class="num">실질 연 비용</th><th class="num">가장 큰 월 상환</th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pr" type="button">인쇄·PDF 저장</button></p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <b>계약서에 서명하기 전에 확인할 8가지</b>
+    <ol class="chk">
+      <li>총 상환액이 받는 돈의 몇 배인지, 처음에 떼는 수수료가 따로 있는지</li>
+      <li>매출 공제율이 몇 %인지, 어떤 매출(카드·온라인·전체)에서 떼는지</li>
+      <li>매출이 줄어도 내야 하는 최소 상환액이 있는지</li>
+      <li>정해진 기간 안에 다 못 갚으면 추가 비용이나 다른 조건이 생기는지</li>
+      <li>일찍 다 갚으면 총 상환액이 줄어드는지</li>
+      <li>대표 개인의 연대보증을 요구하는지</li>
+      <li>매출 정보를 어디까지, 언제까지 볼 수 있게 하는지</li>
+      <li>등록된 금융회사인지(금융당국 누리집에서 등록 여부 확인)</li>
+    </ol>
+    <p class="note">이 목록은 숫자 비교를 돕는 점검표이며 법률 검토가 아닙니다. 계약 내용이 복잡하면 전문가 검토를 받으세요.</p>
+  </div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid2" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="card"><b>1. 제안 조건 넣기</b><p class="note">받는 돈, 총 상환액(받는 돈의 몇 배), 매출 공제율, 처음에 떼는 수수료를 제안서 그대로 넣습니다.</p></div><div class="card"><b>2. 12개월 매출 넣기</b><p class="note">앞으로 12개월 예상 매출을 계절에 맞게 넣습니다. 지난해 같은 달 매출을 참고하면 좋습니다.</p></div><div class="card"><b>3. 연 비용으로 비교</b><p class="note">실질 연 비용과 매출이 줄 때의 부담을 고정 분할 상환과 비교한 뒤, 정책자금·보증 같은 다른 길도 함께 점검하세요.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 도구는 계속 무료입니다. 매달 다시 점검하거나 상담·제출용 자료가 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod">
+    <div class="card free"><h3>무료 비용 계산기</h3><div class="price">0원</div><p class="note">이 페이지의 무료 도구 · 엑셀 내려받기 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
+    <div class="card"><h3>매출 연동 자금 월 점검권</h3><div class="price">10,890원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 실제 매출을 넣어 남은 상환액·남은 기간·실질 연 비용을 다시 계산하고, 매출이 크게 줄면 알림 메일을 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RBF-MONTH">신청하기</a></div>
+    <div class="card"><h3>제안 조건 비교표</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">받으신 제안 조건(최대 3건)을 같은 기준의 표로 정리해 실질 연 비용·매출 감소 때 부담을 비교한 자료(PDF·엑셀)를 드립니다. 법률 검토는 포함되지 않습니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RBF-REPORT">신청하기</a></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">담보 없는 자금 준비 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">매출 근거 자료 정리, 정책자금·보증 점검, 받을 돈 당기기까지 담보 없이 자금을 준비하는 순서표와 서식을 회사 숫자에 맞춰 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#RBF-PLAN">신청하기</a></div>
+  <p class="note">특정 금융회사·자금 상품을 소개하거나 중개하지 않으며, 투자 권유·법률 검토·세무 대리를 하지 않습니다. 계산은 입력한 조건에 따른 비교이며 실제 조건은 계약서에 따릅니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>매출 연동 자금이 무엇인가요?</summary><p>받은 돈을 정해진 총 상환액이 될 때까지 매달 매출의 일정 비율로 갚는 방식입니다. 매출이 적은 달은 적게, 많은 달은 많이 갚습니다. 이름과 조건은 제공하는 곳마다 다릅니다.</p></details><details><summary>실질 연 비용은 어떻게 계산하나요?</summary><p>받은 돈(수수료를 뺀 금액)과 매달 갚는 돈의 흐름으로 내부수익률(월)을 구해 12를 곱한 연 비용입니다. 대출 금리를 말할 때와 같은 방식이라 고정 분할 상환 금리와 바로 비교할 수 있습니다. 같은 총 상환액이라도 빨리 갚을수록 연 비용은 높아집니다.</p></details><details><summary>담보가 없으면 다른 길은 없나요?</summary><p>공공 보증기관의 보증, 정책자금, 받을 돈 당기기, 재고 현금화 같은 길도 있습니다. 정책자금 홈에서 받을 수 있는 제도를 먼저 점검해 보세요.</p></details><details><summary>어느 회사 상품이 좋은지 알려 주나요?</summary><p>특정 회사나 상품을 추천·중개하지 않습니다. 받은 제안서의 숫자를 이 계산기에 넣어 같은 기준으로 비교하시고, 계약 내용은 전문가 검토를 받으세요.</p></details>
+</div></section>
+
+<section class="s" id="next"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/cashflow/">13주 자금표</a> — 매출에서 상환액을 뺀 뒤에도 통장이 버티는지 미리 보기</li><li><a href="https://policyfund.co.kr/">정책자금</a> — 담보 없이 받을 수 있는 정책자금·보증 점검</li><li><a href="https://www.gipax.kr/baddon/">받을돈 지킴이</a> — 빌리기 전에 받을 돈부터 당기기</li><li><a href="https://www.gipax.kr/stock/">재고현금</a> — 잠든 재고를 현금으로 바꾸기</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  매출 연동 자금 REVENUE LINK · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://www.gipax.kr/growth/">40개 홈 무료 상품 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var D=document,$=function(i){return D.getElementById(i)};
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v||'').replace(/[^0-9.\-]/g,'');var x=parseFloat(v);return isFinite(x)?x:0};
+  var man=function(n){return Math.abs(n)>=100000000?(n/100000000).toFixed(2).replace(/\.?0+$/,'')+'억':won(n/10000)+'만'};
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function fmtMoney(){D.addEventListener('input',function(e){if(e.target.classList.contains('money')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}})}
+
+  var KEY='gip-rbf-v1',IDS=['amt','mult','rate','fee','fr','fn'];
+  function sales(k){var a=[].map.call(D.querySelectorAll('.sale'),function(e){return num(e.value)*10000*(k||1)});return a}
+  function irr(cf){var lo=-0.5,hi=1;function npv(r){return cf.reduce(function(s,c,t){return s+c/Math.pow(1+r,t)},0)}if(npv(hi)<0||npv(lo)>0)return null;for(var i=0;i<100;i++){var m=(lo+hi)/2;if(npv(m)<0)lo=m;else hi=m}return (lo+hi)/2}
+  function sim(k){
+    var A=num($('amt').value),T=A*num($('mult').value),r=num($('rate').value)/100,fee=num($('fee').value),S=sales(k),avg=S.reduce(function(a,b){return a+b},0)/S.length,left=T,pays=[],mx=0;
+    for(var m=0;m<120&&left>0.5;m++){var s=m<S.length?S[m]:avg,p=Math.min(left,s*r);if(p<=0)break;pays.push(p);left-=p;if(p>mx)mx=p}
+    var cf=[A-fee].concat(pays.map(function(p){return -p})),i=left>0.5?null:irr(cf);
+    return {A:A,T:T,fee:fee,pays:pays,done:left<=0.5,months:pays.length,ir:i,apr:i===null?null:i*1200,mx:mx,cost:T-A+fee};
+  }
+  function fixed(){var A=num($('amt').value),r=num($('fr').value)/1200,n=Math.max(1,Math.round(num($('fn').value)));var p=r===0?A/n:A*r/(1-Math.pow(1+r,-n));return {p:p,n:n,cost:p*n-A,apr:r*1200}}
+  function chart(a,f){
+    var w=560,h=180,pl=50,pb=24,pt=10,n=Math.max(a.pays.length,f.n,1),mx=Math.max.apply(null,a.pays.concat([f.p,1]));
+    var bw=(w-pl-10)/n,y=function(v){return pt+(1-v/mx)*(h-pt-pb)};
+    var s='<svg viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans KR,sans-serif" font-size="11">';
+    s+='<text x="'+(pl-6)+'" y="'+(y(mx)+4)+'" text-anchor="end" fill="#64748B">'+won(mx/10000)+'만</text><line x1="'+pl+'" x2="'+(w-10)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#CBD5E1"/>';
+    a.pays.forEach(function(p,i){s+='<rect x="'+(pl+i*bw+1)+'" y="'+y(p)+'" width="'+Math.max(1,bw-2)+'" height="'+(y(0)-y(p))+'" fill="#F59E0B"/>';if(i%3===0)s+='<text x="'+(pl+i*bw+bw/2)+'" y="'+(h-6)+'" text-anchor="middle" fill="#64748B">'+(i+1)+'</text>'});
+    s+='<line x1="'+pl+'" x2="'+(pl+f.n*bw)+'" y1="'+y(f.p)+'" y2="'+y(f.p)+'" stroke="#0E8A7E" stroke-width="2.5"/><text x="'+(pl+4)+'" y="'+(y(f.p)-5)+'" fill="#0E8A7E">고정 분할 월 '+won(f.p/10000)+'만</text>';
+    return s+'</svg>';
+  }
+  function pct(x){return x===null?'계산 불가':'연 '+x.toFixed(1)+'%'}
+  function render(){
+    var a=sim(1),b=sim(0.8),c=sim(1.2),f=fixed();
+    $('k0').textContent=a.done?a.months+'개월':'10년 넘게 걸림';$('k1').textContent=pct(a.apr);$('k2').textContent=won(a.cost)+'원';
+    $('chart').innerHTML=chart(a,f);
+    var row=function(n,x){return '<tr><td>'+n+'</td><td class="num">'+(x.done?x.months+'개월':'10년 초과')+'</td><td class="num">'+pct(x.apr)+'</td><td class="num">'+won(x.mx)+'</td></tr>'};
+    $('cmp').innerHTML=row('예상 매출대로',a)+row('매출 20% 감소',b)+row('매출 20% 증가',c)+'<tr><td>고정 분할 상환(비교)</td><td class="num">'+f.n+'개월</td><td class="num">'+pct(f.apr)+'</td><td class="num">'+won(f.p)+'</td></tr>';
+    if(a.apr===null){$('verdict').textContent='이 조건으로는 다 갚기 어렵습니다';$('vsub').textContent='매출 공제율이나 예상 매출을 다시 확인하세요.'}
+    else{var hi=a.apr>f.apr;$('verdict').textContent='실질 연 비용 약 '+a.apr.toFixed(1)+'% — 비교한 고정 분할 상환(연 '+f.apr.toFixed(1)+'%)보다 '+(hi?'높습니다':'낮습니다');
+      $('vsub').textContent='총 상환액은 같아도 빨리 갚을수록 연 비용은 올라갑니다. 매출이 20% 늘면 '+pct(c.apr)+', 20% 줄면 '+pct(b.apr)+'입니다. 매출이 줄면 월 부담은 줄지만 다 갚는 기간은 '+(b.done?b.months:'120+')+'개월로 늘어납니다.'}
+    var st=IDS.reduce(function(o,i){o[i]=$(i).value;return o},{});st.s=[].map.call(D.querySelectorAll('.sale'),function(e){return e.value});save(KEY,st);
+    window.__rbf={a:a,f:f};
+  }
+  function init(){
+    var st=load(KEY);if(st){IDS.forEach(function(i){if(st[i]!=null)$(i).value=st[i]});if(st.s)[].forEach.call(D.querySelectorAll('.sale'),function(e,i){if(st.s[i]!=null)e.value=st.s[i]})}
+    fmtMoney();D.addEventListener('input',render);D.addEventListener('change',render);
+    $('pr').onclick=function(){window.print()};
+    $('dl').onclick=function(){var x=window.__rbf,L=[['개월','매출 연동 상환액','고정 분할 상환액']],n=Math.max(x.a.pays.length,x.f.n);for(var i=0;i<n;i++)L.push([i+1,Math.round(x.a.pays[i]||0),i<x.f.n?Math.round(x.f.p):0]);L.push(['실질 연 비용(%)',x.a.apr===null?'':x.a.apr.toFixed(2),x.f.apr.toFixed(2)]);
+      var b=new Blob(['\ufeff'+L.map(function(r){return r.join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download='매출연동자금_비용비교.csv';D.body.appendChild(a);a.click();a.remove()};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>

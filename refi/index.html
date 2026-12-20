@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>금리 갈아타기 도움 — 고금리 대출, 지금 갈아탈지 수수료 끝나고 갈아탈지 계산합니다 | GIP</title>
+<meta name="description" content="중소기업·소상공인 사장님을 위한 무료 대출 갈아타기 계산기. 남은 원금·지금 금리·새 금리·중도상환수수료를 넣으면 그대로 두기, 지금 갈아타기, 수수료 면제 뒤 갈아타기 중 총 부담이 가장 적은 길과 이익이 나는 새 금리 기준선을 보여 줍니다.">
+<link rel="canonical" href="https://www.gipax.kr/refi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="금리 갈아타기 도움 — 지금 갈아탈까, 기다릴까">
+<meta property="og:description" content="남은 원금·금리·중도상환수수료만 넣으면 세 가지 길의 총 부담을 비교합니다. 입력한 숫자는 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/refi/og.png">
+<meta property="og:url" content="https://www.gipax.kr/refi/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "금리 갈아타기 도움 REFI CHECK", "url": "https://www.gipax.kr/refi/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+#chart svg{width:100%;height:auto;display:block}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr 40px;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.items td{border:0;padding:0}.items td:nth-child(1){grid-column:1/3}.items td:nth-child(5){grid-row:1;grid-column:3}.items td:nth-child(4){grid-column:1/3}.row2{grid-template-columns:1fr}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.kpi{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi small{display:block;color:var(--sub);font-size:13px;font-weight:700}.kpi b{font-size:19px;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}}
+.q{border-bottom:1px solid var(--line);padding:10px 0}.q:last-child{border:0}.q p{margin:0 0 6px;font-weight:700}.opts{display:flex;flex-wrap:wrap;gap:6px}.opts label{display:inline-flex;align-items:center;gap:6px;border:1px solid #B8C6D3;border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer;background:#fff}.opts input{width:auto;margin:0}.opts label:has(input:checked){background:#CCFBF1;border-color:var(--teal);font-weight:700}
+.chk li{margin:6px 0}
+#cmp td:first-child{min-width:9em}@media(max-width:600px){.scroll>table{min-width:500px}}
+
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="금리 갈아타기 도움 마크" width="40" height="40"><span><b>금리 갈아타기 도움</b><small>REFI CHECK</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>고금리 대출,<br>지금 갈아탈지 기다릴지 숫자로 봅니다</h1>
+  <p>남은 원금과 지금 금리, 상담받은 새 금리, 중도상환수수료를 넣으면 그대로 두기 · 지금 갈아타기 · 수수료 면제 뒤 갈아타기의 총 부담을 비교합니다. 새 금리가 몇 % 아래여야 이익인지도 알려 드립니다.</p>
+  <a class="btn" href="#tool">무료로 갈아타기 계산하기 →</a><a class="btn ghost" href="#shop">매달 다시 계산 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 숫자는 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 대출 갈아타기 계산기</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 사장님 회사 숫자로 바꾸면 결과가 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <div class="row2">
+        <div><label class="f" for="bal">남은 원금(원)</label><input id="bal" class="money" inputmode="numeric" value="120,000,000"></div>
+        <div><label class="f" for="left">남은 기간(개월)</label><input id="left" inputmode="numeric" value="36"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="r0">지금 금리(연 %)</label><input id="r0" inputmode="decimal" value="7.9"></div>
+        <div><label class="f" for="r1">새 금리(연 %, 상담받은 금리)</label><input id="r1" inputmode="decimal" value="5.4"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="type">갚는 방식</label><select id="type"><option value="a">원리금 균등(매달 같은 금액)</option><option value="b">만기 일시(이자만 내다 끝에 원금)</option></select></div>
+        <div><label class="f" for="cost">새 대출 부대비용(원)</label><input id="cost" class="money" inputmode="numeric" value="350,000"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="fr">중도상환수수료율(%)</label><input id="fr" inputmode="decimal" value="1.2"></div>
+        <div><label class="f" for="fl">수수료 면제까지 남은 개월</label><input id="fl" inputmode="numeric" value="8"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="ft">수수료 부과 기간 전체(개월)</label><input id="ft" inputmode="numeric" value="36"></div>
+        <div><label class="f" for="slide">수수료 계산 방식</label><select id="slide"><option value="1">남은 기간만큼 줄어듦</option><option value="0">기간과 관계없이 같음</option></select></div>
+      </div>
+      <p class="note">부대비용: 인지세·보증료·담보 설정 비용 등 새 대출을 받을 때 드는 돈. 수수료율·부과 기간은 지금 대출 약정서나 은행 앱에서 확인하세요.</p>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpis">
+        <div class="kpi"><small>지금 월 납입</small><b id="k0"></b></div>
+        <div class="kpi"><small>갈아탄 뒤 월 납입</small><b id="k1"></b></div>
+        <div class="kpi"><small>이익이 나는 새 금리</small><b id="k2"></b></div>
+      </div>
+      <div class="scroll"><table aria-label="세 가지 길 비교">
+        <thead><tr><th>길</th><th class="num">갈아타는 비용</th><th class="num">남은 기간 총 납입</th><th class="num">그대로 대비</th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pr" type="button">인쇄·PDF 저장</button></p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <b>새 대출 상담 전에 확인할 6가지</b>
+    <ol class="chk">
+      <li>지금 대출의 중도상환수수료율과 면제 시점(약정서·은행 앱)</li>
+      <li>새 금리가 고정인지 변동인지, 변동이면 기준금리와 가산금리가 각각 얼마인지</li>
+      <li>보증료·인지세·담보 설정 비용 같은 부대비용 합계</li>
+      <li>새 대출 기간이 지금 남은 기간보다 길어지는지(길어지면 월 납입은 줄어도 총이자는 늘 수 있음)</li>
+      <li>정책자금 대환 프로그램 대상인지(공공기관 공고 확인)</li>
+      <li>최근 연체·세금 체납이 있는지(있으면 먼저 정리하는 편이 금리 상담에 유리)</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid2" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+    <div class="card"><b>1. 지금 대출 넣기</b><p class="note">남은 원금, 남은 기간, 지금 금리, 갚는 방식을 넣습니다. 대출이 여러 개면 금리가 가장 높은 것부터 하나씩 계산합니다.</p></div><div class="card"><b>2. 새 조건 넣기</b><p class="note">상담받은 새 금리와 부대비용, 지금 대출의 중도상환수수료율·면제까지 남은 개월을 넣습니다.</p></div><div class="card"><b>3. 길 고르기</b><p class="note">세 가지 길 중 총 부담이 가장 적은 길이 표시됩니다. "이익이 나는 새 금리"보다 낮은 제안만 비교하세요.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 도구는 계속 무료입니다. 매달 다시 점검하거나 상담·제출용 자료가 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod">
+    <div class="card free"><h3>무료 갈아타기 계산기</h3><div class="price">0원</div><p class="note">이 페이지의 무료 도구 · 엑셀 내려받기 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
+    <div class="card"><h3>갈아타기 월 점검권</h3><div class="price">10,890원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 금리 변화를 넣어 다시 계산하고, 수수료 면제 시점 한 달 전에 알림 메일을 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#REFI-MONTH">신청하기</a></div>
+    <div class="card"><h3>보유 대출 정리·비교 보고서</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">가진 대출을 한 표로 정리하고 갈아타기 비교 결과를 금융기관 상담 때 보여 줄 수 있는 보고서(PDF·엑셀)로 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#REFI-REPORT">신청하기</a></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">맞춤 갈아타기 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">어떤 대출부터, 언제, 어떤 서류를 준비해 갈아탈지 회사 숫자에 맞춘 순서표와 상담 준비 서식을 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#REFI-PLAN">신청하기</a></div>
+  <p class="note">특정 금융회사·대출 상품을 추천하거나 중개하지 않으며, 세무 대리도 하지 않습니다. 계산은 입력한 숫자에 따른 단순 비교이며 실제 금리·수수료는 금융회사 약정에 따릅니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 숫자가 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며 다른 컴퓨터에서는 보이지 않습니다.</p></details><details><summary>중도상환수수료는 어디서 확인하나요?</summary><p>대출 약정서, 거래 은행 앱의 대출 상세 화면, 또는 은행 창구에서 확인할 수 있습니다. 수수료율과 부과 기간(보통 대출 뒤 몇 년)을 함께 확인해 넣으세요.</p></details><details><summary>월 납입이 줄면 언제나 이익 아닌가요?</summary><p>아닙니다. 새 대출 기간이 길어지면 월 납입은 줄어도 총이자는 늘 수 있습니다. 이 계산기는 남은 기간을 똑같이 맞춰 총 납입액으로 비교합니다.</p></details><details><summary>어디로 갈아탈지 추천해 주나요?</summary><p>특정 금융회사나 상품을 추천·중개하지 않습니다. 정책자금 대환 프로그램은 공공기관 공고를 확인하시고, 여러 곳에서 받은 제안을 이 계산기로 같은 기준에서 비교하세요.</p></details>
+</div></section>
+
+<section class="s" id="next"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/cashflow/">13주 자금표</a> — 갈아타기 전후 통장 잔액이 버티는지 13주 앞을 미리 보기</li><li><a href="https://policyfund.co.kr/">정책자금</a> — 받을 수 있는 정책자금·대환 프로그램 점검</li><li><a href="https://www.gipax.kr/margin/">남는장사</a> — 이자 말고 새는 고정비부터 줄이기</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  금리 갈아타기 도움 REFI CHECK · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://www.gipax.kr/growth/">40개 홈 무료 상품 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var D=document,$=function(i){return D.getElementById(i)};
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v||'').replace(/[^0-9.\-]/g,'');var x=parseFloat(v);return isFinite(x)?x:0};
+  var man=function(n){return Math.abs(n)>=100000000?(n/100000000).toFixed(2).replace(/\.?0+$/,'')+'억':won(n/10000)+'만'};
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function fmtMoney(){D.addEventListener('input',function(e){if(e.target.classList.contains('money')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}})}
+
+  var KEY='gip-refi-v1',IDS=['bal','left','r0','r1','type','cost','fr','fl','ft','slide'];
+  function pay(P,r,n,t){var i=r/1200;if(n<=0)return 0;if(t==='b')return P*i;return i===0?P/n:P*i/(1-Math.pow(1+i,-n))}
+  function total(P,r,n,t){if(n<=0)return 0;return t==='b'?P*r/1200*n+P:pay(P,r,n,t)*n}
+  function balAfter(P,r,n,t,k){if(t==='b')return P;var i=r/1200,m=pay(P,r,n,t);if(i===0)return P-m*k;return P*Math.pow(1+i,k)-m*(Math.pow(1+i,k)-1)/i}
+  function v(id){return $(id).value}
+  function calc(){
+    var P=num(v('bal')),n=Math.max(1,Math.round(num(v('left')))),r0=num(v('r0')),r1=num(v('r1')),t=v('type'),cost=num(v('cost')),fr=num(v('fr')),fl=Math.max(0,Math.round(num(v('fl')))),ft=Math.max(1,Math.round(num(v('ft')))),sl=v('slide')==='1';
+    var fee=fl>0?P*fr/100*(sl?Math.min(1,fl/ft):1):0;
+    var stay=total(P,r0,n,t);
+    var now=fee+cost+total(P,r1,n,t);
+    var wait=null;if(fl>0&&fl<n){var Pw=balAfter(P,r0,n,t,fl);wait=pay(P,r0,n,t)*fl+cost+total(Pw,r1,n-fl,t)}
+    // 이익이 나는 새 금리 기준(지금 갈아탈 때)
+    var lo=0,hi=Math.max(r0,0.01);for(var k=0;k<60;k++){var mid=(lo+hi)/2;if(fee+cost+total(P,mid,n,t)<stay)lo=mid;else hi=mid}
+    return {P:P,n:n,r0:r0,r1:r1,t:t,fee:fee,cost:cost,fl:fl,stay:stay,now:now,wait:wait,be:lo,p0:pay(P,r0,n,t),p1:pay(P,r1,n,t)};
+  }
+  function render(){
+    var c=calc(),rows=[['그대로 두기',0,c.stay],['지금 갈아타기',c.fee+c.cost,c.now]];
+    if(c.wait!==null)rows.push([c.fl+'개월 뒤(수수료 면제 뒤) 갈아타기',c.cost,c.wait]);
+    var best=rows.reduce(function(a,b){return b[2]<a[2]?b:a});
+    $('cmp').innerHTML=rows.map(function(r){var d=r[2]-c.stay;return '<tr'+(r===best?' style="background:#F0FDFA"':'')+'><td>'+(r===best?'<b>'+r[0]+'</b> <span class="badge ok">가장 적음</span>':r[0])+'</td><td class="num">'+won(r[1])+'</td><td class="num">'+won(r[2])+'</td><td class="num">'+(d===0?'-':(d<0?'<b style="color:#166534">'+won(d)+'</b>':'<span style="color:#C2410C">+'+won(d)+'</span>'))+'</td></tr>'}).join('');
+    $('k0').textContent=won(c.p0)+'원';$('k1').textContent=won(c.p1)+'원';$('k2').textContent='연 '+c.be.toFixed(2)+'% 아래';
+    var gain=c.stay-best[2];
+    if(best[0]==='그대로 두기'){$('verdict').textContent='지금 조건으로는 그대로 두는 편이 부담이 적습니다';$('vsub').textContent='지금 갈아타려면 새 금리가 연 '+c.be.toFixed(2)+'%보다 낮아야 갈아타는 비용('+won(c.fee+c.cost)+'원)을 넘는 이익이 납니다.'}
+    else{$('verdict').textContent=best[0]+'가 남은 기간 동안 약 '+man(gain)+'원 덜 냅니다';
+      var mo=c.p0-c.p1>0?Math.ceil((c.fee+c.cost)/(c.t==='b'?c.P*(c.r0-c.r1)/1200:(c.p0-c.p1))):0;
+      $('vsub').textContent=(c.wait!==null&&best!==rows[1]?'수수료가 면제되는 '+c.fl+'개월 뒤까지 기다리는 쪽이 지금 갈아타는 것보다 '+won(c.now-c.wait)+'원 적습니다. ':'')+(mo>0?'지금 갈아타면 갈아타는 비용은 약 '+mo+'개월 만에 이자 차이로 메워집니다.':'')}
+    save(KEY,IDS.reduce(function(o,i){o[i]=v(i);return o},{}));window.__refi={c:c,rows:rows};
+  }
+  function init(){
+    var s=load(KEY);if(s)IDS.forEach(function(i){if(s[i]!=null)$(i).value=s[i]});
+    fmtMoney();D.addEventListener('input',render);D.addEventListener('change',render);
+    $('pr').onclick=function(){window.print()};
+    $('dl').onclick=function(){var x=window.__refi,L=[['길','갈아타는 비용','남은 기간 총 납입','그대로 대비']];x.rows.forEach(function(r){L.push([r[0],Math.round(r[1]),Math.round(r[2]),Math.round(r[2]-x.c.stay)])});L.push(['이익이 나는 새 금리(연 %)',x.c.be.toFixed(2)]);
+      var b=new Blob(['\ufeff'+L.map(function(r){return r.join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download='대출_갈아타기_비교.csv';D.body.appendChild(a);a.click();a.remove()};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>

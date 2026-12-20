@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "template": "cashflow/index.html",
  "homes": [
   {
@@ -9,7 +9,7 @@
    "pain": "고금리 대출을 언제·어디로 바꿀지",
    "slug": "refi",
    "url": "https://www.gipax.kr/refi/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 2,
@@ -18,7 +18,7 @@
    "pain": "신용 점수가 낮아 금리가 높음",
    "slug": "bizcredit",
    "url": "https://www.gipax.kr/bizcredit/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 3,
@@ -36,7 +36,7 @@
    "pain": "담보가 없어 대출이 안 됨",
    "slug": "rbf",
    "url": "https://www.gipax.kr/rbf/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 5,
