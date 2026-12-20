@@ -191,7 +191,7 @@ footer.ft{margin-top:56px;padding:28px 0 90px;border-top:1px solid var(--line);f
     var t = (last.ko ? '# ' + last.name + ' 전화 연결 키트 (GIP CALLDESK)\n\n## 1. 통신사 AI 인사말\n' : '# ' + last.name + ' phone kit (GIP CALLDESK)\n\n## 1. Carrier greeting\n') + last.g + '\n\n## 2. ' + (last.ko ? '전화 응대 대본' : 'Call script') + '\n' + last.script + '\n\n## 3. ' + (last.ko ? 'AI 음성 상담원 지시문' : 'Voice agent instructions') + '\n' + last.sys + '\n\n## 4. ' + (last.ko ? '상품 자료' : 'Product file') + '\n' + last.data + '\n';
     var a = D.createElement('a'); a.href = URL.createObjectURL(new Blob([t], { type: 'text/plain;charset=utf-8' })); a.download = 'calldesk-kit.txt'; D.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   };
-  // GIP 39개 홈 상담원(실제 운영) 체험
+  // GIP 40개 홈 상담원(실제 운영) 체험
   D.getElementById('live').onclick = function () { if (window.gipCallOpen) window.gipCallOpen(); else { window.GipCalldesk.mount(kb()).open(); } };
 })();
 </script>
