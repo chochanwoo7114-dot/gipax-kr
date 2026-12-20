@@ -297,7 +297,7 @@ window.GIPAX_PAY = {
         { id: 'DIG-GUIDE', name: '큰 글씨 스마트폰 따라하기 책자', price: 33000, desc: '전화·문자·사진·영상통화·카카오톡·사기 거르기 설정을 그림과 큰 글씨로 정리한 인쇄용 책자(PDF)입니다.(30,000원 + 부가세)' },
         { id: 'DIG-CLASS', name: '경로당·복지관 사기 예방 교육 키트', price: 54890, desc: '강사용 교안, 상황 카드 30장, 큰 글씨 퀴즈지, 벽에 붙일 신고 번호 포스터(PDF·PPTX)를 드립니다.(49,900원 + 부가세)' }
       ] },
-    { id: 'remarry', brand: '재혼 준비 NEW START · 생활 지원', home: 'https://www.gipax.kr/remarry/',
+    { id: 'remarry', brand: '시니어 친구 찾기 · 재혼 준비', home: 'https://www.gipax.kr/friends/#remarry',
       note: '재혼 준비를 정리하는 서식·점검 상품입니다. 결혼 상대 소개·중개, 법률 자문은 포함되지 않습니다.',
       deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 실행표는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 결제 금액은 부가세 포함입니다.',
       items: [
