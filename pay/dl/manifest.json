@@ -709,11 +709,23 @@
    "bytes": 7649,
    "sha256": "b6d7f3608277fac3e1ba7067534038a486f23b5699c38c1b75af788fa5879d98"
   },
-  "TXP-MONTH": {
-   "name": "AI 기장 비서 월 이용권(거래처 30곳)",
+  "TXP-START": {
+   "name": "AI 기장 비서 스타터 월 이용권(직원 2명·거래처 50곳)",
    "group": "taxpro",
-   "bytes": 7566,
-   "sha256": "dcd5108d1c62ace5d80aca8db7c8efe44752f40147ad1b474e9ed0c96754d931"
+   "bytes": 7623,
+   "sha256": "8cb0ac494581b38bb7a2b60fdfe4c445623815d200ebc434e4bf8f25a5565e3e"
+  },
+  "TXP-PRO": {
+   "name": "AI 기장 비서 프로 월 이용권(직원 5명·거래처 150곳)",
+   "group": "taxpro",
+   "bytes": 7592,
+   "sha256": "da5a32f4be250284ca97b957f0f7439753edb1eb34674a3dfd6271931da58a62"
+  },
+  "TXP-SEAT": {
+   "name": "AI 기장 비서 직원 1명 추가(월)",
+   "group": "taxpro",
+   "bytes": 7518,
+   "sha256": "4de61785a1fb9ab9dc64c98b5e81b24e50eb7db7d0ec8481cbc2b8076f804c99"
   },
   "TXP-KIT": {
    "name": "거래처 자료 요청 서식 묶음",
