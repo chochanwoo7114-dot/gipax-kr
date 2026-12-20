@@ -772,8 +772,8 @@
   "CTR-MONTH": {
    "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
    "group": "carecenter",
-   "bytes": 7748,
-   "sha256": "913e8c26ace6b2e7b73b2ab34db713cae71f2623e697754f71d9e48fb93980b3"
+   "bytes": 7810,
+   "sha256": "fa76504cff3a00f889fd71fb90f72730f3536ea8dfd0c5466817edd213d162a9"
   },
   "CTR-EVAL": {
    "name": "공단 정기평가 대비 서식·점검표 묶음",
