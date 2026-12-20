@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -189,6 +189,13 @@ window.GIPAX_PAY = {
         { id: 'CASH-WEEKLY', name: '13주 자금표 월 이용권', price: 10890, desc: '매주 월요일 13주 예측 다시 계산 + 잔액 부족 4주 전 알림 메일(9,900원 + 부가세)' },
         { id: 'CASH-REPORT', name: '금융기관 제출용 자금계획서', price: 33000, desc: '입력한 13주 자금표를 은행·보증기관 상담용 자금계획서(PDF·엑셀)로 정리(30,000원 + 부가세)' },
         { id: 'CASH-PLAN', name: '13주 생존 실행표', price: 54890, desc: '모자라는 주를 메우는 순서표 — 받을 돈 당기기·지급일 조정·고정비 줄이기·정책자금 점검(49,900원 + 부가세)' }
+      ] },
+    { id: 'seniorpro', brand: '경력 이음 SENIOR PRO · 전문직 시니어 연결', home: 'https://www.gipax.kr/seniorpro/',
+      note: '전문직 시니어와 중소기업의 자문·용역 연결을 돕는 문서 작성 상품입니다. 고용 계약 알선(직업소개), 세무·법률 대리는 포함되지 않습니다.',
+      deliver: '결제 후 보내 주신 경력·회사 자료를 받은 뒤 5영업일 안에 이메일로 문서를 드립니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'EXP-PROFILE', name: '시니어 전문가 경력 프로필·자문 메뉴 정리', price: 33000, desc: '경력 기록을 받아 분야·대표 성과·자문 가능 주제·자문 방식을 한 장 프로필(PDF·워드)과 자문 메뉴표로 정리해 드립니다.(30,000원 + 부가세)' },
+        { id: 'EXP-BRIEF', name: '기업 전문가 요청서·과업 지시서 작성', price: 33000, desc: '회사 문제를 받아 필요한 분야, 자문 형태, 기간, 성과물을 정리한 요청서와 과업 지시서(워드·PDF)를 만들어 드립니다.(30,000원 + 부가세)' }
       ] },
     { id: 'senior', brand: '시니어 이음 SENIOR LINK · 생활 지원', home: 'https://www.gipax.kr/senior/',
       note: '요양·재활·장례를 가족이 스스로 준비하도록 돕는 자료·점검 상품입니다. 장기요양기관·병원·장례식장 소개·알선, 의료·법률·세무 대리는 포함되지 않습니다.',

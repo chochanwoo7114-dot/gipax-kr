@@ -232,9 +232,10 @@
    "cat": "C",
    "name": "시니어 숙련공 연결",
    "pain": "경력자는 있는데 연결 통로가 없음",
-   "slug": "senior",
-   "url": "https://www.gipax.kr/senior/",
-   "status": "todo"
+   "slug": "seniorpro",
+   "url": "https://www.gipax.kr/seniorpro/",
+   "status": "live",
+   "note": "경력 이음으로 공개(2026-12-20)"
   },
   {
    "no": 27,

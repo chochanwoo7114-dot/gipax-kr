@@ -529,6 +529,18 @@
    "bytes": 7527,
    "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
   },
+  "EXP-PROFILE": {
+   "name": "시니어 전문가 경력 프로필·자문 메뉴 정리",
+   "group": "seniorpro",
+   "bytes": 7762,
+   "sha256": "96e0773a1dd2079475bbc728a37cb19d9e5c6772630e5928379121df4795eafc"
+  },
+  "EXP-BRIEF": {
+   "name": "기업 전문가 요청서·과업 지시서 작성",
+   "group": "seniorpro",
+   "bytes": 7727,
+   "sha256": "7e546c6065fb83c656ee6fc57284cf2c8a202469433ce40f66ae2ae7833921d5"
+  },
   "SEN-GUIDE": {
    "name": "요양·재활·장례 가족 안내서",
    "group": "senior",
