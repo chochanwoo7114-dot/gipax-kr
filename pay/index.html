@@ -87,6 +87,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
     <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
   </div>
+  <div id="mine" hidden style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:14px;padding:16px 18px;margin:0 0 18px"><b>내가 산 프로그램</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 기록된 결제만 보입니다)</span><ul id="mineL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="groups"></div>
 
   <div class="info">
@@ -95,7 +96,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
       <ol>
         <li>상품의 「구매하기」를 누르고 이름·이메일을 적습니다.</li>
         <li>결제 수단을 고르고 결제합니다(전자결제 대행사 결제창).</li>
-        <li>결제가 끝나면 적어 주신 이메일로 상품을 보내 드립니다. 서식은 내려받기 링크, 충전권은 맡김AI 계정 충전으로 제공합니다.</li>
+        <li>결제가 끝나면 결제 완료 화면에서 상품 코드별 프로그램(작업표·준비 점검표·작업 요청서)을 바로 내려받습니다. 상품은 적어 주신 이메일로도 보내 드립니다. 서식은 내려받기 링크, 충전권은 맡김AI 계정 충전으로 제공합니다.</li>
         <li>결제 내역은 결제 완료 화면과 카드사 문자로 확인할 수 있습니다.</li>
       </ol>
     </div>
@@ -151,6 +152,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 </form></dialog>
 
 <script src="products.js"></script>
+<script src="gpx-dl.js"></script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
 (function(){
@@ -183,6 +185,23 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     '사업장 주소 ' + miss(S.address, '주소') + ' · 통신판매업 신고 ' + miss(S.mailOrderNo, '신고번호') + '<br>' +
     '고객센터 ' + esc(S.tel) + ' · ' + esc(S.email) + '<br>' +
     '© 2026 지팍스(GIPAX). 판매자 지팍스 — 상품 공급·결제·환불 책임은 지팍스에 있습니다.';
+
+  (function(){
+    var L = GPXDL.list(), W = []; try { W = JSON.parse(localStorage.getItem('gpx_wait_v1') || '[]'); } catch (e) {}
+    if (!L.length && !W.length) return;
+    var ul = document.getElementById('mineL'); document.getElementById('mine').hidden = false;
+    ul.innerHTML = L.map(function(x, i){ return '<li>' + esc(x.name) + ' (' + esc(x.code) + ') · ' + esc(x.at) + ' <button type="button" data-dl="' + i + '" style="margin-left:6px;border:0;border-radius:6px;background:#0E8A7E;color:#fff;padding:4px 10px;cursor:pointer">다시 내려받기</button></li>'; }).join('') +
+      W.map(function(x, i){ return '<li>' + esc(x.name || x.orderId) + ' · 입금 확인 전 <button type="button" data-wt="' + i + '" style="margin-left:6px;border:0;border-radius:6px;background:#1E3A5F;color:#fff;padding:4px 10px;cursor:pointer">입금 확인 후 받기</button></li>'; }).join('');
+    ul.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.dl != null) { GPXDL.get(L[+b.dataset.dl]).catch(function(){ alert('내려받지 못했습니다. 고객센터 02-783-3114'); }); return; }
+      var w = W[+b.dataset.wt]; if (!P.confirmUrl) return;
+      fetch(P.confirmUrl.replace(/\/$/, '') + '/dl', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(w) }).then(function(r){ return r.json(); }).then(function(j){
+        if (j.dl) { var rec = { code: j.dl.code, key: j.dl.key, file: j.dl.file, name: w.name || j.dl.code, orderId: w.orderId, at: new Date().toISOString().slice(0, 10) }; GPXDL.keep(rec); GPXDL.get(rec); try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} }
+        else alert(j.message || '아직 입금이 확인되지 않았습니다.');
+      }, function(){ alert('연결이 끊겼습니다. 잠시 후 다시 시도해 주세요.'); });
+    });
+  })();
 
   var dlg = document.getElementById('dlg'), cur = null;
   document.getElementById('groups').addEventListener('click', function(e){

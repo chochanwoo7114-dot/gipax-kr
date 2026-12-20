@@ -1,6 +1,9 @@
 /* 지팍스 결제 승인 서버 — Cloudflare Workers(무료 요금제)용
    배포 시 환경 변수(Secret) TOSS_SECRET_KEY 에 토스페이먼츠 시크릿 키를 넣습니다. 키는 이 파일에 절대 적지 않습니다.
-   하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출 */
+   하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출
+   ③ 결제 완료(DONE)면 그 상품 코드의 프로그램 열쇠만 돌려줌 — 환경 변수(Secret) DL_KEYS 에 {"상품코드":"열쇠"} JSON 을 넣습니다(키는 이 파일에 적지 않음).
+      암호화된 프로그램 파일은 https://www.gipax.kr/pay/dl/<상품코드>.gpk 에 있고, 결제 완료 화면이 열쇠로 풀어 내려받게 합니다.
+   경로: POST / (결제 승인) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
 const PRICES = {
   'CC-PROMPT': 53900, 'CC-CERT': 108900, 'CC-CIRCLE': 108900, 'CC-GPT': 163900, 'CC-NUM': 209000, 'CC-1ON1': 319000, 'CC-CAMP': 759000, 'CC-TEAM': 1089000,
   'IE-VALUE': 429000, 'IE-CLEAN': 429000, 'IE-SIM': 539000, 'IE-RULE': 539000, 'IE-FAMILY': 759000, 'IE-PLAN': 1089000, 'IE-3RD': 1089000, 'IE-CARE': 1089000, 'IE-HEIR': 1639000,
@@ -39,6 +42,11 @@ const PRICES = {
   'PF-KIT': 31900,
   'CR-EDIT': 209000
 };
+function dlKey(env, code) {
+  let keys = {};
+  try { keys = JSON.parse(env.DL_KEYS || '{}'); } catch (e) {}
+  return keys[code] ? { code, key: keys[code], file: 'https://www.gipax.kr/pay/dl/' + code + '.gpk' } : null;
+}
 const ALLOW_ORIGINS = ['https://www.gipax.kr', 'https://gipax.kr'];
 
 function cors(origin) {
@@ -56,6 +64,7 @@ export default {
     if (request.method !== 'POST') return json({ message: '허용되지 않은 요청입니다.' }, 405, origin);
     if (!ALLOW_ORIGINS.includes(origin)) return json({ message: '허용되지 않은 출처입니다.' }, 403, origin);
 
+    const path = new URL(request.url).pathname;
     let b;
     try { b = await request.json(); } catch { return json({ message: '요청 형식이 올바르지 않습니다.' }, 400, origin); }
     const { paymentKey, orderId, amount } = b || {};
@@ -66,14 +75,25 @@ export default {
     const price = m ? PRICES[m[1]] : undefined;
     if (!price || price !== amount) return json({ message: '결제 금액이 상품 가격과 다릅니다.' }, 400, origin);
     if (!env.TOSS_SECRET_KEY) return json({ message: '승인 서버 설정이 끝나지 않았습니다.' }, 503, origin);
+    const auth = 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':');
+
+    if (path === '/dl') {
+      // 다시 내려받기: 결제 상태를 토스페이먼츠에서 다시 조회해 완료된 결제만 열쇠를 줌
+      const q = await fetch('https://api.tosspayments.com/v1/payments/' + encodeURIComponent(paymentKey), { headers: { 'Authorization': auth } });
+      const d = await q.json().catch(() => ({}));
+      if (!q.ok || d.orderId !== orderId || d.totalAmount !== amount) return json({ message: '결제 내역을 찾지 못했습니다.' }, 404, origin);
+      if (d.status !== 'DONE') return json({ message: '입금(결제)이 끝나면 내려받을 수 있습니다.', status: d.status }, 409, origin);
+      return json({ ok: true, dl: dlKey(env, m[1]) }, 200, origin);
+    }
 
     const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
       method: 'POST',
-      headers: { 'Authorization': 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':'), 'Content-Type': 'application/json' },
+      headers: { 'Authorization': auth, 'Content-Type': 'application/json' },
       body: JSON.stringify({ paymentKey, orderId, amount })
     });
     const data = await r.json().catch(() => ({}));
     if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
-    return json({ ok: true, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount }, 200, origin);
+    return json({ ok: true, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
+      dl: data.status === 'DONE' ? dlKey(env, m[1]) : null }, 200, origin);
   }
 };

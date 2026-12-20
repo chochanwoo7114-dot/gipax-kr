@@ -34,7 +34,7 @@ h1{font-size:clamp(28px,4.4vw,46px);line-height:1.25;margin:0 0 10px;letter-spac
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
 .card.live{border-left:5px solid var(--teal)}.card.up{border-left:5px solid #CBD5E1;background:#FBFCFE}
 .card .c{font-size:12px;font-weight:800;color:var(--sub);letter-spacing:.02em}.card h3{margin:0;font-size:18px}.card p{margin:0;font-size:14.5px;color:var(--sub);flex:1}
-.go{font-weight:800;color:var(--teal);font-size:15px}.soon{font-size:14px;font-weight:700;color:#64748B}
+.go{font-weight:800;color:var(--teal);font-size:15px}.soon{font-size:14px;font-weight:700;color:#64748B}.prep{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;background:#FEF3C7;color:#92400E;font-size:12.5px;font-weight:800;font-style:normal}
 .empty{padding:20px;background:#fff;border:1px dashed var(--line);border-radius:12px}
 .why{background:#fff;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .why .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.why .g3 div{border:1px solid var(--line);border-radius:14px;padding:16px}
@@ -62,7 +62,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <p>돈·원가·사람·매출·위기·규제까지, 중소기업 CEO에게 필요한 지원 100개 분야를 한 곳에 모았습니다. 열린 곳은 무료 상품부터 바로 써 보실 수 있습니다.</p>
   <form class="sbox" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">고민 검색</label><input id="q" placeholder="예: 다음 달 월급이 걱정돼요, 원자재값, 직원이 안 구해져요" autocomplete="off"><button type="submit">찾기</button></form>
   <div class="chips" id="chips" aria-label="자주 찾는 고민"></div>
-  <div class="stat"><span><b id="nLive">0</b>곳 지금 이용</span><span><b id="nUp">0</b>곳 차례로 열림</span><span><b>100</b>개 분야</span></div>
+  <div class="stat"><span><b id="nLive">0</b>곳 지금 이용</span><span><b id="nUp">0</b>곳 준비 중</span><span><b>100</b>개 분야</span></div>
 </div></div>
 <main class="w">
   <div class="tabs" id="tabs" aria-label="분야"></div>
@@ -82,11 +82,11 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <h2>홈 앤 홈 — CEO 고민 10가지 방사형 연결 고리</h2>
   <p class="lead2">가운데 'CEO 고민'에서 10가지 주제로 갈라지고, 주제마다 연결된 홈이 이어집니다. 주제를 누르면 아래 표에서 그 주제의 홈만 보입니다.</p>
   <div id="rad" role="img" aria-label="CEO 고민 10가지 주제 방사형 연결도"></div>
-  <div class="scroll"><table class="rt" aria-label="주제별 연결 홈"><thead><tr><th>주제</th><th class="n">홈 수</th><th>연결된 홈 (진한 칸은 지금 이용, 옅은 칸은 차례로 열림)</th></tr></thead><tbody id="rtb"></tbody></table></div>
+  <div class="scroll"><table class="rt" aria-label="주제별 연결 홈"><thead><tr><th>주제</th><th class="n">홈 수</th><th>연결된 홈 (진한 칸은 지금 이용, 옅은 칸은 준비 중)</th></tr></thead><tbody id="rtb"></tbody></table></div>
 </div></section>
 <section class="sx alt" id="b100"><div class="w">
   <h2>고민 해결 창구 — 혜택 예시 100가지</h2>
-  <p class="lead2">고민을 누르면 해당 홈으로 바로 갑니다. 아직 열리지 않은 홈은 포털 목록으로 갑니다.</p>
+  <p class="lead2">고민을 누르면 해당 홈으로 바로 갑니다. '준비 중' 홈은 포털 목록으로 갑니다.</p>
   <div class="bf" id="bfil"></div>
   <ol class="b100" id="b100l"></ol>
 </div></section>
@@ -119,7 +119,7 @@ function draw(){
   else L=L.slice().sort(function(a,b){return b.live-a.live});
   $('grid').innerHTML=L.length?L.map(function(it){var c=DATA.cat[it.c];
     return it.live?'<a class="card live" href="'+esc(it.u)+'"><span class="c">'+esc(c)+' · 지금 이용</span><h3>'+esc(it.n)+'</h3><p>'+esc(it.d)+'</p><span class="go">무료 상품부터 써 보기 →</span></a>'
-    :'<div class="card up"><span class="c">'+esc(c)+' · 차례로 열림</span><h3>'+esc(it.n)+'</h3><p>'+esc(it.d)+'</p><a class="soon" href="mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[열리면 알림] '+it.n)+'">열리면 알림 받기 →</a></div>'}).join('')
+    :'<div class="card up"><span class="c">'+esc(c)+'</span><span class="prep">준비 중</span><h3>'+esc(it.n)+'</h3><p>'+esc(it.d)+'</p><a class="soon" href="mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[열리면 알림] '+it.n)+'">열리면 알림 받기 →</a></div>'}).join('')
     :'<div class="empty">맞는 분야를 찾지 못했습니다. 다른 말로 찾아보시거나 대표전화 02-783-3114로 물어봐 주세요.</div>';
 }
 function ga(n,p){try{if(typeof gtag==='function')gtag('event',n,p)}catch(e){}}
@@ -141,16 +141,16 @@ var W=660,H=620,cx=W/2,cy=H/2,R=222,svg='<svg viewBox="0 0 '+W+' '+H+'" xmlns="h
 TH.forEach(function(t,k){var a=-Math.PI/2+k*2*Math.PI/TH.length,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);svg+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="#CBD5E1" stroke-width="2"/>'});
 svg+='<circle cx="'+cx+'" cy="'+cy+'" r="76" fill="#0F2A4A"/><text x="'+cx+'" y="'+(cy-4)+'" text-anchor="middle" fill="#FCD34D" font-size="24" font-weight="800">CEO 고민</text><text x="'+cx+'" y="'+(cy+20)+'" text-anchor="middle" fill="#fff" font-size="16">100개 홈</text>';
 TH.forEach(function(t,k){var a=-Math.PI/2+k*2*Math.PI/TH.length,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a),live=t[2].filter(function(n){return IT[n]&&IT[n].live}).length;
-  svg+='<g class="tn" tabindex="0" role="button" data-t="'+t[0]+'" aria-label="'+esc(t[1])+' 홈 보기"><circle cx="'+x+'" cy="'+y+'" r="74" fill="#fff" stroke="#0E8A7E" stroke-width="3"/>'+lab(t[1],x,y)+'<text x="'+x+'" y="'+(y+32)+'" text-anchor="middle" fill="#0E8A7E" font-size="16" font-weight="700">홈 '+t[2].length+' · 열림 '+live+'</text></g>'});
+  svg+='<g class="tn" tabindex="0" role="button" data-t="'+t[0]+'" aria-label="'+esc(t[1])+' 홈 보기"><circle cx="'+x+'" cy="'+y+'" r="74" fill="#fff" stroke="#0E8A7E" stroke-width="3"/>'+lab(t[1],x,y)+'<text x="'+x+'" y="'+(y+32)+'" text-anchor="middle" fill="#0E8A7E" font-size="16" font-weight="700">열림 '+live+' · 준비 중 '+(t[2].length-live)+'</text></g>'});
 $('rad').innerHTML=svg+'</svg>';
-$('rtb').innerHTML=TH.map(function(t){return '<tr data-t="'+t[0]+'"><td class="tt">'+esc(t[1])+'</td><td class="n">'+t[2].length+'</td><td>'+t[2].map(function(n){var i=IT[n];return '<a class="hc '+(i.live?'on':'off')+'" href="'+esc(href(i))+'">'+esc(n)+'</a>'}).join('')+'</td></tr>'}).join('');
+$('rtb').innerHTML=TH.map(function(t){return '<tr data-t="'+t[0]+'"><td class="tt">'+esc(t[1])+'</td><td class="n">'+t[2].length+'</td><td>'+t[2].map(function(n){var i=IT[n];return '<a class="hc '+(i.live?'on':'off')+'" href="'+esc(href(i))+'">'+esc(n)+(i.live?'':' · 준비 중')+'</a>'}).join('')+'</td></tr>'}).join('');
 function pick(t){[].forEach.call(D.querySelectorAll('#rtb tr'),function(r){r.classList.toggle('dim',!!t&&r.dataset.t!==t)});[].forEach.call(D.querySelectorAll('#bfil button'),function(b){b.setAttribute('aria-pressed',b.dataset.t===(t||'')?'true':'false')});drawB(t)}
 [].forEach.call(D.querySelectorAll('#rad g.tn'),function(g){var f=function(){pick(g.dataset.t);D.querySelector('.rt').scrollIntoView({behavior:'smooth',block:'nearest'})};g.addEventListener('click',f);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
 var TN={};TH.forEach(function(t){t[2].forEach(function(n){TN[n]=t})});
 $('bfil').innerHTML='<button type="button" class="tab" data-t="" aria-pressed="true">전체 100</button>'+TH.map(function(t){return '<button type="button" class="tab" data-t="'+t[0]+'" aria-pressed="false">'+esc(t[1])+'</button>'}).join('');
 [].forEach.call(D.querySelectorAll('#bfil button'),function(b){b.onclick=function(){pick(b.dataset.t)}});
 function drawB(t){var L=[];TH.forEach(function(th){if(t&&th[0]!==t)return;th[2].forEach(function(n){L.push([th,IT[n]])})});
-  $('b100l').innerHTML=L.map(function(x){var i=x[1];return '<li><a href="'+esc(href(i))+'"'+(i.live?'':' class="soonx"')+'>'+esc(BEN[i.n]||i.d)+' → <b>'+esc(i.n)+'</b></a><span class="tg">'+esc(x[0][1])+(i.live?'':' · 차례로 열림')+'</span></li>'}).join('')}
+  $('b100l').innerHTML=L.map(function(x){var i=x[1];return '<li><a href="'+esc(href(i))+'"'+(i.live?'':' class="soonx"')+'>'+esc(BEN[i.n]||i.d)+' → <b>'+esc(i.n)+'</b></a><span class="tg">'+esc(x[0][1])+(i.live?'':' · <em class="prep">준비 중</em>')+'</span></li>'}).join('')}
 drawB('');
 })();
 </script>
