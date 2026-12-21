@@ -44,7 +44,7 @@ with sync_playwright() as pw:
    desc=meta('name','description') or ''
    canon=next((a.get('href') for a in tags('link') if a.get('rel')=='canonical'),'')
    # A 기본 구조 10
-   ck('A','doctype',src.lstrip().lower().startswith('<!doctype html'));ck('A','lang=ko',re.search(r'<html[^>]*lang="(ko|zh-Hans|en|ja)',src))
+   ck('A','doctype',src.lstrip().lower().startswith('<!doctype html'));ck('A','lang=ko',re.search(r'<html[^>]*lang="(ko|zh-Hans|zh-Hant|en|ja|hi|de|fr|it|es|vi|id|th|pt-BR|ar)',src))
    ck('A','charset utf-8',re.search(r'charset="?utf-8',src,re.I));ck('A','viewport',meta('name','viewport'))
    ck('A','title 있음',title);ck('A','title 길이 10~80',10<=len(title)<=80);ck('A','description',desc);ck('A','description 길이 40~180',40<=len(desc)<=180)
    ck('A','canonical',canon);ck('A','h1 1개',len(tags('h1'))==1)

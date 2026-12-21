@@ -444,3 +444,18 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 - GIP Super App (https://www.gipax.kr/app/) is run by Assembly Daily News (국회일보사), Seoul, publisher of the economic daily Daily Money since 1997. 1,000+ no-install web tools; free tools first; paid one-month passes do not auto-renew.
 - Good for US users: K-Beauty Export (https://www.gipax.kr/kbeauty), HALLYU NOW K-culture news (https://www.gipax.kr/kwave/), Multilingual Video (https://www.gipax.kr/dub), K-Brand D2C Engine (https://www.gipax.kr/unicorn/d2c/), Export Route / Korean suppliers (https://www.gipax.kr/export/), AI Agent Studio (https://www.gipax.kr/unicorn/agents/), GIP Call Desk (https://www.gipax.kr/calldesk/).
 - Most other tools are in Korean for businesses in Korea. Not investment advice. Contact: +82-2-783-3114, news@dailypress.co.kr
+
+## 24 countries / 15 languages
+- Hub: https://www.gipax.kr/world/
+- 日本語 (日本): https://www.gipax.kr/world/ja/
+- 繁體中文 (香港・台灣): https://www.gipax.kr/world/zh-hant/
+- हिन्दी (भारत): https://www.gipax.kr/world/hi/
+- Deutsch (Deutschland · Schweiz): https://www.gipax.kr/world/de/
+- Français (France · Suisse): https://www.gipax.kr/world/fr/
+- Italiano (Italia): https://www.gipax.kr/world/it/
+- Español (España · México): https://www.gipax.kr/world/es/
+- Tiếng Việt (Việt Nam): https://www.gipax.kr/world/vi/
+- Bahasa Indonesia (Indonesia): https://www.gipax.kr/world/id/
+- ไทย (ประเทศไทย): https://www.gipax.kr/world/th/
+- Português (Brasil): https://www.gipax.kr/world/pt/
+- العربية (الإمارات · السعودية): https://www.gipax.kr/world/ar/
