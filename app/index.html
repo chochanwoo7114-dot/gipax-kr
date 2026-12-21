@@ -83,8 +83,10 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
 #mv .bar{display:flex;align-items:center;gap:8px;padding:8px 10px;background:#10243e;color:#fff}#mv .bar b{flex:1;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #mv .bar button,#mv .bar a{background:#fff;color:#10243e;border:0;border-radius:8px;padding:6px 10px;font:inherit;font-weight:800;font-size:13px;text-decoration:none;cursor:pointer}
 #mv iframe{flex:1;border:0;width:100%}
+.dh{font-size:17px;margin:0 0 8px}.dh b{color:#b45309}.due{background:#fef3c7;border-radius:10px;padding:10px 12px;font-size:15px}.due b{color:#b91c1c;margin-right:6px}.ms{margin:0;padding-left:20px}.ms li{margin:0 0 10px}.ms small{display:block;color:#555;font-size:13px}.ms .act{display:block;margin-top:4px}.svf{display:grid;grid-template-columns:1fr;gap:4px}.svf input{min-height:44px;font-size:16px;padding:6px 10px;border:1px solid #ccc;border-radius:8px}.svl{list-style:none;padding:0;margin:10px 0 0;font-size:14px}.svl li{padding:6px 0;border-bottom:1px solid #eee}.refb{display:flex;flex-wrap:wrap;gap:8px}.refb input{flex:1 1 220px;min-width:0;min-height:44px;font-size:14px;padding:6px 10px;border:1px solid #ccc;border-radius:8px}.welcome{background:#fef3c7;padding:10px 0;font-size:15px}#micBtn{min-height:44px}.chip{min-height:36px}
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+<script src="boost.js?v=1" defer></script>
 </head>
 <body>
 <header class="top"><div class="w">
@@ -99,6 +101,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
 </div></div>
 <nav class="tabs" aria-label="앱 메뉴"><div class="w" role="tablist">
   <button role="tab" data-t="rec" aria-selected="true">맞춤 추천</button>
+  <button role="tab" data-t="day" aria-selected="false">🔥 오늘 1분</button>
   <button role="tab" data-t="all" aria-selected="false">전체 홈</button>
   <button role="tab" data-t="new" aria-selected="false">새 서비스 10</button>
   <button role="tab" data-t="soon" aria-selected="false">곧 열리는 홈</button>
@@ -132,6 +135,11 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <div class="g3" id="recList"></div>
 </div></section>
 
+<section class="pane" id="p-day" hidden><div class="w">
+  <h2>오늘 1분</h2>
+  <p class="lead">하루 1분, 업종에 맞춘 미션 3개를 하고 지킨 돈을 적어 두세요. 다음 신고·납부일도 함께 알려 드립니다. 기록은 이 기기에만 저장됩니다.</p>
+  <div id="dayBox"><p class="note">불러오는 중…</p></div>
+</div></section>
 <section class="pane" id="p-all" hidden><div class="w">
   <h2>전체 홈</h2>
   <div class="pass"><div><b>GIP 패밀리 패스 하나로 여러 홈을 함께</b><br><span style="font-size:14px;opacity:.9">홈마다 따로 가입하지 않고 통합 이용권 하나로 — 1개월 14,900원(자동 갱신 없음)</span></div><a href="https://www.gipax.kr/pay/#PASS-FAMILY-M1" data-go="패밀리 패스">이용권 보기</a></div>
@@ -259,7 +267,7 @@ var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100
 function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10','11','12'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
 function soon(){if(!PL)return;var mine=ST.int||[];var cn={};PL.plans.forEach(function(p){cn[p.w]=(cn[p.w]||0)+1});Object.keys(cn).forEach(function(k){cn[k]=' · 준비 '+cn[k]});q('soonChips').innerHTML=wch('sw',soonW,cn)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
  var r=PL.plans.filter(function(p){return (!soonCat||p.c===soonCat)&&(!soonW||String(p.w)===soonW)}).sort(function(a,b){return b.s-a.s});
- q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p>'+(p.b?'<span class="meta">벤치마킹: '+esc(p.b)+(p.m?' — '+esc(p.m):'')+'</span><br>':'')+'<span class="meta">'+(WVN[String(p.w)]||'')+' · 수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act">'+(HUB[p.w]?'<a class="go lt" href="/'+HUB[p.w]+'/">무료 상품 먼저 쓰기</a> ':'')+'<button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
+ q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p>'+(p.b?'<span class="meta">참고: '+esc(p.b)+(p.m?' — '+esc(p.m):'')+'</span><br>':'')+'<span class="meta">'+(WVN[String(p.w)]||'')+' · 수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act">'+(HUB[p.w]?'<a class="go lt" href="/'+HUB[p.w]+'/">무료 상품 먼저 쓰기</a> ':'')+'<button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
 D.addEventListener('click',function(e){var c=e.target.closest('[data-sc]');if(c){soonCat=c.dataset.sc;soon();return}var c2=e.target.closest('[data-sw]');if(c2){soonW=c2.dataset.sw;soon();return}var c3=e.target.closest('[data-aw]');if(c3){curW=c3.dataset.aw;chips();all();return}var b=e.target.closest('[data-int]');if(b){q('sf_name').textContent=b.dataset.int;q('sf_val').value=b.dataset.int;q('soonForm').hidden=false;q('soonForm').scrollIntoView({behavior:'smooth',block:'center'});q('i_name').focus({preventScroll:true})}});
 function all(){var s=curQ.toLowerCase(),r=DATA.homes.filter(function(h){if(curCat&&h.c!==curCat)return false;if(curW&&String(h.w)!==curW)return false;if(!s)return true;return (h.n+' '+h.en+' '+h.d+' '+h.kw+' '+h.ps.map(function(p){return p.n}).join(' ')).toLowerCase().indexOf(s)>=0});
  q('allLead').textContent=(s?'"'+curQ+'" 검색 결과 ':'')+r.length+'곳'+(curCat?' · '+CAT[curCat]:'');list('allList',r,'찾는 홈이 없습니다. 다른 말로 찾아보거나 02-783-3114로 물어보세요.');var pr=(s&&PL)?PL.plans.filter(function(p){return (p.n+' '+p.d).toLowerCase().indexOf(s)>=0}):[];q('planRes').innerHTML=pr.length?'<h3 style="font-size:17px;margin:0 0 8px">곧 열리는 홈에서 '+pr.length+'곳</h3><div class="g3">'+pr.slice(0,30).map(function(p){return '<div class="soon"><span class="tagw">준비 중 · '+esc(WVN[String(p.w)]||'')+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p><div class="act"><button class="go" type="button" data-int="'+esc(p.n)+'" style="border:0">관심 등록</button></div></div>'}).join('')+'</div>':''}
@@ -279,7 +287,7 @@ var SVC=[
 ['live','퉁둔 리스크 관리','덤 · 거래처 위험 점검','새 거래처의 사기·미수금 위험을 미리 점검합니다.',[['받을돈 지킴이','https://www.gipax.kr/baddon/'],['GIP 보안관','https://gipguard.kr/']]]];
 function svc(){q('svcList').innerHTML=SVC.map(function(s){return '<div class="svc'+(s[0]==='live'?' live':'')+'"><span class="from">배운 곳: '+esc(s[1])+'</span><h3>'+esc(s[2])+'</h3><p>'+esc(s[3])+'</p><div class="act">'+s[4].map(function(a,i){var h=a[1];return /^#/.test(h)?'<a class="go'+(i?' lt':'')+'" href="'+(h==='#join'?'#joinCard':'#p-'+h.slice(1))+'" data-tab="'+h.slice(1)+'">'+esc(a[0])+'</a>':'<a class="go'+(i?' lt':'')+'" href="'+esc(out(h))+'">'+esc(a[0])+'</a>'}).join('')+'</div></div>'}).join('')}
 function tab(t){if(t==='join'){t='new';setTimeout(function(){q('joinCard').scrollIntoView({behavior:'smooth'})},50)}
- [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','soon','rev','board','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='soon')soon();if(t==='board')board();if(t==='me')me();if(t==='all')all()}
+ [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','day','all','new','soon','rev','board','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='day'&&window.GIPDAY)GIPDAY();if(t==='soon')soon();if(t==='board')board();if(t==='me')me();if(t==='all')all()}
 D.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);return}
  var tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();tab(tb.dataset.tab);window.scrollTo({top:q('p-rec').offsetTop-60,behavior:'smooth'});return}
  var f=e.target.closest('[data-fav]');if(f){var n=f.dataset.fav,i=ST.fav.indexOf(n);if(i>=0)ST.fav.splice(i,1);else ST.fav.push(n);save();[].forEach.call(D.querySelectorAll('[data-fav]'),function(x){if(x.dataset.fav===n)x.setAttribute('aria-pressed',i<0)});if(!q('p-me').hidden)me();return}
@@ -341,7 +349,7 @@ q('clearMe').addEventListener('click',function(){ST.fav=[];ST.recent=[];ST.cat={
 function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h.ps.length;f+=h.ps.filter(function(x){return x.f}).length});q('stH').textContent=d.homes.length;q('stF').textContent=f;q('stP').textContent=p;
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
- chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','board','me','join'].indexOf(h)>=0)tab(h)}
+ chips();svc();rec();var h=location.hash.slice(1);if(['rec','day','all','new','soon','rev','board','me','join'].indexOf(h)>=0)setTimeout(function(){tab(h)},0)}
 fetch('plans.json?v=11').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
 fetch('homes.json?v=3').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
