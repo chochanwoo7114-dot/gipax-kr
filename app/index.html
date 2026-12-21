@@ -95,7 +95,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <h1>필요한 지원, <em>한 앱</em>에서 찾고 바로 쓰세요</h1>
   <p>지원금·창업·AI 자동화·세무·부동산·시니어까지 GIP 패밀리 홈을 한곳에 모았습니다. 가입 없이 무료 상품부터 쓰고, 휴대폰 홈 화면에 설치해 두세요.</p>
   <div class="sbox" role="search"><input id="q" type="search" placeholder="예) 정책자금, 상가 공실, 부모님, 경매, 채용 공고" aria-label="홈·상품 검색"><button class="pill g" id="qBtn" type="button">찾기</button></div>
-  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span><span>곧 열리는 새 홈 <b id="stN">-</b>곳</span><span>1~10차 슈퍼앱 <b>1,000</b>개 홈 + 11차 앱 <b>100</b>개</span></div>
+  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span><span>곧 열리는 새 홈 <b id="stN">-</b>곳</span><span>1~10차 슈퍼앱 <b>1,000</b>개 홈 + 11~12차 앱 <b>151</b>개</span></div>
 </div></div>
 <nav class="tabs" aria-label="앱 메뉴"><div class="w" role="tablist">
   <button role="tab" data-t="rec" aria-selected="true">맞춤 추천</button>
@@ -255,8 +255,8 @@ function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<di
 var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
 function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
  sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
-var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100',5:'duty100',6:'pass100',7:'shop100',8:'cert100',9:'max100',10:'leapup100'};var WVN={'1':'1차 중소기업 지원 100','2':'2차 회사 키우기 100','3':'3차 정부 바우처 서비스 100','4':'4차 한국 1등 비결 100','5':'5차 과태료 막기 100','6':'6차 지원사업 합격 100','7':'7차 우리 가게 지원금 찾기 100','8':'8차 인증·허가 받기 100','9':'9차 공장 AI 도입 100','10':'10차 투자·상장 준비 100','11':'11차 사장님 앱 100'};
-function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10','11'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
+var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100',5:'duty100',6:'pass100',7:'shop100',8:'cert100',9:'max100',10:'leapup100'};var WVN={'1':'1차 중소기업 지원 100','2':'2차 회사 키우기 100','3':'3차 정부 바우처 서비스 100','4':'4차 한국 1등 비결 100','5':'5차 과태료 막기 100','6':'6차 지원사업 합격 100','7':'7차 우리 가게 지원금 찾기 100','8':'8차 인증·허가 받기 100','9':'9차 공장 AI 도입 100','10':'10차 투자·상장 준비 100','11':'11차 사장님 앱 100','12':'12차 새로 채우는 앱'};
+function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10','11','12'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
 function soon(){if(!PL)return;var mine=ST.int||[];var cn={};PL.plans.forEach(function(p){cn[p.w]=(cn[p.w]||0)+1});Object.keys(cn).forEach(function(k){cn[k]=' · 준비 '+cn[k]});q('soonChips').innerHTML=wch('sw',soonW,cn)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
  var r=PL.plans.filter(function(p){return (!soonCat||p.c===soonCat)&&(!soonW||String(p.w)===soonW)}).sort(function(a,b){return b.s-a.s});
  q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p>'+(p.b?'<span class="meta">벤치마킹: '+esc(p.b)+(p.m?' — '+esc(p.m):'')+'</span><br>':'')+'<span class="meta">'+(WVN[String(p.w)]||'')+' · 수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act">'+(HUB[p.w]?'<a class="go lt" href="/'+HUB[p.w]+'/">무료 상품 먼저 쓰기</a> ':'')+'<button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
@@ -342,7 +342,7 @@ function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
  chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','board','me','join'].indexOf(h)>=0)tab(h)}
-fetch('plans.json?v=10').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
+fetch('plans.json?v=11').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
 fetch('homes.json?v=3').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 })();
