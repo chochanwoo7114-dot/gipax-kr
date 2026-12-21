@@ -39,6 +39,7 @@ nav.tabs{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px soli
 nav.tabs .w{display:flex;gap:4px;overflow-x:auto;padding:6px 10px;scrollbar-width:none}
 nav.tabs button{flex:0 0 auto;border:0;background:none;padding:9px 14px;border-radius:999px;font-weight:800;font-size:15px;color:var(--sub);white-space:nowrap}
 nav.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+@media(max-width:760px){nav.tabs .w{flex-wrap:wrap;overflow:visible;gap:2px;padding:4px 6px}nav.tabs button{padding:7px 9px;font-size:13.5px}}
 section.pane{padding:18px 0 30px}section.pane[hidden]{display:none}
 h2{font-size:22px;margin:4px 0 6px}.lead{color:var(--sub);margin:0 0 14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
@@ -53,7 +54,7 @@ h2{font-size:22px;margin:4px 0 6px}.lead{color:var(--sub);margin:0 0 14px}
 .hc .act{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .go{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;border-radius:10px;padding:7px 12px;font-weight:800;font-size:14px}
 .go.lt{background:var(--sky);color:var(--navy)}
-.star{margin-left:auto;border:0;background:none;font-size:20px;line-height:1;color:#C5CDD9;padding:0}.star[aria-pressed=true]{color:var(--gold)}
+.star{margin-left:auto;border:0;background:none;font-size:20px;line-height:1;color:#C5CDD9;padding:0;min-width:36px;min-height:36px}.star[aria-pressed=true]{color:var(--gold)}
 .cat{display:inline-block;font-size:11px;font-weight:800;color:var(--blue);background:var(--sky);border-radius:999px;padding:1px 8px;align-self:flex-start}
 .free{display:flex;flex-direction:column;gap:4px;font-size:14px;margin:0;padding:0;list-style:none}.free a{text-decoration:none}
 .free li:before{content:"무료 ";font-size:11px;font-weight:900;color:var(--mint)}
@@ -132,6 +133,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
    </fieldset>
   </div>
   <h2 style="margin-top:18px">추천 홈</h2>
+  <p class="result note" id="recSum" aria-live="polite">고른 조건에 맞는 홈을 고르는 중입니다.</p>
   <div class="g3" id="recList"></div>
 </div></section>
 
@@ -240,8 +242,16 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
    </div>
   </div>
 </div></section>
+<section class="w" id="faq" style="padding:10px 16px 26px">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>정말 설치 없이 쓸 수 있나요?</summary><p>네. 웹에서 바로 열리고, 원하면 휴대폰 홈 화면에 앱처럼 설치할 수 있습니다. <a href="https://www.gipax.kr/install/">설치 방법 보기</a></p></details>
+  <details><summary>'오늘 1분'의 기록은 어디에 저장되나요?</summary><p>출석 불꽃·미션·지킨 돈 통장은 이 휴대폰(브라우저)에만 저장되고 서버로 보내지 않습니다. 지킨 돈은 대표님이 직접 적은 금액만 더합니다.</p></details>
+  <details><summary>유료 상품은 언제부터 결제되나요?</summary><p>무료 상품은 지금 바로 쓰실 수 있고, 첫 월 이용권과 GIP 패밀리 패스는 결제창이 열리면 구매할 수 있습니다. 모두 1개월 이용권이며 자동 갱신은 없습니다.</p></details>
+  <details><summary>앱 안내만 믿고 신고·신청해도 되나요?</summary><p>앱의 안내는 참고용 일반 정보입니다. 신고·납부일과 지원 조건은 국세청·공단·각 기관 공고에서 꼭 확인하세요.</p></details>
+  <p style="margin-top:14px"><a class="btn go" href="/app/#day">오늘 1분 시작하기</a> <a class="btn go lt" href="https://www.gipax.kr/sub/">첫 월 이용권 보기</a></p>
+</section>
 </main>
-<div id="mv" hidden role="dialog" aria-label="홈 보기"><div class="bar"><button type="button" id="mvBack">← 슈퍼앱으로</button><b id="mvT"></b><a id="mvNew" href="#" target="_blank" rel="noopener">새 창</a></div><iframe id="mvF" title="홈 화면"></iframe></div>
+<div id="mv" hidden role="dialog" aria-label="홈 보기"><div class="bar"><button type="button" id="mvBack">← 슈퍼앱으로</button><b id="mvT"></b><a id="mvNew" href="#" target="_blank" rel="noopener">새 창</a></div><iframe id="mvF" title="홈 화면" src="/app/blank.html"></iframe></div>
 <footer class="ft"><div class="w">
   GIP 슈퍼앱 · GIP-QUANTUM 중소기업·생활 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
   <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · 안내 정보는 각 홈과 공식 기관 공고가 기준입니다.
@@ -262,7 +272,7 @@ function also(h){if(!DATA)return '';var by={};DATA.homes.forEach(function(x){by[
 function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<div class="empty" style="grid-column:1/-1">'+emp+'</div>'}
 var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
 function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
- sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
+ sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'');var rs=q('recSum');if(rs){var top=sc.slice(0,9).map(function(x){return x[1]});rs.textContent='고민 '+ST.w.length+'개 선택 · 맞는 홈 '+top.length+'곳 · 첫 추천: '+(top[0]?top[0].n:'-')+' · 무료 상품 '+top.reduce(function(a,h){return a+h.ps.filter(function(p){return p.f}).length},0)+'개'}}
 var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100',5:'duty100',6:'pass100',7:'shop100',8:'cert100',9:'max100',10:'leapup100'};var WVN={'1':'1차 중소기업 지원 100','2':'2차 회사 키우기 100','3':'3차 정부 바우처 서비스 100','4':'4차 한국 1등 비결 100','5':'5차 과태료 막기 100','6':'6차 지원사업 합격 100','7':'7차 우리 가게 지원금 찾기 100','8':'8차 인증·허가 받기 100','9':'9차 공장 AI 도입 100','10':'10차 투자·상장 준비 100','11':'11차 사장님 앱 100','12':'12차 새로 채우는 앱'};
 function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10','11','12'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
 function soon(){if(!PL)return;var mine=ST.int||[];var cn={};PL.plans.forEach(function(p){cn[p.w]=(cn[p.w]||0)+1});Object.keys(cn).forEach(function(k){cn[k]=' · 준비 '+cn[k]});q('soonChips').innerHTML=wch('sw',soonW,cn)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
@@ -324,7 +334,7 @@ q('p-board').addEventListener('change',function(e){var t=e.target;if(t.dataset.d
 q('p-board').addEventListener('click',function(e){var a=e.target.closest('[data-soonw]');if(a){e.preventDefault();soonW=a.dataset.soonw;soonCat='';tab('soon')}});
 
 function mini(u,n){try{var x=new URL(u,location.href);if(x.host!==location.host)return false}catch(e){return false}q('mvT').textContent=n||'';q('mvNew').href=u;q('mvF').src=u;q('mv').hidden=false;D.body.style.overflow='hidden';try{history.pushState({mv:1},'','#view')}catch(e){}return true}
-function miniClose(){q('mv').hidden=true;q('mvF').src='about:blank';D.body.style.overflow=''}
+function miniClose(){q('mv').hidden=true;q('mvF').src='/app/blank.html';D.body.style.overflow=''}
 q('mvBack').addEventListener('click',function(){if(history.state&&history.state.mv)history.back();else miniClose()});
 window.addEventListener('popstate',function(){if(!q('mv').hidden)miniClose()});
 D.addEventListener('click',function(e){var a=e.target.closest('a[data-go]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;if(mini(a.href,a.dataset.go))e.preventDefault()});
