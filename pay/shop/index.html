@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지팍스 스토어 — 상품 고르기·장바구니·주문</title>
+<meta name="description" content="지팍스(GIPAX) 스토어. 마무리 노트·임대인 장부·입주 점검·전세 점검 서식 상품을 장바구니에 담아 한 번에 주문합니다.">
+<link rel="canonical" href="https://www.gipax.kr/pay/shop/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#0F172A;--sub:#475569;--line:#E2E8F0;--bg:#F8FAFC;--brand:#1E3A5F;--accent:#B45309}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 Pretendard,"Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);word-break:keep-all}
+a{color:var(--brand)}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.logo{font-weight:800;font-size:19px;color:var(--brand);text-decoration:none}
+nav a{margin-left:16px;font-size:14.5px;color:var(--sub);text-decoration:none}.cartbtn{font-weight:700;color:var(--brand)!important}
+h1{font-size:26px;margin:28px 0 6px}.lead{color:var(--sub);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;background:#eef2f7}
+.card .b{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}.card .d{font-size:13.5px;color:var(--sub);flex:1}
+.price{font-size:20px;font-weight:800}.price small{font-size:12.5px;color:var(--sub);font-weight:600}
+button.btn{min-height:44px;border:0;border-radius:8px;background:var(--brand);color:#fff;font:700 15px Pretendard,sans-serif;cursor:pointer;padding:0 18px}
+button.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left}th{background:#F1F5F9;font-size:14px}
+td.n{text-align:right;white-space:nowrap}.qty button{width:32px;height:32px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer}
+.sum{display:flex;justify-content:flex-end;gap:16px;align-items:center;margin:16px 0;font-size:18px}
+.sum b{font-size:24px}.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+label{display:block;margin:10px 0 4px;font-weight:600;font-size:14.5px}input[type=text],input[type=email],input[type=tel]{width:100%;max-width:420px;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px}
+.err{color:#B91C1C;font-size:14px;min-height:20px}.note{font-size:13.5px;color:var(--sub)}
+footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--sub)}
+.view{display:none}.view.on{display:block}
+@media(max-width:600px){nav a{margin-left:10px}th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">지팍스 스토어</a>
+<nav><a href="./#list">상품</a><a class="cartbtn" href="#cart">장바구니 (<span id="cc">0</span>)</a><a href="../#refund">환불 규정</a><a href="../#terms">이용약관</a></nav></div></header>
+<main class="wrap">
+<section class="view" id="v-list">
+  <h1>상품 고르기</h1>
+  <p class="lead">필요한 서식·키트를 장바구니에 담아 한 번에 주문하세요. 결제 후 입력하신 이메일로 파일을 보내 드립니다.</p>
+  <div class="grid" id="grid"></div>
+</section>
+<section class="view" id="v-cart">
+  <h1>장바구니</h1>
+  <table><thead><tr><th>상품</th><th>수량</th><th>단가</th><th class="n">금액</th></tr></thead><tbody id="ctb"></tbody></table>
+  <div class="sum">총 결제 금액 <b id="tot">0원</b></div>
+  <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" onclick="location.hash='#list'">계속 고르기</button><button class="btn" id="toOrder">주문하기</button></div>
+</section>
+<section class="view" id="v-order">
+  <h1>주문서</h1>
+  <div class="box"><b>주문 상품</b><div id="osum" class="note" style="margin-top:6px"></div><div class="sum" style="margin:8px 0 0">결제 금액 <b id="otot">0원</b></div></div>
+  <div class="box">
+    <b>주문하시는 분</b>
+    <label for="nm">이름</label><input type="text" id="nm" autocomplete="name" placeholder="홍길동">
+    <label for="em">이메일 (파일을 받을 주소)</label><input type="email" id="em" autocomplete="email" placeholder="name@example.com">
+    <label for="ph">휴대전화</label><input type="tel" id="ph" autocomplete="tel" placeholder="010-0000-0000">
+  </div>
+  <div class="box">
+    <b>결제 수단</b><p class="note" style="margin:6px 0">신용·체크카드 / 계좌이체 — 다음 단계의 토스페이먼츠 결제창에서 고릅니다.</p>
+    <label style="font-weight:400"><input type="checkbox" id="agree"> <a href="../#terms" target="_blank">이용약관</a>·<a href="../#refund" target="_blank">환불 규정</a>을 확인했고 결제에 동의합니다.</label>
+  </div>
+  <p class="err" id="err"></p>
+  <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" onclick="location.hash='#cart'">장바구니로</button><button class="btn" id="payBtn">결제하기</button></div>
+  <p class="note" id="testnote" hidden>지금은 결제창 연결 시험 중입니다. 시험 결제창에서는 실제 돈이 빠져나가지 않습니다.</p>
+</section>
+</main>
+<footer><div class="wrap" id="biz"></div></footer>
+<script src="../products.js"></script>
+<script src="https://js.tosspayments.com/v2/standard"></script>
+<script>
+(function(){
+var P=window.GIPAX_PAY,S=P.seller;
+var PICK=[['ending','END-NOTE'],['ending','END-ESTATE'],['landlord','LL-KIT'],['precheck','PCK-KIT'],['jeonse','JS-KIT'],['jeonse','JS-AUCTION']];
+var IMG={ending:'/ending/og.png',landlord:'/landlord/og.png',precheck:'/precheck/og.png',jeonse:'/jeonse/og.png'};
+var ITEMS=PICK.map(function(p){var g=P.groups.filter(function(x){return x.id===p[0]})[0];var it=g&&g.items.filter(function(i){return i.id===p[1]})[0];return it?{id:it.id,name:it.name,price:it.price,desc:it.desc,img:IMG[p[0]],brand:g.brand}:null}).filter(Boolean);
+function won(n){return n.toLocaleString('ko-KR')+'원'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var cart={};try{cart=JSON.parse(sessionStorage.getItem('gpx_cart')||'{}')}catch(e){}
+function save(){try{sessionStorage.setItem('gpx_cart',JSON.stringify(cart))}catch(e){}draw()}
+function lines(){return ITEMS.filter(function(i){return cart[i.id]>0}).map(function(i){return{it:i,q:cart[i.id],sum:i.price*cart[i.id]}})}
+function total(){return lines().reduce(function(a,l){return a+l.sum},0)}
+document.getElementById('grid').innerHTML=ITEMS.map(function(i){return '<div class="card"><img src="'+i.img+'" alt="'+esc(i.name)+'" loading="lazy"><div class="b"><span class="note">'+esc(i.brand.split('·')[0])+'</span><b>'+esc(i.name)+'</b><span class="d">'+esc(i.desc.replace(/\(.*?부가세\)|· 공급가.*$/,''))+'</span><span class="price">'+won(i.price)+' <small>(부가세 포함)</small></span><button class="btn" data-add="'+i.id+'">장바구니 담기</button></div></div>'}).join('');
+document.getElementById('grid').onclick=function(e){var id=e.target.getAttribute('data-add');if(!id)return;cart[id]=(cart[id]||0)+1;save();location.hash='#cart'};
+document.getElementById('ctb').onclick=function(e){var b=e.target.closest('button[data-q]');if(!b)return;var id=b.getAttribute('data-id');cart[id]=Math.max(0,(cart[id]||0)+(+b.getAttribute('data-q')));if(!cart[id])delete cart[id];save()};
+function draw(){var L=lines();document.getElementById('cc').textContent=L.reduce(function(a,l){return a+l.q},0);
+document.getElementById('ctb').innerHTML=L.length?L.map(function(l){return '<tr><td><b>'+esc(l.it.name)+'</b></td><td class="qty"><button data-q="-1" data-id="'+l.it.id+'" aria-label="빼기">−</button> '+l.q+' <button data-q="1" data-id="'+l.it.id+'" aria-label="더하기">+</button></td><td>'+won(l.it.price)+'</td><td class="n">'+won(l.sum)+'</td></tr>'}).join(''):'<tr><td colspan="4">장바구니가 비어 있습니다. <a href="#list">상품 고르기</a></td></tr>';
+document.getElementById('tot').textContent=won(total());document.getElementById('otot').textContent=won(total());
+document.getElementById('osum').innerHTML=L.map(function(l){return esc(l.it.name)+' × '+l.q+' — '+won(l.sum)}).join('<br>')}
+function route(){var h=(location.hash||'#list').slice(1);if(h==='order'&&!total())h='cart';['list','cart','order'].forEach(function(v){document.getElementById('v-'+v).classList.toggle('on',v===h||(h!=='cart'&&h!=='order'&&v==='list'))});window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+document.getElementById('toOrder').onclick=function(){if(total())location.hash='#order'};
+function miss(v,w){return v?esc(v):'('+w+' 등록 예정)'}
+document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+miss(S.mailOrderNo,'신고번호')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="../#refund">환불 규정</a>';
+// 결제창: 실제 키가 있으면 실제 키, 없으면 토스페이먼츠 공개 문서의 시험용 키(실제 결제 없음)
+var DOC_TEST='test_ck_D5GePWvyJnrK0W0k6q8gLzN97Eoq';var ck=P.clientKey||DOC_TEST;if(!P.clientKey||/^test_/.test(ck))document.getElementById('testnote').hidden=false;
+document.getElementById('payBtn').onclick=async function(){var err=document.getElementById('err');err.textContent='';
+var nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim(),ph=document.getElementById('ph').value.replace(/[^0-9]/g,'');
+if(!total()){err.textContent='장바구니가 비어 있습니다.';return}if(!nm){err.textContent='이름을 적어 주세요.';return}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='이메일 주소를 확인해 주세요.';return}
+if(!document.getElementById('agree').checked){err.textContent='이용약관·환불 규정 동의가 필요합니다.';return}
+if(!window.TossPayments){err.textContent='결제창을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return}
+var L=lines(),name=L[0].it.name+(L.length>1?' 외 '+(L.length-1)+'건':'');var orderId='GPX-CART-'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+var base=location.href.replace(/[#?].*$/,'').replace(/shop\/(index\.html)?$/,'');
+try{sessionStorage.setItem('gpx_order',JSON.stringify({orderId:orderId,name:name,price:total(),items:L.map(function(l){return[l.it.id,l.q]})}))}catch(e){}
+try{var pay=TossPayments(ck).payment({customerKey:TossPayments.ANONYMOUS});
+await pay.requestPayment({method:'CARD',amount:{currency:'KRW',value:total()},orderId:orderId,orderName:name,successUrl:base+'success.html',failUrl:base+'fail.html',customerEmail:em,customerName:nm,customerMobilePhone:ph||undefined,card:{useEscrow:false,flowMode:'DEFAULT',useCardPoint:false,useAppCardOnly:false}})}
+catch(x){err.textContent=(x&&x.message)?x.message:'결제를 시작하지 못했습니다.'}};
+draw();route();
+})();
+</script>
+</body>
+</html>
