@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,14 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'rejob', brand: '다시 일터 · 실직 후 재기 길잡이', home: 'https://www.gipax.kr/rejob/',
+      note: '재취업 준비 자료·서식 상품입니다. 취업 알선이나 채용 약속을 하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 실행표는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'RJ-KIT', name: 'AI 시대 이력서 다시 쓰기 키트', price: 33000, desc: "경력을 'AI가 못 하는 일' 중심으로 다시 쓰는 이력서·자기소개서 서식, 직무 전환용 경력 기술 예문, 면접 예상 질문표(한글·워드).(30,000원 + 부가세)" },
+        { id: 'RJ-SIDE', name: '혼자 버는 첫 수익 만들기 키트', price: 33000, desc: "내 경력으로 할 수 있는 1인 일거리 찾기 표, 첫 고객 제안서·견적서 서식, 프리랜서 계약서 점검표, 세금 기본 안내(엑셀·한글).(30,000원 + 부가세)" },
+        { id: 'RJ-PLAN', name: '30일 재취업 맞춤 실행표', price: 54890, desc: "경력·희망 직무·생활비를 보내 주시면 실업급여·공공 지원 신청 순서, 훈련 과정 후보, 주별 지원 목표를 날짜별 실행표(엑셀·PDF)로 정리해 드립니다.(49,900원 + 부가세)" }
       ] },
     { id: 'lease', brand: '임대료·상가 협상 · 상가 임차인 재계약 준비', home: 'https://www.gipax.kr/lease/',
       note: '협상 준비 자료·서식 상품입니다. 협상 대행·법률 사무 대리를 하지 않습니다.',
