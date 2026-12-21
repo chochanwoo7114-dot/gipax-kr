@@ -94,13 +94,14 @@ window.addEventListener('hashchange',route);
 document.getElementById('toOrder').onclick=function(){if(total())location.hash='#order'};
 function miss(v,w){return v?esc(v):'('+w+' 등록 예정)'}
 document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+miss(S.mailOrderNo,'신고번호')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="../#refund">환불 규정</a>';
-// 결제창: 실제 키가 있으면 실제 키, 없으면 토스페이먼츠 공개 문서의 시험용 키(실제 결제 없음)
-var DOC_TEST='test_ck_D5GePWvyJnrK0W0k6q8gLzN97Eoq';var ck=P.clientKey||DOC_TEST;if(!P.clientKey||/^test_/.test(ck))document.getElementById('testnote').hidden=false;
+// 결제창 키: products.js 의 clientKey(test_ck_ 이면 시험 결제창 안내 표시)
+var ck=P.clientKey||'';if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;
 document.getElementById('payBtn').onclick=async function(){var err=document.getElementById('err');err.textContent='';
 var nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim(),ph=document.getElementById('ph').value.replace(/[^0-9]/g,'');
 if(!total()){err.textContent='장바구니가 비어 있습니다.';return}if(!nm){err.textContent='이름을 적어 주세요.';return}
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='이메일 주소를 확인해 주세요.';return}
 if(!document.getElementById('agree').checked){err.textContent='이용약관·환불 규정 동의가 필요합니다.';return}
+if(!ck){err.textContent='결제 준비 중입니다. 고객센터(02-783-3114)로 문의해 주세요.';return}
 if(!window.TossPayments){err.textContent='결제창을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return}
 var L=lines(),name=L[0].it.name+(L.length>1?' 외 '+(L.length-1)+'건':'');var orderId='GPX-CART-'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 var base=location.href.replace(/[#?].*$/,'').replace(/shop\/(index\.html)?$/,'');
