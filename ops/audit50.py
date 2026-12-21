@@ -183,7 +183,7 @@ async def main():
       dcl:Math.round(performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd||0),
       links:[...document.querySelectorAll('a[href]')].map(a=>a.href).filter(h=>/^https?:\/\/(www\.)?(baroapp\.kr|gipax\.kr|intelcore\.kr|bizauto\.co\.kr|bojo24\.co\.kr|policyfund\.co\.kr|kidsmoneyai\.com|newsengineai\.com|globalinvestpartner\.com|matgimai\.com|gipguard\.kr|fingame\.kr)/.test(h))}})()""")
     MT=x['T']
-    c(31,'판매 대행 지팍스 표기','지팍스' in MT or 'GIPAX' in MT,'')
+    c(31,'판매자 지팍스 표기','지팍스' in MT or 'GIPAX' in MT,'')
     MT2=re.sub(r"최초 ?설치비|['‘][^'’]{0,40}['’]",'',MT)
     hype=re.findall(r'(최초|유일한?|업계 1위|공식 파트너|벤치마킹)',MT2)
     c(32,'과장 표현 0(최초·유일·업계 1위·공식 파트너·벤치마킹)',not hype,sorted(set(hype))[:5])
