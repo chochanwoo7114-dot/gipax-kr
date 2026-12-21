@@ -769,6 +769,48 @@
    "bytes": 7817,
    "sha256": "024cbd1cdf3360a7ce5190aa3e27c7808e329a28232ad1c3b6cd6795f6563e27"
   },
+  "GOV-MONTH": {
+   "name": "공공 AI 소식·실습 월 이용권",
+   "group": "govai",
+   "bytes": 7814,
+   "sha256": "8c9f23dc51b82d6905fc8e5cce41b5b26efc235996bbd5698cfe98ce0ac48e50"
+  },
+  "GOV-MINWON": {
+   "name": "민원 답변 문안 표준화 키트",
+   "group": "govai",
+   "bytes": 7829,
+   "sha256": "22f9f2f905606d511dfa11c5ee078349062f35709150775c86486df11255ecd8"
+  },
+  "GOV-GUIDE": {
+   "name": "기관 AI 활용 지침(내부 규정) 초안",
+   "group": "govai",
+   "bytes": 7975,
+   "sha256": "1f5fa2ad3c7296b6188372a1b2c3e09fec6a4c97f8f1e643c31aeae02d6efae8"
+  },
+  "GOV-PLAIN": {
+   "name": "쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)",
+   "group": "govai",
+   "bytes": 7837,
+   "sha256": "622cee4d3524acf13ad946803a1dfd0a0fa6b88f47d00a6f11a28712cf463914"
+  },
+  "GOV-MULTI": {
+   "name": "외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)",
+   "group": "govai",
+   "bytes": 7910,
+   "sha256": "5b3b46afb40e2eb0130225ded2f5d52acaf293f49b53c58327cc34935448b2d9"
+  },
+  "GOV-RFP": {
+   "name": "AI 도입 사업 기획서·과업지시서 초안",
+   "group": "govai",
+   "bytes": 7889,
+   "sha256": "bcf74f5d6946bd61126c2daca3faffa7a00dac5e200bb269d53232e75490f3f2"
+  },
+  "GOV-MEASURE": {
+   "name": "AI 시범 도입 성과 측정 보고서",
+   "group": "govai",
+   "bytes": 7877,
+   "sha256": "5e5c389bf07dde3dc51c01a90fd621b191ab9f588c25160b7ddb33259eedd53a"
+  },
   "REM-AGREE": {
    "name": "재혼 전 재산 약정 서식 묶음",
    "group": "remarry",
