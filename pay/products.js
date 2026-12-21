@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -296,6 +296,21 @@ window.GIPAX_PAY = {
         { id: 'DIG-MONTH', name: '폰 도우미 월 이용권', price: 10890, desc: '매주 큰 글씨 따라하기 안내문 1장과 새로 나온 사기 수법 알림을 부모님·자녀 이메일로 보내 드리고, 질문 메일에 월 4회 답해 드립니다.(9,900원 + 부가세)' },
         { id: 'DIG-GUIDE', name: '큰 글씨 스마트폰 따라하기 책자', price: 33000, desc: '전화·문자·사진·영상통화·카카오톡·사기 거르기 설정을 그림과 큰 글씨로 정리한 인쇄용 책자(PDF)입니다.(30,000원 + 부가세)' },
         { id: 'DIG-CLASS', name: '경로당·복지관 사기 예방 교육 키트', price: 54890, desc: '강사용 교안, 상황 카드 30장, 큰 글씨 퀴즈지, 벽에 붙일 신고 번호 포스터(PDF·PPTX)를 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'binjip', brand: '빈집 이음 EMPTY HOUSE LINK · 빈집 진단·재생 준비', home: 'https://www.gipax.kr/binjip/',
+      note: '빈집 진단·계산·서식을 드리는 정보 서비스입니다. 공인중개사가 아니어서 매매·임대를 중개하지 않으며, 투자 권유·수익 약속·법률·세무 대리를 하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다. 사업계획서 초안은 자료를 받은 뒤 5영업일 안에 드립니다. 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'BJ-START', name: '빈집 처리 첫걸음 키트', price: 11000, desc: "상속·빈집 서류 목록, 공동 상속인 합의 체크리스트, 월 관리 일지, 이웃·지자체 연락 문안(한글·엑셀).(10,000원 + 부가세)" },
+        { id: 'BJ-MANAGE', name: '빈집 관리 알림 월 이용권', price: 11000, desc: "매달 계절별 점검 항목(누수·동파·잡초·환기), 사진 기록 양식, 지원 사업 모집 소식을 이메일로 보내 드립니다. 방문 관리 서비스는 아닙니다.(10,000원 + 부가세)" },
+        { id: 'BJ-CALC', name: '빈집 재생 수익 계산표', price: 22000, desc: "공사비·매출·가동률·운영비·나눔 비율·기간을 넣으면 서브리스형과 위탁 운영형을 나란히 비교하는 엑셀 계산표와 작성 예시.(20,000원 + 부가세)" },
+        { id: 'BJ-GRANT', name: '빈집 철거·수리 지원금 신청 키트', price: 33000, desc: "지자체 철거·리모델링 지원 사업 찾는 법, 신청서 작성 예시, 구비서류 체크리스트, 거주·임대 의무와 환수 조건 확인표.(30,000원 + 부가세)" },
+        { id: 'BJ-JP', name: '일본 빈집 안내서(한국인용)', price: 33000, desc: "일본 빈집 뱅크 찾는 법, 외국인 매입 절차 흐름, 보유 중 드는 세금·관리 항목, 한일 용어집. 투자 권유가 아니며 실제 거래는 현지 자격자와 진행합니다.(30,000원 + 부가세)" },
+        { id: 'BJ-LEASE', name: '빈집 장기 임대(서브리스) 계약 준비 키트', price: 55000, desc: "공사비 부담, 계약 기간, 수익 나눔, 원상복구, 중도 해지, 보험·수선 책임 등 꼭 정할 조항 체크리스트와 협의 순서표. 법률 자문이 아니며 최종 계약서는 변호사 검토를 권합니다.(50,000원 + 부가세)" },
+        { id: 'BJ-STAY', name: '빈집재생민박 준비 키트', price: 55000, desc: "2027년 10월 시행 예정인 빈집재생민박 제도 대비 체크리스트, 안전·소방·위생 점검표, 요금 고지·예약 취소 규칙, 운영 매뉴얼 서식.(50,000원 + 부가세)" },
+        { id: 'BJ-OWNER', name: '빈집 소유자 설득 자료 세트(마을·사회적기업용)', price: 55000, desc: "소유자 안내문, 활용 동의서 양식, 설명회 발표 자료(PPTX), 자주 묻는 질문 답변집 — 마을·협동조합·사회적기업이 빈집을 모을 때 씁니다.(50,000원 + 부가세)" },
+        { id: 'BJ-COMPARE', name: '한일 빈집 정책·재생 모델 비교 리포트', price: 55000, desc: "한국(빈집 특례법·농어촌 빈집 특별법·빈집재생민박)과 일본(빈집 특별조치법·빈집 뱅크·민간 서브리스 모델)의 제도와 재생 방식 비교, 지자체·기관이 가져올 점 정리(한글·PDF).(50,000원 + 부가세)" },
+        { id: 'BJ-PLAN', name: '빈집 재생 사업계획서 초안', price: 99000, desc: "지자체 공모·정부 지원 사업 신청용 빈집 재생 사업계획서 초안(사업 개요·대상 빈집·활용안·예산·운영 구조·성과 지표)을 보내 주신 자료로 정리해 드립니다.(90,000원 + 부가세)" }
       ] },
     { id: 'govai', brand: '공공 AI 이음 PUBLIC AI LINK · 공공기관 AI 도입', home: 'https://www.gipax.kr/govai/',
       note: '공공기관·위탁기관의 AI 도입 준비를 돕는 민간 서비스입니다. 정부 공식 서비스가 아니며, 개인정보·비공개 문서는 받지 않습니다.',

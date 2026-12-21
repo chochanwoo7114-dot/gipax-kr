@@ -751,6 +751,66 @@
    "bytes": 7677,
    "sha256": "fc934bd771a0f397e04ad4b6d7a72eb8b0a48f7f62dc1e32643e11169641a5d3"
   },
+  "BJ-START": {
+   "name": "빈집 처리 첫걸음 키트",
+   "group": "binjip",
+   "bytes": 7856,
+   "sha256": "37d4b8d82a4d8b35dd03812b59a654ec70646740da660d29c1d2f7828cf698ad"
+  },
+  "BJ-MANAGE": {
+   "name": "빈집 관리 알림 월 이용권",
+   "group": "binjip",
+   "bytes": 7897,
+   "sha256": "fb57a93464798a8f571595a3ec54bdf5e446d71dc6459a81d02e0bb900ef3142"
+  },
+  "BJ-CALC": {
+   "name": "빈집 재생 수익 계산표",
+   "group": "binjip",
+   "bytes": 7853,
+   "sha256": "78a48df2713bf7ecfafd130663dd2c623d621c86a2546ec5b975443ee626323c"
+  },
+  "BJ-GRANT": {
+   "name": "빈집 철거·수리 지원금 신청 키트",
+   "group": "binjip",
+   "bytes": 7897,
+   "sha256": "6560bda90bc3b81392bc303849f64ddbe91dd22b9f7fa4f2495e5f49766f8a50"
+  },
+  "BJ-JP": {
+   "name": "일본 빈집 안내서(한국인용)",
+   "group": "binjip",
+   "bytes": 7931,
+   "sha256": "b7944435883582dbb9cd07231ed4140334a825b6f0a632d34e192b0f6fb6ca9d"
+  },
+  "BJ-LEASE": {
+   "name": "빈집 장기 임대(서브리스) 계약 준비 키트",
+   "group": "binjip",
+   "bytes": 8068,
+   "sha256": "1fc2ebf1fbe0709416192a3aefe1ec18be6ec456b9eee9d2204d5c81e423c876"
+  },
+  "BJ-STAY": {
+   "name": "빈집재생민박 준비 키트",
+   "group": "binjip",
+   "bytes": 7895,
+   "sha256": "753f514ee46625870cb26698d9e3bf1aa69579a381344dadecf1569cad97567e"
+  },
+  "BJ-OWNER": {
+   "name": "빈집 소유자 설득 자료 세트(마을·사회적기업용)",
+   "group": "binjip",
+   "bytes": 7972,
+   "sha256": "5b6267ee981cc3b37e16183eb0e8c689be8e384873d37cd765f5e787fe3dd765"
+  },
+  "BJ-COMPARE": {
+   "name": "한일 빈집 정책·재생 모델 비교 리포트",
+   "group": "binjip",
+   "bytes": 8056,
+   "sha256": "a235b04f1efa4acbd161eb2aee59fa67259956688e106995df9753465a76ac44"
+  },
+  "BJ-PLAN": {
+   "name": "빈집 재생 사업계획서 초안",
+   "group": "binjip",
+   "bytes": 7878,
+   "sha256": "40f719ab5c4fda3922c7af8113e63cb70eaa40fb406ec0b69629e010546b4d03"
+  },
   "GOV-DOC": {
    "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)",
    "group": "govai",
