@@ -560,6 +560,16 @@
    "slug": "itteam",
    "url": "https://www.gipax.kr/itteam/",
    "status": "todo"
+  },
+  {
+   "no": 61,
+   "cat": "G",
+   "name": "회사 소개서·브랜드",
+   "pain": "회사 소개서·로고·명함이 제각각이라 첫인상에서 신뢰를 잃음",
+   "slug": "brandkit",
+   "url": "https://www.gipax.kr/brandkit/",
+   "status": "todo",
+   "note": "2026-12-21 포털 100개에서 빠진 「삶의 신호」 자리를 채우는 홈(정보·교육·브랜드 분야)"
   }
  ]
 }
