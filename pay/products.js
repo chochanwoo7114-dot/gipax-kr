@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,14 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'challenge', brand: '아이디어 도전실 · 정부 창업 오디션 준비', home: 'https://www.gipax.kr/challenge/',
+      note: '창업 지원사업 도전 준비 자료·점검 상품입니다. 선발·합격을 약속하지 않으며 신청서를 대신 써 드리지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(점검 의견서는 초안 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'CH-KIT', name: '도전자 키트 심화판', price: 33000, desc: "도전신청서 연습 서식, 분야별 한 줄 아이디어 예문, 고객 인터뷰 질문지, 1분 소개 대본 서식, 200만 원 활동자금 사용 계획·영수증 관리 엑셀(한글·워드·엑셀).(30,000원 + 부가세)" },
+        { id: 'CH-IR', name: '공개 IR 발표 준비 키트', price: 33000, desc: "지역 오디션용 발표 자료 10장 서식, 심사 예상 질문표, 5분·3분 발표 연습표, 시제품 시연 점검표(파워포인트·한글).(30,000원 + 부가세)" },
+        { id: 'CH-REVIEW', name: '신청서 초안 점검 의견서', price: 54890, desc: "직접 쓴 신청서 초안을 보내 주시면 차별성·효과성·고객 구체성 기준으로 보완할 점을 항목별 의견서(PDF)로 드립니다. 대신 써 드리지 않습니다.(49,900원 + 부가세)" }
       ] },
     { id: 'rejob', brand: '다시 일터 · 실직 후 재기 길잡이', home: 'https://www.gipax.kr/rejob/',
       note: '재취업 준비 자료·서식 상품입니다. 취업 알선이나 채용 약속을 하지 않습니다.',
