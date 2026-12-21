@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -329,6 +329,13 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'debt', brand: '보조24 빚 길잡이 · 기관용 채무조정 제도 안내', home: 'https://bojo24.co.kr/debt/',
+      note: '복지관·주민센터·상담 기관이 주민에게 공공 채무조정 제도를 안내할 때 쓰는 교육 자료입니다. 채무조정 신청을 대신하지 않고, 개인 채무자에게서 수수료를 받지 않습니다. 정부 공식 서비스가 아닙니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(5영업일 안). 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'DEBT-KIT', name: '채무조정 제도 안내 교육 키트(기관용)', price: 55000, desc: "상담원·사회복지사용 교안, 연체 기간별 제도 상황 카드 20장, 주민 배포용 큰 글씨 안내문, 사기 예방 안내(한글·PDF·PPTX).(50,000원 + 부가세)" },
+        { id: 'DEBT-BRIEF', name: '서민금융 제도 변경 월간 브리핑(기관용)', price: 11000, desc: "매달 채무조정·서민금융·소액카드 등 제도 변경 사항을 한 장으로 정리해 이메일로 보내 드립니다. 자동으로 다시 결제되지 않습니다.(10,000원 + 부가세)" }
       ] },
     { id: 'binjip', brand: '빈집 이음 EMPTY HOUSE LINK · 빈집 진단·재생 준비', home: 'https://www.gipax.kr/binjip/',
       note: '빈집 진단·계산·서식을 드리는 정보 서비스입니다. 공인중개사가 아니어서 매매·임대를 중개하지 않으며, 투자 권유·수익 약속·법률·세무 대리를 하지 않습니다.',
