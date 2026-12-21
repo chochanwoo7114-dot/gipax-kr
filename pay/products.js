@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,14 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'lease', brand: '임대료·상가 협상 · 상가 임차인 재계약 준비', home: 'https://www.gipax.kr/lease/',
+      note: '협상 준비 자료·서식 상품입니다. 협상 대행·법률 사무 대리를 하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 실행표는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'LS-KIT', name: '재계약·임대료 협상 준비 키트', price: 33000, desc: '주변 시세 조사표, 내 매출 대비 임대료 비율표, 협상 순서 점검표, 협의 기록 양식(엑셀·한글).(30,000원 + 부가세)' },
+        { id: 'LS-LETTER', name: '갱신 요구·증액 협의 문안 세트', price: 33000, desc: '계약 갱신 요구, 5% 넘는 인상에 대한 협의 요청, 관리비 내역 요청, 권리금 회수 기간 안내 문안(한글). 직접 고쳐 보내는 서식입니다.(30,000원 + 부가세)' },
+        { id: 'LS-PLAN', name: '우리 가게 재계약 맞춤 실행표', price: 54890, desc: '계산기 결과와 계약서 주요 조건을 보내 주시면 갱신 요구 날짜, 협상 순서, 준비 자료를 날짜별 실행표(엑셀·PDF)로 정리해 드립니다.(49,900원 + 부가세)' }
       ] },
     { id: 'debt', brand: '보조24 빚 길잡이 · 기관용 채무조정 제도 안내', home: 'https://bojo24.co.kr/debt/',
       note: '복지관·주민센터·상담 기관이 주민에게 공공 채무조정 제도를 안내할 때 쓰는 교육 자료입니다. 채무조정 신청을 대신하지 않고, 개인 채무자에게서 수수료를 받지 않습니다. 정부 공식 서비스가 아닙니다.',
