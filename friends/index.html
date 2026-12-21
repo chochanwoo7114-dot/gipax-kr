@@ -78,6 +78,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 .f{display:block;font-weight:800;margin:10px 0 6px}input,select{font:inherit;font-size:17px;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
 .bs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.bs .no{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c2);color:#fff;font-weight:900;margin-right:8px}
 #mq .q{grid-template-columns:1fr;gap:6px}#mq .opts{flex-wrap:wrap}
+.cf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}.cf span{font-weight:900;margin:0 4px 0 6px}.cf button{font:inherit;font-size:16px;font-weight:800;border:2px solid #CBD5E1;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}.cf button[aria-pressed=true]{background:var(--c1);border-color:var(--c1);color:#fff}.lv{display:inline-block;margin-top:6px;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:800}.lv1{background:#DCFCE7;color:#166534}.lv2{background:#FEF3C7;color:#92400E}.lv3{background:#FEE2E2;color:#991B1B}.ck[hidden]{display:none}
 .mode{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.mode .card h3{margin:0 0 6px}.soon{display:inline-block;background:#FEF3C7;color:#92400E;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:800}
 @media(max-width:1100px){.gp{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:860px){.gp,.bs,.mode{grid-template-columns:1fr}}
 </style>
@@ -86,7 +87,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 <body>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="mark.png" alt="시니어 친구 찾기 마크" width="44" height="44"><span><b>시니어 친구 찾기</b><small>SENIOR FRIENDS</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#who">누구를 위한 곳</a><a href="#tool">만남 방식 찾기</a><a href="#club">테마 클럽</a><a href="#remarry">재혼 준비</a><a href="#scam">스캠 구별</a><a href="#join">모임 사전 등록</a></nav>
+  <nav aria-label="주 메뉴"><a href="#who">누구를 위한 곳</a><a href="#tool">만남 방식 찾기</a><a href="#club">테마 클럽</a><a href="#remarry">재혼 준비</a><a href="#scam">스캠 구별</a><a href="#promise">모임 약속</a><a href="#join">모임 사전 등록</a></nav>
 </div></header>
 <div class="hero"><div class="w">
   <span class="kick">무료 상품 · 가입 없이 바로</span>
@@ -133,39 +134,53 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   </div>
 </div></section>
 <section class="s" id="club"><div class="w">
-  <h2>친구 찾기 클럽 · 같은 취미로 모이는 테마 클럽 12개</h2>
-  <p class="lead">혼자 온 사람만 모이는 모임입니다. 짝을 맞추지 않고, 같은 취미로 자연스럽게 이야기를 나눕니다. 지역마다 신청이 모이는 클럽부터 차례로 엽니다.</p>
-  <div class="g3">
-    <div class="card"><b>🚶 걷기·둘레길</b><p class="note">걸음이 비슷한 분끼리 2시간 코스부터</p></div>
-    <div class="card"><b>📷 사진 산책</b><p class="note">휴대폰 사진으로 시작, 강사 동행 출사</p></div>
-    <div class="card"><b>🎵 노래·악기</b><p class="note">하모니카·우쿨렐레·합창</p></div>
-    <div class="card"><b>🎨 그림·스케치</b><p class="note">야외 스케치와 작은 전시회</p></div>
-    <div class="card"><b>🏯 역사 탐방</b><p class="note">해설사와 함께 걷는 옛길·궁궐</p></div>
-    <div class="card"><b>🍲 맛집·요리</b><p class="note">동네 맛집 탐방과 함께 만드는 한 끼</p></div>
-    <div class="card"><b>🌱 텃밭·꽃</b><p class="note">주말 텃밭, 계절 꽃 구경</p></div>
-    <div class="card"><b>♟️ 바둑·보드게임</b><p class="note">복지관·카페 정기 모임</p></div>
-    <div class="card"><b>📚 영화·책</b><p class="note">한 달 한 편, 보고 나누기</p></div>
-    <div class="card"><b>💃 춤·체조</b><p class="note">무리 없는 라인댄스·스트레칭</p></div>
-    <div class="card"><b>🧒 아이와 함께</b><p class="note">싱글맘·싱글대디 가족 주말 활동</p></div>
-    <div class="card"><b>🕊️ 같은 경험 이야기</b><p class="note">사별·이혼을 겪은 분들의 작은 대화 모임</p></div>
+  <h2>친구 찾기 클럽 · 같은 취미로 모이는 테마 클럽 15개</h2>
+  <p class="lead">혼자 온 사람만 모이는 모임입니다. 짝을 맞추지 않고, 같은 취미로 자연스럽게 이야기를 나눕니다. 지역마다 신청이 모이는 클럽부터 차례로 엽니다. 모든 클럽에 걷는 정도를 3단계로 표시해, 몸에 맞는 모임을 미리 고를 수 있습니다.</p>
+  <div class="cf" id="cf" role="group" aria-label="클럽 고르기"><span>걷기</span><button type="button" data-l="0" aria-pressed="true">전체</button><button type="button" data-l="1" aria-pressed="false">1단계</button><button type="button" data-l="2" aria-pressed="false">2단계까지</button><span>누구와</span><button type="button" data-t="" aria-pressed="true">누구나</button><button type="button" data-t="w" aria-pressed="false">여성만</button><button type="button" data-t="70" aria-pressed="false">70세부터</button><button type="button" data-t="fam" aria-pressed="false">아이와</button></div>
+  <div class="g3" id="clubs">
+    <div class="card ck" data-l="3" data-t=""><b>🚶 걷기·둘레길</b><p class="note">걸음이 비슷한 분끼리 2시간 코스부터</p><span class="lv lv3">걷기 3단계 · 2시간 이상</span></div>
+    <div class="card ck" data-l="2" data-t=""><b>📷 사진 산책</b><p class="note">휴대폰 사진으로 시작, 강사 동행 출사</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>🎵 노래·악기</b><p class="note">하모니카·우쿨렐레·합창</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>🎨 그림·스케치</b><p class="note">야외 스케치와 작은 전시회</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="2" data-t=""><b>🏯 역사 탐방</b><p class="note">해설사와 함께 걷는 옛길·궁궐</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>🍲 맛집·요리</b><p class="note">동네 맛집 탐방과 함께 만드는 한 끼</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="2" data-t=""><b>🌱 텃밭·꽃</b><p class="note">주말 텃밭, 계절 꽃 구경</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>♟️ 바둑·보드게임</b><p class="note">복지관·카페 정기 모임</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>📚 영화·책</b><p class="note">한 달 한 편, 보고 나누기</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="2" data-t=""><b>💃 춤·체조</b><p class="note">무리 없는 라인댄스·스트레칭</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
+    <div class="card ck" data-l="2" data-t="fam"><b>🧒 아이와 함께</b><p class="note">싱글맘·싱글대디 가족 주말 활동</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
+    <div class="card ck" data-l="1" data-t=""><b>🕊️ 같은 경험 이야기</b><p class="note">사별·이혼을 겪은 분들의 작은 대화 모임</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="1" data-t="w"><b>🌷 여성만 모임</b><p class="note">여성 리더가 꾸리는 여성 회원 전용 취미 모임</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="1" data-t="70"><b>🎂 70세부터 모임</b><p class="note">70세 이상만 모여 같은 속도로, 정원 12명</p><span class="lv lv1">걷기 1단계 · 30분 이내</span></div>
+    <div class="card ck" data-l="2" data-t=""><b>🎁 행선지 비밀 나들이</b><p class="note">어디로 가는지 당일 공개하는 하루 나들이(가까운 곳)</p><span class="lv lv2">걷기 2단계 · 1시간 안팎</span></div>
   </div>
   <h3 style="margin-top:28px">회원이 함께 만드는 모임</h3>
   <div class="g3">
     <div class="card"><b>모임 리더</b><p class="note">취미를 오래 해 온 회원이 모임을 이끌고, 참가비 할인을 받습니다.</p></div>
     <div class="card"><b>동행 도우미</b><p class="note">요양보호사·사회복지사 자격이 있는 회원이 거동이 불편한 분과 함께 걷고, 참가비 할인을 받습니다.</p></div>
+    <div class="card"><b>소식 전달 도우미</b><p class="note">휴대폰이 서툰 이웃 회원에게 월간 소식지를 직접 전해 주며 안부를 묻고, 참가비 할인을 받습니다.</p></div>
+    <div class="card"><b>첫 모임 짝꿍</b><p class="note">처음 오는 분 곁에서 자리와 순서를 안내하는 오래된 회원입니다. 혼자 온 첫날이 어색하지 않게 돕습니다.</p></div>
     <div class="card"><b>외국어 도우미</b><p class="note">외국어를 하는 회원이 결혼이민·외국인 이웃의 참여를 돕습니다.</p></div>
   </div>
   <div class="card" style="margin-top:16px"><b>친구 찾기 PASS · 준비 중</b><p class="note">월 4,900원 또는 연 49,000원(두 달 무료, 예정)으로 온라인 모임·강좌를 마음껏 듣고, 나들이·여행 신청을 먼저 받는 정액 회원입니다. 오프라인 모임 참가비는 모임마다 따로 안내하며, PASS 회원은 할인받습니다. 여행은 등록된 여행사와 함께 준비하며, 혼자 참가하는 분을 기준으로 1인 1실·버스 1인 2좌석 코스를 기획합니다. 지금은 아래 사전 등록으로 먼저 알려 드립니다.</p>
   <a class="btn" href="#join">클럽 사전 등록</a> <a class="btn" href="https://www.gipax.kr/seniorpro/">모임 리더·도우미로 참여하기</a></div>
 </div></section>
-<section class="s" id="join" style="background:#fff"><div class="w">
+<section class="s" id="promise" style="background:#fff"><div class="w">
+  <h2>혼자 와도 편한 모임 약속 10가지</h2>
+  <p class="lead">혼자 참가하는 분을 중심으로 모임을 꾸려 온 일본 시니어 여행·취미 모임의 운영 방식에서 배워, 시니어 친구 찾기의 모든 클럽에 똑같이 지킵니다.</p>
+  <div class="bs"><div class="card"><span class="no">1</span><b>혼자 온 분만</b><p class="note">친구·부부·지인끼리는 같은 모임에 함께 신청할 수 없습니다. 모두 혼자 오니 아무도 소외되지 않습니다.</p></div><div class="card"><span class="no">2</span><b>밥은 함께, 나머지는 내 속도로</b><p class="note">식사 시간은 다 같이 이야기 나누는 시간입니다. 그 밖의 시간은 억지로 어울리지 않아도 됩니다. 혼자지만 외톨이는 아닌 모임입니다.</p></div><div class="card"><span class="no">3</span><b>걷는 정도 3단계 표시</b><p class="note">모든 클럽에 1단계(30분 이내)·2단계(1시간 안팎)·3단계(2시간 이상)를 적어, 무리하지 않는 모임을 고르게 합니다.</p></div><div class="card"><span class="no">4</span><b>쉬는 시간 약속</b><p class="note">한 시간에서 한 시간 반마다 화장실·쉬는 시간을 두고, 앉는 자리는 의자·테이블로 정합니다.</p></div><div class="card"><span class="no">5</span><b>작은 정원</b><p class="note">한 모임은 12~18명까지만 받아 리더가 한 사람 한 사람을 챙길 수 있게 합니다.</p></div><div class="card"><span class="no">6</span><b>모임 전날 안심 연락</b><p class="note">모임 리더가 전날 준비물·모이는 곳·날씨를 담은 안내 문자를 보냅니다.</p></div><div class="card"><span class="no">7</span><b>집 가까운 모이는 곳</b><p class="note">지하철역·복지관처럼 사는 곳에서 가까운 곳을 모이는 곳으로 정하고, 지역별로 고를 수 있게 합니다.</p></div><div class="card"><span class="no">8</span><b>첫 모임 체험</b><p class="note">처음 오는 분은 짧은 체험 모임으로 시작해, 맞으면 정기 모임으로 이어 갑니다. 첫 모임 짝꿍이 곁에서 돕습니다.</p></div><div class="card"><span class="no">9</span><b>월간 소식지</b><p class="note">다음 달 클럽 일정과 회원 이야기를 담은 소식지를 이메일과 큰 글씨 인쇄본으로 보냅니다.</p></div><div class="card"><span class="no">10</span><b>지팡이·휠체어도 함께</b><p class="note">동행 도우미가 있는 걷기 1단계 모임을 따로 열어, 몸이 불편해도 바깥 나들이를 포기하지 않게 합니다.</p></div></div>
+  <p class="note" style="margin-top:12px">숙박 여행은 직접 판매하지 않으며, 진행할 때는 등록된 여행사와 함께 준비합니다.</p>
+</div></section>
+<section class="s" id="join"><div class="w">
   <h2>모임 사전 등록</h2>
   <p class="lead">지역과 관심 모임을 알려 주시면 가까운 곳에 모임이 열릴 때 이메일로 안내해 드립니다. 실명·전화번호는 받지 않습니다.</p>
   <form class="card" id="reg" style="max-width:640px">
     <label class="f" for="rn2">별명</label><input id="rn2" required maxlength="20" placeholder="예: 산책하는 봄">
     <label class="f" for="rr2">지역(시·도)</label><input id="rr2" required maxlength="20" placeholder="예: 서울 강남">
     <label class="f" for="rg">나는</label><select id="rg"><option value="senior">혼자 사는 60대 이상</option><option value="mom">싱글맘</option><option value="dad">싱글대디</option><option value="div">이혼 후 혼자</option><option value="wid">사별 후 혼자</option></select>
-    <label class="f" for="ri">관심 모임</label><select id="ri"><option>산책·등산</option><option>노래·악기</option><option>바둑·장기·보드게임</option><option>맛집·요리</option><option>여행·나들이</option><option>사진 산책</option><option>그림·스케치</option><option>역사 탐방</option><option>텃밭·꽃</option><option>영화·책</option><option>춤·체조</option><option>아이와 함께 주말 활동</option><option>같은 경험 이야기 모임</option></select>
+    <label class="f" for="ri">관심 모임</label><select id="ri"><option>산책·등산</option><option>노래·악기</option><option>바둑·장기·보드게임</option><option>맛집·요리</option><option>여행·나들이</option><option>사진 산책</option><option>그림·스케치</option><option>역사 탐방</option><option>텃밭·꽃</option><option>영화·책</option><option>춤·체조</option><option>아이와 함께 주말 활동</option><option>같은 경험 이야기 모임</option><option>여성만 모임</option><option>70세부터 모임</option><option>행선지 비밀 나들이</option></select>
+    <label class="f" for="rw">편한 걷기 단계</label><select id="rw"><option>1단계 · 30분 이내</option><option selected>2단계 · 1시간 안팎</option><option>3단계 · 2시간 이상</option><option>지팡이·휠체어 이용(동행 도우미 필요)</option></select>
+    <label class="st" style="border:0"><input type="checkbox" id="rt"> <span class="note">처음이라 첫 모임 체험부터 하고 싶습니다.</span></label>
     <label class="f" for="re">연락 받을 이메일</label><input id="re" type="email" required maxlength="60">
     <label class="st" style="border:0"><input type="checkbox" id="ok"> <span class="note">별명·지역·관심 모임·이메일을 모임 안내에만 쓰고, 요청하면 지운다는 데 동의합니다. 시니어 친구 찾기는 결혼 상대 소개·중개를 하지 않습니다.</span></label>
     <button class="btn" type="submit" style="margin-top:10px">메일로 사전 등록 보내기</button>
@@ -209,7 +224,7 @@ var R=[["외국에서 일하는 의사·군인이라며 SNS로 먼저 말을 걸
 var q=R[i];el.innerHTML='<div class="qz"><span class="pg">'+(i+1)+' / '+R.length+'</span><div class="sit">'+esc(q[0])+'</div><div class="ab"><button type="button" class="sc" data-a="1">사기·위험</button><button type="button" class="okb" data-a="0">괜찮음</button></div><div id="rr"></div></div>';
 el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){var ok=+b.dataset.a===q[1];if(ok)sc++;el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});$('rr').innerHTML='<div class="res '+(ok?'good':'bad')+'"><b>'+(ok?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기·위험':'괜찮음')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="rn">다음 →</button></div>';$('rn').onclick=function(){i++;show()}}})}show()})($('quiz'));
 $('reg').onsubmit=function(e){e.preventDefault();if(!$('ok').checked){alert('안내 내용에 동의해 주세요.');return}var g=$('rg').options[$('rg').selectedIndex].text;
-var body='별명: '+$('rn2').value+'\n지역(시·도): '+$('rr2').value+'\n대상: '+g+'\n관심 모임: '+$('ri').value+'\n연락 받을 이메일: '+$('re').value+'\n\n(결혼 상대 소개·중개가 아닌 취미 모임 사전 등록입니다.)';
+var body='별명: '+$('rn2').value+'\n지역(시·도): '+$('rr2').value+'\n대상: '+g+'\n관심 모임: '+$('ri').value+'\n걷기 단계: '+$('rw').value+'\n첫 모임 체험: '+($('rt').checked?'희망':'아니오')+'\n연락 받을 이메일: '+$('re').value+'\n\n(결혼 상대 소개·중개가 아닌 취미 모임 사전 등록입니다.)';
 location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[시니어 친구 찾기] 모임 사전 등록 - '+$('rr2').value)+'&body='+encodeURIComponent(body);try{if(window.gtag)gtag('event','generate_lead',{home:'friends'})}catch(x){}};
 })();</script>
 <script>(function(){'use strict';var D=document,$=function(i){return D.getElementById(i)};var A=[["자녀", ["자녀에게 만남을 알리고 생각을 들었다", "자녀와 상대가 몇 번 만나 보았다", "양육비·면접교섭 약속을 정리했다", "자녀의 학교·이사 문제를 이야기했다", "자녀 호칭과 역할을 서두르지 않기로 했다"], "자녀의 속도에 맞추는 것이 가장 중요합니다. 함께 사는 결정 전에 여러 번, 짧게 만나는 시간을 가져 보세요."], ["재산", ["서로의 재산과 빚을 솔직하게 이야기했다", "생활비를 어떻게 나눌지 정했다", "각자 재산을 따로 둘지 합칠지 정했다", "부부재산약정에 대해 알아보았다", "보험 수익자를 다시 확인했다"], "부부재산약정은 혼인신고 전에 맺어야 하고, 제3자에게 주장하려면 등기가 필요합니다. 구체적인 내용은 변호사·법무사와 상의하세요."], ["상속", ["재혼하면 상속 순위가 바뀐다는 것을 안다", "전 배우자 사이 자녀에게 남길 몫을 생각했다", "유언으로 정해 둘 것이 있는지 생각했다", "양쪽 자녀에게 계획을 설명했다", "사업체가 있다면 승계 방향을 정했다"], "재혼하면 새 배우자도 상속인이 됩니다. 양쪽 자녀와의 갈등을 줄이려면 미리 뜻을 정리해 두는 것이 좋습니다."], ["주거", ["어디서 살지 정했다", "집 명의를 어떻게 할지 이야기했다", "전세·대출 조건을 확인했다", "자녀 방과 생활 공간을 정했다", "이사 시기를 정했다"], "집 명의와 대출은 나중에 가장 다투기 쉬운 부분입니다. 숫자로 적어 두고 서로 확인하세요."], ["양가·관계", ["양가 부모님께 알렸다", "전 배우자와의 연락 범위를 이야기했다", "명절·제사 방식을 이야기했다", "종교·생활 습관 차이를 이야기했다", "갈등이 생기면 어떻게 풀지 정했다"], "처음부터 완벽할 필요는 없습니다. 다툼이 생겼을 때의 규칙 하나만 정해 두어도 큰 도움이 됩니다."], ["안전·확인", ["상대를 직접 여러 번 만나 보았다", "상대의 직업·가족을 자연스럽게 확인했다", "만나기 전에 돈 이야기가 나온 적이 없다", "투자·코인 권유를 받은 적이 없다", "믿을 만한 지인에게 상대를 소개했다"], "만나 보지 않은 상대의 송금·투자 권유는 거의 예외 없이 사기입니다. 아래 로맨스 스캠 구별 연습을 꼭 해 보세요."]],KEY='gip-friends-rem-v1',st;try{st=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){st={}}
@@ -221,6 +236,6 @@ if(!tot){$('rv').textContent='문항을 고르면 영역별 결과가 나옵니�
 $('rv').textContent='답한 '+tot+'문항 중 "예" '+yes+'개입니다.';
 $('rn').innerHTML=weak.length?weak.map(function(w){return '<p class="note"><b>'+esc(w[0])+'</b> · 더 이야기할 것 '+w[1]+'개 — '+esc(w[2])+'</p>'}).join(''):'<p class="note">답한 영역은 모두 준비되어 있습니다. 상대와 결과를 나란히 놓고 한 번 더 확인해 보세요.</p>'}
 $('rq').addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(!b)return;st[b.dataset.k]=b.dataset.v;save();[].forEach.call($('rq').querySelectorAll('button[data-k="'+b.dataset.k+'"]'),function(x){x.setAttribute('aria-pressed',x===b)});draw();try{if(window.gtag)gtag('event','free_tool_use',{home:'friends',tool:'remarry'})}catch(e){}});
-$('rp').addEventListener('click',function(){window.print()});draw()})();</script>
+$('rp').addEventListener('click',function(){window.print()});draw();var fl=0,ft='';function cf(){[].forEach.call(D.querySelectorAll('#clubs .ck'),function(c){c.hidden=!((!fl||+c.dataset.l<=fl)&&(!ft||c.dataset.t===ft))});[].forEach.call(D.querySelectorAll('#cf button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.l!=null?+b.dataset.l===fl:b.dataset.t===ft))})}$('cf').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.l!=null)fl=+b.dataset.l;else ft=b.dataset.t;cf()});cf()})();</script>
 </body>
 </html>
