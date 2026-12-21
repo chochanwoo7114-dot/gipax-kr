@@ -80,7 +80,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 <body>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="mark.png" alt="빈집 이음 마크" width="44" height="44"><span><b>빈집 이음</b><small>EMPTY HOUSE LINK</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#calc">수익 나눔 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#three">세 갈래</a><a href="#calc">수익 나눔 계산기</a><a href="#road">7단계 동행표</a><a href="#ledger">빈집 장부</a><a href="#sheet">소개서 만들기</a><a href="#newbiz">새 일거리</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
 </div></header>
 <div class="hero"><div class="w">
   <span class="kick">무료 상품 · 빈집 소유자·상속인·마을·지자체용</span>
@@ -127,10 +127,119 @@ var pb=payer>0?C/payer/12:Infinity;$('bj3').textContent=isFinite(pb)?pb.toFixed(
 var tPayer=payer*12*Y-C,tOther=other*12*Y;
 if(m==='sub'){$('bj4').textContent=f(tPayer);$('bj5').textContent=f(tOther)+' + 고친 집 반환'}else{$('bj4').textContent=f(tOther);$('bj5').textContent=f(tPayer)}
 var w=$('bjW');if(isFinite(pb)&&pb<=Y){w.className='bjw ok';w.textContent='계약 기간('+Y+'년) 안에 공사비를 돌려받는 계산입니다. 남는 기간 '+(Y-pb).toFixed(1)+'년이 이익 구간입니다.'}else{w.className='bjw no';w.textContent='계약 기간 안에 공사비를 돌려받지 못하는 계산입니다. 공사비를 줄이거나, 기간·매출·나눔 비율을 다시 정해 보세요.'}}
-['bjM','bjC','bjY','bjR','bjO','bjE','bjS'].forEach(function(i){$(i).addEventListener('input',go);$(i).addEventListener('change',go)});go()})();</script>
+['bjM','bjC','bjY','bjR','bjO','bjE','bjS'].forEach(function(i){$(i).addEventListener('input',go);$(i).addEventListener('change',go)});go()})();</script><style>
+.bjg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.bjg>div{background:#fff;border:1px solid #E7D8C6;border-radius:14px;padding:14px}.bjg h3{margin:0 0 6px;font-size:18px;color:var(--c1)}.bjg p{margin:0;font-size:15.5px;line-height:1.6}.bjg .t{display:inline-block;font-size:13px;font-weight:800;color:var(--c2);border:1px solid #E7C9A6;border-radius:99px;padding:1px 9px;margin-bottom:6px}
+.bjtab{width:100%;border-collapse:collapse;font-size:16px;background:#fff}.bjtab th,.bjtab td{border:1px solid #E7D8C6;padding:9px;text-align:left;vertical-align:top}.bjtab thead th{background:var(--c3);color:var(--c1)}
+.bjroad{list-style:none;margin:0;padding:0;display:grid;gap:8px}.bjroad li{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #E7D8C6;border-radius:12px;padding:10px 12px}.bjroad input{width:22px;height:22px;margin-top:3px;accent-color:var(--c2);flex:0 0 auto}.bjroad b{display:block;color:var(--c1)}.bjroad span{font-size:15.5px}.bjroad a{font-weight:700}
+.bjbar{height:12px;border-radius:99px;background:#EFE4D6;overflow:hidden;margin:8px 0 12px}.bjbar i{display:block;height:100%;width:0;background:var(--c2)}
+.bjf{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.bjf label{display:block;font-weight:800;font-size:15.5px}.bjf input,.bjf select,.bjf textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;border:1px solid #CDB8A0;border-radius:10px;padding:8px 10px;background:#fff}.bjf .w2{grid-column:span 2}.bjf .w3{grid-column:1/-1}
+.bjbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--c2);background:#fff;color:var(--c2);font:inherit;font-weight:800;cursor:pointer;margin:10px 6px 0 0}.bjbtn.p{background:var(--c2);color:#fff}
+#bjSheet{display:none;background:#fff;border:2px solid var(--c1);border-radius:12px;padding:18px;margin-top:14px}#bjSheet.on{display:block}#bjSheet h3{margin:0 0 10px;color:var(--c1)}
+.bjsum{display:flex;gap:16px;flex-wrap:wrap;font-weight:800;margin:10px 0}
+@media(max-width:900px){.bjg{grid-template-columns:repeat(2,1fr)}.bjf{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.bjg,.bjf{grid-template-columns:1fr}.bjf .w2{grid-column:auto}}
+@media print{body.bj-pr *{visibility:hidden}body.bj-pr #bjSheet,body.bj-pr #bjSheet *{visibility:visible}body.bj-pr #bjSheet{position:absolute;left:0;top:0;width:100%;border:0}}
+</style>
+
+<section class="s" id="three"><div class="w"><h2>빈집이 갈 수 있는 세 갈래</h2>
+<p class="lead">두는 것은 갈 길이 아닙니다. 고쳐서 쓰기, 팔기, 헐기 중 하나를 고르는 일입니다. 집 상태와 동네 수요에 따라 답이 달라집니다.</p>
+<div style="overflow-x:auto"><table class="bjtab" style="min-width:680px"><thead><tr><th scope="col">구분</th><th scope="col">고쳐서 쓰기(빌려주기·민박·직접 살기)</th><th scope="col">팔기</th><th scope="col">헐기(철거 후 땅 활용)</th></tr></thead><tbody>
+<tr><th scope="row">맞는 집</th><td>구조가 튼튼하고 찾아올 수요가 있는 동네</td><td>쓸 계획이 없고 사려는 사람이 있는 곳</td><td>구조가 위험하거나 고치는 비용이 너무 큰 집</td></tr>
+<tr><th scope="row">돈</th><td>공사비가 듭니다. 운영자와 나누는 방식(서브리스·위탁)으로 부담을 줄일 수 있습니다</td><td>중개 보수·양도소득세를 확인하세요</td><td>철거비가 듭니다. 지자체 철거 지원 사업은 땅을 일정 기간 공공 용도로 쓰는 조건이 붙기도 합니다</td></tr>
+<tr><th scope="row">집 소유</th><td>그대로 내 것(계약 기간이 끝나면 고친 집이 돌아옴)</td><td>넘어감</td><td>땅은 그대로 내 것</td></tr>
+<tr><th scope="row">먼저 할 일</th><td>상태 진단 → <a href="#calc">수익 나눔 계산</a> → 계약 조항 정리</td><td>권리 정리 → <a href="#sheet">빈집 소개서</a> → 지역 공인중개사</td><td>지자체 철거 지원 확인 → 땅 활용 계획</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="s" id="road" style="background:#fff"><div class="w"><h2>무료 · 빈집 갈 길 7단계 동행표</h2>
+<p class="lead">혼자 하면 어디까지 왔는지 잊기 쉽습니다. 끝낸 단계에 표시하면 이 브라우저에 남아 다음에 와도 이어서 볼 수 있습니다.</p>
+<div class="bjbar" aria-hidden="true"><i id="bjRb"></i></div><p id="bjRt" style="margin:0 0 10px;font-weight:800"></p>
+<ol class="bjroad" id="bjRoad"></ol>
+</div></section>
+
+<section class="s" id="uses"><div class="w"><h2>빈집 쓰임새 아이디어 8가지</h2>
+<p class="lead">같은 빈집도 누구에게 빌려주느냐에 따라 값이 달라집니다. 동네에 필요한 쓰임을 먼저 찾으세요. 어떤 쓰임이든 건축·소방·위생 기준과 지자체 확인이 먼저입니다.</p>
+<div class="bjg">
+<div><span class="t">주거</span><h3>청년·학생 셰어하우스</h3><p>대학·일자리 가까운 동네. 초기 비용을 낮춘 방 단위 임대. 공용 공간 규칙과 화재 안전 설비가 핵심.</p></div>
+<div><span class="t">주거</span><h3>한부모 가정 집</h3><p>수납·공용 공간을 살린 작은 가족용 집. 지자체·복지 기관과 함께하면 입주자 찾기가 쉬워집니다.</p></div>
+<div><span class="t">주거</span><h3>어르신 소형 임대</h3><p>단층·문턱 없는 집. 안부 확인과 이웃 연결을 함께 설계하면 오래 머뭅니다.</p></div>
+<div><span class="t">가게</span><h3>작은 가게·공방</h3><p>골목 상권이 남아 있는 곳. 용도 변경이 필요한지 먼저 확인하세요.</p></div>
+<div><span class="t">숙박</span><h3>빈집재생민박</h3><p>농어촌 빈집 민박 제도가 2027년 10월 28일 시행 예정입니다. 그 전에는 지금 민박 요건을 따라야 합니다.</p></div>
+<div><span class="t">공유</span><h3>마을 공유 공간</h3><p>사랑방·공부방·작은 도서관. 마을·협동조합이 운영하고 지자체 사업과 잇기 좋습니다.</p></div>
+<div><span class="t">일</span><h3>두 지역 살기·원격 근무 집</h3><p>인터넷이 잘 되는 조용한 동네. 한 달·한 계절 단위 임대 수요가 있습니다.</p></div>
+<div><span class="t">땅</span><h3>철거 후 텃밭·주차장</h3><p>고치기 어려운 집은 헐고 마을이 쓰는 땅으로. 철거 지원 사업 조건을 확인하세요.</p></div>
+</div>
+</div></section>
+
+<section class="s" id="ledger" style="background:#fff"><div class="w"><h2>무료 · 빈집 장부</h2>
+<p class="lead">재산세·전기·수도·보험·수리비와 들어온 임대료를 달마다 적어 두면, 팔지 고칠지 정할 때 근거가 됩니다. 이 브라우저에만 저장되고 엑셀(CSV)로 내려받을 수 있습니다.</p>
+<div class="bjf">
+<label>날짜<input id="bjLd" type="month"></label>
+<label>항목<select id="bjLk"><option>재산세</option><option>전기·수도·가스</option><option>보험료</option><option>수리·청소</option><option>임대료·숙박 매출</option><option>지원금</option><option>기타</option></select></label>
+<label>금액(원)<input id="bjLa" type="number" inputmode="numeric" min="0" step="1000" placeholder="예: 120000"></label>
+<label>들어온 돈/나간 돈<select id="bjLt"><option value="out">나간 돈</option><option value="in">들어온 돈</option></select></label>
+<label class="w2">메모<input id="bjLm" placeholder="예: 7월 장마 전 지붕 점검"></label>
+</div>
+<button type="button" class="bjbtn p" id="bjLadd">장부에 적기</button><button type="button" class="bjbtn" id="bjLcsv">엑셀(CSV) 내려받기</button><button type="button" class="bjbtn" id="bjLclr">모두 지우기</button>
+<div class="bjsum" aria-live="polite"><span id="bjLin"></span><span id="bjLout"></span><span id="bjLnet"></span></div>
+<div style="overflow-x:auto"><table class="bjtab" style="min-width:560px"><thead><tr><th scope="col">날짜</th><th scope="col">항목</th><th scope="col">들어온 돈</th><th scope="col">나간 돈</th><th scope="col">메모</th><th scope="col">삭제</th></tr></thead><tbody id="bjLrows"></tbody></table></div>
+</div></section>
+
+<section class="s" id="sheet"><div class="w"><h2>무료 · 빈집 소개서 한 장 만들기</h2>
+<p class="lead">팔거나 빌려줄 생각이 있다면, 집 정보를 한 장으로 정리해 지역 공인중개사·지자체 빈집 담당·빈집애에 직접 내세요. 빈집 이음은 매물을 공개하거나 중개하지 않으며, 입력한 내용은 서버로 보내지 않습니다.</p>
+<div class="bjf">
+<label>집이 있는 곳(시·군·구, 읍·면·동까지)<input id="bsA" placeholder="예: 전남 ○○군 ○○면"></label>
+<label>집 종류<select id="bsT"><option>단독주택</option><option>한옥</option><option>농가주택</option><option>다가구·다세대</option><option>상가주택</option><option>기타</option></select></label>
+<label>지은 해(대략)<input id="bsY" type="number" inputmode="numeric" placeholder="예: 1985"></label>
+<label>대지 면적(㎡)<input id="bsL" type="number" inputmode="numeric" placeholder="예: 330"></label>
+<label>건물 면적(㎡)<input id="bsB" type="number" inputmode="numeric" placeholder="예: 85"></label>
+<label>비어 있은 기간<select id="bsE"><option>1년 미만</option><option>1~3년</option><option>3~5년</option><option>5년 이상</option></select></label>
+<label>상태<select id="bsC"><option>바로 살 수 있음</option><option>부분 수리 필요</option><option>큰 수리 필요</option><option>철거 검토</option></select></label>
+<label>원하는 방향<select id="bsW"><option>팔기</option><option>빌려주기(장기 임대)</option><option>고쳐서 함께 운영</option><option>아직 정하지 못함</option></select></label>
+<label>권리 상태<select id="bsR"><option>등기 정리 마침</option><option>상속 등기 필요</option><option>공동 소유(합의 필요)</option></select></label>
+<label class="w3">자랑할 점·조건(선택)<textarea id="bsN" rows="3" placeholder="예: 마을 앞 버스 정류장, 마당 넓음, 2년 이상 임대 희망"></textarea></label>
+</div>
+<button type="button" class="bjbtn p" id="bsGo">소개서 만들기</button><button type="button" class="bjbtn" id="bsPr">인쇄·PDF 저장</button>
+<div id="bjSheet" aria-live="polite"></div>
+</div></section>
+
+<section class="s" id="newbiz" style="background:#fff"><div class="w"><h2>빈집에서 열리는 새 일거리</h2>
+<p class="lead">빈집이 늘면서 소유자를 대신해 관리·운영을 돕는 일이 새 업종으로 자리 잡고 있습니다. 정부도 소유자 대신 빈 건축물의 관리·운영·매각을 돕는 「빈 건축물 관리업」을 새 부동산 서비스 업종으로 도입하겠다고 밝혔습니다(제도 세부는 확정 전).</p>
+<div style="overflow-x:auto"><table class="bjtab" style="min-width:680px"><thead><tr><th scope="col">일거리</th><th scope="col">하는 일</th><th scope="col">먼저 확인할 것</th></tr></thead><tbody>
+<tr><th scope="row">빈집 관리 대행</th><td>정기 방문·환기·사진 보고·우편물 정리</td><td>「빈 건축물 관리업」 제도 시행 여부와 요건</td></tr>
+<tr><th scope="row">안전 점검 보조</th><td>지붕·누수·전기 점검 기록, 위험 빈집 신고 안내</td><td>전기·가스 등 자격이 필요한 점검은 자격자에게</td></tr>
+<tr><th scope="row">빈집재생민박 위탁 운영</th><td>예약·청소·손님 응대를 소유자 대신</td><td>2027년 10월 시행 제도 요건, 요금 신고·준수 의무</td></tr>
+<tr><th scope="row">셰어하우스·소형 임대 운영</th><td>입주자 모집 보조·관리·수선 연결</td><td>임대차 중개는 공인중개사 업무</td></tr>
+<tr><th scope="row">마을·사회적기업 빈집 사업</th><td>빈집을 모아 공유 공간·숙소·주거로 재생</td><td>농어촌 빈집 특별법상 사업시행자 지정, 지자체 공모</td></tr>
+<tr><th scope="row">지자체 계획·조사 지원</th><td>빈집 정비계획 초안, 활용안 정리, 설명회 자료</td><td>용역 발주 방식·조달 등록</td></tr>
+</tbody></table></div>
+<p class="note">관련 상품: <a href="https://www.gipax.kr/pay/#BJ-OWNER">소유자 설득 자료 세트</a> · <a href="https://www.gipax.kr/pay/#BJ-STAY">빈집재생민박 준비 키트</a> · <a href="https://www.gipax.kr/pay/#BJ-PLAN">빈집 재생 사업계획서 초안</a></p>
+</div></section>
+
+<script>(function(){var D=document,$=function(i){return D.getElementById(i)},ls={g:function(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}},s:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* 7단계 동행표 */
+var R=[['권리 정리','등기부등본으로 소유자 확인, 상속 등기, 공동 상속인 합의','#tool'],['상태 확인','지붕·구조·전기·수도·석면 지붕 점검, 사진 기록','#tool'],['갈 길 정하기','고쳐 쓰기·팔기·헐기 세 갈래 비교','#three'],['돈 계산하기','공사비·매출·나눔 비율로 회수 기간 계산','#calc'],['지원 사업 확인','시·군·구 철거·수리 지원 공고와 의무 조건 확인','https://www.gipax.kr/pay/#BJ-GRANT'],['계약·준비','장기 임대 조항 정리 또는 소개서로 공인중개사 상담','#sheet'],['운영·관리','빈집 장부로 달마다 돈·상태 기록','#ledger']],K='gip-bj-road',S=ls.g(K,{});
+$('bjRoad').innerHTML=R.map(function(r,i){return '<li><input type="checkbox" id="bjr'+i+'"'+(S[i]?' checked':'')+' aria-label="'+(i+1)+'단계 '+r[0]+' 끝냄"><div><b>'+(i+1)+'. '+r[0]+'</b><span>'+r[1]+' · <a href="'+r[2]+'">바로 가기</a></span></div></li>'}).join('');
+function rd(){var n=R.filter(function(r,i){return S[i]}).length;$('bjRb').style.width=(n/R.length*100)+'%';$('bjRt').textContent=n===R.length?'7단계를 모두 끝냈습니다.':n+' / 7단계 끝냄 · 다음: '+R.find(function(r,i){return !S[i]})[0]}
+$('bjRoad').addEventListener('change',function(e){var i=+e.target.id.slice(3);S[i]=e.target.checked;ls.s(K,S);rd()});rd();
+/* 장부 */
+var LK='gip-bj-ledger',L=ls.g(LK,[]);var d=new Date();$('bjLd').value=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');
+function won(n){return Math.round(n).toLocaleString('ko-KR')+'원'}
+function lr(){var inS=0,outS=0;$('bjLrows').innerHTML=L.map(function(x,i){if(x.t==='in')inS+=x.a;else outS+=x.a;return '<tr><td>'+esc(x.d)+'</td><td>'+esc(x.k)+'</td><td style="text-align:right">'+(x.t==='in'?won(x.a):'')+'</td><td style="text-align:right">'+(x.t==='out'?won(x.a):'')+'</td><td>'+esc(x.m)+'</td><td><button type="button" class="bjbtn" style="min-height:32px;margin:0;padding:0 10px" data-del="'+i+'" aria-label="'+esc(x.d+' '+x.k)+' 삭제">삭제</button></td></tr>'}).join('')||'<tr><td colspan="6">아직 적은 내용이 없습니다.</td></tr>';
+ $('bjLin').textContent='들어온 돈 '+won(inS);$('bjLout').textContent='나간 돈 '+won(outS);$('bjLnet').textContent='차이 '+won(inS-outS)}
+$('bjLadd').addEventListener('click',function(){var a=+$('bjLa').value;if(!a||a<0){$('bjLa').focus();return}L.push({d:$('bjLd').value,k:$('bjLk').value,a:a,t:$('bjLt').value,m:$('bjLm').value.trim()});L.sort(function(x,y){return x.d<y.d?-1:1});ls.s(LK,L);$('bjLa').value='';$('bjLm').value='';lr()});
+$('bjLrows').addEventListener('click',function(e){var b=e.target.closest('[data-del]');if(!b)return;L.splice(+b.dataset.del,1);ls.s(LK,L);lr()});
+$('bjLclr').addEventListener('click',function(){if(!L.length)return;L=[];ls.s(LK,L);lr()});
+$('bjLcsv').addEventListener('click',function(){var c='\ufeff날짜,항목,들어온 돈,나간 돈,메모\n'+L.map(function(x){return [x.d,x.k,x.t==='in'?x.a:'',x.t==='out'?x.a:'','"'+String(x.m).replace(/"/g,'""')+'"'].join(',')}).join('\n');var u=URL.createObjectURL(new Blob([c],{type:'text/csv'}));var a=D.createElement('a');a.href=u;a.download='빈집장부.csv';D.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)});lr();
+/* 소개서 */
+function sh(){var v=function(i){return $(i).value.trim()};var rows=[['집이 있는 곳',v('bsA')||'-'],['집 종류',v('bsT')],['지은 해',v('bsY')?v('bsY')+'년(대략)':'-'],['대지 / 건물 면적',(v('bsL')||'-')+'㎡ / '+(v('bsB')||'-')+'㎡'],['비어 있은 기간',v('bsE')],['상태',v('bsC')],['원하는 방향',v('bsW')],['권리 상태',v('bsR')],['자랑할 점·조건',v('bsN')||'-']];
+ $('bjSheet').innerHTML='<h3>빈집 소개서</h3><table class="bjtab"><tbody>'+rows.map(function(r){return '<tr><th scope="row" style="width:32%">'+r[0]+'</th><td>'+esc(r[1])+'</td></tr>'}).join('')+'</tbody></table><p class="note">작성일 '+new Date().toLocaleDateString('ko-KR')+' · 소유자가 공인중개사·지자체 빈집 담당·빈집애에 직접 내는 자료입니다. 연락처는 직접 적어 주세요: ______________________</p>';$('bjSheet').classList.add('on')}
+$('bsGo').addEventListener('click',sh);$('bsPr').addEventListener('click',function(){if(!$('bjSheet').classList.contains('on'))sh();D.body.classList.add('bj-pr');setTimeout(function(){window.print();D.body.classList.remove('bj-pr')},50)});
+})();</script>
 <section class="s" id="how"><div class="w">
   <h2>쓰는 법 3단계</h2>
-  <div class="g3"><div class="card"><b>1. 진단하기</b><p class="note">6개 영역 30문항으로 막힌 곳과 갈 길을 찾습니다.</p></div><div class="card"><b>2. 계산하기</b><p class="note">고쳐서 빌려줄 때 공사비 회수 기간과 소유자·운영자 몫을 미리 계산합니다.</p></div><div class="card"><b>3. 실행하기</b><p class="note">지원금 신청, 장기 임대 계약 준비, 민박 준비, 매각·철거 중 고른 길을 키트로 진행합니다.</p></div></div>
+  <div class="g3"><div class="card"><b>1. 진단하기</b><p class="note">30문항으로 막힌 곳을 찾고, 고쳐 쓰기·팔기·헐기 세 갈래를 비교합니다.</p></div><div class="card"><b>2. 계산하고 기록하기</b><p class="note">수익 나눔 계산기로 회수 기간을 보고, 빈집 장부에 달마다 돈을 적습니다.</p></div><div class="card"><b>3. 실행하기</b><p class="note">7단계 동행표를 따라 지원금 신청, 장기 임대 준비, 소개서로 공인중개사 상담까지 이어 갑니다.</p></div></div>
 </div></section>
 <section class="s" id="shop" style="background:#fff"><div class="w">
   <h2>더 편하게 쓰는 상품</h2>
