@@ -62,7 +62,7 @@ h2{font-size:22px;margin:4px 0 6px}.lead{color:var(--sub);margin:0 0 14px}
 .svc{background:#fff;border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:14px;padding:16px}
 .svc h3{margin:0 0 4px;font-size:18px}.svc .from{font-size:12px;font-weight:800;color:var(--coral)}
 .svc p{margin:6px 0;font-size:15px}.svc .act{display:flex;flex-wrap:wrap;gap:6px}
-.svc.live{border-left-color:var(--mint)}
+.svc.live{border-left-color:var(--mint)}.soon{background:#fff;border:1px dashed #9DB2D6;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}.soon b{font-size:16px}.soon p{margin:0;font-size:14px;color:var(--sub)}.soon .meta{font-size:12.5px;color:var(--sub)}.soon .pri{color:var(--gold);letter-spacing:1px}.tagw{display:inline-block;font-size:11px;font-weight:900;background:#FFF4CC;color:#7A5A00;border-radius:999px;padding:1px 8px;align-self:flex-start}
 label.f{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
 input.f,select.f,textarea.f{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
 textarea.f{min-height:110px}
@@ -85,12 +85,13 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <h1>필요한 지원, <em>한 앱</em>에서 찾고 바로 쓰세요</h1>
   <p>지원금·창업·AI 자동화·세무·부동산·시니어까지 GIP 패밀리 홈을 한곳에 모았습니다. 가입 없이 무료 상품부터 쓰고, 휴대폰 홈 화면에 설치해 두세요.</p>
   <div class="sbox" role="search"><input id="q" type="search" placeholder="예) 정책자금, 상가 공실, 부모님, 경매, 채용 공고" aria-label="홈·상품 검색"><button class="pill g" id="qBtn" type="button">찾기</button></div>
-  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span></div>
+  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span><span>곧 열리는 홈 <b id="stN">-</b>곳 · 목표 <b>120</b>곳</span></div>
 </div></div>
 <nav class="tabs" aria-label="앱 메뉴"><div class="w" role="tablist">
   <button role="tab" data-t="rec" aria-selected="true">맞춤 추천</button>
   <button role="tab" data-t="all" aria-selected="false">전체 홈</button>
   <button role="tab" data-t="new" aria-selected="false">새 서비스 10</button>
+  <button role="tab" data-t="soon" aria-selected="false">곧 열리는 56</button>
   <button role="tab" data-t="rev" aria-selected="false">사장님 후기 노트</button>
   <button role="tab" data-t="me" aria-selected="false">내 메뉴</button>
 </div></nav>
@@ -140,6 +141,23 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
     <label class="f" for="j_msg">소개(분야·지역·경력)</label><textarea class="f" id="j_msg" name="소개"></textarea>
     <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="j_ok"> <span>[필수] 신청 검토와 연락을 위해 이름·연락처·소개를 수집하고, 검토 후 1년 보관 뒤 파기합니다. 내용은 무료 전송 서비스(FormSubmit)를 거쳐 GIP 메일함으로 전달됩니다.</span></label>
     <button class="go" type="submit" style="border:0">신청하기</button> <span id="j_res" role="status"></span>
+   </form>
+  </div>
+</div></section>
+
+<section class="pane" id="p-soon" hidden><div class="w">
+  <h2>곧 열리는 홈 56 — 120개 목표</h2>
+  <p class="lead">아직 만들지 않은, 준비 중인 서비스입니다. 필요한 서비스에 '관심 등록'을 눌러 주세요. 관심이 많은 순서대로 먼저 열고, 열리면 가장 먼저 알려 드립니다.</p>
+  <div class="chips" id="soonChips"></div>
+  <div class="g3" id="soonList"></div>
+  <div class="card" id="soonForm" style="margin-top:16px" hidden>
+   <h3 style="margin:0 0 4px">관심 등록 — <span id="sf_name"></span></h3>
+   <form id="intForm" novalidate>
+    <input type="hidden" name="서비스" id="sf_val">
+    <div class="g2"><div><label class="f" for="i_name">이름·회사명</label><input class="f" id="i_name" name="이름" required></div><div><label class="f" for="i_ct">연락처(전화 또는 이메일)</label><input class="f" id="i_ct" name="연락처" required></div></div>
+    <label class="f" for="i_msg">바라는 점(선택)</label><textarea class="f" id="i_msg" name="바라는 점" style="min-height:70px"></textarea>
+    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="i_ok"> <span>[필수] 서비스 오픈 안내를 위해 이름·연락처를 수집하고, 안내 후 1년 보관 뒤 파기합니다. 내용은 FormSubmit을 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+    <button class="go" type="submit" style="border:0">관심 등록</button> <span id="i_res" role="status"></span>
    </form>
   </div>
 </div></section>
@@ -200,7 +218,11 @@ function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<di
 var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
 function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
  sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
-var curCat='',curQ='';
+var curCat='',curQ='',PL=null,soonCat='';
+function soon(){if(!PL)return;var mine=ST.int||[];q('soonChips').innerHTML='<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
+ var r=PL.plans.filter(function(p){return !soonCat||p.c===soonCat}).sort(function(a,b){return b.s-a.s});
+ q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p><span class="meta">수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act"><button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
+D.addEventListener('click',function(e){var c=e.target.closest('[data-sc]');if(c){soonCat=c.dataset.sc;soon();return}var b=e.target.closest('[data-int]');if(b){q('sf_name').textContent=b.dataset.int;q('sf_val').value=b.dataset.int;q('soonForm').hidden=false;q('soonForm').scrollIntoView({behavior:'smooth',block:'center'});q('i_name').focus({preventScroll:true})}});
 function all(){var s=curQ.toLowerCase(),r=DATA.homes.filter(function(h){if(curCat&&h.c!==curCat)return false;if(!s)return true;return (h.n+' '+h.en+' '+h.d+' '+h.kw+' '+h.ps.map(function(p){return p.n}).join(' ')).toLowerCase().indexOf(s)>=0});
  q('allLead').textContent=(s?'"'+curQ+'" 검색 결과 ':'')+r.length+'곳'+(curCat?' · '+CAT[curCat]:'');list('allList',r,'찾는 홈이 없습니다. 다른 말로 찾아보거나 02-783-3114로 물어보세요.')}
 function me(){var by={};DATA.homes.forEach(function(h){by[h.n]=h});list('favList',ST.fav.map(function(n){return by[n]}).filter(Boolean),'☆를 눌러 자주 쓰는 홈을 담으세요.');list('recentList',ST.recent.map(function(n){return by[n]}).filter(Boolean).slice(0,6),'아직 열어 본 홈이 없습니다.');
@@ -219,7 +241,7 @@ var SVC=[
 ['live','퉁둔 리스크 관리','덤 · 거래처 위험 점검','새 거래처의 사기·미수금 위험을 미리 점검합니다.',[['받을돈 지킴이','https://www.gipax.kr/baddon/'],['GIP 보안관','https://gipguard.kr/']]]];
 function svc(){q('svcList').innerHTML=SVC.map(function(s){return '<div class="svc'+(s[0]==='live'?' live':'')+'"><span class="from">배운 곳: '+esc(s[1])+'</span><h3>'+esc(s[2])+'</h3><p>'+esc(s[3])+'</p><div class="act">'+s[4].map(function(a,i){var h=a[1];return /^#/.test(h)?'<a class="go'+(i?' lt':'')+'" href="'+h+'" data-tab="'+h.slice(1)+'">'+esc(a[0])+'</a>':'<a class="go'+(i?' lt':'')+'" href="'+esc(out(h))+'">'+esc(a[0])+'</a>'}).join('')+'</div></div>'}).join('')}
 function tab(t){if(t==='join'){t='new';setTimeout(function(){q('joinCard').scrollIntoView({behavior:'smooth'})},50)}
- [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','rev','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='me')me();if(t==='all')all()}
+ [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','soon','rev','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='soon')soon();if(t==='me')me();if(t==='all')all()}
 D.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);return}
  var tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();tab(tb.dataset.tab);window.scrollTo({top:q('p-rec').offsetTop-60,behavior:'smooth'});return}
  var f=e.target.closest('[data-fav]');if(f){var n=f.dataset.fav,i=ST.fav.indexOf(n);if(i>=0)ST.fav.splice(i,1);else ST.fav.push(n);save();[].forEach.call(D.querySelectorAll('[data-fav]'),function(x){if(x.dataset.fav===n)x.setAttribute('aria-pressed',i<0)});if(!q('p-me').hidden)me();return}
@@ -235,6 +257,7 @@ function send(form,res,ok,extra,done){form.addEventListener('submit',function(e)
  var fd={};[].forEach.call(form.elements,function(x){if(x.name)fd[x.name]=x.value});Object.assign(fd,extra());r.className='';r.textContent='보내는 중…';
  fetch('https://formsubmit.co/ajax/chochanwoo7114@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(){r.className='ok';r.textContent='접수됐습니다. 고맙습니다.';done&&done(fd);form.reset()}).catch(function(){r.className='err';r.textContent='전송이 안 됐습니다. 02-783-3114로 알려 주세요.'})})}
 send(q('joinForm'),'j_res','j_ok',function(){return{_subject:'[GIP 슈퍼앱] 판매자·전문가·파트너 신청',_template:'table',_captcha:'false',경로:'gipax.kr/app',추천코드:REF}});
+send(q('intForm'),'i_res','i_ok',function(){return{_subject:'[GIP 슈퍼앱] 곧 열리는 홈 관심 등록 — '+q('sf_val').value,_template:'table',_captcha:'false',경로:'gipax.kr/app',추천코드:REF}},function(fd){ST.int=(ST.int||[]).concat([fd['서비스']]);save();soon()});
 send(q('revForm'),'r_res','r_ok',function(){return{_subject:'[GIP 슈퍼앱] 사장님 후기 노트',_template:'table',_captcha:'false',경로:'gipax.kr/app'}},function(fd){ST.rev.push({h:fd['홈'],s:fd['만족도'],t:fd['후기']});save()});
 function sh(){var u='https://www.gipax.kr/app/'+(REF?'?ref='+encodeURIComponent(REF):''),t='GIP 슈퍼앱 — 지원금·창업·AI·세무·부동산 지원을 한 앱에서';if(navigator.share){navigator.share({title:'GIP 슈퍼앱',text:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(t+' '+u);alert('링크를 복사했습니다.')}catch(e){prompt('이 주소를 복사하세요',u)}}}
 q('shareBtn').addEventListener('click',sh);q('shareBtn2').addEventListener('click',sh);
@@ -244,7 +267,8 @@ q('clearMe').addEventListener('click',function(){ST.fav=[];ST.recent=[];ST.cat={
 function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h.ps.length;f+=h.ps.filter(function(x){return x.f}).length});q('stH').textContent=d.homes.length;q('stF').textContent=f;q('stP').textContent=p;
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
- chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','rev','me','join'].indexOf(h)>=0)tab(h)}
+ chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','me','join'].indexOf(h)>=0)tab(h)}
+fetch('plans.json?v=1').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length}).catch(function(){});
 fetch('homes.json?v=1').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 })();
