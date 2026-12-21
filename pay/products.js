@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,14 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'landplan', brand: '땅 개발 소식 확인소 · 정부 개발 계획 확인', home: 'https://www.gipax.kr/landplan/',
+      note: '교육·정리용 자료입니다. 부동산 중개·투자 자문·가치 평가를 하지 않으며 개발이나 수익을 약속하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 정리는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'PLAN-TRACK', name: "정부 개발 계획 추적표", price: 33000, desc: "철도망·택지·국가산단·그린벨트 해제 사업을 지역별로 정리하고 단계·원문 링크·다음 절차를 적은 엑셀. 분기마다 갱신본을 받는 방법 안내.(30,000원 + 부가세)" },
+        { id: 'PLAN-LAND', name: "땅 사기 전 점검 키트", price: 33000, desc: "토지이음 읽는 법, 용도지역·허가구역·맹지·지분 확인 순서, 보상 기준과 개발이익 배제 설명, 기획부동산 판별표(한글·PDF).(30,000원 + 부가세)" },
+        { id: 'PLAN-REPORT', name: "우리 지역 개발 계획 맞춤 정리", price: 54890, desc: "관심 시·군·필지를 알려 주시면 해당 지역에 걸린 정부·지자체 계획과 단계, 확인할 규제, 원문 링크를 엑셀·PDF로 정리해 드립니다(자료 받은 뒤 5영업일). 가치 평가·추천은 하지 않습니다.(49,900원 + 부가세)" }
       ] },
     { id: 'auction', brand: '경공매 최저가 내비 · 온비드 공매·법원 경매 공부', home: 'https://www.gipax.kr/auction/',
       note: '교육·정리용 자료입니다. 부동산 중개·입찰 대리·법률 대리·투자 자문을 하지 않으며 낙찰·수익을 약속하지 않습니다.',
