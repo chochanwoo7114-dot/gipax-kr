@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,14 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'npl', brand: '부실채권 바로 알기 · 경매·공매 공부', home: 'https://www.gipax.kr/npl/',
+      note: '교육용 서식·보고서 상품입니다. 투자 자문·부동산 중개·채권 매매를 하지 않으며 수익을 약속하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 실행표는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'NPL-KIT', name: "경매·공매 첫걸음 권리분석 점검표", price: 33000, desc: "등기부·매각물건명세서 읽는 법, 말소기준권리·임차인 확인 순서, 입찰 전 현장 점검표, 낙찰 뒤 비용 계산 엑셀(한글·엑셀).(30,000원 + 부가세)" },
+        { id: 'NPL-MAP', name: "부실채권 시장 지도 보고서", price: 33000, desc: "금융기관·전업사별 공개 자료 정리, 경매 물건의 채권자 이름으로 NPL 물건 알아보는 법, 공식 정보 경로 모음(PDF). 특정 물건 추천은 없습니다.(30,000원 + 부가세)" },
+        { id: 'NPL-PLAN', name: "경매·공매 공부 맞춤 실행표", price: 54890, desc: "지역·예산·목적(실거주·사업장)을 알려 주시면 공부 순서, 확인할 공식 사이트, 주의할 권리관계, 주별 실행표(엑셀·PDF)로 정리해 드립니다.(49,900원 + 부가세)" }
       ] },
     { id: 'landpension', brand: '잠든 땅 연금 · 땅을 연금·보상·임대료로', home: 'https://www.gipax.kr/landpension/',
       note: '땅 제도 안내 서식·맞춤 실행표 상품입니다. 부동산 중개·매매 권유·법률 대리를 하지 않습니다.',
