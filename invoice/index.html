@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대금 흐름 관리 — 받을 돈은 늦고 줄 돈은 먼저 나갈 때 묶인 돈을 계산합니다 | GIP</title>
+<meta name="description" content="중소기업·소상공인 사장님을 위한 무료 대금 흐름 계산기. 받는 날·주는 날·재고 기간을 넣으면 거래 조건 때문에 묶인 돈과, 입금일을 당기고 지급일을 조정하면 풀리는 돈을 계산하고 거래처에 보낼 협의 문안까지 만들어 드립니다.">
+<link rel="canonical" href="https://www.gipax.kr/invoice/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="대금 흐름 관리 — 거래 조건에 묶인 돈을 계산합니다">
+<meta property="og:description" content="받는 날·주는 날만 넣으면 묶인 돈과 풀 수 있는 돈, 조기 입금 할인의 실제 비용을 계산합니다. 입력한 숫자는 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/invoice/og.png">
+<meta property="og:url" content="https://www.gipax.kr/invoice/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<link rel="apple-touch-icon" href="mark-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "대금 흐름 관리 PAY FLOW", "url": "https://www.gipax.kr/invoice/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+#chart svg{width:100%;height:auto;display:block}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.kpi div{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--sub)}
+.alert{background:#FFF7ED;border:1px solid #FED7AA;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0}
+textarea{font:inherit;width:100%;border:1px solid #B8C6D3;border-radius:10px;padding:10px;min-height:200px;color:var(--ink);background:#fff}
+.chk{display:flex;gap:8px;align-items:center;font-weight:600;font-size:15px;margin:4px 0 12px}.chk input{width:auto}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}}
+@media(max-width:600px){.row2,.row3{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}}
+h1,h2,h3,.verdict{word-break:keep-all}
+
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="대금 흐름 관리 마크" width="40" height="40"><span><b>대금 흐름 관리</b><small>PAY FLOW</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>받을 돈은 늦고 줄 돈은 먼저 나갑니다.<br>거래 조건에 묶인 돈부터 계산하세요</h1>
+  <p>납품하고 두세 달 뒤에 들어오는 돈, 자재 받자마자 나가는 돈. 그 사이에 묶인 돈이 얼마인지, 입금일을 며칠 당기고 지급일을 며칠 조정하면 얼마가 풀리는지 바로 계산하고 거래처에 보낼 협의 문안까지 만들어 드립니다.</p>
+  <a class="btn" href="#tool">무료로 묶인 돈 계산하기 →</a><a class="btn ghost" href="#shop">매달 거래처 점검 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 숫자는 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 대금 흐름 계산기</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 사장님 회사 숫자로 바꾸면 오른쪽 결과가 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <div class="row2">
+        <div><label class="f" for="sales">한 달 매출(원)</label><input id="sales" inputmode="numeric" value="100,000,000"></div>
+        <div><label class="f" for="buy">한 달 매입·외주비(원)</label><input id="buy" inputmode="numeric" value="60,000,000"></div>
+      </div>
+      <div class="row3">
+        <div><label class="f" for="dso">납품 후 입금까지(일)</label><input id="dso" inputmode="numeric" value="75"></div>
+        <div><label class="f" for="dio">재고로 머무는 날(일)</label><input id="dio" inputmode="numeric" value="20"></div>
+        <div><label class="f" for="dpo">입고 후 지급까지(일)</label><input id="dpo" inputmode="numeric" value="30"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="pull">입금일을 당길 목표(일)</label><input id="pull" inputmode="numeric" value="15"></div>
+        <div><label class="f" for="push">지급일을 조정할 목표(일)</label><input id="push" inputmode="numeric" value="15"></div>
+      </div>
+      <label class="chk"><input type="checkbox" id="sub" checked> 원청에서 일을 받아 납품하는 하도급 거래가 있습니다</label>
+      <p style="font-weight:800;margin:6px 0">조기 입금 할인, 해 줘도 될까?</p>
+      <div class="row3">
+        <div><label class="f" for="disc">할인율(%)</label><input id="disc" inputmode="decimal" value="1"></div>
+        <div><label class="f" for="early">며칠 빨리 받나(일)</label><input id="early" inputmode="numeric" value="30"></div>
+        <div><label class="f" for="rate">우리 대출 금리(연 %)</label><input id="rate" inputmode="decimal" value="6.5"></div>
+      </div>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpi">
+        <div><span>돈이 묶이는 기간</span><b id="kCcc"></b></div>
+        <div><span>거래 조건에 묶인 돈</span><b id="kLock"></b></div>
+        <div><span>입금일을 당기면 풀리는 돈</span><b id="kPull"></b></div>
+        <div><span>지급일을 조정하면 풀리는 돈</span><b id="kPush"></b></div>
+      </div>
+      <div id="discOut" class="alert"></div>
+      <div id="subOut"></div>
+      <div class="next" id="steps"></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pr" type="button">인쇄·PDF 저장</button></p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3 style="margin:0 0 8px">거래처에 보낼 협의 문안 만들기</h3>
+    <div class="row3">
+      <div><label class="f" for="kind">문안 종류</label><select id="kind"><option value="pull">입금일 앞당기기 요청</option><option value="push">지급일 조정 요청</option><option value="disc">조기 입금 할인 제안</option></select></div>
+      <div><label class="f" for="me">우리 회사 이름</label><input id="me" value="○○산업"></div>
+      <div><label class="f" for="you">거래처 이름</label><input id="you" value="△△상사"></div>
+    </div>
+    <textarea id="letter" aria-label="협의 문안"></textarea>
+    <p><button class="add" id="cp" type="button">문안 복사</button> <span class="note" id="cpmsg"></span></p>
+  </div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid3"><div class="card"><b>1. 매출·매입과 날짜 넣기</b><p class="note">한 달 매출과 매입·외주비, 납품 후 입금까지 걸리는 날, 재고로 머무는 날, 입고 후 지급까지의 날을 넣습니다. 거래처마다 다르면 금액이 큰 거래처 기준으로 넣으세요.</p></div><div class="card"><b>2. 묶인 돈과 풀 수 있는 돈 확인</b><p class="note">거래 조건 때문에 통장 밖에 묶여 있는 돈과, 입금일을 당기고 지급일을 조정했을 때 풀리는 돈이 계산됩니다. 조기 입금 할인이 대출보다 싼지도 함께 비교합니다.</p></div><div class="card"><b>3. 협의 문안 보내기</b><p class="note">입금일 앞당기기·지급일 조정·조기 입금 할인 중 필요한 문안을 골라 거래처 이름을 넣고 복사해 메일이나 메시지로 보냅니다.</p></div></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 계산기는 계속 무료입니다. 거래처가 많아 매달 다시 계산하기 어렵거나, 거래처별로 정리된 자료가 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod"><div class="card free"><h3>무료 대금 흐름 계산기</h3><div class="price">0원</div><p class="note">이 페이지의 계산기 · 협의 문안 3종 · 엑셀 내려받기 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div><div class="card"><h3>대금 흐름 월 점검권</h3><div class="price">10,890원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 거래처별 입금·지급 날짜를 다시 계산해 묶인 돈의 변화를 알려 드리고, 입금 예정일이 지난 건은 알림 메일을 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#INV-MONTH">신청하기</a></div><div class="card"><h3>거래처별 대금 조건 정리표</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">거래처(최대 20곳)의 결제 조건을 한 표로 정리하고, 묶인 돈이 큰 순서대로 협의 우선순위를 표시한 자료(PDF·엑셀)를 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#INV-REPORT">신청하기</a></div></div><div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">대금 조건 협의 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">거래처별 협의 순서와 일정, 상황별 문안, 지급일을 한 달 두 번으로 모으는 지급 정리표까지 회사 숫자에 맞춰 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#INV-PLAN">신청하기</a></div>
+  <p class="note">대출 중개·투자 권유·법률 대리는 하지 않습니다. 계산은 입력한 숫자에 따른 추정이며 실제와 다를 수 있습니다. 하도급 분쟁 등 법률 판단이 필요하면 공정거래 상담 창구나 변호사와 상의하세요.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 숫자가 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다.</p></details><details><summary>묶인 돈은 어떻게 계산하나요?</summary><p>받을 돈(한 달 매출 ÷ 30 × 입금까지 날)과 재고(한 달 매입 ÷ 30 × 재고 날)를 더하고, 아직 안 준 돈(한 달 매입 ÷ 30 × 지급까지 날)을 뺀 값입니다. 하루 평균으로 본 어림값이라 실제 장부와 차이가 날 수 있습니다.</p></details><details><summary>지급일을 늦추면 거래처와 관계가 나빠지지 않나요?</summary><p>일방적으로 늦추면 신용을 잃습니다. 지급일을 한 달 두 번(예: 10일·25일)으로 모아 예측 가능하게 만들고, 대신 약속한 날에는 반드시 지급하겠다고 제안하는 방식이 무난합니다. 하도급 거래에서 대금을 주는 쪽이라면 법이 정한 지급 기한을 먼저 확인하세요.</p></details><details><summary>하도급 거래에서 대금이 너무 늦게 들어와요.</summary><p>하도급법은 원사업자가 목적물을 받은 날부터 60일 안에 하도급대금을 지급하도록 정하고 있고, 늦으면 지연이자가 붙습니다. 계약서·납품 수령증을 챙겨 두고, 구체적인 판단은 공정거래위원회·한국공정거래조정원 상담이나 변호사에게 받으세요. 이 페이지는 정보 안내만 합니다.</p></details>
+</div></section>
+
+<section class="s" id="nexthomes"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/baddon/">받을돈 지킴이</a> — 입금이 늦어진 외상값의 시효와 독촉 순서 정리</li><li><a href="https://www.gipax.kr/cashflow/">13주 자금표</a> — 풀린 돈과 남은 부족분을 주 단위로 미리 보기</li><li><a href="https://www.gipax.kr/margin/">남는장사</a> — 원자재값이 올라도 납품단가를 지키는 연동 계산·문안</li><li><a href="https://policyfund.co.kr/">정책자금</a> — 그래도 모자라면 정책자금·보증을 마지막에 점검</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  대금 흐름 관리 PAY FLOW · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/">중소기업 지원 포털 100개 분야 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+  var D=document,$=function(i){return D.getElementById(i)};
+  var KEY='gip-payflow-v1',IDS=['sales','buy','dso','dio','dpo','pull','push','disc','early','rate','me','you','kind'];
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v||'').replace(/[^0-9.\-]/g,'');return v?parseFloat(v):0};
+  var man=function(n){var a=Math.abs(n),s=n<0?'-':'',e=Math.floor(a/1e8),m=Math.round((a%1e8)/1e4);if(m>=10000){e++;m=0}return s+(e?e+'억'+(m?' '+m.toLocaleString('ko-KR')+'만':'')+'원':m.toLocaleString('ko-KR')+'만원')};
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+  function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+  function calc(){
+    var s=num($('sales').value),b=num($('buy').value),dso=num($('dso').value),dio=num($('dio').value),dpo=num($('dpo').value);
+    var pull=Math.min(num($('pull').value),dso),push=num($('push').value);
+    var ar=s/30*dso,inv=b/30*dio,ap=b/30*dpo,lock=ar+inv-ap;
+    var d=num($('disc').value)/100,ed=num($('early').value),r=num($('rate').value);
+    var apr=(d>0&&d<1&&ed>0)?d/(1-d)*365/ed*100:0;
+    return {s:s,b:b,dso:dso,dio:dio,dpo:dpo,ccc:dso+dio-dpo,lock:lock,fPull:s/30*pull,fPush:b/30*push,pull:pull,push:push,d:d*100,ed:ed,r:r,apr:apr,sub:$('sub').checked};
+  }
+  function letter(c){
+    var me=$('me').value||'○○산업',you=$('you').value||'△△상사',k=$('kind').value;
+    if(k==='pull')return you+' 담당자님께\n\n늘 거래해 주셔서 감사합니다. '+me+'입니다.\n현재 납품 후 대금 입금까지 약 '+c.dso+'일이 걸리고 있어, 자재 대금을 먼저 치르는 저희로서는 자금 부담이 커지고 있습니다.\n앞으로 입금일을 '+Math.max(c.dso-c.pull,0)+'일 안쪽으로 앞당겨 주실 수 있는지 검토를 부탁드립니다.\n어려우시면 납품분을 나누어 일부라도 먼저 정산하는 방법도 좋습니다.\n세금계산서 발행일과 검수 일정은 요청하시는 대로 맞추겠습니다.\n\n'+me+' 드림';
+    if(k==='push')return you+' 담당자님께\n\n늘 좋은 자재를 공급해 주셔서 감사합니다. '+me+'입니다.\n저희 쪽 입금 주기가 길어져 지급 일정을 정리하고 있습니다.\n현재 입고 후 '+c.dpo+'일인 지급일을 '+(c.dpo+c.push)+'일로 조정할 수 있을지 협의를 요청드립니다.\n대신 지급은 매월 정해진 날(예: 10일·25일)에 빠짐없이 하겠습니다.\n조정이 어려우시면 일부 금액만이라도 조정 가능한지 알려 주시면 감사하겠습니다.\n\n'+me+' 드림';
+    return you+' 담당자님께\n\n늘 거래해 주셔서 감사합니다. '+me+'입니다.\n대금을 약속일보다 '+c.ed+'일 먼저 입금해 주시면 해당 청구 금액의 '+c.d+'%를 할인해 드리는 조건을 제안드립니다.\n적용을 원하시는 청구 건과 입금 예정일을 알려 주시면 할인된 금액으로 수정 세금계산서를 발행하겠습니다.\n\n'+me+' 드림';
+  }
+  function render(){
+    var c=calc(),total=c.fPull+c.fPush;
+    $('kCcc').textContent=c.ccc+'일';$('kLock').textContent=man(c.lock);$('kPull').textContent=man(c.fPull);$('kPush').textContent=man(c.fPush);
+    $('verdict').textContent=c.lock>0?'거래 조건 때문에 약 '+man(c.lock)+'이 통장 밖에 묶여 있습니다':'거래 조건으로 묶인 돈이 없습니다';
+    $('vsub').textContent='입금일을 '+c.pull+'일 당기고 지급일을 '+c.push+'일 조정하면 약 '+man(total)+'이 풀립니다. 하루 평균으로 계산한 어림값입니다.';
+    var dt;
+    if(!c.apr)dt='할인율과 날짜를 넣으면 조기 입금 할인의 연 환산 비용을 계산합니다.';
+    else dt='조기 입금 할인 '+c.d+'%를 '+c.ed+'일 빨리 받으려고 해 주면 연 환산 약 <b>'+c.apr.toFixed(1)+'%</b>의 비용입니다. '+(c.apr>c.r?'우리 대출 금리('+c.r+'%)보다 비쌉니다. 돈이 급하지 않으면 할인보다 입금일 협의를 먼저 하세요.':'우리 대출 금리('+c.r+'%)보다 쌉니다. 자금이 모자랄 때 쓸 만한 방법입니다.');
+    $('discOut').innerHTML=dt;
+    $('subOut').innerHTML=c.sub&&c.dso>60?'<div class="alert">입금까지 '+c.dso+'일이 걸립니다. 하도급법은 원사업자가 목적물을 받은 날부터 60일 안에 하도급대금을 지급하도록 정하고 있습니다. 계약서·수령증을 확인하고, 판단이 필요하면 공정거래 상담 창구나 변호사와 상의하세요.</div>':'';
+    $('steps').innerHTML='<b>묶인 돈을 푸는 순서</b><ol><li>금액이 큰 거래처부터 입금일 앞당기기 협의(아래 문안)</li><li>지급일을 한 달 두 번으로 모으고 조정 협의</li><li>늦어진 외상값은 시효부터 확인 <a href="https://www.gipax.kr/baddon/">받을돈 지킴이</a></li><li>재고로 머무는 날 줄이기 <a href="https://www.gipax.kr/stock/">재고현금</a></li><li>남는 부족분은 주 단위로 점검 <a href="https://www.gipax.kr/cashflow/">13주 자금표</a></li></ol>';
+    $('letter').value=letter(c);
+    var st={sub:c.sub};IDS.forEach(function(i){st[i]=$(i).value});save(st);
+    window.__payflow=c;
+  }
+  function init(){
+    var st=load();if(st){IDS.forEach(function(i){if(st[i]!=null)$(i).value=st[i]});$('sub').checked=!!st.sub}
+    D.addEventListener('input',function(e){if(e.target.matches('#sales,#buy')){e.target.value=won(num(e.target.value))}if(e.target.id!=='letter')render()});
+    D.addEventListener('change',function(e){if(e.target.id!=='letter')render()});
+    $('pr').onclick=function(){window.print()};
+    $('cp').onclick=function(){var t=$('letter').value;try{navigator.clipboard.writeText(t).then(function(){$('cpmsg').textContent='복사했습니다.'},function(){$('letter').select();$('cpmsg').textContent='Ctrl+C로 복사하세요.'})}catch(x){$('letter').select();$('cpmsg').textContent='Ctrl+C로 복사하세요.'}};
+    $('dl').onclick=function(){var c=window.__payflow,L=[['항목','값'],['한 달 매출',c.s],['한 달 매입',c.b],['입금까지(일)',c.dso],['재고(일)',c.dio],['지급까지(일)',c.dpo],['돈이 묶이는 기간(일)',c.ccc],['묶인 돈',Math.round(c.lock)],['입금일 당기면 풀리는 돈',Math.round(c.fPull)],['지급일 조정하면 풀리는 돈',Math.round(c.fPush)],['조기 입금 할인 연 환산(%)',c.apr.toFixed(1)]];
+      var b=new Blob(['\ufeff'+L.map(function(r){return r.join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download='대금흐름_계산.csv';D.body.appendChild(a);a.click();a.remove()};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>

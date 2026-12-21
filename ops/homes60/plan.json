@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "template": "cashflow/index.html",
  "homes": [
   {
@@ -47,7 +47,7 @@
    "pain": "받을 돈은 늦고 줄 돈은 먼저 나감(납품대금 앞당기기·지급일 조정·대금 지급 정리)",
    "slug": "invoice",
    "url": "https://www.gipax.kr/invoice/",
-   "status": "todo",
+   "status": "live",
    "note": "2026-12-21 합친 홈: 옛 이름 「납품대금 빨리 받기」 외 합친 분야 내용을 함께 담을 것"
   },
   {
@@ -67,7 +67,7 @@
    "pain": "직원 지출이 새고 증빙이 엉망",
    "slug": "spend",
    "url": "https://www.gipax.kr/spend/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 8,
@@ -106,7 +106,7 @@
    "pain": "수입 원자재 값이 환율 따라 출렁",
    "slug": "fx",
    "url": "https://www.gipax.kr/fx/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 12,
