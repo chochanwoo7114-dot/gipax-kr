@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>임대인 장부 — 월세 받는 날과 계약 만료일을 놓치지 않습니다 | GIP</title>
+<meta name="description" content="원룸·빌라·상가를 몇 채 직접 관리하는 개인 임대인을 위한 무료 임대 장부. 호실별 월세·관리비·납부일·계약 만료일을 적으면 안 받은 곳과 6개월 안에 끝나는 계약을 바로 보여 줍니다.">
+<link rel="canonical" href="https://www.gipax.kr/landlord/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="임대인 장부 — 월세 받는 날과 계약 만료일을 놓치지 않습니다">
+<meta property="og:description" content="원룸·빌라·상가를 몇 채 직접 관리하는 개인 임대인을 위한 무료 임대 장부. 호실별 월세·관리비·납부일·계약 만료일을 적으면 안 받은 곳과 6개월 안에 끝나는 계약을 바로 보여 줍니다.">
+<meta property="og:image" content="https://www.gipax.kr/landlord/og.png">
+<meta property="og:url" content="https://www.gipax.kr/landlord/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "임대인 장부 LANDLORD BOOK", "url": "https://www.gipax.kr/landlord/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "몇 채부터 쓸 만한가요?", "acceptedAnswer": {"@type": "Answer", "text": "두세 채만 돼도 납부일과 만료일이 섞이기 쉽습니다. 호실 수 제한은 없습니다."}}, {"@type": "Question", "name": "임대 소득 세금도 계산되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 장부는 받을 돈과 일정을 챙기는 도구입니다. 연간 수입 정리표는 서식 키트에 들어 있고, 세금 신고는 세무사와 확인하세요."}}, {"@type": "Question", "name": "갱신 통지는 언제 해야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "주택과 상가는 법에서 정한 통지 기간이 다릅니다. 만료 6개월 전부터 확인하고, 구체적인 판단은 법률 전문가에게 문의하세요."}}, {"@type": "Question", "name": "입력한 내용은 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안에만 저장되고 서버로 보내지 않습니다. 엑셀로 내려받아 따로 보관하세요."}}]}]}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+#chart svg{width:100%;height:auto;display:block}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr 40px;gap:6px;padding:10px 0;border-bottom:1px solid var(--line)}.items td{border:0;padding:0}.items td:nth-child(1){grid-column:1/3}.items td:nth-child(5){grid-row:1;grid-column:3}.items td:nth-child(4){grid-column:1/3}.row2{grid-template-columns:1fr}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+
+.hero{background:linear-gradient(135deg,#14532D,#166534)}
+.ck{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.ck select{padding:6px 8px;font-size:14px}.ck .m{grid-column:1/3}.ck .m input{padding:6px 8px;font-size:14px}
+.grp h3{margin:16px 0 4px;font-size:18px}
+.out li{margin:4px 0}
+@media(max-width:600px){.ck{grid-template-columns:1fr}.ck .m{grid-column:auto}}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark-192.png" alt="임대인 장부 마크" width="40" height="40"><span><b>임대인 장부</b><small>LANDLORD BOOK</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 도구</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>월세 받는 날, 계약 끝나는 날<br>한 장에서 챙깁니다</h1>
+  <p>호실마다 월세·관리비·납부일·계약 만료일을 적어 두면, 이번 달 아직 안 받은 곳과 6개월 안에 끝나는 계약이 자동으로 모입니다.</p>
+  <a class="btn" href="#tool">무료 임대 장부 쓰기 →</a><a class="btn ghost" href="#shop">상품 보기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 내용은 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 임대인 장부</h2>
+  <p class="lead">예시 두 줄이 들어 있습니다. 내 호실로 고치거나 지우고 새로 추가하세요.</p>
+  <div class="card"><div class="scroll"><table class="items" aria-label="임대 호실 목록"><thead><tr><th>호실·주소</th><th>임차인</th><th class="num">월세(원)</th><th class="num">관리비(원)</th><th>납부일</th><th>계약 만료일</th><th>이번 달</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<button class="add" id="add" type="button">+ 호실 추가</button></div>
+<div class="grid2" style="margin-top:18px"><div class="card" aria-live="polite"><p class="verdict" id="vd"></p><p class="note" id="vs"></p><div class="out" id="due"></div></div>
+<div class="card"><div class="out" id="exp"></div><p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pr" type="button">인쇄·PDF 저장</button></p></div></div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid2" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="card"><b>1. 호실 적기</b><p class="note">호실·임차인·월세·관리비·매월 납부일·계약 만료일을 적습니다.</p></div><div class="card"><b>2. 매달 체크</b><p class="note">월세가 들어오면 이번 달 칸에 받음을 표시합니다. 납부일이 지났는데 안 받은 곳은 바로 표시됩니다.</p></div><div class="card"><b>3. 만료 대비</b><p class="note">6개월 안에 끝나는 계약이 위로 모입니다. 갱신·조건 변경 통지 기간을 놓치지 않게 미리 준비합니다.</p></div></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 도구는 계속 무료입니다. 서식과 정리가 더 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod"><div class="card"><h3>임대인 장부 알림 월 이용권</h3><div class="price">11,000원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 납부일 전날과 계약 만료 6개월·3개월 전에 알림 메일을 보내 드립니다. 자동으로 다시 결제되지 않습니다.(10,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#LL-MONTH">신청하기</a></div><div class="card"><h3>계약 만료·갱신 준비 키트</h3><div class="price">11,000원 <small>(부가세 포함)</small></div><p class="note">갱신·조건 변경 통지 문안, 만료 일정표, 보증금 반환 준비 체크리스트(한글·엑셀).(10,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#LL-RENEW">신청하기</a></div><div class="card"><h3>임대차 관리 서식 키트</h3><div class="price">22,000원 <small>(부가세 포함)</small></div><p class="note">월세 독촉 문안, 수선 요청 접수표, 관리비 정산표, 입·퇴실 점검표, 연간 수입 정리표(엑셀·한글).(20,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#LL-KIT">신청하기</a></div></div>
+  <p class="note" style="margin-top:14px">임대 장부와 서식을 드리는 정보 서비스입니다. 임대차 중개, 법률·세무 대리를 하지 않습니다. 세금 신고는 세무사와 확인하세요.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>몇 채부터 쓸 만한가요?</summary><p>두세 채만 돼도 납부일과 만료일이 섞이기 쉽습니다. 호실 수 제한은 없습니다.</p></details><details><summary>임대 소득 세금도 계산되나요?</summary><p>이 장부는 받을 돈과 일정을 챙기는 도구입니다. 연간 수입 정리표는 서식 키트에 들어 있고, 세금 신고는 세무사와 확인하세요.</p></details><details><summary>갱신 통지는 언제 해야 하나요?</summary><p>주택과 상가는 법에서 정한 통지 기간이 다릅니다. 만료 6개월 전부터 확인하고, 구체적인 판단은 법률 전문가에게 문의하세요.</p></details><details><summary>입력한 내용은 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장되고 서버로 보내지 않습니다. 엑셀로 내려받아 따로 보관하세요.</p></details>
+  <p class="note" style="margin-top:16px">다음 단계: <a href="/binjip/">빈집 이음</a> · <a href="/vacancy/">상가 공실 해소</a> · <a href="/baddon/">받을돈 지킴이</a> · <a href="/tax/">세무도움</a></p>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  임대인 장부 LANDLORD BOOK · GIP-QUANTUM 중소기업·생활 지원 시스템 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://www.gipax.kr/growth/">무료 상품 모두 보기</a>
+</div></footer>
+<script>(function(){var K='gip-landlord',R=[];function q(s){return document.getElementById(s)}
+try{R=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}if(!R)R=[{u:'101호',t:'임차인 A',r:'650000',m:'50000',d:'5',e:'2027-03-31',p:true},{u:'202호',t:'임차인 B',r:'720000',m:'50000',d:'10',e:'2027-08-31',p:false}];
+function save(){try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}}function num(x){return Number(String(x).replace(/[^0-9]/g,''))||0}
+function w(x){return Math.round(x).toLocaleString('ko-KR')+'원'}function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function rows(){q('rows').innerHTML=R.map(function(x,i){return '<tr><td><input data-i="'+i+'" data-f="u" value="'+esc(x.u)+'" aria-label="호실"></td><td><input data-i="'+i+'" data-f="t" value="'+esc(x.t)+'" aria-label="임차인"></td><td><input data-i="'+i+'" data-f="r" inputmode="numeric" value="'+esc(x.r)+'" aria-label="월세"></td><td><input data-i="'+i+'" data-f="m" inputmode="numeric" value="'+esc(x.m)+'" aria-label="관리비"></td><td><input data-i="'+i+'" data-f="d" inputmode="numeric" value="'+esc(x.d)+'" aria-label="납부일(매월 며칠)"></td><td><input type="date" data-i="'+i+'" data-f="e" value="'+esc(x.e)+'" aria-label="계약 만료일"></td><td><label><input type="checkbox" data-i="'+i+'" data-f="p"'+(x.p?' checked':'')+' style="width:auto"> 받음</label></td><td><button class="del" data-del="'+i+'" type="button" aria-label="삭제">×</button></td></tr>'}).join('');
+[].forEach.call(document.querySelectorAll('#rows input'),function(el){el.addEventListener(el.type==='checkbox'?'change':'input',function(){var x=R[el.dataset.i];x[el.dataset.f]=el.type==='checkbox'?el.checked:el.value;save();draw()})});
+[].forEach.call(document.querySelectorAll('[data-del]'),function(b){b.onclick=function(){R.splice(+b.dataset.del,1);save();rows();draw()}})}
+function draw(){var t=0,un=[],ex=[],now=new Date(),day=now.getDate();R.forEach(function(x){t+=num(x.r)+num(x.m);if(!x.p)un.push(x);if(x.e){var d=(new Date(x.e)-now)/864e5;if(d<=180)ex.push([x,Math.ceil(d)])}});
+q('vd').textContent='이번 달 받을 돈 '+w(t);q('vs').textContent=R.length+'개 호실 · 아직 안 받음 '+un.length+'곳';
+q('due').innerHTML=un.length?'<b>이번 달 아직 안 받은 곳</b><ol>'+un.map(function(x){var late=num(x.d)&&day>num(x.d);return '<li>'+esc(x.u)+' '+esc(x.t)+' — '+w(num(x.r)+num(x.m))+(late?' <span class="badge bad">납부일 지남</span>':' (매월 '+esc(x.d)+'일)')+'</li>'}).join('')+'</ol>':'<p class="note">이번 달은 모두 받았습니다.</p>';
+q('exp').innerHTML=ex.length?'<b>계약 만료가 6개월 안에 오는 곳</b><ol>'+ex.sort(function(a,b){return a[1]-b[1]}).map(function(a){return '<li>'+esc(a[0].u)+' '+esc(a[0].t)+' — '+esc(a[0].e)+' ('+(a[1]<0?'만료 지남':a[1]+'일 남음')+')</li>'}).join('')+'</ol><p class="note">갱신 거절이나 조건 변경 통지는 법에 정한 기간 안에 해야 합니다. 만료 6개월 전부터 확인하세요.</p>':'<p class="note">6개월 안에 만료되는 계약이 없습니다.</p>'}
+q('add').onclick=function(){R.push({u:'',t:'',r:'',m:'',d:'',e:'',p:false});save();rows();draw()};
+q('dl').onclick=function(){var a=[['호실','임차인','월세','관리비','납부일','계약 만료일','이번 달']].concat(R.map(function(x){return [x.u,x.t,x.r,x.m,x.d,x.e,x.p?'받음':'안 받음']}));var c='\ufeff'+a.map(function(r){return r.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));l.download='임대인장부.csv';l.click()};
+q('pr').onclick=function(){window.print()};rows();draw()})();</script>
+</body>
+</html>
