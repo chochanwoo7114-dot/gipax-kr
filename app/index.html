@@ -335,8 +335,8 @@ send(q('intForm'),'i_res','i_ok',function(){return{_subject:'[GIP 슈퍼앱] 곧
 send(q('revForm'),'r_res','r_ok',function(){return{_subject:'[GIP 슈퍼앱] 사장님 후기 노트',_template:'table',_captcha:'false',경로:'gipax.kr/app'}},function(fd){ST.rev.push({h:fd['홈'],s:fd['만족도'],t:fd['후기']});save()});
 function sh(){var u='https://www.gipax.kr/app/'+(REF?'?ref='+encodeURIComponent(REF):''),t='GIP 슈퍼앱 — 지원금·창업·AI·세무·부동산 지원을 한 앱에서';if(navigator.share){navigator.share({title:'GIP 슈퍼앱',text:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(t+' '+u);alert('링크를 복사했습니다.')}catch(e){prompt('이 주소를 복사하세요',u)}}}
 q('shareBtn').addEventListener('click',sh);q('shareBtn2').addEventListener('click',sh);
-var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e});
-q('installBtn').addEventListener('click',function(){if(dp){dp.prompt();dp=null}else{tab('me');setTimeout(function(){q('p-me').scrollIntoView({behavior:'smooth'})},50)}});
+var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e});if(matchMedia('(display-mode: standalone)').matches||navigator.standalone){q('installBtn').textContent='설치됨';q('installBtn').disabled=true}window.addEventListener('appinstalled',function(){q('installBtn').textContent='설치됨'});
+q('installBtn').addEventListener('click',function(){if(dp){dp.prompt();dp=null}else{location.href='/install/'}});
 q('clearMe').addEventListener('click',function(){ST.fav=[];ST.recent=[];ST.cat={};ST.rev=[];save();me();rec()});
 function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h.ps.length;f+=h.ps.filter(function(x){return x.f}).length});q('stH').textContent=d.homes.length;q('stF').textContent=f;q('stP').textContent=p;
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
