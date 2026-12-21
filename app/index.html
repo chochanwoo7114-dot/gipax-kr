@@ -255,7 +255,7 @@ function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<di
 var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
 function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
  sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
-var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100',5:'duty100',6:'pass100',7:'shop100',8:'cert100',9:'max100',10:'leapup100'};var WVN={'1':'1차 100','2':'2차 도약 100 · LEAP','3':'3차 바우처로 사는 100','4':'4차 K-경쟁력 100','5':'5차 의무 지킴 100','6':'6차 합격 준비 100','7':'7차 소상공인 예산 100','8':'8차 인증·규제 돌파 100','9':'9차 제조 AI 전환 100','10':'10차 도약·상장 준비 100'};
+var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var HUB={3:'voucher100',5:'duty100',6:'pass100',7:'shop100',8:'cert100',9:'max100',10:'leapup100'};var WVN={'1':'1차 중소기업 지원 100','2':'2차 회사 키우기 100','3':'3차 정부 바우처 서비스 100','4':'4차 한국 1등 비결 100','5':'5차 과태료 막기 100','6':'6차 지원사업 합격 100','7':'7차 우리 가게 지원금 찾기 100','8':'8차 인증·허가 받기 100','9':'9차 공장 AI 도입 100','10':'10차 투자·상장 준비 100'};
 function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
 function soon(){if(!PL)return;var mine=ST.int||[];var cn={};PL.plans.forEach(function(p){cn[p.w]=(cn[p.w]||0)+1});Object.keys(cn).forEach(function(k){cn[k]=' · 준비 '+cn[k]});q('soonChips').innerHTML=wch('sw',soonW,cn)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
  var r=PL.plans.filter(function(p){return (!soonCat||p.c===soonCat)&&(!soonW||String(p.w)===soonW)}).sort(function(a,b){return b.s-a.s});
@@ -290,18 +290,18 @@ var BD=[
 ['emp','duty','근로계약서·임금명세서 점검','직원이 있으면 채용 때 근로계약서, 월급 때 임금명세서를 줍니다','/duty100/'],
 ['emp','insa','4대보험·연차 관리','신고 날짜와 연차 기록을 한곳에서','https://www.gipax.kr/insa/'],
 ['mfg','safe','위험성평가부터 시작','제조 현장은 위험성평가 기록이 출발점입니다','https://www.gipax.kr/safety/'],
-['mfg','w9','공장 AI 준비도 진단','9차 「제조 AI 전환 100」 — 곧 열림','#soon9'],
+['mfg','w9','공장 AI 준비도 진단','9차 「공장 AI 도입 100」 — 곧 열림','#soon9'],
 ['exp','vou','수출바우처 맞는지 진단','해외 판매 계획이 있으면 바우처부터 확인','/voucher100/'],
-['exp','w8','해외 인증·규제 확인','8차 「인증·규제 돌파 100」 — 곧 열림','#soon8'],
+['exp','w8','해외 인증·규제 확인','8차 「인증·허가 받기 100」 — 곧 열림','#soon8'],
 ['exp','exp','수출길에서 시장 고르기','첫 수출 국가와 판로 정리','https://www.gipax.kr/export/'],
 ['pre','chal','창업 지원사업 준비','창업 도전실에서 지원사업과 준비 서류 확인','https://www.gipax.kr/challenge/'],
-['pre','w6','사업계획서 평가표 역산','6차 「합격 준비 100」 — 곧 열림','#soon6'],
-['small','w7','소상공인 지원 찾기','7차 「소상공인 예산 100」 — 곧 열림, 지금은 정책자금에서','https://policyfund.co.kr/'],
+['pre','w6','사업계획서 평가표 역산','6차 「지원사업 합격 100」 — 곧 열림','#soon6'],
+['small','w7','소상공인 지원 찾기','7차 「우리 가게 지원금 찾기 100」 — 곧 열림, 지금은 정책자금에서','https://policyfund.co.kr/'],
 ['all','fund','받을 수 있는 정책자금 진단','지금 신청 가능한 자금 확인','https://policyfund.co.kr/'],
 ['all','tax','세금 신고 달력','부가세·원천세·소득세 날짜 확인','https://www.gipax.kr/tax/'],
 ['ai','vou2','AI·데이터 바우처 확인','AI 도입 비용을 바우처로 줄일 수 있는지','/voucher100/'],
 ['big','uni','투자·도약 준비','유니콘패스에서 성장 단계 점검','https://www.gipax.kr/unicorn/'],
-['big','w10','상장·승계 준비','10차 「도약·상장 준비 100」 — 곧 열림','#soon10'],
+['big','w10','상장·승계 준비','10차 「투자·상장 준비 100」 — 곧 열림','#soon10'],
 ['care','duty2','업종 기준 점검','요양·보육·교육 기관의 인력·게시 기준','/duty100/'],
 ['online','pi','개인정보 처리방침 점검','온라인으로 고객 정보를 받으면 꼭 필요','https://gipguard.kr/'],
 ['all','call','전화 응대 맡기기','놓치는 문의를 AI 상담원이 받게','https://www.gipax.kr/calldesk/']];
@@ -342,7 +342,7 @@ function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
  chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','board','me','join'].indexOf(h)>=0)tab(h)}
-fetch('plans.json?v=8').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
+fetch('plans.json?v=9').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
 fetch('homes.json?v=3').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 })();
