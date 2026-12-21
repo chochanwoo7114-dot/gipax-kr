@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GIP 슈퍼앱 — 중소기업·생활 지원 홈을 한 앱에서 | 맞춤 추천·후기 노트·새 서비스 10</title>
+<meta name="description" content="GIP 패밀리의 모든 홈과 무료 상품을 한 앱에서 찾고 쓰세요. 1분 맞춤 추천, 통합 검색, 즐겨찾기, 사장님 후기 노트, 중국 유니콘에서 배운 새 서비스 10가지. 휴대폰 홈 화면에 설치할 수 있습니다.">
+<link rel="canonical" href="https://www.gipax.kr/app/">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0B2545">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GIP 앱">
+<link rel="apple-touch-icon" href="mark-192.png">
+<link rel="icon" type="image/png" href="mark-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GIP 슈퍼앱 — 필요한 지원을 한 앱에서">
+<meta property="og:description" content="지원금·창업·AI·세무·부동산·시니어까지 GIP 홈 전체를 한 앱에서. 1분 맞춤 추천은 무료.">
+<meta property="og:image" content="https://www.gipax.kr/app/og.png">
+<meta property="og:url" content="https://www.gipax.kr/app/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GIP 슈퍼앱","url":"https://www.gipax.kr/app/","applicationCategory":"BusinessApplication","operatingSystem":"Android, iOS, Windows, macOS","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"GIP-QUANTUM · 국회일보사"}}</script>
+<style>
+:root{--navy:#0B2545;--blue:#1D4ED8;--sky:#E0ECFF;--mint:#0E9F6E;--coral:#F2545B;--gold:#F5B700;--bg:#F4F6FA;--card:#fff;--line:#DCE2EC;--ink:#111827;--sub:#4B5563}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--blue)}button{font:inherit;cursor:pointer}
+.w{max-width:1040px;margin:0 auto;padding:0 14px}
+header.top{background:var(--navy);color:#fff}header.top .w{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}.brand img{border-radius:12px;background:#fff}.brand b{display:block;font-size:20px;line-height:1.2}.brand small{display:block;font-size:11px;letter-spacing:.18em;color:#9EC5FF;font-weight:800}
+.topbtn{margin-left:auto;display:flex;gap:8px}
+.pill{border:0;border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px;background:#fff;color:var(--navy)}.pill.g{background:var(--gold);color:#111}
+.hero{background:linear-gradient(160deg,#0B2545,#13315C 60%,#1D4ED8);color:#fff}.hero .w{padding:22px 14px 26px}
+.hero h1{margin:0 0 6px;font-size:clamp(24px,4vw,38px);line-height:1.3}.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{margin:0 0 14px;color:#D6E4FF}
+.sbox{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px}
+.sbox input{flex:1;border:0;padding:10px 12px;font:inherit;border-radius:10px;outline:0}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.stats span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 12px;font-size:14px}.stats b{color:var(--gold)}
+nav.tabs{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+nav.tabs .w{display:flex;gap:4px;overflow-x:auto;padding:6px 10px;scrollbar-width:none}
+nav.tabs button{flex:0 0 auto;border:0;background:none;padding:9px 14px;border-radius:999px;font-weight:800;font-size:15px;color:var(--sub);white-space:nowrap}
+nav.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+section.pane{padding:18px 0 30px}section.pane[hidden]{display:none}
+h2{font-size:22px;margin:4px 0 6px}.lead{color:var(--sub);margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.hc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.hc .t{display:flex;align-items:flex-start;gap:8px}.hc .t b{font-size:17px;line-height:1.35}.hc .t small{display:block;font-size:11px;color:var(--sub);letter-spacing:.06em}
+.hc p{margin:0;font-size:14px;color:var(--sub);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hc .act{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.go{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;border-radius:10px;padding:7px 12px;font-weight:800;font-size:14px}
+.go.lt{background:var(--sky);color:var(--navy)}
+.star{margin-left:auto;border:0;background:none;font-size:20px;line-height:1;color:#C5CDD9;padding:0}.star[aria-pressed=true]{color:var(--gold)}
+.cat{display:inline-block;font-size:11px;font-weight:800;color:var(--blue);background:var(--sky);border-radius:999px;padding:1px 8px;align-self:flex-start}
+.free{display:flex;flex-direction:column;gap:4px;font-size:14px;margin:0;padding:0;list-style:none}.free a{text-decoration:none}
+.free li:before{content:"무료 ";font-size:11px;font-weight:900;color:var(--mint)}
+.q label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:4px 4px 0 0;background:#fff;font-weight:700;font-size:15px;cursor:pointer}
+.q input{width:auto}.q fieldset{border:0;margin:0 0 10px;padding:0}.q legend{font-weight:800;margin-bottom:4px}
+.svc{background:#fff;border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:14px;padding:16px}
+.svc h3{margin:0 0 4px;font-size:18px}.svc .from{font-size:12px;font-weight:800;color:var(--coral)}
+.svc p{margin:6px 0;font-size:15px}.svc .act{display:flex;flex-wrap:wrap;gap:6px}
+.svc.live{border-left-color:var(--mint)}
+label.f{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input.f,select.f,textarea.f{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+textarea.f{min-height:110px}
+.ok{color:var(--mint);font-weight:800}.err{color:var(--coral);font-weight:800}
+.note{font-size:13.5px;color:var(--sub)}
+.empty{padding:20px;text-align:center;color:var(--sub);background:#fff;border:1px dashed var(--line);border-radius:14px}
+.qr{display:flex;gap:16px;align-items:center}.qr img{width:150px;height:150px;border-radius:12px;border:1px solid var(--line);background:#fff}
+footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:18px 14px;font-size:13.5px;color:var(--sub)}
+@media(max-width:860px){.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.g2,.g3{grid-template-columns:1fr}.brand b{font-size:17px}.topbtn .pill{padding:7px 10px;font-size:13px}.qr{flex-direction:column;align-items:flex-start}}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark-192.png" alt="GIP 슈퍼앱 마크" width="40" height="40"><span><b>GIP 슈퍼앱</b><small>ONE APP · ALL HOMES</small></span></a>
+  <div class="topbtn"><button class="pill g" id="installBtn" type="button">앱 설치</button><button class="pill" id="shareBtn" type="button">공유</button></div>
+</div></header>
+<div class="hero"><div class="w">
+  <h1>필요한 지원, <em>한 앱</em>에서 찾고 바로 쓰세요</h1>
+  <p>지원금·창업·AI 자동화·세무·부동산·시니어까지 GIP 패밀리 홈을 한곳에 모았습니다. 가입 없이 무료 상품부터 쓰고, 휴대폰 홈 화면에 설치해 두세요.</p>
+  <div class="sbox" role="search"><input id="q" type="search" placeholder="예) 정책자금, 상가 공실, 부모님, 경매, 채용 공고" aria-label="홈·상품 검색"><button class="pill g" id="qBtn" type="button">찾기</button></div>
+  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span></div>
+</div></div>
+<nav class="tabs" aria-label="앱 메뉴"><div class="w" role="tablist">
+  <button role="tab" data-t="rec" aria-selected="true">맞춤 추천</button>
+  <button role="tab" data-t="all" aria-selected="false">전체 홈</button>
+  <button role="tab" data-t="new" aria-selected="false">새 서비스 10</button>
+  <button role="tab" data-t="rev" aria-selected="false">사장님 후기 노트</button>
+  <button role="tab" data-t="me" aria-selected="false">내 메뉴</button>
+</div></nav>
+<main>
+<section class="pane" id="p-rec"><div class="w">
+  <h2>1분 맞춤 추천</h2>
+  <p class="lead">나와 고민을 고르면 맞는 홈과 무료 상품을 골라 드립니다. 앱을 쓸수록 자주 본 분야가 더 위로 올라옵니다.</p>
+  <div class="card q">
+   <fieldset><legend>나는</legend>
+    <label><input type="radio" name="who" value="ceo" checked> 중소기업·가게 대표</label>
+    <label><input type="radio" name="who" value="pre"> 창업 준비 중</label>
+    <label><input type="radio" name="who" value="me"> 개인·가족</label>
+    <label><input type="radio" name="who" value="sen"> 시니어·부모님 돌봄</label>
+   </fieldset>
+   <fieldset><legend>지금 고민 (여러 개 가능)</legend>
+    <label><input type="checkbox" name="w" value="money"> 돈·지원금</label>
+    <label><input type="checkbox" name="w" value="start"> 창업·성장</label>
+    <label><input type="checkbox" name="w" value="ai"> 일손·AI</label>
+    <label><input type="checkbox" name="w" value="mkt"> 매출·판로·수출</label>
+    <label><input type="checkbox" name="w" value="law"> 법·세금·노무·안전</label>
+    <label><input type="checkbox" name="w" value="land"> 집·상가·땅</label>
+    <label><input type="checkbox" name="w" value="family"> 가족·노후</label>
+    <label><input type="checkbox" name="w" value="learn"> 경제 공부</label>
+   </fieldset>
+  </div>
+  <h2 style="margin-top:18px">추천 홈</h2>
+  <div class="g3" id="recList"></div>
+</div></section>
+
+<section class="pane" id="p-all" hidden><div class="w">
+  <h2>전체 홈</h2>
+  <p class="lead" id="allLead">분야를 고르거나 위 검색창에 찾는 말을 적으세요. ☆를 누르면 내 메뉴에 담깁니다.</p>
+  <div class="chips" id="catChips"></div>
+  <div class="g3" id="allList"></div>
+</div></section>
+
+<section class="pane" id="p-new" hidden><div class="w">
+  <h2>중국 유니콘에서 배운 새 서비스 10</h2>
+  <p class="lead">바이트댄스·앤트·쉬인·샤오훙슈·딥시크 등 중국 유니콘의 강점을 GIP 홈에 맞게 옮겼습니다. 초록 줄은 지금 바로 쓸 수 있는 서비스, 파란 줄은 신청을 받는 서비스입니다.</p>
+  <div class="g2" id="svcList"></div>
+  <div class="card" id="joinCard" style="margin-top:16px">
+   <h3 style="margin:0 0 4px">판매자·전문가·지역 파트너 신청</h3>
+   <p class="note" style="margin:0">서식·AI 요청문을 팔고 싶은 분, 시간 단위로 상담할 전문가, 지역에서 GIP를 알릴 파트너를 모집합니다. 신청은 무료이며, 검토 후 연락드립니다.</p>
+   <form id="joinForm" novalidate>
+    <label class="f" for="j_type">구분</label><select class="f" id="j_type" name="구분"><option>서식·요청문 판매자</option><option>시간 단위 전문가(세무·노무·마케팅 등)</option><option>지역 파트너(사무소·협회·상공인 단체)</option><option>캐릭터·콘텐츠 협업</option></select>
+    <div class="g2"><div><label class="f" for="j_name">이름·회사명</label><input class="f" id="j_name" name="이름" required></div><div><label class="f" for="j_ct">연락처(전화 또는 이메일)</label><input class="f" id="j_ct" name="연락처" required></div></div>
+    <label class="f" for="j_msg">소개(분야·지역·경력)</label><textarea class="f" id="j_msg" name="소개"></textarea>
+    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="j_ok"> <span>[필수] 신청 검토와 연락을 위해 이름·연락처·소개를 수집하고, 검토 후 1년 보관 뒤 파기합니다. 내용은 무료 전송 서비스(FormSubmit)를 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+    <button class="go" type="submit" style="border:0">신청하기</button> <span id="j_res" role="status"></span>
+   </form>
+  </div>
+</div></section>
+
+<section class="pane" id="p-rev" hidden><div class="w">
+  <h2>사장님 후기 노트</h2>
+  <p class="lead">대표님들이 직접 써 본 GIP 홈·도구 후기를 모읍니다. 보내 주신 후기는 사실 확인 후 실명 없이 게시합니다. 꾸며 낸 후기는 올리지 않습니다.</p>
+  <div class="g2">
+   <div class="card">
+    <form id="revForm" novalidate>
+     <label class="f" for="r_home">어느 홈을 써 보셨나요</label><select class="f" id="r_home" name="홈"></select>
+     <label class="f" for="r_star">만족도</label><select class="f" id="r_star" name="만족도"><option value="5">★★★★★ 아주 좋음</option><option value="4">★★★★ 좋음</option><option value="3">★★★ 보통</option><option value="2">★★ 아쉬움</option><option value="1">★ 별로</option></select>
+     <label class="f" for="r_txt">후기(무엇을 했고, 무엇이 좋았거나 아쉬웠나요)</label><textarea class="f" id="r_txt" name="후기" required></textarea>
+     <div class="g2"><div><label class="f" for="r_biz">업종(선택)</label><input class="f" id="r_biz" name="업종" placeholder="예) 음식점, 제조"></div><div><label class="f" for="r_ct">연락처(사실 확인용, 게시 안 함)</label><input class="f" id="r_ct" name="연락처"></div></div>
+     <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="r_ok"> <span>[필수] 후기 게시와 사실 확인을 위해 내용·연락처를 수집합니다. 연락처는 게시하지 않으며 1년 뒤 파기합니다. 내용은 FormSubmit을 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+     <button class="go" type="submit" style="border:0">후기 보내기</button> <span id="r_res" role="status"></span>
+    </form>
+   </div>
+   <div>
+    <div class="empty" id="revPub">아직 게시된 후기가 없습니다.<br>첫 후기를 남겨 주시면 확인 후 이곳에 올립니다.</div>
+    <h3 style="font-size:16px;margin:16px 0 6px">내가 보낸 후기 <small class="note">(이 기기에만 보임 · 검토 중)</small></h3>
+    <div id="revMine" class="note">아직 없습니다.</div>
+   </div>
+  </div>
+</div></section>
+
+<section class="pane" id="p-me" hidden><div class="w">
+  <h2>내 메뉴</h2>
+  <div class="g2">
+   <div><h3 style="font-size:17px;margin:0 0 8px">☆ 즐겨찾기</h3><div id="favList" class="g2"></div>
+    <h3 style="font-size:17px;margin:18px 0 8px">최근 본 홈</h3><div id="recentList" class="g2"></div></div>
+   <div class="card">
+    <h3 style="margin:0 0 6px;font-size:17px">친구·거래처에 알리기</h3>
+    <div class="qr"><img src="qr.png" alt="GIP 슈퍼앱 주소 QR 코드" width="150" height="150"><div><p style="margin:0 0 8px">QR을 찍으면 이 앱이 열립니다. 전단·명함·매장 카운터에 붙여 쓰세요.</p><button class="go" id="shareBtn2" type="button" style="border:0">링크 공유하기</button> <a class="go lt" href="qr.png" download="GIP-superapp-QR.png">QR 내려받기</a></div></div>
+    <h3 style="margin:18px 0 6px;font-size:17px">휴대폰에 설치하는 법</h3>
+    <p class="note" style="margin:0">안드로이드: 위 '앱 설치' 버튼 또는 크롬 메뉴 → 홈 화면에 추가<br>아이폰: 사파리 아래 공유 버튼 → 홈 화면에 추가</p>
+    <p class="note" style="margin:12px 0 0">즐겨찾기·최근 기록·추천 정보는 이 기기에만 저장되며 서버로 보내지 않습니다. <button type="button" id="clearMe" class="chip">기록 지우기</button></p>
+   </div>
+  </div>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+  GIP 슈퍼앱 · GIP-QUANTUM 중소기업·생활 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · 안내 정보는 각 홈과 공식 기관 공고가 기준입니다.
+</div></footer>
+<script>
+(function(){
+var D=document,LS=window.localStorage,DATA=null,CAT={},ST={fav:[],recent:[],cat:{},rev:[],who:'ceo',w:[]};
+function q(i){return D.getElementById(i)}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+try{ST=Object.assign(ST,JSON.parse(LS.getItem('gip-sapp')||'{}'))}catch(e){}
+function save(){try{LS.setItem('gip-sapp',JSON.stringify(ST))}catch(e){}}
+var REF='';try{var m=location.search.match(/[?&]ref=([\w-]{1,30})/);if(m){REF=m[1];LS.setItem('gip-sapp-ref',REF)}else{REF=LS.getItem('gip-sapp-ref')||''}}catch(e){}
+function out(u){if(!/^https?:/.test(u))return u;var h=u.split('#'),s=h[0].indexOf('?')<0?'?':'&';return h[0]+s+'from=gipapp'+(REF?'&ref='+encodeURIComponent(REF):'')+(h[1]?'#'+h[1]:'')}
+function card(h){var f=h.ps.filter(function(p){return p.f}).slice(0,2),fav=ST.fav.indexOf(h.n)>=0;
+ return '<div class="hc"><div class="t"><div><b>'+esc(h.n)+'</b><small>'+esc(h.en)+'</small></div><button class="star" type="button" data-fav="'+esc(h.n)+'" aria-pressed="'+fav+'" aria-label="'+esc(h.n)+' 즐겨찾기">★</button></div><span class="cat">'+esc(CAT[h.c]||'')+'</span><p>'+esc(h.d)+'</p>'+(f.length?'<ul class="free">'+f.map(function(p){return '<li><a href="'+esc(out(p.u))+'" data-go="'+esc(h.n)+'">'+esc(p.n)+'</a></li>'}).join('')+'</ul>':'')+'<div class="act"><a class="go" href="'+esc(out(h.u))+'" data-go="'+esc(h.n)+'">열기</a></div></div>'}
+function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<div class="empty" style="grid-column:1/-1">'+emp+'</div>'}
+var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
+function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
+ sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
+var curCat='',curQ='';
+function all(){var s=curQ.toLowerCase(),r=DATA.homes.filter(function(h){if(curCat&&h.c!==curCat)return false;if(!s)return true;return (h.n+' '+h.en+' '+h.d+' '+h.kw+' '+h.ps.map(function(p){return p.n}).join(' ')).toLowerCase().indexOf(s)>=0});
+ q('allLead').textContent=(s?'"'+curQ+'" 검색 결과 ':'')+r.length+'곳'+(curCat?' · '+CAT[curCat]:'');list('allList',r,'찾는 홈이 없습니다. 다른 말로 찾아보거나 02-783-3114로 물어보세요.')}
+function me(){var by={};DATA.homes.forEach(function(h){by[h.n]=h});list('favList',ST.fav.map(function(n){return by[n]}).filter(Boolean),'☆를 눌러 자주 쓰는 홈을 담으세요.');list('recentList',ST.recent.map(function(n){return by[n]}).filter(Boolean).slice(0,6),'아직 열어 본 홈이 없습니다.');
+ q('revMine').innerHTML=ST.rev.length?ST.rev.slice(-5).reverse().map(function(r){return '<div class="card" style="margin-bottom:8px;padding:10px"><b>'+esc(r.h)+'</b> '+'★'.repeat(+r.s)+'<br>'+esc(r.t)+'</div>'}).join(''):'아직 없습니다.'}
+var SVC=[
+['live','앤트그룹 슈퍼앱','① 한 창구 슈퍼앱','지금 보고 계신 이 앱입니다. 흩어진 홈을 하나의 검색·추천·즐겨찾기로 묶었습니다.',[['맞춤 추천 받기','#rec']]],
+['live','바이트댄스 추천 알고리즘','② 맞춤 추천 엔진','고른 고민과 자주 본 분야를 계산해 다음에 쓸 홈과 무료 상품을 먼저 보여 줍니다(기록은 이 기기에만).',[['1분 추천','#rec']]],
+['live','샤오훙슈 후기 커뮤니티','③ 사장님 후기 노트','대표들이 직접 써 본 후기를 확인 후 게시합니다. 좋은 후기가 쌓이면 공동구매·도구 선택의 기준이 됩니다.',[['후기 남기기','#rev'],['함께사요','https://www.gipax.kr/together/']]],
+['apply','쉬인 소량 테스트','④ 해외 소량 테스트 판매 기획','신제품을 소량으로 해외 온라인에 먼저 올려 반응을 보고 증산 여부를 정하는 계획서를 만들어 드립니다.',[['기획서 신청','https://www.gipax.kr/pay/#SA-TEST'],['뷰티수출관','https://www.gipax.kr/kbeauty'],['수출길','https://www.gipax.kr/export/']]],
+['apply','에코플로우 크라우드펀딩','⑤ 해외 크라우드펀딩 출시 기획','킥스타터 등 해외 펀딩으로 사전 주문을 받아 수요를 확인하는 출시 계획·페이지 구성안을 만들어 드립니다.',[['기획서 신청','https://www.gipax.kr/pay/#SA-FUND'],['다국어 영상','https://www.gipax.kr/dub']]],
+['live','딥시크 저비용 AI','⑥ 저비용 업종 AI 상담원','업종별 AI 상담원을 무료로 먼저 만들어 보고, 전화 응대까지 맡길 수 있습니다.',[['AI 전화상담원','https://www.gipax.kr/calldesk/'],['밤낮상담원','https://www.gipax.kr/agentbuild']]],
+['live','미호요·TOP TOY 캐릭터 IP','⑦ GIP 캐릭터·이야기 IP','용돈학교 별이, 스토리랩 소설 주인공을 책·영상·교재로 키웁니다. 협업 제안은 아래 신청서로 받습니다.',[['용돈학교','https://kidsmoneyai.com/'],['협업 신청','#join']]],
+['apply','밤부랩 공유 생태계','⑧ 서식·AI 요청문 장터','세무사·노무사·대표가 만든 서식과 AI 요청문을 올려 팔 수 있는 장터를 엽니다. 판매자를 먼저 모집합니다.',[['판매자 신청','#join'],['헬로법 서식','https://www.gipax.kr/hellawyer/']]],
+['apply','디디 실시간 매칭','⑨ 반나절 전문가 호출','세무·노무·마케팅 전문가를 시간 단위로 연결합니다. 지금은 반나절임원에서 이용하고, 전문가 등록을 받습니다.',[['반나절임원','https://www.gipax.kr/halfday/'],['전문가 등록','#join']]],
+['apply','OPPO·vivo 지역 유통망','⑩ 지역 파트너 판매망','지역 세무사무소·협회·상공인 단체를 GIP 파트너로 모십니다. 설명회 자료와 수익 배분 조건을 안내합니다.',[['파트너 신청','#join'],['중소기업 지원 포털','https://ceo100portal.kr/']]],
+['live','퉁둔 리스크 관리','덤 · 거래처 위험 점검','새 거래처의 사기·미수금 위험을 미리 점검합니다.',[['받을돈 지킴이','https://www.gipax.kr/baddon/'],['GIP 보안관','https://gipguard.kr/']]]];
+function svc(){q('svcList').innerHTML=SVC.map(function(s){return '<div class="svc'+(s[0]==='live'?' live':'')+'"><span class="from">배운 곳: '+esc(s[1])+'</span><h3>'+esc(s[2])+'</h3><p>'+esc(s[3])+'</p><div class="act">'+s[4].map(function(a,i){var h=a[1];return /^#/.test(h)?'<a class="go'+(i?' lt':'')+'" href="'+h+'" data-tab="'+h.slice(1)+'">'+esc(a[0])+'</a>':'<a class="go'+(i?' lt':'')+'" href="'+esc(out(h))+'">'+esc(a[0])+'</a>'}).join('')+'</div></div>'}).join('')}
+function tab(t){if(t==='join'){t='new';setTimeout(function(){q('joinCard').scrollIntoView({behavior:'smooth'})},50)}
+ [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','rev','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='me')me();if(t==='all')all()}
+D.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);return}
+ var tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();tab(tb.dataset.tab);window.scrollTo({top:q('p-rec').offsetTop-60,behavior:'smooth'});return}
+ var f=e.target.closest('[data-fav]');if(f){var n=f.dataset.fav,i=ST.fav.indexOf(n);if(i>=0)ST.fav.splice(i,1);else ST.fav.push(n);save();[].forEach.call(D.querySelectorAll('[data-fav]'),function(x){if(x.dataset.fav===n)x.setAttribute('aria-pressed',i<0)});if(!q('p-me').hidden)me();return}
+ var g=e.target.closest('[data-go]');if(g){var n2=g.dataset.go,h=DATA.homes.filter(function(x){return x.n===n2})[0];ST.recent=[n2].concat(ST.recent.filter(function(x){return x!==n2})).slice(0,12);if(h)ST.cat[h.c]=(ST.cat[h.c]||0)+1;save()}});
+function readQuiz(){var w=D.querySelector('input[name=who]:checked');ST.who=w?w.value:'ceo';ST.w=[].map.call(D.querySelectorAll('input[name=w]:checked'),function(x){return x.value});save();rec()}
+D.querySelector('.q').addEventListener('change',readQuiz);
+function doSearch(){curQ=q('q').value.trim();curCat='';chips();tab('all')}
+q('qBtn').addEventListener('click',doSearch);q('q').addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
+function chips(){q('catChips').innerHTML='<button class="chip" type="button" data-c="" aria-pressed="'+(!curCat)+'">전체</button>'+Object.keys(CAT).map(function(k){return '<button class="chip" type="button" data-c="'+k+'" aria-pressed="'+(curCat===k)+'">'+esc(CAT[k])+'</button>'}).join('')}
+q('catChips').addEventListener('click',function(e){var c=e.target.closest('[data-c]');if(!c)return;curCat=c.dataset.c;curQ='';q('q').value='';chips();all()});
+function send(form,res,ok,extra,done){form.addEventListener('submit',function(e){e.preventDefault();var r=q(res);if(!q(ok).checked){r.className='err';r.textContent='동의에 체크해 주세요.';return}
+ var req=[].filter.call(form.querySelectorAll('[required]'),function(x){return !x.value.trim()});if(req.length){r.className='err';r.textContent='필수 칸을 채워 주세요.';req[0].focus();return}
+ var fd={};[].forEach.call(form.elements,function(x){if(x.name)fd[x.name]=x.value});Object.assign(fd,extra());r.className='';r.textContent='보내는 중…';
+ fetch('https://formsubmit.co/ajax/chochanwoo7114@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(){r.className='ok';r.textContent='접수됐습니다. 고맙습니다.';done&&done(fd);form.reset()}).catch(function(){r.className='err';r.textContent='전송이 안 됐습니다. 02-783-3114로 알려 주세요.'})})}
+send(q('joinForm'),'j_res','j_ok',function(){return{_subject:'[GIP 슈퍼앱] 판매자·전문가·파트너 신청',_template:'table',_captcha:'false',경로:'gipax.kr/app',추천코드:REF}});
+send(q('revForm'),'r_res','r_ok',function(){return{_subject:'[GIP 슈퍼앱] 사장님 후기 노트',_template:'table',_captcha:'false',경로:'gipax.kr/app'}},function(fd){ST.rev.push({h:fd['홈'],s:fd['만족도'],t:fd['후기']});save()});
+function sh(){var u='https://www.gipax.kr/app/'+(REF?'?ref='+encodeURIComponent(REF):''),t='GIP 슈퍼앱 — 지원금·창업·AI·세무·부동산 지원을 한 앱에서';if(navigator.share){navigator.share({title:'GIP 슈퍼앱',text:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(t+' '+u);alert('링크를 복사했습니다.')}catch(e){prompt('이 주소를 복사하세요',u)}}}
+q('shareBtn').addEventListener('click',sh);q('shareBtn2').addEventListener('click',sh);
+var dp=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e});
+q('installBtn').addEventListener('click',function(){if(dp){dp.prompt();dp=null}else{tab('me');setTimeout(function(){q('p-me').scrollIntoView({behavior:'smooth'})},50)}});
+q('clearMe').addEventListener('click',function(){ST.fav=[];ST.recent=[];ST.cat={};ST.rev=[];save();me();rec()});
+function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h.ps.length;f+=h.ps.filter(function(x){return x.f}).length});q('stH').textContent=d.homes.length;q('stF').textContent=f;q('stP').textContent=p;
+ q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
+ [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
+ chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','rev','me','join'].indexOf(h)>=0)tab(h)}
+fetch('homes.json?v=1').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+})();
+</script>
+</body>
+</html>

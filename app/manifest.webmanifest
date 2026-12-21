@@ -1,0 +1,1 @@
+{"name":"GIP 슈퍼앱","short_name":"GIP 앱","description":"GIP 패밀리 홈과 무료 상품을 한 앱에서","start_url":"/app/?from=pwa","scope":"/app/","display":"standalone","background_color":"#F4F6FA","theme_color":"#0B2545","lang":"ko","icons":[{"src":"mark-192.png","sizes":"192x192","type":"image/png"},{"src":"mark-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
