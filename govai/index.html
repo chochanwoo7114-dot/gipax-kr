@@ -3,213 +3,397 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>공공 AI 이음 — 작은 공공기관·위탁기관의 AI 도입을 문서 정리부터 직원 실습까지 | GIP</title>
-<meta name="description" content="읍면동·소규모 공공기관·정부 위탁기관이 AI를 쓰기 전에 막히는 곳(한글 문서, 민원 지식, 직원 실습, 보안·조달)을 30문항으로 진단하는 무료 점검. 문서 AI 준비 변환, 민원 지식 정리, 직원 AI 실습 키트로 이어집니다.">
+<title>공공 AI 이음 — 공공기관 AI 도입 준비 지원(문서 정리·민원 지식·직원 실습) | GIP</title>
+<meta name="description" content="읍면동·소규모 공공기관·정부 위탁기관을 위한 AI 도입 준비 지원. 사업 개요, 무료 도입 준비 진단 30문항, 품목별 규격·단가표(부가세 포함), 도입 절차, 보안·개인정보 원칙, 인쇄용 견적서를 한 화면에서 확인합니다.">
 <link rel="canonical" href="https://www.gipax.kr/govai/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="공공 AI 이음 — 작은 공공기관·위탁기관의 AI 도입을 문서 정리부터 직원 실습까지">
-<meta property="og:description" content="읍면동·소규모 공공기관·정부 위탁기관이 AI를 쓰기 전에 막히는 곳(한글 문서, 민원 지식, 직원 실습, 보안·조달)을 30문항으로 진단하는 무료 점검. 문서 AI 준비 변환, 민원 지식 정리, 직원 AI 실습 키트로 이어집니다.">
+<meta property="og:title" content="공공 AI 이음 — 공공기관 AI 도입 준비 지원">
+<meta property="og:description" content="읍면동·소규모 공공기관·정부 위탁기관을 위한 AI 도입 준비 지원. 사업 개요, 무료 도입 준비 진단 30문항, 품목별 규격·단가표(부가세 포함), 도입 절차, 보안·개인정보 원칙, 인쇄용 견적서를 한 화면에서 확인합니다.">
 <meta property="og:image" content="https://www.gipax.kr/govai/og.png">
 <meta property="og:url" content="https://www.gipax.kr/govai/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F3B5F">
 <link rel="icon" type="image/png" href="mark.png">
 <link rel="apple-touch-icon" href="mark-192.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "공공 AI 이음 PUBLIC AI LINK", "url": "https://www.gipax.kr/govai/", "applicationCategory": "LifestyleApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "정부 사이트인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요."}}, {"@type": "Question", "name": "기관 문서를 보내도 안전한가요?", "acceptedAnswer": {"@type": "Answer", "text": "공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다."}}, {"@type": "Question", "name": "공공기관이 바로 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다."}}, {"@type": "Question", "name": "진단 결과는 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다."}}]}</script>
-<style>:root{--ink:#1F2937;--c1:#0F3B5F;--c2:#2E86C1;--c3:#DCEEFB;--bg:#F8FAF9;--line:#E2E8F0;--sub:#475569;--red:#B91C1C;--amb:#B45309;--ok:#166534}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "공공 AI 이음 — 공공기관 AI 도입 준비 지원", "url": "https://www.gipax.kr/govai/", "areaServed": "KR", "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "공공 AI 이음 서비스", "itemListElement": [{"@type": "Offer", "sku": "GOV-DOC", "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)", "price": 99000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-FAQ", "name": "민원 지식 정리(자주 묻는 질문 50개)", "price": 99000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-EDU", "name": "공무원·직원 AI 실습 키트(부서 단위)", "price": 33000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-MONTH", "name": "공공 AI 소식·실습 월 이용권", "price": 11000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-MINWON", "name": "민원 답변 문안 표준화 키트", "price": 33000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-GUIDE", "name": "기관 AI 활용 지침(내부 규정) 초안", "price": 55000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-PLAIN", "name": "쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)", "price": 55000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-MULTI", "name": "외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)", "price": 99000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-RFP", "name": "AI 도입 사업 기획서·과업지시서 초안", "price": 99000, "priceCurrency": "KRW"}, {"@type": "Offer", "sku": "GOV-MEASURE", "name": "AI 시범 도입 성과 측정 보고서", "price": 99000, "priceCurrency": "KRW"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "정부 사이트인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요."}}, {"@type": "Question", "name": "기관 문서를 보내도 안전한가요?", "acceptedAnswer": {"@type": "Answer", "text": "공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다."}}, {"@type": "Question", "name": "공공기관이 바로 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다."}}, {"@type": "Question", "name": "진단 결과는 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다."}}, {"@type": "Question", "name": "나라장터로 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "나라장터 입찰참가자격 등록을 준비하고 있습니다. 등록 전에는 기관의 소액 구매 절차에 맞춰 견적서와 사업자 서류를 드리고, 법인카드·계좌이체로 결제할 수 있습니다."}}, {"@type": "Question", "name": "견적서는 어떻게 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 페이지의 「견적서 만들기」에서 품목과 수량을 고르면 바로 인쇄용 견적서가 나옵니다. 직인이 찍힌 견적서가 필요하면 이메일로 요청해 주세요."}}, {"@type": "Question", "name": "특정 업체를 정해 두는 문안인가요?", "acceptedAnswer": {"@type": "Answer", "text": "과업지시서 초안(GOV-RFP)은 특정 업체를 정하지 않는 중립 문안으로 씁니다."}}]}</script>
+<style>
+:root{--c1:#0F3B5F;--c2:#1D5FA0;--c3:#E8F1FA;--ink:#1E2124;--sub:#464C53;--line:#CDD1D5;--line2:#E6E8EA;--bg:#F4F5F6;--ok:#1A7F37;--amb:#9A6700;--red:#B42318;--fs:17px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:18px/1.75 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
-a{color:var(--c1)}
-.w{max-width:1120px;margin:0 auto;padding:0 16px}
-header.top{background:#fff;border-bottom:3px solid var(--c2)}
-header.top .w{padding:12px 16px;display:flex;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{border-radius:12px}
-.brand b{display:block;font-size:23px;letter-spacing:-.02em;font-weight:900}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.12em}
-header.top nav{margin-left:auto;display:flex;gap:16px;font-size:16px;font-weight:700}header.top nav a{color:var(--ink);text-decoration:none}
-.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff}
-.hero .w{padding:46px 16px 42px}
-.kick{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:800}
-h1{font-size:clamp(28px,4.4vw,46px);line-height:1.3;margin:14px 0 12px;letter-spacing:-.02em;font-weight:900}
-.hero p{font-size:19px;max-width:760px;margin:0 0 20px;color:#F8FAFC}
-.hero .hn{font-size:14px;color:rgba(255,255,255,.85);margin-top:14px}
-.btn{display:inline-block;background:#fff;color:var(--c1);font-weight:900;border-radius:12px;padding:14px 22px;text-decoration:none;border:0;font-size:17px;cursor:pointer}
-.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);margin-left:8px}
-main .btn{background:var(--c1);color:#fff}
-section.s{padding:40px 0}
-h2{font-size:28px;margin:0 0 8px;letter-spacing:-.02em;font-weight:900}.lead{color:var(--sub);margin:0 0 18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
-.grid2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
-.side{position:sticky;top:12px}
-.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.area{border-top:1px solid var(--line);padding:14px 0 6px}.area:first-child{border-top:0;padding-top:0}
-.area h3{margin:0 0 8px;font-size:21px;color:var(--c1)}
-.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
-.q:last-child{border-bottom:0}
-.opts{display:flex;gap:6px}
-.opts button{font:inherit;font-size:16px;font-weight:800;border:2px solid #CBD5E1;background:#fff;color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;min-width:54px}
-.opts button[aria-pressed=true]{background:var(--c1);border-color:var(--c1);color:#fff}
-.opts button.no[aria-pressed=true]{background:var(--red);border-color:var(--red)}
-.opts button.unk[aria-pressed=true]{background:var(--amb);border-color:var(--amb)}
-.verdict{font-size:22px;font-weight:900;margin:0 0 10px}
-.bar{margin:8px 0}.bar .lb{display:flex;justify-content:space-between;font-weight:800;font-size:16px}
-.bar .tr{height:14px;background:#EEF2F6;border-radius:99px;overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:99px}
-.next ol{margin:10px 0 0;padding-left:22px}.next li{margin:8px 0}
-.add{border:2px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-size:16px;font-weight:800;cursor:pointer;color:var(--ink)}
-.prod{display:grid;grid-template-columns:repeat(var(--pc),minmax(0,1fr));gap:16px}
-.prod .card h3{margin:0 0 6px;font-size:20px}.price{font-size:25px;font-weight:900;margin:6px 0;color:var(--c1)}.price small{font-size:14px;color:var(--sub);font-weight:600}
-.free{border:3px solid var(--c2)}
-.link{margin-top:16px;background:var(--c3);border-color:transparent}.link h3{margin:0 0 6px;font-size:20px}
-.note{font-size:16px;color:var(--sub)}
-details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
-.nxs{display:flex;flex-wrap:wrap;gap:10px}.nx{background:#fff;border:2px solid var(--c2);border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none}
-.qz .sit{font-size:21px;font-weight:700;background:var(--c3);border-radius:14px;padding:18px;margin:10px 0 14px}
-.qz .ab{display:flex;gap:12px;flex-wrap:wrap}.qz .ab button{font:inherit;font-size:20px;font-weight:900;border:0;border-radius:14px;padding:14px 30px;cursor:pointer;color:#fff}
-.qz .sc{background:var(--red)}.qz .okb{background:var(--ok)}.qz .nx2{background:var(--c1)}
-.qz .res{margin-top:14px;padding:14px 16px;border-radius:12px;font-size:18px}.qz .res.good{background:#DCFCE7}.qz .res.bad{background:#FEE2E2}
-.qz .pg{font-weight:800;color:var(--sub)}
-.st{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-size:18px;cursor:pointer}.st input{width:26px;height:26px;accent-color:var(--c1)}
-footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:10px}
-footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
-@media(max-width:860px){.grid2,.g3,.prod{grid-template-columns:1fr}.side{position:static}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
-@media(max-width:520px){.q{grid-template-columns:1fr}.opts button{flex:1}.qz .ab button{flex:1;padding:14px 10px}}
-@media print{header.top,.hero,#how,#shop,#faq,footer.ft,.add,#gip-qm,#gcd-bottom,#gip-go{display:none!important}.side{position:static}body{background:#fff}}
+html{font-size:var(--fs)}
+body{margin:0;background:#fff;color:var(--ink);font:1rem/1.7 "Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:var(--c2)}
+:focus-visible{outline:3px solid #F5A623;outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:8px 14px;z-index:99}.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.util{background:var(--bg);border-bottom:1px solid var(--line2);font-size:.82rem;color:var(--sub)}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.util b{color:var(--ink)}
+.fsz button{border:1px solid var(--line);background:#fff;border-radius:4px;padding:2px 9px;font:inherit;cursor:pointer;min-height:28px}
+.hd{border-bottom:2px solid var(--c1);background:#fff}
+.hd .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--c1)}
+.logo img{width:42px;height:42px;border-radius:9px}
+.logo strong{font-size:1.35rem;letter-spacing:-.02em}.logo small{display:block;font-size:.72rem;color:var(--sub);font-weight:600;letter-spacing:.06em}
+.gnb{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+.gnb a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem;padding:8px 10px;border-radius:4px}
+.gnb a:hover{background:var(--c3);color:var(--c1)}
+.vis{background:var(--c1);color:#fff}
+.vis .wrap{padding-top:38px;padding-bottom:38px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+.vis h1{font-size:1.85rem;line-height:1.4;margin:6px 0 12px;letter-spacing:-.02em}
+.vis p{margin:0 0 16px;color:#DCE7F2}
+.vis .tag{display:inline-block;font-size:.8rem;font-weight:700;border:1px solid #8FB3D6;color:#fff;border-radius:3px;padding:2px 8px}
+.vis .btns{display:flex;gap:8px;flex-wrap:wrap}
+.b1,.b2{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:4px;font-weight:700;text-decoration:none;border:1px solid #fff}
+.b1{background:#fff;color:var(--c1)}.b2{color:#fff}
+.kpi{background:#fff;color:var(--ink);border-radius:6px;padding:16px 18px}
+.kpi h2{font-size:1rem;margin:0 0 8px;color:var(--c1)}
+.kpi ul{margin:0;padding-left:18px;font-size:.92rem}
+main section{padding:44px 0;border-bottom:1px solid var(--line2)}
+main section:nth-of-type(even){background:#FAFBFC}
+.st{display:flex;align-items:baseline;gap:10px;margin:0 0 6px;font-size:1.45rem;color:var(--c1);letter-spacing:-.02em}
+.st span{font-size:.85rem;color:var(--c2);font-weight:800}
+.lead{color:var(--sub);margin:0 0 18px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem}
+caption{text-align:left;font-weight:700;margin-bottom:6px;color:var(--sub);font-size:.85rem}
+th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top;text-align:left}
+thead th{background:var(--c3);color:var(--c1);text-align:center;border-top:2px solid var(--c1)}
+tbody th{font-weight:700}
+.kv th{width:22%;background:#F7F9FB}
+td.c{text-align:center}td.r{text-align:right;white-space:nowrap}
+.kind{display:inline-block;margin-left:6px;font-size:.72rem;font-weight:700;color:var(--c2);border:1px solid #B8CFE6;border-radius:3px;padding:0 5px;vertical-align:1px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.85em;color:var(--c1)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tscroll table{min-width:880px}
+.sbtn{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border-radius:4px;background:var(--c2);color:#fff;text-decoration:none;font-weight:700;font-size:.85rem}
+.note{font-size:.85rem;color:var(--sub);margin:8px 0 0}
+.box{border:1px solid var(--line);border-left:4px solid var(--c2);background:#fff;padding:12px 16px;border-radius:4px;margin:14px 0}
+.warn{border-left-color:var(--amb)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-top:3px solid var(--c2);border-radius:4px;padding:12px;font-size:.88rem;counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font-weight:800;color:var(--c2);font-size:.8rem}
+.steps b{display:block;font-size:.98rem;margin-bottom:4px;color:var(--c1)}
+.spec{border:1px solid var(--line);border-radius:4px;background:#fff;margin:6px 0}
+.spec summary{cursor:pointer;padding:10px 12px;font-weight:700;list-style-position:inside}
+.spec .pr{float:right;color:var(--c1)}
+.spec table{margin:0 0 0;border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* 진단 */
+.area{background:#fff;border:1px solid var(--line);border-radius:4px;margin:0 0 12px}
+.area h3{margin:0;padding:10px 14px;background:var(--c3);color:var(--c1);font-size:1rem;display:flex;justify-content:space-between;gap:8px}
+.q{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:8px 14px;border-top:1px solid var(--line2);font-size:.93rem}
+.q fieldset{border:0;margin:0;padding:0;display:flex;gap:4px}
+.q legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.q label{display:inline-flex;align-items:center;gap:3px;border:1px solid var(--line);border-radius:4px;padding:3px 8px;cursor:pointer;min-height:32px;font-size:.85rem;background:#fff}
+.q input{accent-color:var(--c2)}
+.res{display:none}.res.on{display:block}
+.lv{font-weight:800}.lv.g{color:var(--ok)}.lv.a{color:var(--amb)}.lv.r{color:var(--red)}
+.tbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tbar button,.qbtn{min-height:40px;padding:0 14px;border-radius:4px;border:1px solid var(--c2);background:#fff;color:var(--c2);font:inherit;font-weight:700;cursor:pointer}
+.tbar button.p,.qbtn.p{background:var(--c2);color:#fff}
+/* 견적서 */
+.qform{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 12px}
+.qform label{font-size:.85rem;font-weight:700;color:var(--sub)}
+.qform input{width:100%;min-height:40px;border:1px solid var(--line);border-radius:4px;padding:0 10px;font:inherit}
+.qty{width:64px;min-height:34px;border:1px solid var(--line);border-radius:4px;text-align:right;padding:0 6px;font:inherit}
+#quote{border:1px solid var(--ink);background:#fff;padding:26px;margin-top:16px;display:none;overflow-x:auto}
+#quote.on{display:block}
+#quote h3{text-align:center;font-size:1.6rem;letter-spacing:.6em;margin:0 0 18px}
+#quote .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#quote .sum{font-size:1.05rem;font-weight:800;border:2px solid var(--ink);padding:8px 12px;margin:10px 0}
+.faq{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-weight:700;padding:8px 0}
+.faq p{margin:0 0 10px;color:var(--sub)}
+.ft{background:#2A2F35;color:#C9CED4;font-size:.85rem;padding:26px 0 120px}
+.ft a{color:#fff}
+.ft b{color:#fff}
+@media (max-width:900px){.vis .wrap{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.grid2,.qform{grid-template-columns:1fr}.gnb{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.gnb a{white-space:nowrap}}
+@media (max-width:480px){.vis h1{font-size:1.45rem}.q{grid-template-columns:1fr}#quote{padding:14px}#quote .two{grid-template-columns:1fr}#quote table{font-size:.8rem}#quote th,#quote td{padding:6px}.kv th{width:32%}}
+@media print{
+ body *{visibility:hidden}
+ body.pr-quote #quote, body.pr-quote #quote *{visibility:visible}
+ body.pr-quote #quote{position:absolute;left:0;top:0;width:100%;border:0;display:block}
+ body.pr-sum #overview, body.pr-sum #overview *{visibility:visible}
+ body.pr-sum #overview{position:absolute;left:0;top:0;width:100%}
+ body.pr-diag #diag, body.pr-diag #diag *{visibility:visible}
+ body.pr-diag #diag{position:absolute;left:0;top:0;width:100%}
+ .tbar,.qform,.noprint{display:none!important}
+ .tscroll table{min-width:0}
+}
 </style>
-<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
 </head>
 <body>
-<header class="top"><div class="w">
-  <a class="brand" href="./"><img src="mark.png" alt="공공 AI 이음 마크" width="44" height="44"><span><b>공공 AI 이음</b><small>PUBLIC AI LINK</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
-</div></header>
-<div class="hero"><div class="w">
-  <span class="kick">무료 상품 · 공공기관·위탁기관 담당자용</span>
-  <h1>AI를 들여도 쓰지 못하는 이유,<br>대부분 문서와 사람에 있습니다</h1>
-  <p>정부는 AI 공통기반과 AI 상담을 넓히고 있지만, 현장의 문서는 AI가 읽기 어려운 형식에 묶여 있고 직원은 실습할 시간이 없습니다. 큰 사업이 닿지 않는 작은 기관부터, 쓰기 전 준비를 30문항으로 점검합니다.</p>
-  <a class="btn" href="#tool">무료 AI 도입 준비 진단 →</a><a class="btn ghost" href="#shop">상품 보기</a>
-  <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
+<a class="skip" href="#content">본문 바로가기</a>
+<div class="util"><div class="wrap">
+ <span><b>민간 서비스</b> · 공공 AI 이음은 GIP-QUANTUM(국회일보사)이 운영하는 민간 서비스이며 정부·공공기관의 공식 누리집이 아닙니다.</span>
+ <span class="fsz" role="group" aria-label="글자 크기"><button type="button" data-fs="16">가</button> <button type="button" data-fs="18" style="font-size:1.05em">가</button> <button type="button" data-fs="20" style="font-size:1.15em">가</button></span>
 </div></div>
-<main>
-<section class="s" id="tool"><div class="w">
-  <h2>무료 우리 기관 AI 도입 준비 진단</h2>
-  <p class="lead">&quot;예 / 아니오 / 모름&quot;을 고르세요. 아니오·모름이 많은 영역부터 준비하면 됩니다. 결과는 이 브라우저에만 남습니다.</p>
-  <div class="grid2"><div class="card" id="qs"></div><div class="card side" aria-live="polite"><p class="verdict" id="verdict"></p><div id="bars"></div><div class="next" id="next"></div><p style="margin-top:12px"><button class="add" id="pr" type="button">인쇄·PDF 저장</button> <button class="add" id="rs" type="button">처음부터 다시</button></p></div></div>
+<header class="hd"><div class="wrap">
+ <a class="logo" href="./"><img src="mark-192.png" alt="" width="42" height="42"><span><strong>공공 AI 이음</strong><small>PUBLIC AI LINK</small></span></a>
+ <nav class="gnb" aria-label="주 메뉴">
+  <a href="#overview">사업 개요</a><a href="#diag">도입 준비 진단</a><a href="#price">품목·단가</a><a href="#process">도입 절차</a><a href="#security">보안·개인정보</a><a href="#docs">견적·구매 서류</a><a href="#faq">자주 묻는 질문</a>
+ </nav>
+</div></header>
+
+<div class="vis"><div class="wrap">
+ <div>
+  <span class="tag">읍면동 · 소규모 공공기관 · 정부 위탁기관 담당자용</span>
+  <h1>AI를 들이기 전, 문서와 사람부터<br>준비하도록 돕습니다</h1>
+  <p>한글(HWP) 문서 정리, 자주 묻는 민원 지식 정리, 직원 실습, 내부 지침, 사업 기획과 성과 보고까지 — 필요한 품목만 골라 소액으로 시작할 수 있게 규격과 단가를 공개합니다.</p>
+  <div class="btns"><a class="b1" href="#diag">무료 도입 준비 진단</a><a class="b2" href="#price">품목·단가표</a><a class="b2" href="#docs">견적서 만들기</a></div>
+ </div>
+ <div class="kpi"><h2>한눈에 보기</h2><ul>
+  <li>품목 10종 · 1건 11,000원~99,000원(부가세 포함)</li>
+  <li>공개 문서만 받습니다 — 개인정보·비공개 문서 받지 않음</li>
+  <li>견적서 즉시 인쇄 · 사업자 서류 제공</li>
+  <li>법인카드·계좌이체 결제 · 나라장터 등록 준비 중</li>
+ </ul></div>
+</div></div>
+
+<main id="content">
+<section id="overview"><div class="wrap">
+ <h2 class="st"><span>01</span>사업 개요</h2>
+ <p class="lead">내부 결재에 바로 붙일 수 있도록 한 장으로 정리했습니다.</p>
+ <table class="kv"><caption>공공 AI 이음 사업 개요</caption>
+  <tr><th scope="row">서비스명</th><td>공공 AI 이음 — 공공기관 AI 도입 준비 지원</td></tr>
+  <tr><th scope="row">대상</th><td>읍면동 주민센터, 소규모 공공기관, 정부·지자체 위탁기관(복지관·센터 등)</td></tr>
+  <tr><th scope="row">추진 배경</th><td>AI 도구를 들여도 ① 업무 문서가 AI가 읽기 어려운 형식에 묶여 있고 ② 민원 답변 지식이 흩어져 있으며 ③ 직원이 실습할 시간과 내부 지침이 없어 실제 활용으로 이어지지 않는 경우가 많습니다.</td></tr>
+  <tr><th scope="row">주요 내용</th><td>공개 문서 AI 준비 변환 · 민원 지식 정리 · 직원 실습 키트 · 내부 AI 활용 지침 · 쉬운 말·다국어 안내문 · 사업 기획서·과업지시서 초안 · 성과 측정 보고서</td></tr>
+  <tr><th scope="row">기대 효과</th><td>작은 부서·작은 예산으로 시범 도입 → 줄어든 업무 시간을 재서 다음 예산 근거로 활용</td></tr>
+  <tr><th scope="row">금액</th><td>품목당 11,000원~99,000원(부가세 포함) · 필요한 품목만 선택</td></tr>
+  <tr><th scope="row">구매 방법</th><td>기관 소액 구매 절차 · 견적서 발행 · 법인카드·계좌이체 / 나라장터 입찰참가자격 등록 준비 중</td></tr>
+  <tr><th scope="row">운영·판매</th><td>운영 GIP-QUANTUM(국회일보사) · 판매·계약 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 02-783-3114</td></tr>
+ </table>
+ <div class="tbar noprint"><button type="button" class="p" data-print="pr-sum">결재용 개요 1장 인쇄</button></div>
 </div></section>
 
-<section class="s" id="how"><div class="w">
-  <h2>쓰는 법 3단계</h2>
-  <div class="g3"><div class="card"><b>1. 진단하기</b><p class="note">6개 영역 30문항으로 막히는 곳을 찾습니다.</p></div><div class="card"><b>2. 준비하기</b><p class="note">내부 지침을 정하고, 문서를 AI가 읽을 수 있게 바꾸고, 자주 묻는 민원을 지식으로 정리합니다.</p></div><div class="card"><b>3. 실습·보고하기</b><p class="note">부서별 실습 키트로 직원이 직접 써 보고, 줄어든 시간을 보고서로 남겨 다음 예산으로 잇습니다.</p></div></div>
+<section id="diag"><div class="wrap">
+ <h2 class="st"><span>02</span>무료 우리 기관 AI 도입 준비 진단</h2>
+ <p class="lead">6개 영역 30문항에 “예 / 아니오 / 모름”으로 답하세요. 결과는 이 브라우저에만 남고 서버로 보내지 않습니다.</p>
+ <div id="dq"></div>
+ <div class="tbar"><button type="button" class="p" id="dgo">결과 보기</button><button type="button" id="dclr">다시 하기</button><button type="button" data-print="pr-diag">진단 결과 인쇄</button></div>
+ <div class="res" id="dres" aria-live="polite"></div>
 </div></section>
-<section class="s" id="shop" style="background:#fff"><div class="w">
-  <h2>더 편하게 쓰는 상품</h2>
-  <p class="lead">진단은 계속 무료입니다. 문서·민원 준비, 직원 실습, 내부 규정, 쉬운 말·다국어 안내, 사업 기획과 성과 보고까지 필요한 것만 골라 쓰세요. 공공기관은 기관의 구매 절차에 맞춰 견적서·사업자 서류를 드립니다.</p>
-  <div class="prod" style="--pc:4">
-    <div class="card free"><h3>무료 상품</h3><div class="price">0원</div><p class="note">이 페이지의 우리 기관 AI 도입 준비 진단 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
-    <div class="card"><h3>공공문서 AI 준비 변환(공개 문서 100쪽 이내)</h3><div class="price">99,000원 <small>(부가세 포함)</small></div><p class="note">공개 가능한 한글·PDF 문서의 표와 개정 이력을 정리해 AI가 읽기 쉬운 텍스트·표(엑셀) 형식으로 바꿔 드립니다. 개인정보·비공개 문서는 받지 않습니다.(90,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-DOC">신청하기</a></div><div class="card"><h3>민원 지식 정리(자주 묻는 질문 50개)</h3><div class="price">99,000원 <small>(부가세 포함)</small></div><p class="note">보내 주신 공개 자료로 자주 묻는 민원 50개의 답변 초안과 근거 조항을 정리해 기관 챗봇·AI 상담에 넣을 수 있게 드립니다. 최종 답변은 담당 공무원이 확인합니다.(90,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-FAQ">신청하기</a></div><div class="card"><h3>공무원·직원 AI 실습 키트(부서 단위)</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">업무별 실습 과제 20개, 질문 예시 모음, 개인정보·보안 주의사항, 실습 전후 시간 측정표(한글·PDF·PPTX).(30,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-EDU">신청하기</a></div><div class="card"><h3>공공 AI 소식·실습 월 이용권</h3><div class="price">11,000원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 공공 AI 정책·지원 사업·공모 소식 요약, 새 업무별 질문 예시 10개, 개인정보·보안 주의 알림을 이메일로 보내 드립니다.(10,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-MONTH">신청하기</a></div><div class="card"><h3>민원 답변 문안 표준화 키트</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">민원 답변 서식, 어조·존칭 기준, 자주 쓰는 안내 문장 100개, AI 초안을 사람이 검토하는 점검표(한글·엑셀).(30,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-MINWON">신청하기</a></div><div class="card"><h3>기관 AI 활용 지침(내부 규정) 초안</h3><div class="price">55,000원 <small>(부가세 포함)</small></div><p class="note">허용 도구, 개인정보·비공개 자료 입력 금지, AI 결과 검토·기록, 민원인 고지, 오류 정정 절차를 담은 지침 초안과 직원 서약서를 기관 상황에 맞춰 드립니다. 최종 결재는 기관이 합니다.(50,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-GUIDE">신청하기</a></div><div class="card"><h3>쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)</h3><div class="price">55,000원 <small>(부가세 포함)</small></div><p class="note">공개 안내문·공지·서식 설명을 어르신·외국인 주민도 읽기 쉬운 말로 고치고, 고친 곳을 표시해 드립니다.(50,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-PLAIN">신청하기</a></div><div class="card"><h3>외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)</h3><div class="price">99,000원 <small>(부가세 포함)</small></div><p class="note">공개 안내문을 영어·중국어·베트남어 등 5개 언어로 옮긴 AI 번역 초안과 용어표를 드립니다. 원어민 감수가 필요한 문서는 따로 안내합니다.(90,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-MULTI">신청하기</a></div><div class="card"><h3>AI 도입 사업 기획서·과업지시서 초안</h3><div class="price">99,000원 <small>(부가세 포함)</small></div><p class="note">기관이 AI 서비스를 사거나 발주할 때 쓸 사업 기획서, 과업지시서(요구사항), 평가 항목 초안을 정리해 드립니다. 특정 업체를 정하지 않는 중립 문안으로 씁니다.(90,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-RFP">신청하기</a></div><div class="card"><h3>AI 시범 도입 성과 측정 보고서</h3><div class="price">99,000원 <small>(부가세 포함)</small></div><p class="note">시범 부서의 도입 전후 업무 시간·처리 건수를 받아 줄어든 시간, 비용 효과, 확대 권고를 담은 보고서(한글·PPTX)를 만들어 드립니다.(90,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-MEASURE">신청하기</a></div>
-  </div>
-  <div class="card link"><h3>GIP CALL DESK — 위탁기관 전화 응대 — 무료 체험</h3><p class="note">정부 위탁기관·복지관의 이용 문의 전화를 AI가 먼저 받는 상담원을 무료로 시험해 보세요.</p><a class="btn" href="https://www.gipax.kr/calldesk/">상담원 시험하기</a></div>
-  <p class="note">공공 AI 이음은 GIP-QUANTUM(국회일보사)이 운영하는 민간 서비스이며 정부·공공기관의 공식 사이트가 아닙니다. 개인정보·비공개 문서는 받지 않으며, 기관의 보안 규정과 구매 절차가 우선합니다.</p>
+
+<section id="price"><div class="wrap">
+ <h2 class="st"><span>03</span>품목별 규격·단가표</h2>
+ <p class="lead">모든 금액은 원 단위, 합계는 부가세 포함입니다. 품목을 누르면 과업 범위를 볼 수 있습니다.</p>
+ <div class="tscroll"><table><caption>공공 AI 이음 품목·단가표(2026년 12월 기준)</caption>
+  <thead><tr><th scope="col">번호</th><th scope="col">품목 코드</th><th scope="col">품명</th><th scope="col">규격(분량)</th><th scope="col">산출물</th><th scope="col">공급가</th><th scope="col">부가세</th><th scope="col">합계</th><th scope="col">신청</th></tr></thead>
+  <tbody><tr><td class="c">1</td><td class="c"><code>GOV-DOC</code></td><th scope="row">공공문서 AI 준비 변환(공개 문서 100쪽 이내)<span class="kind">용역</span></th><td>공개 문서 100쪽 이내</td><td>텍스트(TXT/MD)·표(XLSX)</td><td class="r">90,000</td><td class="r">9,000</td><td class="r"><b>99,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-DOC" aria-label="공공문서 AI 준비 변환(공개 문서 100쪽 이내) 신청">신청</a></td></tr><tr><td class="c">2</td><td class="c"><code>GOV-FAQ</code></td><th scope="row">민원 지식 정리(자주 묻는 질문 50개)<span class="kind">용역</span></th><td>자주 묻는 민원 50개</td><td>답변 초안·근거 조항(XLSX·HWP)</td><td class="r">90,000</td><td class="r">9,000</td><td class="r"><b>99,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-FAQ" aria-label="민원 지식 정리(자주 묻는 질문 50개) 신청">신청</a></td></tr><tr><td class="c">3</td><td class="c"><code>GOV-EDU</code></td><th scope="row">공무원·직원 AI 실습 키트(부서 단위)<span class="kind">자료</span></th><td>부서 1개 단위</td><td>실습 과제 20개·질문 예시·시간 측정표(HWP·PDF·PPTX)</td><td class="r">30,000</td><td class="r">3,000</td><td class="r"><b>33,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-EDU" aria-label="공무원·직원 AI 실습 키트(부서 단위) 신청">신청</a></td></tr><tr><td class="c">4</td><td class="c"><code>GOV-MONTH</code></td><th scope="row">공공 AI 소식·실습 월 이용권<span class="kind">자료</span></th><td>1개월</td><td>공공 AI 소식 요약·질문 예시 10개(이메일)</td><td class="r">10,000</td><td class="r">1,000</td><td class="r"><b>11,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-MONTH" aria-label="공공 AI 소식·실습 월 이용권 신청">신청</a></td></tr><tr><td class="c">5</td><td class="c"><code>GOV-MINWON</code></td><th scope="row">민원 답변 문안 표준화 키트<span class="kind">자료</span></th><td>기관 1곳</td><td>답변 서식·어조 기준·안내 문장 100개·검토 점검표(HWP·XLSX)</td><td class="r">30,000</td><td class="r">3,000</td><td class="r"><b>33,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-MINWON" aria-label="민원 답변 문안 표준화 키트 신청">신청</a></td></tr><tr><td class="c">6</td><td class="c"><code>GOV-GUIDE</code></td><th scope="row">기관 AI 활용 지침(내부 규정) 초안<span class="kind">용역</span></th><td>기관 1곳</td><td>AI 활용 지침 초안·직원 서약서(HWP)</td><td class="r">50,000</td><td class="r">5,000</td><td class="r"><b>55,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-GUIDE" aria-label="기관 AI 활용 지침(내부 규정) 초안 신청">신청</a></td></tr><tr><td class="c">7</td><td class="c"><code>GOV-PLAIN</code></td><th scope="row">쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)<span class="kind">용역</span></th><td>공개 문서 20쪽 이내</td><td>쉬운 말 수정본·수정 표시본(HWP·PDF)</td><td class="r">50,000</td><td class="r">5,000</td><td class="r"><b>55,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-PLAIN" aria-label="쉬운 말 안내문 다듬기(공개 문서 20쪽 이내) 신청">신청</a></td></tr><tr><td class="c">8</td><td class="c"><code>GOV-MULTI</code></td><th scope="row">외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)<span class="kind">용역</span></th><td>공개 안내문 5쪽 · 5개 언어</td><td>AI 번역 초안·용어표(HWP·XLSX)</td><td class="r">90,000</td><td class="r">9,000</td><td class="r"><b>99,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-MULTI" aria-label="외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어) 신청">신청</a></td></tr><tr><td class="c">9</td><td class="c"><code>GOV-RFP</code></td><th scope="row">AI 도입 사업 기획서·과업지시서 초안<span class="kind">용역</span></th><td>사업 1건</td><td>사업 기획서·과업지시서·평가 항목 초안(HWP)</td><td class="r">90,000</td><td class="r">9,000</td><td class="r"><b>99,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-RFP" aria-label="AI 도입 사업 기획서·과업지시서 초안 신청">신청</a></td></tr><tr><td class="c">10</td><td class="c"><code>GOV-MEASURE</code></td><th scope="row">AI 시범 도입 성과 측정 보고서<span class="kind">용역</span></th><td>시범 부서 1곳</td><td>성과 측정 보고서(HWP·PPTX)</td><td class="r">90,000</td><td class="r">9,000</td><td class="r"><b>99,000</b></td><td class="c"><a class="sbtn" href="https://www.gipax.kr/pay/#GOV-MEASURE" aria-label="AI 시범 도입 성과 측정 보고서 신청">신청</a></td></tr></tbody></table></div>
+ <p class="note">※ 무료: 이 페이지의 도입 준비 진단(30문항)·인쇄 · 분량을 넘는 작업은 견적 후 진행 · 가격은 바뀔 수 있으며 견적서에 적힌 금액이 우선합니다.</p>
+ <h3 style="margin:24px 0 8px;color:var(--c1)">품목별 과업 범위</h3>
+ <details class="spec"><summary><code>GOV-DOC</code> 공공문서 AI 준비 변환(공개 문서 100쪽 이내) <span class="pr">99,000원</span></summary>
+<table class="kv"><caption class="sr">공공문서 AI 준비 변환(공개 문서 100쪽 이내) 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>공개 가능한 한글·PDF 문서의 표와 개정 이력을 정리해 AI가 읽기 쉬운 텍스트·표(엑셀) 형식으로 바꿔 드립니다. 개인정보·비공개 문서는 받지 않습니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>공개 문서 100쪽 이내</td></tr>
+<tr><th scope="row">산출물</th><td>텍스트(TXT/MD)·표(XLSX)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 90,000원 + 부가세 9,000원 = <b>99,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-FAQ</code> 민원 지식 정리(자주 묻는 질문 50개) <span class="pr">99,000원</span></summary>
+<table class="kv"><caption class="sr">민원 지식 정리(자주 묻는 질문 50개) 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>보내 주신 공개 자료로 자주 묻는 민원 50개의 답변 초안과 근거 조항을 정리해 기관 챗봇·AI 상담에 넣을 수 있게 드립니다. 최종 답변은 담당 공무원이 확인합니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>자주 묻는 민원 50개</td></tr>
+<tr><th scope="row">산출물</th><td>답변 초안·근거 조항(XLSX·HWP)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 90,000원 + 부가세 9,000원 = <b>99,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-EDU</code> 공무원·직원 AI 실습 키트(부서 단위) <span class="pr">33,000원</span></summary>
+<table class="kv"><caption class="sr">공무원·직원 AI 실습 키트(부서 단위) 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>업무별 실습 과제 20개, 질문 예시 모음, 개인정보·보안 주의사항, 실습 전후 시간 측정표(한글·PDF·PPTX).</td></tr>
+<tr><th scope="row">규격(분량)</th><td>부서 1개 단위</td></tr>
+<tr><th scope="row">산출물</th><td>실습 과제 20개·질문 예시·시간 측정표(HWP·PDF·PPTX)</td></tr>
+<tr><th scope="row">제공 방법</th><td>내려받기</td></tr>
+<tr><th scope="row">구분</th><td>자료</td></tr>
+<tr><th scope="row">금액</th><td>공급가 30,000원 + 부가세 3,000원 = <b>33,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-MONTH</code> 공공 AI 소식·실습 월 이용권 <span class="pr">11,000원</span></summary>
+<table class="kv"><caption class="sr">공공 AI 소식·실습 월 이용권 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>매달 공공 AI 정책·지원 사업·공모 소식 요약, 새 업무별 질문 예시 10개, 개인정보·보안 주의 알림을 이메일로 보내 드립니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>1개월</td></tr>
+<tr><th scope="row">산출물</th><td>공공 AI 소식 요약·질문 예시 10개(이메일)</td></tr>
+<tr><th scope="row">제공 방법</th><td>이메일 발송</td></tr>
+<tr><th scope="row">구분</th><td>자료</td></tr>
+<tr><th scope="row">금액</th><td>공급가 10,000원 + 부가세 1,000원 = <b>11,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-MINWON</code> 민원 답변 문안 표준화 키트 <span class="pr">33,000원</span></summary>
+<table class="kv"><caption class="sr">민원 답변 문안 표준화 키트 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>민원 답변 서식, 어조·존칭 기준, 자주 쓰는 안내 문장 100개, AI 초안을 사람이 검토하는 점검표(한글·엑셀).</td></tr>
+<tr><th scope="row">규격(분량)</th><td>기관 1곳</td></tr>
+<tr><th scope="row">산출물</th><td>답변 서식·어조 기준·안내 문장 100개·검토 점검표(HWP·XLSX)</td></tr>
+<tr><th scope="row">제공 방법</th><td>내려받기</td></tr>
+<tr><th scope="row">구분</th><td>자료</td></tr>
+<tr><th scope="row">금액</th><td>공급가 30,000원 + 부가세 3,000원 = <b>33,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-GUIDE</code> 기관 AI 활용 지침(내부 규정) 초안 <span class="pr">55,000원</span></summary>
+<table class="kv"><caption class="sr">기관 AI 활용 지침(내부 규정) 초안 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>허용 도구, 개인정보·비공개 자료 입력 금지, AI 결과 검토·기록, 민원인 고지, 오류 정정 절차를 담은 지침 초안과 직원 서약서를 기관 상황에 맞춰 드립니다. 최종 결재는 기관이 합니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>기관 1곳</td></tr>
+<tr><th scope="row">산출물</th><td>AI 활용 지침 초안·직원 서약서(HWP)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 50,000원 + 부가세 5,000원 = <b>55,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-PLAIN</code> 쉬운 말 안내문 다듬기(공개 문서 20쪽 이내) <span class="pr">55,000원</span></summary>
+<table class="kv"><caption class="sr">쉬운 말 안내문 다듬기(공개 문서 20쪽 이내) 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>공개 안내문·공지·서식 설명을 어르신·외국인 주민도 읽기 쉬운 말로 고치고, 고친 곳을 표시해 드립니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>공개 문서 20쪽 이내</td></tr>
+<tr><th scope="row">산출물</th><td>쉬운 말 수정본·수정 표시본(HWP·PDF)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 50,000원 + 부가세 5,000원 = <b>55,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-MULTI</code> 외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어) <span class="pr">99,000원</span></summary>
+<table class="kv"><caption class="sr">외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어) 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>공개 안내문을 영어·중국어·베트남어 등 5개 언어로 옮긴 AI 번역 초안과 용어표를 드립니다. 원어민 감수가 필요한 문서는 따로 안내합니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>공개 안내문 5쪽 · 5개 언어</td></tr>
+<tr><th scope="row">산출물</th><td>AI 번역 초안·용어표(HWP·XLSX)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 90,000원 + 부가세 9,000원 = <b>99,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-RFP</code> AI 도입 사업 기획서·과업지시서 초안 <span class="pr">99,000원</span></summary>
+<table class="kv"><caption class="sr">AI 도입 사업 기획서·과업지시서 초안 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>기관이 AI 서비스를 사거나 발주할 때 쓸 사업 기획서, 과업지시서(요구사항), 평가 항목 초안을 정리해 드립니다. 특정 업체를 정하지 않는 중립 문안으로 씁니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>사업 1건</td></tr>
+<tr><th scope="row">산출물</th><td>사업 기획서·과업지시서·평가 항목 초안(HWP)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 90,000원 + 부가세 9,000원 = <b>99,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details><details class="spec"><summary><code>GOV-MEASURE</code> AI 시범 도입 성과 측정 보고서 <span class="pr">99,000원</span></summary>
+<table class="kv"><caption class="sr">AI 시범 도입 성과 측정 보고서 과업 범위</caption>
+<tr><th scope="row">과업 내용</th><td>시범 부서의 도입 전후 업무 시간·처리 건수를 받아 줄어든 시간, 비용 효과, 확대 권고를 담은 보고서(한글·PPTX)를 만들어 드립니다.</td></tr>
+<tr><th scope="row">규격(분량)</th><td>시범 부서 1곳</td></tr>
+<tr><th scope="row">산출물</th><td>성과 측정 보고서(HWP·PPTX)</td></tr>
+<tr><th scope="row">제공 방법</th><td>파일 전달</td></tr>
+<tr><th scope="row">구분</th><td>용역</td></tr>
+<tr><th scope="row">금액</th><td>공급가 90,000원 + 부가세 9,000원 = <b>99,000원</b></td></tr>
+<tr><th scope="row">납기</th><td>자료 접수 후 협의해 견적서에 적습니다</td></tr>
+<tr><th scope="row">검수</th><td>기관 담당자가 산출물을 확인하고, 고칠 곳은 1회 반영합니다</td></tr>
+</table></details>
 </div></section>
-<section class="s" id="faq"><div class="w">
-  <h2>자주 묻는 질문</h2>
-  <details><summary>정부 사이트인가요?</summary><p>아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요.</p></details><details><summary>기관 문서를 보내도 안전한가요?</summary><p>공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다.</p></details><details><summary>공공기관이 바로 살 수 있나요?</summary><p>기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다.</p></details><details><summary>진단 결과는 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다.</p></details>
-  <h2 style="margin-top:28px">함께 쓰면 좋은 GIP 홈</h2>
-  <div class="nxs"><a class="nx" href="https://www.gipax.kr/jodal/">조달도움 · 나라장터 입찰 준비 →</a><a class="nx" href="https://www.gipax.kr/rulekeep/">기준지킴 · 정부 지원 기관 기준 점검 →</a><a class="nx" href="https://www.gipax.kr/calldesk/">GIP CALL DESK · AI 전화상담원 →</a><a class="nx" href="https://www.gipax.kr/carecenter/">돌봄센터 도우미 →</a></div>
+
+<section id="process"><div class="wrap">
+ <h2 class="st"><span>04</span>도입 절차</h2>
+ <p class="lead">작게 시작해 성과를 재고, 그 결과로 다음 단계를 정하는 순서입니다.</p>
+ <ol class="steps">
+  <li><b>진단</b>무료 30문항으로 준비가 부족한 영역을 찾습니다.</li>
+  <li><b>견적</b>필요한 품목을 골라 견적서를 출력합니다.</li>
+  <li><b>구매</b>기관 내부 결재 후 법인카드·계좌이체로 결제합니다.</li>
+  <li><b>자료 전달</b>공개 가능한 문서만 이메일로 보내 주세요.</li>
+  <li><b>납품·검수</b>산출물을 확인하고, 고칠 곳은 1회 반영합니다.</li>
+  <li><b>성과 확인</b>줄어든 시간을 재서 다음 예산 근거로 씁니다.</li>
+ </ol>
+</div></section>
+
+<section id="security"><div class="wrap">
+ <h2 class="st"><span>05</span>보안·개인정보 원칙</h2>
+ <p class="lead">기관의 보안 규정과 구매 절차가 이 원칙보다 우선합니다.</p>
+ <table class="kv"><caption>자료 처리 원칙</caption>
+  <tr><th scope="row">받는 자료</th><td>기관이 이미 공개했거나 공개해도 되는 문서(안내문·매뉴얼·서식 설명·공개 지침 등)</td></tr>
+  <tr><th scope="row">받지 않는 자료</th><td>주민등록번호 등 개인정보가 든 문서, 비공개·대외비 문서, 민원인 개인 민원 내용</td></tr>
+  <tr><th scope="row">보관·파기</th><td>작업이 끝나면 받은 자료를 30일 안에 지웁니다</td></tr>
+  <tr><th scope="row">사람 검토</th><td>AI가 만든 초안은 반드시 기관 담당자가 확인한 뒤 사용합니다. 결정은 사람이 합니다</td></tr>
+  <tr><th scope="row">진단 도구</th><td>이 페이지의 진단 답변은 이용자 브라우저에만 저장되며 서버로 보내지 않습니다</td></tr>
+  <tr><th scope="row">클라우드형 사용</th><td>현재 품목은 파일·자료로 납품하는 용역·자료 형태입니다. 기관이 클라우드 서비스를 직접 쓰는 경우에는 기관이 요구하는 보안 인증을 먼저 확인하세요</td></tr>
+ </table>
+ <div class="box warn">개인정보가 든 문서는 보내지 마세요. 실수로 받은 경우 열람하지 않고 바로 지운 뒤 알려 드립니다.</div>
+</div></section>
+
+<section id="docs"><div class="wrap">
+ <h2 class="st"><span>06</span>견적서 만들기 · 구매 서류</h2>
+ <p class="lead">품목과 수량을 고르면 인쇄용 견적서가 바로 만들어집니다. 직인이 찍힌 견적서·사업자등록증 사본은 이메일로 요청해 주세요.</p>
+ <div class="qform">
+  <div><label for="qorg">기관명</label><input id="qorg" autocomplete="organization" placeholder="예: ○○시 ○○동 행정복지센터"></div>
+  <div><label for="qdept">부서·담당자</label><input id="qdept" placeholder="예: 총무팀 홍길동 주무관"></div>
+  <div><label for="qtel">연락처(선택)</label><input id="qtel" inputmode="tel" placeholder="예: 02-000-0000"></div>
+ </div>
+ <div class="tscroll"><table><caption>견적 품목 선택</caption>
+  <thead><tr><th scope="col">선택</th><th scope="col">품명</th><th scope="col">규격</th><th scope="col">단가(부가세 포함)</th><th scope="col">수량</th></tr></thead>
+  <tbody id="qitems"></tbody></table></div>
+ <div class="tbar"><button type="button" class="p" id="qmake">견적서 만들기</button><button type="button" id="qprint" data-print="pr-quote">견적서 인쇄·PDF 저장</button><a class="qbtn" id="qmail" href="mailto:news@dailypress.co.kr" style="display:inline-flex;align-items:center;text-decoration:none">직인 견적서 요청 메일</a></div>
+ <div id="quote" aria-live="polite"></div>
+ <div class="grid2" style="margin-top:20px">
+  <table class="kv"><caption>구매 시 드리는 서류</caption>
+   <tr><th scope="row">견적서</th><td>이 페이지에서 바로 출력 / 직인본은 이메일 요청</td></tr>
+   <tr><th scope="row">사업자등록증 사본</th><td>이메일 요청</td></tr>
+   <tr><th scope="row">과업 범위(규격서)</th><td>위 「품목별 과업 범위」 인쇄 또는 이메일 요청</td></tr>
+   <tr><th scope="row">거래명세서·세금계산서</th><td>결제 후 발행</td></tr>
+  </table>
+  <table class="kv"><caption>문의</caption>
+   <tr><th scope="row">전화</th><td>02-783-3114 (평일 10:00~18:00)</td></tr>
+   <tr><th scope="row">이메일</th><td><a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></td></tr>
+   <tr><th scope="row">판매·계약</th><td>지팍스(GIPAX) · 대표 조광진 · 882-01-04477</td></tr>
+   <tr><th scope="row">조달</th><td>나라장터 입찰참가자격 등록 준비 중</td></tr>
+  </table>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <h2 class="st"><span>07</span>자주 묻는 질문</h2>
+ <details class="faq"><summary>정부 사이트인가요?</summary><p>아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요.</p></details><details class="faq"><summary>기관 문서를 보내도 안전한가요?</summary><p>공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다.</p></details><details class="faq"><summary>공공기관이 바로 살 수 있나요?</summary><p>기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다.</p></details><details class="faq"><summary>진단 결과는 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다.</p></details><details class="faq"><summary>나라장터로 살 수 있나요?</summary><p>나라장터 입찰참가자격 등록을 준비하고 있습니다. 등록 전에는 기관의 소액 구매 절차에 맞춰 견적서와 사업자 서류를 드리고, 법인카드·계좌이체로 결제할 수 있습니다.</p></details><details class="faq"><summary>견적서는 어떻게 받나요?</summary><p>이 페이지의 「견적서 만들기」에서 품목과 수량을 고르면 바로 인쇄용 견적서가 나옵니다. 직인이 찍힌 견적서가 필요하면 이메일로 요청해 주세요.</p></details><details class="faq"><summary>특정 업체를 정해 두는 문안인가요?</summary><p>과업지시서 초안(GOV-RFP)은 특정 업체를 정하지 않는 중립 문안으로 씁니다.</p></details>
+ <h3 style="margin:26px 0 8px;color:var(--c1)">함께 보면 좋은 곳</h3>
+ <ul><li><a href="https://www.gipax.kr/jodal/">조달도움 · 나라장터 입찰 준비</a></li><li><a href="https://www.gipax.kr/rulekeep/">기준지킴 · 정부 지원 기관 기준 점검</a></li><li><a href="https://www.gipax.kr/calldesk/">GIP CALL DESK · AI 전화상담원</a></li><li><a href="https://www.gipax.kr/carecenter/">돌봄센터 도우미</a></li></ul>
 </div></section>
 </main>
-<footer class="ft"><div class="w">
-  공공 AI 이음 PUBLIC AI LINK · GIP-QUANTUM 생활 지원 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
-  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/#life">가족·생활 지원 홈 모두 보기</a>
+
+<footer class="ft"><div class="wrap">
+ <p><b>공공 AI 이음</b> · 운영 GIP-QUANTUM(국회일보사, 사업자등록번호 868-15-02223) · 서울특별시 강남구 강남대로92길 31, 6층 107호 · 판매·계약 지팍스(GIPAX, 882-01-04477, 대표 조광진) · 02-783-3114 · news@dailypress.co.kr</p>
+ <p>공공 AI 이음은 GIP-QUANTUM(국회일보사)이 운영하는 민간 서비스이며 정부·공공기관의 공식 사이트가 아닙니다. 개인정보·비공개 문서는 받지 않으며, 기관의 보안 규정과 구매 절차가 우선합니다.</p>
 </div></footer>
-<script>var CFG={"key": "gip-govai-v1", "tool": "check", "areas": [["맡길 업무", ["AI에 맡길 반복 업무 3가지를 적어 두었다", "그 업무에 하루 몇 시간이 드는지 안다", "사람이 꼭 판단해야 하는 단계를 구분했다", "민원 문의 중 자주 오는 질문 20개를 알고 있다", "시범으로 써 볼 부서를 정했다"], "한 부서, 한 업무로 작게 시작해 줄어든 시간을 재면 다음 예산을 설득하기 쉽습니다."], ["문서·데이터", ["업무 매뉴얼·지침이 최신판으로 한곳에 모여 있다", "한글(HWP) 문서의 표를 AI가 읽을 수 있는 형식으로 바꿀 수 있다", "연도별 개정 이력이 섞이지 않게 정리돼 있다", "민원 답변 예시가 정리돼 있다", "개인정보가 든 문서와 공개 문서를 나눠 두었다"], "AI 품질은 문서 정리에서 갈립니다. 표가 많은 한글 문서는 먼저 텍스트·표 형식으로 바꿔 두세요."], ["보안·망", ["업무망과 인터넷망에서 각각 쓸 수 있는 AI를 구분했다", "개인정보를 외부 AI에 넣지 않는 규칙이 있다", "기관에서 허용한 AI 도구 목록이 있다", "클라우드 서비스를 쓸 때 필요한 보안 인증을 확인했다", "AI가 만든 문서를 사람이 검토하고 남기는 절차가 있다"], "개인정보는 외부 AI에 넣지 않는 것이 출발점입니다. 업무망에서 쓸 수 있는 공통 AI가 있는지 먼저 확인하세요."], ["조달·예산", ["디지털서비스 전문계약 등 AI 서비스를 사는 경로를 안다", "소액 구매가 가능한 범위를 확인했다", "시범 사용 예산을 잡았다", "정부 공통기반·지원센터 지원 사업을 확인했다", "도입 성과(줄어든 시간)를 잴 방법을 정했다"], "소액 시범 도입으로 성과를 잰 뒤 정식 사업으로 키우는 순서가 안전합니다. 구매 범위는 기관 계약 담당과 확인하세요."], ["사람·교육", ["AI를 써 본 직원이 부서마다 1명 이상 있다", "직원이 실습할 수 있는 시간을 따로 잡았다", "업무별 질문 예시(프롬프트)를 공유한다", "AI가 틀린 답을 낼 수 있음을 직원이 알고 있다", "잘 된 사례를 다른 부서와 나눈다"], "정책보다 실습이 부족합니다. 업무별 과제로 직접 써 보는 시간을 정례화하세요."], ["책임·신뢰", ["AI 활용 사실을 민원인에게 알리는 기준이 있다", "AI가 결정을 대신하지 않는다는 원칙이 있다", "잘못된 안내가 나갔을 때 바로잡는 절차가 있다", "인공지능 기본법 등 바뀐 규정을 확인했다", "민원인의 이의 제기 창구가 있다"], "AI는 돕는 도구이고 결정은 사람이 합니다. 잘못된 안내를 바로잡는 절차를 먼저 정하세요."]]};
+
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+<script>
 (function(){
-  'use strict';
-  var D=document,$=function(i){return D.getElementById(i)};
-  function load(){try{return JSON.parse(localStorage.getItem(CFG.key)||'{}')||{}}catch(e){return {}}}
-  function save(){try{localStorage.setItem(CFG.key,JSON.stringify(st))}catch(e){}}
-  var st=load();st.a=st.a||{};st.s=st.s||{};
-  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function track(n,p){try{if(window.gtag)gtag('event',n,p||{})}catch(e){}}
-
-  /* 체크리스트: check = 예/아니오/모름, check2 = 했음/아직 */
-  if(CFG.areas){
-    var two=CFG.tool==='check2';
-    var O=two?[['y','했음',''],['n','아직','no']]:[['y','예',''],['n','아니오','no'],['u','모름','unk']];
-    var qs=$('qs'),h='';
-    CFG.areas.forEach(function(a,ai){
-      h+='<div class="area"><h3>'+esc(a[0])+'</h3>';
-      a[1].forEach(function(q,qi){
-        var id=ai+'-'+qi;
-        h+='<div class="q"><span>'+esc(q)+'</span><span class="opts" role="group" aria-label="'+esc(q)+'">';
-        O.forEach(function(o){h+='<button type="button" class="'+o[2]+'" data-q="'+id+'" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>'});
-        h+='</span></div>';
-      });
-      h+='</div>';
-    });
-    qs.innerHTML=h;
-    qs.addEventListener('click',function(e){
-      var b=e.target.closest('button[data-q]');if(!b)return;
-      st.a[b.dataset.q]=b.dataset.v;save();paint();
-      if(!st.t){st.t=1;save();track('free_tool_use',{home:CFG.key})}
-    });
-    $('pr').onclick=function(){window.print()};
-    $('rs').onclick=function(){st.a={};save();paint()};
-    paint();
-  }
-  function paint(){
-    D.querySelectorAll('.opts button').forEach(function(b){b.setAttribute('aria-pressed',st.a[b.dataset.q]===b.dataset.v?'true':'false')});
-    var bars='',todo=[],answered=0,total=0;
-    CFG.areas.forEach(function(a,ai){
-      var y=0,n=0,cnt=a[1].length;
-      a[1].forEach(function(q,qi){var v=st.a[ai+'-'+qi];total++;if(v){answered++;if(v==='y')y++;else n++}});
-      var pct=Math.round(y/cnt*100);
-      var col=pct>=80?'#16A34A':pct>=50?'#D97706':'#DC2626';
-      var lab=two?pct+'% 준비':(n===0&&y===0?'아직 체크 전':pct>=80?'괜찮음':pct>=50?'살펴보기':'먼저 챙기기');
-      bars+='<div class="bar"><div class="lb"><span>'+esc(a[0])+'</span><span style="color:'+col+'">'+lab+'</span></div><div class="tr"><i style="width:'+pct+'%;background:'+col+'"></i></div></div>';
-      if(n>0)todo.push([n,a[0],a[2]]);
-    });
-    todo.sort(function(x,y){return y[0]-x[0]});
-    var v=$('verdict');
-    if(!answered)v.textContent='왼쪽 문항을 고르면 여기에 결과가 나옵니다.';
-    else if(!todo.length)v.textContent=answered+'/'+total+'문항 · 지금까지 고른 문항은 모두 잘 되어 있습니다.';
-    else v.textContent=answered+'/'+total+'문항 · 먼저 챙길 곳: '+todo.slice(0,2).map(function(t){return t[1]}).join(', ');
-    $('bars').innerHTML=bars;
-    $('next').innerHTML=todo.length?'<b>바로 할 일</b><ol>'+todo.slice(0,4).map(function(t){return '<li><b>'+esc(t[1])+'</b> — '+esc(t[2])+'</li>'}).join('')+'</ol>':'';
-  }
-
-  /* 퀴즈 */
-  function quiz(el,Q,k){
-    if(!el)return;
-    var i=0,score=0,done=false;
-    function show(){
-      if(i>=Q.length){
-        el.innerHTML='<div class="qz"><p class="verdict">'+Q.length+'문제 중 '+score+'문제를 맞혔습니다.</p><p>'+(score===Q.length?'아주 잘하셨습니다. 이 감각을 가족과 나눠 주세요.':'틀린 상황은 실제로도 속기 쉬운 수법입니다. 한 번 더 해 보시면 금방 익숙해집니다.')+'</p><p><b>기억할 것 세 가지:</b> 돈·상품권·앱 설치를 요구하면 일단 끊는다. 원래 번호로 직접 확인한다. 의심되면 112·1332.</p><div class="ab"><button type="button" class="nx2" id="'+k+'again">다시 하기</button></div></div>';
-        $(k+'again').onclick=function(){i=0;score=0;show()};
-        if(!done){done=true;track('free_tool_use',{home:CFG.key,quiz:k,score:score})}
-        return;
-      }
-      var q=Q[i];
-      el.innerHTML='<div class="qz"><span class="pg">'+(i+1)+' / '+Q.length+'</span><div class="sit">'+esc(q[0])+'</div><div class="ab"><button type="button" class="sc" data-a="1">사기</button><button type="button" class="okb" data-a="0">정상</button></div><div id="'+k+'r"></div></div>';
-      el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){
-        var right=+b.dataset.a===q[1];if(right)score++;
-        el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});
-        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음 →</button></div>';
-        $(k+'n').onclick=function(){i++;show()};
-      }});
-    }
-    show();
-  }
-  if(CFG.quiz)quiz($('quiz'),CFG.quiz,'q1');
-  if(CFG.quiz2)quiz($('quiz2'),CFG.quiz2,'q2');
-
-  /* 폰 설정 점검표 */
-  if(CFG.setup){
-    var sb=$('setupBox');
-    sb.innerHTML=CFG.setup.map(function(t,i){return '<label class="st"><input type="checkbox" data-i="'+i+'"'+(st.s[i]?' checked':'')+'> '+esc(t)+'</label>'}).join('')+'<p class="note" id="sdone"></p>';
-    function cnt(){var c=0;CFG.setup.forEach(function(t,i){if(st.s[i])c++});$('sdone').textContent=c+' / '+CFG.setup.length+'개 완료'}
-    sb.addEventListener('change',function(e){var i=e.target.dataset.i;if(i==null)return;st.s[i]=e.target.checked?1:0;save();cnt()});
-    cnt();
-  }
+var D=document,$=function(i){return D.getElementById(i)};
+var A=[["맡길 업무", ["AI에 맡길 반복 업무 3가지를 적어 두었다", "그 업무에 하루 몇 시간이 드는지 안다", "사람이 꼭 판단해야 하는 단계를 구분했다", "민원 문의 중 자주 오는 질문 20개를 알고 있다", "시범으로 써 볼 부서를 정했다"], "한 부서, 한 업무로 작게 시작해 줄어든 시간을 재면 다음 예산을 설득하기 쉽습니다."], ["문서·데이터", ["업무 매뉴얼·지침이 최신판으로 한곳에 모여 있다", "한글(HWP) 문서의 표를 AI가 읽을 수 있는 형식으로 바꿀 수 있다", "연도별 개정 이력이 섞이지 않게 정리돼 있다", "민원 답변 예시가 정리돼 있다", "개인정보가 든 문서와 공개 문서를 나눠 두었다"], "AI 품질은 문서 정리에서 갈립니다. 표가 많은 한글 문서는 먼저 텍스트·표 형식으로 바꿔 두세요."], ["보안·망", ["업무망과 인터넷망에서 각각 쓸 수 있는 AI를 구분했다", "개인정보를 외부 AI에 넣지 않는 규칙이 있다", "기관에서 허용한 AI 도구 목록이 있다", "클라우드 서비스를 쓸 때 필요한 보안 인증을 확인했다", "AI가 만든 문서를 사람이 검토하고 남기는 절차가 있다"], "개인정보는 외부 AI에 넣지 않는 것이 출발점입니다. 업무망에서 쓸 수 있는 공통 AI가 있는지 먼저 확인하세요."], ["조달·예산", ["디지털서비스 전문계약 등 AI 서비스를 사는 경로를 안다", "소액 구매가 가능한 범위를 확인했다", "시범 사용 예산을 잡았다", "정부 공통기반·지원센터 지원 사업을 확인했다", "도입 성과(줄어든 시간)를 잴 방법을 정했다"], "소액 시범 도입으로 성과를 잰 뒤 정식 사업으로 키우는 순서가 안전합니다. 구매 범위는 기관 계약 담당과 확인하세요."], ["사람·교육", ["AI를 써 본 직원이 부서마다 1명 이상 있다", "직원이 실습할 수 있는 시간을 따로 잡았다", "업무별 질문 예시(프롬프트)를 공유한다", "AI가 틀린 답을 낼 수 있음을 직원이 알고 있다", "잘 된 사례를 다른 부서와 나눈다"], "정책보다 실습이 부족합니다. 업무별 과제로 직접 써 보는 시간을 정례화하세요."], ["책임·신뢰", ["AI 활용 사실을 민원인에게 알리는 기준이 있다", "AI가 결정을 대신하지 않는다는 원칙이 있다", "잘못된 안내가 나갔을 때 바로잡는 절차가 있다", "인공지능 기본법 등 바뀐 규정을 확인했다", "민원인의 이의 제기 창구가 있다"], "AI는 돕는 도구이고 결정은 사람이 합니다. 잘못된 안내를 바로잡는 절차를 먼저 정하세요."]], P=[["GOV-DOC", "공공문서 AI 준비 변환(공개 문서 100쪽 이내)", 99000, 90000, "공개 문서 100쪽 이내"], ["GOV-FAQ", "민원 지식 정리(자주 묻는 질문 50개)", 99000, 90000, "자주 묻는 민원 50개"], ["GOV-EDU", "공무원·직원 AI 실습 키트(부서 단위)", 33000, 30000, "부서 1개 단위"], ["GOV-MONTH", "공공 AI 소식·실습 월 이용권", 11000, 10000, "1개월"], ["GOV-MINWON", "민원 답변 문안 표준화 키트", 33000, 30000, "기관 1곳"], ["GOV-GUIDE", "기관 AI 활용 지침(내부 규정) 초안", 55000, 50000, "기관 1곳"], ["GOV-PLAIN", "쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)", 55000, 50000, "공개 문서 20쪽 이내"], ["GOV-MULTI", "외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)", 99000, 90000, "공개 안내문 5쪽 · 5개 언어"], ["GOV-RFP", "AI 도입 사업 기획서·과업지시서 초안", 99000, 90000, "사업 1건"], ["GOV-MEASURE", "AI 시범 도입 성과 측정 보고서", 99000, 90000, "시범 부서 1곳"]], K='gip-govai-v2';
+function won(n){return n.toLocaleString('ko-KR')}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* 글자 크기 */
+D.querySelectorAll('[data-fs]').forEach(function(b){b.addEventListener('click',function(){D.documentElement.style.setProperty('--fs',b.dataset.fs+'px');try{localStorage.setItem('gip-govai-fs',b.dataset.fs)}catch(e){}})});
+try{var f=localStorage.getItem('gip-govai-fs');if(f)D.documentElement.style.setProperty('--fs',f+'px')}catch(e){}
+/* 인쇄 */
+D.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){var c=b.dataset.print;if(c==='pr-quote'&&!$('quote').classList.contains('on'))make();if(c==='pr-diag'&&!$('dres').classList.contains('on'))show();D.body.classList.add(c);setTimeout(function(){window.print();D.body.classList.remove(c)},50)})});
+/* 진단 */
+var S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+var h='';A.forEach(function(a,i){h+='<div class="area"><h3><span>'+(i+1)+'. '+esc(a[0])+'</span><span id="ac'+i+'"></span></h3>';a[1].forEach(function(q,j){var id='q'+i+'_'+j;h+='<div class="q"><span id="l'+id+'">'+esc(q)+'</span><fieldset aria-labelledby="l'+id+'"><legend>'+esc(q)+'</legend>'+['예','아니오','모름'].map(function(v){return '<label><input type="radio" name="'+id+'" value="'+v+'"'+(S[id]===v?' checked':'')+'> '+v+'</label>'}).join('')+'</fieldset></div>'});h+='</div>'});
+$('dq').innerHTML=h;
+$('dq').addEventListener('change',function(e){if(e.target.name){S[e.target.name]=e.target.value;try{localStorage.setItem(K,JSON.stringify(S))}catch(x){}}});
+function show(){var tot=0,ans=0,o='<h3 style="color:var(--c1)">진단 결과</h3><table><caption>영역별 준비 상태</caption><thead><tr><th scope="col">영역</th><th scope="col">준비됨(예)</th><th scope="col">상태</th><th scope="col">먼저 할 일</th></tr></thead><tbody>';
+ A.forEach(function(a,i){var y=0;a[1].forEach(function(q,j){var v=S['q'+i+'_'+j];if(v)ans++;if(v==='예')y++});tot+=y;var lv=y>=4?['g','준비됨']:y>=2?['a','보완 필요']:['r','우선 준비'];o+='<tr><th scope="row">'+esc(a[0])+'</th><td class="c">'+y+' / '+a[1].length+'</td><td class="c"><span class="lv '+lv[0]+'">'+lv[1]+'</span></td><td>'+esc(a[2])+'</td></tr>'});
+ o+='</tbody></table><p class="note">전체 '+tot+' / 30 · 답한 문항 '+ans+' / 30 · 「우선 준비」 영역부터 시작하세요. 관련 품목은 <a href="#price">품목·단가표</a>에서 볼 수 있습니다.</p>';$('dres').innerHTML=o;$('dres').classList.add('on')}
+$('dgo').addEventListener('click',function(){show();$('dres').scrollIntoView({behavior:'smooth',block:'start'})});
+$('dclr').addEventListener('click',function(){S={};try{localStorage.removeItem(K)}catch(e){};D.querySelectorAll('#dq input').forEach(function(i){i.checked=false});$('dres').classList.remove('on')});
+/* 견적 */
+$('qitems').innerHTML=P.map(function(p,i){return '<tr><td class="c"><input type="checkbox" id="qc'+i+'" aria-label="'+esc(p[1])+' 선택"></td><th scope="row"><label for="qc'+i+'">'+esc(p[1])+'</label></th><td>'+esc(p[4])+'</td><td class="r">'+won(p[2])+'</td><td class="c"><input class="qty" type="number" min="1" max="99" value="1" id="qn'+i+'" aria-label="'+esc(p[1])+' 수량"></td></tr>'}).join('');
+function make(){var it=[],sup=0,tot=0;P.forEach(function(p,i){if($('qc'+i).checked){var n=Math.max(1,Math.min(99,parseInt($('qn'+i).value,10)||1));it.push([p,n]);sup+=p[3]*n;tot+=p[2]*n}});
+ if(!it.length){$('quote').innerHTML='<p>견적에 넣을 품목을 하나 이상 골라 주세요.</p>';$('quote').classList.add('on');return}
+ var d=new Date(),ds=d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일',v=new Date(d.getTime()+30*864e5),vs=v.getFullYear()+'년 '+(v.getMonth()+1)+'월 '+v.getDate()+'일';
+ var org=$('qorg').value.trim()||'(기관명)',dep=$('qdept').value.trim(),tel=$('qtel').value.trim();
+ var o='<h3>견 적 서</h3><div class="two"><table class="kv"><caption>수신</caption><tr><th scope="row">수신</th><td>'+esc(org)+' 귀하</td></tr><tr><th scope="row">담당</th><td>'+esc(dep||'-')+'</td></tr><tr><th scope="row">연락처</th><td>'+esc(tel||'-')+'</td></tr><tr><th scope="row">견적일</th><td>'+ds+'</td></tr><tr><th scope="row">유효기간</th><td>'+vs+'까지(30일)</td></tr></table>';
+ o+='<table class="kv"><caption>공급자</caption><tr><th scope="row">상호</th><td>지팍스(GIPAX)</td></tr><tr><th scope="row">등록번호</th><td>882-01-04477</td></tr><tr><th scope="row">대표</th><td>조광진 (직인은 요청 시 발행본에 날인)</td></tr><tr><th scope="row">업태·서비스</th><td>소프트웨어·콘텐츠 / 공공 AI 이음</td></tr><tr><th scope="row">연락처</th><td>02-783-3114 · news@dailypress.co.kr</td></tr></table></div>';
+ o+='<div class="sum">합계 금액 : 일금 '+won(tot)+'원정 (부가세 포함)</div><table><caption>견적 내역</caption><thead><tr><th scope="col">번호</th><th scope="col">품명</th><th scope="col">규격</th><th scope="col">수량</th><th scope="col">단가(공급가)</th><th scope="col">공급가액</th><th scope="col">부가세</th></tr></thead><tbody>';
+ it.forEach(function(x,k){var p=x[0],n=x[1];o+='<tr><td class="c">'+(k+1)+'</td><td>'+esc(p[0])+' '+esc(p[1])+'</td><td>'+esc(p[4])+'</td><td class="c">'+n+'</td><td class="r">'+won(p[3])+'</td><td class="r">'+won(p[3]*n)+'</td><td class="r">'+won((p[2]-p[3])*n)+'</td></tr>'});
+ o+='<tr><th scope="row" colspan="5">합계</th><td class="r"><b>'+won(sup)+'</b></td><td class="r"><b>'+won(tot-sup)+'</b></td></tr></tbody></table>';
+ o+='<p class="note">· 납기: 자료 접수 후 협의 · 결제: 법인카드 또는 계좌이체(계좌는 발행본에 기재) · 공개 문서만 받으며 개인정보·비공개 문서는 받지 않습니다 · 산출물 검수 후 1회 수정 반영</p>';
+ $('quote').innerHTML=o;$('quote').classList.add('on');
+ var body='공공 AI 이음 직인 견적서를 요청합니다.%0D%0A기관명: '+encodeURIComponent(org)+'%0D%0A담당: '+encodeURIComponent(dep)+'%0D%0A연락처: '+encodeURIComponent(tel)+'%0D%0A품목: '+encodeURIComponent(it.map(function(x){return x[0][0]+' x'+x[1]}).join(', '))+'%0D%0A합계(부가세 포함): '+won(tot)+'원';
+ $('qmail').href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[공공 AI 이음] 직인 견적서 요청 - '+org)+'&body='+body;}
+$('qmake').addEventListener('click',function(){make();$('quote').scrollIntoView({behavior:'smooth',block:'start'})});
 })();
 </script>
 </body>
