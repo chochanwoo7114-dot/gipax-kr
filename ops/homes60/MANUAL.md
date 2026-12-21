@@ -12,5 +12,6 @@
   7. 공용 레이어: `<script src="https://baroapp.kr/shared/gip-shared.js?v=29" defer></script>`, body 에 overflow-x:clip
 - 가격 원칙(대표 확인 전 기본값): 월 이용권 9,900원 + 부가세, 자료·보고서 30,000원 + 부가세, 맞춤 실행표 49,900원 + 부가세. 다른 가격이 필요하면 만들지 말고 '대표 확인 필요'로 기록.
 - 금지: 대출·투자 중개, 법률·세무·노무 대리 표현, 최초·최고·유일·1위·보장·100%·무조건·벤치마킹·무료 미끼, 지어낸 숫자·후기, 다른 회사 이름(미국 모델 이름은 내부 참고용), 내부 작업 기록.
-- 등록: baroapp-kr shared/call-kb.json 의 가장 가까운 기존 홈 ps 에 무료·유료 상품 추가(call-kb ?v 올리고 gip-call ?v 올림), gipax-kr sitemap.xml 추가, portal/index.html 의 DATA 에서 그 항목 live:1·u 채우기.
+- 등록: baroapp-kr shared/call-kb.json 의 가장 가까운 기존 홈 ps 에 무료·유료 상품 추가(call-kb ?v 올리고 gip-call ?v 올림), gipax-kr sitemap.xml 추가. 포털은 ceo100portal.kr 로 옮겼으므로 gipax-kr/portal/index.html(이전 안내 페이지)은 건드리지 않고, 저장소 chochanwoo7114-dot/ceo100portal-com 의 index.html DATA.items 에서 그 항목(같은 n)을 live:1·u·d 로 채운다.
+- 포털 숫자 맞추기(필수): DATA.items 의 live 수(L)와 100−L(U)을 세어 ceo100portal-com 의 index.html 에서 ① ld+json FAQ 의 "지금 N곳이 열려 있고 M곳은"·"준비 중인 M개 분야" ② 화면 안 class="nL"·"nU" 와 id="nLive"·"nUp" 의 기본 숫자 ③ llms.txt 의 "N곳 운영, M곳 준비 중"·"N곳이 열려 있고 M곳은"·"준비 중인 M개 분야" 를 모두 L·U 로 바꾼다. 커밋 전 `grep -o '[0-9]*곳이 열려\|준비 중인 [0-9]*개' index.html llms.txt` 로 숫자가 L·U 와 같은지 확인한다.
 - 검사: 1280·390 가로 넘침 0, JS 오류 0, `python3 /tmp/g/gip_guard.py site gipax-kr` 오류 0. 통과한 것만 게시.
