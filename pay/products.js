@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,21 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'brand100', brand: '100년 브랜드 공방 · 브랜드 비법 키트', home: 'https://www.gipax.kr/brand100/',
+      note: '브랜드 만들기 서식·교재·맞춤 실행표 상품입니다. 매출을 약속하지 않으며 상표 출원을 대리하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 실행표는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'BR-NAME', name: "브랜드 이름 짓기 키트", price: 33000, desc: "좋은 이름 7가지 조건 점검표, 업종별 작명 방법 10가지, 후보 이름 비교표, 상표 검색(키프리스) 따라하기 안내(엑셀·PDF).(30,000원 + 부가세)" },
+        { id: 'BR-PROMISE', name: "한 문장 약속·브랜드 정의 키트", price: 33000, desc: "누구에게 무엇을 약속하는지 정하는 질문지, 세계 브랜드 약속 문장 예시, 우리 회사 브랜드 정의서 서식(한글·워드).(30,000원 + 부가세)" },
+        { id: 'BR-STORY', name: "창업 이야기 쓰기 키트", price: 33000, desc: "창업 이야기 5단 구성 서식, 홈페이지·포장·발표용 길이별 예문, 1분 소개 대본 서식(한글·워드).(30,000원 + 부가세)" },
+        { id: 'BR-SYMBOL', name: "로고·색·상징 기획 키트", price: 33000, desc: "디자이너에게 바로 넘기는 로고 의뢰서 서식, 색 고르는 법, 상징 후보 점검표(파워포인트·PDF).(30,000원 + 부가세)" },
+        { id: 'BR-HERO', name: "간판 상품 하나 키우기 키트", price: 33000, desc: "대표 상품 고르기 점수표, 상세페이지 구성 서식, 후기 모으기 문안, 90일 집중 판매 계획표(엑셀).(30,000원 + 부가세)" },
+        { id: 'BR-PRICE', name: "제값 받는 가격 설계 키트", price: 33000, desc: "원가·가치 기준 가격 계산 엑셀, 할인 대신 쓰는 방법 10가지, 가격 인상 안내 문안.(30,000원 + 부가세)" },
+        { id: 'BR-VOICE', name: "말투·슬로건 키트", price: 22000, desc: "브랜드 말투 규칙표, 슬로건 만드는 6가지 방법, 응대·포장·SNS용 문장 예시 묶음(한글·워드).(20,000원 + 부가세)" },
+        { id: 'BR-FANS', name: "단골·팬 모임 만들기 키트", price: 33000, desc: "단골 등급제 설계표, 팬 모임 운영 순서, 고객 의견을 상품에 반영하는 양식(엑셀·한글).(30,000원 + 부가세)" },
+        { id: 'BR-BOOK', name: "100년 브랜드 비법 100선 교재", price: 22000, desc: "세계·한국 브랜드 100곳의 성공 비법을 12가지 기술로 나눠 풀어 쓴 교재와 따라 하기 과제(PDF).(20,000원 + 부가세)" },
+        { id: 'BR-PLAN', name: "우리 회사 브랜드 90일 맞춤 실행표", price: 54890, desc: "업종·상품·고객을 알려 주시면 이름·약속·간판 상품·말투·팬 만들기를 날짜별 90일 실행표(엑셀·PDF)로 정리해 드립니다.(49,900원 + 부가세)" }
       ] },
     { id: 'challenge', brand: '창업 도전실 · 정부 창업 오디션 준비', home: 'https://www.gipax.kr/challenge/',
       note: '창업 지원사업 도전 준비 자료·점검 상품입니다. 선발·합격을 약속하지 않으며 신청서를 대신 써 드리지 않습니다.',
