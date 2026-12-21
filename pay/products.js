@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -330,6 +330,21 @@ window.GIPAX_PAY = {
         { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
         { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
         { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
+      ] },
+    { id: 'auction', brand: '경공매 최저가 내비 · 온비드 공매·법원 경매 공부', home: 'https://www.gipax.kr/auction/',
+      note: '교육·정리용 자료입니다. 부동산 중개·입찰 대리·법률 대리·투자 자문을 하지 않으며 낙찰·수익을 약속하지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다(맞춤 리포트는 자료 받은 뒤 5영업일 안). 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'AUC-SEARCH', name: "전국 최저가 물건 찾기 검색 설정표", price: 22000, desc: "온비드·법원경매정보·공공데이터포털에서 종류별로 쓰는 검색 조건과 정렬 순서, 매주 확인 루틴표(PDF).(20,000원 + 부가세)" },
+        { id: 'AUC-BID', name: "입찰 상한가 계산 엑셀", price: 33000, desc: "시세·취득세·수리비·명도비·인수 보증금·이자를 넣으면 넘지 말아야 할 입찰가와 회차별 최저가 비교가 나오는 엑셀.(30,000원 + 부가세)" },
+        { id: 'AUC-RIGHTS', name: "권리분석 실전 점검표", price: 33000, desc: "말소기준권리 찾기, 임차인 대항력·배당 판별표, 유치권·지분·법정지상권 체크, 매각물건명세서 읽는 순서(한글·PDF).(30,000원 + 부가세)" },
+        { id: 'AUC-APT', name: "아파트 경공매 전략 키트", price: 33000, desc: "유찰 물건 고르는 기준, 선순위 전입 확인, 감정 시점과 시세 비교표, 대출 확인 순서.(30,000원 + 부가세)" },
+        { id: 'AUC-VILLA', name: "빌라·다세대·오피스텔 전략 키트", price: 33000, desc: "임차권등기 물건 판별, 보증금 인수 여부 계산, 관리비 체납 확인, 시세 추정 방법.(30,000원 + 부가세)" },
+        { id: 'AUC-SHOP', name: "상가·업무시설 전략 키트", price: 33000, desc: "공실·임차인 영업 확인, 관리비 체납과 유치권 점검, 사업장으로 쓸 때 수지 계산표.(30,000원 + 부가세)" },
+        { id: 'AUC-LAND', name: "토지·농지 전략 키트", price: 33000, desc: "토지이음으로 용도지역 읽기, 맹지·지분·분묘 점검, 농지취득자격증명 준비 순서.(30,000원 + 부가세)" },
+        { id: 'AUC-FACTORY', name: "공장·창고 전략 키트", price: 33000, desc: "기계·설비 포함 여부, 산업단지 입주 자격·처분 제한, 환경 점검 항목, 현장 답사표.(30,000원 + 부가세)" },
+        { id: 'AUC-EVICT', name: "명도 대응 서식팩", price: 33000, desc: "인도명령 신청서 작성 예시, 점유자 협의 안내문, 이사비 합의서, 공매 낙찰 뒤 협의 순서(한글). 소송 대리는 하지 않습니다.(30,000원 + 부가세)" },
+        { id: 'AUC-PLAN', name: "맞춤 물건 조건 리포트", price: 54890, desc: "목적·지역·예산·종류를 알려 주시면 검색 조건, 확인할 공식 사이트, 주의할 권리, 4주 실행표를 엑셀·PDF로 정리해 드립니다(자료 받은 뒤 5영업일).(49,900원 + 부가세)" }
       ] },
     { id: 'npl', brand: '부실채권 바로 알기 · 경매·공매 공부', home: 'https://www.gipax.kr/npl/',
       note: '교육용 서식·보고서 상품입니다. 투자 자문·부동산 중개·채권 매매를 하지 않으며 수익을 약속하지 않습니다.',

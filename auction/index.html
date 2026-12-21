@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>경공매 최저가 내비 — 캠코 온비드·법원 경매에서 전국 가장 싼 물건 찾는 법, 부동산 종류별 낙찰 전략 | GIP</title>
+<meta name="description" content="캠코 온비드 공매와 법원 경매에서 전국의 가장 싼 물건을 찾는 순서, 법원별 유찰 저감률, 회차별 최저가 계산기, 아파트·빌라·오피스텔·상가·토지·공장·다가구 종류별로 싸게 낙찰받는 전략과 함정을 정리했습니다. 맞춤 추천 도우미는 무료입니다.">
+<link rel="canonical" href="https://www.gipax.kr/auction/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="경공매 최저가 내비 — 전국 가장 싼 물건 찾는 법">
+<meta property="og:description" content="온비드 공매 + 법원 경매, 회차별 최저가 계산기, 부동산 종류별 낙찰 전략, 맞춤 추천 도우미(무료).">
+<meta property="og:image" content="https://www.gipax.kr/auction/og.png">
+<meta property="og:url" content="https://www.gipax.kr/auction/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark-192.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"경공매 최저가 내비 AUCTION NAVI","url":"https://www.gipax.kr/auction/","applicationCategory":"BusinessApplication","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"GIP-QUANTUM · 국회일보사"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"공매와 경매 중 어디가 더 싼가요?","acceptedAnswer":{"@type":"Answer","text":"정해진 답은 없습니다. 법원 경매는 유찰되면 약 한 달 뒤 최저가가 20~30% 내려가고, 캠코 압류재산 공매는 매주 최초 예정가의 10%씩 내려가 50%까지 갑니다. 공매는 빨리 내려가지만 인도명령이 없어 명도 부담이 클 수 있습니다. 시세 대비 가격과 인수할 권리·비용을 함께 봐야 합니다."}},{"@type":"Question","name":"감정가보다 많이 떨어진 물건이면 무조건 싼 건가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 감정가는 몇 달 전 시점 가격이라 지금 시세와 다를 수 있고, 여러 번 유찰된 물건은 대항력 있는 임차인 보증금, 유치권, 지분, 맹지처럼 낙찰자가 떠안는 문제가 있는 경우가 많습니다."}},{"@type":"Question","name":"맞춤 추천 도우미는 실제 물건을 골라 주나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 입력한 목적·예산·지역·경험에 맞는 부동산 종류, 검색 조건, 주의할 점을 규칙에 따라 정리해 주는 도구입니다. 특정 물건을 추천하거나 수익을 약속하지 않습니다."}}]}]}</script>
+<style>
+:root{--ink:#0B1F24;--deep:#0E3B43;--teal:#0F766E;--orange:#EA580C;--sun:#FDBA74;--bg:#F5F7F6;--card:#fff;--line:#D5DEDC;--sub:#4B5B5A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}.w{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top{background:#fff;border-bottom:1px solid var(--line)}header.top .w{display:flex;align-items:center;gap:12px;padding:12px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.brand b{display:block;font-size:21px}.brand small{display:block;font-size:11px;color:var(--orange);font-weight:800;letter-spacing:.2em}
+header.top nav{margin-left:auto;display:flex;gap:16px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#072A30,#0E3B43 55%,#115E59);color:#E8F3F1}.hero .w{padding:52px 16px 44px}
+.kick{display:inline-block;background:rgba(234,88,12,.18);color:#FED7AA;border:1px solid rgba(254,215,170,.45);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.6vw,48px);line-height:1.25;margin:16px 0 12px;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--sun)}
+.hero p.l{font-size:18px;max-width:800px;color:#CFE3E0;margin:0 0 20px}
+.btn{display:inline-block;background:#F97316;color:#fff;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.facts{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1000px}
+.facts div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;font-size:15px}.facts b{display:block;color:var(--sun);font-size:22px}
+section.s{padding:40px 0}section.alt{background:#E7EFED}
+h2{font-size:clamp(23px,3vw,30px);margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 20px;max-width:860px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}th{font-size:13px;color:var(--sub);background:#F6F9F8}
+.scroll{overflow-x:auto}
+.steps{counter-reset:st;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 56px;position:relative}
+.steps li:before{counter-increment:st;content:counter(st);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.steps b{display:block}
+.types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.types .card h3{margin:0 0 6px;font-size:19px}.types dl{margin:0}.types dt{font-weight:800;font-size:14px;color:var(--teal);margin-top:8px}.types dd{margin:0;font-size:15px}
+.types dt.warn{color:#B42318}
+label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.res{font-size:15px}.res b.big{font-size:22px;color:var(--orange)}
+.out li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.prod .card{display:flex;flex-direction:column}.prod .card h3{margin:0 0 6px;font-size:18px}.prod .card .btn{margin-top:auto;align-self:flex-start}.price{font-size:23px;font-weight:800;margin:4px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:var(--teal);background:#CCFBF1;border-radius:999px;padding:1px 10px}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:860px){.prod{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.grid2,.prod,.facts,.steps,.types,.row2{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+@media print{header.top,.hero,.btn,#gip-qm,#gcd-bottom,#gip-go,footer.ft{display:none!important}}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark-192.png" alt="경공매 최저가 내비 마크" width="40" height="40"><span><b>경공매 최저가 내비</b><small>AUCTION NAVI</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#find">최저가 찾는 법</a><a href="#calc">최저가 계산기</a><a href="#types">종류별 전략</a><a href="#ai">맞춤 추천</a><a href="#shop">상품</a></nav>
+</div></header>
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 2가지 · 가입 없이 바로</span>
+  <h1>캠코 온비드 + 법원 경매,<br>전국에서 <em>가장 싼 물건</em> 찾는 순서</h1>
+  <p class="l">공매와 경매는 유찰될 때마다 가격이 내려가는 규칙이 다릅니다. 그 규칙을 알면 전국 물건을 '시세보다 얼마나 싼가'로 줄 세울 수 있습니다. 찾는 순서, 법원별 저감률, 부동산 종류별로 싸게 낙찰받는 전략과 함정을 한곳에 정리했습니다.</p>
+  <a class="btn" href="#ai">무료 맞춤 추천 받기 →</a><a class="btn ghost" href="#calc">회차별 최저가 계산기</a>
+  <div class="facts">
+   <div><b>20~30%</b>법원 경매는 유찰되면 약 한 달 뒤 최저가가 내려갑니다(법원마다 다름)</div>
+   <div><b>매주 10%</b>캠코 압류재산 공매는 최초 예정가의 10%씩, 50%까지 내려갑니다</div>
+   <div><b>빠른입찰</b>2026년 7월부터 온비드에서 여러 회차에 한 번에 입찰하는 방식이 시범 운영 중</div>
+  </div>
+</div></div>
+<main>
+<section class="s" id="compare"><div class="w">
+  <h2>경매와 공매, 무엇이 다른가</h2>
+  <p class="lead">'어디가 더 싼가'는 가격이 내려가는 속도와 낙찰 뒤 부담을 함께 봐야 답이 나옵니다.</p>
+  <div class="card"><div class="scroll"><table>
+   <thead><tr><th>구분</th><th>법원 경매</th><th>캠코 압류재산 공매(온비드)</th></tr></thead><tbody>
+   <tr><td><b>어디서</b></td><td>법원경매정보(courtauction.go.kr)에서 찾고, 관할 법원 법정에 직접 가서 입찰</td><td>온비드(onbid.co.kr)·스마트온비드 앱에서 온라인 입찰</td></tr>
+   <tr><td><b>유찰되면</b></td><td>약 1개월 뒤, 직전 최저가에서 20% 또는 30% 낮춰 다시 진행</td><td>다음 주, 최초 예정가의 10%씩 낮춰 재공매. 최초 가격의 50%까지 내려가면 새 예정가를 정할 수 있음</td></tr>
+   <tr><td><b>입찰 일정</b></td><td>사건별 매각기일(평일 오전, 법정)</td><td>보통 월요일 오후 2시 ~ 수요일 오후 5시 입찰, 목요일 오전 개찰</td></tr>
+   <tr><td><b>입찰보증금</b></td><td>최저매각가격의 10%(재매각은 20%인 경우가 많음)</td><td>공고에 정한 금액(통상 공매예정가격의 10%)</td></tr>
+   <tr><td><b>잔금</b></td><td>매각허가 확정 후 법원이 정한 기한(통상 30~45일 안)</td><td>3천만 원 미만은 7일, 3천만 원 이상은 30일 안</td></tr>
+   <tr><td><b>명도(집 비우기)</b></td><td>인도명령 신청 가능(비교적 간단)</td><td>인도명령 없음. 합의가 안 되면 명도소송</td></tr>
+   </tbody></table></div>
+   <p class="note">출처: SBS Biz 캠코 온비드 인터뷰(2025.7)·공매 투자법(2026), 국세징수법 공매 규정 해설. 정확한 조건은 사건별 매각공고·공매공고가 우선합니다.</p></div>
+</div></section>
+
+<section class="s alt" id="find"><div class="w">
+  <h2>전국에서 가장 싼 물건 찾는 7단계</h2>
+  <p class="lead">'감정가 대비 몇 %'로 고르는 것부터 버려야 합니다. 감정가는 몇 달 전 가격입니다. 마지막 기준은 언제나 지금 시세입니다.</p>
+  <ol class="steps">
+   <li><b>온비드에서 전국 물건을 한 번에 펼친다</b>부동산 → 지역 '전체' → 용도(아파트·상가·토지 등) 선택. 최저입찰가가 감정가의 몇 %인지, 유찰 몇 회인지로 정렬합니다.</li>
+   <li><b>공공데이터포털의 무료 온비드 자료를 쓴다</b>캠코가 공공데이터포털(data.go.kr)에 '저감률 순위'·'관심물건 순위'·'입찰결과' 조회 서비스와 용도별·지역별 낙찰 통계를 무료로 공개합니다. 많이 떨어진 물건과 실제 낙찰 수준을 같이 볼 수 있습니다.</li>
+   <li><b>법원경매정보에서 같은 조건으로 다시 찾는다</b>용도·최저매각가격·유찰 횟수로 검색합니다. 같은 지역이라도 저감률이 20%인 법원과 30%인 법원은 내려가는 속도가 다릅니다.</li>
+   <li><b>'감정가 대비'를 '시세 대비'로 바꾼다</b>국토교통부 실거래가 공개시스템과 주변 매물로 지금 시세를 확인하고, 최저가가 시세의 몇 %인지 다시 계산합니다(아래 계산기).</li>
+   <li><b>많이 떨어진 이유를 먼저 찾는다</b>여러 번 유찰된 물건에는 이유가 있습니다. 대항력 있는 임차인, 유치권 신고, 지분 물건, 맹지, 관리비 체납, 위반건축물을 확인합니다.</li>
+   <li><b>낙찰 뒤 드는 돈을 모두 더한다</b>취득세, 인수할 보증금, 밀린 관리비(공용부분), 명도 비용, 수리비, 대출 이자까지 더한 '진짜 가격'으로 비교합니다.</li>
+   <li><b>매주 같은 요일에 다시 본다</b>공매는 매주, 경매는 매달 가격이 바뀌고 취하·취소도 잦습니다. 관심 물건을 저장해 두고 매주 정해진 날 다시 확인합니다.</li>
+  </ol>
+</div></section>
+
+<section class="s" id="courts"><div class="w">
+  <h2>법원별 유찰 저감률</h2>
+  <p class="lead">같은 감정가라도 저감률이 30%인 법원은 두 번 유찰되면 최저가가 감정가의 49%, 20%인 법원은 64%가 됩니다.</p>
+  <div class="card"><div class="scroll"><table>
+   <thead><tr><th>법원(관할 지원 포함)</th><th>저감률</th></tr></thead><tbody>
+   <tr><td>서울 각 지방법원(중앙·동부·남부·북부·서부)</td><td>20%</td></tr>
+   <tr><td>의정부지방법원(고양·남양주지원)</td><td>30%</td></tr>
+   <tr><td>인천지방법원(부천지원)</td><td>30%</td></tr>
+   <tr><td>수원지방법원(성남·여주·평택·안산지원)</td><td>30% · 안양지원은 20%</td></tr>
+   <tr><td>춘천·대전·청주·대구·울산·광주·전주지방법원</td><td>30%(일부 지원은 20%)</td></tr>
+   <tr><td>부산·창원지방법원</td><td>20%(일부 지원·용도 예외)</td></tr>
+   </tbody></table></div>
+   <p class="note">공개 조사 자료를 정리한 것으로, 법원과 사건마다 바뀔 수 있습니다. 입찰 전 해당 사건의 매각물건명세서와 공고에서 최저매각가격을 꼭 확인하세요.</p></div>
+</div></section>
+
+<section class="s alt" id="calc"><div class="w">
+  <h2>무료 상품 ① 회차별 최저가 계산기</h2>
+  <p class="lead">감정가와 진행 방식을 넣으면 회차별 최저가, 입찰보증금, 시세 대비 비율이 나옵니다. 입력값은 이 브라우저에만 저장됩니다.</p>
+  <div class="grid2">
+   <div class="card">
+    <label for="c_appr">감정가(만 원)</label><input id="c_appr" type="number" min="0" inputmode="numeric" placeholder="예) 30000 (3억 원)">
+    <label for="c_mode">진행 방식</label><select id="c_mode"><option value="20">법원 경매 · 저감률 20%</option><option value="30">법원 경매 · 저감률 30%</option><option value="g">캠코 압류재산 공매 · 매주 10%</option></select>
+    <label for="c_mkt">지금 시세(만 원, 선택)</label><input id="c_mkt" type="number" min="0" inputmode="numeric" placeholder="실거래가·주변 매물 기준">
+    <label for="c_cost">낙찰 뒤 추가로 들 돈(만 원, 선택)</label><input id="c_cost" type="number" min="0" inputmode="numeric" placeholder="취득세·수리비·명도비·인수 보증금 등">
+   </div>
+   <div class="card res" aria-live="polite"><div id="c_out"><p class="note">감정가를 넣으면 계산합니다.</p></div></div>
+  </div>
+</div></section>
+
+<section class="s" id="types"><div class="w">
+  <h2>부동산 종류별로 싸게 낙찰받는 전략</h2>
+  <p class="lead">'가장 싸게'는 경쟁이 적은 곳에서 나옵니다. 종류마다 경쟁이 적은 이유와 그 뒤에 숨은 함정이 다릅니다.</p>
+  <div class="types">
+   <div class="card"><h3>아파트</h3><dl><dt>현실</dt><dd>경쟁이 가장 치열합니다. 2026년 서울 아파트 경매 낙찰가율은 감정가의 100% 안팎을 오갔습니다(지지옥션). 서울·수도권 인기 단지는 '싸게'보다 '감정가 시점'이 유리할 때만 의미가 있습니다.</dd><dt>싸게 사는 길</dt><dd>지방 중소도시·나홀로 단지, 1회 이상 유찰된 물건, 공매 쪽 물건, 감정 시점보다 시세가 오른 지역</dd><dt class="warn">함정</dt><dd>선순위 전입 세대(보증금 인수), 감정가가 시세보다 높게 잡힌 하락 지역</dd></dl></div>
+   <div class="card"><h3>빌라·다세대</h3><dl><dt>현실</dt><dd>전세사기 여파로 임차권등기가 된 물건이 많이 나와 여러 번 유찰되는 경우가 많습니다.</dd><dt>싸게 사는 길</dt><dd>임차인이 보증금 전액을 배당받는 물건, HUG 등이 보증금을 대신 갚고 권리를 넘겨받은 물건 중 조건이 공개된 것</dd><dt class="warn">함정</dt><dd>대항력 있는 임차인 보증금을 낙찰자가 떠안는 물건, 위반건축물, 시세 확인이 어려운 점</dd></dl></div>
+   <div class="card"><h3>오피스텔</h3><dl><dt>현실</dt><dd>수익형이라 금리·공실에 따라 가격이 크게 흔들려 유찰이 잦습니다.</dd><dt>싸게 사는 길</dt><dd>역세권 소형, 관리비 체납이 적은 물건, 임대 수요가 확인되는 지역</dd><dt class="warn">함정</dt><dd>밀린 관리비 중 공용부분은 낙찰자 부담, 주거용·업무용 구분에 따른 세금 차이</dd></dl></div>
+   <div class="card"><h3>상가·업무시설</h3><dl><dt>현실</dt><dd>2025년 상업·업무시설 경매는 7만 92건으로 전년보다 43% 늘었고, 낙찰률은 10~20%에 머물렀습니다(경향신문 2026.4). 물건은 쌓이고 경쟁은 적습니다.</dd><dt>싸게 사는 길</dt><dd>내가 직접 쓸 사업장, 1층·대로변처럼 수요가 분명한 칸, 여러 번 유찰된 물건 중 임차인이 영업 중인 곳</dd><dt class="warn">함정</dt><dd>장기 공실, 큰 관리비 체납, 유치권 신고, 상가 전체가 비어 가는 건물</dd></dl></div>
+   <div class="card"><h3>토지·농지</h3><dl><dt>현실</dt><dd>쓰임새를 판단하기 어려워 경쟁이 적고, 감정가보다 크게 낮게 낙찰되는 경우가 있습니다.</dd><dt>싸게 사는 길</dt><dd>도로에 붙은 땅, 토지이음(eum.go.kr)에서 용도지역·개발계획을 확인한 땅, 내 사업·귀촌 계획에 맞는 땅</dd><dt class="warn">함정</dt><dd>맹지, 지분 토지, 분묘, 농지는 농지취득자격증명이 필요하고 기한 안에 못 내면 보증금을 잃을 수 있음 → <a href="https://www.gipax.kr/landpension/">잠든 땅 연금</a></dd></dl></div>
+   <div class="card"><h3>공장·창고</h3><dl><dt>현실</dt><dd>2026년 4월 공업시설 경매 진행은 1,222건으로 역대 최대를 기록했습니다(경향신문). 살 수 있는 사람이 적어 유찰이 잦습니다.</dd><dt>싸게 사는 길</dt><dd>같은 업종 사업자가 사업장으로 쓰는 경우, 산업단지 입주 자격을 미리 확인한 경우</dd><dt class="warn">함정</dt><dd>기계·설비가 함께 묶였는지, 유치권, 환경오염, 산업단지 처분 제한</dd></dl></div>
+   <div class="card"><h3>단독·다가구</h3><dl><dt>현실</dt><dd>임차인이 여러 명이라 권리분석이 어렵고 경쟁이 적습니다.</dd><dt>싸게 사는 길</dt><dd>임차인 전원이 배당받는 구조가 확인되는 물건, 직접 살면서 일부 임대하려는 실수요</dd><dt class="warn">함정</dt><dd>임차인별 대항력·배당 순서 계산 실수, 명도 대상이 많음</dd></dl></div>
+   <div class="card"><h3>공통 원칙</h3><dl><dt>순서</dt><dd>시세 확인 → 권리분석 → 현장 답사 → 비용 합산 → 입찰 상한 정하기</dd><dt>상한</dt><dd>입찰가는 '시세 − 모든 비용 − 내가 원하는 여유'를 넘지 않게. 분위기에 휩쓸려 올리지 않기</dd><dt class="warn">함정</dt><dd>'경매로 시세 50%' 같은 광고와 유료 '비공개 물건' 판매는 의심하세요 → <a href="https://www.gipax.kr/npl/">부실채권 바로 알기</a></dd></dl></div>
+  </div>
+</div></section>
+
+<section class="s alt" id="ai"><div class="w">
+  <h2>무료 상품 ② 맞춤 추천 도우미</h2>
+  <p class="lead">목적·예산·지역·경험을 고르면 맞는 부동산 종류, 경매·공매 중 먼저 볼 곳, 검색 조건, 입찰 상한까지 규칙에 따라 정리해 드립니다. 특정 물건을 추천하지 않습니다.</p>
+  <div class="grid2">
+   <div class="card">
+    <div class="row2"><div><label for="a_goal">목적</label><select id="a_goal"><option value="home">내가 살 집</option><option value="rent">임대 수익</option><option value="biz">내 사업장</option><option value="land">땅·장기 보유</option></select></div>
+    <div><label for="a_area">지역</label><select id="a_area"><option value="cap">서울·수도권</option><option value="metro">지방 광역시</option><option value="local">지방 중소도시·군</option></select></div></div>
+    <div class="row2"><div><label for="a_cash">쓸 수 있는 현금(만 원)</label><input id="a_cash" type="number" min="0" inputmode="numeric" placeholder="예) 5000"></div>
+    <div><label for="a_exp">경공매 경험</label><select id="a_exp"><option value="0">처음</option><option value="1">1~3번</option><option value="2">여러 번</option></select></div></div>
+    <div class="row2"><div><label for="a_evict">명도 부담</label><select id="a_evict"><option value="0">피하고 싶다</option><option value="1">감당할 수 있다</option></select></div>
+    <div><label for="a_loan">대출</label><select id="a_loan"><option value="1">필요하다</option><option value="0">필요 없다</option></select></div></div>
+    <div class="row2"><div><label for="a_mkt">관심 물건 시세(만 원, 선택)</label><input id="a_mkt" type="number" min="0" inputmode="numeric" placeholder="상한 계산용"></div>
+    <div><label for="a_margin">원하는 여유(%)</label><select id="a_margin"><option value="10">10%</option><option value="15" selected>15%</option><option value="20">20%</option></select></div></div>
+   </div>
+   <div class="card res" aria-live="polite"><div id="a_out"></div></div>
+  </div>
+  <p class="note" style="margin-top:12px">참고용 정리입니다. 투자 권유나 수익 보장이 아니며, 입찰 판단과 책임은 본인에게 있습니다.</p>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 깊게 쓰는 유료 상품 10가지</h2>
+  <p class="lead">무료 상품 2가지는 계속 무료입니다. 부동산 종류를 정했거나 입찰을 준비할 때 필요한 것만 골라 쓰세요.</p>
+  <div class="prod" id="plist"></div>
+  <p class="note" style="margin-top:14px">모든 상품은 교육·정리용 자료입니다. 부동산 중개, 입찰 대리, 법률 대리, 투자 자문을 하지 않으며 낙찰·수익을 약속하지 않습니다. 결제 금액은 부가세 포함입니다.</p>
+</div></section>
+
+<section class="s alt" id="faq"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>공매와 경매 중 어디가 더 싼가요?</summary><p>정해진 답은 없습니다. 법원 경매는 유찰되면 약 한 달 뒤 최저가가 20~30% 내려가고, 캠코 압류재산 공매는 매주 최초 예정가의 10%씩 내려가 50%까지 갑니다. 공매는 빨리 내려가지만 인도명령이 없어 명도 부담이 클 수 있습니다. 시세 대비 가격과 인수할 권리·비용을 함께 봐야 합니다.</p></details>
+  <details><summary>감정가보다 많이 떨어진 물건이면 무조건 싼 건가요?</summary><p>아닙니다. 감정가는 몇 달 전 시점 가격이라 지금 시세와 다를 수 있고, 여러 번 유찰된 물건은 대항력 있는 임차인 보증금, 유치권, 지분, 맹지처럼 낙찰자가 떠안는 문제가 있는 경우가 많습니다.</p></details>
+  <details><summary>맞춤 추천 도우미는 실제 물건을 골라 주나요?</summary><p>아닙니다. 입력한 목적·예산·지역·경험에 맞는 부동산 종류, 검색 조건, 주의할 점을 규칙에 따라 정리해 주는 도구입니다. 특정 물건을 추천하거나 수익을 약속하지 않습니다.</p></details>
+  <details><summary>온비드 '빠른입찰'은 무엇인가요?</summary><p>2026년 7월 20일부터 시범 도입된 방식으로, 여러 회차를 한 번에 골라 동시에 입찰할 수 있습니다. 낙찰자는 신청한 회차 중 높은 회차부터 차례로 판정합니다. 적용 물건과 조건은 온비드 공고에서 확인하세요.</p></details>
+  <p class="note" style="margin-top:16px">함께 보면 좋은 곳: <a href="https://www.gipax.kr/npl/">부실채권 바로 알기</a> · <a href="https://www.gipax.kr/landpension/">잠든 땅 연금</a> · <a href="https://www.gipax.kr/binjip/">빈집 이음</a> · <a href="https://www.gipax.kr/hellawyer/">헬로법</a> · <a href="https://bojo24.co.kr/debt/">빚 길잡이</a></p>
+  <p class="note">확인한 자료: SBS Biz 「온비드 시스템이란?」(2025.7.28)·「온비드 빠른입찰 시범도입」(2026.7.20), 공공데이터포털 캠코 온비드 통계·조회 서비스(2026), 뉴시스·머니투데이 지지옥션 경매동향 보도(2026), 경향신문(2026.4.27) 상업·공업시설 경매 동향, 국세징수법 공매 규정 해설. 2026년 12월 21일 기준.</p>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+  경공매 최저가 내비 AUCTION NAVI · GIP-QUANTUM 중소기업·생활 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://www.gipax.kr/growth/">무료 상품 모두 보기</a>
+</div></footer>
+<script>
+(function(){
+var P=[
+['AUC-SEARCH','전국 최저가 물건 찾기 검색 설정표',22000,'공통','온비드·법원경매정보·공공데이터포털에서 종류별로 쓰는 검색 조건과 정렬 순서, 매주 확인 루틴표(PDF).'],
+['AUC-BID','입찰 상한가 계산 엑셀',33000,'공통','시세·취득세·수리비·명도비·인수 보증금·이자를 넣으면 넘지 말아야 할 입찰가와 회차별 최저가 비교가 나오는 엑셀.'],
+['AUC-RIGHTS','권리분석 실전 점검표',33000,'공통','말소기준권리 찾기, 임차인 대항력·배당 판별표, 유치권·지분·법정지상권 체크, 매각물건명세서 읽는 순서(한글·PDF).'],
+['AUC-APT','아파트 경공매 전략 키트',33000,'종류별','유찰 물건 고르는 기준, 선순위 전입 확인, 감정 시점과 시세 비교표, 대출 확인 순서.'],
+['AUC-VILLA','빌라·다세대·오피스텔 전략 키트',33000,'종류별','임차권등기 물건 판별, 보증금 인수 여부 계산, 관리비 체납 확인, 시세 추정 방법.'],
+['AUC-SHOP','상가·업무시설 전략 키트',33000,'종류별','공실·임차인 영업 확인, 관리비 체납과 유치권 점검, 사업장으로 쓸 때 수지 계산표.'],
+['AUC-LAND','토지·농지 전략 키트',33000,'종류별','토지이음으로 용도지역 읽기, 맹지·지분·분묘 점검, 농지취득자격증명 준비 순서.'],
+['AUC-FACTORY','공장·창고 전략 키트',33000,'종류별','기계·설비 포함 여부, 산업단지 입주 자격·처분 제한, 환경 점검 항목, 현장 답사표.'],
+['AUC-EVICT','명도 대응 서식팩',33000,'낙찰 뒤','인도명령 신청서 작성 예시, 점유자 협의 안내문, 이사비 합의서, 공매 낙찰 뒤 협의 순서(한글). 소송 대리는 하지 않습니다.'],
+['AUC-PLAN','맞춤 물건 조건 리포트',54890,'맞춤','목적·지역·예산·종류를 알려 주시면 검색 조건, 확인할 공식 사이트, 주의할 권리, 4주 실행표를 엑셀·PDF로 정리해 드립니다(자료 받은 뒤 5영업일).']];
+document.getElementById('plist').innerHTML=P.map(function(p){var b=Math.round(p[2]/1.1);return '<div class="card"><span class="tag">'+p[3]+'</span><h3>'+p[1]+'</h3><div class="price">'+p[2].toLocaleString('ko-KR')+'원 <small>(부가세 포함)</small></div><p class="note">'+p[4]+'('+b.toLocaleString('ko-KR')+'원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#'+p[0]+'">신청하기</a></div>'}).join('');
+function q(i){return document.getElementById(i)}function n(i){var v=parseFloat(q(i).value);return isFinite(v)&&v>0?v:0}
+function won(m){m=Math.round(m);return m>=10000?(Math.floor(m/10000)+'억'+(m%10000?' '+(m%10000).toLocaleString('ko-KR')+'만':'')+' 원'):m.toLocaleString('ko-KR')+'만 원'}
+var KS='gip-auc',S={};try{S=JSON.parse(localStorage.getItem(KS)||'{}')}catch(e){}
+var F=['c_appr','c_mode','c_mkt','c_cost','a_goal','a_area','a_cash','a_exp','a_evict','a_loan','a_mkt','a_margin'];
+F.forEach(function(k){if(S[k]!=null)q(k).value=S[k];q(k).addEventListener('input',go);q(k).addEventListener('change',go)});
+function save(){var o={};F.forEach(function(k){o[k]=q(k).value});try{localStorage.setItem(KS,JSON.stringify(o))}catch(e){}}
+function calc(){var a=n('c_appr'),m=q('c_mode').value,mk=n('c_mkt'),co=n('c_cost');if(!a){q('c_out').innerHTML='<p class="note">감정가를 넣으면 계산합니다.</p>';return}
+var rows=[],i,p;if(m==='g'){for(i=0;i<6;i++){p=a*(1-0.1*i);rows.push([i+1+'회차 (+'+i+'주)',p,p*0.1])}}else{var r=+m/100;p=a;for(i=0;i<5;i++){rows.push([i+1+'회차 (+'+i+'개월)',p,p*0.1]);p=p*(1-r)}}
+var h='<table><thead><tr><th>회차</th><th>최저가</th><th>감정가 대비</th>'+(mk?'<th>시세 대비</th>':'')+'<th>보증금(10%)</th></tr></thead><tbody>';
+rows.forEach(function(x){h+='<tr><td>'+x[0]+'</td><td>'+won(x[1])+'</td><td>'+Math.round(x[1]/a*100)+'%</td>'+(mk?'<td>'+Math.round((x[1]+co)/mk*100)+'%</td>':'')+'<td>'+won(x[2])+'</td></tr>'});h+='</tbody></table>';
+if(mk)h+='<p class="note">시세 대비는 최저가에 추가 비용 '+won(co)+'을 더해 계산했습니다. 100%에 가까우면 싸지 않은 물건입니다.</p>';
+h+=m==='g'?'<p class="note">공매는 최초 예정가의 50%까지 매주 10%씩 내려가며, 그 뒤에는 새 예정가가 정해질 수 있습니다. 보증금은 공고 금액이 우선합니다.</p>':'<p class="note">경매 보증금은 최저매각가격의 10%가 일반적이며 재매각은 20%인 경우가 많습니다. 사건별 공고가 우선합니다.</p>';
+q('c_out').innerHTML=h}
+function rec(){var g=q('a_goal').value,ar=q('a_area').value,c=n('a_cash'),ex=+q('a_exp').value,ev=+q('a_evict').value,ln=+q('a_loan').value,mk=n('a_mkt'),mg=+q('a_margin').value;
+var T={home:['아파트','빌라·다세대','단독·다가구'],rent:['오피스텔','빌라·다세대','상가'],biz:['상가','공장·창고','토지'],land:['토지','농지','공장·창고']}[g].slice();
+if(ex===0){T=T.filter(function(t){return ['단독·다가구','공장·창고','농지'].indexOf(t)<0});if(!T.length)T=['토지']}
+if(ar==='cap'&&g==='home')T.push('수도권 아파트는 경쟁이 심해 1회 이상 유찰 물건 위주로');
+var ch=ev?'법원 경매와 캠코 공매 모두':'법원 경매 우선(인도명령 가능). 공매는 점유자가 없거나 임차인이 전액 배당받는 물건만';
+var L=[];L.push('<b>먼저 볼 종류</b>: '+T.join(', '));L.push('<b>먼저 볼 곳</b>: '+ch);
+L.push('<b>검색 조건</b>: 지역 '+({cap:'서울·수도권(저감률 20% 법원과 30% 법원 구분)',metro:'지방 광역시',local:'지방 중소도시·군(경쟁이 적은 곳)'}[ar])+' · 유찰 1회 이상 · '+(ex===0?'소유자 거주 또는 임차인 전액 배당 물건':'권리 문제 있는 물건은 해결 비용 계산 후'));
+if(c){L.push('<b>예산 감각</b>: 현금 '+won(c)+(ln?' · 대출을 쓰면 낙찰가의 상당 부분을 빌릴 수 있지만 한도·규제는 은행에서 먼저 확인':'')+' · 보증금(최저가의 10%)과 취득세·명도비를 빼고 생각하세요');}
+if(mk){var cap=mk*(1-mg/100);L.push('<b>입찰 상한(대략)</b>: 시세 '+won(mk)+'에서 여유 '+mg+'%를 뺀 <b class="big">'+won(cap)+'</b> − 취득세·수리비·명도비 등 비용')}
+L.push('<b>다음 할 일</b>: 위 계산기로 회차별 최저가 확인 → 실거래가 확인 → 현장 답사');
+q('a_out').innerHTML='<p class="verdict" style="font-size:19px;font-weight:800;margin:0 0 8px">맞춤 정리</p><ul class="out" style="margin:0;padding-left:20px">'+L.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'}
+function go(){calc();rec();save()}go();
+})();
+</script>
+</body>
+</html>
