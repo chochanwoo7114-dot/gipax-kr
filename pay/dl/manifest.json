@@ -529,23 +529,77 @@
    "bytes": 7527,
    "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
   },
+  "REFI-MONTH": {
+   "name": "갈아타기 월 점검권",
+   "group": "refi",
+   "bytes": 7650,
+   "sha256": "170efb97af8c10a20321b5560d8dab432e4d2749c221c3240d43bdf9999eda2c"
+  },
+  "REFI-REPORT": {
+   "name": "보유 대출 정리·비교 보고서",
+   "group": "refi",
+   "bytes": 7727,
+   "sha256": "af4b6db25b5c70cf2d471eaf9b583718d76568b16eea9275e17fb6da06b3a700"
+  },
+  "REFI-PLAN": {
+   "name": "맞춤 갈아타기 실행표",
+   "group": "refi",
+   "bytes": 7657,
+   "sha256": "1b11e208df6c71ff8ee2bfa7d039249e8315047d8289d7248093d18252479beb"
+  },
+  "CRED-MONTH": {
+   "name": "신용 관리 월 점검권",
+   "group": "bizcredit",
+   "bytes": 7740,
+   "sha256": "1157745ba01ba5851c725364d6ecef8e6933e417c5683757a9a6f69eea6d1f31"
+  },
+  "CRED-REPORT": {
+   "name": "신용 관리 점검 보고서",
+   "group": "bizcredit",
+   "bytes": 7715,
+   "sha256": "003bf508424ad78a0f7a529a3ce54ce1c32ec55880e328ecb6b3228d40da2114"
+  },
+  "CRED-PLAN": {
+   "name": "90일 신용 관리 실행표",
+   "group": "bizcredit",
+   "bytes": 7726,
+   "sha256": "4202824dba0c11fda1532608156d290400b2f24c4ce1dda07e405f10159c6aa8"
+  },
+  "RBF-MONTH": {
+   "name": "매출 연동 자금 월 점검권",
+   "group": "rbf",
+   "bytes": 7710,
+   "sha256": "911bd946adcc132f12f9db598bdee03b89d106adac45cece4ca4fad03622bd3f"
+  },
+  "RBF-REPORT": {
+   "name": "제안 조건 비교표",
+   "group": "rbf",
+   "bytes": 7790,
+   "sha256": "0f4060d9fd3849751c2ec1bee4233e4bd2addcc9acf5677aef327246af2042ed"
+  },
+  "RBF-PLAN": {
+   "name": "담보 없는 자금 준비 실행표",
+   "group": "rbf",
+   "bytes": 7746,
+   "sha256": "3e57624ef30e43bfa09800478522ab58e4743d5be1d8db458e08fd55ed034d89"
+  },
   "BAE-MONTH": {
    "name": "시니어 배움터 월 수강권",
    "group": "baeum",
-   "bytes": 7532,
-   "sha256": "15725b46ecafc5e870bc073a6eff62f8d4e4f00320aa572d1df4670a9a1a50e5"
+   "bytes": 7550,
+   "sha256": "7d2c28f39c4a0c9a3af86336b5417146d35f3963f96a0e57891a79fe56d455bb"
   },
   "BAE-KIT": {
    "name": "집에서 보는 큰 글씨 교재 묶음",
    "group": "baeum",
-   "bytes": 7593,
-   "sha256": "b267574fb87bc568020899ea4ff12f1b1243341a99f049c25ec2fec69f008c6c"
+   "bytes": 7618,
+   "sha256": "620af633f078c5be55ad0984c8aa6249ecbf7d53c6379d7d574365ea6e34661a"
   },
   "BAE-ORG": {
    "name": "복지관·지자체 단체 수업 프로그램",
    "group": "baeum",
-   "bytes": 7625,
-   "sha256": "5ab7022f0b43975f8675acd24c73648c843bb886b6d2a55372c6281e7e26d7de"
+   "bytes": 7642,
+   "sha256": "105039faea8923446e7cc8b914f6c7a70ed442c9664bd34a94b2eed388fdb86d"
   },
   "CDR-BASE": {
    "name": "AI 상담원 월 기본 이용권(해결 30건 포함)",
@@ -568,50 +622,50 @@
   "DF-GUIDE": {
    "name": "치매 가족 지원 제도 안내서",
    "group": "dfamily",
-   "bytes": 7816,
-   "sha256": "bcfd721519f3272c170ee7fb7237090e69d5ca967273c329f4cde517ccb7ba17"
+   "bytes": 7750,
+   "sha256": "b1d0dd7d7ab2d403c67d347d30fe49bb9b9701a30cb4d518b5e672f90bf4d1b6"
   },
   "DF-PLAN": {
    "name": "우리 가족 치매 지원 맞춤 신청 순서표",
    "group": "dfamily",
-   "bytes": 7773,
-   "sha256": "6512f66c3f2fddc5408e555947f91a5b4a9609834ebc31119caad823f1be423f"
+   "bytes": 7701,
+   "sha256": "73350b2c64d7e89839d0a47eb93f839285d743188792ab6923ffd819fee7c179"
   },
   "DF-ORG": {
    "name": "통합돌봄 지역특화서비스 제안 키트",
    "group": "dfamily",
-   "bytes": 7921,
-   "sha256": "22e4a81a88aaf038f5d352a7e80d989a99cd43ddd38aa1a29d2895338f39fa06"
+   "bytes": 7832,
+   "sha256": "71630dc110007ba68268937b15619e37923d8c70e4cfc1ab953c45aedf094e19"
   },
   "CARE-MONTH": {
    "name": "돌봄 가족 안부 전화 월 이용권",
    "group": "carer",
-   "bytes": 7676,
-   "sha256": "a1efdf3200451c3d2d30ebe6d39492ed53a368573134b5af0fb0f692ebfdbcce"
+   "bytes": 7712,
+   "sha256": "fa537e595f3a4907b105f8bb7bda9a5f112ea4fb23c1824861116b16a7a5d510"
   },
   "CARE-GUIDE": {
    "name": "돌봄 가족 쉼 제도 안내서",
    "group": "carer",
-   "bytes": 7771,
-   "sha256": "ed44c836d3f0e2bc4b0167d3b42cfbb8af28a03039830d807b757768e0f9ffcc"
+   "bytes": 7792,
+   "sha256": "a3ae279ef11625e16b950ff99b186f42a050a186fba8db8105cfe203ce52fdc3"
   },
   "CARE-PLAN": {
    "name": "가족 돌봄 분담 계획표",
    "group": "carer",
-   "bytes": 7644,
-   "sha256": "eb5d3d39c805f08091531af50f0c0c2ff935856ecf1ab1f3715fd153880fd909"
+   "bytes": 7665,
+   "sha256": "f400e0242a342a52f4cc41ed168af08c63cf873c15fc67c2671723d363c630cc"
   },
   "DONG-NOTE": {
    "name": "큰 글씨 진료 준비 노트 묶음",
    "group": "donghaeng",
-   "bytes": 7548,
-   "sha256": "546cd2544e43fa931a9db4e6ca24fa341178a1bc0fb7fb4e54257cb230b9cf4e"
+   "bytes": 7515,
+   "sha256": "4000070e46cdaf866b60c25c526a26c9a04ebcdcd48e766f0d13c7bea9cc88bd"
   },
   "DONG-PLAN": {
    "name": "부모님 병원 관리 가족 계획표",
    "group": "donghaeng",
-   "bytes": 7558,
-   "sha256": "788a33afd2bde7b8ccc9fff0093cc28514aaedf38f84467667799fc47af2afe9"
+   "bytes": 7504,
+   "sha256": "3b647fb1b12ca20d92ec553e3f5fd744d38d49d9d4c2fd3ae60fd6f5371311d0"
   },
   "HOME-REPORT": {
    "name": "우리 집 안전 진단 리포트",
@@ -658,14 +712,14 @@
   "ANSIM-REPORT": {
    "name": "부모님 생활 안심 점검 리포트",
    "group": "ansim",
-   "bytes": 7804,
-   "sha256": "1883e28ca555747d59cb5a565024e1dfa0f90ae5973886e688b88bcbd2c623df"
+   "bytes": 7834,
+   "sha256": "2f7bb0363c5b5c26486dcbf9d4d045f550b57552ef522ea706a718427bac40f0"
   },
   "ANSIM-PLAN": {
    "name": "형제자매 돌봄 분담 실행표",
    "group": "ansim",
-   "bytes": 7794,
-   "sha256": "b82b0f973862a96d8614dfccf04f4a1a419e05435d52b49ff0aa209ef48387df"
+   "bytes": 7823,
+   "sha256": "530dbdb075b4406d8c5978ffa373cdc0966879d188f88779b933fcbe75661470"
   },
   "END-NOTE": {
    "name": "마무리 노트 서식 묶음",
@@ -682,32 +736,32 @@
   "DIG-MONTH": {
    "name": "폰 도우미 월 이용권",
    "group": "digital",
-   "bytes": 7733,
-   "sha256": "701483e57f4f3a8c22f4594ed8c1ddd424e8a2d02378c007b23481e89d68f80a"
+   "bytes": 7698,
+   "sha256": "0e5ac67d90b37df6edd58880aa091a87935ca2912690b0b87d499268964f067c"
   },
   "DIG-GUIDE": {
    "name": "큰 글씨 스마트폰 따라하기 책자",
    "group": "digital",
-   "bytes": 7700,
-   "sha256": "c866cfde18d3ee20a67738170445396d5c2c343c3b4d9fe5ca19f1011c61ebbe"
+   "bytes": 7650,
+   "sha256": "c0aec5c7f99453b930f03624796fde5450ec12097ebb0bf33c97e0a98dbfb591"
   },
   "DIG-CLASS": {
    "name": "경로당·복지관 사기 예방 교육 키트",
    "group": "digital",
-   "bytes": 7739,
-   "sha256": "29f78bed13b1edada049f00631d8f28b8ce9d673541fd0d2fd4f948ecce633b3"
+   "bytes": 7677,
+   "sha256": "fc934bd771a0f397e04ad4b6d7a72eb8b0a48f7f62dc1e32643e11169641a5d3"
   },
   "REM-AGREE": {
    "name": "재혼 전 재산 약정 서식 묶음",
    "group": "remarry",
-   "bytes": 7730,
-   "sha256": "f9f8f44c99a93513f74a2df95689326116699ff6133601667944a52ce45231c5"
+   "bytes": 7754,
+   "sha256": "96a79f40beffcbc00bac6013ad3269f92021426ad989bed930c33306fc246619"
   },
   "REM-PLAN": {
    "name": "재혼 가족 준비 실행표",
    "group": "remarry",
-   "bytes": 7649,
-   "sha256": "b6d7f3608277fac3e1ba7067534038a486f23b5699c38c1b75af788fa5879d98"
+   "bytes": 7659,
+   "sha256": "1b23cbe40eea303a8891238f6b162005cd3353acbb04c2cb25d6343069945157"
   },
   "TXP-START": {
    "name": "AI 기장 비서 스타터 월 이용권(직원 2명·거래처 50곳)",
@@ -828,6 +882,12 @@
    "group": "carecenter",
    "bytes": 7678,
    "sha256": "90491cd7bff06ce79b79d19db73d951e8c32e6a881da6c795978da2e14509b39"
+  },
+  "CTR-INTEG": {
+   "name": "통합재가 전환 준비 키트",
+   "group": "carecenter",
+   "bytes": 7879,
+   "sha256": "73055c3f7346297fbef29de6266d12fde67df66533e81c6a7dc17560354e4cb2"
   },
   "WC-MONTH": {
    "name": "직원 돌봄 상담 월 이용권(회사 단위)",

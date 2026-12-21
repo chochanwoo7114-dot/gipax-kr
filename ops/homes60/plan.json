@@ -9,7 +9,8 @@
    "pain": "고금리 대출을 언제·어디로 바꿀지",
    "slug": "refi",
    "url": "https://www.gipax.kr/refi/",
-   "status": "live"
+   "status": "live",
+   "note": "2026-12-21 「이자 부담 진단」을 합침 — 다음 손볼 때 그 내용(빚 구조 한눈에 보기/보증 서류 순서)을 이 홈에 더할 것"
   },
   {
    "no": 2,
@@ -18,7 +19,8 @@
    "pain": "신용 점수가 낮아 금리가 높음",
    "slug": "bizcredit",
    "url": "https://www.gipax.kr/bizcredit/",
-   "status": "live"
+   "status": "live",
+   "note": "2026-12-21 「보증서 도움」을 합침 — 다음 손볼 때 그 내용(빚 구조 한눈에 보기/보증 서류 순서)을 이 홈에 더할 것"
   },
   {
    "no": 3,
@@ -41,11 +43,12 @@
   {
    "no": 5,
    "cat": "A",
-   "name": "납품대금 빨리 받기",
-   "pain": "납품 대금이 60~90일 뒤 들어옴",
+   "name": "대금 흐름 관리",
+   "pain": "받을 돈은 늦고 줄 돈은 먼저 나감(납품대금 앞당기기·지급일 조정·대금 지급 정리)",
    "slug": "invoice",
    "url": "https://www.gipax.kr/invoice/",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-21 합친 홈: 옛 이름 「납품대금 빨리 받기」 외 합친 분야 내용을 함께 담을 것"
   },
   {
    "no": 6,
@@ -54,7 +57,8 @@
    "pain": "원자재 대금을 먼저 내야 해 돈이 묶임",
    "slug": "paylater",
    "url": "https://www.gipax.kr/paylater/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「대금 흐름 관리」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 7,
@@ -72,7 +76,8 @@
    "pain": "거래처 대금 지급이 수작업",
    "slug": "payables",
    "url": "https://www.gipax.kr/payables/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「대금 흐름 관리」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 9,
@@ -81,7 +86,8 @@
    "pain": "신용·기술보증 서류가 어려움",
    "slug": "guarantee",
    "url": "https://www.gipax.kr/guarantee/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「사업자 신용 키우기」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 10,
@@ -90,7 +96,8 @@
    "pain": "빚 구조를 한눈에 못 봄",
    "slug": "debtcheck",
    "url": "https://www.gipax.kr/debtcheck/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「금리 갈아타기 도움」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 11,
@@ -108,7 +115,8 @@
    "pain": "받을 수 있는 세액공제를 놓침",
    "slug": "taxcredit",
    "url": "https://www.gipax.kr/taxcredit/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「세무도움(live)」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 13,
@@ -117,7 +125,8 @@
    "pain": "소량 구매라 단가 협상력이 없음",
    "slug": "coop",
    "url": "https://www.gipax.kr/coop/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「함께사요(live, gipax.kr 공동구매 홈)」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 14,
@@ -126,16 +135,18 @@
    "pain": "원자재가 올라도 납품가를 못 올림",
    "slug": "costlink",
    "url": "https://www.gipax.kr/costlink/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「원가·납품단가 연동」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 15,
    "cat": "B",
-   "name": "에너지 요금 절감",
-   "pain": "전기요금이 원가를 잠식",
+   "name": "에너지 비용 줄이기",
+   "pain": "전기요금이 원가를 잠식(지붕 태양광·전력 구매 포함)",
    "slug": "energy",
    "url": "https://www.gipax.kr/energy/",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-21 합친 홈: 옛 이름 「에너지 요금 절감」 외 합친 분야 내용을 함께 담을 것"
   },
   {
    "no": 16,
@@ -144,7 +155,8 @@
    "pain": "공장 지붕은 놀고 전기값은 오름",
    "slug": "solar",
    "url": "https://www.gipax.kr/solar/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「에너지 비용 줄이기」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 17,
@@ -167,11 +179,12 @@
   {
    "no": 19,
    "cat": "B",
-   "name": "구독·고정비 다이어트",
-   "pain": "안 쓰는 소프트웨어·통신비가 샘",
+   "name": "고정비·보험료 점검",
+   "pain": "안 쓰는 구독·통신비와 겹치는 보험이 샘",
    "slug": "subcut",
    "url": "https://www.gipax.kr/subcut/",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-21 합친 홈: 옛 이름 「구독·고정비 다이어트」 외 합친 분야 내용을 함께 담을 것"
   },
   {
    "no": 20,
@@ -180,16 +193,18 @@
    "pain": "보험이 겹치고 비쌈",
    "slug": "insure",
    "url": "https://www.gipax.kr/insure/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「고정비·보험료 점검」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 21,
    "cat": "B",
-   "name": "원가 계산기",
-   "pain": "제품별로 얼마 남는지 모름",
+   "name": "원가·납품단가 연동",
+   "pain": "얼마 남는지 모르고 원자재가 올라도 납품가를 못 올림",
    "slug": "unitcost",
    "url": "https://www.gipax.kr/unitcost/",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-21 합친 홈: 옛 이름 「원가 계산기」 외 합친 분야 내용을 함께 담을 것"
   },
   {
    "no": 22,
@@ -312,11 +327,12 @@
   {
    "no": 35,
    "cat": "D",
-   "name": "동네 일감 연결",
-   "pain": "수리·시공 업체가 일감을 못 찾음",
+   "name": "현장 일감·운영",
+   "pain": "일감 찾기와 견적·일정·청구가 뒤엉킴",
    "slug": "localjobs",
    "url": "https://www.gipax.kr/localjobs/",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-21 합친 홈: 옛 이름 「동네 일감 연결」 외 합친 분야 내용을 함께 담을 것"
   },
   {
    "no": 36,
@@ -325,7 +341,8 @@
    "pain": "견적·일정·청구가 종이와 전화로 뒤엉킴",
    "slug": "fieldops",
    "url": "https://www.gipax.kr/fieldops/",
-   "status": "todo"
+   "status": "merged",
+   "note": "2026-12-21 대표 지시로 「현장 일감·운영」에 합침 — 따로 만들지 않음"
   },
   {
    "no": 37,
@@ -495,8 +512,9 @@
    "name": "보조금 사후관리",
    "pain": "지원금 정산·보고가 어려움",
    "slug": "grantcare",
-   "url": "https://www.gipax.kr/grantcare/",
-   "status": "todo"
+   "url": "https://www.gipax.kr/rulekeep/#tools",
+   "status": "live",
+   "note": "2026-12-21 기준지킴의 보조금 정산 점검표로 공개 — 따로 만들지 않음"
   },
   {
    "no": 56,
