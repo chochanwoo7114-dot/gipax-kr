@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공공 AI 이음 — 작은 공공기관·위탁기관의 AI 도입을 문서 정리부터 직원 실습까지 | GIP</title>
+<meta name="description" content="읍면동·소규모 공공기관·정부 위탁기관이 AI를 쓰기 전에 막히는 곳(한글 문서, 민원 지식, 직원 실습, 보안·조달)을 30문항으로 진단하는 무료 점검. 문서 AI 준비 변환, 민원 지식 정리, 직원 AI 실습 키트로 이어집니다.">
+<link rel="canonical" href="https://www.gipax.kr/govai/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="공공 AI 이음 — 작은 공공기관·위탁기관의 AI 도입을 문서 정리부터 직원 실습까지">
+<meta property="og:description" content="읍면동·소규모 공공기관·정부 위탁기관이 AI를 쓰기 전에 막히는 곳(한글 문서, 민원 지식, 직원 실습, 보안·조달)을 30문항으로 진단하는 무료 점검. 문서 AI 준비 변환, 민원 지식 정리, 직원 AI 실습 키트로 이어집니다.">
+<meta property="og:image" content="https://www.gipax.kr/govai/og.png">
+<meta property="og:url" content="https://www.gipax.kr/govai/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<link rel="apple-touch-icon" href="mark-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "공공 AI 이음 PUBLIC AI LINK", "url": "https://www.gipax.kr/govai/", "applicationCategory": "LifestyleApplication", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "정부 사이트인가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요."}}, {"@type": "Question", "name": "기관 문서를 보내도 안전한가요?", "acceptedAnswer": {"@type": "Answer", "text": "공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다."}}, {"@type": "Question", "name": "공공기관이 바로 살 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다."}}, {"@type": "Question", "name": "진단 결과는 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다."}}]}</script>
+<style>:root{--ink:#1F2937;--c1:#0F3B5F;--c2:#2E86C1;--c3:#DCEEFB;--bg:#F8FAF9;--line:#E2E8F0;--sub:#475569;--red:#B91C1C;--amb:#B45309;--ok:#166534}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:18px/1.75 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--c1)}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top{background:#fff;border-bottom:3px solid var(--c2)}
+header.top .w{padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{border-radius:12px}
+.brand b{display:block;font-size:23px;letter-spacing:-.02em;font-weight:900}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.12em}
+header.top nav{margin-left:auto;display:flex;gap:16px;font-size:16px;font-weight:700}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff}
+.hero .w{padding:46px 16px 42px}
+.kick{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:800}
+h1{font-size:clamp(28px,4.4vw,46px);line-height:1.3;margin:14px 0 12px;letter-spacing:-.02em;font-weight:900}
+.hero p{font-size:19px;max-width:760px;margin:0 0 20px;color:#F8FAFC}
+.hero .hn{font-size:14px;color:rgba(255,255,255,.85);margin-top:14px}
+.btn{display:inline-block;background:#fff;color:var(--c1);font-weight:900;border-radius:12px;padding:14px 22px;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);margin-left:8px}
+main .btn{background:var(--c1);color:#fff}
+section.s{padding:40px 0}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.02em;font-weight:900}.lead{color:var(--sub);margin:0 0 18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+.side{position:sticky;top:12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.area{border-top:1px solid var(--line);padding:14px 0 6px}.area:first-child{border-top:0;padding-top:0}
+.area h3{margin:0 0 8px;font-size:21px;color:var(--c1)}
+.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+.q:last-child{border-bottom:0}
+.opts{display:flex;gap:6px}
+.opts button{font:inherit;font-size:16px;font-weight:800;border:2px solid #CBD5E1;background:#fff;color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;min-width:54px}
+.opts button[aria-pressed=true]{background:var(--c1);border-color:var(--c1);color:#fff}
+.opts button.no[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.opts button.unk[aria-pressed=true]{background:var(--amb);border-color:var(--amb)}
+.verdict{font-size:22px;font-weight:900;margin:0 0 10px}
+.bar{margin:8px 0}.bar .lb{display:flex;justify-content:space-between;font-weight:800;font-size:16px}
+.bar .tr{height:14px;background:#EEF2F6;border-radius:99px;overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:99px}
+.next ol{margin:10px 0 0;padding-left:22px}.next li{margin:8px 0}
+.add{border:2px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-size:16px;font-weight:800;cursor:pointer;color:var(--ink)}
+.prod{display:grid;grid-template-columns:repeat(var(--pc),minmax(0,1fr));gap:16px}
+.prod .card h3{margin:0 0 6px;font-size:20px}.price{font-size:25px;font-weight:900;margin:6px 0;color:var(--c1)}.price small{font-size:14px;color:var(--sub);font-weight:600}
+.free{border:3px solid var(--c2)}
+.link{margin-top:16px;background:var(--c3);border-color:transparent}.link h3{margin:0 0 6px;font-size:20px}
+.note{font-size:16px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
+.nxs{display:flex;flex-wrap:wrap;gap:10px}.nx{background:#fff;border:2px solid var(--c2);border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none}
+.qz .sit{font-size:21px;font-weight:700;background:var(--c3);border-radius:14px;padding:18px;margin:10px 0 14px}
+.qz .ab{display:flex;gap:12px;flex-wrap:wrap}.qz .ab button{font:inherit;font-size:20px;font-weight:900;border:0;border-radius:14px;padding:14px 30px;cursor:pointer;color:#fff}
+.qz .sc{background:var(--red)}.qz .okb{background:var(--ok)}.qz .nx2{background:var(--c1)}
+.qz .res{margin-top:14px;padding:14px 16px;border-radius:12px;font-size:18px}.qz .res.good{background:#DCFCE7}.qz .res.bad{background:#FEE2E2}
+.qz .pg{font-weight:800;color:var(--sub)}
+.st{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-size:18px;cursor:pointer}.st input{width:26px;height:26px;accent-color:var(--c1)}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:10px}
+footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
+@media(max-width:860px){.grid2,.g3,.prod{grid-template-columns:1fr}.side{position:static}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+@media(max-width:520px){.q{grid-template-columns:1fr}.opts button{flex:1}.qz .ab button{flex:1;padding:14px 10px}}
+@media print{header.top,.hero,#how,#shop,#faq,footer.ft,.add,#gip-qm,#gcd-bottom,#gip-go{display:none!important}.side{position:static}body{background:#fff}}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="공공 AI 이음 마크" width="44" height="44"><span><b>공공 AI 이음</b><small>PUBLIC AI LINK</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 공공기관·위탁기관 담당자용</span>
+  <h1>AI를 들여도 쓰지 못하는 이유,<br>대부분 문서와 사람에 있습니다</h1>
+  <p>정부는 AI 공통기반과 AI 상담을 넓히고 있지만, 현장의 문서는 AI가 읽기 어려운 형식에 묶여 있고 직원은 실습할 시간이 없습니다. 큰 사업이 닿지 않는 작은 기관부터, 쓰기 전 준비를 30문항으로 점검합니다.</p>
+  <a class="btn" href="#tool">무료 AI 도입 준비 진단 →</a><a class="btn ghost" href="#shop">상품 보기</a>
+  <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
+</div></div>
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 우리 기관 AI 도입 준비 진단</h2>
+  <p class="lead">&quot;예 / 아니오 / 모름&quot;을 고르세요. 아니오·모름이 많은 영역부터 준비하면 됩니다. 결과는 이 브라우저에만 남습니다.</p>
+  <div class="grid2"><div class="card" id="qs"></div><div class="card side" aria-live="polite"><p class="verdict" id="verdict"></p><div id="bars"></div><div class="next" id="next"></div><p style="margin-top:12px"><button class="add" id="pr" type="button">인쇄·PDF 저장</button> <button class="add" id="rs" type="button">처음부터 다시</button></p></div></div>
+</div></section>
+
+<section class="s" id="how"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="g3"><div class="card"><b>1. 진단하기</b><p class="note">6개 영역 30문항으로 막히는 곳을 찾습니다.</p></div><div class="card"><b>2. 준비하기</b><p class="note">문서를 AI가 읽을 수 있게 바꾸고, 자주 묻는 민원을 지식으로 정리합니다.</p></div><div class="card"><b>3. 실습하기</b><p class="note">부서별 실습 키트로 직원이 직접 써 보고 성과를 잽니다.</p></div></div>
+</div></section>
+<section class="s" id="shop" style="background:#fff"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">진단은 계속 무료입니다. 준비 작업을 맡기거나 직원 실습 자료가 필요할 때 아래 상품을 쓰세요. 공공기관은 기관의 구매 절차에 맞춰 견적서·사업자 서류를 드립니다.</p>
+  <div class="prod" style="--pc:4">
+    <div class="card free"><h3>무료 상품</h3><div class="price">0원</div><p class="note">이 페이지의 우리 기관 AI 도입 준비 진단 · 인쇄</p><a class="btn" href="#tool">지금 쓰기</a></div>
+    <div class="card"><h3>공공문서 AI 준비 변환(공개 문서 100쪽 이내)</h3><div class="price">54,890원 <small>(부가세 포함)</small></div><p class="note">공개 가능한 한글·PDF 문서의 표와 개정 이력을 정리해 AI가 읽기 쉬운 텍스트·표(엑셀) 형식으로 바꿔 드립니다. 개인정보·비공개 문서는 받지 않습니다.(49,900원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-DOC">신청하기</a></div><div class="card"><h3>민원 지식 정리(자주 묻는 질문 50개)</h3><div class="price">54,890원 <small>(부가세 포함)</small></div><p class="note">보내 주신 공개 자료로 자주 묻는 민원 50개의 답변 초안과 근거 조항을 정리해 기관 챗봇·AI 상담에 넣을 수 있게 드립니다. 최종 답변은 담당 공무원이 확인합니다.(49,900원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-FAQ">신청하기</a></div><div class="card"><h3>공무원·직원 AI 실습 키트(부서 단위)</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">업무별 실습 과제 20개, 질문 예시 모음, 개인정보·보안 주의사항, 실습 전후 시간 측정표(한글·PDF·PPTX).(30,000원 + 부가세)</p><a class="btn" href="https://www.gipax.kr/pay/#GOV-EDU">신청하기</a></div>
+  </div>
+  <div class="card link"><h3>GIP CALL DESK — 위탁기관 전화 응대 — 무료 체험</h3><p class="note">정부 위탁기관·복지관의 이용 문의 전화를 AI가 먼저 받는 상담원을 무료로 시험해 보세요.</p><a class="btn" href="https://www.gipax.kr/calldesk/">상담원 시험하기</a></div>
+  <p class="note">공공 AI 이음은 GIP-QUANTUM(국회일보사)이 운영하는 민간 서비스이며 정부·공공기관의 공식 사이트가 아닙니다. 개인정보·비공개 문서는 받지 않으며, 기관의 보안 규정과 구매 절차가 우선합니다.</p>
+</div></section>
+<section class="s" id="faq"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>정부 사이트인가요?</summary><p>아니요. GIP-QUANTUM이 운영하는 민간 서비스입니다. 정부 정책 정보는 각 부처 누리집에서 확인하세요.</p></details><details><summary>기관 문서를 보내도 안전한가요?</summary><p>공개 가능한 문서만 받습니다. 개인정보·비공개 문서는 받지 않으며, 변환이 끝나면 30일 안에 지웁니다.</p></details><details><summary>공공기관이 바로 살 수 있나요?</summary><p>기관의 구매 절차(소액 구매 등)에 맞춰 견적서·사업자등록증 등 서류를 드립니다. 큰 사업은 기관 절차를 따릅니다.</p></details><details><summary>진단 결과는 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다.</p></details>
+  <h2 style="margin-top:28px">함께 쓰면 좋은 GIP 홈</h2>
+  <div class="nxs"><a class="nx" href="https://www.gipax.kr/jodal/">조달도움 · 나라장터 입찰 준비 →</a><a class="nx" href="https://www.gipax.kr/rulekeep/">기준지킴 · 정부 지원 기관 기준 점검 →</a><a class="nx" href="https://www.gipax.kr/calldesk/">GIP CALL DESK · AI 전화상담원 →</a><a class="nx" href="https://www.gipax.kr/carecenter/">돌봄센터 도우미 →</a></div>
+</div></section>
+</main>
+<footer class="ft"><div class="w">
+  공공 AI 이음 PUBLIC AI LINK · GIP-QUANTUM 생활 지원 · 운영 국회일보사 · 판매 대행 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/#life">가족·생활 지원 홈 모두 보기</a>
+</div></footer>
+<script>var CFG={"key": "gip-govai-v1", "tool": "check", "areas": [["맡길 업무", ["AI에 맡길 반복 업무 3가지를 적어 두었다", "그 업무에 하루 몇 시간이 드는지 안다", "사람이 꼭 판단해야 하는 단계를 구분했다", "민원 문의 중 자주 오는 질문 20개를 알고 있다", "시범으로 써 볼 부서를 정했다"], "한 부서, 한 업무로 작게 시작해 줄어든 시간을 재면 다음 예산을 설득하기 쉽습니다."], ["문서·데이터", ["업무 매뉴얼·지침이 최신판으로 한곳에 모여 있다", "한글(HWP) 문서의 표를 AI가 읽을 수 있는 형식으로 바꿀 수 있다", "연도별 개정 이력이 섞이지 않게 정리돼 있다", "민원 답변 예시가 정리돼 있다", "개인정보가 든 문서와 공개 문서를 나눠 두었다"], "AI 품질은 문서 정리에서 갈립니다. 표가 많은 한글 문서는 먼저 텍스트·표 형식으로 바꿔 두세요."], ["보안·망", ["업무망과 인터넷망에서 각각 쓸 수 있는 AI를 구분했다", "개인정보를 외부 AI에 넣지 않는 규칙이 있다", "기관에서 허용한 AI 도구 목록이 있다", "클라우드 서비스를 쓸 때 필요한 보안 인증을 확인했다", "AI가 만든 문서를 사람이 검토하고 남기는 절차가 있다"], "개인정보는 외부 AI에 넣지 않는 것이 출발점입니다. 업무망에서 쓸 수 있는 공통 AI가 있는지 먼저 확인하세요."], ["조달·예산", ["디지털서비스 전문계약 등 AI 서비스를 사는 경로를 안다", "소액 구매가 가능한 범위를 확인했다", "시범 사용 예산을 잡았다", "정부 공통기반·지원센터 지원 사업을 확인했다", "도입 성과(줄어든 시간)를 잴 방법을 정했다"], "소액 시범 도입으로 성과를 잰 뒤 정식 사업으로 키우는 순서가 안전합니다. 구매 범위는 기관 계약 담당과 확인하세요."], ["사람·교육", ["AI를 써 본 직원이 부서마다 1명 이상 있다", "직원이 실습할 수 있는 시간을 따로 잡았다", "업무별 질문 예시(프롬프트)를 공유한다", "AI가 틀린 답을 낼 수 있음을 직원이 알고 있다", "잘 된 사례를 다른 부서와 나눈다"], "정책보다 실습이 부족합니다. 업무별 과제로 직접 써 보는 시간을 정례화하세요."], ["책임·신뢰", ["AI 활용 사실을 민원인에게 알리는 기준이 있다", "AI가 결정을 대신하지 않는다는 원칙이 있다", "잘못된 안내가 나갔을 때 바로잡는 절차가 있다", "인공지능 기본법 등 바뀐 규정을 확인했다", "민원인의 이의 제기 창구가 있다"], "AI는 돕는 도구이고 결정은 사람이 합니다. 잘못된 안내를 바로잡는 절차를 먼저 정하세요."]]};
+(function(){
+  'use strict';
+  var D=document,$=function(i){return D.getElementById(i)};
+  function load(){try{return JSON.parse(localStorage.getItem(CFG.key)||'{}')||{}}catch(e){return {}}}
+  function save(){try{localStorage.setItem(CFG.key,JSON.stringify(st))}catch(e){}}
+  var st=load();st.a=st.a||{};st.s=st.s||{};
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function track(n,p){try{if(window.gtag)gtag('event',n,p||{})}catch(e){}}
+
+  /* 체크리스트: check = 예/아니오/모름, check2 = 했음/아직 */
+  if(CFG.areas){
+    var two=CFG.tool==='check2';
+    var O=two?[['y','했음',''],['n','아직','no']]:[['y','예',''],['n','아니오','no'],['u','모름','unk']];
+    var qs=$('qs'),h='';
+    CFG.areas.forEach(function(a,ai){
+      h+='<div class="area"><h3>'+esc(a[0])+'</h3>';
+      a[1].forEach(function(q,qi){
+        var id=ai+'-'+qi;
+        h+='<div class="q"><span>'+esc(q)+'</span><span class="opts" role="group" aria-label="'+esc(q)+'">';
+        O.forEach(function(o){h+='<button type="button" class="'+o[2]+'" data-q="'+id+'" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>'});
+        h+='</span></div>';
+      });
+      h+='</div>';
+    });
+    qs.innerHTML=h;
+    qs.addEventListener('click',function(e){
+      var b=e.target.closest('button[data-q]');if(!b)return;
+      st.a[b.dataset.q]=b.dataset.v;save();paint();
+      if(!st.t){st.t=1;save();track('free_tool_use',{home:CFG.key})}
+    });
+    $('pr').onclick=function(){window.print()};
+    $('rs').onclick=function(){st.a={};save();paint()};
+    paint();
+  }
+  function paint(){
+    D.querySelectorAll('.opts button').forEach(function(b){b.setAttribute('aria-pressed',st.a[b.dataset.q]===b.dataset.v?'true':'false')});
+    var bars='',todo=[],answered=0,total=0;
+    CFG.areas.forEach(function(a,ai){
+      var y=0,n=0,cnt=a[1].length;
+      a[1].forEach(function(q,qi){var v=st.a[ai+'-'+qi];total++;if(v){answered++;if(v==='y')y++;else n++}});
+      var pct=Math.round(y/cnt*100);
+      var col=pct>=80?'#16A34A':pct>=50?'#D97706':'#DC2626';
+      var lab=two?pct+'% 준비':(n===0&&y===0?'아직 체크 전':pct>=80?'괜찮음':pct>=50?'살펴보기':'먼저 챙기기');
+      bars+='<div class="bar"><div class="lb"><span>'+esc(a[0])+'</span><span style="color:'+col+'">'+lab+'</span></div><div class="tr"><i style="width:'+pct+'%;background:'+col+'"></i></div></div>';
+      if(n>0)todo.push([n,a[0],a[2]]);
+    });
+    todo.sort(function(x,y){return y[0]-x[0]});
+    var v=$('verdict');
+    if(!answered)v.textContent='왼쪽 문항을 고르면 여기에 결과가 나옵니다.';
+    else if(!todo.length)v.textContent=answered+'/'+total+'문항 · 지금까지 고른 문항은 모두 잘 되어 있습니다.';
+    else v.textContent=answered+'/'+total+'문항 · 먼저 챙길 곳: '+todo.slice(0,2).map(function(t){return t[1]}).join(', ');
+    $('bars').innerHTML=bars;
+    $('next').innerHTML=todo.length?'<b>바로 할 일</b><ol>'+todo.slice(0,4).map(function(t){return '<li><b>'+esc(t[1])+'</b> — '+esc(t[2])+'</li>'}).join('')+'</ol>':'';
+  }
+
+  /* 퀴즈 */
+  function quiz(el,Q,k){
+    if(!el)return;
+    var i=0,score=0,done=false;
+    function show(){
+      if(i>=Q.length){
+        el.innerHTML='<div class="qz"><p class="verdict">'+Q.length+'문제 중 '+score+'문제를 맞혔습니다.</p><p>'+(score===Q.length?'아주 잘하셨습니다. 이 감각을 가족과 나눠 주세요.':'틀린 상황은 실제로도 속기 쉬운 수법입니다. 한 번 더 해 보시면 금방 익숙해집니다.')+'</p><p><b>기억할 것 세 가지:</b> 돈·상품권·앱 설치를 요구하면 일단 끊는다. 원래 번호로 직접 확인한다. 의심되면 112·1332.</p><div class="ab"><button type="button" class="nx2" id="'+k+'again">다시 하기</button></div></div>';
+        $(k+'again').onclick=function(){i=0;score=0;show()};
+        if(!done){done=true;track('free_tool_use',{home:CFG.key,quiz:k,score:score})}
+        return;
+      }
+      var q=Q[i];
+      el.innerHTML='<div class="qz"><span class="pg">'+(i+1)+' / '+Q.length+'</span><div class="sit">'+esc(q[0])+'</div><div class="ab"><button type="button" class="sc" data-a="1">사기</button><button type="button" class="okb" data-a="0">정상</button></div><div id="'+k+'r"></div></div>';
+      el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){
+        var right=+b.dataset.a===q[1];if(right)score++;
+        el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});
+        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음 →</button></div>';
+        $(k+'n').onclick=function(){i++;show()};
+      }});
+    }
+    show();
+  }
+  if(CFG.quiz)quiz($('quiz'),CFG.quiz,'q1');
+  if(CFG.quiz2)quiz($('quiz2'),CFG.quiz2,'q2');
+
+  /* 폰 설정 점검표 */
+  if(CFG.setup){
+    var sb=$('setupBox');
+    sb.innerHTML=CFG.setup.map(function(t,i){return '<label class="st"><input type="checkbox" data-i="'+i+'"'+(st.s[i]?' checked':'')+'> '+esc(t)+'</label>'}).join('')+'<p class="note" id="sdone"></p>';
+    function cnt(){var c=0;CFG.setup.forEach(function(t,i){if(st.s[i])c++});$('sdone').textContent=c+' / '+CFG.setup.length+'개 완료'}
+    sb.addEventListener('change',function(e){var i=e.target.dataset.i;if(i==null)return;st.s[i]=e.target.checked?1:0;save();cnt()});
+    cnt();
+  }
+})();
+</script>
+</body>
+</html>

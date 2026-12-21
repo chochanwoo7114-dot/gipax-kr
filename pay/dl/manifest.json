@@ -751,6 +751,24 @@
    "bytes": 7677,
    "sha256": "fc934bd771a0f397e04ad4b6d7a72eb8b0a48f7f62dc1e32643e11169641a5d3"
   },
+  "GOV-DOC": {
+   "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)",
+   "group": "govai",
+   "bytes": 7862,
+   "sha256": "7ea72bc5230b630650d1067ad47cf00c35176466d834541ad8c307b80305f022"
+  },
+  "GOV-FAQ": {
+   "name": "민원 지식 정리(자주 묻는 질문 50개)",
+   "group": "govai",
+   "bytes": 7865,
+   "sha256": "99e657fc2667a9fb041e79b67541e4c7bb2ae997c1b391c65c2fe9dcd8bd3346"
+  },
+  "GOV-EDU": {
+   "name": "공무원·직원 AI 실습 키트(부서 단위)",
+   "group": "govai",
+   "bytes": 7817,
+   "sha256": "024cbd1cdf3360a7ce5190aa3e27c7808e329a28232ad1c3b6cd6795f6563e27"
+  },
   "REM-AGREE": {
    "name": "재혼 전 재산 약정 서식 묶음",
    "group": "remarry",

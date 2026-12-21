@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -296,6 +296,14 @@ window.GIPAX_PAY = {
         { id: 'DIG-MONTH', name: '폰 도우미 월 이용권', price: 10890, desc: '매주 큰 글씨 따라하기 안내문 1장과 새로 나온 사기 수법 알림을 부모님·자녀 이메일로 보내 드리고, 질문 메일에 월 4회 답해 드립니다.(9,900원 + 부가세)' },
         { id: 'DIG-GUIDE', name: '큰 글씨 스마트폰 따라하기 책자', price: 33000, desc: '전화·문자·사진·영상통화·카카오톡·사기 거르기 설정을 그림과 큰 글씨로 정리한 인쇄용 책자(PDF)입니다.(30,000원 + 부가세)' },
         { id: 'DIG-CLASS', name: '경로당·복지관 사기 예방 교육 키트', price: 54890, desc: '강사용 교안, 상황 카드 30장, 큰 글씨 퀴즈지, 벽에 붙일 신고 번호 포스터(PDF·PPTX)를 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'govai', brand: '공공 AI 이음 PUBLIC AI LINK · 공공기관 AI 도입', home: 'https://www.gipax.kr/govai/',
+      note: '공공기관·위탁기관의 AI 도입 준비를 돕는 민간 서비스입니다. 정부 공식 서비스가 아니며, 개인정보·비공개 문서는 받지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 변환·정리 작업은 자료를 받은 뒤 5영업일 안에 드립니다. 기관 구매용 견적서·사업자 서류를 요청하시면 함께 보내 드립니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'GOV-DOC', name: '공공문서 AI 준비 변환(공개 문서 100쪽 이내)', price: 54890, desc: '공개 가능한 한글·PDF 문서의 표와 개정 이력을 정리해 AI가 읽기 쉬운 텍스트·표(엑셀) 형식으로 바꿔 드립니다. 개인정보·비공개 문서는 받지 않습니다.(49,900원 + 부가세)' },
+        { id: 'GOV-FAQ', name: '민원 지식 정리(자주 묻는 질문 50개)', price: 54890, desc: '공개 자료로 자주 묻는 민원 50개의 답변 초안과 근거 조항을 정리해 기관 챗봇·AI 상담에 넣을 수 있게 드립니다. 최종 답변은 담당 공무원이 확인합니다.(49,900원 + 부가세)' },
+        { id: 'GOV-EDU', name: '공무원·직원 AI 실습 키트(부서 단위)', price: 33000, desc: '업무별 실습 과제 20개, 질문 예시 모음, 개인정보·보안 주의사항, 실습 전후 시간 측정표(한글·PDF·PPTX).(30,000원 + 부가세)' }
       ] },
     { id: 'remarry', brand: '시니어 친구 찾기 · 재혼 준비', home: 'https://www.gipax.kr/friends/#remarry',
       note: '재혼 준비를 정리하는 서식·점검 상품입니다. 결혼 상대 소개·중개, 법률 자문은 포함되지 않습니다.',
