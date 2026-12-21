@@ -889,6 +889,18 @@
    "bytes": 7879,
    "sha256": "73055c3f7346297fbef29de6266d12fde67df66533e81c6a7dc17560354e4cb2"
   },
+  "CTR-GUARD": {
+   "name": "부정수급 예방 월 이용권",
+   "group": "carecenter",
+   "bytes": 7918,
+   "sha256": "8989f0f7ca9f2104ea298da661d926c81e99de5b6f37f0dabe7a17fb57461c25"
+  },
+  "CTR-CCTV": {
+   "name": "요양시설 CCTV 운영 관리 키트",
+   "group": "carecenter",
+   "bytes": 7799,
+   "sha256": "a6d5890175a523b4461cf8efd0036aded274d3d250a2a3d91d245963e8f70f27"
+  },
   "WC-MONTH": {
    "name": "직원 돌봄 상담 월 이용권(회사 단위)",
    "group": "workcare",
