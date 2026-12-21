@@ -754,14 +754,14 @@
   "GOV-DOC": {
    "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)",
    "group": "govai",
-   "bytes": 7862,
-   "sha256": "7ea72bc5230b630650d1067ad47cf00c35176466d834541ad8c307b80305f022"
+   "bytes": 7856,
+   "sha256": "1b1b06cfb6462ff7b1e3e1bf36084fc8e2c6604a2a3a29f91bb4de46781005d1"
   },
   "GOV-FAQ": {
    "name": "민원 지식 정리(자주 묻는 질문 50개)",
    "group": "govai",
-   "bytes": 7865,
-   "sha256": "99e657fc2667a9fb041e79b67541e4c7bb2ae997c1b391c65c2fe9dcd8bd3346"
+   "bytes": 7863,
+   "sha256": "fe122eac37065b4679b11077596e348cd4806aa9e8fc2af67f7969f9365c6809"
   },
   "GOV-EDU": {
    "name": "공무원·직원 AI 실습 키트(부서 단위)",
@@ -910,14 +910,14 @@
   "CTR-GUARD": {
    "name": "부정수급 예방 월 이용권",
    "group": "carecenter",
-   "bytes": 7918,
-   "sha256": "8989f0f7ca9f2104ea298da661d926c81e99de5b6f37f0dabe7a17fb57461c25"
+   "bytes": 7914,
+   "sha256": "fd0ad345d436adadb2333f8838e8df31d73ef9aabb98dfc5666262bc946dbab6"
   },
   "CTR-CCTV": {
    "name": "요양시설 CCTV 운영 관리 키트",
    "group": "carecenter",
    "bytes": 7799,
-   "sha256": "a6d5890175a523b4461cf8efd0036aded274d3d250a2a3d91d245963e8f70f27"
+   "sha256": "31a69f8c6db6be15c0668d051091ab4d3c8013c75b74333506341dafc5e85ccf"
   },
   "WC-MONTH": {
    "name": "직원 돌봄 상담 월 이용권(회사 단위)",
