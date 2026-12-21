@@ -73,6 +73,12 @@ textarea.f{min-height:110px}
 footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:18px 14px;font-size:13.5px;color:var(--sub)}
 @media(max-width:860px){.g3{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.g2,.g3{grid-template-columns:1fr}.brand b{font-size:17px}.topbtn .pill{padding:7px 10px;font-size:13px}.qr{flex-direction:column;align-items:flex-start}}
+.also{font-size:12.5px;color:#5b6570;margin:2px 0 0}.also a{color:inherit;font-weight:700}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 16px}.wl div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}.wl b{display:block;font-size:15px}.wl small{color:#6b7480}
+.todo{list-style:none;padding:0;margin:0}.todo li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;display:flex;gap:10px;align-items:flex-start}.todo li input{margin-top:5px;width:18px;height:18px}.todo li.done b{text-decoration:line-through;color:#8a929a}.todo small{display:block;color:#5b6570}
+.pass{background:#10243e;color:#fff;border-radius:14px;padding:14px 16px;margin:0 0 14px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.pass b{font-size:16px}.pass a{background:#f4d35e;color:#111;border-radius:10px;padding:8px 14px;font-weight:800;text-decoration:none}
+.prof select{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}.prof label{display:block;font-weight:700;margin:8px 0 3px;font-size:14px}
+.sres{margin-top:16px}
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
 </head>
@@ -85,7 +91,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <h1>필요한 지원, <em>한 앱</em>에서 찾고 바로 쓰세요</h1>
   <p>지원금·창업·AI 자동화·세무·부동산·시니어까지 GIP 패밀리 홈을 한곳에 모았습니다. 가입 없이 무료 상품부터 쓰고, 휴대폰 홈 화면에 설치해 두세요.</p>
   <div class="sbox" role="search"><input id="q" type="search" placeholder="예) 정책자금, 상가 공실, 부모님, 경매, 채용 공고" aria-label="홈·상품 검색"><button class="pill g" id="qBtn" type="button">찾기</button></div>
-  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span><span>곧 열리는 새 홈 <b id="stN">-</b>곳</span><span>1차 <b>100</b> · 2차 「도약 100」 <b>100</b> · 3차 「바우처로 사는 100」 <b>100</b> · 4차 「K-경쟁력 100」 <b>100</b> · 5차 「의무 지킴 100」 <b>100</b> = <b>500</b></span></div>
+  <div class="stats"><span>연결된 홈 <b id="stH">-</b>곳</span><span>무료 상품 <b id="stF">-</b>개</span><span>전체 상품 <b id="stP">-</b>개</span><span>곧 열리는 새 홈 <b id="stN">-</b>곳</span><span>1~10차 슈퍼앱 <b>1,000</b>개 홈</span></div>
 </div></div>
 <nav class="tabs" aria-label="앱 메뉴"><div class="w" role="tablist">
   <button role="tab" data-t="rec" aria-selected="true">맞춤 추천</button>
@@ -93,6 +99,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   <button role="tab" data-t="new" aria-selected="false">새 서비스 10</button>
   <button role="tab" data-t="soon" aria-selected="false">곧 열리는 홈</button>
   <button role="tab" data-t="rev" aria-selected="false">사장님 후기 노트</button>
+  <button role="tab" data-t="board" aria-selected="false">할 일 보드</button>
   <button role="tab" data-t="me" aria-selected="false">내 메뉴</button>
 </div></nav>
 <main>
@@ -123,9 +130,11 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
 
 <section class="pane" id="p-all" hidden><div class="w">
   <h2>전체 홈</h2>
+  <div class="pass"><div><b>GIP 패밀리 패스 하나로 여러 홈을 함께</b><br><span style="font-size:14px;opacity:.9">홈마다 따로 가입하지 않고 통합 이용권 하나로 — 월 14,900원</span></div><a href="https://globalinvestpartner.com/" data-go="GIP 지주">이용권 보기</a></div>
   <p class="lead" id="allLead">분야를 고르거나 위 검색창에 찾는 말을 적으세요. ☆를 누르면 내 메뉴에 담깁니다.</p>
   <div class="chips" id="catChips"></div>
   <div class="g3" id="allList"></div>
+  <div class="sres" id="planRes"></div>
 </div></section>
 
 <section class="pane" id="p-new" hidden><div class="w">
@@ -184,6 +193,27 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
   </div>
 </div></section>
 
+<section class="pane" id="p-board" hidden><div class="w">
+  <h2>우리 회사 할 일 보드</h2>
+  <p class="lead">회사 정보를 한 번만 고르면 1,000개 홈 가운데 지금 챙길 일을 순서대로 골라 드립니다. 다 한 일은 체크해 두세요. 기록은 이 기기에만 저장됩니다.</p>
+  <div class="wl">
+   <div><b>한 번 입력, 모든 추천에</b><small>회사 정보 하나로 추천·할 일·검색을 함께 맞춥니다</small></div>
+   <div><b>몇 가지 질문으로 다음 할 일</b><small>지원사업·의무·인증을 답에 맞춰 골라 냅니다</small></div>
+   <div><b>설치 없이 바로 쓰기</b><small>모든 홈이 웹에서 바로 열립니다</small></div>
+   <div><b>이용권 하나로 여러 홈</b><small>GIP 패밀리 패스로 홈마다 따로 가입하지 않게</small></div>
+   <div><b>함께 쓰면 좋은 홈</b><small>홈 카드마다 같은 분야 홈을 이어 드립니다</small></div>
+  </div>
+  <div class="g2">
+   <div class="card prof">
+    <h3 style="margin:0 0 4px;font-size:17px">회사 정보 (한 번만)</h3>
+    <label for="pf_ind">업종</label><select id="pf_ind"><option value="">고르세요</option><option value="mfg">제조</option><option value="shop">도소매·온라인 판매</option><option value="food">음식·카페·서비스</option><option value="it">IT·콘텐츠</option><option value="care">요양·보육·교육</option><option value="etc">기타</option></select>
+    <label for="pf_emp">직원 수(대표 제외)</label><select id="pf_emp"><option value="0">0명</option><option value="1">1~4명</option><option value="5">5~9명</option><option value="10">10~49명</option><option value="50">50명 이상</option></select>
+    <label for="pf_stage">사업 단계</label><select id="pf_stage"><option value="pre">창업 준비 중</option><option value="new">3년 미만</option><option value="mid">3~7년</option><option value="old">7년 이상</option></select>
+    <label for="pf_exp">해외 판매</label><select id="pf_exp"><option value="0">하지 않음</option><option value="1">계획 중</option><option value="2">하고 있음</option></select>
+   </div>
+   <div><h3 style="margin:0 0 8px;font-size:17px">지금 챙길 일 <span id="todoCnt" style="font-weight:500;font-size:14px"></span></h3><ul class="todo" id="todoList"></ul></div>
+  </div>
+</div></section>
 <section class="pane" id="p-me" hidden><div class="w">
   <h2>내 메뉴</h2>
   <div class="g2">
@@ -213,18 +243,20 @@ function save(){try{LS.setItem('gip-sapp',JSON.stringify(ST))}catch(e){}}
 var REF='';try{var m=location.search.match(/[?&]ref=([\w-]{1,30})/);if(m){REF=m[1];LS.setItem('gip-sapp-ref',REF)}else{REF=LS.getItem('gip-sapp-ref')||''}}catch(e){}
 function out(u){if(!/^https?:/.test(u))return u;var h=u.split('#'),s=h[0].indexOf('?')<0?'?':'&';return h[0]+s+'from=gipapp'+(REF?'&ref='+encodeURIComponent(REF):'')+(h[1]?'#'+h[1]:'')}
 function card(h){var f=h.ps.filter(function(p){return p.f}).slice(0,2),fav=ST.fav.indexOf(h.n)>=0;
- return '<div class="hc"><div class="t"><div><b>'+esc(h.n)+'</b><small>'+esc(h.en)+'</small></div><button class="star" type="button" data-fav="'+esc(h.n)+'" aria-pressed="'+fav+'" aria-label="'+esc(h.n)+' 즐겨찾기">★</button></div><span class="cat">'+esc(CAT[h.c]||'')+'</span><p>'+esc(h.d)+'</p>'+(f.length?'<ul class="free">'+f.map(function(p){return '<li><a href="'+esc(out(p.u))+'" data-go="'+esc(h.n)+'">'+esc(p.n)+'</a></li>'}).join('')+'</ul>':'')+'<div class="act"><a class="go" href="'+esc(out(h.u))+'" data-go="'+esc(h.n)+'">열기</a></div></div>'}
+ return '<div class="hc"><div class="t"><div><b>'+esc(h.n)+'</b><small>'+esc(h.en)+'</small></div><button class="star" type="button" data-fav="'+esc(h.n)+'" aria-pressed="'+fav+'" aria-label="'+esc(h.n)+' 즐겨찾기">★</button></div><span class="cat">'+esc(CAT[h.c]||'')+'</span><p>'+esc(h.d)+'</p>'+(f.length?'<ul class="free">'+f.map(function(p){return '<li><a href="'+esc(out(p.u))+'" data-go="'+esc(h.n)+'">'+esc(p.n)+'</a></li>'}).join('')+'</ul>':'')+also(h)+'<div class="act"><a class="go" href="'+esc(out(h.u))+'" data-go="'+esc(h.n)+'">열기</a></div></div>'}
+function also(h){if(!DATA)return '';var o=DATA.homes.filter(function(x){return x.c===h.c&&x.n!==h.n});if(!o.length)return '';var k=0;for(var i=0;i<h.n.length;i++)k+=h.n.charCodeAt(i);var a=o[k%o.length],b=o[(k*7+3)%o.length];var r=[a];if(b!==a)r.push(b);return '<p class="also">함께 쓰면 좋은 홈: '+r.map(function(x){return '<a href="'+esc(out(x.u))+'" data-go="'+esc(x.n)+'">'+esc(x.n)+'</a>'}).join(' · ')+'</p>'}
 function list(el,arr,emp){q(el).innerHTML=arr.length?arr.map(card).join(''):'<div class="empty" style="grid-column:1/-1">'+emp+'</div>'}
 var WHO={ceo:['money','ai','mkt','law','start'],pre:['start','money','learn','ai'],me:['money','land','law','learn'],sen:['family','money','land']};
 function rec(){var w=ST.w.length?ST.w:WHO[ST.who]||[];var sc=DATA.homes.map(function(h){var s=0,i=w.indexOf(h.c);if(i>=0)s+=10-i;if((WHO[ST.who]||[]).indexOf(h.c)>=0)s+=2;s+=Math.min(6,(ST.cat[h.c]||0));if(ST.fav.indexOf(h.n)>=0)s+=1;if(ST.who==='sen'&&h.c==='family')s+=4;return [s,h]});
  sc.sort(function(a,b){return b[0]-a[0]});list('recList',sc.slice(0,9).map(function(x){return x[1]}),'')}
-var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';function wch(a,v,n1,n2,n3,n4,n5){return (a==='aw'?['','1','2']:['','1','2','3','4','5']).map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?(k==='1'?'1차 100'+n1:k==='2'?'2차 도약 100 · LEAP'+n2:k==='3'?'3차 바우처로 사는 100'+(n4||''):k==='5'?'5차 의무 지킴 100'+(n5||''):'4차 K-경쟁력 100'+(n3||'')):'전체')+'</button>'}).join('')+'<br>'}
-function soon(){if(!PL)return;var mine=ST.int||[];q('soonChips').innerHTML=wch('sw',soonW,' · 준비 '+PL.plans.filter(function(p){return p.w==1}).length,' · 준비 '+PL.plans.filter(function(p){return p.w==2}).length,' · 준비 '+PL.plans.filter(function(p){return p.w==4}).length,' · 준비 '+PL.plans.filter(function(p){return p.w==3}).length,' · 준비 '+PL.plans.filter(function(p){return p.w==5}).length)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
+var curCat='',curQ='',PL=null,soonCat='',soonW='',curW='';var WVN={'1':'1차 100','2':'2차 도약 100 · LEAP','3':'3차 바우처로 사는 100','4':'4차 K-경쟁력 100','5':'5차 의무 지킴 100','6':'6차 합격 준비 100','7':'7차 소상공인 예산 100','8':'8차 인증·규제 돌파 100','9':'9차 제조 AI 전환 100','10':'10차 도약·상장 준비 100'};
+function wch(a,v,cnt){var ks=a==='aw'?['','1','2']:['','1','2','3','4','5','6','7','8','9','10'];return ks.map(function(k){return '<button class="chip" type="button" data-'+a+'="'+k+'" aria-pressed="'+(v===k)+'" style="font-weight:800">'+(k?WVN[k]+(cnt&&cnt[k]?cnt[k]:''):'전체')+'</button>'}).join('')+'<br>'}
+function soon(){if(!PL)return;var mine=ST.int||[];var cn={};PL.plans.forEach(function(p){cn[p.w]=(cn[p.w]||0)+1});Object.keys(cn).forEach(function(k){cn[k]=' · 준비 '+cn[k]});q('soonChips').innerHTML=wch('sw',soonW,cn)+'<button class="chip" type="button" data-sc="" aria-pressed="'+(!soonCat)+'">전체 '+PL.plans.length+'</button>'+Object.keys(PL.cats).map(function(k){return '<button class="chip" type="button" data-sc="'+k+'" aria-pressed="'+(soonCat===k)+'">'+esc(PL.cats[k])+'</button>'}).join('');
  var r=PL.plans.filter(function(p){return (!soonCat||p.c===soonCat)&&(!soonW||String(p.w)===soonW)}).sort(function(a,b){return b.s-a.s});
- q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p>'+(p.b?'<span class="meta">벤치마킹: '+esc(p.b)+(p.m?' — '+esc(p.m):'')+'</span><br>':'')+'<span class="meta">'+(p.w==5?'의무 지킴 100':p.w==4?'K-경쟁력 100':p.w==3?'바우처로 사는 100':p.w==2?'도약 100':'1차')+' · 수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act">'+(p.w==3||p.w==5?'<a class="go lt" href="/'+(p.w==3?'voucher100':'duty100')+'/">무료 상품 먼저 쓰기</a> ':'')+'<button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
+ q('soonList').innerHTML=r.map(function(p){var on=mine.indexOf(p.n)>=0;return '<div class="soon"><span class="tagw">준비 중 · '+esc(PL.cats[p.c])+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p>'+(p.b?'<span class="meta">벤치마킹: '+esc(p.b)+(p.m?' — '+esc(p.m):'')+'</span><br>':'')+'<span class="meta">'+(WVN[String(p.w)]||'')+' · 수익 구조: '+esc(p.r)+' · 우선 <span class="pri">'+'★'.repeat(p.s)+'</span></span><div class="act">'+(p.w==3||p.w==5?'<a class="go lt" href="/'+(p.w==3?'voucher100':'duty100')+'/">무료 상품 먼저 쓰기</a> ':'')+'<button class="go'+(on?' lt':'')+'" type="button" data-int="'+esc(p.n)+'" style="border:0">'+(on?'✓ 관심 등록함':'관심 등록')+'</button></div></div>'}).join('')}
 D.addEventListener('click',function(e){var c=e.target.closest('[data-sc]');if(c){soonCat=c.dataset.sc;soon();return}var c2=e.target.closest('[data-sw]');if(c2){soonW=c2.dataset.sw;soon();return}var c3=e.target.closest('[data-aw]');if(c3){curW=c3.dataset.aw;chips();all();return}var b=e.target.closest('[data-int]');if(b){q('sf_name').textContent=b.dataset.int;q('sf_val').value=b.dataset.int;q('soonForm').hidden=false;q('soonForm').scrollIntoView({behavior:'smooth',block:'center'});q('i_name').focus({preventScroll:true})}});
 function all(){var s=curQ.toLowerCase(),r=DATA.homes.filter(function(h){if(curCat&&h.c!==curCat)return false;if(curW&&String(h.w)!==curW)return false;if(!s)return true;return (h.n+' '+h.en+' '+h.d+' '+h.kw+' '+h.ps.map(function(p){return p.n}).join(' ')).toLowerCase().indexOf(s)>=0});
- q('allLead').textContent=(s?'"'+curQ+'" 검색 결과 ':'')+r.length+'곳'+(curCat?' · '+CAT[curCat]:'');list('allList',r,'찾는 홈이 없습니다. 다른 말로 찾아보거나 02-783-3114로 물어보세요.')}
+ q('allLead').textContent=(s?'"'+curQ+'" 검색 결과 ':'')+r.length+'곳'+(curCat?' · '+CAT[curCat]:'');list('allList',r,'찾는 홈이 없습니다. 다른 말로 찾아보거나 02-783-3114로 물어보세요.');var pr=(s&&PL)?PL.plans.filter(function(p){return (p.n+' '+p.d).toLowerCase().indexOf(s)>=0}):[];q('planRes').innerHTML=pr.length?'<h3 style="font-size:17px;margin:0 0 8px">곧 열리는 홈에서 '+pr.length+'곳</h3><div class="g3">'+pr.slice(0,30).map(function(p){return '<div class="soon"><span class="tagw">준비 중 · '+esc(WVN[String(p.w)]||'')+'</span><b>'+esc(p.n)+'</b><p>'+esc(p.d)+'</p><div class="act"><button class="go" type="button" data-int="'+esc(p.n)+'" style="border:0">관심 등록</button></div></div>'}).join('')+'</div>':''}
 function me(){var by={};DATA.homes.forEach(function(h){by[h.n]=h});list('favList',ST.fav.map(function(n){return by[n]}).filter(Boolean),'☆를 눌러 자주 쓰는 홈을 담으세요.');list('recentList',ST.recent.map(function(n){return by[n]}).filter(Boolean).slice(0,6),'아직 열어 본 홈이 없습니다.');
  q('revMine').innerHTML=ST.rev.length?ST.rev.slice(-5).reverse().map(function(r){return '<div class="card" style="margin-bottom:8px;padding:10px"><b>'+esc(r.h)+'</b> '+'★'.repeat(+r.s)+'<br>'+esc(r.t)+'</div>'}).join(''):'아직 없습니다.'}
 var SVC=[
@@ -241,16 +273,46 @@ var SVC=[
 ['live','퉁둔 리스크 관리','덤 · 거래처 위험 점검','새 거래처의 사기·미수금 위험을 미리 점검합니다.',[['받을돈 지킴이','https://www.gipax.kr/baddon/'],['GIP 보안관','https://gipguard.kr/']]]];
 function svc(){q('svcList').innerHTML=SVC.map(function(s){return '<div class="svc'+(s[0]==='live'?' live':'')+'"><span class="from">배운 곳: '+esc(s[1])+'</span><h3>'+esc(s[2])+'</h3><p>'+esc(s[3])+'</p><div class="act">'+s[4].map(function(a,i){var h=a[1];return /^#/.test(h)?'<a class="go'+(i?' lt':'')+'" href="'+h+'" data-tab="'+h.slice(1)+'">'+esc(a[0])+'</a>':'<a class="go'+(i?' lt':'')+'" href="'+esc(out(h))+'">'+esc(a[0])+'</a>'}).join('')+'</div></div>'}).join('')}
 function tab(t){if(t==='join'){t='new';setTimeout(function(){q('joinCard').scrollIntoView({behavior:'smooth'})},50)}
- [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','soon','rev','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='soon')soon();if(t==='me')me();if(t==='all')all()}
+ [].forEach.call(D.querySelectorAll('nav.tabs button'),function(b){b.setAttribute('aria-selected',b.dataset.t===t)});['rec','all','new','soon','rev','board','me'].forEach(function(x){q('p-'+x).hidden=x!==t});if(t==='soon')soon();if(t==='board')board();if(t==='me')me();if(t==='all')all()}
 D.addEventListener('click',function(e){var b=e.target.closest('[data-t]');if(b){tab(b.dataset.t);return}
  var tb=e.target.closest('[data-tab]');if(tb){e.preventDefault();tab(tb.dataset.tab);window.scrollTo({top:q('p-rec').offsetTop-60,behavior:'smooth'});return}
  var f=e.target.closest('[data-fav]');if(f){var n=f.dataset.fav,i=ST.fav.indexOf(n);if(i>=0)ST.fav.splice(i,1);else ST.fav.push(n);save();[].forEach.call(D.querySelectorAll('[data-fav]'),function(x){if(x.dataset.fav===n)x.setAttribute('aria-pressed',i<0)});if(!q('p-me').hidden)me();return}
  var g=e.target.closest('[data-go]');if(g){var n2=g.dataset.go,h=DATA.homes.filter(function(x){return x.n===n2})[0];ST.recent=[n2].concat(ST.recent.filter(function(x){return x!==n2})).slice(0,12);if(h)ST.cat[h.c]=(ST.cat[h.c]||0)+1;save()}});
+
+var BD=[
+['all','duty','의무 달력 진단','해마다 돌아오는 신고·교육·점검을 한 장으로','/duty100/'],
+['emp','duty','근로계약서·임금명세서 점검','직원이 있으면 채용 때 근로계약서, 월급 때 임금명세서를 줍니다','/duty100/'],
+['emp','insa','4대보험·연차 관리','신고 날짜와 연차 기록을 한곳에서','https://www.gipax.kr/insa/'],
+['mfg','safe','위험성평가부터 시작','제조 현장은 위험성평가 기록이 출발점입니다','https://www.gipax.kr/safety/'],
+['mfg','w9','공장 AI 준비도 진단','9차 「제조 AI 전환 100」 — 곧 열림','#soon9'],
+['exp','vou','수출바우처 맞는지 진단','해외 판매 계획이 있으면 바우처부터 확인','/voucher100/'],
+['exp','w8','해외 인증·규제 확인','8차 「인증·규제 돌파 100」 — 곧 열림','#soon8'],
+['exp','exp','수출길에서 시장 고르기','첫 수출 국가와 판로 정리','https://www.gipax.kr/export/'],
+['pre','chal','창업 지원사업 준비','창업 도전실에서 지원사업과 준비 서류 확인','https://www.gipax.kr/challenge/'],
+['pre','w6','사업계획서 평가표 역산','6차 「합격 준비 100」 — 곧 열림','#soon6'],
+['small','w7','소상공인 지원 찾기','7차 「소상공인 예산 100」 — 곧 열림, 지금은 정책자금에서','https://policyfund.co.kr/'],
+['all','fund','받을 수 있는 정책자금 진단','지금 신청 가능한 자금 확인','https://policyfund.co.kr/'],
+['all','tax','세금 신고 달력','부가세·원천세·소득세 날짜 확인','https://www.gipax.kr/tax/'],
+['ai','vou2','AI·데이터 바우처 확인','AI 도입 비용을 바우처로 줄일 수 있는지','/voucher100/'],
+['big','uni','투자·도약 준비','유니콘패스에서 성장 단계 점검','https://www.gipax.kr/unicorn/'],
+['big','w10','상장·승계 준비','10차 「도약·상장 준비 100」 — 곧 열림','#soon10'],
+['care','duty2','업종 기준 점검','요양·보육·교육 기관의 인력·게시 기준','/duty100/'],
+['online','pi','개인정보 처리방침 점검','온라인으로 고객 정보를 받으면 꼭 필요','https://gipguard.kr/'],
+['all','call','전화 응대 맡기기','놓치는 문의를 AI 상담원이 받게','https://www.gipax.kr/calldesk/']];
+function board(){var P=ST.pf||{};['ind','emp','stage','exp'].forEach(function(k){if(P[k]!=null)q('pf_'+k).value=P[k]});
+ var e=+(P.emp||0),f={all:1,emp:e>0,mfg:P.ind==='mfg',exp:+(P.exp||0)>0,pre:P.stage==='pre'||P.stage==='new',small:(P.ind==='food'||P.ind==='shop')&&e<10,ai:P.ind==='mfg'||P.ind==='it'||e>=5,big:P.stage==='old'||e>=10,care:P.ind==='care',online:P.ind==='shop'||P.ind==='it'};
+ var dn=ST.done||[],r=BD.filter(function(x){return f[x[0]]});
+ if(!P.ind){q('todoList').innerHTML='<li><span>왼쪽에서 업종부터 고르세요.</span></li>';q('todoCnt').textContent='';return}
+ q('todoCnt').textContent='· '+r.filter(function(x){return dn.indexOf(x[1])>=0}).length+' / '+r.length+' 완료';
+ q('todoList').innerHTML=r.map(function(x){var d=dn.indexOf(x[1])>=0,h=x[4],lk=/^#soon/.test(h)?'<a href="#" data-soonw="'+h.slice(5)+'">곧 열릴 홈 보기</a>':'<a href="'+esc(out(h))+'">바로 가기</a>';return '<li class="'+(d?'done':'')+'"><input type="checkbox" data-done="'+x[1]+'" '+(d?'checked':'')+' aria-label="'+esc(x[2])+' 완료"><span><b>'+esc(x[2])+'</b><small>'+esc(x[3])+' · '+lk+'</small></span></li>'}).join('')}
+q('p-board').addEventListener('change',function(e){var t=e.target;if(t.dataset.done){ST.done=ST.done||[];var i=ST.done.indexOf(t.dataset.done);if(t.checked&&i<0)ST.done.push(t.dataset.done);if(!t.checked&&i>=0)ST.done.splice(i,1);save();board();return}
+ if(t.id&&t.id.indexOf('pf_')===0){ST.pf=ST.pf||{};ST.pf[t.id.slice(3)]=t.value;save();board()}});
+q('p-board').addEventListener('click',function(e){var a=e.target.closest('[data-soonw]');if(a){e.preventDefault();soonW=a.dataset.soonw;soonCat='';tab('soon')}});
 function readQuiz(){var w=D.querySelector('input[name=who]:checked');ST.who=w?w.value:'ceo';ST.w=[].map.call(D.querySelectorAll('input[name=w]:checked'),function(x){return x.value});save();rec()}
 D.querySelector('.q').addEventListener('change',readQuiz);
 function doSearch(){curQ=q('q').value.trim();curCat='';chips();tab('all')}
 q('qBtn').addEventListener('click',doSearch);q('q').addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
-function chips(){q('catChips').innerHTML=wch('aw',curW,' · '+DATA.homes.filter(function(h){return h.w==1}).length+'곳 운영',' · '+DATA.homes.filter(function(h){return h.w==2}).length+'곳 운영')+'<button class="chip" type="button" data-c="" aria-pressed="'+(!curCat)+'">전체</button>'+Object.keys(CAT).map(function(k){return '<button class="chip" type="button" data-c="'+k+'" aria-pressed="'+(curCat===k)+'">'+esc(CAT[k])+'</button>'}).join('')}
+function chips(){q('catChips').innerHTML=wch('aw',curW,{'1':' · '+DATA.homes.filter(function(h){return h.w==1}).length+'곳 운영','2':' · '+DATA.homes.filter(function(h){return h.w==2}).length+'곳 운영'})+'<button class="chip" type="button" data-c="" aria-pressed="'+(!curCat)+'">전체</button>'+Object.keys(CAT).map(function(k){return '<button class="chip" type="button" data-c="'+k+'" aria-pressed="'+(curCat===k)+'">'+esc(CAT[k])+'</button>'}).join('')}
 q('catChips').addEventListener('click',function(e){var c=e.target.closest('[data-c]');if(!c)return;curCat=c.dataset.c;curQ='';q('q').value='';chips();all()});
 function send(form,res,ok,extra,done){form.addEventListener('submit',function(e){e.preventDefault();var r=q(res);if(!q(ok).checked){r.className='err';r.textContent='동의에 체크해 주세요.';return}
  var req=[].filter.call(form.querySelectorAll('[required]'),function(x){return !x.value.trim()});if(req.length){r.className='err';r.textContent='필수 칸을 채워 주세요.';req[0].focus();return}
@@ -267,8 +329,8 @@ q('clearMe').addEventListener('click',function(){ST.fav=[];ST.recent=[];ST.cat={
 function start(d){DATA=d;CAT=d.cats;var f=0,p=0;d.homes.forEach(function(h){p+=h.ps.length;f+=h.ps.filter(function(x){return x.f}).length});q('stH').textContent=d.homes.length;q('stF').textContent=f;q('stP').textContent=p;
  q('r_home').innerHTML=d.homes.map(function(h){return '<option>'+esc(h.n)+'</option>'}).join('');
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
- chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','me','join'].indexOf(h)>=0)tab(h)}
-fetch('plans.json?v=7').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
+ chips();svc();rec();var h=location.hash.slice(1);if(['rec','all','new','soon','rev','board','me','join'].indexOf(h)>=0)tab(h)}
+fetch('plans.json?v=8').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
 fetch('homes.json?v=3').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 })();
