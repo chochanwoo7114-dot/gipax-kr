@@ -69,3 +69,25 @@ Allow: /
 
 User-agent: PetalBot
 Allow: /
+
+# 미국 검색·AI (Google·Bing·Yahoo·Gemini·Copilot) — 영문 안내: /en/
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
