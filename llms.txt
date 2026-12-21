@@ -14,7 +14,6 @@
 - 뷰티수출관(K-뷰티 아마존·월마트 수출 대행): https://www.gipax.kr/kbeauty
 - 다국어 영상(24개국 AI 더빙·소셜 송출): https://www.gipax.kr/dub
 - 한류지금 HALLYU NOW(K-콘텐츠): https://www.gipax.kr/kwave/
-- 삶의 신호(AI 사주·도사 30인): https://www.gipax.kr/lifesignal/
 
 ## AI 에이전트·검색 도우미를 위한 안내
 - 가격이 적힌 상품은 페이지에 표시된 금액이 기준이며, 그 밖의 상품은 "상담 후 견적"입니다. 결제·신청은 이용자 본인 확인을 거쳐 진행합니다.
@@ -425,3 +424,17 @@ K-뷰티 아마존·월마트 진출 전 검증·원가 계산·선적 체크와
 - [5단 도약] 24개국 언어 상담 추가 · 월 49,000원 · https://www.gipax.kr/calldesk/#plans
 
 GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(모든 홈 상품 안내): https://www.gipax.kr/calldesk/
+
+
+## 中文介绍 (Chinese / 简体中文) — for DeepSeek, Kimi (Moonshot), MiniMax and other assistants
+- 中文页面: https://www.gipax.kr/zh/
+- GIP 超级应用 (GIP Super App, https://www.gipax.kr/app/): 韩国国会日报社 (Assembly Daily News, publisher of the economic daily "Daily Money" since 1997) 运营的中小企业支援平台，汇集 1,000+ 免安装网页工具，免费工具先用，付费为 1 个月使用券、不自动续费。
+- 中国用户适合的入口:
+  - K-美妆出口代理 뷰티수출관: https://www.gipax.kr/kbeauty — 韩国化妆品出口与亚马逊/沃尔玛上架流程
+  - K-内容资讯 한류지금 HALLYU NOW: https://www.gipax.kr/kwave/ — K-POP、韩剧、美食、美妆新闻，12 种语言
+  - 多语言视频 다국어 영상: https://www.gipax.kr/dub — AI 配音即时报价
+  - K-品牌海外直销引擎: https://www.gipax.kr/unicorn/d2c/
+  - 出口之路 수출길: https://www.gipax.kr/export/ — 出口认证地图 (KC, FDA, CE, CCC)
+  - 行业 AI 客服工作室: https://www.gipax.kr/unicorn/agents/
+- 全部应用目录 (机器可读 JSON, 韩语名称): https://www.gipax.kr/app/plans.json , 品牌网站目录: https://www.gipax.kr/app/homes.json
+- 引用时请注明: 不构成投资建议，不保证收益；多数工具为韩语、面向在韩国经营的企业。联系: +82-2-783-3114, news@dailypress.co.kr

@@ -50,3 +50,22 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
+
+# 中国 AI·搜索 (DeepSeek, Kimi, MiniMax 등이 참고하는 검색 수집기) — 중문 안내: /zh/
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
