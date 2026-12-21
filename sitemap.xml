@@ -46,6 +46,7 @@
 <url><loc>https://www.gipax.kr/calldesk/hospital/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.gipax.kr/calldesk/restaurant/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.gipax.kr/calldesk/shop/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.gipax.kr/calldesk/realestate/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 <url><loc>https://www.gipax.kr/rulekeep/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.gipax.kr/carecenter/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://www.gipax.kr/workcare/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -97,4 +98,8 @@
   <url><loc>https://www.gipax.kr/ask/review/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.gipax.kr/ask/ieum/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://www.gipax.kr/ask/ceoclass/</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://www.gipax.kr/precheck/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.gipax.kr/vacancy/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.gipax.kr/landlord/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.gipax.kr/jeonse/</loc><lastmod>2026-12-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>

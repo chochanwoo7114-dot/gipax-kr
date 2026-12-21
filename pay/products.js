@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -287,6 +287,7 @@ window.GIPAX_PAY = {
       deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 실행표는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 결제 금액은 부가세 포함입니다.',
       items: [
         { id: 'END-NOTE', name: '마무리 노트 서식 묶음', price: 33000, desc: '큰 글씨 마무리 노트(연락처·재산 목록·장례 희망·디지털 계정·남길 말) 인쇄용 PDF와 한글(HWP) 서식을 드립니다.(30,000원 + 부가세)' },
+        { id: 'END-ESTATE', name: '상속 부동산 정리 키트', price: 22000, desc: '물려받은 집·땅의 서류 목록, 공동 상속인 합의 체크리스트, 팔기·세 주기·그대로 두기 비교표, 빈집이 될 때 관리 일지(한글·엑셀). 법률·세무 대리는 하지 않습니다.(20,000원 + 부가세)' },
         { id: 'END-PLAN', name: '가족 마무리 준비 맞춤 실행표', price: 54890, desc: '점검표 결과를 보내 주시면 아직 남은 일을 가족별로 나누고 순서·기한·알아볼 곳을 정리한 실행표(엑셀·PDF)를 만들어 드립니다.(49,900원 + 부가세)' }
       ] },
     { id: 'digital', brand: '시니어 배움터 · 사기 예방', home: 'https://www.gipax.kr/baeum/#scam',
@@ -296,6 +297,38 @@ window.GIPAX_PAY = {
         { id: 'DIG-MONTH', name: '폰 도우미 월 이용권', price: 10890, desc: '매주 큰 글씨 따라하기 안내문 1장과 새로 나온 사기 수법 알림을 부모님·자녀 이메일로 보내 드리고, 질문 메일에 월 4회 답해 드립니다.(9,900원 + 부가세)' },
         { id: 'DIG-GUIDE', name: '큰 글씨 스마트폰 따라하기 책자', price: 33000, desc: '전화·문자·사진·영상통화·카카오톡·사기 거르기 설정을 그림과 큰 글씨로 정리한 인쇄용 책자(PDF)입니다.(30,000원 + 부가세)' },
         { id: 'DIG-CLASS', name: '경로당·복지관 사기 예방 교육 키트', price: 54890, desc: '강사용 교안, 상황 카드 30장, 큰 글씨 퀴즈지, 벽에 붙일 신고 번호 포스터(PDF·PPTX)를 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'precheck', brand: "입주 점검 도우미 PRECHECK", home: 'https://www.gipax.kr/precheck/',
+      note: "현장 점검 대행이 아니라 셀프 점검을 돕는 서식 서비스입니다. 하자 판정·보수 책임은 시공사·관리 주체와 관련 기준에 따릅니다.",
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다. 정리·보고서 상품은 자료를 받은 뒤 3~5영업일 안에 드립니다. 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'PCK-KIT', name: "하자 접수 서식·사진 정리 키트", price: 11000, desc: "방별 하자 접수표, 사진 번호 붙이는 법, 보수 확인 체크표(한글·엑셀).(10,000원 + 부가세)" },
+        { id: 'PCK-AFTER', name: "입주 후 1년 하자보수 일정 키트", price: 22000, desc: "입주 뒤 다시 볼 항목(결로·누수·균열), 보수 요청 문안, 처리 기록표를 담은 1년 일정표.(20,000원 + 부가세)" },
+        { id: 'PCK-REPORT', name: "하자 목록 제출용 보고서 정리", price: 33000, desc: "점검표 CSV와 사진을 보내 주시면 방별·종류별로 정리한 제출용 PDF 보고서를 3영업일 안에 드립니다.(30,000원 + 부가세)" }
+      ] },
+    { id: 'vacancy', brand: "상가 공실 해소 VACANCY FIX", home: 'https://www.gipax.kr/vacancy/',
+      note: "임차인을 직접 소개하거나 임대차를 중개하지 않습니다. 계약은 공인중개사를 통해 진행하세요. 투자 권유·수익 약속을 하지 않습니다.",
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다. 정리·보고서 상품은 자료를 받은 뒤 3~5영업일 안에 드립니다. 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'VAC-AD', name: "임차인 모집 문안·안내문 세트", price: 22000, desc: "점포 소개문, 업종별 강점 문구 예시, 현장 부착 안내문, 문의 응대 문안(한글·PPTX).(20,000원 + 부가세)" },
+        { id: 'VAC-KIT', name: "상가 공실 해소 실행 키트", price: 33000, desc: "공실 원인 점검표, 임대 조건 조정표, 관리비 구성 점검, 3개월 모집 일정표와 기록표(엑셀).(30,000원 + 부가세)" },
+        { id: 'VAC-KSC', name: "지식산업센터 공실 대응 키트", price: 33000, desc: "입주 가능 업종 확인표, 호실 소개서 양식, 관리비·대출 이자 부담 계산표, 임대 조건 비교표(엑셀·한글).(30,000원 + 부가세)" }
+      ] },
+    { id: 'landlord', brand: "임대인 장부 LANDLORD BOOK", home: 'https://www.gipax.kr/landlord/',
+      note: "임대 장부와 서식을 드리는 정보 서비스입니다. 임대차 중개, 법률·세무 대리를 하지 않습니다. 세금 신고는 세무사와 확인하세요.",
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다. 정리·보고서 상품은 자료를 받은 뒤 3~5영업일 안에 드립니다. 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'LL-MONTH', name: "임대인 장부 알림 월 이용권", price: 11000, desc: "매달 납부일 전날과 계약 만료 6개월·3개월 전에 알림 메일을 보내 드립니다. 자동으로 다시 결제되지 않습니다.(10,000원 + 부가세)" },
+        { id: 'LL-RENEW', name: "계약 만료·갱신 준비 키트", price: 11000, desc: "갱신·조건 변경 통지 문안, 만료 일정표, 보증금 반환 준비 체크리스트(한글·엑셀).(10,000원 + 부가세)" },
+        { id: 'LL-KIT', name: "임대차 관리 서식 키트", price: 22000, desc: "월세 독촉 문안, 수선 요청 접수표, 관리비 정산표, 입·퇴실 점검표, 연간 수입 정리표(엑셀·한글).(20,000원 + 부가세)" }
+      ] },
+    { id: 'jeonse', brand: "전세 안심 점검 JEONSE CHECK", home: 'https://www.gipax.kr/jeonse/',
+      note: "셀프 점검을 돕는 정보 서비스이며 법률 자문·중개가 아닙니다. 피해가 걱정되면 지자체 전세피해 지원센터와 법률 전문가에게 상담하세요.",
+      deliver: '결제 후 입력하신 이메일로 파일을 보내 드립니다. 정리·보고서 상품은 자료를 받은 뒤 3~5영업일 안에 드립니다. 월 이용권은 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'JS-KIT', name: "전세 계약 전 점검 키트", price: 11000, desc: "서류 보는 법(등기부·건축물대장) 그림 설명, 집주인에게 요청할 자료 문안, 특약 문구 예시, 계약 당일 체크표.(10,000원 + 부가세)" },
+        { id: 'JS-AFTER', name: "계약 후 꼭 할 일 키트", price: 11000, desc: "전입신고·확정일자·반환보증 신청 순서, 만기 6개월 전 할 일, 보증금 반환 요청 문안.(10,000원 + 부가세)" },
+        { id: 'JS-AUCTION', name: "세입자를 위한 경매 기초 교재", price: 22000, desc: "집이 경매로 넘어갈 때 세입자가 알아야 할 절차·용어·배당 순서를 쉽게 풀어 쓴 교재(PDF). 투자 권유가 아닌 보증금 보호를 위한 교육 자료입니다.(20,000원 + 부가세)" }
       ] },
     { id: 'binjip', brand: '빈집 이음 EMPTY HOUSE LINK · 빈집 진단·재생 준비', home: 'https://www.gipax.kr/binjip/',
       note: '빈집 진단·계산·서식을 드리는 정보 서비스입니다. 공인중개사가 아니어서 매매·임대를 중개하지 않으며, 투자 권유·수익 약속·법률·세무 대리를 하지 않습니다.',
