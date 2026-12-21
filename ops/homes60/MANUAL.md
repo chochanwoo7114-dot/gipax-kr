@@ -1,6 +1,7 @@
 # 새 60개 홈 제작 매뉴얼 (100개 홈 완성 계획)
 
 - 목록: ops/homes60/plan.json — status todo → live 로 바꿔 가며 진행. 기준 원본: 중소기업 지원 60개 분야 추천 문서(2026-12-20).
+- 대상은 status todo 중 order 가 가장 작은 3곳, order 가 없으면 번호 순.
 - 본보기: cashflow/index.html (13주 자금표). 같은 구조로 만든다.
   1. 머리 정보: title(홈 이름 — 한 줄 약속 | GIP), description 30~250자, canonical, og 4종, ld+json, mark.png·og.png(512·1200×630, PIL로 생성)
   2. 첫 화면: '무료 상품 · 가입 없이 바로' 배지 + 사장님 고민을 그대로 쓴 제목 + 무료 상품 버튼
