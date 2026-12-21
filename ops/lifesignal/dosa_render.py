@@ -3,6 +3,8 @@ import asyncio,json,sys,os,subprocess,html
 from playwright.async_api import async_playwright
 D=json.load(open('./dosa_work/dosa.json'))
 W,H,FPS,DUR=540,960,24,8.0
+# 2026-12-21 개선: 자막이 나오는 동안만 입이 움직이고 문장 사이엔 멈춤(말하는 구간 맞추기). 단위 초
+TALK=[(1.5,3.4),(3.8,6.0),(6.3,7.6)]
 # 주간 인사(선택): ./dosa_work/greet.json = {"week":"12/14~12/20","3":"인사 한 줄",...} — 없으면 기본 인사
 G=json.load(open('./dosa_work/greet.json',encoding='utf-8')) if os.path.exists('./dosa_work/greet.json') else {}
 def page(x):
@@ -34,7 +36,7 @@ body{{background:radial-gradient(700px 520px at 50% 28%,#7a1621,#3d0b12 70%);fon
 </style><body><div class=fr></div>
 <div class=top><img src="mark.png" alt="">삶의 신호 · LIFE SIGNAL</div>
 <div class=no>도사 30인 · {x['i']+1:02d}번 · {e(x['cat'])}{(' · 이번 주 '+e(G['week'])) if G.get('week') and str(x['i']) in G else ''}</div>
-<div class="av talking">{x['svg']}</div>
+<div class="av">{x['svg']}</div>
 <div class=nm>{e(x['name'])}</div>
 <div class=rl><b>{e(x['role'])}</b> · {e(x['yrs'])}</div>
 <div class=sub><div class="s s1">{e(line1)}</div><div class="s s2">{e(line2)}</div><div class="s s3">{e(line3)}</div></div>
@@ -48,7 +50,8 @@ async def one(b,x):
     n=int(DUR*FPS)
     for k in range(n):
         t=k*1000/FPS
-        await pg.evaluate(f"document.getAnimations().forEach(a=>{{a.currentTime={t}}})")
+        on='true' if any(a*1000<=t<b*1000 for a,b in TALK) else 'false'
+        await pg.evaluate(f"document.querySelector('.av').classList.toggle('talking',{on});document.getAnimations().forEach(a=>{{a.pause();a.currentTime={t}}})")
         await pg.screenshot(path=f'{out}/{k:04d}.jpg',type='jpeg',quality=88)
     await pg.close()
     num=x['i']+1; nm=x['name'].replace(' ','')

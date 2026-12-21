@@ -131,7 +131,8 @@ async def main():
     # 리포트 플러스 가격대 6단계 시험
     tp=await newpage(b)
     await tp.fill('#fName','홍길동'); await tp.fill('#fDate','1970-05-05'); await tp.evaluate("document.getElementById('sajuForm').requestSubmit()"); await tp.wait_for_timeout(1500)
-    rec('리포트 플러스 첫 화면 구역',await tp.evaluate("!!document.getElementById('rpTiers')&&document.querySelectorAll('#rpTiers .rp-t').length===7&&document.querySelectorAll('.rp-12w li').length===12"))
+    # 2026-12-21: 가격대별 리포트 7→10개(e9c3f98, 12/20)에 맞춰 기대값 10
+    rec('리포트 플러스 첫 화면 구역',await tp.evaluate("!!document.getElementById('rpTiers')&&document.querySelectorAll('#rpTiers .rp-t').length===10&&document.querySelectorAll('.rp-12w li').length===12"))
     rec('이번 주 도사 3인',await tp.evaluate("document.querySelectorAll('#rpWeek .rp-wk a').length===3"))
     exp={'p1Form':('t1',3),'tjForm':('t3',5),'dmForm':('t4',6),'f100Form':('t6',10),'drForm':('t2',3)}
     for fid,(tid,nb) in exp.items():
