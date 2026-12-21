@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['firstsub','superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -113,6 +113,21 @@ window.GIPAX_PAY = {
         { id: 'RV-EDU', name: '직원 응대 교육 1회(2시간)', price: 319000, desc: '리뷰에 자주 나오는 불만 중심 응대 교육 · 공급가 290,000원 + 부가세' },
         { id: 'RV-CRISIS', name: '평판 위기 대응 패키지', price: 429000, desc: '사과문·대응 순서·재발 방지 계획 · 공급가 390,000원 + 부가세' },
         { id: 'RV-YEAR', name: '리뷰 답글 대행 1년', price: 1089000, desc: '월 구독 10개월 가격으로 12개월 · 공급가 990,000원 + 부가세' }
+      ]},
+    { id: 'firstsub', brand: 'GIP 첫 월 이용권 3종 · 전화 접수원·의무 달력·경리 자동화', home: 'https://www.gipax.kr/sub/',
+      note: '매달 반복되는 일을 덜어 주는 1개월 이용권입니다. 전화 응대·알림·장부 정리를 돕는 도구이며, 세무 신고 대리·법률 자문이 아닙니다. 세금 계산과 신고 판단은 대표님이 정한 세무사가 합니다.',
+      deliver: '결제 후 2영업일 안에 담당자가 연락해 설정 일정과 준비 자료를 정합니다. 설정을 시작하기 전에 취소하면 전액 환불합니다. 1개월 이용권은 자동으로 다시 결제되지 않으며, 다음 달은 대표님이 원하실 때 다시 결제합니다. 결제 금액은 부가세 포함입니다.',
+      free: [
+        { id: 'SUB-FREE-CALL', name: 'AI 전화 응대 미리 들어 보기', desc: '우리 가게 정보로 AI 상담원 응대를 무료로 시험', link: 'https://www.gipax.kr/calldesk/' },
+        { id: 'SUB-FREE-DUTY', name: '우리 회사 의무 달력 진단', desc: '업종·직원 수만 고르면 챙길 의무를 무료로 정리', link: 'https://www.gipax.kr/duty100/#free' }
+      ],
+      items: [
+        { id: 'SUB-CALL-M1', name: 'AI 전화 접수원 기본 1개월(100분)', price: 75900, desc: '부재중 전화 AI 응대·예약·문의 메모 정리 · 공급가 69,000원 + 부가세' },
+        { id: 'SUB-CALL-M2', name: 'AI 전화 접수원 중간 1개월(300분)', price: 207900, desc: '여러 회선·업종 상품 상담까지 · 공급가 189,000원 + 부가세' },
+        { id: 'SUB-DUTY-M1', name: '법정 의무 달력 알림 1개월', price: 10890, desc: '근로계약·임금명세서·법정 교육 등 마감 알림 · 공급가 9,900원 + 부가세' },
+        { id: 'SUB-BOOK-S1', name: '경리 자동 분류 솔로 1개월(직원 1명)', price: 31900, desc: '영수증·카드 자동 분류, 부가세·종소세 자료 정리, 마감 알림 · 공급가 29,000원 + 부가세' },
+        { id: 'SUB-BOOK-S2', name: '경리 자동 분류 스몰 1개월(직원 2~4명)', price: 64900, desc: '솔로 기능 + 원천세·급여명세서 자동화 · 공급가 59,000원 + 부가세' },
+        { id: 'SUB-TRIO-M1', name: '3종 묶음 1개월(전화 기본·의무 알림·경리 솔로)', price: 107800, desc: '세 가지를 함께 쓰면 따로 살 때(118,690원)보다 10,890원 덜 냅니다 · 공급가 98,000원 + 부가세' }
       ]},
     { id: 'ieum', brand: '승계 이음 · 중소기업 기업승계', home: 'https://www.gipax.kr/ieum/',
       note: '승계 준비 자료·진단 상품입니다. 세무 신고 대리나 법률 자문, 투자 권유가 아니며, 세액 확정과 계약 판단은 대표님이 정한 세무사·변호사가 합니다. 세금 계산은 참고용 추정입니다.',
