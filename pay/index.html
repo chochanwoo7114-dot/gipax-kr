@@ -87,6 +87,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
     <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
   </div>
+  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용)</div>
+  <div id="cpbox" hidden style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:14px 18px;margin:0 0 14px"><b>내 쿠폰</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 저장된 쿠폰)</span><ul id="cpL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="mine" hidden style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:14px;padding:16px 18px;margin:0 0 18px"><b>내가 산 프로그램</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 기록된 결제만 보입니다)</span><ul id="mineL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="groups"></div>
 
@@ -136,6 +138,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <h3 id="dName">상품</h3>
   <div style="font-size:13.5px;color:var(--sub)" id="dBrand"></div>
   <div class="sum"><span>결제 금액</span><span id="dPrice"></span></div>
+  <div id="cpPick" style="margin:8px 0 4px;font-size:14.5px"><label for="cpSel"><b>할인 쿠폰</b></label> <select id="cpSel" style="min-height:40px;border-radius:8px;border:1px solid #CBD5E1;padding:0 8px;max-width:100%"><option value="">쓰지 않음</option></select>
+    <details style="margin-top:6px"><summary style="cursor:pointer">쿠폰 코드 붙여 넣기</summary><input id="cpIn" type="text" aria-label="쿠폰 코드" placeholder="받은 쿠폰 코드" style="width:100%;min-height:40px;margin-top:6px;border:1px solid #CBD5E1;border-radius:8px;padding:0 10px"><button type="button" id="cpAdd" style="margin-top:6px;min-height:38px;border:0;border-radius:8px;background:#1E3A5F;color:#fff;padding:0 14px">쿠폰 등록</button> <span id="cpMsg"></span></details></div>
   <label for="oName">이름</label>
   <input type="text" id="oName" autocomplete="name" required maxlength="40">
   <label for="oEmail">상품 받을 이메일</label>
@@ -153,6 +157,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 
 <script src="products.js"></script>
 <script src="gpx-dl.js"></script>
+<script src="gpx-coupon.js"></script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
 (function(){
@@ -203,6 +208,26 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     });
   })();
 
+  function drawCoupons(){
+    var L = GPXCOUPON.list(), t = new Date().toISOString().slice(0, 10); var box = document.getElementById('cpbox');
+    if (!L.length) { box.hidden = true; return; } box.hidden = false;
+    document.getElementById('cpL').innerHTML = L.map(function(c, i){ var st = c.used ? '사용함' : (c.exp < t ? '기간 지남' : c.exp + '까지'); return '<li><b>' + c.rate + '% 할인</b> · ' + esc(st) + ' <button type="button" data-cp="' + i + '" style="margin-left:6px;border:0;border-radius:6px;background:#B91C1C;color:#fff;padding:4px 10px;cursor:pointer">쿠폰 내려받기</button></li>'; }).join('');
+  }
+  drawCoupons();
+  document.getElementById('cpL').addEventListener('click', function(e){ var b = e.target.closest('button[data-cp]'); if (b) GPXCOUPON.download(GPXCOUPON.list()[+b.dataset.cp]); });
+  var useCp = null;
+  function fillCp(){
+    var sel = document.getElementById('cpSel'), U = GPXCOUPON.usable(cur.it.id); useCp = null;
+    sel.innerHTML = '<option value="">쓰지 않음</option>' + U.map(function(c, i){ return '<option value="' + i + '">' + c.rate + '% 할인 (' + c.exp + '까지) → ' + won(GPXCOUPON.price(cur.it.price, c.rate)) + '</option>'; }).join('');
+    sel.onchange = function(){ useCp = sel.value === '' ? null : U[+sel.value]; document.getElementById('dPrice').textContent = useCp ? won(GPXCOUPON.price(cur.it.price, useCp.rate)) + ' (정가 ' + won(cur.it.price) + ')' : won(cur.it.price); };
+    if (U.length) { sel.value = '0'; sel.onchange(); }
+  }
+  document.getElementById('cpAdd').onclick = function(){
+    var c = GPXCOUPON.parse(document.getElementById('cpIn').value), m = document.getElementById('cpMsg');
+    if (!c) { m.textContent = '쿠폰 코드를 확인해 주세요.'; return; }
+    GPXCOUPON.keep(c); m.textContent = '등록했습니다.'; drawCoupons(); if (cur) fillCp();
+  };
+
   var dlg = document.getElementById('dlg'), cur = null;
   document.getElementById('groups').addEventListener('click', function(e){
     var b = e.target.closest('button[data-id]'); if (!b || b.disabled) return;
@@ -211,6 +236,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     document.getElementById('dBrand').textContent = cur.g.brand;
     document.getElementById('dPrice').textContent = won(cur.it.price);
     document.getElementById('oErr').textContent = '';
+    fillCp();
     dlg.showModal(); document.getElementById('oName').focus();
   });
   document.getElementById('oCancel').onclick = function(){ dlg.close(); };
@@ -225,9 +251,10 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     if (!ready) { err.textContent = '결제 준비 중입니다. 고객센터로 문의해 주세요.'; return; }
     var method = document.querySelector('input[name=m]:checked').value;
     var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
-    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: cur.it.price, deliver: cur.g.deliver })); } catch (x) {}
+    var pay = useCp ? GPXCOUPON.price(cur.it.price, useCp.rate) : cur.it.price;
+    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: pay, deliver: cur.g.deliver, coupon: useCp ? useCp.code : '' })); } catch (x) {}
     var base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
-    var req = { method: method, amount: { currency: 'KRW', value: cur.it.price }, orderId: orderId, orderName: cur.it.name,
+    var req = { method: method, amount: { currency: 'KRW', value: pay }, orderId: orderId, orderName: cur.it.name,
       successUrl: base + 'success.html', failUrl: base + 'fail.html', customerEmail: email, customerName: name };
     try { var rf = JSON.parse(localStorage.getItem('gip-ref') || 'null'); if (rf && /^[A-Za-z0-9_-]{2,24}$/.test(rf.c)) req.metadata = { ref: rf.c }; } catch (x) {}
     if (method === 'CARD') req.card = { useEscrow: false, flowMode: 'DEFAULT', useCardPoint: false, useAppCardOnly: false };
