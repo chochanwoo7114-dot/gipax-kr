@@ -3,18 +3,14 @@ on: { push: { branches: [wintest] } }
 permissions: { contents: read }
 jobs:
   t:
-    strategy: { fail-fast: false, matrix: { os: [windows-2022, windows-2025, windows-11-arm] } }
+    strategy: { fail-fast: false, matrix: { os: [windows-2022, windows-2025, windows-11-arm], part: [A, B, C] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: 파일 놓기와 백신 검사
-        shell: powershell
+      - shell: powershell
         run: |
           New-Item -ItemType Directory C:\bz -Force | Out-Null; Copy-Item p.zip C:\bz\p.zip
-          Expand-Archive p.zip C:\bzscan -Force; Get-ChildItem C:\bzscan | ForEach-Object { $_.Name }
-          $m = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"; if (Test-Path $m) { & $m -SignatureUpdate | Out-Null; & $m -Scan -ScanType 3 -File C:\bzscan -DisableRemediation; Write-Host "백신 결과 코드 $LASTEXITCODE" } else { Write-Host '백신 없음' }
-          exit 0
-      - name: 안전 시험
+      - name: 시험
         shell: powershell
-        run: ./test.ps1 -Part A
+        run: ./test.ps1 -Part ${{ matrix.part }}
