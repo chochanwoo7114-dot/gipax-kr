@@ -4,7 +4,7 @@
   2) 화면: 운영 홈 전부를 PC 1280px·휴대폰 390px 로 열어 bugcatch/core.js 엔진 + 스크립트 오류 + 상품 목록의 버그 지킴이 칸 확인
 사용: python3 ops/bugcatch/scan.py [--local 저장소들이_있는_폴더] [--only 글자]
 급함(1등급)·자료 오류가 있으면 종료 코드 1"""
-import argparse, collections, json, mimetypes, os, re, sys, time
+import argparse, collections, hashlib, json, mimetypes, os, re, sys, time
 from urllib.parse import urlsplit, unquote
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REPO = {'globalinvestpartner.com': 'globalinvestpartner-com', 'gipax.kr': 'gipax-kr', 'intelcore.kr': 'intelcore-kr', 'newsengineai.com': 'newsengineai-com', 'baroapp.kr': 'baroapp-kr', 'kidsmoneyai.com': 'kidsmoneyai-kr', 'bojo24.co.kr': 'bojo24', 'policyfund.co.kr': 'policyfund-co-kr', 'bizauto.co.kr': 'bizauto-co-kr', 'matgimai.com': 'matgimai-com', 'gipguard.kr': 'gipguard-kr', 'chochanwoo7114-dot.github.io': ''}
@@ -45,8 +45,21 @@ def data_check():
         if p['c'] not in P['cats']: E.append(f"준비 중 {p['n']}: 없는 분류 {p['c']}")
         if BAN.search(json.dumps(p, ensure_ascii=False)): E.append(f"쓰지 않기로 한 표현: {p['n']}")
         if re.search(r'undefined|NaN|\{\{|\ufffd', json.dumps(p, ensure_ascii=False)): E.append(f"깨진 값: {p['n']}")
+    # 손님이 내려받는 파일: 목록의 크기·지문과 한 글자라도 다르면 알림
+    M = json.load(open(os.path.join(R, 'pay/dl/manifest.json'), encoding='utf-8'))['items']; have = {f[:-4] for f in os.listdir(os.path.join(R, 'pay/dl')) if f.endswith('.gpk')}
+    for i, v in M.items():
+        f = os.path.join(R, 'pay/dl', i + '.gpk')
+        if not os.path.isfile(f): E.append(f'내려받기 파일이 없음: {i}'); continue
+        b = open(f, 'rb').read()
+        if len(b) != v['bytes'] or hashlib.sha256(b).hexdigest() != v['sha256']: E.append(f'내려받기 파일이 바뀌었거나 손상됨: {i}')
+    E += [f'목록에 없는 내려받기 파일: {i}' for i in sorted(have - set(M))]
+    E += [f'상품표에 없는 내려받기 파일: {i}' for i in sorted(set(M) - set(price))]
+    off = os.path.join(R, 'pay/bugcatch-offline.html')
+    if not os.path.isfile(off) or core_id() not in open(off, encoding='utf-8').read(): E.append('동봉 점검기가 최신 엔진과 다름 — python3 ops/bugcatch/build_offline.py 실행')
     if not any('bugcatch' in c['u'] for c in H.get('common', [])): E.append('공통 상품(버그 지킴이)이 슈퍼앱 목록에서 빠짐')
     return E, H['homes'], len(P['plans'])
+
+def core_id(): return 'core:' + hashlib.sha256(open(os.path.join(R, 'bugcatch/core.js'), 'rb').read()).hexdigest()[:16]
 
 def find(root, path):
     b = os.path.join(root, unquote(path).lstrip('/'))
@@ -105,7 +118,7 @@ def shard(t):
     return out
 
 def report(a, E, homes, np, out):
-    off = [r['n'] for r in out if not r['card'] and not re.search(r'/(bugcatch|lifesignal|pay|app)/', r['u'])]
+    off = [r['n'] for r in out if not r['card'] and not re.search(r'/(bugcatch|bugzero|lifesignal|pay|app)/', r['u'])]
     bad = [r for r in out if r.get('down') or r['js'] or any(x['g'] == 1 for x in r['bugs'])]
     json.dump({'at': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'items': len(homes) + np, 'data': E, 'homes': out}, open(a.out + '.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     L = [f"# 버그 지킴이 점검 결과\n\n- 자료 {len(homes)+np}개 항목: 오류 {len(E)}건\n- 화면 {len(out)}곳 × PC·휴대폰: 급한 문제가 있는 홈 {len(bad)}곳\n- 상품 목록에 버그 지킴이가 안 보이는 홈: {', '.join(off) or '없음'}\n"] + [f'- {e}' for e in E]

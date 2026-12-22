@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>버그 지킴이 점검기</title><meta name="description" content="인터넷 없이 쓰는 홈페이지·프로그램 화면 오류 점검기"><link rel="icon" href="mark.png"><link rel="manifest" href="manifest.webmanifest"><link rel="canonical" href="https://www.gipax.kr/bugcatch/">
+<style>
+:root{--ink:#1B2430;--red:#C8102E;--mark:#FFD23F;--paper:#E9EEF2;--line:#C6D0D9;--sub:#4A5767}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:#fff;color:var(--ink);font:17px/1.75 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.top .w{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:900;font-size:21px}
+.top nav{margin-left:auto;display:flex;gap:18px}.top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:8px 0}
+.hero{background:var(--paper)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:44px;padding-bottom:48px}
+h1{font-size:clamp(31px,4.6vw,52px);line-height:1.22;letter-spacing:-.035em;margin:0 0 16px;font-weight:900}
+.hero p{margin:0 0 22px;font-size:18px;max-width:33em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border:0;border-radius:6px;background:var(--red);color:#fff;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.k{background:var(--ink)}.btn.l{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+/* 교정지: 잘못된 가게 홈페이지에 빨간 연필로 표시 */
+.proof{background:#fff;border:1px solid var(--line);padding:20px 20px 16px;transform:rotate(-1.2deg);position:relative}
+.proof .shop{font-weight:900;font-size:22px}
+.proof .pic{height:92px;background:repeating-linear-gradient(135deg,#f4f6f8 0 10px,#e6ebef 10px 20px);display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px;margin:10px 0}
+.proof ul{list-style:none;margin:0;padding:0}.proof li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #e6ebef;font-size:16px}
+.m{position:relative;display:inline-block;padding:0 7px}
+.m::before{content:"";position:absolute;inset:-4px -5px;border:3px solid var(--red);border-radius:48% 52% 55% 45%/60% 50% 50% 40%;transform:rotate(-2deg);pointer-events:none}
+.n{color:var(--red);font-weight:800;font-size:15px;display:block;text-align:right;margin:3px 0 0}
+.proof .n.l{text-align:left}
+section.s{padding:46px 0}
+h2{font-size:clamp(25px,3.2vw,34px);line-height:1.3;letter-spacing:-.03em;margin:0 0 8px;font-weight:900}
+h3{margin:0 0 6px;font-size:20px}
+.lead{margin:0 0 22px;color:var(--sub);max-width:44em}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.drop{display:block;border:2px dashed var(--ink);padding:26px 20px;text-align:center;cursor:pointer;background:var(--paper)}
+.drop.on{background:var(--mark)}.drop b{display:block;font-size:19px}.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop:focus-within{outline:3px solid var(--mark);outline-offset:2px}
+textarea{width:100%;min-height:128px;font:14px/1.5 Consolas,"D2Coding",monospace;border:1px solid #8695a3;border-radius:4px;padding:10px;margin:6px 0 10px;color:var(--ink)}
+label.t{font-weight:700;display:block;margin-top:16px}
+.bk{border-left:6px solid var(--mark);padding:2px 0 2px 18px}
+.bk ol{padding-left:20px;margin:10px 0}
+.bm{cursor:grab}
+#out{margin-top:30px}
+.sum{font-size:24px;font-weight:900;margin:0 0 4px}
+.f{border-top:1px solid var(--line);padding:14px 0}.f:last-child{border-bottom:1px solid var(--line)}
+.f summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}
+.g{display:inline-block;min-width:58px;text-align:center;border-radius:4px;padding:0 8px;margin-right:8px;font-size:15px;font-weight:800;background:var(--paper);color:var(--ink)}
+.g1{background:var(--red);color:#fff}.g2{background:var(--mark)}
+.f p{margin:8px 0}.f ul{margin:6px 0;padding-left:20px}.f li{font:14px/1.6 Consolas,"D2Coding",monospace;word-break:break-all}
+.list{columns:3 240px;column-gap:30px;padding:0;margin:0;list-style:none}.list li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}
+.shop2{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+.shop2>div{padding:24px}.shop2>div+div{border-left:2px solid var(--ink)}
+.price{font-size:30px;font-weight:900;margin:2px 0 8px}.price small{font-size:15px;font-weight:500;color:var(--sub)}
+.note{font-size:15px;color:var(--sub)}
+.q details{border-bottom:1px solid var(--line);padding:13px 0}.q summary{font-weight:700;cursor:pointer;min-height:32px}
+footer{background:var(--ink);color:#DCE3EA;padding:26px 0;font-size:15px}footer a{color:#fff}
+@media(max-width:820px){.hero .w,.tool{grid-template-columns:1fr}.hero .w{padding-top:30px;gap:30px}.top nav{display:none}.shop2{grid-template-columns:1fr}.shop2>div+div{border-left:0;border-top:2px solid var(--ink)}}
+</style></head><body><header class="top"><div class="w"><a class="brand" href="./"><img src="mark.png" alt="" width="36" height="36">버그 파멸로 돌아가기</a></div></header><main><section class="s"><div class="w"><h1 style="font-size:34px">버그 지킴이 점검기</h1><p class="lead">함께 받은 프로그램의 html 파일이나 내 홈페이지 파일을 넣으면 30가지 오류를 찾아 고치는 법을 알려 드립니다. 인터넷 없이 되고, 파일은 이 컴퓨터 밖으로 나가지 않습니다.</p>
+<label class="drop" id="drop"><input type="file" id="file" accept=".html,.htm,text/html" multiple><b>html 파일을 여기에 놓으세요</b>눌러서 고를 수도 있습니다.</label><label class="t" for="src">소스를 붙여 넣어도 됩니다</label><textarea id="src" spellcheck="false"></textarea><p class="row"><button class="btn k" type="button" id="go">붙여 넣은 소스 점검하기</button><button class="btn l" type="button" id="demo">예시로 먼저 보기</button></p><div id="out" aria-live="polite"></div><h2 style="margin-top:36px">살펴보는 항목</h2><ul class="list" id="ilist"></ul><p class="note">최신판과 열린 화면 점검: https://www.gipax.kr/bugcatch/ · 문의 02-783-3114</p></div></section></main><script>/*core:4b7082476ad370b7*/
+/* 버그 지킴이 점검 엔진 (2026-12-22)
+   한 엔진을 세 곳에서 씁니다: ① 고객 무료 점검기(파일·붙여넣기) ② 즐겨찾기 버튼(열린 화면) ③ GIP 전체 홈 매일 점검(ops/bugcatch/scan.py)
+   점검한 내용은 어디로도 보내지 않습니다. */
+(function (W) {
+  'use strict';
+  var G = { 1: '급함', 2: '고침', 3: '다듬기' };
+  function T(e) { return (e.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function at(e) { // 어디에 있는지 사람이 찾을 수 있게
+    var s = '<' + e.tagName.toLowerCase() + (e.id ? ' id="' + e.id + '"' : '') + '>', t = (T(e) || e.getAttribute('src') || e.getAttribute('href') || e.getAttribute('name') || '').slice(0, 60);
+    return s + (t ? ' ' + t : '');
+  }
+  function name(e) {
+    var n = (e.getAttribute('aria-label') || e.getAttribute('title') || T(e) || e.value || '').trim();
+    if (!n && e.getAttribute('aria-labelledby')) n = 'ref';
+    if (!n) { var i = e.querySelector('img[alt],svg title,svg[aria-label],[aria-label]'); if (i) n = (i.getAttribute('alt') || i.getAttribute('aria-label') || T(i) || '').trim(); }
+    return n;
+  }
+  function vis(D) { // 화면에 보이는 글만
+    var out = [], w = D.createTreeWalker(D.body || D.documentElement, 4), n;
+    while ((n = w.nextNode())) { var p = n.parentElement; if (p && !p.closest('script,style,noscript,template,code,pre,textarea,[data-bugskip]') && n.nodeValue.trim()) out.push([n.nodeValue, p]); }
+    return out;
+  }
+  function $$(D, s) { return [].slice.call(D.querySelectorAll(s)); }
+  function meta(D, s) { var m = D.querySelector(s); return m ? (m.getAttribute('content') || m.getAttribute('href') || '').trim() : ''; }
+  var words = /\[object Object\]|\bundefined\b|\bNaN\b|\{\{[^}]*\}\}|\$\{[^}]*\}|<%[^%]*%>/;
+
+  /* [번호, 등급, 묶음, 이름, 고치는 법, 검사 함수(D) → 찾은 자리 배열] */
+  var C = [
+    ['title', 1, '검색', '제목(title)이 없음', '<title>가게 이름 — 하는 일</title> 한 줄을 <head> 안에 넣으세요.', function (D) { var t = D.querySelector('head title, title'); return t && T(t) ? [] : ['<head>']; }],
+    ['desc', 2, '검색', '검색 설명(description)이 없음', '<meta name="description" content="무엇을 하는 곳인지 80~120자"> 를 넣으세요.', function (D) { return meta(D, 'meta[name="description" i]') ? [] : ['<head>']; }],
+    ['canon', 3, '검색', '대표 주소(canonical)가 없음', '<link rel="canonical" href="이 페이지 주소"> 를 넣으면 같은 내용이 여러 주소로 나뉘지 않습니다.', function (D) { return meta(D, 'link[rel="canonical"]') ? [] : ['<head>']; }],
+    ['noindex', 2, '검색', '검색에 안 나오게 막혀 있음(noindex)', '검색에 나와야 하는 페이지라면 noindex 가 든 robots 줄을 지우세요.', function (D) { return /noindex/i.test(meta(D, 'meta[name="robots" i]')) ? ['<meta name="robots">'] : []; }],
+    ['ld', 2, '검색', '구조화 자료(ld+json)가 깨짐', '쉼표·따옴표가 빠졌는지 보세요. 검색 엔진이 이 부분을 통째로 버립니다.', function (D) { return $$(D, 'script[type="application/ld+json"]').filter(function (s) { try { JSON.parse(s.textContent); return false; } catch (e) { return true; } }).map(function (s) { return s.textContent.trim().slice(0, 60); }); }],
+    ['og', 3, '공유', '카톡·문자 공유 그림(og:image)이 없음', '<meta property="og:image" content="https://…/그림.png"> 를 넣으세요. 공유할 때 그림이 나옵니다.', function (D) { return meta(D, 'meta[property="og:image"]') ? [] : ['<head>']; }],
+    ['icon', 3, '공유', '탭 아이콘(favicon)이 없음', '<link rel="icon" href="아이콘.png"> 를 넣으세요.', function (D) { return D.querySelector('link[rel~="icon"]') ? [] : ['<head>']; }],
+    ['lang', 3, '기본', '언어 표시(lang)가 없음', '<html lang="ko"> 로 바꾸세요. 화면 읽기 프로그램과 번역이 제대로 됩니다.', function (D) { return D.documentElement.getAttribute('lang') ? [] : ['<html>']; }],
+    ['charset', 1, '기본', '글자 방식(charset)이 없음', '<head> 맨 위에 <meta charset="utf-8"> 을 넣으세요. 없으면 한글이 깨질 수 있습니다.', function (D) { return D.querySelector('meta[charset],meta[http-equiv="Content-Type" i]') ? [] : ['<head>']; }],
+    ['viewport', 1, '휴대폰', '휴대폰 화면 맞춤(viewport)이 없음', '<meta name="viewport" content="width=device-width,initial-scale=1"> 을 넣으세요. 없으면 휴대폰에서 글씨가 아주 작게 보입니다.', function (D) { return meta(D, 'meta[name="viewport" i]') ? [] : ['<head>']; }],
+    ['h1', 2, '기본', '큰 제목(h1)이 없음', '페이지에서 가장 중요한 제목 하나를 <h1>으로 감싸세요.', function (D) { return D.querySelector('h1') ? [] : ['<body>']; }],
+    ['h1n', 3, '기본', '큰 제목(h1)이 두 개 이상', '하나만 h1으로 두고 나머지는 h2로 바꾸세요.', function (D) { var h = $$(D, 'h1'); return h.length > 1 ? h.slice(1).map(at) : []; }],
+    ['dupid', 2, '기능', '같은 이름표(id)가 두 번 쓰임', '두 번째 것의 id 를 다른 이름으로 바꾸세요. 버튼이 엉뚱한 곳을 움직이는 원인입니다.', function (D) { var m = {}, r = []; $$(D, '[id]').forEach(function (e) { if (e.closest('svg')) return; if (e.id && m[e.id]) r.push(at(e)); m[e.id] = 1; }); return r; }],
+    ['alink', 2, '링크', '페이지 안 바로가기가 갈 곳이 없음', '# 뒤 이름과 같은 id 를 가진 구역이 있는지 보고 이름을 맞추세요.', function (D) { return $$(D, 'a[href^="#"]').filter(function (a) { var h = a.getAttribute('href').slice(1); if (!h || h === 'top' || /[=\/&]/.test(h)) return false; try { h = decodeURIComponent(h); } catch (e) {} return !D.getElementById(h) && !D.getElementsByName(h).length && !a.hasAttribute('onclick') && !Object.keys(a.dataset).length; }).map(at); }],
+    ['elink', 2, '링크', '주소가 비어 있는 링크', '갈 주소를 넣거나, 누르면 일을 하는 버튼이면 <a> 대신 <button>을 쓰세요.', function (D) { return $$(D, 'a').filter(function (a) { var h = a.getAttribute('href'); return h !== null && !h.trim() && !a.hasAttribute('onclick'); }).map(at); }],
+    ['local', 1, '링크', '내 컴퓨터 주소가 들어 있음', 'file:///, C:\\, localhost 로 시작하는 주소는 손님 화면에서 열리지 않습니다. 홈페이지에 올린 주소로 바꾸세요.', function (D) { return $$(D, '[src],[href]').filter(function (e) { return /^(file:|[a-z]:[\\\/]|https?:\/\/(localhost|127\.0\.0\.1))/i.test(e.getAttribute('src') || e.getAttribute('href') || ''); }).map(at); }],
+    ['mixed', 1, '보안', '자물쇠를 깨는 http 자료', '그림·스크립트 주소를 http:// 에서 https:// 로 바꾸세요. 브라우저가 막아 화면이 비어 보입니다.', function (D) { return $$(D, 'img[src^="http:"],script[src^="http:"],iframe[src^="http:"],link[rel="stylesheet"][href^="http:"],video[src^="http:"],audio[src^="http:"],source[src^="http:"]').map(at); }],
+    ['httplink', 3, '보안', 'http:// 로 거는 링크', '그 사이트가 https 를 지원하면 https:// 로 바꾸세요.', function (D) { return $$(D, 'a[href^="http:"]').map(at); }],
+    ['blank', 3, '보안', '새 창 링크에 안전 표시(noopener)가 없음', 'target="_blank" 옆에 rel="noopener" 를 넣으세요.', function (D) { return $$(D, 'a[target="_blank"]').filter(function (a) { return !/noopener|noreferrer/.test(a.getAttribute('rel') || '') && /^(https?:)?\/\//.test(a.getAttribute('href') || ''); }).map(at); }],
+    ['secret', 1, '보안', '비밀 열쇠로 보이는 글자가 노출됨', '소스에 적힌 열쇠는 누구나 볼 수 있습니다. 바로 지우고 발급한 곳에서 새 열쇠로 바꾸세요.', function (D) { var h = $$(D, 'script:not([src])').map(function (s) { return s.textContent; }).join('\n'), m = h.match(/\b(sk_live_[A-Za-z0-9]{8,}|live_sk_[A-Za-z0-9]{8,}|sk-(?:ant|proj)-[A-Za-z0-9_-]{16,}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY)/); return m ? [m[1].slice(0, 8) + '… (뒷부분은 가렸습니다)'] : []; }],
+    ['alt', 3, '접근성', '그림 설명(alt)이 없음', '<img alt="무엇을 보여 주는 그림인지"> 를 넣고, 꾸밈용이면 alt="" 로 두세요.', function (D) { return $$(D, 'img:not([alt])').map(at); }],
+    ['noname', 2, '접근성', '이름 없는 버튼·링크', '아이콘만 있는 버튼에는 aria-label="닫기" 처럼 하는 일을 적으세요.', function (D) { return $$(D, 'button,a[href]').filter(function (e) { return !name(e) && !e.closest('[aria-hidden="true"],[hidden]') && e.getAttribute('tabindex') !== '-1'; }).map(at); }],
+    ['label', 2, '접근성', '무엇을 넣는 칸인지 이름이 없는 입력칸', '<label for="칸 id"> 를 붙이거나 aria-label 을 넣으세요.', function (D) { return $$(D, 'input,select,textarea').filter(function (e) { if (/^(hidden|submit|button|reset|image)$/i.test(e.type) || e.closest('[hidden],[aria-hidden="true"]')) return false; if (e.getAttribute('aria-label') || e.getAttribute('aria-labelledby') || e.title || e.placeholder || e.closest('label')) return false; return !(e.id && $$(D, 'label[for]').some(function (l) { return l.htmlFor === e.id; })); }).map(at); }],
+    ['code', 1, '글자', '손님에게 코드가 그대로 보임', '값이 비었을 때 보이는 글자입니다. 해당 자리의 자료 이름과 빈 값 처리를 확인하세요.', function (D) { return vis(D).filter(function (x) { return words.test(x[0]); }).map(function (x) { return x[0].trim().slice(0, 70); }); }],
+    ['moji', 1, '글자', '깨진 글자가 있음', '파일을 UTF-8 로 다시 저장하고 깨진 글자를 고쳐 쓰세요.', function (D) { return vis(D).filter(function (x) { return x[0].indexOf('\ufffd') >= 0; }).map(function (x) { return x[0].trim().slice(0, 70); }); }],
+    ['lorem', 2, '글자', '견본 글이 남아 있음', '홈페이지 틀에 딸려 온 견본 문구입니다. 실제 내용으로 바꾸거나 지우세요.', function (D) { return vis(D).filter(function (x) { return /lorem ipsum|여기에 (텍스트|내용|글)을? ?(입력|넣)|샘플 ?텍스트|your text here/i.test(x[0]); }).map(function (x) { return x[0].trim().slice(0, 70); }); }],
+    ['tel', 2, '연락', '전화 링크 번호가 잘못됨', 'href="tel:0212345678" 처럼 숫자만(8~12자리) 넣으세요.', function (D) { return $$(D, 'a[href^="tel:" i]').filter(function (a) { var n = a.getAttribute('href').slice(4).replace(/[-+.\s()]/g, ''); return !/^\d{3,13}$/.test(n); }).map(at); }],
+    ['mail', 2, '연락', '이메일 링크 주소가 잘못됨', 'href="mailto:이름@회사주소" 모양인지 보세요.', function (D) { return $$(D, 'a[href^="mailto:" i]').filter(function (a) { var n = a.getAttribute('href').slice(7).split('?')[0]; try { n = decodeURIComponent(n); } catch (e) {} return n && !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(n) || (!n && !/[?&](body|subject)=/i.test(a.getAttribute('href'))); }).map(at); }],
+    ['js', 1, '기능', '스크립트 문법 오류', '이 스크립트는 통째로 멈춥니다. 괄호와 따옴표 짝을 확인하세요.', function (D) { return $$(D, 'script:not([src])').map(function (s) { var t = (s.getAttribute('type') || '').toLowerCase(); if (t && !/javascript|ecmascript/.test(t)) return ''; try { new Function(s.textContent); } catch (e) { if (e instanceof SyntaxError && !/Illegal return/.test(e.message)) return e.message + ' — ' + s.textContent.trim().slice(0, 50); } return ''; }).filter(Boolean); }],
+    ['form', 2, '기능', '보내기 단추가 없는 신청 양식', '<button type="submit">신청하기</button> 가 있는지 보세요.', function (D) { return $$(D, 'form').filter(function (f) { return (f.getAttribute('action') || '').trim() && f.querySelector('input:not([type="hidden"]),textarea,select') && !f.querySelector('button,input[type="submit"],input[type="image"],input[type="button"]'); }).map(at); }]
+  ];
+  /* 화면이 열려 있을 때만 볼 수 있는 것 */
+  function shown(e) { var r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(e).visibility !== 'hidden'; }
+  var L = [
+    ['img', 1, '화면', '안 나오는 그림', '그림 주소와 파일 이름(대문자·소문자)을 확인하고 다시 올리세요.', function (D) { return $$(D, 'img').filter(function (i) { return i.getAttribute('src') && i.complete && !i.naturalWidth && !/^data:/.test(i.src); }).map(at); }],
+    ['over', 2, '휴대폰', '화면이 옆으로 밀림', '이 요소의 너비를 max-width:100% 로 묶거나 표를 스크롤 상자에 넣으세요.', function (D) { var E = D.documentElement, w = E.clientWidth; if (Math.max(E.scrollWidth, 0) <= w + 2) return []; var r = $$(D, 'body *').filter(function (e) { if (!shown(e)) return false; var b = e.getBoundingClientRect(); if (b.right <= w + 2) return false; for (var p = e.parentElement; p && p !== D.body; p = p.parentElement) if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(p).overflowX)) return false; return getComputedStyle(e).position !== 'fixed'; }).slice(0, 5).map(at); return r.length ? r : ['화면 너비 ' + w + ' → 내용 너비 ' + E.scrollWidth]; }],
+    ['tiny', 3, '휴대폰', '읽기 어려운 작은 글씨(11픽셀 미만)', '본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.', function (D) { var s = [], seen = []; vis(D).forEach(function (x) { if (seen.indexOf(x[1]) < 0 && !x[1].closest('svg') && x[0].trim().length > 3 && shown(x[1]) && parseFloat(getComputedStyle(x[1]).fontSize) < 11) { seen.push(x[1]); s.push(at(x[1])); } }); return s; }]
+  ];
+  function run(list, D) {
+    var out = [];
+    list.forEach(function (c) { var r; try { r = c[5](D); } catch (e) { return; } if (r && r.length) out.push({ id: c[0], g: c[1], gn: G[c[1]], k: c[2], n: c[3], fix: c[4], c: r.length, w: r.slice(0, 8) }); });
+    return out;
+  }
+  function scan(D, live) { return run(C, D).concat(live ? run(L, D) : []).sort(function (a, b) { return a.g - b.g || b.c - a.c; }); }
+  function text(R, title) {
+    var s = '버그 지킴이 점검표\n대상: ' + (title || '-') + '\n점검일: ' + new Date().toLocaleString('ko-KR') + '\n찾은 문제: ' + R.length + '가지\n';
+    R.forEach(function (r, i) { s += '\n' + (i + 1) + '. [' + r.gn + '] ' + r.n + ' (' + r.c + '곳)\n   고치는 법: ' + r.fix + '\n' + r.w.map(function (w) { return '   - ' + w; }).join('\n') + '\n'; });
+    return s + '\n자동 점검은 코드와 화면에서 드러나는 문제를 찾습니다. 결제·로그인·접수 같은 실제 동작은 직접 눌러 확인하세요.\nGIP 버그 지킴이 · https://www.gipax.kr/bugcatch/\n';
+  }
+  W.GIPBug = { scan: scan, text: text, n: C.length, live: L.length, list: C.concat(L).map(function (c) { return { id: c[0], g: c[1], k: c[2], n: c[3], fix: c[4] }; }) };
+})(typeof window !== 'undefined' ? window : this);
+</script><script>
+(function(){
+  var D=document,q=function(i){return D.getElementById(i)},B=window.GIPBug;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var last=[];
+  function show(rs){
+    last=rs;
+    q('out').innerHTML=rs.map(function(x){var u=x.r.filter(function(r){return r.g===1}).length;
+      return '<p class="sum">'+(x.r.length?'문제 '+x.r.length+'가지를 찾았습니다':'찾은 문제가 없습니다')+'</p><p class="note">'+esc(x.t)+(x.r.length?' · 급하게 고칠 것 '+u+'가지':' · 결제와 신청은 직접 눌러 확인하세요')+'</p>'+x.r.map(function(r,i){return '<details class="f"'+(i<2?' open':'')+'><summary><span class="g g'+r.g+'">'+r.gn+'</span>'+esc(r.n)+' ('+r.c+'곳)</summary><p><b>고치는 법</b> '+esc(r.fix)+'</p><ul>'+r.w.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+(r.c>r.w.length?'<li>외 '+(r.c-r.w.length)+'곳</li>':'')+'</ul></details>'}).join('')}).join('<br>')
+      +'<p class="row" style="margin-top:18px"><button class="btn k" type="button" id="dl">점검표 저장</button></p>';
+    q('dl').onclick=function(){var a=D.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+last.map(function(x){return B.text(x.r,x.t)}).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='버그지킴이_점검표.txt';D.body.appendChild(a);a.click();a.remove()};
+    q('out').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+  }
+  function parse(s,t){var d=new DOMParser().parseFromString(s,'text/html');return{t:t,r:B.scan(d,false)}}
+  function msg(m){q('out').innerHTML='<p class="sum" style="font-size:19px">'+m+'</p>'}
+  function files(fs){fs=[].slice.call(fs).filter(function(f){return /\.html?$/i.test(f.name)});if(!fs.length)return msg('html 파일이 아닙니다. 이름이 .html 이나 .htm 으로 끝나는 파일을 넣어 주세요.');
+    Promise.all(fs.slice(0,20).map(function(f){return f.arrayBuffer().then(function(b){var s=new TextDecoder('utf-8').decode(b);if(/charset=["']?(euc-kr|ks_c_5601|cp949)/i.test(s.slice(0,2000)))s=new TextDecoder('euc-kr').decode(b);return parse(s,f.name)})})).then(show,function(){msg('파일을 읽지 못했습니다. 소스를 붙여 넣어 점검해 주세요.')})}
+  q('file').onchange=function(){files(this.files);this.value=''};
+  ['dragover','dragenter'].forEach(function(e){q('drop').addEventListener(e,function(x){x.preventDefault();this.classList.add('on')})});
+  ['dragleave','drop'].forEach(function(e){q('drop').addEventListener(e,function(x){x.preventDefault();this.classList.remove('on');if(e==='drop')files(x.dataTransfer.files)})});
+  q('go').onclick=function(){var s=q('src').value.trim();if(!/<[a-z!]/i.test(s))return msg('홈페이지 소스를 붙여 넣어 주세요. 홈페이지에서 Ctrl+U 를 누르면 소스가 열립니다.');show([parse(s,'붙여 넣은 소스')])};
+  q('demo').onclick=function(){show([parse('<html><head><title>행복꽃집</title></head><body><h1>행복꽃집</h1><img src="C:\\Users\\사진\\꽃.jpg"><p>축하 화환 undefined원</p><a href="tel:02-123-ㅇㅇㅇㅇ">전화 주문</a><a href="#map">오시는 길</a><img src="http://example.com/a.jpg" alt="장미"><button></button><form><input type="text"></form><script>function a( {<\/script></body></html>','예시: 행복꽃집')])};
+  q('ilist').innerHTML=B.list.map(function(c){return '<li>'+esc(c.n)+'</li>'}).join('');
+})();
+</script></body></html>

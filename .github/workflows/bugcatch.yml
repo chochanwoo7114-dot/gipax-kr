@@ -5,7 +5,7 @@ on:
     - cron: '23 21 * * *'
   push:
     branches: [main]
-    paths: ['app/*.json', 'pay/products.js', 'pay/worker/confirm.js', 'bugcatch/core.js', 'ops/bugcatch/scan.py']
+    paths: ['app/*.json', 'pay/dl/**', 'pay/gpx-dl.js', 'pay/products.js', 'pay/worker/confirm.js', 'bugcatch/core.js', 'ops/bugcatch/scan.py']
   workflow_dispatch:
 permissions:
   contents: write

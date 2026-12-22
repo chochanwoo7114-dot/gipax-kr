@@ -1,0 +1,36 @@
+{
+ "name": "버그 파멸 — PC·휴대폰 해결",
+ "short_name": "버그 파멸",
+ "description": "PC·휴대폰 문제 40가지 해결과 홈페이지 오류 점검",
+ "id": "/bugzero/",
+ "start_url": "/bugzero/?app=1",
+ "scope": "/bugzero/",
+ "display": "standalone",
+ "lang": "ko",
+ "background_color": "#E9EEF2",
+ "theme_color": "#C8102E",
+ "icons": [
+  {
+   "src": "mark-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "mark-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "증상 찾기",
+   "url": "/bugzero/#sym"
+  },
+  {
+   "name": "홈페이지 점검",
+   "url": "/bugzero/check.html"
+  }
+ ]
+}
