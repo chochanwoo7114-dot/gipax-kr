@@ -1,0 +1,778 @@
+{
+ "at": "2026-12-22 10:35 UTC",
+ "items": 1148,
+ "data": [],
+ "homes": [
+  {
+   "n": "GIP 지주",
+   "u": "https://globalinvestpartner.com/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "첫 월 이용권 3종",
+   "u": "https://www.gipax.kr/sub/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "인텔코어",
+   "u": "https://intelcore.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "큐렌즈",
+   "u": "https://intelcore.kr/qlens",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "통합 구독",
+   "u": "https://chochanwoo7114-dot.github.io/gip-reserve/?p=ALL-ACCESS",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "뉴스엔진",
+   "u": "https://newsengineai.com/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "마이이북스토어",
+   "u": "https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "바로앱",
+   "u": "https://baroapp.kr/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "over",
+     "g": 2,
+     "gn": "고침",
+     "k": "휴대폰",
+     "n": "화면이 옆으로 밀림",
+     "fix": "이 요소의 너비를 max-width:100% 로 묶거나 표를 스크롤 상자에 넣으세요.",
+     "c": 1,
+     "w": [
+      "<a> 전화 문의 02-783-3114"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "남는장사",
+   "u": "https://www.gipax.kr/margin/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "용돈학교",
+   "u": "https://kidsmoneyai.com/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "보조24",
+   "u": "https://bojo24.co.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "정책자금",
+   "u": "https://policyfund.co.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "나홀로사장",
+   "u": "https://intelcore.kr/solo/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "일손덜기",
+   "u": "https://bizauto.co.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "일터새단장",
+   "u": "https://www.gipax.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "밤낮상담원",
+   "u": "https://www.gipax.kr/agentbuild",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "콘텐츠방앗간",
+   "u": "https://www.gipax.kr/content",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "경력 책방",
+   "u": "https://www.gipax.kr/creator",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "K-메디투어",
+   "u": "https://www.gipax.kr/meditour",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 2,
+     "w": [
+      "<small> 就诊登机牌",
+      "<small> 请提前15分钟到达。"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 2,
+     "w": [
+      "<small> 就诊登机牌",
+      "<small> 请提前15分钟到达。"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "뷰티수출관",
+   "u": "https://www.gipax.kr/kbeauty",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "다국어 영상",
+   "u": "https://www.gipax.kr/dub",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "맡김",
+   "u": "https://matgimai.com/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "GIP 보안관",
+   "u": "https://gipguard.kr/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "AI 웹스튜디오",
+   "u": "https://bizauto.co.kr/#webmall",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "한류지금",
+   "u": "https://www.gipax.kr/kwave/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 2,
+     "w": [
+      "<p id=\"kpCr\"> Photo: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+      "<a> Wikimedia Commons"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 11,
+     "w": [
+      "<b> KOREA ON.art",
+      "<span> English",
+      "<span> Español",
+      "<span> Français",
+      "<span> Deutsch",
+      "<span> Tiếng Việt",
+      "<span> Indonesia",
+      "<span> Português"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "헬로법",
+   "u": "https://www.gipax.kr/hellawyer/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> HELLO LAW"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "세무도움",
+   "u": "https://www.gipax.kr/tax/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "인사도움",
+   "u": "https://www.gipax.kr/insa/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "받을돈 지킴이",
+   "u": "https://www.gipax.kr/baddon/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> RECEIVABLES AUTO"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> RECEIVABLES AUTO"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "조달도움",
+   "u": "https://www.gipax.kr/jodal/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> PROCUREMENT AUTO"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> PROCUREMENT AUTO"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "AI 창업스쿨",
+   "u": "https://www.gipax.kr/academy/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "창업 도전실",
+   "u": "https://www.gipax.kr/challenge/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "100년 브랜드 공방",
+   "u": "https://www.gipax.kr/brand100/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "잠든 땅 연금",
+   "u": "https://www.gipax.kr/landpension/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "부실채권 바로 알기",
+   "u": "https://www.gipax.kr/npl/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "경공매 최저가 내비",
+   "u": "https://www.gipax.kr/auction/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "땅 개발 소식 확인소",
+   "u": "https://www.gipax.kr/landplan/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "안전도움",
+   "u": "https://www.gipax.kr/safety/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "함께사요",
+   "u": "https://www.gipax.kr/together/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "재고현금",
+   "u": "https://www.gipax.kr/stock/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "반나절임원",
+   "u": "https://www.gipax.kr/halfday/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "수출길",
+   "u": "https://www.gipax.kr/export/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "평판도움",
+   "u": "https://www.gipax.kr/review/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "승계 이음",
+   "u": "https://www.gipax.kr/ieum/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "사장님 공부방",
+   "u": "https://www.gipax.kr/ceoclass/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "GIP 콜데스크",
+   "u": "https://www.gipax.kr/calldesk/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "부모님 안심",
+   "u": "https://www.gipax.kr/ansim/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "마무리 준비 창구",
+   "u": "https://www.gipax.kr/ending/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "시니어 이음",
+   "u": "https://www.gipax.kr/senior/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "시니어 친구 찾기",
+   "u": "https://www.gipax.kr/friends/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "경력 이음",
+   "u": "https://www.gipax.kr/seniorpro/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "시니어 배움터",
+   "u": "https://www.gipax.kr/baeum/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "집 고쳐 살기",
+   "u": "https://www.gipax.kr/safehome/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "돌봄 가족 지원",
+   "u": "https://www.gipax.kr/carer/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "일하며 돌봄",
+   "u": "https://www.gipax.kr/workcare/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "돌봄센터 도우미",
+   "u": "https://www.gipax.kr/carecenter/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "기준지킴",
+   "u": "https://www.gipax.kr/rulekeep/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "공공 AI 이음",
+   "u": "https://www.gipax.kr/govai/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "빈집 이음",
+   "u": "https://www.gipax.kr/binjip/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "입주 점검 도우미",
+   "u": "https://www.gipax.kr/precheck/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "상가 공실 해소",
+   "u": "https://www.gipax.kr/vacancy/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "임대인 장부",
+   "u": "https://www.gipax.kr/landlord/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "전세 안심 점검",
+   "u": "https://www.gipax.kr/jeonse/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "빚 길잡이",
+   "u": "https://bojo24.co.kr/debt/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "다시 일터",
+   "u": "https://www.gipax.kr/rejob/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "13주 자금표",
+   "u": "https://www.gipax.kr/cashflow/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "금리 갈아타기 도움",
+   "u": "https://www.gipax.kr/refi/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "사업자 신용 키우기",
+   "u": "https://www.gipax.kr/bizcredit/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "매출 연동 자금",
+   "u": "https://www.gipax.kr/rbf/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "GIP 모멘텀",
+   "u": "https://www.gipax.kr/growth/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "유니콘패스",
+   "u": "https://www.gipax.kr/unicorn/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> LEAPBOARD · 유니콘패스"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> LEAPBOARD · 유니콘패스"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "업종별 AI 에이전트 스튜디오",
+   "u": "https://www.gipax.kr/unicorn/agents/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> GIP 유니콘리더 · LEAPBOARD"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> GIP 유니콘리더 · LEAPBOARD"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "K-브랜드 해외 직판 엔진",
+   "u": "https://www.gipax.kr/unicorn/d2c/",
+   "js": [],
+   "bugs": [
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> GIP 유니콘리더 · LEAPBOARD"
+     ]
+    },
+    {
+     "id": "tiny",
+     "g": 3,
+     "gn": "다듬기",
+     "k": "휴대폰",
+     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
+     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
+     "c": 1,
+     "w": [
+      "<small> GIP 유니콘리더 · LEAPBOARD"
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "n": "공공 쇼츠 광고 대행",
+   "u": "https://www.gipax.kr/adshorts/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "전문직 숏폼 대행",
+   "u": "https://www.gipax.kr/proshorts/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "AI 가상 모델 스튜디오",
+   "u": "https://www.gipax.kr/avatar/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "GIP 파트너 크리에이터",
+   "u": "https://www.gipax.kr/partners/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "GIP 스토리랩",
+   "u": "https://www.gipax.kr/story/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "버그 지킴이",
+   "u": "https://www.gipax.kr/bugcatch/",
+   "js": [],
+   "bugs": [],
+   "card": false
+  },
+  {
+   "n": "버그 파멸",
+   "u": "https://www.gipax.kr/bugzero/",
+   "js": [],
+   "bugs": [],
+   "card": false
+  }
+ ]
+}
