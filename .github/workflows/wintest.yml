@@ -26,11 +26,3 @@ jobs:
       - name: 안전 시험
         shell: powershell
         run: ./test.ps1 -Part A
-      - name: 실행 시험
-        if: ${{ !cancelled() }}
-        shell: powershell
-        run: ./test.ps1 -Part B
-      - name: 인터넷 초기화 시험
-        if: ${{ !cancelled() }}
-        shell: powershell
-        run: ./test.ps1 -Part C

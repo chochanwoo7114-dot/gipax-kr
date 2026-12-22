@@ -43,7 +43,7 @@ if ($Part -eq 'A') {
   $o = Run $cmdRun.FullName @('99', 'abc', '1', '0', ''); T '메뉴: 잘못된 번호를 견디고 끝남' ($o -match '목록에 있는 번호' -and $o -match '\[1\] PC 상태' -and $o -match '끝났습니다'); if ($o -notmatch '끝났습니다') { Write-Host $o }
   $o = Run $cmdRun.FullName @('') 2; T '입력이 끊겨도 무한 반복 없음' ($o -ne '시간초과')
   # 일반 사용자
-  $pw = 'Bz!' + [guid]::NewGuid().ToString('N').Substring(0, 14); net user bzuser $pw /add | Out-Null
+  $pw = 'Bz!' + [guid]::NewGuid().ToString('N').Substring(0, 10); net user bzuser $pw /add | Out-Null
   $c = New-Object PSCredential('bzuser', (ConvertTo-SecureString $pw -AsPlainText -Force)); icacls $dir /grant 'bzuser:(OI)(CI)RX' | Out-Null; New-Item -ItemType Directory C:\bzu -Force | Out-Null; icacls C:\bzu /grant 'bzuser:(OI)(CI)F' | Out-Null; [IO.File]::WriteAllText('C:\bzu\i.txt', "`r`n`r`n")
   foreach ($m in @(@('-CheckOnly', '끝났습니다', '일반 사용자: 점검만 됨'), @('', '관리자 허용이 필요합니다', '일반 사용자: 바꾸는 쪽은 막힘'))) {
     try { $al = "-NoProfile -ExecutionPolicy Bypass -File `"$ps`" $($m[0])"; $p = Start-Process powershell.exe $al -Credential $c -LoadUserProfile -WorkingDirectory C:\bzu -RedirectStandardInput C:\bzu\i.txt -RedirectStandardOutput C:\bzu\o.txt -RedirectStandardError C:\bzu\e.txt -PassThru; $null = $p.Handle; [void]$p.WaitForExit(180000); $o = [IO.File]::ReadAllText('C:\bzu\o.txt', [Text.Encoding]::UTF8); T $m[2] ($o -match $m[1]) ; if ($o -notmatch $m[1]) { Write-Host $o (Get-Content C:\bzu\e.txt) } } catch { T $m[2] $false "$_" }
