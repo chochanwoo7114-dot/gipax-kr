@@ -1,13 +1,19 @@
 {
-"updated": "2026-12-22 09:52 KST",
+"updated": "2026-12-22 23:25 KST",
 "cats": {
 "kpop": {
 "ko": [
 {
-"t": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
+"t": "[샷!] \"여러분의 나라를 사랑합니다\"…'K팝 찐팬' 가족 둔 외국 정상들",
 "s": "연합뉴스",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3JZQ3lBek00aWRPSVhfWnFyaUFnRWJRZHl3N2YtN3VUUUFHTGpUVUxHbnJ3dkFiei14Z2FGSzFqODVVUzgxYTlXczRuSERHZXNwQVFETkxHaEXSAWBBVV95cUxNbmNhQUJ4YnJ2YzRtQlZXQVhUdEZPVjFuUkdFMXQ1bUxOZTc0OEd0RzBKR2Qwa1V5c1hpZFpBeUl3Ujh5RXR3c2JsX1ViQ3pHVl9XdlVLbkVYRGhjN2hIMlQ?oc=5"
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQ2pkcmRudlFtaVlfcnBIazBlX2IwazRubnhaMlFMcnl4SmRuVDJYMnE5d1hHVFJUbHdzcEp0eGh0NlBoSDFHQjh3Q0hWVi1vaDE2T0FFd2xCVzDSAWBBVV95cUxQQXJqVkQ1aXdRcjlNVWM3aEZHYklSS1BjZ3phdGxBbnA4TnV2MzFqVzNtZldJSkpuV256Z25qLWJHWUluU2hQVDR0SWtEWURGckpNc2VDb2plODJGYU5nNmI?oc=5"
+},
+{
+"t": "[잇슈 컬처] ‘2026 KBS 가요대축제’, K-팝 선후배 총출동",
+"s": "KBS 뉴스",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIUkpubHRwMlNEc2YwaXFGMi1DaFdOMjZQOHR3NDB3SmxHdE9qQmJXWjFqbTIwX1RZVERQN1F0bEZkWWxnUFlBLXlRV2hiRXl3d1FFZVc1YWdJS1hWcmlZSkotN09Odw?oc=5"
 },
 {
 "t": "K팝 음반 판매량 1억↑…3년 만에 1억 장 돌파",
@@ -16,16 +22,22 @@
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2ZzJNdHlsdC12SE5TeEFHUEVFbE9XZGV3X01lb29mLXdqWXNQWjJ3OFBqVEFseUlqYjVwTmhIY2hkZGY4VWNtQ3lyWUtMSWNEWE5jcmh3LXVyNGFWWlBWTk9EdTlwVk1kakpIcEc1ejFFMTdp?oc=5"
 },
 {
-"t": "BTS 공백에도 K팝 외신 보도↑...한류 저변 더 확산하려면 [MTN 현장+]",
-"s": "MTN 머니투데이방송",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBdlZyVXNzWGU1WjRkUGRXYm0tUmFJTExuNUhjOHpHNHFuNE84bWxzVFQ2ei1uNUJOTVQ4ZS05ZGVQTW80aTgxZHhRaGc4cWp1ZkIwU2ViQlpsZDl0d0Nn?oc=5"
+"t": "K팝 해외 사용료 역대 최대인데…한국 저작권료 징수는 2년째 세계 11위 ‘제자리 걸음’",
+"s": "경향신문",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FNnRWb3RKQzhYQk45SG1GVGdMandTWlJFSTlhdnVYa0lMdTNkekJkY0ZUX1NWQ3RTQzVKWWp1dGMyMGpqcXNmdW1aVmI0WUR2MXFVNEJqb0dtUdIBX0FVX3lxTFB2a0w1TF8ya2txSUR2QWpUaGQ1VEQxNnUwd2Rtcjd4SHVCWjVWRTg2MVdHa0VXREo0MzlSYWhvTlB6NjBRTXZTUlVNa0o4eEhNVkhRZVJXTFJxVVVLalI4?oc=5"
 },
 {
 "t": "네이버, AI로 짝퉁 K팝 굿즈 단속…제재 기준 마련",
 "s": "SBS Biz",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aak1FcVZfX2ZYRzhIWHBieEJ1c0VuanNmV1pKeVFRWWp1eVZkbzloV0ZBdWNoeXZGakxZWWRnX1I4MW1mSzdFUUVFdDJTcGc5ZW9B0gFYQVVfeXFMTjl5aGc4VHRBdDNLYUtmX2lSeTI4NHpsRndpV0sxaUpsT3pFYzlkOUJrdzFISVExSk1kZWUxRVFpdjRsTkZKLVQ2UnZHdWV5c1hQSm5nYnpweQ?oc=5"
+},
+{
+"t": "로블록스, 성인 이용자 늘고 K팝 인기... 게임 넘어 글로벌 문화 플랫폼으로",
+"s": "전자신문",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DLXVJU3JsMVBDVjV0dk8wQUNMclNhZDg5a3lVdkVzT1d3N1Y1alZPb3pmNXhZQ3RfR3VvSE9pblZoVmVEZzdjWmdGTThwUQ?oc=5"
 },
 {
 "t": "JDC 5만석 규모 K-팝 '돔 공연장' 건립 추진",
@@ -38,32 +50,20 @@
 "s": "JTBC",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iT2RPdzk4VlBxLU01STlEVXZnSURwc3RQRXk3ZnJGdnpqLV93bWpLaFhyU01mM1MyazUzRW84QjlJTzJmNjdiTXZRMFlxSHQ5M1pPVw?oc=5"
-},
-{
-"t": "로블록스, 성인 이용자 늘고 K팝 인기... 게임 넘어 글로벌 문화 플랫폼으로",
-"s": "전자신문",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DLXVJU3JsMVBDVjV0dk8wQUNMclNhZDg5a3lVdkVzT1d3N1Y1alZPb3pmNXhZQ3RfR3VvSE9pblZoVmVEZzdjWmdGTThwUQ?oc=5"
-},
-{
-"t": "K팝 글로벌 공연 비중 2년 연속 최고치…마지막 퍼즐은 중국-흥국",
-"s": "인포스탁데일리",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMU9WU3lXTy16R3ZRYTVxWE5kVktzVGdfVzdSTEpRQ3lDYmtsM1RET2tUaFhvc0VCaHRuRE5DT3M5U2swYlo0YkFRN0tWYi1DNGlEbzBaY3RZVWNwVDdnakpTTFBXdWw4bFJrV19oN1FPU3EtY3c?oc=5"
 }
 ],
 "en": [
 {
-"t": "Doni Nahmias Is Dressing Athletes, Movie Stars & K-Pop Stars. He’s Still A Chill Guy.",
-"s": "NYLON",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uSmFzdTl6R3ZoQzVZejBzdTIwMDFXYnR0Z0lwdk1KSXZlaEY5bVhpMHRuaHJpaVByNnpjNldISUFXeW9GS2ZYOFFkczVsekJ1N1V0X0pzZW9BQ3cwcGJJ?oc=5"
+"t": "The 30 Best K-pop Songs of 2026",
+"s": "The Hollywood Reporter",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lNE8xRmxGVXNNWHhMT0ZESTJPbS00NDRyTXZyVW9ZLXJiLXNxMXNQYWdPczJ6MEZQMi1WQmlKR09YbjRlSTJhZEhJc1hCTmFpcXhmSHRld0hpbzR0VVRNcHZ0T1VNQU9GY2tMc0JnRQ?oc=5"
 },
 {
-"t": "hrtz.wav Is K-Pop Up & Comer of the Month for December: Photos",
-"s": "Billboard",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXZLelR3Q0pkODBFQW9wLWhtcXFwSGJoLXczeUpoaVpXVHJjdVFjOEVVUnh3dmVpc0d6V3lYZ1FjSW8xOGF3MXBMaWxvSV95WU1Wd0N4b195Z3FwS3Q3YWdyQ2JQOV85OFVrTWQ4NG1RQXczMlZLVDBJU19DM2NNTmp3TnJDbkU3M00zRW1YUm5FZw?oc=5"
+"t": "The 25 best K-pop songs of 2026",
+"s": "NME",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZHJ6NzNHOWtPTW80dVJtdV94WDFEYXptZTlwaFF0c2NjemtuLU4wTU5mOUNBc0dEXzBGTmVjNDZrRy1POERZd2VVaFJBMUV2bHM0TVJ0blRKVktXemhYbG51WXpxbWlZd3BRelJKTVNqamZj?oc=5"
 },
 {
 "t": "Recently Discovered Ultra-Rare Signed MTG K-Pop Demon Hunters Bonus Card Could Be Worth $1,000+",
@@ -72,22 +72,16 @@
 "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rWmhlSm1mTGJwSW1nd1FKMjZ6WmNUeHFqWGNMamppREJaeUVHVFFpQmN5TWI0WEhYcjhZSG43NjNfTjNZRVIxUlRLOFpGSFJQbTF4MFJ5d2p3WkdrSy1DQ0xBMzBsQktsNlZjQ21VMA?oc=5"
 },
 {
-"t": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll",
-"s": "Deadline",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ?oc=5"
+"t": "Universal Music Korea to Develop New K-Pop Group With VIXX, Evnne Label Jellyfish Entertainment",
+"s": "Billboard",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGdlLWtheHRIdjdHUFdraDFjRnpPLWZhWVVGNWhFSDVQQV9oTURERDJUZXJjVGJmbUtVQVdCYWRsbmRXR2NzclYwSmZyOENmbmNYSHM4bWY3cVRJVjk5MGFSZF93SG9ZQWlkNk5ZMVN4c1BtbTdKT2RLWU44UERfcU9NeFlOaGZZNGRTdk90bG5pVmZj?oc=5"
 },
 {
-"t": "Meet 8TURN: The K-Pop Group Turning Heads And Breaking Barriers",
+"t": "K-Pop Idols Now Have AI Twins. Will Fans Pay To Talk To Them?",
 "s": "Forbes",
 "d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjJiVHEtS19oT1h0ZVBlSUtJcmtkbUI3bEpFWVBwbjA3d0ZiQnNkSGJuTXRZaVhSVGIxbnJaMHJJby1iZmU3dkRvVHhfM0tjUnk4Q2libW9nc1owWlBQVUswNUZIMEU3Z3F2aFRHOFBqdFRmV1dPbWNCVVBYa0RmeWMxcmp3WEdYdDVPQ3VCY2tad1NkWTVYRHctLXlqNkswcjhpcURPc0JrM25NTEM3UXVXU0pDeEE?oc=5"
-},
-{
-"t": "G-Dragon’s label wants to launch a robot K-pop group—with humanoids that can talk, sing and dance",
-"s": "Fortune",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HaW5sbER2ZmdDbk5UV0VlbTEtcjA0c0kyWWZveWg3SnhXbDdLS2kxamFGRlQxYWNSUWpTQ1FtejBET0FKMmdlZG04d2U2RzVHTVAwdVFCeU9NeWRYZ0xFVlN6aDhaM3RndUtn?oc=5"
+"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFZocGtxamNSQS1FNWc3dVlLWmNieHdMazFUQmppd252UnpqME05WTViMGdMOTFZdGNOYUUwYWY2MnE4b3p5bUJQSF83MUN4S21IQXhMUmpaZjhWSDBsd1hlME42VlVpRF9lUDVUdGxhd1FJdE83UkhlTkJDRW5rTC1kemttM2xieEpZa2pqUktpakFsYzM5YkI5TTJuTjg3Ni03eVpmVHpCZFlDNkZwdg?oc=5"
 },
 {
 "t": "K-pop group aespa play a holiday-themed game of 'This or That'",
@@ -96,21 +90,21 @@
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa21LTWVkamtOVFhmMGFWeF9COTRONkk2eHdKakZJRUIycVk2MUVpNldnd2I0QjJDSFg0Mk96c2d3U3FRYUNxdk42ajFBTWs0eFB0T2JCX1l0UDJvVHZqWmJqLV92OXd4dFVEam14T3lSLUxlX21wNlZUMTd2MXF4RGctMTJ3T2NRZXdGN0tqTGwtTGprRER5YXhBdEs0b19KeHdoUUt3?oc=5"
 },
 {
-"t": "Why self-producing idols are finding K-pop success",
-"s": "The Korea Herald",
+"t": "G-Dragon’s label wants to launch a robot K-pop group—with humanoids that can talk, sing and dance",
+"s": "Fortune",
 "d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tLUtDOTEwS0pKNEl0ZDY3ZFpJQm13NU9wZEZDSnp0Q1M1T2VuVDBtT2prdkR4SkUyTGpIMmJPSmk4M0lNcHJoaFJ3SjdNWklRd1pTcHhTNA?oc=5"
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HaW5sbER2ZmdDbk5UV0VlbTEtcjA0c0kyWWZveWg3SnhXbDdLS2kxamFGRlQxYWNSUWpTQ1FtejBET0FKMmdlZG04d2U2RzVHTVAwdVFCeU9NeWRYZ0xFVlN6aDhaM3RndUtn?oc=5"
+},
+{
+"t": "[K-pop Wrap-up 2026] The K-pop artists who defined 2026, from BTS to Jennie and Rescene",
+"s": "The Korea Herald",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTWjljaFNPekQ0OHh0U2hwRVowdDlUUDRadFdrZWJHWnhDLUpJek9na0FmbUtkeEZ0ZlIxVWcwTDdOc25MZzRyZDlFWmRTdkppLTg3by04cw?oc=5"
 }
 ]
 },
 "drama": {
 "ko": [
-{
-"t": "‘우영우’에 빠져 김밥 먹고, K드라마에 반해 제주로···외신 보도로 본 한류 5년",
-"s": "경향신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XUWFXSS1GT253T3prcnhpTHM3c1dKNHl6bmVCUUl1NHlrZEluVzVZQnFnNEVsRFJqZzg0VlJpelVXV1VoUUhsOEhsZmkzTDRmSzJ0SlQ5RTNBZ9IBX0FVX3lxTFBTZTVTejg5Z0JXUDY3WUNJNmhBM2o5RnUxNDhCT2ZMVy1EeWJWVnpoNlpKaXJ3QUliM1oteDNuMFpONHcxQ3ZhZzdGWUxLQVRtVjNwSmhja3lYdmJLcUx3?oc=5"
-},
 {
 "t": "요즘 K-드라마가 악인을 응징하는 방식",
 "s": "하퍼스 바자 코리아",
@@ -142,19 +136,31 @@
 "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRqOFZMMVRFSDZOWjlWYzQ0RHZJa1JtVVpsY19QVDFjMHF4ZEE4d1NkT0cwbDlqdDhkam1ZNTYtUXZ3Sm1Id3NDMlY5SlJjQ0NzVnVZOXZzWHZsUlBLYXRYVFFRUXZyc2JuMGN5SzBVc01LT1JhOENqaWJnek5Hc0g1Z1dYYWhRZzVuWg?oc=5"
 },
 {
-"t": "대한민국 드라마의 마이다스의 손 이홍구, K-문화의 역사를 넘어 다시 세계를 쓰다",
-"s": "시사매거진",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jem1UVkQxdHI2VDQ2R2w0bVFJUTVoTjlueTQtMHktajJfejVkTUlVcjcwZ1FUTnFJdmxuVS1pVEFaTmM1RHdLdWZzdXExSEkyLUVPYnFrYnFmLWNHN2FZYmFn?oc=5"
+"t": "K드라마 수입하고, 137억 투자…한국에 빠진 일본 기업들",
+"s": "머니투데이",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WX0JEZnV5cWNFcW9lRmZsWlo5QXZOb1pIdzJSdnBhVEdWVWwwYmlVamNRS0lOVFp6LV9LWF85WEZzTUlwWWFURUpaRC1oZkJ3UkZJanNIQ01GNFp1eTJSVWhITWNpV3NEWTRz0gFwQVVfeXFMUFpNNVNHTlJNaGQycktxOHJwd3BwcUtQcTFBZjM0YlJIMXowcmh1OUZJaEpqYVFocHhIU2c0UExYd1JlRzItNzNOLU4xbXpzTllzU2pPeC1yQ1Zhcy1BVFY5ZHBubnRQeEk1b1R6VWNBcg?oc=5"
 },
 {
-"t": "김혜경 여사 만난 G20 영부인들…“우영우 보셨죠?” K드라마로 이야기꽃",
-"s": "매일경제",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vejdOMFVBV2FFdDVzY3ZNcHE4RnNOb2lzUndXRW51c2NCb3JBM0lMTUxjM1ZudmdqVi1YMzNXX2U0WkZPRlItNjNCcUhaQkowUXFrcmV3?oc=5"
+"t": "K팝·K드라마 넘어 K게임…한류 지형 바뀐다",
+"s": "포쓰저널",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDd2h6Z3ZDdXNJcWdRal9kR2VuVVBNRGFoemdiZkw3czB5clhjVThXSDBqTjlIUmVlLTNQUWpwWTQ5TmptYy1zV05VempOb0t1T2IycmtPekZZVlhxQVk0ZHcwWkw?oc=5"
+},
+{
+"t": "[AI드라마의 역습⑩] K콘텐츠의 다음 경쟁, AI 드라마 시대의 한국",
+"s": "케이트렌디뉴스",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ld09lNDQ4ZnZMOFdVeUR2YTlxOWVfLTI5Tlk3YVAzc01MZTF2OGRuYmxpSEhmVmJNTWk2a0VYamhHa01kVTZRUS1adTRnYWZCZGROdHpoQl9vRUhKTnZwamNRQ2hQTFliUDRSYktWanc?oc=5"
 }
 ],
 "en": [
+{
+"t": "The 10 Best K-Dramas of 2026",
+"s": "Time Magazine",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNlF0N3ZQOXZOaFFsZTlyd0djTmNSOTRiN25JQkg2V21fRlRhVTJUQjJHRXdwSmtNWGtLR1E4ZDhmX0wzNk9KUGRJZzVacG1HTUM1OFVHLWlBYm5yajljTXU3UmdsbGt6Q0pZRFRmUDBBb0NjVGJDUHR3?oc=5"
+},
 {
 "t": "Q&A: Lyla Lee, Author of ‘For the Love of K-Dramas’",
 "s": "The Nerd Daily",
@@ -180,6 +186,12 @@
 "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QRUpHYnNnOV90WTlJVGhfZzZRdzA1bjhKa0hBNjZfQkRVNTAtdGxQVVl1Q2cxaE0zTVpUa1YxR3ItUjRGUVh0WnI0QV9UNmhFSm9Mc1I1Ykk?oc=5"
 },
 {
+"t": "New To K-Dramas? What To Watch On Disney+ & Hulu",
+"s": "Disney+",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54UGZKV0p2QWpDTjFhZDNRY3U4c1duVjJ1TmxtLTlyUDF6OGlLYzctZVR5SzhmdDdTU0xTLXhiYnlEUnZ6b3Z3dUlkaE1HUW5yV3hTc3lfR1dXcVdoRDYxQWdB?oc=5"
+},
+{
 "t": "The 28 best Korean shows on Netflix to watch now",
 "s": "Entertainment Weekly",
 "d": "2026-12-17",
@@ -190,18 +202,6 @@
 "s": "Hawaii Public Radio",
 "d": "2026-12-15",
 "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3hkQWwtRlhuWmpmb0ZnQ3h3cXB2WXlTeWRCSUN1WEV1ZVVnckF5M3JjQ1BJOEh4SmVDVEx0OVhST0RhV2dlSU5ZVFhHdERFWlVXUlhWaG5uLXdocTdFUDhlZTRRYW5jWEJUdUpET25TeHp5MVU4NkZlT0pyQTJRSEJvRWl6bGt4a1EwanBzRm5jaG1OMDM1ME9DT2psLVllMFJWQmFxSFpzXzlUaWE2Z3FfQjJpbjhR?oc=5"
-},
-{
-"t": "When K-drama stars become too expensive for Korean studios",
-"s": "The Korea Herald",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mcm03eUdLRFUzRVoyczI5UDNyM1NRSjNSNUVRWXY5ZW5lT3dFcFpRRlhMaVFZX2pXZjhXQ2wtUFI0cTFGZG5JbXNMT3dYWnE0MV9WdlNpbw?oc=5"
-},
-{
-"t": "New K-drama releases of the week (December 14-20): 6 new Korean dramas streaming on Netflix and more",
-"s": "GQ India",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdWpNbkRSWXFETzltMUkxbWZ5M1dxbDhvak1BYkY3aHlIZmVZQ3NZTzI1T3gzdlRvOFYxTUlydENlb1lnREF3SHgxYUZ0MGo5bmhBd214RDNzQXhUdFJsZ0pzbU1jVzJWSTJtSzhyV1JVT3B3dTBZYkxuR1ZYSlFfMkNoU2s4ZThZSV9lZGNYWDg2YTdWSmhUSGpNT2dXU29WMXVwaHYzUGtHdkl2SDExNFlxeGhkR3pBMTlZWmVRU2h2OXlXUTJ0Zw?oc=5"
 }
 ]
 },
@@ -213,12 +213,6 @@
 "s": "매일경제",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LZE1yS25PNWV4NzdrbmpJZmZELTVQQ0N3RVl6NDJ5X2h0Wmh2YU9BakFIRHFKTFI2U042VlFVcnh1N0E3eUU0ZlozYVpRQXowTG0yVw?oc=5"
-},
-{
-"t": "No dancing, please: Hongdae live clubs risk closure under outdated venue rules",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEphX3psSW56R1RwdDR2cGtLdW9sVzhQVzRyTXJadTBhQjY5dUFqS3JyaDF6N3ViRkpCajZJQ0RHaHBPNFB1WkV1MVVzRWZmS3BSa05PYlNHMkJvTHppaTgzNEhyNmEzYUNPX0hNb0ZlRmZHYUZHUGg0ak9rRjVxRld2MUc3RnMxQmhGdjZmbkNTMlFZWFJGUkVJbno4bWJCbVNPMk4zYlJ2TnpkOU8zRGw3dUt4MXJmVERlbEdzWFM1dU9z?oc=5"
 },
 {
 "t": "Swan Song to Officially Support Korean Starting Dec. 18",
@@ -233,6 +227,12 @@
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZblRJbUU2OTdLanFaVlVMY09mWmhxckt5TEZGVVUyZjV6ZFo0SDBPRldPemxac3YxeVN0TnVVMzNDbGVTc3JybW5pbGR5YjI1clo3X1ctb0ZXNFFDX3JZcElaNk1oNGx4OVBDSzZKRGY?oc=5"
 },
 {
+"t": "Samsung Electronics, SK hynix stocks dip | Outdated laws impact Hongdae's live music scene",
+"s": "Korea JoongAng Daily",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSzkyQU5ndkVjZ1B4ektydU9Wa3VvelBHQ01TeFcxaEdPOU5jak5WbnM0cHdvTDlOckgyajcxTXpwaW9KMm5rSjNlSjQ2Y1Nvc25fd2liemU5U1ZOT1lEcnFkY0wxWHhVemtpZjFqUkczck5hQXJNMzdLZUtGS0dXQ2xuQUs1Z1pCTVJJNnQyUUwzLUJRMUZfWk1odzNmbmhtTU0tRUZsS245SVN1aDZrLXBsREdHTjBZUWJqeWw2WEdQa2hXa2Mwekd5VGhzOUtPdXh2V05zU00yZw?oc=5"
+},
+{
 "t": "KALH Honors 2026 Celebrates Korean Excellence",
 "s": "The Knockturnal",
 "d": "2026-12-16",
@@ -245,38 +245,26 @@
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakZqam14UmFIR0hYY2pSZnNGeWFMSzJFdXFjeHV1TmpnNTFDT0xQYl9uN1ctRGYwVDA4LUNiVXJJV1MyTzFNcjg4dTl4S050TndBUUNwVjI4WVh1dWNCLUdta2VLNTBpQUhKTjNZU0RtNHoyVkxzSU00ODYzTTV3Vm85TUNvTXdQRFNwTklR?oc=5"
 },
 {
-"t": "[INTERVIEW] Teen composer turns 2 cultures into music, wins Global Korea Awards",
-"s": "The Korea Times",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEtPNlY1N2VLYzBOWWZWdFhhRkpxWnpjSHU5ZTNQRHVZNTBIZnZDUnlKQVVXclM1b0lUX0FGakxIUF9NZWxUa3RSdml0OTEyNTQtc2RmdnNXc1RYSXpQY0xsdXVtN3ZrSHczLUtycHBzelRqWU5VLUhESy1WNURFQ2VCQmEwWmdyQ2tZSE91MU91ZmVKS1ZMR1VpdGktTTFERDNuWmk0Mk1CV3ZfckhNb0NYYzIzNEpCTFppX01GNDDSAcYBQVVfeXFMTjAyeXZOOFNlcG5jR3hCaU1zSUVTSWtlNGN5V251WFk4MlJ1RmlIT2VfRmhDTUJpLUpKcjZYRGdBVGhoYVZWb01mSEhhVE4zWFBObkVKSmFtVFRCZGx1VmVic1F2N1UwMU9TUDFwZzZSLXhJc1lEQjVlSGNzSm50X0lrUDJWMDdNYTZOd0plWjNzVDNBcHF6R09hNnhrT2YwSllxZVA5Yl9hdXMzaHlPY0xoamdmbF9lZm5QZTNLdlhZNE5FZXJR?oc=5"
+"t": "Kakao Games hands zombie title to Devolver",
+"s": "Aju Press",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYmI2ZGlIbGo2UzRIdmh4RTZSQUVkUHNxRkYyQjhJcTBrMHZJcXM5RWRleU9jVThJellqTWNzRXQxZTA3aHNtanNvQ19RTEJrT2g5aFJPUjUwckE?oc=5"
 },
 {
-"t": "Tori Kelly, pami, James Alyn, Brkfst Blend & more announced for Indonesia’s Java Jazz Festival in May 2027",
-"s": "Bandwagon",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS3NYMTRPS3c0SFZROHBJb2FnSjEzQ0lGN1U5RXdXYU95YlVtX3RaYy1vWjA5TENUbnpaTExWNDBLRllwb1pwWGFvVTR3a3lOUTduZzB2bGg1ZU9ON3dWZjVjcC1hSDVCMDcxOTJPekpwdURNRF94ckFtcjl0bEt5bFB1RzhCZFF4R1dCbXVzM2kzVmVDcW5UMzRNTHpHbmduUTJIb2l5OERUOHNqTFl1YUF6SUYxRHRjMXFfNVhjSGJHQ1dZbmkxSmZIRFVZcW9sZ0ZN?oc=5"
+"t": "'Music transcends race': Conductors Roderick Cox, Earl Lee share 12-year bond in Goyang",
+"s": "The Korea Times",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd21Jb0h4eUphTTlDMTRjd292WWZLci1PbzZ4QWxrOFpnbVhMYktyVkI2WHFTNEYzcHQyZU1GSkVCWFRMdV9aTVA4RU94U3BFR1VGR0czdkZ5cDZLZkxlWXhpMWRjaEx0aG1keDZMdENGZ3NYOXRpbTFPdTUyeEEwZUdZT2VCS2hnOEY3WFlnSjBINGpPX0FBeW9hZmpscXBhVC1rZUZOTklPdzBwRlh2LU5UM3Z5WFhzLS1ERlJFYVN5WnZZZXJIRjQzb9IB0AFBVV95cUxOcENPdk1rZGNyUUpCTVFMbENoVFhOSndJYUNtWXZOQ3EwLVV3eWJnVkV1ZnNpYVY1OHE3NUtUMTFkbm1kalNKaE1zZFBXak1mNFVEd2xKX1VRaHFpU3lWaE9Ka0Z1YWNWRnNmdHhyczNma0JmQzlHWVVOYzd4OHJvN3JSWG5jRVdwQWlSaXdlZnFfa0JEUk5yVVRicHlOQWVIMkQyalBEWUtGeEx3NlB5MWxhWEl0WENYNFN1UUZjajNIcTA4WGp4OUVKTTNETUhM?oc=5"
 }
 ]
 },
 "food": {
 "ko": [
 {
-"t": "K-푸드+ 수출 날았다…’불닭’ 삼양식품 4년 연속 대상",
-"s": "연합뉴스TV",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDdzI2WFc2b0g5MldrQWpqUnc0VlAyWGk0V3NlSEIxbko4WVU2ZEdaTU54dTg0dnZjRnl4dndoeTh5YVlGa3BUTkRwdXgweVRGVFlWNXRqR1ZVTDJSWmVtREpCdm1CQ1U?oc=5"
-},
-{
 "t": "2026년은 명실상부 'K-푸드의 해'…수출 새 역사 쓴 기업·농가에 수출탑",
 "s": "팜인사이트",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVFVueHRCMkl2WW13ZlhsbHp3NTVyZTJxNUtwLXNzeS1nR0szTWI0R0lpTEVKOGlhNnlMNTNBN1Y2YTQ5Y09WVTVDc2NHUm05d01EX3R6UjRkMV9CdlJxaTBzZ29hUk5sRzYzNk5B?oc=5"
-},
-{
-"t": "K푸드+ 수출탑 50곳 수여…삼양식품 4년 연속 대상",
-"s": "전자신문",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZUR0bUl5dXFXSExzX201WEtLZFFxRnI2SnNfdDJUaDlvRF9STFV1Z3dhYXROcFQ4cTRyOFhwV3JYWnFfQXhna19kNjVvQQ?oc=5"
 },
 {
 "t": "캄보디아엔 분유, 폴란드엔 커피…남양유업 'K-푸드+ 수출탑' 첫 수상",
@@ -285,16 +273,16 @@
 "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qZDB3aVJXNkhKYWhudUJpY2JjSVVpa3NsNWJfLTFOZkdwcXNaQWs1dzdQUFcxdEpPVWJjUEotRUljaTBYNUxCTmRJMXdNMEdFUWxvbGxqVGhIdw?oc=5"
 },
 {
-"t": "제4회 K-푸드+ 수출탑 시상식",
+"t": "전남광주시, K-푸드산업진흥원 설립 착수",
 "s": "연합뉴스",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95RUZxakZlZUtKOTFXNmx3UElJVkhnbk83dHJhbnZqTGQtUWJ2aTk2eDVrbmJBd0NNRnBXcG9KczNpd1ZzOVhNaU9vb3B5Y2ZNcmxSdTVKb01hNzTSAWBBVV95cUxOZERFb1JOTXBhV3Y4cXQwcm9tOTF0VTFCTGd6SktLNzlfMG5ESFJCVkN2YkI2R2FCOG52S3puN2VZekh1dFgyTTZFbThyQUlTOURwRmZqMElCRXBYYmZQQWM?oc=5"
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9id1QxZEpNRHJrcGc4SmsyLUQ5cDl3emZHaWtibTZ6VC04bjVJN2hIRWN0cUI0VGZvV2RzQXlTLXROM3pRdm1HTVM5Zjg4RHpmTllGQ1E4a1c0VTTSAWBBVV95cUxNeUwyTldfcEdROFE0OElLa0dkaXZ5cVpZT25iQUR3NUdfSEpxZURLbjliSXF2UGJQWVBDZ1Z5NEYzNWtOWEt6NV9GWm1uNjVqQURKUF81enBEQ25pTVRIaDY?oc=5"
 },
 {
-"t": "K푸드 수출 잔칫상…라면 빼면 '썰렁'",
-"s": "뉴스토마토",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVk1BbVRCWVB5NTFxVGVhMU9sdF91UTVoblQzTlZOTXlRTktEck9XdWJ6S3psN1UwbFF3RFZhZURobVoxa2l1bmh1WUl2bU1SdUlNblVVTlZxMUlHM0VYMw?oc=5"
+"t": "박진선 식품산업협회장 “K푸드 글로벌 시장 확대 앞장설 것”",
+"s": "Chosunbiz",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNWtzSGFTU19tanlHQXpfVFJEamEyMm9hbDJlel91WU82d1E4cEMydjR2Uk5RSFRGMkt2a21VcWlCRVFyRVlWZ01GWndZbm5zdnhjRHlDT2luSXBVSWhjTHlNREV1ZWJiWDBpY005VFVNVGl1T3RQdG0wVGxEN3NNZmdoUmxYQdIBmgFBVV95cUxPR2N5TnE3dFNLRldYSzllWXZINnVlZ1Y2OWRFaUJ6blc1R1p6WlBURTJ3T0RrLVFtZUJpMkJvNzh6VHlQMkxoQUl4aUszWFdkQnVLTlpLSHN2WFZUTzFEZnV3TU9ldjNLeHQ0NXRZekNJV2JaenNrMEd0YUFjRm1NNkVRZHloVzFlaXNBTmNKY1JCbWtzdGFiVTl3?oc=5"
 },
 {
 "t": "[신년사] 박진선 식품산업협회장 “K-푸드의 글로벌 시장 확대 앞장서겠다\"",
@@ -303,10 +291,22 @@
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uZDFJcFV0ZjlaWjdoeWNSUHZGVVRoLTV3SmZUcmFBNUo1R1BWMVg4YWFMeTRodWxLalR3dFFfZkZtVWhDdjBKdTlza1BwRkVJVXRNZXc3eTk2bEY1VFRGV0JIY280RE5YTGEtVWxXNV8xbVZQ?oc=5"
 },
 {
-"t": "남양유업, K-푸드+ 수출탑 최우수상 수상",
-"s": "Chosunbiz",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdHFFcjNJd2tRcDU4aFVNYXdBc2JfNlNpbklEdVJLSGJXNG1LaDBWTi1TNWFpdmZqYjV6VjlNb2ZiVlFBQ2Y4aS1aZXpRbjgwbFB3VjMyaXZneUpwZDZWSDNKLVdvVmFyUXFhR2xmVlluMnROYU5iNFoxQXNYUDg5aGIyLTFLQdIBmgFBVV95cUxPcnFFM3VqUVNPOHdLam1yS2djb2ZkVGlaWjFTcDVDMDZ2YVlwUnVZVFR1eW5tX0VHWWY5c2M2aV90Ym9tUU01T1dOTG83Zm9teG55Q05xSnRQXzNQU3RqRmxsaUV4dDYxazl2b09hdG0wc0JRQVZYNjRjNnZBdlVNNVNLMVZsT0loV1NxS2I0dkFnVmFfOEhIeVVR?oc=5"
+"t": "유럽·중동 잇는 튀르키예, K-푸드 수출 전진기지로 뜬다",
+"s": "재외동포신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UamUzVlBMZ0JEUDZwOElBdUduUC1FQ1lTU003SWE0a3J5c2RhWEo3VjZ6SW43STZSazRvVm5iZmx5c3ZBaVRnaWt5M29lZFJvQm5xQUpDcU56QTVza2hndTJrdXZYcS04UkhzZg?oc=5"
+},
+{
+"t": "“새해 K-푸드 해외시장 개척·회원사 경영 지원 주력”…박진선 식품산업협회장 다짐",
+"s": "농민신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyZldMRnVqVzRhY0JpanNic19PbVVDdjJ4TjNQRnJjVWVuMWxmQnhPNEozTWVFeHBwV2Nldkl1UW1uenU4a1JoeVFmNUtWOUx5YTg1WXFlZWsxUQ?oc=5"
+},
+{
+"t": "‘K-푸드’ 유럽·중동 관문 튀르키예 MZ 사로잡아",
+"s": "식품음료신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95R0dvMTVWTXltUTZqdDlhWERTVmNBR1h6bHVkRldEekE1RHpZUjVzN3AyUDhHanVqY1VGSjc2M2ZqSGdoaFF3c3ItX1FpeXZXbmNwWWc5NXBwcmRlRXRvNVJIUGpRUU1hTEd0dXN6TQ?oc=5"
 }
 ],
 "en": [
@@ -315,6 +315,18 @@
 "s": "Condé Nast Traveler",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUhXQ3pPM1RQRTlISm1Oc2VobkhldkNTTXNBOHVlRkNUaGJMLThubXNuT0VPUzZmZzdGX3dmRkRob0ZJd0RDZG1ZWXpXbmRWLWRKYkZrd2R0VUNRWkFXLXc4bkgxd1VQWndDZlNldW4zMnRUYVg3bXlaM2RYcGx0c2Jrb3NiZXhzZXc?oc=5"
+},
+{
+"t": "Minari Express Westwood: Grab-and-go Korean shop near UCLA",
+"s": "LA Local",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm4zTE92VmhpcTE4N2s3OWJlWWtlVzBMV1VVT3c0VHF5V1gtZTBIdFYxTU85U0pqeUIwNXh5UDJKTTZaMXpSbnZqdXZieHNuZ0JJZ3R1Wkp5WG40VERoSjY0UmRsU3J3S3NlTkE4SVRORWI0T3NJejRmT3pjdTBWVTdHUlRjcE92WGU0NUlVSFc1QQ?oc=5"
+},
+{
+"t": "My Go-To Instant Meals From H Mart",
+"s": "Bon Appétit: Recipes, Cooking, Entertain",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qa3gwODNmVl9fYTFvT2taTlBtTGI1TWhwZ3o5YXpwM2ZSRTQ0aW82d0N3SkRoOVVaVGZYZmN0UTlxVFdKQVVBOHZoNTctQmZ6OGRkV3VuN29TbFFOTDdtRGFlVVA3RjNtZ0E?oc=5"
 },
 {
 "t": "Hidden inside an Olathe church, a Korean restaurant is serving comfort & community",
@@ -335,44 +347,32 @@
 "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYkxtLTB5STU2dVVWcXZGanRNSlFJWGY2QXlMTG1hcnJFT1BYUkxiamEzWnM4RFQ2czg0Qi1Uc3pLR2k4ZlRaMFc1NzZLdXZ6OHBQQUg0VWxZc0dxTGUtWTNiSmVYZ2tqYTA0Q3dQRFpnU2V6WDlnZGZnVlE2WmZxdzFUbV9SaDY5RzlSSktrZk9SYUxhbTVteDNsbVRTbXZrQXVTcFhiMnIxNDk4SlJ0cVpYVnZrNk51RGdGb25rcDFDcnhCaUZjZ2daOXYzZTVsN2VsazdieEF6eGNha2dLYQ?oc=5"
 },
 {
+"t": "How Did the Chile Cross the Globe?",
+"s": "The New York Times",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQczdEeEtLa0lqRXpmYU1mS1pVXzd3ZjhBb2w5YjF6RU9RMjI4OURyLTNCSXdUNE9VMEpkRnc1Q2FvZXlmUWROMEVSeGRWWl9GVjVSUXViVGZnN3FuVTNHZnVhUVhEM01odGdXTnZLVGh4NVlEdFpmT2FGOGk5bkJtaWJNVjVUdXM?oc=5"
+},
+{
 "t": "Gochujang-Glazed Meatballs Make These Korean Barbecue Bowls an Easy Weeknight Win",
 "s": "Food & Wine",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91bXIzRTRFY2hqQ28yV2hqd3dxbjhveGFJS1hvMy1mZnREVU50REx4RDNEbW1jS0NqcUlIbHoyT2FFTUV5NWd5LUQ0NFdkZ3gyeFlSaFE0RHZfZmVxOUlHdzc5aXdGeW8xNHJPeHVWMWw1VHREaUE?oc=5"
-},
-{
-"t": "It's the winter solstice. That means it's time for red bean porridge in South Korea.",
-"s": "The Christian Science Monitor",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSVFQcFN6RlVxSnd5V2czZDVjZVlrOXo2eVNkeExNbU9JaEhGSnZPYWF0c1Z5bno2anVoMjNTUWZ3Z09SWWZacVdRNndNdm5HSWhlb2t4U3VvLVI4c1NIM0d3cDRIcFFJb2hNWXZjZ0lBbzRHb2ZCM3VpaHBuY05qNm80ZkoxeGhBNW1haHYzRWFHeGsyWUNoUERDMElYRFE?oc=5"
-},
-{
-"t": "Beyond K-pop and instant noodles: Author explores philosophy of 'rice, soup and sides'",
-"s": "The Korea Times",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSS1qM0VlT1JBaW5QaVdlSDAxSml4T2Rnb3FMQ2VaUi1MSmRsRW11NDNla3dhakJzUVZQOGhkeXdFeWhUZ1pGWU9DZDZnRzJ3TnhHTW5zUElySlJ5dC02U3RoTmdmOFhrd2NUR0hGYzRhY3ljb2V5Rm91V2JwRk44Um5WaGxkanI0ano1aVBDcjQzWTJnLXJvaVYzVzYzQmR0VS1CSzBWMUZsYzdiU2NSWVZrbUZsb0Z3Q3AxcmowalJ5UTI1WVJWTUhteTBxcXZLRUw5cGM1QU5wQdIB3wFBVV95cUxOMDNRRFY5UE9ick4tQ3JQTTNqb09ZaVp2WWlJb251MWQydXZwemJTZ3FLeTVDaDFzSlRIMVdzSV9FMGJIbURUVzFqV1p6Zk1YWUk0eHpVcEk3di1kUHRzTnViTkF6M3JreHJFMVZtMGRGN2NneTF3UzlBYWhYcTlTUlpXV09mM3NIWEZDV1pLY0JrUVJ0aVhiWTlsLXc0ZHdkNWR5cEtZcVU2M1BKQ2ZHYm1sOW9KR2tpZXFLaXBQdElSck9kTDFSeGZCVGhJSjdGRTFvLXc0RzhIc2lUb1hV?oc=5"
-},
-{
-"t": "Two new restaurants open inside popular Louisville food hall",
-"s": "The Courier-Journal",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOWstTHNXcEZwem9OWjBNNVBlLUc3SmNDaXZldXgtdm5FLThaUFMtaFFFWVhBZ2NXWnM1by1WaXNrRnZmaW9BSmVKVDVaRHpqZ0Jwc2JIMU4zTmR4NjBPV3hIXy1ibXY3eDlUd2tYeDBOejgzcDVTWklKSWNmcXVpZkJsSUhyY0g2OUI3X1RVaU5qMmVtaTlxZTg4OU5rci1iQzhFX3NuSWlxT2Z2SkZUUVJpbm9KWU5CRFdMTXJldWJpMy1Hb2FTaFhhRUNxNGh0RS1Sam45d2JQdFZRcXpzbmtTNUZIRjBUbFJFdA?oc=5"
 }
 ]
 },
 "beauty": {
 "ko": [
 {
-"t": "[2026 결산] 수출 신기록 쓴 K뷰티 … 패션·뷰티 판 바꼈다",
-"s": "뉴데일리 경제",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMFN5QW4xNXlXd3dERkc4dy1SbloxX2JkRFlhdFBwQmNWSnU5OGtPUkNZX2Q0bTktWmVtcEdjdFlsZ1N4YnEySnFFVVR6MnVfaGdfS21CbDFrd3picGJnS21QZGNWemtXT01KNkwxLUhzOXpJdHJQeGRpTdIBgAFBVV95cUxPX1VGUHRRbktVWEU1UE9xVENxdTJVMmFGT2xiWWh2UTBWWE9NdTlXeGhYX1dmQ1BDTHNhMGZPSWdyd19Kd1R4Tl9OVWdSNzlrYmxSSVJGWVF5X1MxMDJUdzkwbW56bnNpeEZvR0MtQzBENFlsMmxOX09CcEhIUlZuSQ?oc=5"
+"t": "미래먹거리 K-뷰티…“핵심은 스킨부스터”",
+"s": "데일리메디",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84bmFDRE82LVFaNFdTODZxa2REQl9RdWg4dzJucmhmTEQ0dW5udVF6Zk40NWpmZHM1RlhMb1ZPb1Byb0RBbExxb0p3WW41QV9mYUNySnRiVlJjZ0pJT2FiWmJRYw?oc=5"
 },
 {
-"t": "식약처, 규제 외교 강화…K뷰티 글로벌 시장 확대 지원",
-"s": "팜뉴스",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMUVQRFlWRWFETmN6MFo4bXJBUWp0c1lSbjgtaGM5R2JwQ0RfZ0pmZUhvNlJTei1Wal9HbFpFNnpxTS1jRXJrX3Q3ZGFDVENKczl2cTdGZkZUaUhXZmZEUWNLNE93VFBpVGxNcQ?oc=5"
+"t": "'K뷰티 성장 사다리' 한국콜마, '2026 대한민국 소상공인대상' 종합대상 수상",
+"s": "MTN 머니투데이방송",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Uejk4aWxMZU11VTQzaFo0alNIOGVkeGlldE94LUZ6Q1dTejNrR2tVMUVWbjhGZVZ6OFIzRU0xWU9YSks0ZGZyN2ZJS1NKTFI2QTJDWXluaVJQVmFRY29V?oc=5"
 },
 {
 "t": "K-뷰티, 중국 수출 4년 만에 반등... ‘가격 포지셔닝·효능 검증’ 필요",
@@ -387,28 +387,28 @@
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZR05kaW5iLVozc1Yzakd5NzBGd1NTdldXeFUtZ1lTak5XMklLdUM5SEx1dHNCbnV0SEg1c29vWDUwanhFbmdMN185cS1KWlp4ZGRkYw?oc=5"
 },
 {
-"t": "세포라 글로벌 뷰티 축제에 K뷰티 모인다…올리브영·조선미녀 첫 참가",
+"t": "K뷰티 끌고 플랫폼 밀고…역직구 사상 첫 20억달러 돌파",
 "s": "전자신문",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pWExxQ3JfRTJRSC10ckFYQkJ4c0xOLWIwMzRlNVFxN3daVUEyaE1lMU5oUHdoUnVIVXY1Q1M0SS1DazNOTkJDbll5Z2dJUQ?oc=5"
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHNEhSUW83dm4wY3Zmem4wdFM0YW9TVm1DRUxhaFI0TFc1RDAtcE12aUp4X0RWYjRRYWNKVUZGMWVmNGlyZlpUbnB4b3pXQQ?oc=5"
 },
 {
-"t": "K뷰티, 美 쇼핑몰 일상 파고든다…올리브영 3호점 개점",
-"s": "재외동포신문",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54cXBSU0Q1aFRvWWhGS3RlSUVQX1RrRDdUTmNHcEVuZU9XdDBsX296MFZkOFpabHVUdkVUZEMxVGIzX3Jqd1VSOGRfcHQ1V3hZRzFPZTZjbWhmcXZRVTNYN3YxYjE4alJxdzNoNg?oc=5"
+"t": "LX판토스, 잘나가는 K-뷰티에 힘 싣는다…글로벌 공급망 강화",
+"s": "물류신문",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWajRaazMxSjloSUhNQ203LXZjekdhNDd1Y3lGSElscmpTYThWejN6VEJqclFaSENnRDVTQ0lWY0REY2liZDIzenBEa04wVUxWbVk0VGo4dy1DYWpMaWN6b1ROaHVLV3o3Ny13?oc=5"
 },
 {
-"t": "미 FDA 화장품 등록 146만건…K-뷰티, '등록=승인' 착각 말아야",
-"s": "헬스경향",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGc0ZrOEFuSThzZy1YYzJma3lHaGljSm5UMXhXd2w1Q2xIRGhZdm5zZXNaeUw2bE5TNnRxT3FOaG01bVN0Vk5PenBMb1FJWmJoNmlSME1DbjR0YVF5dzBkX0VGWW5aTllHRFVB?oc=5"
+"t": "엔오디(N:OD) ‘마루아’ 글로벌 K-뷰티 시장 도전",
+"s": "영농자재신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BY2p4ck5wTGlOMFF5YUZkMWJEWHRwYTFnNVJGcEs2U0s1dE9HdE9TWWhDem1rVDFEakV1UTNiZHR2MEJNTWdsSkVJSXhVSzZUVjJZZlpZejItNDdE?oc=5"
 },
 {
-"t": "'K뷰티 성장 사다리' 한국콜마, '2026 대한민국 소상공인대상' 종합대상 수상",
-"s": "MTN 머니투데이방송",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Uejk4aWxMZU11VTQzaFo0alNIOGVkeGlldE94LUZ6Q1dTejNrR2tVMUVWbjhGZVZ6OFIzRU0xWU9YSks0ZGZyN2ZJS1NKTFI2QTJDWXluaVJQVmFRY29V?oc=5"
+"t": "K-뷰티 인기에 역직구 ‘껑충’…국경 넘는 “빠른 배송”",
+"s": "KBS 뉴스",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PUVR6enZIOW8tc1NRVzdwaC1uMXB3QTRBUl9xeUdua2l1N1hOVnBYdFhpd1pUWnhNUjEtUDdVUVBMWnVFeFp5SjZpQXFQTGU3ZUV0aF9lVVYwODFpWHVvQnJiMlA2QQ?oc=5"
 }
 ],
 "en": [
@@ -417,6 +417,12 @@
 "s": "Yicai Global",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0hwalBBbmVZN2VST1U4NGxEc013RFd1VFBRcUk2SDJQNzhIZzhXVTRPRU9wVlBleVlpRWNXY04wMnQ2RU9McUlKal9RZFAtR2g0UHpNVFBMV2xZUUtza2VFUWllb1I4SWxYNDZNU212bWI1Tl8yWjdUX0ZfMkVpVWxCS2QyWlRiUjR1Z0VsMVVaVFFobjkwcXFVSFJ3M19sU1lzQWJR?oc=5"
+},
+{
+"t": "VT Cosmetics Brings K-Beauty Actives and Free Skin Analysis to NYC Pharmacies",
+"s": "Morningstar",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLWZLaDd6VDVjaklXZEZYUlpjWWRpRFdEQ2RPQ2FoelpWOUpuMmJvZ0otclZ0c1MyTy1Bc0l6UHlCNllqM3dQY2hPSEVrdWNKS0tEUkZDZnMwYXpRZVQzR21KNmYyR3JlcXdUaGVhLV80aUo3WExEVHNWZFY2N29FSGdrd3RDdV8xOXpHUFBQMUZFMW84elYya0RrQzFTb1ROY2NNTGVPOVJUQW5ValBrbl9yVXNOaXo5eTh2c3RaVnZJaERoa3J1N0M5dEp0OTlrTi0xMQ?oc=5"
 },
 {
 "t": "CJ Olive Young opens third U.S. store in Irvine, expands K-beauty presence",
@@ -431,16 +437,16 @@
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1c5cklRejJMX2pmRkpodElBT2dYOTNvTVRtbU9Mc0NJcDdEX0xzaGxfOUhjdEFwN1BwRjFKTDlyNE9JcTRkSE4zUUtHOXprR3RaNmRBZHlSLWhOZ3Frckg3MVQyYm1MZmkwbGdUN3FaTUJvTWtWYi1EWVVFTW03dkFIZDZpQTR1Y2c?oc=5"
 },
 {
+"t": "How South Korea uses regulatory diplomacy to give K-beauty a competitive edge",
+"s": "Personal Care Insights",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0IxQVhCWFB2cXJ6LWFOWFZBanpFdTVWV01MZVpHSFZnV1k0YXAtUm5MYVMzbm1hMWpkSTIwN2ctcDZhWXUwb0ZSNU9VV05weElSaEdFME1IRFczZ2tRZVhKYmd1Q0U3X1NZcnZFdV8tREdiaUdmNzFoMV9ZX0ZDcWhFV0QzLWdvRGJjRQ?oc=5"
+},
+{
 "t": "South Korea is reportedly backing a $2 billion R&D program to overtake France as the world's top cosmetics exporter",
 "s": "Latin Times",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdm1qQ1VqbklTSkdHbl9lZ01FMXQ1UHo1eVlZTEVTREd6SXRMSEZFQl9LQXVkdE5mLVo5b29WbmwxdDRsM3FtTDhHdmg0UlJqZDk4YWRTR2ctYWY3Smpua0E3RjVtSGpGTlcxYkJWTXB3VkVOYmVuMEVxak5iUnFic1hMS2ROcG1LTTlPamUyUEF2Z3ZEcFVqNmplekFkLUJtNTFvazNfRk5rejZLbWVZMHU2emZFOXlia0JrbA?oc=5"
-},
-{
-"t": "K-beauty’s global boom gets a boost as Indonesia, Vietnam and China ease regulatory barriers",
-"s": "Korea Biomedical Review",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdVFIOVBaT05oQkhXem9qRHpsN1VRWHU0RFZZX01yQ012WGlTc3FWdTkyYmdaUG1ZUTF1aTdnVFdjV2xiZGxzcU9jVEJES1pCcmVVaG5IMEtZaWpPOTJFM3BxY0x4UnJJVWFWZTNB0gFyQVVfeXFMTjZUbm5XOTNxN0ZvV0lPUmdOSVhkdHJZeEFzbU43WWhWX21KS2hLbVVDNEdKQ2FKSHFhYXpPZ1padGxCUzM5VHdyeHo4OWM4V21tcjRSdDRRTFgyem9Ib3RKbTNfWUZJNWxObWU0OWcwUWp3?oc=5"
 },
 {
 "t": "Beyond K-Beauty and J-Beauty: Leading Vietnamese Vegan Beauty Brand Cocoon Enters the U.S. Market",
@@ -453,12 +459,6 @@
 "s": "Dealroom",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem1WcC00LXg0Umk4algybXlBNW9VcmRYVlh1Um5sak5TUHFsWTJBUVVNTzdiMW5fcHJfSHBYUDQ2eXZIaEU2YUlpRk9yX3pYd18tOF93NE9raTlhbEY5UkNhS3E1aVNqbXV6dHJLWHNGa1lrZXlmWkRQSUhOd09uS2tlbU5Kb05Gd2xvMHJNODk3dw?oc=5"
-},
-{
-"t": "Las Vegas police bust fencing operation with $200K in stolen beauty products",
-"s": "KSNV",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnBhYkpnSXJhRkg1WEp6OV9jRFRhWkUtYTl1MlNPRU9ldWhkdHE1YW9VZXdRSlRDcWlvNXF6VXo5T0ZhaTlOVEJlZEtmdlBZb3NmcWl0cEhnVGVNRzBiOV9hR2FOTXJ2OFYzd3pzV283Y0ZVeVRnQ2N1VFBiT21hYy1aem1NeWJ5OU9PU3NVTVUzMWRsSUtWNGhyeGdUVzJNRjBqNnRFV3FkTHNhUHZMY1ZWTnFvbDcyVU9qMjF5VVpFUE1kLUItSjd3bWJTS2tZY0ZTMEFJampsZw?oc=5"
 }
 ]
 },
@@ -469,12 +469,6 @@
 "s": "데일리메디",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wdHdkWEhwenhCTm9Pa2o5QWw1VnJ3bTlGa0xvWlRjMzFnLXNKaF83WUpQbzlMT0c3TF92TVZhWVlPVk9DRFMyYWFGWnI4bDlVa1FlUS1PS0xjZTNvUGlYQ1NsT255OFVvTjBSYjZvNA?oc=5"
-},
-{
-"t": "[청년발언대] \"외국인 환자 200만 시대\"…K-의료관광, '지속가능 산업 생태계'로 도약해야",
-"s": "청년일보",
-"d": "2026-12-19",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRFRseEtOcU81VExPYkhKcDYyS0Qwem5MVzBmT1I1SXl2WVBUTmhkWnZTQ2FtZ1BGZkJORHppNERDbzEyTmZiYUQzRHFBZG5yNlRZNlVZYk5KLUJPRDZMU0NvRVBrSjg?oc=5"
 },
 {
 "t": "부천시, 의료관광협의체 정기회의 열고 외국인 환자 유치 전략 논의",
@@ -501,36 +495,30 @@
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52b2VDZkhLS2hUOTRlaXp0am1WbXZyU293X0QzZ1dCREcya3M4WkdZMUtRWW9BWGdwZzRuWnhQemllTXVJY2NQYW1SNENyb1hQRFlMZzI1eEx1S1pHX1lQX3JPV08?oc=5"
 },
 {
+"t": "동아대병원, 의료관광 현장 실무자 역량강화 교육",
+"s": "의학신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YN0F4Nmc5VEhzOFh3cnI3TjVwd2hJM0w0aWtNY1NPXzJlXzZZT2ZmVzlzLUcybGlzNXVnR3pvd2F1dlUwaldLVG5MWjREVE5NUTRWMWlLcTJuWkpjRWpwdmczX0lfVVBsSWc?oc=5"
+},
+{
+"t": "동아대병원, 부산 서구 의료관광특구 활성화에 힘 보탠다",
+"s": "메드월드뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rYk9tMkdKVUEzYW9UVFg3WVRtRVlZZEc2YWJmN2F0a3psdFNYNDJESS1Pc3FVcXEyS3NjdDFUUUlTN2tXdC1oY19JREdIM243eXJwS1NFVUlZU0lHSlBMa3FPcTlmc3M?oc=5"
+},
+{
 "t": "서울은 피부과, 광주·강원은 건강검진…외국인 환자 200만 시대 ‘의료지도’",
 "s": "MTN 머니투데이방송",
 "d": "2026-12-22",
 "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DR0ZaOHFncmFNakFHeGctMWtiXzNlUjhTTng0NHIwYU1tMVBPbU1oTURCdDAwc0FDdkM5RGJQOUhtSzdmOU5PZWJldFpiYXoyLUJsTlVXU0oyUERDVklN?oc=5"
-},
-{
-"t": "킵코퍼레이션, 코리아더마 2026 참가…외국인 환자 응대 솔루션 ‘킵커넥트’ 선봬",
-"s": "스타트업엔(StartupN)",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZy1jYUJTck9jd3cwQi00RlpjRllzby1DN1hMTnlPLVprNWprMnE0OXJybTB3Q3dsVG9IVWNTOXVndjhZU2Rlck9FN2lYMDhjaGVkVGRwWkV2SzRMVmF6b25hcWVhUnc10gFsQVVfeXFMTlE4cTJpRmRQaWs5RndVYUFIZlFqV0QyYXd0bDczaXVlRVd6bUFxc3dfUGY1eDJtQTVHUzd4OVZBcVNXZl9RUHplMGluOFU4YW9fNmNRVGFLR2QycjBiU014R0h2anRvRzlJN3VP?oc=5"
 }
 ],
 "en": [
-{
-"t": "Japan probes Mounjaro prescriptions amid surge in Korean medical tourism",
-"s": "Chosunbiz",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYWRNaDFEYS1IcVJiQmg4eHctRnNoXzd2dEVxUHpWRWFyZjRNXzRDYk5Ld1ppdUp4MnNHMFV5WkdnSmFIRXdWRGhEX3l1TzRVYlFzalB1VmEwMW9Ka0xHZmFCUU5OWHd0bHlTd3pCWTB1Qk1pa3BpWHNFY3FpNmFyd0NlVjRkRTFL0gGcAUFVX3lxTE0yNjRxNmNWOW5Qa2lBdE5rMGtLRy0xb2RsYXN0bFlOaFZFVVdYd2NraTNSa1hfUXBVUUtOV1dZSlAwRHNqdzJ3NVFJdW5wS193N3NleFp5bTY5c2lpNnU0NkJDR2FiYjFoRDVzT0xOWk1faDN1VkN4Tl9peW5yWnRBQ2dYUWFYdGF0N0kxbTczT2t5cVVMd3FTNzdrLQ?oc=5"
-},
 {
 "t": "From scalpels to skincare: Why S.Korea is falling out of love with obvious plastic surgery",
 "s": "KED Global",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQVVQeDQ3Wk5sblpHUHhhV3JBWmV0WmpNQmhjTy1SdXN4TWRLNGJEZnVFUXpGbVR0QWYxRllzazljbF8zMTZrZVpoRU1RRHBsWnlhV3BxT0JxNllGZ21XM3Zmbk9RRGlKN0xrdmdKUW5BVDhETXc?oc=5"
-},
-{
-"t": "Banobagi Dermatology's Dr. Jae-Yong Ban Presents Korean Thermage FLX Consensus at KOREADERMA 2026",
-"s": "St. Cloud Times",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSjdlejZVb29KOVMwcFNDUU15RWZLOFNJNzBPbkpWQnVvSk9aV0VMU2lPRjF0YktPaHJHd0VvRDRydEpiVFhZMUxrbFlaRG9mYWZpbUR5Qk1RelVNR2oySHgxM2hTbTRheEM0V0RXRkRNZEtsaEdvMlRJa0ZhaWFxV3hnYldraFB3ZzJ5QV85TDJFQjctQlprQVphdTh3Uzc5MzNTNE9IQzk0WHVCcnpNVENwaC0yTU0ydTZ0bUFiNE1UUVdkRG9Vci1BT2VOMEdJS19hQ3hPOV9TYVJVd25MdQ?oc=5"
 },
 {
 "t": "India targets Arab markets with new medical tourism platform",
@@ -545,22 +533,34 @@
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GckZQdzNIR3BjSFo0UlhiSmI1RVlYN3ZTNzY0bjBJX3ZrRTJxM2MyQUhKUHU3T3lUT1FmdDJhc0FsVXVpSmJCV2RCVUo1ZlZ6dVBGd0xwRmRGVFZqNG44STVYMnA?oc=5"
 },
 {
-"t": "UK MPs call for action on cancer-related travel insurance costs",
+"t": "Assist360 integrates ICE-Tech’s claims and medical assistance platform",
 "s": "ITIJ",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFRqaTR2X19Hb1FIU29ic0FZRzlZOEtVaXdKVFFMZ1lucERWNHdNVzIyTlRoUEpxb3VxUWRYd2RzTVhhaEVIRWItZXFnck1KckRrQ2NOYXBERllmODY0aERVYmJfdUtQQmNTTXJyXzltVERqOUZ6d2xSdVczSkNlVmtmVjVpQ2tmSnFpRW9aYjhCN0E?oc=5"
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVURiQmpDZjNzTXF2bndKa3ozYWlGeUtYRFIyR2thYlVDbHZocGd4eDNjTlNGMjVNdm85VDBiUW93NklZeGRSMFozbjBQR1QzUUNlcUtGa1NwQW5jekFMdHJITm5NSTZIQ1R3emZndkJZTW01VUhtX0dRRWl1REhqaEx0MG9wVHRDYzIwRW91eVp1MkFSanBLdVl1SHhBVzdOV0pUWg?oc=5"
 },
 {
-"t": "Tourism Data Helps South Korean Travel Firm Lift Revenue 9.1-Fold in One Month",
-"s": "매일경제",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91b21HY04wcERhRjlZSHByX0VrbVVLVWVzazdHeDZ2Yk9rRmFVUlhqQmZES2Q3cGpTZnBhOFh2NzdLSUd3NFdWb3lIUzhVY2oycVE?oc=5"
+"t": "Medytox launches Neuramis hyaluronic acid fillers in China",
+"s": "Korea Biomedical Review",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NWkVHMEV2eFptYTVkbjZ1RE9Ra0V0NG4zY29kMGNCOFl1V2lrQ0NrYXJnZzhackxwNjFzWU5BX2ctX184eXlPMnNCTFhPUmM2Yjk2SExZWkR3MThobWZmaENNc0lhQTJFQXdwdnBn0gFyQVVfeXFMT1pIZXNoNW12dVFadzg5aWtJcWFMekMydlAtOVNOc0RISU9sNHZNMUNnUm1IUndKd2JQMVQwcHF2aXBLNkhCY21FaGhDM2JpR1IzbGN3Y1ktallja3R6QU9PX0hDeEZ0aFdxWlgtc3RqYUZB?oc=5"
 },
 {
 "t": "Korean medical AI: sales networks, not approvals, separate the winners",
 "s": "K-EnterTech Hub",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQ0g0ZGVQTVJKdDVZTThFcTRUay14UjZYSXNMMVJmUUk5aUg3bzZQRVVWRmV1dDZYMkNtYzdPeTZ1ODlZbVk3QXJwQnBWYzYyLTNpR3FlT1lvaW1VaUtpcHZIaV9tOWJ2X2Q4?oc=5"
+},
+{
+"t": "Korean content agency opens Philippines center to boost market entry",
+"s": "The Korea Times",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUdoLS1hMnk3MFZoeUN3d3ExY25uV3d5bWlXNmo1TmZTRWhYeW9CUGtRNllmYVdVUUxLOG43NmtET25IYlkwbFNGMXhfTlVqY0lYdFc3X3p0dEhSbFBlUVJ1RXZleVVYOUJhUEIyQjFnOXIzeDlwTjF1Mkd1VHZKSjN4dDB3U2pGaWd5VWRpMnA2MjhIRG04cnBiOTIzd3lrdzMwSXdXZXhtRFlBOFNEb2RsbmViWXVG0gG-AUFVX3lxTE9sQl9MU1RBQUxDNUtWbEtsQk00cVZjdzZRejI5N0xjOVVsUGc4X3NIYXo3Mnh6R2ZXLTFMM1RRM2UzWHdMMDlGWGstR2l1UjZheUxRdEZNUHhGMjZueTZoUFpFNXFtd2dMVWJjNVpIOTdwMWdNcEFSMzNiNkczeXdsRnJDenhPMG1SR1Y5Y2dnNkU5di0tazRWSUpFdEY5LWxINzNFQ0dHN01fU2ZnUzBiZElaeDJLZGhHYm1aOEE?oc=5"
+},
+{
+"t": "No Warning Before It Ruptures: How Brain Aneurysm Treatment Is Evolving and Why Strategy Now Matters More",
+"s": "헬스경향",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rbHdrN3NfZDU0MGxIdjJCYzhkQlpHazZBY1E2WmtwaVN3R2tpdGh4Z3hjT1BINW14VmVEZGJlb3dXSjA1UkRNVE5GdUcwYTdnaGJRR25kdVdFTDNyemNKLUh6NUtvQ29TajRr?oc=5"
 }
 ]
 },
@@ -579,22 +579,16 @@
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwU0JjVlpYWTQ0aFNkLV9CbGJFalhUOEpKcFlHOTV5LTBscmt6a2xXZUdvYjlyRHg4cElTWVc5ZlNTNUlDdGZxMXhUZ2thNElfVW1IdEdB?oc=5"
 },
 {
-"t": "한글과 AI의 만남…세종 한글문화도시센터, 자체 제작 콘텐츠 선보여",
-"s": "대전일보",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4TkVISkxjTlNyWDlNYkIwX1plMXJTOHkzRXJGZGlLZWpYVjZwbm8zN3Z5c3dvSjdzbmRIc0dyYjV6aWlzZV9xV2FMTU8yMWJMdkgtNlFWbGhTMG9HMkx6cmV4aGk3THlVWDVoLXNZZ9IBc0FVX3lxTE9NMHJqTEhTX1dQb2hxTjloSHVjZzJJUEo0WnJOMmJVUV9rMEJSeHUwUHEtRVdCQ0wxOTlObTJvWkVybjExYWdHR0x6aHh5SWpVYUhzRWxub0VwSTRSazV5RzRDdExTRkd2NHpGTkhfbzlEcXc?oc=5"
-},
-{
-"t": "정연희 의원 \"조치원 중심 한글문화관광벨트 조성해야\" 제안",
-"s": "뉴시스",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ENzRBMW5mRDViNm1oaUxlQkYtdWY5OHVKbElWWG1VWE85RTlPTHpFZm9zajd3WklWUGZvR0FYQnEwRmtDSmdCLXp2LTJ5aVJKRm9WRk1hS2ozanM3YkhlZWFDcU81clRZaHhkM1VpeGZuUFc0QjU5UdIBeEFVX3lxTE9ENzRBMW5mRDViNm1oaUxlQkYtdWY5OHVKbElWWG1VWE85RTlPTHpFZm9zajd3WklWUGZvR0FYQnEwRmtDSmdCLXp2LTJ5aVJKRm9WRk1hS2ozanM3YkhlZWFDcU81clRZaHhkM1VpeGZuUFc0QjU5UQ?oc=5"
-},
-{
 "t": "[문화연예 플러스] \"보는 한류서 경험하는 한류로\"‥'K-컬처의 일상화'",
 "s": "MBC 뉴스",
 "d": "2026-12-15",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZXQ5NU9iMEFJSHpCVXZLT3BiY2ZlX2hGTUNqMDZzbWhWeVh6VC1MeUotb1hNM1lqbDJ5X1duRmcyYUJ3aWttYkNkQmdmNW1yNVVIQUxqRG9wRTFDbHN4bmtPNGY3V2did3lQZE95bUlORzd1cEZHY3pza9IBe0FVX3lxTFBZaXY4dlhDb1hDc3NFUHVOdHk4ZGlJQUtTeFBWYTVCdXNCR2FvZlF4bkNERjhIUTFNSnZUQnc5MFdoYnVQeE1lYmx0YkswekNLejlIMW50XzZVekc2NUp4enVjYkMtMHVFcmxkdFZLMlNfcHhtb3BXQmpFNA?oc=5"
+},
+{
+"t": "한글과 AI의 만남…세종 한글문화도시센터, 자체 제작 콘텐츠 선보여",
+"s": "대전일보",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4TkVISkxjTlNyWDlNYkIwX1plMXJTOHkzRXJGZGlLZWpYVjZwbm8zN3Z5c3dvSjdzbmRIc0dyYjV6aWlzZV9xV2FMTU8yMWJMdkgtNlFWbGhTMG9HMkx6cmV4aGk3THlVWDVoLXNZZ9IBc0FVX3lxTE9NMHJqTEhTX1dQb2hxTjloSHVjZzJJUEo0WnJOMmJVUV9rMEJSeHUwUHEtRVdCQ0wxOTlObTJvWkVybjExYWdHR0x6aHh5SWpVYUhzRWxub0VwSTRSazV5RzRDdExTRkd2NHpGTkhfbzlEcXc?oc=5"
 },
 {
 "t": "AI로 만나는 300년 전 노랫말 ‘한글문화의 새로운 변주’",
@@ -613,14 +607,20 @@
 "s": "뉴스홈(newshome)",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQdXlKQUJTcmVEY3FEM2F2c0FhMV9LaXJKTk56a1UxTWR6Z19tR0ZJTXE4S2ZGaXB1MmJjdWtSV0I2TFZFc1ZFcUV0b3pHWUFMU3pBaTBwbnZxb3ZhN2ZhLUM3VWc0bHlhREhqX25n?oc=5"
+},
+{
+"t": "세종시문화관광재단, '더한글’ 성과보고회 성료",
+"s": "뉴스밴드",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uVzBuRmk4cklxVTIwdUpIejBpU1kyMGJRR0hBXzhUYVNVbXQ3dG9zOHRBc2Q0SURzUkhHN0ItblludFRBM3VfWUJlbE85OTBRZV9mVU9lWjh2eTZhb0NaMXd3TnBESE53?oc=5"
 }
 ],
 "en": [
 {
-"t": "Foreign news media expands Hallyu coverage beyond K-pop: study",
+"t": "Nat'l Museum breaks 7M visitors, royal palaces, tombs surpass 20M",
 "s": "Korea.net",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GbXNoc1hhM05uaEZiNHo5Ykw4R1VOeklkRmk4WWc2NmtVeFZHckVZTmctNWhZT2FEVlVZS3dIOENtTlJvVGgtbkFJYjBabU9fbjNGd3B5VS0zRTNlX1c4Nlp2TUlmQ2VMV0x6bzNR?oc=5"
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YZjBOWERVS0UxdEltZHlRQ09ud004SXp2eGRDZFVNaEhwalhxazhIYnpkLXA2eXJuLS0wdV9YUHZ2LUFZRFlBY21JUFFSQXRUNlVHNjB1SVVKUGxqN29BVmg2TDJ5LXpvOUg5ZGJn?oc=5"
 },
 {
 "t": "Author Min Jin Lee Claims Military Regime Created Hallyu",
@@ -642,9 +642,9 @@
 },
 {
 "t": "In Next Korean Wave, Former Korean Regulator Samseog Ko Calls for a Korean Wave 'Made with the World'",
-"s": "The Detroit News",
+"s": "Cincinnati Enquirer",
 "d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU2pSQjBaeV81WW1FTU1TbVp6NmZnM25jSmg5dTFuR3hsemxpai16dnJvN3E5aWc5MDEwdFpRdnVkSXhDOC1laHRwdzVSdno2bjZkVEE2ZVFNR1F0OEpCRmd3TkNIbFZPVzFXbUlEWEFMREJBV2pwQ181MjhNZV8xSU1xWmRYN2dSc1Q4dHdDa2t5b2wtWk9aTUMxenFHd182UzIwVkY3LUNKdzljbF9pTlNmWjF1NXBnVmRYWHkxMUxqb1RxeTR6S0VUOWw0NUxOWVRWaXpyeG56ZXVudExRc2h5Q1pUN0lGSmc?oc=5"
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVjhPcUZheHpvYU1fdWdGTHJUeVhJeVZmNUEyUVFsaHNmN1liV3RkRzRWeVVJdURINnRZcjM3WWt4ZHFObU16ZHY1cHREWFV6ZEJsVHVpX2VVOTA2R2pVVFllTjhydHRVQmI1WDBzWllRQmNyN0Q2RHBPQ1hieVVQUmh5dDIzeGw1TnFMN0tkcUxMc0lzTE1iS1pzS3JsRlk5QmZSYWZSSExxRDU1SlVzQVppVWYtaDlET2h4dVl6aFdMaHMyaHdDWm9taXN4XzFiMlpXX2hhNGNRNWZsbE13UW11SjJQX01F?oc=5"
 },
 {
 "t": "Korean studies center wraps 4th lecture with Kyung Hee professor on hallyu's future",
@@ -653,16 +653,16 @@
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nMGJzeXlxRVJ2OU5RaXZMNGhvSFlTZ041dm9PSUJMYVduZTNKRTJaMnhJRlFCY2U3WkxZLVBsa2xNVXpzOThPendVM1hxalpET1hLb0pwdw?oc=5"
 },
 {
-"t": "Nat'l Museum breaks 7M visitors, royal palaces, tombs surpass 20M",
-"s": "Korea.net",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YZjBOWERVS0UxdEltZHlRQ09ud004SXp2eGRDZFVNaEhwalhxazhIYnpkLXA2eXJuLS0wdV9YUHZ2LUFZRFlBY21JUFFSQXRUNlVHNjB1SVVKUGxqN29BVmg2TDJ5LXpvOUg5ZGJn?oc=5"
-},
-{
 "t": "K-content helps exporters break in, yet costs stall growth",
 "s": "The Korea Times",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDJYZVNZNklUZ0VCVURQd0xyTXI4dWdzc0pWY1FpRGRhanBlcFJMckRsM29lcnI1dWxRQXU4QVhwb0hfRzRxaFRKdWgtU2JmY2MtejRFbUd5eU5MOGNxZEhtSHdGcHdLaV9SMGVJdjJoZmEwUmJzWU9YX2tJblVsVDhHeDJwcE1UUzBNYm9sTE02Z212bldWeUtrZFJIWnFoR283T3ZxYWhQZkotUWhiMkQtc0RqejDSAbwBQVVfeXFMT20wakdzWmI1NThnSU1mWllpUkpRMklVNTRQRUlYc1M3NXRxU2ktYmFoa0ZSbUIxenR1Nk1yUUdLMkRPWVVXSGJkZld0QUItb2JQTTVIMDdITTgxclBmY21PZTVDa2FjNERlTUVhZXl4M1VYWU1XajhqRXR2cjRTclhrT3BwS1dvUzdLU0wwYWhrWm40M043ZFUzeWFVYmVDYWtuZHktZlQ5Nkt5ekFqWlowcTkxVVhXV3gtUnM?oc=5"
+},
+{
+"t": "Min Jin Lee Faces Backlash in Korea Over Comments on \"Pachinko\" and \"American Hagwon\"",
+"s": "hellokpop",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkE1QlFOTENGWEYyN244bnJyYklNQzl0RGs5cUhBd1ZVSzUyS0lCSFNxM0lLVDVHd2xxVE0wVUVNVUcxd0pBNTBvUHBtU0JlUGNVNGVDTmotWXV3MlF0UHB2UHM5M2ZaaDJqZFRxZWdnNHZjbkpDYWtXaGg1Q0k5X3dxNHEtUlk3WE9sTlMya3JpVDgzbG1rVV9PcXdpWUJybVRtckIybGtWQ1hkbEw0UncxVQ?oc=5"
 }
 ]
 },
@@ -693,6 +693,18 @@
 "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiWmtWeHZyYjc3eXFlVkhBVkhkdDRGbnkzMHlWdHlORV9iNFBNYWc2eElHd2JYY2c3LVR4SVlheTNTVDFHN0NzRDhMNlJzQzhoMVVjbGtVd24wMENyQ0RVNjdSME5YeEtQZWdTWERoRGtwTE44dmow0gFmQVVfeXFMTldSRGx1MHpaYUh3RVpuQ0ptYVBseHAwRnFrYmtlVmRZdzRiR2ltX081dF9GcWlCajVwdmRDY3VDQ1FQQ1cwelgyTlNKb1VmNmFZMUVIbkhoYkFaVHZDLXZiWm5Jc3R3?oc=5"
 },
 {
+"t": "기술과 관광 다리로 잇다…한국관광공사 ‘관광 플러스테크’",
+"s": "경향신문",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdFJtTTlKNF9GMHUtbmFraWNWb0RGbWVtbGo1TWFDeVltM3VjRkItTHYyd1V4WW1DdHZrb29ldnU4MFY5YmZYelVoMGNXNFp1RDQyVVVRVk00QdIBX0FVX3lxTE5QaEtKZXRvMmktRUxUQ3BsWEF3WFdGdVkya1E5SGVlYzFHMjJhZW5Vek8zbHlRWFRPTXVCT0otQkJ0aDZwTFJsWHY2T2VWX1hMLUdVWC1SNGtxTHdDYURR?oc=5"
+},
+{
+"t": "[외국인 관광객 2000만 시대①] 숫자는 늘었는데 지갑은 얇아졌다",
+"s": "브릿지경제",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNjhwc0EwYU51V0x5LTF5NjFRQW1qQ3hzYVhwM0laRVhCbk00VVN3TkRkekNqcC1KY01iWHFrUFJPYXljY0dRM1lTQW13S2dQOHA0cTdVbkEzZw?oc=5"
+},
+{
 "t": "외국인 관광객, '한국의 밤'에 빠졌다…부산·제주 야간관광 수요 '쑥'",
 "s": "뉴스1",
 "d": "2026-12-21",
@@ -703,18 +715,6 @@
 "s": "서울경제",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5N2pvQW5FZ2ZocXlFMzN2R1E0ZXN3R1dNQlc4WHpfMnpDd3p5Q2FOQ3p4LUFrR1g1eWdlM3UzcF9aWFRLWXhsQzUxam9XTnB2LXfSAVNBVV95cUxOU1hDSnBJaXdtQjhYa2VqcUVfRHJNUlh3RXpIZS1qMnc4MUQtZjQ0bHYyaFJjQVc5QkFVZHdqMXVoOTF6V3hBdmFHRXNkR1NuZE5ZSQ?oc=5"
-},
-{
-"t": "[외국인 관광객 2000만 시대①] 숫자는 늘었는데 지갑은 얇아졌다",
-"s": "브릿지경제",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNjhwc0EwYU51V0x5LTF5NjFRQW1qQ3hzYVhwM0laRVhCbk00VVN3TkRkekNqcC1KY01iWHFrUFJPYXljY0dRM1lTQW13S2dQOHA0cTdVbkEzZw?oc=5"
-},
-{
-"t": "기술과 관광 다리로 잇다…한국관광공사 ‘관광 플러스테크’",
-"s": "경향신문",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdFJtTTlKNF9GMHUtbmFraWNWb0RGbWVtbGo1TWFDeVltM3VjRkItTHYyd1V4WW1DdHZrb29ldnU4MFY5YmZYelVoMGNXNFp1RDQyVVVRVk00QdIBX0FVX3lxTE5QaEtKZXRvMmktRUxUQ3BsWEF3WFdGdVkya1E5SGVlYzFHMjJhZW5Vek8zbHlRWFRPTXVCT0otQkJ0aDZwTFJsWHY2T2VWX1hMLUdVWC1SNGtxTHdDYURR?oc=5"
 }
 ],
 "en": [
@@ -725,16 +725,16 @@
 "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hSEFXRl90OVBJZDgzQ0ladEpqQnotVlFkMXpUWFZldU1lRDlrVXBsQVgtcERCNkNhUWlFeFJmSGRmSFNlWmozeTVpUDQxaVFtWnlhRTVnODRTRXpaSlM1YmFDTGp1TzdGVUhfdzl2SEJKdw?oc=5"
 },
 {
-"t": "Korea taps J-pop sensation CUTIE STREET to attract young Japanese tourists",
-"s": "The Korea Times",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEhHU1J4MHB2bk9zVTdHV1pzTnBVZ0o1bTZvVEtsUE15Nno5YmJZdkotSzZUcXhjLWNCVjNvU2ZBRUQ5Q3VkRzZQRURsalFKYWRqNjlsVC1ELXlzRDE1Q1c4eTBnNV9sY0hNTVFEQVBPNE5vb25SbHBXbmc5bExjUFQzSWQwaWIwOXdCSWRYRVBORWhhTTNLc2t4QnBZR0tFb0xfdmNwN0J5LUtFVldmVzJaWVp2bmpCUjlSekxJS3pJVUZ6ckdvcnlIRUHSAdIBQVVfeXFMUE1KUlBra3JYT2IxMGJienRuaXVYU2JrT3gzVDBVNmFXdjJ5VXlCQTltUnVUWFFaZjdidm5QS1czcTMyNy1MS2JiMWVmS1V4Y0Yzcmo1TnN1M3BhR1dXUEtkUTBoTHZGb2hjTll6ZnFZNk4xbjZsWDhvTFBvSUtPdW9va05VUy1KZHAwYjhESDI0YWlxQVhRZGJsVUlZb240cTdWbkxqa3ZFUzdrMkZENkgzeUVMRWZ4QzZXdXd0UGphTWFSSXRwRldhdllNZEFXcXh3?oc=5"
-},
-{
 "t": "South Korea looks to Chinese travelers to fix regional development imbalance",
 "s": "Global Times",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kUjFzVmVXcmFzelRMTEVGbDViS1FYRUhuSkNfWnBBZ2RnZDRXeEpiNEVnTzhPSUdYVE5vQ01FNjBGUG9JYXBwblFHb0Q0eHIyY2p2NDhiM1RjV01acmNfdlF3?oc=5"
+},
+{
+"t": "Korea taps J-pop sensation CUTIE STREET to attract young Japanese tourists",
+"s": "The Korea Times",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEhHU1J4MHB2bk9zVTdHV1pzTnBVZ0o1bTZvVEtsUE15Nno5YmJZdkotSzZUcXhjLWNCVjNvU2ZBRUQ5Q3VkRzZQRURsalFKYWRqNjlsVC1ELXlzRDE1Q1c4eTBnNV9sY0hNTVFEQVBPNE5vb25SbHBXbmc5bExjUFQzSWQwaWIwOXdCSWRYRVBORWhhTTNLc2t4QnBZR0tFb0xfdmNwN0J5LUtFVldmVzJaWVp2bmpCUjlSekxJS3pJVUZ6ckdvcnlIRUHSAdIBQVVfeXFMUE1KUlBra3JYT2IxMGJienRuaXVYU2JrT3gzVDBVNmFXdjJ5VXlCQTltUnVUWFFaZjdidm5QS1czcTMyNy1MS2JiMWVmS1V4Y0Yzcmo1TnN1M3BhR1dXUEtkUTBoTHZGb2hjTll6ZnFZNk4xbjZsWDhvTFBvSUtPdW9va05VUy1KZHAwYjhESDI0YWlxQVhRZGJsVUlZb240cTdWbkxqa3ZFUzdrMkZENkgzeUVMRWZ4QzZXdXd0UGphTWFSSXRwRldhdllNZEFXcXh3?oc=5"
 },
 {
 "t": "Seoul to develop regional travel packages to draw foreign tourists across country",
@@ -755,16 +755,16 @@
 "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeEtMdjUwYjkzNVU4dVBRYlN1eXRrRmpnazREa29BcmhyZ1RDMWVfTGtlWGRkdUFjTE9FdUJUZ212SFJ3OUlibXpYeTd2RzRKT1puaHRYR3RLTF80TGI3MFZwWlRDVlRMRDl6VThSdC1HX0x0dUhHSmdFSnVXaFNZMWc1NA?oc=5"
 },
 {
-"t": "Korean culture grabs international headlines beyond K-pop and K-dramas",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWkJLSHN6Rk02Q1BZUmgwZ3BVeFY1dmtBMTI3S3VpaVdhdzI3djI3WmdxR2RlVkttTmZobU1KNGFmZlk0dmF4bkZ5bVV1cXlDT0Y2ZG9rRWVXOW9XcDdEOFZfWUtBMm03WlMwcW9uWnJqLUJIMFlfYjI0V2lBZlk2UmN2YVR0TE9GLXRiejZEZ3ROcmRxLV9DR0ZYZWJoOENRU1ZnbFYyNXQteXE2VXF5WTFQVVE5UjFadnNrUlpVNA?oc=5"
-},
-{
 "t": "When K-pop idols' family businesses become tourist attractions",
 "s": "The Korea Herald",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YYlFEUFAxUlFfUnVyVVpiaEVfUHI4SV9oRFppTTZfWVVvU2lTOFFlM2g0LXF3NENLbGtvOS1wbmM5Q2lrVDIwMkNFdnF6MDBka2hjOVJFZw?oc=5"
+},
+{
+"t": "Foreign tourists seek out Seoul’s shamans in search of spirits — and perhaps a few answers",
+"s": "Korea JoongAng Daily",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZG1sNHJWQXo1eXpLT3g5NGNvekhMT3VzRVVNdVhLTGxnUGZVbTVVYko5aUdZNWNHOXBYd0RQRWRpVkhGa2ZaQldwNFpNUDFRcGFuOVRWQ1hqSEZNVE1GRDh3TDFTcjRwNFJxTWwyenZPaE53ZHl5Q19rR1N3R3VRalN2cXJQUF9xbnREMnhRRjBNVDhnNUVROTlmSlRqdUNEeTdReVBza2VuTWIxZWlYVWZYeUdmOFJMdHprQzlYd0xCT2h0UmxRSHF6RHNENFB6WF93dDhHbzI?oc=5"
 }
 ]
 },
@@ -777,28 +777,16 @@
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HYm9lVi1uS3ZrX0RFcVpYNy15TEFKQi1XeXUtOGVBUXh1QngzTFM3T1RUUEE4MTlMUGN1Mjh2b29reTlFZUpQSjR5Mzk3Vy1TWjlSQXd3?oc=5"
 },
 {
-"t": "웹툰 속 세상이 현실로! '2026 월드웹툰페스티벌' 현장",
-"s": "대한민국 정책브리핑",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Dc2dtbFRpbzZnTTc4S1VQTTJma25tbnBoZXdfWFNELUFYQnJWTDRjMXBPR3hjdkt2cURENGtFUDlGb0pYRjlwVlI2TVAxRVRTVHFKYUFVOTZxLWdZZDNGRWREdjctV2JBcUE?oc=5"
-},
-{
 "t": "[웹툰산업의 두 얼굴②] K웹툰, IP 확장으로 돌파구 찾는다…영상화·굿즈 사업의 명암",
 "s": "서울STV뉴스",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTUVRyRkhvMzZHaVN2a3NLOWxEQmwydnVVTDMxVExkd2tIZGItZHAtOGZrY3o4N0NXekJOdWE1dXotVENaVGs0Nmp1bXlfYTFfRUt2eXhrUXdQMDQtOVFGQ3JxUDdkekE?oc=5"
 },
 {
-"t": "웹툰 2.4조 시대…원작 넘어 IP 장사로 성장축 이동",
-"s": "뉴시안",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LejBZU2p6SlFSbGJ0aUZFTURNY1RmeVdDR2h5cGZUMEZIZkNhMExUWWVsaXcwOTZsY1cxdFk0RUNxbUcyOXVtWU5lUDF1d0QwQkNXSDVFODRSNmZoNFV6YUVsMGFYMlk5SV8zbg?oc=5"
-},
-{
-"t": "지난해 국내 웹툰산업 매출, 8.3% 올라 2조5000억원… IP 다각화·AI 도입",
-"s": "위키트리",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oWWo5bGhZTE95UXZDa0RCWFN3Q21zU256RDVWRjUzY18zWEpjMDBoeXdmR0NpakkyRDJFU3RhU1hkZElIcmFLb0JPTUFkQVFfMC1QSnBB?oc=5"
+"t": "웹툰엔터 IP 매출 27.5% 줄었는데 판권료는 늘었다",
+"s": "K-EnterTech Hub",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NdkZnbDgwRTBIb2ppYWppb0ZYU2xHcjFqNHJtNVZJVGRDNkwtbkZhQ01raDJFYUxlU2hrcTdEeU1rZHlpcG53RTd0eWhUVFVyZ2xLczNCU0FOSEUtMDh5MWVLMGV6RzdoUGFwVzZERG9kTTZx?oc=5"
 },
 {
 "t": "지난해 국내 웹툰산업 매출 2조4763억원…IP 활용한 2차 저작물 제작 활발",
@@ -807,16 +795,28 @@
 "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UGRRVG5WbUVQaTE2a2VOUURIUmh3ME1LZFdjdVdNVUZlQlA1N1Y2a1d3eUlFOHhfVTk5Y25PM1BqSHNUdTZXbjFTaXdMSlVLTVh3WnB3MjA3N2o4dlMyOXNfcXNVTHJ5aDRpZg?oc=5"
 },
 {
-"t": "[AI드라마의 역습⑥] 웹툰·웹소설의 영상화, IP 산업의 새로운 경쟁",
-"s": "케이트렌디뉴스",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kamF0OXh4NTVCa1RIc0NxeFRWdWticllXaDA3TGZDV05WRU1MMEFJZTVUeXNJcDlfb0tVRlA1QWw0dkFXRnpicDc3dVpLQzFyX09nTWM3b0xMTUxOWDlJNVRTeXVPY3NPYjEyb0w0emI?oc=5"
+"t": "[2027 경제정책] K-콘텐츠 지원…정책펀드 확충·AI 인프라 조성",
+"s": "연합뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdGlXS0xVbTcyTFMtcE5RVm5pdlA4XzRXX3o3UzJBWElzbzVQRDk0UW1jZzUwRk9NZ3R1VDBCMFc2clAzaENPOG5ERmVzZ3lRbV9WMEd4TVQ1T1HSAWBBVV95cUxOMHE3MXVoX3VhTWM0UmlMT3p5RmllVjEwdXZYUFJ1cTVmejFGemdubkJhdUNUQk44blRGUVVmRTBKNExTcnlTVFBsNnJFa0FsOVNfVjBRRmtfTjFUTUpPQl8?oc=5"
+},
+{
+"t": "서울시, 누적 704만 뷰 서울시 웹툰 이번엔 수달과 삵의 코믹 에피소드『웰컴 투 갓생 서울』 22일 공개",
+"s": "K-Classic News",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LcEJ6dG5uN2w0SDByR1g5OVBrQlVraXJrdFdTbzZLcGlSRTNwSW5WSnhpbmctODU5Rl80V0tpZXFVdmRhMG9XMXVSX0JxSkZVNTZ3ODRfNnJQOS1vZmtZb2pwY1YxWkU?oc=5"
 },
 {
 "t": "발효 과학의 결정체 K-장류, 신장 보호하고 뇌와 눈 건강도 지켜",
 "s": "주간동아",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TUExlVjU3QkdncGJYWTlUbDR1THdFcnR4cVZsWlZnVE1hd3pwNHplYk1xamZTZFg4YW9Mc05YRmozbGIxaDE4OUg4TTJwRU9wdFRfalk4Ti1GZjZ0eV95eExPSWhCc1Zv?oc=5"
+},
+{
+"t": "‘재혼 황후’ 디즈니+ 글로벌 흥행에 원작도 날았다…“K콘텐츠 새로운 성장 가능성 보여줘”",
+"s": "싱글리스트",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Tci1FdDhnVTZZRXZ5WG53cGZ5MFFPMkNvZlRjU2ZST0dHMWI4eXFWY0ZKV0J0SHE0OFY5Sm1felY1Tjd5eVNvQVVzeGxjRTFMbVlQQThsRkItZzdHdVJQSnpDekxrZw?oc=5"
 }
 ],
 "en": [
@@ -827,16 +827,28 @@
 "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX1JoU2RJR1VJYWZqZkRGRFhmOFNtM2ZMdkdNZ0ZUUURVZFFrQnlQMEI4d28yYmdPMDlCQW9uMURSS0RyT004WHNudk9ESWVvMFRYSkhQSFljTDFaR2lyMW9OblF2X0tCM3cwU25Odm1FUW51TUN5Znk3MkRzVXpBaHVWdGhQLXpPSXpRbVpzb1N2aDJwMHN4Z1EzV2xuZzRoQUVTUnQ1czh4UDZBYV84MkkwaEk?oc=5"
 },
 {
-"t": "Korean webtoon adaptation Portraits of Delusion gets a trailer from Disney+",
-"s": "Flickering Myth",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGdtTGlydWpnY0ZVRlM5d3VZdm1lOWlxMS1ldFhsQVNVZzd5N29XMnhEMWo4YWFYc0pVMzZQTGE3UlZ3TWtBNkJiVExCUUwyeGF5TmRMeHVhNFdhbWRjbXpwYUt6eWN6c09Lbnk1VWR0OEhMWXJTWGhrRXlTSkpXNnlkUWZ6WkxwbjkyYWxaSHE0QktKWng4U3pDTmZMcGh4M3VHR0d6akJxUQ?oc=5"
-},
-{
 "t": "Sweet Guy, A Smut Manhwa I Haven’t Heard The Name Of In Years, Is Becoming An Anime",
 "s": "Aftermath",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Md3l2bGxXb1R0YWM5dnNTamFLR29KcU5kOTZ5OWV1RnZWcXBSZXpsT0ZMYy1BMDNYd01zSll3SXlTejNYOTk0azVoaU1LUUZtTmQzeWt4UVp5Ti1qZ2RLN0ZGRDlPQzA0UnBsWDA4RnhwRlFt?oc=5"
+},
+{
+"t": "Otter and wildcat bring Seoul's policies to life in new webtoon",
+"s": "The Korea Times",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1NnTHBTTWFRcXRJcHVpRmxRMEgxTjdJUXFnY0Z1YmJOeDc0N0gwNDdBRnFnR2FxSW9OTDNOZG5VWlZmR3FrTmdUak9OaE1HZlNSbFF6c2hwOW1La09EcDdSOFlKQWNGdmluSUZrZU1waXRzMHZTNV9zYnFXRUt2Q05sVEFxTFl1Z09YUkMtQzJoV1hiN2JWVWxVMEI0WXFqTXdzYThIczQycG9zUllVeXRWRFjSAboBQVVfeXFMUGNBYVpCZll3b1VheUVxMUp1OG9XN1RkN28yZEUwTW4ya29IM2hSRUt2d2JsY2Y2cHdJRjktV3NKV3lBNkF1NmJuUW5RaDF2c25zeUxLQlRCNFV3WHVSS3BHYjV0bWhwNG9qQ3JrWHYwc2E1Rkg0M3Y5VnlBWEZKcWJlYTVvckR3QVBJejR4TGd4dUtRVXdjVXhuM3V1aldwdGdnempWY3hKNEVPaU9xQ1h4RV9EbXo0VEVB?oc=5"
+},
+{
+"t": "\"Welcome to Godsaeng Seoul\" Webtoon Uses Otter and Wildcat to Highlight City Services",
+"s": "hellokpop",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy0tZm9HT1pkaGJQUzM4RU9DNjV1TmdMcThrVUo2cHI5R2ZJSi1NXzRrRFlNVmNKeTdFUTd1RTVBNjRXbnRuQjM3cHU4ME5zZVBsRjBhdl9NNE9qZ0JpWndVbmVjQ19wZjZ4X1RZMERKTVNJamU4dWdpNzNjbjI1RlRGQkE3czZ0UWYxTTFGMUg3c3ZXS0p1R3cwNEFVM29lQWNIend6MGxZMUg4dHpIeUdod05DZw?oc=5"
+},
+{
+"t": "WEBTOON’s adaptation revenue fell 27.5%. Licensing fees went up.",
+"s": "K-EnterTech Hub",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93b3Nvd0ljenhVa3M4UlF0bkNlcTZuM01qY3g3UUl4dE9PeG1PVDZONUppZTRFQ3V6aTMxNHRHWkRfT1BzNUNBWWs0eDdaZ09nWlN0M2hwUW5ybUJodDNZVWNlNUhNQzljS0FSRW5HYTc?oc=5"
 },
 {
 "t": "Korean War Horror Webtoon Blends Occult and Thriller",
@@ -845,44 +857,32 @@
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmhsQmRRZ3lMZVhWU3hOdHh3bURuRlE3QVdsVWR2eTBpVGVocFJlZUZlZXhUQ3pWVm1DUV82aGhKRWNSQU8zXzMwd3VqN3JvU1pqVWszSGF4dmlONVZYUGgtMVZWbnlHcFlUM3dwSUZDM1oyZF83SHpuX3NSX1VjQ20yNE1sLXVKR3hwREhxWUl3cUxLQm9uZE9B?oc=5"
 },
 {
-"t": "Korea's webtoon industry revenue nears 2.5 trillion won",
-"s": "Chosunbiz",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hWnVJcGhFZ0daQWRmaUtFN2NIc2o0dlhDT0tLMjBzMXlUN1BXSGZockdrX0FqQWtPVlZGV3NwdlVZUFdwYURpUEhzd0ZPbm5LQ0otenpXM1ZZQUVmMHpCR1c2a1hhNUZrMTVPTzNLY1A0aVA5WVR4Vkxn0gGOAUFVX3lxTE5BU29Rd0c0RlhhTEZ1VVJGdS10YWVucTdtTWF0cGJZSmRmZmYxdENMd19kQzAzejZSRC1KOFpFb2NyNGFkYm15ZV91X3lZazFQNENiMVF6SExTRVdQalFXQ3gybV82ZW9FYmU4d2N3M0o0cFhtX0p6MEpOS0Vsd1pTcDEzMUluSnpaRlNIRHc?oc=5"
-},
-{
-"t": "Wattpad Is Closing Its Paid Content Program. Authors Who Want to Profit from Serials Need to Focus on Direct-to-Reader",
-"s": "Jane Friedman",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS0hZQm1PVnlUY3JvcmVUbWRrMVpqZ3BGdVRGaHJDOVYzYVVYUkRfajN6M0d6VnItNDA5V0RsVW54UU9IZHJTNjBhV3B3VXJyak8xR1JhTmE0YjlEVXhQRU9EZHp3a1RXVHp1Vm95cS1zY3R6cmJfOFFfNHdnZU1wUWIwSVlNanBsQmw2ajYyM1ZHaTZJX1VteFJXTDd0MGU1MGhHbWp3aV80NHZnLVM5dVo1Y0ZqZEk5VmFWNll5WEhsaU54NEdIZzFWRk8yWXZYWTBNOC1FTVl3V2s?oc=5"
+"t": "Not Your Typical Reincarnation Story Webtoon Gets TV Anime, Reveals First Visual and Staff",
+"s": "Anime Corner",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNajJKR1FzSjQ1eko2RnNpaVd1dlNyRTNaZ09UdjdMSG5DT3JMVnJtY3ZYbmdnVElETDd5RHR2dTFacC1sRExQdDcyM0RocHhrb3YzeGxHUzVNWUk3YTRjeFBkRFVkc0JfSHdtM2pISDFPb29UWGFmc3ZxSmMtOWpZeElLOTZldEpjZHl5anJVUFpVRU5fWnRuQ25CYlVKYVBGOTlad0ZtTG42V0cxYWdMSDBycw?oc=5"
 },
 {
 "t": "Bae Suzy, Ji Chang-wook to lead 'Men of the Harem'",
 "s": "The Korea Herald",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zWHlfRUprekkyazRoMUVwQjhSejUxZ2gyVWNzWFpEQ0t5OW5lOThDcndrTW9tMG1OazV6RVlsRmpUdHBWejFvZER2NGNzSWJBLWJSN1NnZw?oc=5"
-},
-{
-"t": "Sung Jinwoo's Son Celebrates the Holidays in New Solo Leveling Release",
-"s": "Comic Book Resources",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTmdJZENkVXJmUXVGWW50M1ZFc3UyRmZ2OFdXYTZwRU0wbzZ1Z3VXZkVLeV8yT2Y3c3YzUU4xR2ZidHR4MTFOWXFtLVFINDF2TUtGX0RlSnBnMjhPT1loVkN6S3hGMW1wakJodkVwVl9PM3ZfUG1wWEtvT3ZyZERVd0dWeVNRUQ?oc=5"
 }
 ]
 },
 "film": {
 "ko": [
 {
+"t": "‘가능한 사랑’부터 ‘오디세이’까지…2026년 최고의 영화는",
+"s": "전남일보|진일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSlpaNUFMYUJwWFpZaDlRQ0tfVm4zd2FDZFNNd0oxbFlMZ2tUa3VxOWlJc09vSUpOR3lHTTYwQzhiSlkteUJ3M1FqRnp4OEw5SzU4SGs2WXhWdHEwYy02SC1ucjhUZlQxM2Vid0JOSQ?oc=5"
+},
+{
 "t": "이창동 ‘가능한 사랑’, 평론가가 뽑은 올해 한국 영화 1위",
 "s": "이투데이",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hRVR6cXlab3BJRlVDV2dNMzFjbURFVGVGSDhyVHRWQS1MeE1HLUdNMDZXUFRBbXk0clJNT1JFNEE0ODkwWjJTdk5YQVJQTXVLcDNaMw?oc=5"
-},
-{
-"t": "해외서 더 찾는 K콘텐츠…국내 드라마 제작은 30% 줄었다",
-"s": "전남일보|진일보",
-"d": "2026-12-19",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpeWxScnpOOXRLVTQyYm1Da2prTjhRc0twVC1DV3BVYjBYWF9iLUtaZ0JVWWI4WVoyaUM2SGQ1WklEb05nSmxUeHVOT1FxWmtySWtwc2llTVhtWmd3bDhXZmRRQVFxNzZjTng4MnVQVQ?oc=5"
 },
 {
 "t": "한국영화 제작 지원 늘린다…영진위 역대 최대 사업비 확보",
@@ -903,12 +903,6 @@
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02emZ5NnAybG05c2pjWndVV0o0WWc5YzZFUVBrX3VMRUx5U1hZaHZpRXlWcnJlN3gyYnpyVjdpeHJ3ZkpwLWVwYUxXaWJ6QlptNFZOZ3NJelhQSXJDUmVzZWxFV2VDWVdLYTk4RFlR?oc=5"
 },
 {
-"t": "이동진 평론가가 고른 '2026 최고의 한국영화' 10",
-"s": "에스콰이어 코리아",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YUUhCZURRb1RCVXZrS1lrMGJSRlFXVE1NTUhfZ2VFX3JHOS1KMEFIRUt2Y0NPakxMbklSRVdwZUFReUJ4WjlzWjJjSjBJb2UyQVpHeTcycHEyUQ?oc=5"
-},
-{
 "t": "우리 모두의 연인, 전도연",
 "s": "보그 코리아 (Vogue Korea)",
 "d": "2026-12-21",
@@ -919,6 +913,12 @@
 "s": "SBS연예뉴스",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zelJaTnNmUG1LdzV3SmUzaGtBVnF0dW5fcUdpMzRfODdJZHl2XzQtSzhTbjNwUVNCTExWamVXQUZ1NzJwcXk2T2daSm9QYjNDVE91aUl5TEdRVFk2T3JkY21QMlRxdFp2TDBTUNIBbEFVX3lxTE83ZlBwMVU3VEMzVXJ1OWgtR0RQbjh5RGdpTWgzRE1za0NsWGp2ZDc1RWZxY29GVE9iOHNOWDF2aUpOWm5FSWxBaHRMbVRRcmQwZlJwbG9jcXpPdktIUUhRQ3E1Vk5RM28zOEh6TQ?oc=5"
+},
+{
+"t": "크로아티아, 영화와 미식으로 한국과 문화외교의 새로운 지평 열다",
+"s": "외교문화뉴스",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15MlZ6R1RFR0xOcUppME5UVHpNT0VBS09kTDhwcERfc0QtNVlPaFBlYTNZWmVnWnlxSlJoUGo5QWROY2x1bDNURHBqb2xZLVozaFlqbTFTQUhEMllYM1kyOVRKNzI?oc=5"
 }
 ],
 "en": [
@@ -929,22 +929,22 @@
 "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KTEFaUkpxaUhFRjRKQ255c1NtMTRoenZEbzNYY3hMTDlBNGJheGQ5d0pBYjlrTlNqc3k0NWFOWTlhdnFPT3hWRkcyRmRsUEZ5N1NQT3hyTVhqSW00Zl80djRXcw?oc=5"
 },
 {
-"t": "The 15 Best Korean Films of 2026",
-"s": "Asian Movie Pulse",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DblZNTGFaVXdxa1RVZVBiUkxiU29FSHF3bU94SUtqVDA0ako0WnAtUTZ0bkYwVWR3Y0JadGlWWUhXTXVOVTFodFIxd29zSkp1UDBUS2lrS3BDc2FUZFBldWg2WU5YWGRfNmpZai1BajV6WUxSREotaw?oc=5"
-},
-{
 "t": "'Nervous' Director Abner Pastoll Helms First Fully Korean-language Psychological Horror Movie",
 "s": "Bloody Disgusting",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVEQ4czM3Q3RIV2VoSmR6MGdwVmVQUWN2Rm1DclpZaEFjVVRWd3otVXptUnJVSXZwaFN3dFJPYXdmZGVxaDE2RkI1bHNLU3Ixd0dzVGZxUXNpdVJLcHpOdkx5THZZaHd2dHdLYmNxX25ha1FOOHVaWDF2SjU3aEJzYlB6NjJoRnljMVdDTkZqNjduc3NQdUNUcjVremlHZmc1UzRhUk1vT2Z4a1lhT1RyOENJb2xtV05GU1B0dS1JYWNTcjc4dXlyY1JBcGpCNXhVNHc?oc=5"
 },
 {
-"t": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll",
-"s": "Deadline",
+"t": "The 15 Best Korean Films of 2026",
+"s": "Asian Movie Pulse",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DblZNTGFaVXdxa1RVZVBiUkxiU29FSHF3bU94SUtqVDA0ako0WnAtUTZ0bkYwVWR3Y0JadGlWWUhXTXVOVTFodFIxd29zSkp1UDBUS2lrS3BDc2FUZFBldWg2WU5YWGRfNmpZai1BajV6WUxSREotaw?oc=5"
+},
+{
+"t": "From Here to There: Oscar-Nominated Films That Began Somewhere Else",
+"s": "Family Theater Productions",
 "d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ?oc=5"
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRzM2R1BNUGd3cjQ4MTB1WHQwODltRTNScTZiXzNGYUFKUUM1OVZlUGd6Zmw1NmlERDVmLTVPR281ZjVIUUVQeGxoYklSdVZmNlRqdWRpcDFWQmlqbjF5ekJyTGZhSVNHTEwxb9IBfEFVX3lxTE9VdUtHTV81MlFESjdtZkpLNFJQSUxNZXoxT19BcVlEY2J1TzMxSV9nSXpmMHZ4Uzk4ejVBM2hZMTFiQ2VCdE02QVJsSnByeDlDXzRuN0MtUHpOdDB3YXdKRmVORW9rQk9fUl90clRjZUVuSGI3MnZhVUM5em4?oc=5"
 },
 {
 "t": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
@@ -953,22 +953,22 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlRyU2VoMmhiYUUtZ2xRU004QmdMTUVYOEhjd1E5THNaRkl4T2tKTTN0NXlocm9QclBxQnBQbVZycGpzcEtITnlhdk9DRFFEa1MtNmRwT0M0R0N3U21WVlVHcWxuYU1iVDBmNnpkaU1XQXllNTA4YzJEZkQ5NFZCRExfWWt3RHUtdkctSEpEbzd4a2FzdHV0RUtQWlFZNlpsZWdDSEVVeGxkdHptc3RYMA?oc=5"
 },
 {
+"t": "The Road to Erasing Tops Pre-Sale Rate Among Korean Films",
+"s": "조선일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNampIUXZLeXpMMFVDdlU1UU4zeThoNzM5ck1uLXJ2NWtVN2xiTGFtVGY2UjV2TjFISUVLWVZqOUFuTXM4eW1XMVFZSzZUaTlHTlNydThkNDFyQzZ6SThPcVp5aGFsQkhubXJoQzVFTW1CRjRscUhhMDF0VWpEOXl2bDl2REI3ZVVSMnpkRGpn?oc=5"
+},
+{
+"t": "Lee Sang-Yeob, Leo Of K-Pop Group VIXX & Ki Eun-Se Lead Korean Horror Film From Abner Pastoll",
+"s": "Deadline",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb05vMHhrUkdLYkpHZU9ZYkI2dTl3WkRaWW93SGlsTlcxMFRwZjlWSm1iUEN3YUNDSTdudWN0Z2lzYXkyV0tOS0VDM3NnZzhiWjRQcUx4c1VHanV5SVhkUWRWREtiZEZLWWJyX2x5NnRwaUtEclk1SURveFd5NTBGVmxrcnlkZ0E2Snd2eG9aV1FMSl92ZkQtejBQRXNzQQ?oc=5"
+},
+{
 "t": "'Avengers: Doomsday' is out in Korea. Here's what you need to know",
 "s": "The Korea Herald",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55em1UbUktOGpkaDkxZHVuYVkwbEhEREFTZkZDX21XUlRMNXp1LWNIX3NodW94ZVlyZlpMcVBpZHlEQVVLSFpVSEFrVUM4S2lFRE1tSjhWRQ?oc=5"
-},
-{
-"t": "'Avengers: Doomsday' wins at box office but meets doom with Korean critics",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTHBJTFAwcEpSTGxfRVJoQUdTWWtHbnFHRi1kMV9SUWEtOGpzd21yQWNjUWZWdTNOVXhjcE15QWtDMGRPUk1XV0Z3dHVHaDMzUkVXZjU3a2VSSkFWMzQ2RGUtektiMXZwQ2NfVmpaQ2xia2x0bHdDOVpSVUhJWnpSdEMtaXF3UEhCRmVyUi1fTy0yTTVWYnVIMDUtREg4SHFBdFlRRmV6VG16Yk5jUW5RbWlVU2hlSGRJRkJKQWpyRGhZNHVic3VWRw?oc=5"
-},
-{
-"t": "Lujan seeks to bring Japanese and South Korean film productions back to Guam",
-"s": "Public Radio Guam",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmdiU25jYnF6WldwTlY2TGJSZmxoS21Tc2JBMzZ0MmFaZVRkSy0wQmdzZ2plMVZiaW5mNHd2aDA1VjBvVHpUUGlTSVpRcC13ZnBzY05mWUdrLUlOYWlYT1VOWlhRYjZKNGtuam9NOHlta28tOW83SGRCTnY3UXpzQlBTWkQ5SWl0c3lmMmJaRkZSRjgwRENzRWZ0Z0U5dmlVTE9Yek12ZkJObHM1VG04WWpWbUpDcnBiZVZj?oc=5"
 }
 ]
 },
@@ -979,6 +979,12 @@
 "s": "천지일보",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHU2JOQVFSQkJIb3ZENkhBUzl1OWF4alJMeElRQ20yWEpkamtVMEhGMUpJMFBxdTA5T0xoOGFFSDdZcXZnNmdpSjRHVFR5SjBBOE5FX3N0SnJTMTRjcDB0ZEJyWXI4RC05eVE?oc=5"
+},
+{
+"t": "어젯밤 지미 팰런과 10년 전 팰런을 한 채널에…삼성 무료 TV의 편성법",
+"s": "K-EnterTech Hub",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KdDJYcjhUWXo5LTI2WHM0ZE9ZTzh6enJ1U0xUQ0F1cHc1aXNwNFlMYkU4NmlkY21BV21yUDIwS3dGNkRuYzFoYUN3Rld1WXZKaDJrZWVpNXBGTTN5YWNUVlNmN21MUElVaUN5MV9B?oc=5"
 },
 {
 "t": "강원대, 라오스 동계 해외봉사단 31명 파견…예능·과학·위생 교육 진행",
@@ -999,28 +1005,22 @@
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UU0hZMWRvT3NqWUNpSDhhNEhfSS1LVUpTVVVkZ05taV8wQld1alR5d0E3V1RHZVF5bmVQQ2dYc2ptdTVWYjlKZlR2Rll1Q3JQMHNPNGZjV1NFUlhwbFVhaERYWXRjeEliVUN5UFo0Um8yM0pOREE?oc=5"
 },
 {
-"t": "[2026 결산] 씨네플레이가 뽑은 2026년 논스크립티드 시리즈 한국/해외 BEST",
-"s": "씨네플레이",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT2FsdHp4WTBYV3VyRXp1NDlTWVBkY0ZTSFNSbUJKbkctV0hKSEZqYkYwb2xrMjR3ZzhzaEhIRUowQ0VoSG1ld0RfN3JZdHFFT3VEMlgwelA3TlE?oc=5"
-},
-{
-"t": "‘나혼산’ 하차 후 3년 만 주연 복귀…0%대 시청률에도 63개국 1위 찍은 ‘한국 드라마’",
-"s": "위키트리",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50NGo0ellQc3VJZ3FxbEtWc2pVbDBsemdoZTBQVWY2MjA5Vmx6aGFMaV9iQkFzRGlwTEN6NS1UQ2UzcERCUzFGR1hVX0hfTG5wRkdoRzlR?oc=5"
-},
-{
 "t": "“남의 집에 살며 연애를?”…中 사로잡은 한국 남녀 ‘집 바꾸기’ 예능 [월드픽]",
 "s": "서울신문",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tVlBhU0lHTXZ6czJSNktMcXNEQVBNNldEdGtRSmFhaG9fVThLXzNHY28zNThrVDVqRHBLVHpLNXlja0hsN0JPN2NxRUx0X3dYcnpyRjVHV01XVWdKcEpRYkUyeWpVaXVBVDczSEtWV3VNRVJ6ZlBv?oc=5"
 },
 {
-"t": "'붉은사막' 해외 언론 언급 가장 많은 게임 꼽혀",
-"s": "m.maniareport.com",
+"t": "해외 기술유출 4년새 3.7배 급증...솜방망이 처벌에 절반은 집행유예",
+"s": "반론보도닷컴",
 "d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2azB3Smg3aV9vMGFuRXl4dDRfRjA1NThWbTI2S1lWUERBc0Vfa2xnMjJtdlh3MVlscU9xNTl3NnhNdEdBNlIxQlNkT2JlM1NpZlBlV2RVRkRJN1RNbGltWWFjOVJsRW1aVmRWLWZiVkliVlBxVzJNTThicw?oc=5"
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nM2pETU5Jd1N1aHN6U0I2bjZobm5TUW5YenpKZWw3bzFBSURBd19nTWhWOFZ3TkdxZ3FwLVdTcEtveS1Sa0J6NEk0LUVYUk1mQVNmVThMdnBxYlNZZnI2cXVZaXVNdzJPVlRtYtIBcEFVX3lxTE5UdUtzdVdDMWliQ1MwTVNaSFc4S3l4dE9Mb1VJcWM1cUJLQXk2alN4VmZTYWhGM2xQcTdVeWp6ZWFpUmlXRS0wOUlsbnNVZUNiNWZacG81cmJQVlppOElVMmRJU21PNGltS090QVUzYTA?oc=5"
+},
+{
+"t": "[2026 결산] 씨네플레이가 뽑은 2026년 논스크립티드 시리즈 한국/해외 BEST",
+"s": "씨네플레이",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT2FsdHp4WTBYV3VyRXp1NDlTWVBkY0ZTSFNSbUJKbkctV0hKSEZqYkYwb2xrMjR3ZzhzaEhIRUowQ0VoSG1ld0RfN3JZdHFFT3VEMlgwelA3TlE?oc=5"
 }
 ],
 "en": [
@@ -1029,6 +1029,18 @@
 "s": "Entertainment Weekly",
 "d": "2026-12-17",
 "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82N25MRGJEekpYTm5SQ3NVaGY2Z05rRjNCRmk0bjZha0FqUXNzUEduNWdKSzZzc3BMM1VkR3pxNWg5VjVFTDhEa3c4LWI5aE00cjJ1SzlZR0dCejJzbDQ2SQ?oc=5"
+},
+{
+"t": "The 10 Best K-Dramas of 2026",
+"s": "Time Magazine",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNlF0N3ZQOXZOaFFsZTlyd0djTmNSOTRiN25JQkg2V21fRlRhVTJUQjJHRXdwSmtNWGtLR1E4ZDhmX0wzNk9KUGRJZzVacG1HTUM1OFVHLWlBYm5yajljTXU3UmdsbGt6Q0pZRFRmUDBBb0NjVGJDUHR3?oc=5"
+},
+{
+"t": "Dracula Meets Dorian Gray In Disney+'s Upcoming Korean Fantasy Show",
+"s": "Yahoo",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjNuTXdLSWU5ZzR2cDhacU8tQjh2M2JVODhVeFA3RjdaVzYzcnp1TDdtZzlyWFhRU3dzNnI0YnEzZmQwOE1acWh1TjJBZzVyOXVLWFhCblNTd3lYRkpPQVBOZTQ5Yl9fSUY4SVNVaG1kRlVCRk8tYUl5dUJiTlVFSGdudS1qZ0RRM0tjWnFuSW5yMXJrVWd6dDR6dw?oc=5"
 },
 {
 "t": "Hulu's new series, 'Portraits of Delusion' is part period drama, part mystery, part vampire saga",
@@ -1043,50 +1055,62 @@
 "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2VFVUpzSXVVNl9JRGo3UEVCNU4xUl9FSWpTV0tWQ3BMTXVGYlpzekFIa2xPSnRvdVh4YjQxUWZlaVoydVJhLWlFWktnMmlpTHdHdmlzU294ZlRzRWF6TnBJSl9rTS1nV2NWV25zb1RVNHVRUXJIVXBUN1lqSVBtMU9iTGRwWUtJR0tqQUx5NjEyU05xbHZ6UW8tMzd1bzZwYTdDVDRJeVVQMEpVSnZPbHpEY2RCRXlnWkZPc0ZTeUZLYmpfQ2c0ME5FbE15ZUY4N2xhZnEta2ZzRmVHSV8zWNIB4AFBVV95cUxQQzM3Ui0waDdtNW1VeHMxV3F2bTFJWFgtNWtrdjNtY2FtbHAzZDJudTVBQmJ4cmRJMGo2WVVlUTRnNjkzeHBhdGtVRlNsZjlwLWVGdjQ0emk2M21ZNnZydUZLWERhc0JDeUF0VVAtcVlhNWEtVVcwVThMS1BETkRJdVNmQklEbFFEbHp0TDdFX0xJamNZVkpaSmFXQ3dfQ2RPZ1pmS19BTTJFSEJJXzJBZTRHZUI4WU84TU1zUXdqVjFLRW9MSTQyWG9MTFppRndKQzBTOGxRTG1sYUtBWUlJYg?oc=5"
 },
 {
-"t": "Dracula Meets Dorian Gray In Disney+'s Upcoming Korean Fantasy Show",
-"s": "Yahoo",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjNuTXdLSWU5ZzR2cDhacU8tQjh2M2JVODhVeFA3RjdaVzYzcnp1TDdtZzlyWFhRU3dzNnI0YnEzZmQwOE1acWh1TjJBZzVyOXVLWFhCblNTd3lYRkpPQVBOZTQ5Yl9fSUY4SVNVaG1kRlVCRk8tYUl5dUJiTlVFSGdudS1qZ0RRM0tjWnFuSW5yMXJrVWd6dDR6dw?oc=5"
-},
-{
-"t": "Lee Hye-young and Stellar Confessions Highlight Exposure Variety Show Trap",
-"s": "조선일보",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEZ2b2NzR3QwRVh3UmVRX2xzSXBBSmk1T2VwSFZpbU53WktnZ09XbnRNdC1RQkd4SG85ckw2dm9PbF9sZ25JMGExTlU4bTdnbklQVkJwR2RLWnY1ZzA0eFVUTFRuMFQ0XzZKRUFfMFJPSzN0a29Vb1dFclA1OElRS1pLLVZ0eWJkdkh2OWZ3?oc=5"
-},
-{
 "t": "From Chongqing film set to Haji Lane kitchen: Chantalle Ng makes film debut in 2026, cannot spot cameras on Korean variety show",
 "s": "联合早报",
 "d": "2026-12-15",
 "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSTd4ak92NVN0VDM4QVcxOXFrZmV0QWFFbmE4aFpQcldlQmhzTU9uR2pkdUpnV1lrMXdUdmVJeWowQVd1cTZQc1l0SVdiZzctUko0S0J5SEJycGZ5dUZlRXQ0T0pTTmtBTERLT1I2WkNKMXNHTGpFcmRDNWtwSU5mYUlWc1VENHNtamdDY1dQOE9KZm9wd1YteGpwTUNkWWhlNGdpdWtQN3dNNWIzTWFLUVA4aDhIYVM1dWV6RjBLQllCa2xaa2gxeTF3WEZuOFhYWGpuWXRyVmU?oc=5"
 },
 {
-"t": "“All It Did Was Drive Up Korean Stars’ guarantees”: Despite Global Success, the K-Drama Industry Is Crumbling into a Subcontracting Base for",
-"s": "Economy.ac",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wUFpQRmstYnlrWXFkTC1oaFhhN1cwNGpsUjFqS2kwdjdzUDZkaXJwMGh6VG5SbUpLbl96MjFNMzl2VnRXTzVOOUVDUElSZjdOdU5VcS1sNA?oc=5"
-},
-{
 "t": "Blackpink Lisa — Behind-the-Scenes Photos Revealed for US Variety Show",
 "s": "The Korea Daily",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiVVhJdVk3YmxRRzVqY1RER1pnSDJzWXFfTjVlcDRfckRUVUtDdl9nSExtamJ1aVhRbEMtZ2E0SGxLWTNzczBZRmJtU2dmMGJfQk1pOTdHT01udWsyS3FvdkgzQ2dfa3RYa3JIdUdQWTc3SnM3?oc=5"
+},
+{
+"t": "'Squid Game' Star Lee Jung-jae Teams With Ex-Alibaba Chief on China JV",
+"s": "Variety",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGNObnBpQm94MGlDUjJHU25xSXU0anVuQzBxZGlWSDlXWUdfWDVuUXJVWlJDNFFrbWttSS1CUGlET2FSUEI2eVA3Y3lIeC1uUlFoTWJmM2FqVWxuOXZWazRaVXFKV1dGUjNVMXVpY0pTOUd0cEE3SF85SHlBRDlKZ2tOOHI2ZWhQUW1SVkR6TVVHbndfXzlqZk81TUQzSXp5b24xS3BHdHVkdTQ?oc=5"
 }
 ]
 },
 "fashion": {
 "ko": [
 {
+"t": "“K-패션 짝퉁 4,470건 잡았다”",
+"s": "TIN뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAyNlBJelVheXhlRDk3cHU0OWVzLVNnYWNpLURNc2xNcmZoaV9RZ01lTS1vclBDelRDNGNFU3h2T2QwYW40?oc=5"
+},
+{
 "t": "디자인을 훔치는 시장에서 K-패션의 미래는 있는가 > 지식재산권 길라잡이/이재길",
 "s": "패션포스트",
-"d": "2026-12-20",
+"d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95TTlOaGZNaFdhRmZCQjk0YzloVWNGV1JJMnZNMzEyWjBZVTJUeHRmOTFETEZ2NzVJVWZKY2FiUGdIbVNCS2lsMm91RTR2SmdJT2ZNUkd2V20tM0ZnblJ0T3VDUWFwdk9KNUpvNjdLbkM?oc=5"
+},
+{
+"t": "한국패션협회 \"국내외 플랫폼서 K패션 위조상품 4천470건 차단\"",
+"s": "매일경제 마켓",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtVTBWRmQ1dTdaM3JmTTQ3SnVKTmYxeHlON3phbC14SGdfVDdFSWE2WU5yeklNWnJNbm9EYUI0alM2MnNZYnN3eWx6eEFXeFZUMVE?oc=5"
 },
 {
 "t": "몽골·세네갈서 먼저 러브콜…달라진 K패션 해외 진출 공식 [비크닉]",
 "s": "미주중앙일보",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FZmhzTldWVFZWY2RfTk1qYTdqeU9wdUIwaVJkS0FMUUUtQnBXWVFRXzVTMDMzM3BtRWU1TEZlYWhsU0JLbDNJbThYOGhjTzhmR0RWY21QeEw4X1BXS3AyQy1R?oc=5"
+},
+{
+"t": "K패션 글로벌 인기에 ‘짝퉁’ 기승⋯온라인 위조상품 4470건 차단",
+"s": "이투데이",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ONmhJbGFOVWJrVmF0TTZLc3FkU0FwcXZmTXFobXlERUxzdVM3UDRlcG05MVlwZFZwLTNqUTNGcDFqczJUdTNFalk3czNXX0Zldk1pTA?oc=5"
+},
+{
+"t": "[2026 패션·뷰티 10대 뉴스] 세계로 뻗은 K브랜드, 요동치는 내수시장",
+"s": "한국섬유신문",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mamswN1V0X0RXUzFONWc2RTZKbmNrQVk0ejZIY1c0eHlVYS1KajZwRmlPYV9xSVZwRTN6V3hMaGRrNlNWNkQwTVpIY1diaUI2b1ZxbkVGNTZ2eVFLbk16Z0NwQnV0ajF1?oc=5"
 },
 {
 "t": "무신사, 중국 진출 1년 만에 'K-패션' 큐레이터로…\"현지화 전략 고도화\"",
@@ -1099,30 +1123,6 @@
 "s": "시장경제신문",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsdGxBN0ltelBuQnlmZFptVEdBNEdsTkpIbGk3eTdYbUtDYXZLMzRFMEVSamRZV1N0aWVlN1pNN3JON3ljeUpKVWZZN2V6VWo1ak9tZkNCZmVreDRaTzhBR3h6OGtlUWRuNlhjU3BUc0w?oc=5"
-},
-{
-"t": "[2026 패션·뷰티 10대 뉴스] 세계로 뻗은 K브랜드, 요동치는 내수시장",
-"s": "한국섬유신문",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mamswN1V0X0RXUzFONWc2RTZKbmNrQVk0ejZIY1c0eHlVYS1KajZwRmlPYV9xSVZwRTN6V3hMaGRrNlNWNkQwTVpIY1diaUI2b1ZxbkVGNTZ2eVFLbk16Z0NwQnV0ajF1?oc=5"
-},
-{
-"t": "2027 새해, K패션 ‘옥석 가리기’ 시작된다",
-"s": "Fashion Insight",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81Vkd6MS16aDkzWUZLTlg0dTVlZWIxay1yYVlaa2RGbVRISS1jXzc1ZGswMzlpQV9aaHQ1LTNDRGthel9VeXdfSGhNTzFuVzB2X0hrSmZ3?oc=5"
-},
-{
-"t": "무신사, 中 매장 방문객 220만명 돌파…K패션 흥행 이끈다",
-"s": "아시아타임즈",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GVlZ4bzA4X0pJV0lmQ2JwU0JiTUlyQ3hncjRPbktUZkU2b3RKWHMza1ViVDl6VDBFM2thTXlWZ3lILUJhQW1wRTRnYkp3dzRvTUJMV1p5UW1FUktka1E?oc=5"
-},
-{
-"t": "CJ올리브영·무신사, '본업 경쟁력' 살려 K-뷰티·K-패션 세계화 견인",
-"s": "SR타임스",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mbGdIeGltWV83cTh0ZGxjSHc0MXg1cFRuSVNSX3RESU1TU3pDQXV5c3hfY0tqcXJhNnBHaE9zbkNHMUpSZjFlUUJ3ZHN4MHVfRDdPdVR2S0lLQ05zZEdyWnczY0dwV2_SAWtBVV95cUxQazIzeVBMdWt4REdEeGtYRE01SmlBb21rSDJBR2M2d1A1WXVJTlJIUzBvaWNYVGk1dEs3VUM5eU0xSmhlMDM3alVVS1RuMWxsdm1zLUllM0VBemdINU1zbFVSaU1iQTZDVlZ4OA?oc=5"
 }
 ],
 "en": [
@@ -1163,26 +1163,26 @@
 "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWnM5YmJfNGIzLUduNDBDUjVsWlZUMERYT3R4V0VEZWlRdG1zQmFuY25MR3ZWNmJua2lOWUVCazd1dnA1MnlhRVVmMXJTaTFJX2tnWHJBX3BqNzl1Y0VkdWRzMXV4cFd1cWhPdXBmbDZBQ2E3RkNQQVVCYVpyRzRKclNDcnNsOGR4WTRTbXpab2R5blBOUnJwZkJoNWxjNFRIeDlybUttSlNxdVpSd05FUWw3MkdMam9kNjBYc0pwVjdoc19heUJUUkdYd0R1anczeTJMc3JUM2dvTURsV1JsUUdfNE5sRktqX1HSAe8BQVVfeXFMTTZyS2hXcVdsU1g2QnZpdmhxNm9ENDJnU3NPeVJEY2FRcDYtSExUcEJNVVFWX2F0VXlrR2JMNy1xaGJ1M09RT1lMcEtvUWx5X3FhQmJEMHdGNzlBSXJkN0R5aDVBVUhwY2d4ZkJuTTlUcGExSkZKeW5iaEFuYzdOTmNUM3M1OG9rYndTQXAtczR5OTRiMmdoWVdEa0RVeWw3aUFsSU80OGptRzZNTlVXYk5KN0hQUE9mQnpqdDhZVGliTUc1Sm9TR0g2eVhacWRVc2xocm9ieThrcUUtVlhJS2xfV1EzNXJCYUdKNU9oSk0?oc=5"
 },
 {
-"t": "DDP Magazine Library, Exploring Korean and Global Design through Print: A public space dedicated to documenting and sharing design culture t",
-"s": "K-ARTNOW",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lRUNfdkZtUUJ4eURTTG4tUFVfVWQtZXBmTUcxbWcxRFo1NEFiSnpoZE9lNjRjOUttTmlTVDNObmxtdVZtYUk3Vkk0UEs1WkgyaFZCSTQ3LWl0TkE?oc=5"
+"t": "Why China Cannot Produce Those Popular Must-Have Japanese and South Korean Style Clothes?",
+"s": "36Kr",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kZGtDOFNCZnFKOE9HVVR6blhBN0ZtNEtULUF0ZEx4eFN6QUltRXVVeXZ3OTVueDFERERkOWhxUjlpYmNWVkRUakRoa29CSmJWTWdJ?oc=5"
 },
 {
-"t": "South Korean Fashion Brands Target Trail Running as Runners Leave City Streets",
-"s": "매일경제",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Vd3YwbWpCSWdHblRtSTVncHZkaDQxRE0xdGVVUEI5N01CMUNBaC1uZFQ2RF9xTHVmVTdMck5LczFLUEZUUEdiMk5MY3lnWEpxb3JZ?oc=5"
+"t": "[Day 6] K-Pop Winter Fashion 2026: Dress Like Your Favorite Idols & Where to Shop in Korea",
+"s": "Dojeon Media",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekY1NXZ5RlNYTENISzhuT2FpRlYwTElDT3pYeFBlejc5NkNsYlRqRms0Rm9VTy1ZTDg4aHdGc3VLVlhCeDNCQk9oVjI2aHF5TXpCVjJJbTh1OHpsWDh0UmlLY3BhT3VlX1lVeUllTFEyanlUaklpUUFOemVDUVQ3bFZQV0MwUVF1VnhZaDRXbTJ0LW9wUlhFVkhuSFBUU191RVdVWnlwOG9xQUR6N0VsY3lyeVFrZDVQUnc?oc=5"
 }
 ]
 },
 "game": {
 "ko": [
 {
-"t": "KeSPA 선정 e스포츠 명예의 전당에 클로저·루시드 등 25명",
+"t": "사우디 e스포츠재단 부대표 \"한국, e스포츠월드컵 생태계 핵심\"",
 "s": "연합뉴스",
 "d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oem83RGRlSExXUFQ5YjFESUEtbExmV29BdHlESkFaX3ZUXzRCZ3hFZWF1UzBnNUhSNXhDVzQ2VjFuUGk2Sklvclk2ODMySEpURTJ4VTNXS2JHM1nSAWBBVV95cUxPMXBaZ1NiclJERjlSUXRycXd4Y2lmMEZjdnBzaDBLY0ZnYW56UzNMenNHOWp3QTNKUVRlYW92U1JqU2VEUE9kelA0WVlvaFF1RERlRzA3S2VwdHhsc2JYRXU?oc=5"
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5N0Exay1wOVo4bXYxcERBM241a0h4MHc5empLVlptYnhndkZwSFdkYk1lbEJWQmswTjdpNGlEckVyQnVYc3N2UFM1MU04Yncwa3k0aFFqblVyV3PSAWBBVV95cUxPRDd4Q25sZzRGNEhnUnRFeGhUd196TlJvQkhvRm80ZnJvbXFnSjdtSVotbS1IX2VjRkdPTHdpTURJb3B6SVczTEIxZUQ5T0Ntai1JQm9XSHlhUm9qTGhpOFI?oc=5"
 },
 {
 "t": "페이커 E스포츠 대상…대한민국 빛낸 영웅 총집결",
@@ -1197,12 +1197,6 @@
 "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nWWtsLXBlSHJTTjQ3WkZsOFJidFhkLTNjNXd6cjdJa2hWclJXLWd1V2htUndqVHJNcF8tbFp6WUtweENWbUE5ODdSR3ZzNzV1WG92RHJRUXnSAVtBVV95cUxOX2gtVGNpSFo1YUp0anVKbTREQjF2WTI2VEVxZU90Y2liMWxxXzlRcUlTd2VmY1M2ejJNZk5tWWMzQ01NUTdaYnFhajBiQk5GNTcyNVoyREVHc3Z3?oc=5"
 },
 {
-"t": "한국e스포츠협회 ‘올해 e스포츠 명예의 전당 헌액식’ 가져",
-"s": "더게임스",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfQl92a1IzelNydU9BYndTeGFYWU9NR2xOUXdyRVVtMWgxRDYtcFhYSkU4LTVjOFFQWDRKaVlmeHQxSWwyTGhxTDFCRUFZMWRTbjg3SFpEaWdUZEg4UGd5R1hVb1JyMnpCLVo3eg?oc=5"
-},
-{
 "t": "한국게임미디어협회, 17일 한국게임기자클럽 e스포츠 대회 개최",
 "s": "데일리게임",
 "d": "2026-12-16",
@@ -1215,30 +1209,30 @@
 "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CNHZnRHkxendKYzdpVmtrQkNzZzNZY2hWNmhnX3I3X044SFVFZFZtbVI4aHh5VUhteTRROU96ZFpVREFjd2JYSDhRWHh3UQ?oc=5"
 },
 {
-"t": "T1, 4년 연속 올해의 e스포츠 팀상…스타즈에는 ‘페이커’ 이상혁 등 6명 선정",
-"s": "스포츠경향",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFVk9WYk5nQ1g1MmFfbmJCRU5VenRnbk4wVE12Si1yZUpwV0JlbDZVWXdSZDNNOWo1bFBhZlFDU3dKY3NIaEtPUGRpUXJoNTFaM2NuXzRybmp0YWo4dXfSAWNBVV95cUxPNUFoLVhBMFpQck1CMGFRdHo1SzJhOEZadGxRc05jOG4wRExwT1RMS1BibEdDN0NEZHZtMEtNOERYMVJFZmd6MHJ1NXZZV0NnRTZ1QnM0MWd3RTZEMWJKR09wbVU?oc=5"
+"t": "‘배그’ 보러 이스탄불에 모인 3만명…e스포츠로 키우는 국산 IP [쿠키 게임]",
+"s": "쿠키뉴스",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxeGt3UUF0WmZlQ1lDMkk2VUI4enhvdExQOXBWMzcwa1FuWkU3bi0zWmlYd2FsWk13aDFTSUVxRi1Rdm9KdjRnaDE2T1ZUek1OLWpjX2E3MkdHVlVQdW5xN2NZVQ?oc=5"
 },
 {
 "t": "작년 e스포츠 산업규모 11.8% 증가…\"지역 소비 증진 기여\"",
 "s": "연합뉴스 한민족센터",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03c1JEeHp2NnFrRXN4c2xQZ3QxMFVCVGpVVlVVYWU2OEN2OTRFUEJnRGV4SUxYN19TeTlPdEF1TW1tTXVhSXBUekNwZUtDS19hM1JFd3NtZkNTdE13N2o3ZHNWeVUtV2JhelVMaXo4WEY4T01V?oc=5"
+},
+{
+"t": "'페이커' 이상혁, 10년 만에 부활한 e스포츠 대상서 최고상 영예",
+"s": "파이낸셜신문",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLQ2x1REJCR1JBY183OXkzajdDamdPWFNScHkzQmdPS25yYVotaGc5Wll5WjBoLVZDbmthRDRCOU0tN3pvTnNRZ0FpbE1NUzFpVXUxVkRtOHpDeDZFY0VLNTNXSVJUZlBMT1NV?oc=5"
 }
 ],
 "en": [
 {
-"t": "2026 Asian Games - LoL - Viewership, Overview, Prize Pool",
+"t": "Cross Regional 2026: Korea vs. Americas - LoL - Viewership, Overview, Prize Pool",
 "s": "Esports Charts",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00Tzg4RHpQQnltSzJPZFlBWks3RGZlZG1ESGJGeVVwZ3ZwMjJJa3YtNTBiNDdpUkdVNDJORXlmVk5TN2pYU3o3bXFackhyZEVTRGRQcGhFVjVjUXhjTzk4R24wamdjTVNK?oc=5"
-},
-{
-"t": "Peter joins Trace Esports as the organization is rumoured to join LPL in 2027",
-"s": "Sheep Esports",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOV9pNWROeUxZLUVTRDZHalJCdjVHTjR1R3ZodkhmcERRSzI3QXVPc3NyZVlGRzY4SXNsZjllUGpscEg0dUE0VXZObzFnbkhwS1J6RWt4aF9sblZ3ZFNjVGlSYzl0ckRZa0dPM0ZFaHJ3T3V2OXdzc3UtSmxuaUxZYmtYMlZkcWl4TGtoT3ZXbklMVTFxMW5jamw2UTJRMTUyUjJkRVpNNzJ3VEVEMWhVdHdsTkR3U21RbGJ4WG9n?oc=5"
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xUG5TVmc4QWxJaXZqQWFkV1BNd3NOUXlaUUZvaTNwdUtNU1dKbHhjMkpVSDdNZ0lpV2RmWmt0TjFBdGVhVEI3T0tqV3VHVlNzZTJ4WXJSa3pMYzVpdzk4WnB1Snl0SlBSYmN0U2xEcG1SaU8yZFNaZkh3b2xzcXM?oc=5"
 },
 {
 "t": "2026 High1 Esports Awards: 'Faker' Wins Grand Prize",
@@ -1259,6 +1253,18 @@
 "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQl9vLURGMGE4SW9Xc00tQW1qelowQlpsQTFKNFVYTF83VkxIeFM2THJJbzhzU2hvY3BLVzdUQlE2VU83dnBfZmlXUVpwZ09iXzU0Y05TbXcwci1icEVibnFyYTBxS0hyZWkteHpzXzMxQy01MHJkS3F6cWNaMWpvT2JuSk0tdw?oc=5"
 },
 {
+"t": "South Korean government monitors Dplus KIA's financial situation",
+"s": "Sheep Esports",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenVUYk51dk5yZWxGeE9EU2tDMC0yOFI3Q1NlTmc5a3ZTM3N2ZkxXeThYelkxQkQtTVlOZHNtUm03bXhrRDVoSUx4QlBPSWM3TnVnYkxfcGJOV2t6UVpNMDRGVjN5d0NwZmg2ek9iY2dqWDlGVE5FR1YwUk12SkprNDhxUjVLYVUzRTYxc1RzSVJmZE1CbUpqcnhaWm5rWlhHRl9EZHl0WEZ5RE9Y?oc=5"
+},
+{
+"t": "Esports is a multi-trillion-won industry — so why can't teams turn a profit?",
+"s": "헤럴드경제",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43NnRDRWZNRHpRTW5XWmZVN3hTT3BHX3Y5NUhHeFl0QTlJTFIza2F3aGxrVmEzZ01weEhHemV6eDRNQVdzandjSzFOelAwUWJvR0E5d29Gbw?oc=5"
+},
+{
 "t": "Faker — Named to Esports Hall of Fame Stars for 5 Consecutive Years",
 "s": "The Korea Daily",
 "d": "2026-12-16",
@@ -1269,29 +1275,11 @@
 "s": "The Esports Advocate",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4WEJYU0dUdkMzT1ZzUlJKVHQyYk9lQUZoQTdOM1NrQWswZ0t3QUkyU1g2TWpRLWhIeVR4el9KWS1GTGxxY2ItaC04Tmdydi1GWTJkdEQwQWZabENMWEUwUXhqZjhpQXp3b08xR2h0bU01NURNV0s5Zg?oc=5"
-},
-{
-"t": "AJP Factbox: Korea's esports industry grows 11.8% to 321 bln won",
-"s": "Aju Press",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcFd0eTZ0UGNOZ0RxbkpadEdfbE1XcGFqdDc5bVRMV0xJdWFGZ3JxOGNjTmdKc1BjYmF1Y3liOFkxM3R1R2NEZjlFQlJybkZ2enJ5M3BkbkRtTDg?oc=5"
 }
 ]
 },
 "language": {
 "ko": [
-{
-"t": "“향기로 배우니 한국어가 더 재미있어요”…미얀마·베트남 등 5개국 주민 한국어 학습",
-"s": "포천일보",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hUWFUd0NiNXVBdFZlWllvd0NrM2R0TC1OWVNLNzg4eGpmT2dXTXlxRzJwczFkejk3azRDaXR1cUw3X3Y1dF9XTWRoVVp2QmtneEVXT2V0UGstZElSb1E3a1hWUXlKQQ?oc=5"
-},
-{
-"t": "포천시, 외국인주민 대상 '향기로 배우는 한국어 감정 표현' 특강 운영",
-"s": "중부시사신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRkdPOGprbUd0c05fUWxvWHdyNUp5dTBsaEZIVmNNUkY0bVg4Y3U0V1kzTzlvLWFSTmx6Z093NWxsRC1Yb25sQ3hhM1IwcS02TDNUamgwZkcxY2tWT3VSbjRQaw?oc=5"
-},
 {
 "t": "한국어로 이어가는 인천 생활…IFEZ 글로벌센터, 외국인 주민 교류의 장 마련",
 "s": "자치의정브리핑",
@@ -1299,10 +1287,16 @@
 "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBc0JsRkVQcmQ5d0d0Q20ySlhrbjZTa2toamlobjNxRDNYMDlfS2t0Zm8wOE1lb2xWRS1ZaENON3l1ODhiRURHbEJzSHhlUFVLNXlXSll3TzNwbEh0RUJv?oc=5"
 },
 {
-"t": "배우는 한국어에서 즐기는 한국 문화로… 곡성군, 외국인 주민 문화체험 지원",
-"s": "문화매일신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81b013SEttVjNjX0NQOEJEdUloQ1l2NHRrY0Q5bDQwRDNsWlY2OTdNbnpnVHRBOFpEY1kxTE1jd0NNQk1VVDhYa2Vn?oc=5"
+"t": "해외에서도 AI로 한국어 쉽게 배운다…‘모두의 한국어’ 가입 문턱 낮춰",
+"s": "포커스타임즈",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qa3ZnYXQ0YlViMEpadGN2bnQ0bjVDVzF4VHBZQkR1LUZiRnBINm9KR01veTkyMTI1X2dYZjh0QklsMGxWNTNvbTBhZUJWTmFKajhyRGlyRW4?oc=5"
+},
+{
+"t": "교육부, 누구나 쉽고 편리하게 한국어를 배워요! `모두의 한국어` 전면 개방",
+"s": "뉴스체인지",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtMUR5ZmxPaVBpdlljUzJ6NjY3azdLMXdrSVppUkFiU0tkUHlTZ2lCUVdtZkVPRGFVYmhaQXFWc21FZXlWRWEzR2pyZw?oc=5"
 },
 {
 "t": "인천경제청, 한국어로 하나 된 외국인 주민들...글로벌센터 송년행사 개최",
@@ -1311,22 +1305,28 @@
 "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uMUV0dDRRMk1GMV9qcWhWTkFVUzVacjNuYXZvWmc3ZkpVdXFWbUNuRTFMTlBHYy1WZHBKcUxxQWR4cEhzUzU4NE43Ym1xbFF6R0h2VXdyWktFQdIBWEFVX3lxTFBMWDJWNXk4RndyVTVHVUxLMjNLdk1GYWJlYU11cUI3SlBsYy16cjg3T1JqOFE1QTlNZnNKZVM4dXRFZTBUcC1ZaWpyaldINVd6Y1Q4R1M1aTc?oc=5"
 },
 {
-"t": "(갤러리)\"한국어 감정 표현을 배울 수 있어 인기 짱입니다\"",
-"s": "일간경인",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VTTBCSHpFaHdwNnZUV0txQ3VfZTh6VURQZENaYUUxSUZ3czc5cmpjRGlsRl95NG5iWm1KQ3djLU1ZS3Bq?oc=5"
-},
-{
-"t": "포천시, 외국인주민 대상 ‘향기로 배우는 한국어 감정 표현’ 특강 운영",
-"s": "웹이코노미",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE55dGJUY3pFcFloV0dCaWNlcGw1eDZtMFdTZHc4ZHJfSVhkTmFibk5pc21yV0hCOXVpM3VCMWZNX0Fib2k1MWdBNlRCNExybkVGTVR5TW9wZ2t5anp6aDNIQVBFQk5aOTd5RkdFNUNFWHNRZw?oc=5"
-},
-{
 "t": "[김투PICK] 세계 이주민의 날…한국어를 배우는 이웃에게 김포는 15개 언어로 답한다 : 네이버 블로그",
 "s": "Naver Blog",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzNlWDZtb1Q3QnJMRzFVdDV2V2daLWNXQWk2aWt2cUZaU3BLblp2VHRWUGI5WEh5RjZiUDdzNUlCRloxNkllOUZYenJrSkdzNXNyMXhBVnMybkNNVndJcERqODl2YmJ3VktaN21SdGNwQ3pmTERsSnZhS1dJRnVvWDdyYlQ3ZDZEVDNzSk9pZ0tPUQ?oc=5"
+},
+{
+"t": "영산성지고, 외국인 유학생 연세대학교 글로벌인재학부 합격, 세계를 잇는 글로벌 인재로의 첫걸음",
+"s": "전남교육통",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOV09JX0JuVkUzOUtfWVl5T2ZMUnBTMXlnamw2TUtzb3BSaUVhZ042dC15M1dZUVJmVWtoY3JRWTBfOFVxOC1wQWR3NE9IVjhUXzhzWm5Tek95amxMdXhJTzExNDZzWjcx?oc=5"
+},
+{
+"t": "안성시 하반기 찾아가는 평생학습 마무리··15개 동아리 167명 참여",
+"s": "안성뉴스",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPLS10SFVucE1CUnhrZjlMelZvQlBPbWRsel9JSjNqOGpwbWs5SWV2Sm1vWlZOTmdkaEV5RHpneVdZc0NObG5xQkt0Sm5TTHZab1RuVEQzbDdDTERIVXFObHZ6ZmlIQQ?oc=5"
+},
+{
+"t": "[신간] 다니엘의 하루로 배우는 비즈니스 한국어…김성지·김이슬 『Business Korean』",
+"s": "한국투데이",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WLUhKWkJPTDRZc2cyd0xRWldyZWNmVWhTMHdXMTd5OEZlMmxlcjZIX0tDWUJTc0gyZGZzcV92VXV1bnJidE5pT0ROMjhoWmhPZ2NHNDR2blFJVk9BaHhVaFdoN3FFbkxJT3c?oc=5"
 }
 ],
 "en": [
@@ -1337,10 +1337,22 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2dQOFA4Y3JmQU5aWENaSFFUUkZSMzl2bWhUR3B4UVRTVXBOWUYwR0hmV1FjeUhVaC12MlVWbnAzZnVKOGk3Q0kwcEtIbEdyUmgybjdES2VFYkl5S1Zwc3A1TGJFMGluODlnNG91bUxkV0ZZOHBFaFRhWHA5bk1hb0tDb3I3U083ejVOdlFWRkcxNVhDemZ3?oc=5"
 },
 {
+"t": "Beyond the Passport Stamp",
+"s": "American University",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjY5VnFJN2RoQ2Q1WjlzMm93bjBVLVpfOG9UODMxUlZRZ2RmMjk1bG5oX0ZZRjMzakZPU2RFLVNtcWE0eE1kakE5VFZ3OU1mWnlhaFNpQVNITkNiWFg2S0N6QlhGaEgzQlQ0S1VR?oc=5"
+},
+{
 "t": "Want to learn Japanese, Korean? UP Diliman opens language classes to public",
 "s": "ABS-CBN",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDNQTE5kazNfRDdrTng3U09sVFY2Q00yQlpPZm9ZVWJveGY1b3Q0VGtJaWpxaFpEc0thNDJZQnZnWmJYb2k0bERVZTA3YXRlc3lRaGRTUmJ2WUFXRl82S3lUYzhXS1RIZ2tPOWRmMHN2Q3U1Yzctc3pLRHRWUkxnLVFCbW9wMWNrME1QUnFhVUpxWFlxOVdLR3JoLU1iVllBUTdNM2NZOVBCVEJMWlJSUllzNXdyb084OVU4QktwRUtwcDA?oc=5"
+},
+{
+"t": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+"s": "CBS17.com",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnEwd2ZlSXd1RHZmWWVFVWVqUGhfTDc5WjNmZU5HQTQ1cTRzMl9FeGFXVWc3cTBucEF2TjZNc2M2MlBaZnFmVHo5amstYW9ucFJ4c2E3WXlRR3N6UUJWaFk0V1NxOVBsOERBemhlS3ZoMDBmSmt6U1d0eUpxMmZlSk4zZEVLdi1YVnBVRG1CRDN6WWhoTk9hRTRzQzAzclM2cjRSV1dUWFdhSGJT0gGyAUFVX3lxTFBkeGJOd0VEaktmSk5oN1VtM2YtYUU3dEd4NFpFaGNUX3RfYW8tTGZXanVZRzBZNGx0bDlDV0pXaVpLQS1GN2prOTBBQlhBNkh6eTUxTk10NFVvT2NQNXlRVGM4QUxXM2h4bVRrWm9hbTNtMmRWTUZMaTlCZWthWDBnY2NleGg3OFRhOGFRcng5cVZPY0tUSExqNzJ6Sk5nVUFvSlV5X0RhenFoUjl5Y3RlbXc?oc=5"
 },
 {
 "t": "Why struggle still matters in an age of AI-driven convenience",
@@ -1355,12 +1367,6 @@
 "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWRxVklXUl9MTjlveUFKeE85RUM3UHNmeHo1Tk4zSlhySUh3YUFHamFjNU1mcTlVV094dkh5bW5Cd1lhZi1aS2VXbms5RVBraXF0QnNUZmgzOTdLTGo2NEx0ODE3Y3pTdnlZdU0wX0ZDbU9Qa0pYYW9rWXhuTWJuT1BMcmpGckdPc3c?oc=5"
 },
 {
-"t": "Kim Jong-Un",
-"s": "Britannica",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNlJrQnJNOF9Nd3FoeVA0ekRKVFpJMUhHVnA5NDdSU3NVSk5hZFJQQWZOVmRlMWdZMHpNQ2dPaUd2Uk9UOFV1cUhKZnpSRGJyZnliaVFjTzlmSkFWYlE?oc=5"
-},
-{
 "t": "First Lady Kim Hye-kyung Praises Peruvian Youths' Korean Skills",
 "s": "Seoul Economic Daily",
 "d": "2026-12-17",
@@ -1371,12 +1377,6 @@
 "s": "The Korea Daily",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBcjJDeUwtNkh0YWNjazQ3UzZqaTJiN2Q0amN5c1hYVUVNOENFOVpGT0NxYXV1bzhxazg3YlZVSGJtNkwtd2Yxb0pnc2ZkSXN6aTJQam43MGVQNGpWbnV4RXRrMlZfWS1kN1VB?oc=5"
-},
-{
-"t": "Resume-Matcher and gensim Lead 100 Open Source Embedding Tools Ranked by GitHub Stars",
-"s": "HackerNoon",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEcweEhScEl2NTNsdDlGM25NSXVEX09ENGtRd2dTUWhBa19IZkhWb0tkb3o1Tzl4YS1yQ1ZubjhlTWs4b3h5c3pBLXdPblJJZXRpTDVxbkhxemVrV0NGT0phczJPSjA0MXFUQWdxVWFnRlNMNzRYSnRtaHM4M0hrVmhVT1hwRXlvcHZ0bE85YnNuYVM2YUQ1TFY0S3p0MWVEQTlNZGd6LWQ0QlJD?oc=5"
 }
 ]
 },
@@ -1389,34 +1389,16 @@
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnVnROY0xkRC12RTdwOXQwbTZmeXZqRGt0cnJuQ05mbXlVZUR3Vzdjc3dKLW1KZndnUXRKSnhYNlZteFpoZmpZcVNSVjNKN0JIdUNNOGdB?oc=5"
 },
 {
-"t": "인공지능 시대, 한국문학과 콘텐츠 번역의 미래를 논하다",
-"s": "서울Pn",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxeEN5TWZycl9sbzlwT2JTLVZScW44M0hXZGpLTDR0WmphcThwWFdxSzNjclJmMVVEaDlieHp3TUJGYW5RYWYxbERxVVJlanNvWG5JZTQzSnQya283UVhvWFA4ZGVzN1J1S0dBaVRnMGxXOWc1bEh6WGJKQQ?oc=5"
-},
-{
 "t": "“100년 뒤에도 한국문학을 대표할 소설”…한강 ‘소년이 온다’ 21세기 최고의 한국소설에",
 "s": "경향신문",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4NHA1WjJJSXRIRGxXRUVidDV5QmZZcDNId1JPdmVGZW10UE9leTh2MmQtek41Z19tY1lmOFZveDY1MVluVFNSSWdFbC1HRHdmb2xkZGpUTVBQZ9IBX0FVX3lxTE5STko0Vks2RkNiRDA2MkdEMjN5ZFRESlAtQURtTnpSV3g0Rkl6TjVpY1lQN004N1ZCdThoR2w1TG8xN1ExQzlsMWVuME9NUzNNTVhOeTItMFRxXzh1UlJB?oc=5"
 },
 {
-"t": "베트남어 번역가들이 한국번역상에서 수상의 영예를 안았습니다.",
-"s": "Vietnam.vn",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUFIMFJaMDBzTTY1UEEwUVFuZmQ5NXNJM1NLMmVDbFF1UVZzZVg0bnBxZUdjZ2ZUTk1LUG1IemU2N0ZQYWJ0Tk9ZeDFZTVd3cWVQQjdEZ3pURkluTnF4RjFDTVNxalBNdnFqWm9rT205Njc5aG1pckR6QzdZTGZpOS1ZNFA3c2FNYlZXTUZ3YW9Hem8yVklXNmJR?oc=5"
-},
-{
 "t": "[단독]영어로, 그리고 다시 한국어로… 내 詩를 번역한 나의 ‘쌍둥이’",
 "s": "동아일보",
 "d": "2026-12-17",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SX3VnMXV0a25GeU1sNWJ4R2gzZkJnUUxkWnpMWTVqWXBPdHJWcWNyM0lXLXZaYTV0ZWZ3VDdQLWU4WUdsUVRkZ0xJSkgxcER1X29nMG5STjhsZVdtQjhrbktGbTVfSU5OVkFlMUtHR1dBb3pYdWfSAWZBVV95cUxNOHBOajJiQzBwd3NGaFBsaHZKbHd4bmg3dUlabTNKQ2thVzdrVmxYWEw1cXkxc3FpWXF6SXlwbGN3bzB4LXZqMzQ0Z2N2VjVWYzY5NzFZTnZZWDh5TGNnVXBhVi0tU1E?oc=5"
-},
-{
-"t": "『오뇌의 무도』 다시 읽기 ― 중역과 한국근대시의 기원",
-"s": "대학지성 In&Out",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMFR0cVpyTXkwc05XRWd6dmtZekJOWk12T09JcUpzTElHczVZbDhTMTVHUjJ6N201SkFfbXNlNnp0b1R0eUpPY1hlTHA4eUtHZ0NEMVNsZlRyQnhSc29qZzFqZ3EzdDg?oc=5"
 },
 {
 "t": "[2026 국내 3대 문학뉴스 ①] 한강, 한국 소설 최초 전미도서비평가협회상 수상",
@@ -1429,6 +1411,24 @@
 "s": "매일일보",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jVHROMk5uMXJwR0NIdi1SaHJsMkpLYjduLTdTVXZzaUZkT3RyeHFFdm5BZ2lOTVRQem85bmhUUnZoV3A3c1Z6elBaRnkxNE9nODc5QzBhcFBZbmFOU3lsZXJ5TEc?oc=5"
+},
+{
+"t": "지난해 문화예술 활동 3.6%↑…창작 초연은 5.8%↓",
+"s": "뉴시스",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NMFg3cWRUcUFaSkVpbE5hM01TNXpybW1FakkycW5KLWJQa3ZjRmEzbFFoQXQ0cldJYVpOa1dyN2daWjlmVW5fUXpYSHB5STlMZE10NjBDN0NxZ1JzVWgxdU9KdEU1OHU0ekMwT3NJdTRkQ3ItUzRsWdIBeEFVX3lxTE9NMFg3cWRUcUFaSkVpbE5hM01TNXpybW1FakkycW5KLWJQa3ZjRmEzbFFoQXQ0cldJYVpOa1dyN2daWjlmVW5fUXpYSHB5STlMZE10NjBDN0NxZ1JzVWgxdU9KdEU1OHU0ekMwT3NJdTRkQ3ItUzRsWQ?oc=5"
+},
+{
+"t": "차트 1위 곡에 전투 장면까지…문화계 덮친 AI 파도",
+"s": "연합뉴스",
+"d": "2026-12-19",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56MV9Dc0I4bGMybTkxU3ZpMi1MXzg3SDBFeWV2T3FvWnkzMmpwVTNBREZkdnNjbUJDd09NZG85TE1qd1BMTkFLZUtNWEs0aXdwRDBVMGRSS0FqZDDSAWBBVV95cUxQN2puM2NiZFVtTWhPQjBiZ0ZuN3JKd1Q3WEJmWENGVERtYk52Ul94dkVBVGpvZ2I4amtuTE9FalQ1dVZ2T05lcDhGaHVkckZ5NHBoNGZIRlhONkdieWZra1Q?oc=5"
+},
+{
+"t": "문학 번역 수업에 AI를 초대했다, 결과는...",
+"s": "OhmyNews",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRLS1sU2RwckIwVjEzaGJFOVFNRXZkOW0wOW5GUl85Mjh5NGh4UDVyMmZsSDBueVAtRFMtOWVlcHNhLVg3U2xVRzFzSVhpeVlWR0lHZnkzRFE0VkY1cHlSS0c5TUpkU2x0cW5NdTF3T1h0dlA2V0dZ0gF0QVVfeXFMTmJ3TXFGVndWanBBbjVldWtVQ1lrbWIyaFBYMk4yV2R4NGYxVU5iQTQ0SHRrZDJoMkppRlJqSHN6ZkNPOVR0bzR5djBJV3JzZkFELV92eDVrOGlGYkN6T0haLWFCZkMwN0V0c0ZSYzh5djFNQ0o?oc=5"
 }
 ],
 "en": [
@@ -1469,10 +1469,10 @@
 "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuc01FN3BkbmoyTGRQcnFHMjRNR1BkdGF0UWZIaFA3U0dVNkxJVGZ2Y3ZSaE80cTJRMXhEbFI1TVhhZXRCUWRRY3NSQUxrQzhoMUE?oc=5"
 },
 {
-"t": "Korean culture grabs international headlines beyond K-pop and K-dramas",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWkJLSHN6Rk02Q1BZUmgwZ3BVeFY1dmtBMTI3S3VpaVdhdzI3djI3WmdxR2RlVkttTmZobU1KNGFmZlk0dmF4bkZ5bVV1cXlDT0Y2ZG9rRWVXOW9XcDdEOFZfWUtBMm03WlMwcW9uWnJqLUJIMFlfYjI0V2lBZlk2UmN2YVR0TE9GLXRiejZEZ3ROcmRxLV9DR0ZYZWJoOENRU1ZnbFYyNXQteXE2VXF5WTFQVVE5UjFadnNrUlpVNA?oc=5"
+"t": "Seoul Museum of Art Announces Major 2027 Exhibitions Exploring the Theme of “Community”",
+"s": "K-ARTNOW",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DRE9XaU9ma1haZ1IzNE1aUWJiWjg5QnhqOUxDU3duWmk2aWV6S0VzVHNsSDlkZXR0cTEzMmFhSEtzN0dnSnE5eUctTjc2NDJfWkhCVnc5U3M4X2M?oc=5"
 },
 {
 "t": "Anthology of Ogyū Sorai, Referenced by Dasan Jeong Yak-yong, Published in Korea",
@@ -1515,16 +1515,16 @@
 "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaHo4VnJ4aWhfUE5sVm10d1VlQlQ0Sy1ZakdwWEtGdGxvenhON214S1ZxTGVYZjM2SnRUbjkzYVVlTVZPdExzN0Y3aTU5MVBmSEhDUHVPM3c3MnVwR0lZY3RSUjcxRmtkS21TNF9mVmV4S1RlNDEzNmRkOWU4U05pSElWc0o0TUhUOHpkcGtIYUt0aTYyX0tlMUNMWldvT2FtZHB2TFZJTmRUdzQ2YXBZY05EMG8zWk9fUVZVanIzeFdFSVNzbFRYSFRDUDZ3WVVoeXlxVi02TDRHc0VqTzJsa3ZFb0d6SkktSUpBUkhuVEdtbGJOZGc?oc=5"
 },
 {
-"t": "신세계百, 전통 공예 상품화 나섰다…나전칠기·한지 소품 9종 출시",
-"s": "뉴스핌",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lWjk0Y3pCenlzMVVCMkI4emNjV3ZKSjRBMGVjVDR3TGVkczBvejdHV0dDUlVhUGxKT0ZCSmlMbUZLOFJtR0VvQmtfeG40OTNQUmxiVnhJX3dFMm42?oc=5"
-},
-{
 "t": "상품권 대신 ‘이야기’를 건네는 법 … 안목 있는 어른 위해 공예 선물 어떨까",
 "s": "매일경제",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdUxZaXQ1TEp0bHBKWDUtMFhOU1pFRkdBSXJDcUNXLWFQLWZMVjVjQThxUFU0UC04a3o5RmF4Vk5MLWh2X1gySmtxMlVOVXpvVklpWg?oc=5"
+},
+{
+"t": "신세계百, 전통 공예 상품화 나섰다…나전칠기·한지 소품 9종 출시",
+"s": "뉴스핌",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lWjk0Y3pCenlzMVVCMkI4emNjV3ZKSjRBMGVjVDR3TGVkczBvejdHV0dDUlVhUGxKT0ZCSmlMbUZLOFJtR0VvQmtfeG40OTNQUmxiVnhJX3dFMm42?oc=5"
 },
 {
 "t": "김경배 공진원장 \"공예를 즐기고 소장하는 경험까지\"…2026 공예트렌드페어 개막",
@@ -1534,18 +1534,6 @@
 }
 ],
 "en": [
-{
-"t": "from miami to seoul, KCDF connects contemporary korean craft and the culture of collecting with broader audiences",
-"s": "Designboom",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVRlX0dfNVRXY29fZlFZLWNoNHJHY19YQklQczRaNUQwLU8zTUVVV2NKU1lWa2UyTkh4QVpXMEJxdGR2YXg4c29tYTJjS3J2NVVNU19yMzdsNEZjeHFaOHRVVE5DaDRYdGdsRXlCTDZBT2NqRmRoSnlUaFRZOGpaRm9NS21jcG9fVTZqZmlnOF8?oc=5"
-},
-{
-"t": "DDP Magazine Library, Exploring Korean and Global Design through Print: A public space dedicated to documenting and sharing design culture t",
-"s": "K-ARTNOW",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lRUNfdkZtUUJ4eURTTG4tUFVfVWQtZXBmTUcxbWcxRFo1NEFiSnpoZE9lNjRjOUttTmlTVDNObmxtdVZtYUk3Vkk0UEs1WkgyaFZCSTQ3LWl0TkE?oc=5"
-},
 {
 "t": "Arts, Crafts and AI with Tomás Peña — LBB",
 "s": "LBB - Little Black Book",
@@ -1581,6 +1569,18 @@
 "s": "e-architect",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOS3ZOT3dCQ19PeW14TFdFVnUyN3l4MkNXdFBSRFFvdXlIcUJoWjRReUZHbVhOVW55WEV3X3F2aVdidE84c1ZTazNMLTFNWXUtcW1wajB1RHFBSDA?oc=5"
+},
+{
+"t": "First Step Taken to Establish Korea Culture and Arts Industry Promotion Agency; Arts Management Support Center and National Foundation for C",
+"s": "아시아경제",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9saXQzaTBkMlV0Qmc4UjJFb010QldnQzktczlLZnpTd0RMZ3RmbjlxWTRZSERQcW42c0xVM2ZPR0gydmk2UEJnVEZNVFZuZy1JcnZNdUFabTlRaTdZT2lZNXFJbEdWM0FVRkRrMzJkMm1pTjV1ZEE?oc=5"
+},
+{
+"t": "[Global Interview ②] Beyond Products: K-Beauty Must Export Scent and Culture",
+"s": "뷰티경제",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qSUdrVlJpR1M5UFBYMF9qTzFna0JDVHJnazI3Y1p4MnFMcnRISXNLc05VNzA1anozQ2xzc3ZrVVZRVGd3Rno3bDNlRElzcjNONnJncVNyUEIxZ1EwOGRSanltSnNFajd2a3c?oc=5"
 }
 ]
 },
@@ -1593,10 +1593,10 @@
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CWnRTMGk3dmFoZVpNUjNUU2ZOWWN6UG5uNDdTLV9tMXA0ZW5EVUJZWFZCWEdHVUxtdEdaSm13ZFhYekxfNzlQdE43bC02dGJtWHZfclV3?oc=5"
 },
 {
-"t": "국민대, 코넥트랩에 소비자 반응 분석 AI 기술이전…해외 진출 지원",
-"s": "한국대학신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WWpadGM3Nk55ZjdtWTR3RjhOWk9hVHVxRG1ERFo4YXliQWVJV3dqdXVpd2dCNmI3MXU4Y3ZucXdBNGItS1BQYTNUdW1ZbGoyOTQ5MGREd0xnUXFEdFlFNHhJcC1QQQ?oc=5"
+"t": "배경훈 \"여러 나라가 '모두의 AI' 주목…국산 AI 수출 모색\"",
+"s": "연합뉴스",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LcC16TVdsUmc1Zy1xemFVSzVReFFxQXdxdGZyRjl2em1TdHlJWnl6aW52Sm9vU3lrVFpBOGVfVnNaS1MxTjNiRWRNVkh0dEFpU3VPeW9xcXR0ODDSAWBBVV95cUxOQXFLTUhIaFQzWkFfdTNrYWYyaXVjSkFKZmlrYzUzXy1qN1VHMnhOWkZBYUMtTHVFeGZRbVhHSk1Ldm9TZExJSEJCdXAzMDd0VnIySWV4clFGR00wRWI1SmQ?oc=5"
 },
 {
 "t": "[제21회 유망특허기술대상] “특허문서 작성부터 해외 권리화까지 AI로 연결”... 아이팩토리, 특허 실무의 패러다임을 바꾸다",
@@ -1605,22 +1605,22 @@
 "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zeFM1UkgyVmJHM1VneVZYazhya0tjMDNIQkRpczFiYW1RUXZkUERwVFNybnBGcjEyYmU3dEZhWE5NQng5VkxkWA?oc=5"
 },
 {
-"t": "배경훈 \"여러 나라가 '모두의 AI' 주목…국산 AI 수출 모색\"",
-"s": "연합뉴스",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LcC16TVdsUmc1Zy1xemFVSzVReFFxQXdxdGZyRjl2em1TdHlJWnl6aW52Sm9vU3lrVFpBOGVfVnNaS1MxTjNiRWRNVkh0dEFpU3VPeW9xcXR0ODDSAWBBVV95cUxOQXFLTUhIaFQzWkFfdTNrYWYyaXVjSkFKZmlrYzUzXy1qN1VHMnhOWkZBYUMtTHVFeGZRbVhHSk1Ldm9TZExJSEJCdXAzMDd0VnIySWV4clFGR00wRWI1SmQ?oc=5"
+"t": "한국상용AI소프트웨어협회·KAIST GDI, 국산 상용·AI SW 글로벌 진출 지원 맞손",
+"s": "아이티데일리",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yWnl3dVlEaTctQ1cxdXZDOXpYTF9qajA5cU1rZUkxU3Y0U0lLNmwteEJ5RkpuVHFZSGJSUllkaGhzN090anM5LWNmQTdOVldpeTk2MG1RS3hzbzVtUkxPSGJDc2JKdEJE?oc=5"
 },
 {
-"t": "K-전자통관시스템, 관세법인 에이원 'AI 기술' 탑재로 해외 진출 新모델 발굴",
-"s": "한국세정신문",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zNXU0WnY5Y3FhUUtGVGxQSENnZFVKTW1xWVlBZWZuQ0lBVEt6NUhqOTFSY2J3RndlNF9wMTE3UkpuSWp2RXBNSVlYZWhYejVLSTJuSktPNXJlZ3JUbjhlRnBIMVk?oc=5"
+"t": "K-AI 파트너십, 올해 협력 성과 192건…내년 풀스택 AI 수출 본격화",
+"s": "전자신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96anJrUUF4NWd1OW1vV282TWI3MFBhSEl5OFE2cGsycnlBOFhGMkNBU2thWTIwcFBsZGFVNUl2cU1rdVB2b01iYXlCZmtxQQ?oc=5"
 },
 {
-"t": "AI 심의 시스템으로 경주 공정성 높여",
-"s": "조선일보",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYkEwQVlHemdTYl9fUXd5Rzd0bjM4ZkZTWDVQRjdSTjlILTlKUXp3ZUdIYmtISmpRUkxKQTVnU2Fac0FRY3k1bG9MN0ZCaTdLUEJxRDZxcGlWVFFjaWNYbXBZU2RaazRfcGdNTjVubWpjUlQxYnJOOEdJQkk5dFVXOVA5R0NnWVh0Rmln?oc=5"
+"t": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회",
+"s": "뉴스밸류",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5"
 },
 {
 "t": "인천을 AI 기술 시험장으로…검증된 기술 세계 도시로 확산",
@@ -1629,10 +1629,10 @@
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcmRNbHNwMDRWVUU1dENHcmFNOVhCRHQ4VGo2VXdPUGphMXVEMnFJdFZqV0V2RkFSZk5DR2szX283QTJKb1A4MGlTVjNhdnVwZTNLSTFpaDRrWkpxcTJvUi0zcEdLSmhncEVELWFB0gFzQVVfeXFMT1NEaGh0cEpUeVBvRnRNREQwRXRtdTVPdzFNSUJwRS02M2I5T0dRdXRJVERETnltZVZhWmF6NVZJR0s1bnJ6WVhUaWg5S0hvaHNUbWpXdTd1dWxoeVNfXzlDa1RONXBfVDB0d1ZFWVZFYmlkYw?oc=5"
 },
 {
-"t": "류제명 차관 “모두의 AI, 토큰 비용 해외 유출 막는데 기여”",
-"s": "전자신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KS0kwaWRaLTlUOTFXUVBEYm0tT2swUHpVb2VMSWJkbkZheFdhLWNzajFtNUZPS05YUU4zU1hnMW9VWUpwdjlYNzkwc05Xdw?oc=5"
+"t": "K-전자통관시스템, 관세법인 에이원 'AI 기술' 탑재로 해외 진출 新모델 발굴",
+"s": "한국세정신문",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zNXU0WnY5Y3FhUUtGVGxQSENnZFVKTW1xWVlBZWZuQ0lBVEt6NUhqOTFSY2J3RndlNF9wMTE3UkpuSWp2RXBNSVlYZWhYejVLSTJuSktPNXJlZ3JUbjhlRnBIMVk?oc=5"
 }
 ],
 "en": [
@@ -1643,10 +1643,16 @@
 "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0JpM2xDS243T3BjVjRQZXk5NzdCdWUtdThYXzM2M21naVNydVVqN2MwWlQ4Y3BzZmRPRm1CX0JTT0RmTUZUdHNwbHUzNGhiekxiYjRJSzNMZ0FqOWhCazZFRlZGeG12TVFiWG5pcGRWdXpYeEVfbWZUZTNaY0FlQXRXSDNTTFJUTG1SX2lfbm5XOWJxdmhkWUpDR1FmajZq?oc=5"
 },
 {
-"t": "South Korea’s Early Exports Stay Resilient on AI-led Chip Demand",
-"s": "Bloomberg.com",
+"t": "Seoul shares end nearly 3 pct higher on eased AI woes",
+"s": "upi",
 "d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5"
+"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFg3SDF3Qnc5UjNXbTVtOWJrZExiT0hNQkZTZW9zeThIZUVIVUp0c3p1VmFIclJyQ1V1akRibEZiOF9abEQ4Y1dWVUtBb3daaGN1UVd4NWpOQ2M4R3RXakhzVXN5czZvejFpT3pWOHAta2l4Vy1qU2E0V2h4YUI3VWVCRG1PNjJIdl9kUV92bUZrMDZRbHhQd3ROZV9mNG1zbGhBTjZsazMxTHNvdGtkakZ5M2hCb20wemZRU1A1NVd6eWoxTC00SzFLdnpSLTjSAdQBQVVfeXFMT1B5cEpiNHRCOXRhNm01YUFod1VBaHlIeng1X0Vjclpma0hqS1FUSlloLW02bmRteHJ6c3VMelNtUFRUMWZhTEYzVGgzVGE0dk5NbWVmelJKMEFHaElLbjdZalJjMFdBTTBkNVBZamtHMndTQXZZMVN5My1sandHUm1iYW9zNHA2bkJmdFZFN09zUzFvMXQzbE1nYW9nZjdKZnZzS1paTDJ3NEhPaGhRbjFRYlFKTU5NZ0FULUtWQWZwYW9RZGZzMXhpWGFUalhob3pnS2o?oc=5"
+},
+{
+"t": "Intel to Develop Korean-Made Servers Using Next-Generation AI GPU",
+"s": "THE ELEC, Korea Electronics Industry Med",
+"d": "2026-12-16",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qUGpHa0FaR2dUdlVXSDVhdTVjamZsbWFjaHZlcW5UOHdBN0ZmTFFPaVQtRWs3Ymt3c0JWOGxZV21pMkR1c3RxNnFURkdqOHB0YkhuR3NaaFNTWDY2MElCZTVOeFBqMTg?oc=5"
 },
 {
 "t": "U.S. Big Tech AI Investment Hits $1.2 Trillion, Opening Export Doors for Korean Semiconductor and Power Equipment",
@@ -1655,16 +1661,16 @@
 "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeHJrMjFJbXYxQXI5THBtaTR2aG5lTEt0a0hsd0NKZDlzZkhNNWxvUnlnY0lhdVlEaUdjRERGZUZVMFN5ZDlTSGYxSDY4QWduU0FuQXVvVkxTQzNwZlpNNlJ2VlNXVFd4ZTU5ZXFrNUdWeXA3Ymp3RUhpYzJ3dWxhTTkwQ25HTzdU?oc=5"
 },
 {
-"t": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure",
-"s": "Businesskorea",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ieDRhN25OZ0ZXOVN6ejZIdjlVTHNES0ZMbFFWdDAyZ1EwQ1VSN3h1YlUxMVNiRDBWLXVwUlg3MFpPcl8tSU9HUmhpQndXdGtIOVdQLWRqdjNiNzNZWnprTG1ZOU9pdWo3LUdpWWxhbGVtT3kx?oc=5"
-},
-{
 "t": "Samsung bets additional US$96 billion in Texas to balance US tariff pressure, South Korea's tech security",
 "s": "digitimes",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2Rwc2xiVC13dGI3ckRCcEVnek5EOEtNdC1DQnhpVHdSYjhhYi1Qc0ZkUFBpN05YRl9zZlRwYUJZRmNPYXhQV0lIeTZFclZFc3VueElzMWcwXzNDUzg1TVNnZGo2eXNyM2taeUtwT2E3RnFEVnFPSlEwaDg4d2lFb1BKT2JZck1iVjRyQ3RuQWRTQ1Zr?oc=5"
+},
+{
+"t": "Chip Boom’s Irony: Korea's Record Exports Reignite U.S. Trade Pressure",
+"s": "Businesskorea",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ieDRhN25OZ0ZXOVN6ejZIdjlVTHNES0ZMbFFWdDAyZ1EwQ1VSN3h1YlUxMVNiRDBWLXVwUlg3MFpPcl8tSU9HUmhpQndXdGtIOVdQLWRqdjNiNzNZWnprTG1ZOU9pdWo3LUdpWWxhbGVtT3kx?oc=5"
 },
 {
 "t": "The Real Cost of AI Inference Starts With the Performance Enterprises Can Actually Use",
@@ -1677,22 +1683,28 @@
 "s": "BigGo Finance",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82b21iaHk1bnhSVlpHMVhjM01kTGY0ZTl3Tjh5MHhpMUQtSTU2dE9abWZJRkhPVlpyZm1nM0U2cm5TU082YXNTa25DSXZzck5XQ2k5SWtQdHp6WnFNM09JVS1Xa2Q1ZDF5WWppTXdtT1FqNnBaOVE?oc=5"
-},
-{
-"t": "South Korean shares rise on Samsung, AI chip deals; Won strengthens",
-"s": "The Economic Times",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRkF6OGlPd2FydGdxdVZYOEt5aFhzZFdTT3c2NThkcXE4WDQ5bkFqdGFLb3BkaTRKcS0wbVA0N0Z3dWx3eDlQd1BFd3U0bFZGUXVIR3VjOU9pQ1BaTy1yQUZsOGtqVHpXUVFlRXJRTVVVd3BKUTJaMTM2M2RZWExBbll5N3JlM1hEb3V0bXlUbGpKR1BOTWtWVEw4dGxSNGJRNGNzdGd1ak9VZkowNm1PQ2NoU1F1eV9WdlVxZ2VxdXEzVkd1M1pQNldCU20yLUJIRzZIcmFITThwd9IB3wFBVV95cUxNZWU2d2tWY1NzeER6ejdEMTZpVEdXaEdRa2tGT2NrSDhGc2dzUEVQcW5VLUplaG40dzBVR2wzN0dJTU40ZWlFUDNJaG9lbFhaVTBzXzFwRFB6VC12UUhuNERiYlM2dFdlMGhvS1FHVVVleGQ1VzFmVUZfS2ZnbUpxQTBPT3VpbGhMVTJmNEEtYkZTcGE0YzJJX3U5MmY0cE1TMWxHMTNiU2M5UTVpTEh3VjFRd3NBMUgzMEx1eXZqX0RLc1VfeEhLaDgxX0ZkSk5yd2luVEpsdmYwLUF6MEx3?oc=5"
 }
 ]
 },
 "sports": {
 "ko": [
 {
-"t": "스포츠 선케어 ‘썸머유니버스’, 씨엔티테크로부터 투자 유치",
-"s": "와우테일",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jNHlOclBSTUlOUWR3dzJUQnhLQjlESTRIc1hDRXUzNHNST0M0RHRXdHhZSWNkcUxKd3hfSFZkTTc4WGJwS1BleXRqdk5xdnc?oc=5"
+"t": "'日 에이스도 한탄한 압도적 경기력' 김정수 韓 U-19 감독 각오 \"2027년 월드컵 진출→선수 프로 출전&해외 진출 목표\"",
+"s": "조선일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQXQzRFM1ejJ3TktkQnVKZXhjUWEyVUNVZGpQcEdlQ0dVZlc4R2kwMFlYTXZVRUs0cVVndi1FQWw5ckZjYVFZNzMzMW5BZHFqb1lzbUh4c0RSZXVSenlYWkp2bzV6V2RyamwwcnFNaXUwalBpdlI5b0pTMFByZF9OdGx1dw?oc=5"
+},
+{
+"t": "LG, 동계스포츠 후원 2030년까지…유망주 발굴·해외 진출 돕는다 [상생경영]",
+"s": "이투데이",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwNDYxeEhwV3hoa2czYWY0bGprZ3ZFSEI0R0phU21CQ1VtN21jUkhLOE1TUHJIa1V0SG4xTGNaaXpyVHBWR0pVdFhlVHpLZDVPSEdldg?oc=5"
+},
+{
+"t": "초기 적자엔 지점, 배당 절세엔 현지법인…해외 진출 세금 셈법[ECONO TAX]",
+"s": "이코노미스트",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZbTRqWnc1Ukx0V0FBelRaRms1djJnMk1mWWlIWjNMeHJnMUQxdlBGZlgwcS11OUtVdXFPdHNuTklsbHJZTTlNUkF2cnZDRDhRamlEWDlZdVU1VE92NTRBOHpR?oc=5"
 },
 {
 "t": "[단독]'국대 풀백' 조현택, J리그 오카야마 전격 이적...생애 첫 해외 진출",
@@ -1707,34 +1719,22 @@
 "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51R1l6ZTU5NXNCLXhCVkVTcFh0Z0h0cVAtM2J6ZWxJOG1YT2dIVlhuZGZQRHAyYlQ0eHdRM0FfdjA1MWdWaHFqRGtXVGdHdnJqZzh1Ng?oc=5"
 },
 {
+"t": "아시안투어, 한국 남자골퍼들의 유럽 진출 교두보 될까",
+"s": "와이드스포츠",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ydE1xUFl0NHdLZm9nd29KOV9Id0RTQVJmRkdVc2I5aUpPTzhIbDZEcWZ3OEFrbVVPTnlVYVlWcFJ5V1VoaXIzZUsyMV9Gd21SX1hsS3ZDa3F3aXBYSzNudHFxUWF5VjVZUkt3TU9ibw?oc=5"
+},
+{
 "t": "박진선 식품산업협회장 \"해외 진출 확대…中企 경영 지원 강화\"",
 "s": "연합뉴스",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUEpTd2xaLWtzZ3g1VU5FRTE5OWpiakh1V0Z4a1lJZkw3RmVVZ2Rjek16bm5STWFMeTBzSGJaNUFwT3htZnpfTzJyU1ZubDBsdU1VYllnZTlSSlXSAWBBVV95cUxONVBVMHFWWVlHZkJNX2NhSmx4cTRIMk5IM2Z6SmNKalVLS1hDdjZpejFYYmYwd1FDWW9XV1dIM0M0aW1EVmVjOHgyeEZhWmo4cXdZdm50X0RJQ0ZTLU12a2c?oc=5"
 },
 {
-"t": "LG, 동계스포츠 후원 2030년까지…유망주 발굴·해외 진출 돕는다 [상생경영]",
-"s": "이투데이",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwNDYxeEhwV3hoa2czYWY0bGprZ3ZFSEI0R0phU21CQ1VtN21jUkhLOE1TUHJIa1V0SG4xTGNaaXpyVHBWR0pVdFhlVHpLZDVPSEdldg?oc=5"
-},
-{
-"t": "이현중·송교창·최준용 해외 진출 러시…변준형 \"韓 농구 알리는 길\"",
-"s": "뉴스1",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LWV9FOG9rX0IxSlN3enF5bHZHV3BJZ0Y2X0xoWnNTeVM5WDBXeDE0Mlc3ajdLTlF6d0d2MF9XNWRZblY5Yk85bzB4SURNZTVoRGJxVk5WOWFUdw?oc=5"
-},
-{
-"t": "수조원 시장 된 e스포츠…페이커는 웃는데 구단은 어떻게 돈 벌까",
+"t": "연봉 270억 거부한 페이커, 커지는 e스포츠…구단·리그는 ‘수익 구조’가 안 보인다",
 "s": "헤럴드경제 미주판",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAweWkwREVSRWJHc3doMEZMQjFNNVBfQmg1VmNFMVUtVnFzRTQycThDWWZkVGxLSGtuVHlBSjFxVmFibmhwYlcwZEFMNDdwWk1nUXM3RWNmcnRtR0NvNmkzWA?oc=5"
-},
-{
-"t": "한국핀테크지원센터, 해외진출 가이드라인 6개국 개정판·포켓북 공개 예정",
-"s": "지피코리아",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01TG9rc2c5ZzkxZlAtbHVsdUVEZmVmUmZUWC1teUo5TjNQMUJlMC1RUkgxeHpibjFZOTJscDIwNEE5OXJkUDR5aGsxLUQydkhmVVBCZUh1b0x6VU5INFk5ODdGSXJBbkhQenfSAW5BVV95cUxQRzVKbTBLd084ZzFaVWwzR09MZTNILWRQa3JxNDdtUVVEbUxBU1RmWUFHNXc2TTZFWGFUems3Yl9xS0xXRlFsSi15ZDlXVnJaVmpnT09ONEFSTjRSYm5xV0xsY2xiLXlodnpMblhnQQ?oc=5"
 }
 ],
 "en": [
@@ -1745,34 +1745,16 @@
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tUi1NeGRzYWd2VkNKRkRhemxEYXY4QUxmdlZCVHNnRUE3TkdtYXBiZUNmaVZSclNZdHltaEFEUUlwb0lNWXFFVHVBaWFxWjVJRHJTS3J0cw?oc=5"
 },
 {
-"t": "Late Choi Dong-won Becomes First Baseball Player Inducted as Korean Sports Hero",
+"t": "A Year of Triumph and Turmoil in South Korean Sports",
+"s": "Koreabizwire",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWk1aHRrNVd4N0hPNVAxY1gxTFZMZGc1TzhIeENSLUNsWWowSWpIOXJjUEdJdlpnalBuQjFmTkdDMmJvbk1xNkM1UWtTOFYyeGEyc3Qtb3NEV191NHliZFdKS19TTEtmbktuRnFPc285b19fbF9adExnQkhNRzBTNl83eTAzM091bUI0?oc=5"
+},
+{
+"t": "Korea Badminton Association and Daejeon City Sports Council Top Cheongseuhan Rankings",
 "s": "조선일보",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ25xcG1ocTc0cUQwR3VDaUFSeVhwWGo1YWpYZ080RjBMTVNkbS1pSk92cmpNX2RtdGFmTFZrdkhxX3htRXFxRXdZdVZwNXlQMEhvRnNTRzVOM2Y5YkFqRkRJa2FCd3dud0dNSVFoNERnamZLM2xSd1A3WmJSMkg1bXZYaWwydw?oc=5"
-},
-{
-"t": "Late baseball legend Choi Dong-won posthumously inducted into hall of fame",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVlpN2x3YjJhMFNtNjE1ZFYtWDJpdGhmTk45a0VuX2ZoQ3l1Y2FnNzVfVnNFUndZcmZDVzFZdjVPRllUX2RUaTIzV2FBaTNvcVc2R3pINHdZWGtoM2Z0aEY5aWU5UjNIZFpGMUdVUE1NeFJiYWNCUDdlVkNpb2hVMTlLNHk3R1Bnc3ZzX2gxSjVHZ3lSVGNLMWowWEtyVld2OUo0NWhsNGcydGx5MWRTYlhwZzdmODdXZC1CWlZOYW41dw?oc=5"
-},
-{
-"t": "Nat'l football team's World Cup woes voted top S. Korean sports story of 2026",
-"s": "Yonhap News Agency",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95ZGluc0E0LVBNd2pMTTFSRjFPM3BzaWNQTWFMYjZ0c25XdDVxcGJVNGFWNFdZYXhmVEZZQ05FNmRjbUw3RVk5VWJWc1duUkZwTWtpM0xaNzVNZw?oc=5"
-},
-{
-"t": "Late Legend Choi Dong-won Becomes First Baseball Player Inducted as Korean Sports Hero",
-"s": "news.sbs.co.kr",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11Z0ZVSXo0b3gxazVmajFxTks2X1FxMVhIQWRCTGJvRzJNR0hOUU9lTHlEMnpBaHhOZW42cm81Zkp0cGpYX3BOckxSYzNfb1U3ZFR1eXk1Wm1LM3YzYjRlVTY1MlVMaHY3amhZTU9B?oc=5"
-},
-{
-"t": "Choi Dong-won becomes first baseball figure inducted into Korea Sports Hall of Fame",
-"s": "Chosunbiz",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMczF6QWUzY05kYkkzY0xVZV9UTFZNVTVGRThZXzlVYVZMZktUQUpfbGY5bUUwOWNiWEJDa0lEQ2ltYmtBNmFBcGxmYnFLWFMxdVNBa1JURzIzNEpUemVHTnNRVE1QSjBaejJOTnlaNVFXRkxuREluc1FJVHdTYWPSAZMBQVVfeXFMTlRsdFNGZ25DUGhMc2swMG9ybmN4R2JwaXFhX3JOS09manhpZWhjX1VjLXJYc2Q1bWdyNkJ5QzhPbmVoSU9aZzFTMkZha3QxUzVMbzVYQWlrMTNJTEJmb0ZmWG1LUHgzWGdUUXctVVlRYXVyal9QOEppdlVwVVE3QnFvcXFKWlEwWjRFTmQydEpNWFZz?oc=5"
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ0ZmeXl4S2dfWXE1Wl9WdUY2ZkRGTXlUVHNWeHpNWXZfQUdqTWNXcnNIRU0xY0JiWHA0TUp0S25ZdWh0N0F1aHBkMzcwbUppNDV0MEZsalQ1TkdHbEdKV2NpN1MzSDBMeEswSkRvZHduLXpHZlQyQXZGUWxlRmp3Q2xxRXBFQQ?oc=5"
 },
 {
 "t": "A legacy of grit, discipline and conviction: The 'Iron Arm' through his son's eyes",
@@ -1781,20 +1763,44 @@
 "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXBpLXZUaFFsbHF4bm4xaFYzb08ySV9XNjNHY0Z2bjRVUmI5bkFSc05tSF9ySzFBZGNLeDlDYVNZb0NzR0E1c2owb19VT1Z5VllGTlByUjRnX1VESy1PR3JkeWNObm1qeGpTdFFuTkswdWRLekY5XzZPZE9JeE50aDNqY1VLaFd3NERCMzdveG0tTllYRC1GLVpLV2tEd0d2QnB1b0haVEdrMWYyNURfU3ZMMDYyTnQ3djFMaXBLMEplcFZhVWttaVZJSQ?oc=5"
 },
 {
-"t": "Late baseball pitcher Choi Dong-won posthumously inducted into Sports Hall of Fame",
+"t": "Nat'l football team's World Cup woes voted top S. Korean sports story of 2026",
 "s": "The Korea Times",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWtUNHJhVGN2eGtaZFVUSTJfc1daRnNxaDRMWmxqNlB5dHZsemNWcGZOYmYzUjB2R0JfZVo5ckh0cEZjdk01NHFPTmpMMEFKdTlBcU1XR2p3UnFPU0hBaVM4VTFUSkU3OXBYaDdaTEUwNGZyVHVCR2NfR2hUMllCOVhHRUQtVjFXeTN1cDVPVWlmS0duYllLb1ZoeHRGZFVUeW9rd3pYR3N1VTlhTFJpMXJIWUJEZ2NBa3ZBRTJ0NTR4VkFZWHfSAcsBQVVfeXFMT2dETGFQOTZUTGVqS2ZJV09DR29LVW9VdndGaUNXaGNXX0s2dFZKcWowQ3RvZUxlYXBIVjNOeE92djYzcW1ndFFOVzRwSjVMbWZFU0dLNWswak8wREp4V3BDYWJYeFhzRzNwRDIyMGFCVE9qTGlVZFpsLXVEMEFGMkJzVDRxSnBWVThCSlpFUWROTWZZTlVkbEczbm4xa3lJSWtVN280QVh4NUxCa0sxTHFwY3BMYm9nOVZjYUptNnhwdXBic05iWFFmaXM?oc=5"
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjZILUdfOVpROG9OTXZYekZIRjF1WG9uX2x0WWlEeXZzaHRNa0I2R2EwU3ZzS2tZRWJqMlBHZmZleGlHQUc0b3hhMGpFc1JpMXBhUVljaG95d1BOR1o4ekl1T3E0NnlreXZqdUlJSWpGU0lBVHZzWkFnOElMRmdNTGNsamhQcERKemlTNmVsancxLUVuSV9CVzhnaWtmV1R1YlNCQWRxMFVUTjRlMk9aREFWY0xJbkVDX19n0gHAAUFVX3lxTE1FVURDb1pXWmZpclo3T3Q3UlRad184S05pdTd0NVgwSkxjbFVjTzhyQ1F5QmJNUXdMUGR3cnctMG9Eb2t0aFpqRWRmbC12WU14dGpRb1Exc3JoeWZFYTFuX2tFZmJDLWhkcC1zY0FJeXlKR2JiQ3ppT1B0VXVOVktiaTJQSDBGaVBVU2F3MTBvQ3J4VWNEcXMwRllhZ0djR245RmdRcGNpelJvV1NTbUpKWEJXYjlDM3JZQlUwdWNIMQ?oc=5"
+},
+{
+"t": "Congress Passes U.S. College Sports Bill Capping Foreign Athletes at 20% From 2029",
+"s": "매일경제",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxM2ctT2xYX21keS0zMlh2TkJ1U09JYmVwNXoyOUZvbjhCSW9nZ3ZqaXU1UGVnUlBUSTFxcHVaVmpxQzFFT0RGTnNxdUllb0lO?oc=5"
+},
+{
+"t": "KPNP recognizes partnership with Anyang Myeonghak Sports Club",
+"s": "MASTKD",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMWFKR2Y0OHdtOHNLQVFmTnBZX2Ntb3AyWjVnd3Q5ZzgwZnN2SVhDcV83dGc0MEJCRF85TkdBZ3F0djBqXzBWRzU3ZDQ5OW1lU3laOFlaZl8tUTI1TE1EWTBTcWJMN1BaTWotaDNXLXJIY0NDTDhaRWxGUjZTSDAwRjVrUVc3RlV4MDQwWlBLQ3JYTXhtOEVoVg?oc=5"
+},
+{
+"t": "Gyeonggi Education Superintendent and Korean Sport & Olympic Committee President Join Forces to Revitalize School Sports",
+"s": "조선일보",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQmR0Z0s4d01mb2QxWGFtdWFLLXJ5MmJyZTh5NTl5a0JHNGtpWDJrUlRIclp0UnFwdjVadW1YZlVVYlZmRnlncm5IcXp4YW43M3ZRaWF4d01GS2s2bjZJM1BlMUtYdEVCNVB3OXpzQkpLT281UFlLb2NHOUdqZVhFcEpVRWVXQQ?oc=5"
 }
 ]
 },
 "heritage": {
 "ko": [
 {
+"t": "함부로 뜯어고친 91년 건물…결국 국가유산 지위 잃었다",
+"s": "전남일보|진일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqWHVveUp4aUdzNmFXN3BmQ0lzZjBfb3k0UGpyeXowQ29oSC1yQjk5N0tybTljX0d2cnU0TjBOVEhrbWhsOFRGWWpUSTFGb21KVFctTXdKQTFqRkdGcEZfU3JSWjFNMV84R00zcnZYYw?oc=5"
+},
+{
 "t": "고궁 통참깨 참기름, 350ml, 4개",
 "s": "toss.im",
 "d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE13bnpoNkpKQlhUU01DS25SbzdXaGlIM1czbm5ndW5mMHRVY0o4QUNuR3NrSHktTU1aRXBoMmVVUTM?oc=5"
+"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1VUjZMUnJhT3FaV3BSNnFRRnJZQjdTbHhWSmtGakhSUjV1VlRYUUk3ZnhISmlOdWpIZkhRek5hZVE?oc=5"
 },
 {
 "t": "문익환 목사 살던 ‘통일의 집’ 국가유산 된다",
@@ -1803,28 +1809,22 @@
 "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Jam8ySGF6U0hvTFV5U2VIRVpSeFB4dUNTYlVseExvcVJZVkF3ZVlRV281UmltRW5lTTRtazBHM2hmSGNtTi1NZ0NSc1RVRGFNdE5kanRXbDZ4UdIBX0FVX3lxTE92OFRmTnl4dFVITTFwRVFjeHZfWUoxaXBtYkNTcW4tVkt1Nzcxa1htVnVYRER0ME1Sc29hX0tpNm9DcE1SWHZvVWFxOEhIckZNempCUk9MdUlLYXZyX3l3?oc=5"
 },
 {
-"t": "'군산 국가유산 야행' 2년 연속 국가유산 활용 우수사업 선정",
-"s": "연합뉴스",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95b1NQNlNJa25jVjhLWVN4d0NWQUEzaU1oQkI3UFBvYVZkV1FhajVvWmZFRDdtYkw5cDBFMi1RSEpiSC1Ec1g4UzNPYnpVSzZBSnIxUUx1Vk5xSHPSAWBBVV95cUxQZmFNVWhhWnpud1U1VG81cHh2NXRxcU44b3ZXZEpra0ZpemJyWUc2VmhFLUJxenI1RU1OeUpRUmhFM2d5TER0UW01d2ZLaklDRkxFUTRkbjNLN1AtbzNRb1c?oc=5"
+"t": "집에서 경복궁 근정전 둘러볼까?…온라인으로 즐기는 디지털 고궁",
+"s": "포커스타임즈",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XUXNNRWFwS25QU3hoSnVYaTFWU2twd21VeDZadG9SY0U1N3JZWmIzMUdtVVlGWDFlR01zUDJiUjJTS3o5T3c2aUg5NUQ1eVdaTzhGS0o0czY?oc=5"
 },
 {
-"t": "공주국가유산 야행·신충청감영 공주로, 국가유산 활용사업서 ’우수’",
-"s": "연합뉴스TV",
+"t": "경복궁 근정전을 온라인으로 탐험…국립고궁박물관 ‘디지털고궁’ 개편",
+"s": "KBS 뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0b2JSak5fN25QaWtRS2thVmdjNFBxRlZFdmlvWUhzMW1oZEhaVG5NYkFsRmxPUUhzLVRJbHVnZGl6VHFGZFJkenNwQnJhaVQ4N1BwLWNjRUh5aEk?oc=5"
+},
+{
+"t": "대전 동구, 국가유산 활용 우수사업 선정",
+"s": "굿모닝충청",
 "d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96cE5GMVhpX24tLWxQWTAxamlqX19VUEEzMDB6dGxuRmQyWFVfbXVLVlhwMDQ2VThVMlpIaDBDTnd1a3dETW1zOWtNTXY5eDJLMXVkZXpUUFd6akl2WkVzM09QVGhqa00?oc=5"
-},
-{
-"t": "문익환 목사 24년 거주한 집, 국가유산 된다",
-"s": "조선일보",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlhtdG5qR1YxdXVRMWp2anhzTG1taEE3ODB2anR0dFJ4QWh6Y1VXeGJfbmdONVdaMzlMVkV6ZVQ3MlY1MFVHR21XUWFQMkZ3cGdZRi1aV0FKZ2FWOUlkSktjOHEta3lwcUp3bkg2VEU0bVVNNVZBaEF2Ulp5Yzd3Q2pIazJiOTVURERmWGNrUHhyaV9i?oc=5"
-},
-{
-"t": "군산 국가유산 야행, 2년 연속 국가유산 활용 우수사업 선정 쾌거",
-"s": "한국방송뉴스",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUGFWaWtEWGUyQ0I5MUFZWkQxenUxSHc2OUFzZ29WVjEyR0tnMHJ2bkFUcGRPSGJoWjlJLXZGZ3RaWGFyVEFCU3ZFRGJmaS16Z09Vd3NBQUwzTHYwYkE?oc=5"
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SUhiQWNONmR6V1NJMm9scXJtNldnTlhlUWpZcS04d3hPMzZKOVJxVFNQSXlza0VHQUVqRWl6YzdzVjA2VERmNmhhemRPb1A0RGdjNWlBOEdYOWhxS1IzV1BwdVBKVnVfZV9ZblhCRVZZQQ?oc=5"
 },
 {
 "t": "군산의 밤 밝힌 국가유산 야행… 전국이 인정한 문화관광 콘텐츠",
@@ -1865,32 +1865,44 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHE1XzA4RFZpcVRuRTVXRmZqSWNuWVgxclc4a2xBYTZXekZicENqcHIxNUVocTdjTDhDSjRDSm5MMG5YRVh4MUhwdmxTNUt4bGpqTmtjRkZXdkVJQzVEX3dFSmIzTHI0MnBxcHFRSHNBQnZxLTBxaDYxNWphU2ZKZ3lOdzBFMXVUTnA5Q2pjT0ZHQTZCN18tM0JuM1ZFeXNocUg3TGxvcEFwa0tLZTR2dA?oc=5"
 },
 {
-"t": "Visitors to Palaces and Royal Tombs Top 20 Million for First Time",
-"s": "아시아경제",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kYmpHSE9VZ2d2T3pGTnRLVVNqVzBNcmpnZUI5N3pDbVN4UDRlQkRiSlFIODBMajRoOTlNQkFmTVVsMXJsUXBKREVrR190OU1NQlA3d0lkNzJJNFdKMVV3dW5Mank?oc=5"
+"t": "“Gyeongbokgung Palace’s Roof Figurines Are from the Forbidden City, Gabon Gets a Bag Recommendation”... ‘MOAI’ Gives Bizarre Answers",
+"s": "매일경제",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84T0ltTFhfbGhCcklsRVJjdHdfcHN5aTlpUUNHV2VUX24wVGZ6bGZ3cGxtZFYwVUpoUUIxVjRNS2JfLXVnT3VHVzMtaw?oc=5"
 },
 {
-"t": "The challenges facing South Korea in its efforts to strengthen its global image.",
+"t": "OPENING CEREMONY OF THE EXHIBITION OF AWARD-WINNING WORKS FROM THE 2026 KOREAN CALLIGRAPHY CONTEST IN HUE",
 "s": "Vietnam.vn",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZW43R3ZmZ3ZDRS13Nmo3bVQwdmpvWTlWeWdqLUZaaEZhVm1kQVRWSjhrY3V0YmZacWZySjYySXBXZ29kN1lwZjJQUEgwTmp5MzlhMDQ2U3BXbDlXNDF2VDJKeW5UQi1hNTM4V0ZfRU1feVp5VEVDN0xtOGVKakRrR1lTUm9OTHc2cXBKaVJoYUJrdw?oc=5"
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVElraG8zbl85V29DNVM3Nkd5RVo0VDdwOWZuMUllNkxoRGVvdW5TeHlfdmptRm9XQ3FFRlBxalV1Ym1ramRzZkRiN1FkNmRINEJSNkhGU3hkbXJxajk5SDl6b2Q2a2dqX0x5eUg2OUdMOUZwaUpRc0I0S2JWUGVIQ0NJS0RjbE9Vb1BYNV9BWHJ2Q3FBVTRpdEJmMmt6SngxcTlfd2pKSVdrVEFYUFlkLW90Vk80bnhqRDhZ?oc=5"
 }
 ]
 },
 "drinks": {
 "ko": [
 {
-"t": "24년 전주의 맛과 정을 빚어온 ‘옛촌막걸리’",
-"s": "전라매일",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4MlB5OTZ1Nm5RVlFHd2Z3anowRU5nN0doeWxvUnJrV0pEVWNOeEJjX0NzTVhrOXRnR0cxRnp4Vi1SNlY1QmFZUkF3QUtBY2ZwTWc?oc=5"
-},
-{
 "t": "[K스토리] 酒토피아…전통에 새로움을 입히다, 양조장 '술샘'",
 "s": "연합뉴스",
 "d": "2026-12-16",
 "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyMDNQc2lMTVVjV2swSFR0b2pWbnp0dlVsYUFiSHAwN2hFSEpVdUNrS2RnMG1UVldaRmhRbmxiejdUTVN1ZVhVOUJRbHViUlhuWi1wdEJSSDdiZHA1d0xuTNIBYEFVX3lxTFAyMDNQc2lMTVVjV2swSFR0b2pWbnp0dlVsYUFiSHAwN2hFSEpVdUNrS2RnMG1UVldaRmhRbmxiejdUTVN1ZVhVOUJRbHViUlhuWi1wdEJSSDdiZHA1d0xuTA?oc=5"
+},
+{
+"t": "주뉴욕 대한민국 총영사관",
+"s": "Mofa.go.kr",
+"d": "2026-12-18",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Dd2FuSDBkb2RSa2xrUF9Yc21YSTdFSVhmZkY1dlptbTJLVzFLRDFiQWhaaVAyYlhWSWpZY05rSDRndE5FRGNMNlVoMGlKb3o2YmhLOEZ5by1CSmNobGxWQ1RETm5GSmpXZ21FeUVRRGZVWlJjbVE?oc=5"
+},
+{
+"t": "발효차부터 스파클링 막걸리까지…시간이 만드는 맛 [쿠킹]",
+"s": "중앙일보",
+"d": "2026-12-19",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RcnJETmF5Mnk0NFBRVHpCbkZrNHY3ZUtpOFhxTUh3M0pCM1VPTHFyQUZ4MUI5cHZ3Q0Z3RVBDSWNFMkp1TW9PemprMnZDeHJrcS03MXVR?oc=5"
+},
+{
+"t": "술 덜 마시는 시대, 전통주는 어디에 있나",
+"s": "OhmyNews",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OMWxCOHBuME1xTmRHbzNPRDJrWWxtNlJpeDBlM0c3YlplbDU2VlJKeVFxLWNxdDE3ZHVoUFh0QTkwUnA1cWpuZy13d1JGTGpaMTJvYUZfa1JEaHkxMUtWZ2l4TEhEVjZ3V2taVm42ZnJPYmEtZ2RV0gF0QVVfeXFMT1F6bmVvRTNZM1R5ZGtkc0l1Ri1JNlRrdVBQRFFfNjM3QjFyTl94Vlc5ZDM3b3VyeF9OdXFOUmdKQTBnZWFiYy02WWgwbzFxZTNtbVQxSi04aWdwNzZmRFZqQkNPbElybnlqYnp2NHV5UmtWeDU?oc=5"
 },
 {
 "t": "조수미 OST·전통주·굿즈까지…‘문무’ IP 수익화 본격 시동",
@@ -1915,18 +1927,6 @@
 "s": "안동뉴스",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aNnNOdkludWJBNjE3NFpiSkxjTVBMTVJJb050VWRlMW1jYmlwNnkyYWx3WVFHWDU0M015aUdpSDV4MHh5M3plYWx6QkJyMGVqeFJzcWpZRG5HcTZybUlkRlpQNA?oc=5"
-},
-{
-"t": "발효차부터 스파클링 막걸리까지…시간이 만드는 맛 [쿠킹]",
-"s": "중앙일보",
-"d": "2026-12-19",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RcnJETmF5Mnk0NFBRVHpCbkZrNHY3ZUtpOFhxTUh3M0pCM1VPTHFyQUZ4MUI5cHZ3Q0Z3RVBDSWNFMkp1TW9PemprMnZDeHJrcS03MXVR?oc=5"
-},
-{
-"t": "황칠 생막걸리, 산업경제 TV 전략적 제휴 MOU 체결과 함께 홍보 및 미디어 확대",
-"s": "얼리어답터뉴스",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FVTZqUl9SV2JLODZzb0syenBndlVGRnZWX1h4YXM3djRJdDlxbks4OHJYRXJUOFRQbzRqMF85ZENrT2RKN3k4Njhn?oc=5"
 }
 ],
 "en": [
@@ -1965,12 +1965,6 @@
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HYm9lVi1uS3ZrX0RFcVpYNy15TEFKQi1XeXUtOGVBUXh1QngzTFM3T1RUUEE4MTlMUGN1Mjh2b29reTlFZUpQSjR5Mzk3Vy1TWjlSQXd3?oc=5"
 },
 {
-"t": "세기 전환기 한국과 일본이 상상한 2050년, RUN=DIM",
-"s": "VISLA Magazine",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EZXRDS0x4LWhCSF9udDY3bTllRFBsWl84czRJYTgwSGFiUHZjQWZtRE82eFNSU1BKSFFRLTlCMWZGUXN4dUZZ?oc=5"
-},
-{
 "t": "[NNA] 일본 요요기 애니메이션, 한국 관련 5개사로부터 자금 조달",
 "s": "아주경제",
 "d": "2026-12-21",
@@ -1983,12 +1977,6 @@
 "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlp1aElCX3B4OFl3d1FnbGk3NDFzSzNnTXBnam0xd2VjS0Z5Vng4Q3RoWm1vd3EyZHhDbWhJenZ0RGZMcW54U3NDLWgwdFNtX0Nvcl9NUDFIVVNPZURsUVlnNFpyT0hSc2JhcHVDUXNrbGxsdkhQX1c3MXpfLUdOeFJ30gGWAUFVX3lxTFBhMlpaTzBuR21YVzdVSjkyWmRrZ09lUTloRV9DdU01RXlqOFhtX2lRRW15ellqQUt3ZEFRTVpIc094Qm9sb1N2QXdBbm85Um0zY2hRZ0VCYlJZZkdCV29INUl5RHVtWF9rblM5bnQwWmVLSlNMY3ljWTM5Rk5ubEhsTEVGSG1haDg1bzNJLUtKNk1FN2ktdw?oc=5"
 },
 {
-"t": "코리아넷뉴스 - K-컬처 외신 보도 더 다양해졌다···관광·뷰티·애니메이션으로 확대",
-"s": "문화체육관광부 한국문화원",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNUpCUkdmei0yNDc1RnBQUmFwcjY5M0ptZHRlNWNiUlNXbUNVTkRfR3BhYW82cnVDNG9WTDRsdTM2MnItbjZySTVUTnVsZVNnQjRJYTMtaHNEOThzbzhlLWdQeWxVdjQ5UTU1YmJSeE1FeVVDQTZ5dE1FSmIzczgteWcwRjViYnprZDhjR3JLTkI5Sk85dlhMU3MtN3lYdlJaWnRiSDJzb1ZpQjBVMFFVZEx2ZExPdVBqRkQ3SS1MU3dmbUh2OW5nUV9EWllzUTBuSi1QcF8zLXJnS18wR2ZfZXBJOC1CWW1aelJLTWNTZzc2WmlnUEE?oc=5"
-},
-{
 "t": "애니플러스, 웹툰 IP사·제작사 15곳과 'AI 애니' 제작위원회 출범",
 "s": "전자신문",
 "d": "2026-12-18",
@@ -1999,6 +1987,18 @@
 "s": "한국금융신문",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94RkRGeHJWaXFoUDJZb1V4R1NEZnZGNHZTU3ZwLXlyVWo3c0FpWFZfWm9Bcm1nQkdJbEFwbXRTZm5QOGMtQUpOWkVETzhQRmhlWWdlME5NcW9Ud3FHY0I4SU1aRGI1ZVViVHRlTEJhQXRUV285dE5jZWN2ZWY?oc=5"
+},
+{
+"t": "대한민국 과학상·공학상에 '애니온' 입증 기여한 심흥선 교수 등 4인",
+"s": "DongA Science",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42bmFGZ1NpSkdWSEFvQlVSLXVud09UOUEzRkRWNmN4RUtQVHBNUlg1VHQwc3VsSWZhZFZkUVcyc2Iza0ZsNTFzT0w1eDV4bmlGdU1Dag?oc=5"
+},
+{
+"t": "로커스, 핵심 특허 9건 123억원 가치 평가",
+"s": "와우테일",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XUmtRTlRXT2h1NkZBYVFZRUF2eDVCZ3BNMzdSWWR5RUVOZ3dRaURQV1JtSTJLSy1Qb1dQZXBnd3BVY1FONFA2U25JNW9seWc?oc=5"
 }
 ],
 "en": [
@@ -2015,10 +2015,10 @@
 "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0tzZ3ZIdy1odmRxS1JmTll6Mi1zclFseXQ2SnEtOWhwRWJtdjk0MGFHQl9ReGZfeUlHdUZhUzEwTmVuOHJNQUdGSE9oempkZWwwdzFUaUpmbUYxMG8zdmxzTFI0WXQ0YnU3dnJXb0FNX2RHZDlqZ2tvQjhmU2hwbkdnaU1IOFhxeGJfc1FBX2NQckl4UjBtRHhQcHlhUQ?oc=5"
 },
 {
-"t": "Int'l media coverage of Korean culture expands beyond screens to food, travel",
+"t": "Korean content agency opens Philippines center to boost market entry",
 "s": "The Korea Times",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2dsUmxCNWhaT3lnVDlPZFVacWZLTmZKSVd3RDBpX3BtcmlzS3lTTjY4ZVV0S1R5a25URXplYUcwNTJ3UGU3enoyNE1FM3BjNWZGU1diUm95bXE3SlNnSW9ydF9UYnBiTjlka3VUN1JPeTdhQThsaWtBaHp4eU1tNzY4dDJNMXJhckpmN2VIOUdxSHFueUVqd1JsZ2F2TzhPdktmS1VfSkVPaFNLUE5zRFA0bk1jczZFS2JoN21tQ1RwZ9IBxwFBVV95cUxNa3ZGakpKWHR4by1NdExDdHIxV19SRHJCUzQ5am5kSzRCNnpqSi0wa1ByUEp3NGpGY2lRcGtMa0Fra2c0cGd4NHdqRmxuUkRPZm1UaWh6SUMybU1JWFJ2V1BPdDUwVmRWb1NPUVh6Nk9LbFF5TGl3U0xpM0ZDXzVEdUE0Y0g4NzlBSzAzSVNuTm93d2V3NkdzRlhjbUZ2SXM3enp4QmZvSWJQd3UtTlRrUkxtQnc2dlJMSEhGWGdVcWxpaHk4SXJv?oc=5"
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUdoLS1hMnk3MFZoeUN3d3ExY25uV3d5bWlXNmo1TmZTRWhYeW9CUGtRNllmYVdVUUxLOG43NmtET25IYlkwbFNGMXhfTlVqY0lYdFc3X3p0dEhSbFBlUVJ1RXZleVVYOUJhUEIyQjFnOXIzeDlwTjF1Mkd1VHZKSjN4dDB3U2pGaWd5VWRpMnA2MjhIRG04cnBiOTIzd3lrdzMwSXdXZXhtRFlBOFNEb2RsbmViWXVG0gG-AUFVX3lxTE9sQl9MU1RBQUxDNUtWbEtsQk00cVZjdzZRejI5N0xjOVVsUGc4X3NIYXo3Mnh6R2ZXLTFMM1RRM2UzWHdMMDlGWGstR2l1UjZheUxRdEZNUHhGMjZueTZoUFpFNXFtd2dMVWJjNVpIOTdwMWdNcEFSMzNiNkczeXdsRnJDenhPMG1SR1Y5Y2dnNkU5di0tazRWSUpFdEY5LWxINzNFQ0dHN01fU2ZnUzBiZElaeDJLZGhHYm1aOEE?oc=5"
 },
 {
 "t": "NIPA Opens Over 10,000 Motion-Capture Datasets to Korean Firms for Free",
@@ -2033,38 +2033,32 @@
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FYTRqSkhWV3lpLVVMdFdvdDIxekxEUGRlMVdfc05xWnNzbDIwY0xaU2QxRWZMcXZEb21BdDQzR3pjUEpzZUF2SG1lYlFLakNtQTVEa3huU1FTdFNjUGxaVHNPQWFsY08tYkhndHVB0gFmQVVfeXFMTVdpNVhVdEJsaTJleEVianhfQUNkbWk5cTZtNTlCQmtDTjN5TkcwUURHc3ozZUlEMDJLWjRXZEtyazFzcnhOY1g5MFhrYmhVaUpjTURFQXVmX0lRU055Zzk0eVdHN1pn?oc=5"
 },
 {
-"t": "Korean content agency opens Philippines center to boost market entry",
-"s": "The Korea Times",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUdoLS1hMnk3MFZoeUN3d3ExY25uV3d5bWlXNmo1TmZTRWhYeW9CUGtRNllmYVdVUUxLOG43NmtET25IYlkwbFNGMXhfTlVqY0lYdFc3X3p0dEhSbFBlUVJ1RXZleVVYOUJhUEIyQjFnOXIzeDlwTjF1Mkd1VHZKSjN4dDB3U2pGaWd5VWRpMnA2MjhIRG04cnBiOTIzd3lrdzMwSXdXZXhtRFlBOFNEb2RsbmViWXVG0gG-AUFVX3lxTE9sQl9MU1RBQUxDNUtWbEtsQk00cVZjdzZRejI5N0xjOVVsUGc4X3NIYXo3Mnh6R2ZXLTFMM1RRM2UzWHdMMDlGWGstR2l1UjZheUxRdEZNUHhGMjZueTZoUFpFNXFtd2dMVWJjNVpIOTdwMWdNcEFSMzNiNkczeXdsRnJDenhPMG1SR1Y5Y2dnNkU5di0tazRWSUpFdEY5LWxINzNFQ0dHN01fU2ZnUzBiZElaeDJLZGhHYm1aOEE?oc=5"
-},
-{
-"t": "Trigun Creator’s 25-Year-Old Action Game Franchise Returns With Major New 2027 Release",
-"s": "Essential Japan",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjUwWF9pRlJyc3QwRVl6QzJNRlBPOUVzcjl2T0dpX3BVLUUyS2F2Qy1XUEZ2V0MtYWFib19IU3ZBZHlSbVZCYmFzZGluOTZoNFVKcjk2dVdQRkNLOUxseTRGUEd4MnBiY2U2ZEt0bnZYNFNFWnM3N3p1bGdOWndBb1JiYnkzd20wSmhWNlhOeFNnUlRUNDgyei1uM1BGZDNMWWluS3B4dXJCTHpqXzh0dGV2LWI0OWhSWVBv?oc=5"
-},
-{
 "t": "32% of Korean Teens Dislike AI Anime Art, While 68.9% of Adults in Their 60s View It Positively, KOCCA Survey Finds",
 "s": "OtakuKart",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVU9CbFlrMDh5dlVWdmtKdEM3Y0tUMjVZUXlIWXpsNUV4cmdyQWh1bDROMk02cGdXd0pkcnJZNTF5R0NYQjVJZEFqOF9IMmhJYmdlSW9DMnpiZU5CeWplRXY1dEE0MDlRbDRXVG5GcDJ2VlVIa19ORG84Z2tsdm1KVzYxTE05cEp3eVkxRHF4eF93X2VxVmlpVUJtckQxbzdWblNTQ2w2bk1iSnFGcWI0aklNYTRlNEdGTVVGQkJmNzg0LXlhaGJYd04yMUFZQ2s?oc=5"
+},
+{
+"t": "'Not Your Typical Reincarnation Story' officially gets an anime adaptation: First visual, cast and story details revealed",
+"s": "Business Upturn",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQmYydkR1TWZBUXc2NkxfZElXWi1pbDZzS2FxS2NzVWxlQ3gxS0ptLUJqcmF2U0RKSzNZNm9IU3JSZno0S1ZOcFcxQk1KWTVGSDNYOTY4UmZiSTRyVEVEd1otVUFkVjBiYnc4aUgyQVl5eUlNODdGSTdPcUxXRDVxX1ZGUjdmSEJUNURTbGY0ZnRjNnMzMVJyQ2VDMW1TeFhycDRCdC1EQlpFSGEwdWk4UHBKTWRsR0RWSk5oU2tiTl9zTDBZaUJsZ0JHVW1vcHJNQkZzc2h5Y3dGWTFSbGFHSGNwT3l2Q0hIRWVScS1oa28xeThVVHRNOUlFVjlYQQ?oc=5"
 }
 ]
 },
 "study": {
 "ko": [
 {
-"t": "한국취업센터, 대신대 앵커사업단 외국인 유학생 취업지원 프로그램 운영",
-"s": "한국대학신문",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HTDdEMDNEVEUzdWNDbHAwSzRyOGtPZ2Z3ZU44VHlGX0JMcDhnaDREalk4ZXVJc3k3NVVycmx1R1lrMkJFR0xpZzJpbmRiSnNvb2xJTjY4Smw3a0pucTYtNDgwNzAtdw?oc=5"
+"t": "외국인 유학생이 본 집회…“우리도 한국처럼”",
+"s": "채널A",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MQjRHMVExeDhRVlhUUXl5NDRzQ3RaTW1mZmhWMGlzSFFvdnNlNXFPM291SXF6NE9uYWVvX25IaTRrSjJSbkR1a19hTDJtdnUwNUF4cThNOHg3Q1MwWWfSAWNBVV95cUxPSkZ3Yi00enlBT2NZcnhuSTJFYVlpOW9hNjFhdWctNFN4OUZmQzVaam9nd3U2dzF5RUFRdXNkbjUzS2dmUGVnMGJJS1d6LVZCb19fQThGSm5QLVlIZEZoSWhHblE?oc=5"
 },
 {
-"t": "12화 외국인 유학생 박사 열 명 중 여덟은 한국을 떠난다",
-"s": "브런치",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5MndLNW03MzVwZEprVUZCa2xKQ1pWUGowLWxCSUl1QzNTMVBtS3dsVkJIanVpekFDblgtaElIRks3Q1VsTF9GRm1WMnNmcGRaTmc?oc=5"
+"t": "한국취업센터, 부산과기대 앵커사업단 외국인 유학생 취업캠프 운영",
+"s": "한국대학신문",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44d3E4dEJNcnBuVTRHWTlJSVhsS253YjVrZko0Mndqcl93UnA4VjB1SmNDZ1dXUmRHWVBIZXhBbVNoeUVQWS1nMm9XRTU4S1BUUWlrUE1MWHRORUlHc0hTOWh3OTZJUQ?oc=5"
 },
 {
 "t": "국립부경대 '2026 외국인 유학생 아이디어 공모전' 개최..'한국 생활의 해법' 제안",
@@ -2085,22 +2079,22 @@
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rR2VSOFpUa3pVYnVCV1ZsMDYtUjQzZDduLTQxcjZGUFcxN181M1VOQjRHbmtNbmRLOEJmNk94MHJwWkpGdjIwdWpacHROT0dwUVFhVmk3VmM0Wk4zWG9CNjhvX2Q?oc=5"
 },
 {
-"t": "경인여대, 외국인 유학생 21명 대상 진로·진학 탐색 지원",
-"s": "경기일보",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X1RzRk5kUzQ2VERDU1lKWTlPU1JOeW9GWURNd0lreUNkdTQwdnlIU0ZfT2FnRG1ObTlQZlZiNkp6cTN5Z2ZyZTV4Wl9RZlhLX2tOMVVDTHV2Y00?oc=5"
+"t": "코리아넷뉴스 - 국내 상주 외국인 180만명 돌파···10명 중 9명 체류 이어가길 희망",
+"s": "문화체육관광부 한국문화원",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSlFsSWJaQjRmWTl4M2lrUHpDZWZPbnZkSUNLNTloUmt0OXZCVWZCejBJQlUyNGVvOHp4TW1FZTJRQVZFdWV4VXFyVjJ0QWJzeldoU2o2dW5TQ1dUVkRHSWFhZ1p4TUZMTHJpYmRXY29zNTJOdTFVekhnXzdPa1JfZkh1UHlENVdhT1FKOXM2WFQ1ZmtCV3RYTk9ZMWZPdlNJQlJ2NTdEVGVXS3p4N1VMYzFNZUZJbWxTRmNTOERpTzZDclMzTFpDczVCbXlBdjR5bU5HQTRvaUZscjZzazI0bl92T3dsOWdwTndTcjVZdk9DUDFTZFE?oc=5"
 },
 {
-"t": "경인여대, 앵커사업 컨소시엄 대학 연계로 외국인 유학생 진로·진학 탐색 지원",
-"s": "전자신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtQ24yQnk1R1V2QWcydHFqRzhzVFpqeXdNbkpGd1FMb3QxRlVDRnMxcHR4WnBSOFBwOGU5cXg0NXppQTlZSkdRSF9DOFozZw?oc=5"
+"t": "진도군, 외국인 유학생과 함께한 문화예술 여행 마무리 > 뉴스",
+"s": "더코리아",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CNFZWc1UtWlZVelVORElWbjZROGlPLU5WVTEwSHFFSHYwcm9Ob0JzQTkzaHdvTENjRU5CNk9BMTVBTlRJS2RuUXA0SQ?oc=5"
 },
 {
-"t": "부산외대 K문화교육전공, 외국인 유학생과 함께하는 ‘이웃 나눔 김장’ 성료",
-"s": "국제신문",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUVwSnhPb1RWdWR2bWRNYldDcnZVSmV1bUNETVA5QXIwZFhGN2x4QklhXzU4RFdjTEktU1ZNZEJvd1hJcllMRXBIRVppblY0eTk2aVpmeEJmYTVzbjJBWGxqd0R6WVpkbGt6V213OHVfS1RlMzU3Zkx1bTdHMDlPN1MyT3ZuR0tsTGk2TVlB?oc=5"
+"t": "내·외국인 등록금 이원화에 유학생 부담 가중",
+"s": "이대학보",
+"d": "2026-12-20",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pUUp5Uy1KdkFRbmNqclNPdlRhMHQ0VlVCLXF2QkFtOU9XZDJvRERtMXpBTDg4d1BEM3dndEZtUXRYX0FwZUJuakxlOVFid2ZnNEdGcFY3REZKVGpxWlhlRnk5MWpYdW9wemfSAW5BVV95cUxPR1BVS01iOGMzelJzU1pyWjBiX2w2SkZVdUZCMEZnUkVyX1RiM1daQUlOSWhybktVS1A0OWlhbHhwUXM0ekhjbC1oSElvVXVOT293anFpWkJPektpSDBnZWhLc2JpQmtrMzdDYzlQdw?oc=5"
 }
 ],
 "en": [
@@ -2111,16 +2105,22 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2dQOFA4Y3JmQU5aWENaSFFUUkZSMzl2bWhUR3B4UVRTVXBOWUYwR0hmV1FjeUhVaC12MlVWbnAzZnVKOGk3Q0kwcEtIbEdyUmgybjdES2VFYkl5S1Zwc3A1TGJFMGluODlnNG91bUxkV0ZZOHBFaFRhWHA5bk1hb0tDb3I3U083ejVOdlFWRkcxNVhDemZ3?oc=5"
 },
 {
+"t": "Beyond the Passport Stamp",
+"s": "American University",
+"d": "2026-12-17",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMjY5VnFJN2RoQ2Q1WjlzMm93bjBVLVpfOG9UODMxUlZRZ2RmMjk1bG5oX0ZZRjMzakZPU2RFLVNtcWE0eE1kakE5VFZ3OU1mWnlhaFNpQVNITkNiWFg2S0N6QlhGaEgzQlQ0S1VR?oc=5"
+},
+{
+"t": "Student Tackles Access as a Design Problem",
+"s": "Syracuse University Today",
+"d": "2026-12-15",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0drWURTMFZ2eDRnbE1lSGp5ckswZlFwai1kZ0JmSmhHNTM4Vy1vbXk0UEhMbl9iWTl5YnlrS1BOdXZBZm9LOTNoTnZCYTlTYUFxQTFrZV9lQVJmbGR5cF90S0wwVldyU295NDY1Vkc2aFBNVUlwRnJDYktHc2dEVA?oc=5"
+},
+{
 "t": "South Korea considers new Korean language requirement for international students’ part-time jobs",
 "s": "The Economic Times",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNemh6UllFZVU5Tjhkd0l1VGVsWXRXUU12UXB6aUV6MlBaUzRpQll5c1ZPTGx4dEhULWFxeEtwSURuSEhvYVVQUVBubk94Z0tEZVpURnkzaWptc09UdEJ5QVplQU5wcV9SRUhKbElBODNZNWZqTHU1OUR2MkxHQ2g0MzJxaVhXbXpxVlF0d253Ni1PTTd1Q0M5aHoxQmpPTWprd0RlQjAwU1dWZl9zRDEzYUNiZXl4bW50LTdLaWpCYmNfUGM0czN3ZFhXbEVRbURVbDFtM0V6QVdfYXc1UjctR29VUWs0MGdoUjJTazQwaFTSAfYBQVVfeXFMT1Uwby1zQlJ1TFlWaVB6WTJJajJ4NURBbDl3QUlZZDN1QTgwdnlIUG1yemNXQmlJRGN3WE9maDliZFpHQV8xYzVwR2xXNjB2YkRUdFR5WndVbjdib0NIUTF5NDM3RWljUVlyLUw2LUpXZDc0SzNJTXJSMkNlbUtnSm9pTTBzUFJ1ZmR1dzc0ZmhiNmRJc0VCYnBMZFpINm1Da2xHOWlVcWRIUmhXRFlVcWEtdmJEbHFoam9FY244NkNPTUZ1Z082OEQ0dVR3LWRrOTBxTDVHczF6RFFUUlRZZDFTeDJxN2pBaXVPRDJPb0hiUUVTVmh3?oc=5"
-},
-{
-"t": "International students protest steep tuition hikes at Korean universities",
-"s": "Korea JoongAng Daily",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlFYQXJJV1VaZ3VzMGJXMHpfWFNDUnBmbk82clBBWllERDJ3SnRLY05TbHVFZ2hkTGQ5T09qeFhhUElQZEs3TlY4WGhZQmpMRFNMOS1TeFYyTVRLY0lhUFh6VGFtU2YxaGRtZ1I2WlpibEZjUElfamswMDNTcnNCTC0xcE54LXAzeU91NjRFQk41YmJKVmpGcVVURFQySkJ4bXRNWURiWEFET2N4US1nSEgwOGQyVGNPX3dnaXVWZkw?oc=5"
 },
 {
 "t": "How Michigan State became a pioneer for international higher ed",
@@ -2145,12 +2145,6 @@
 "s": "VnExpress International",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMEpIRHpId21CTmFBY3RFcDNiSEVIV2RZcWpGTlRPMU5uSkJvak5oTWFEZ183N2ttbEE5TmpDVVAxMUFCUVNMSEhlYXFLTDZ6TV9LcmMyQVhFWi05WTlzcUpOckUtWWtUWHE4YUltNTNLeUJPX3A5Tm1OR3I1eFdMeEFEQVdPQXhNY0hQZEhzZ3dVWjBkb3ctX0tpRXVnNEFhZFdqcDRNdjB0cW03aHgxczNraDlGRWdvYklEdmEwRmlCSzF3MlVPTHpB?oc=5"
-},
-{
-"t": "Aging Smart: How Korea Is Using Technology to Meet Its Demographic Shift",
-"s": "Carnegie Endowment for International Pea",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzNXM0oyZ2FEcU5JM1dWTmxHTTdENnVCM1BJWTdEdXItSV9qeG4xX1E1NXZHSEtMbWxRdWlQcHMxaFdtMjdkUk1ZcG9Oc2lXRXRDX2JDbzJMMEJBTDZreHk2S19jcWU3cThMamxzR0VyWFRaMzllTndNVnp2R2stdmx3eUlYNXV6RTk2Vi1tcDRNSHI5b3NmTl9FakhwOUtsVE1UR0IzeTd3QXRRc3NablM3a3J5Q2hub1E?oc=5"
 }
 ]
 },
@@ -2161,6 +2155,12 @@
 "s": "대한건축사협회 건축사신문",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ydjJvQkpMNGxwNHZUV25zQjhoLVFCWXE1TUJZZVM3dFpaQ19zVFZsbGtSOVU1NHlyeHhIYnZHdzBxbWVsajNKZXJ5Z2swR0l5N1JwYW1wdUNjVWFHXzNOYWlzMlhFamc?oc=5"
+},
+{
+"t": "한국건축구조기술사회, 2026년도 제4차 이사회 및 송년회 개최",
+"s": "대한경제",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPajc1TWR3V3RPUHRRZklWSkVOQm5icElIeXA0R3dwb3hQWlpxeWZ4R1lCbkp4aWZhWDlpcTNmZF9UTVpWNjJaMW5OT1A1ZkN2NmlIaHVnbUs5RGdYWGJmcEcxTVlMdFJFeVZ1Mk9lRVdTQXlI?oc=5"
 },
 {
 "t": "서울시, 건축안전 유공자 20명 표창",
@@ -2175,34 +2175,28 @@
 "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGT2RnREZOV3g2WkgyeDdMUms5ODQ0R01qQk51cGhOc25xd0piRm0tLVJqaHROOEliakxjaHNVLXZFSnRFcHpNV2N0bEhSZEVuNlBDWUM2cW8tQ3dLTDA4VkFEZXNveUdvVFlF?oc=5"
 },
 {
-"t": "서울시, 건축안전 유공자 20명 표창… 안전사고 ZERO 서울 추진",
-"s": "대한경제",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IVzRmdFRHaXBVeHF6MzJCZ1JrbGlDVGV4RGxGNUxwYm5PVllWTmIzNXVnc1N3R3JsUjZxSGZKLXlsODN1bFVNNUxTbnBsNkZibElDemxRLUlZaEkzMTBkbkVPcUdyV3pZY0ZTUE9TWTNuQXc?oc=5"
-},
-{
-"t": "충남도립대 예비 건축인들, 보령서 ‘세계건축상 수상작’ 설계 비법 탐구",
-"s": "녹색경제신문",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BTklfUFJYR215R3hLcXF3QXZLQURCSTdZTUVHSUNPaEwwdllFUnpwWTRwa1RRRkxGS1kxSTdMLUxOOWY1V1Myd3NOeUpUMEFqN2FMVHlPMnR1OEZMUXYtVDJIUXJtdHly?oc=5"
-},
-{
 "t": "\"건축가들이여, 67세에 모두 은퇴하라\" [책과 세상]",
 "s": "한국일보",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4SjhGOHdkdkRvdjdlOWVZWWpWREJRdVlXbWxEUnJQQWhvN2NOenkySWFYMXBhM3VpSExVVkswa2tZMFFpcEYxdEZEcmRSdjFKbE5VTmR2N0c3eDl1QjdieUlmdUZSdkVGVlRiX21R0gFzQVVfeXFMTU1iczJJa01CTU9wYkY1X1BGZ2VrZ1lDeWZXUUJiNThSRVoxbi1yUFgwM1lCU2hFS05oV1kxUjRkLVd4aE44c1IwVTdIMDRtQk9FeXNmU052dGp2dlJyd2gyNFFNMzJIR0RmQUVESVJUbTRSNA?oc=5"
 },
 {
-"t": "동네 사람을 행복하게 하는 건축이 진짜다",
-"s": "단비뉴스",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wamJWWXZWanU5eXRXM1VYaUc5blRHQURMTWpSeXBLMEZ2cVlTVjZKV3l3bHUwaE1OMVQ3MGRwbGNQeXRlUmJ0OTRNbWpkTEdLVXVHSmN3cGxtcVBvUDNDZ0dTQzhldEk4bzJn?oc=5"
+"t": "종교의 경계 허문 건축…경북도청 신도시에 문 연 고운사 녹야원",
+"s": "연합뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sUWhaeDRlS21KSHFEUTV0N2szMHlFSHlnNzdzaFA2ajU2SHpkNWtlakVYdzY5UmVvZHJPbFoyU2MzRGV1Ry14STk5cnNfQ1hiOUhFSjE2ZUs3cUstSk5YZdIBYEFVX3lxTE1sUWhaeDRlS21KSHFEUTV0N2szMHlFSHlnNzdzaFA2ajU2SHpkNWtlakVYdzY5UmVvZHJPbFoyU2MzRGV1Ry14STk5cnNfQ1hiOUhFSjE2ZUs3cUstSk5YZQ?oc=5"
 },
 {
-"t": "2025 한국건축문화대상 \"공동체와 미래를 향한 건축적 해법을 보여주다\"",
-"s": "서울Pn",
-"d": "2026-12-18",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKNEdPRXpCTWQwa3Z4b1hGcjBBcHQ1cnNwdzJLZU0xMnZ6MlphYXlzSGlhdDA4a1pWd3FqR0VkR2ZaSXZacHJ4WFVBSnJHWnFtd05WUjZGdmx6cHRFbGR3Z2VKSjlrZWlQRURhOU1rZjVXZ01UQXU3a0hTMA?oc=5"
+"t": "[영상] 남원 한옥 숙박시설 '명지각'...한국건축문화대상 수상",
+"s": "MTN 머니투데이방송",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WVnVIZWFvclVWSHlCUTJNbmNkRGg5WWRMTUhUQ3hkSFdSSEZnZ2pudzZXZjVGWkxaSXBTUERtSnhETVZWMDVha2JVTW1uTzRKQV9MS3pRRWJkTjgz?oc=5"
+},
+{
+"t": "한국 근대건축의 가치 깨운다…인천서 김수근 특별전",
+"s": "파이낸셜뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zTVhEN21Ba1NaQXZzSm9VdTdsMnZxTGN3SXZyVjQ1cUkzYTNUWlllUHRSRldVYzVXalotRGYwYmZ2dXJna0ZqZFZBcG5JOGgyMzVSRTFFNzZ1QQ?oc=5"
 }
 ],
 "en": [
@@ -2213,16 +2207,16 @@
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOS3ZOT3dCQ19PeW14TFdFVnUyN3l4MkNXdFBSRFFvdXlIcUJoWjRReUZHbVhOVW55WEV3X3F2aVdidE84c1ZTazNMLTFNWXUtcW1wajB1RHFBSDA?oc=5"
 },
 {
-"t": "DDP Magazine Library, Exploring Korean and Global Design through Print: A public space dedicated to documenting and sharing design culture t",
-"s": "K-ARTNOW",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lRUNfdkZtUUJ4eURTTG4tUFVfVWQtZXBmTUcxbWcxRFo1NEFiSnpoZE9lNjRjOUttTmlTVDNObmxtdVZtYUk3Vkk0UEs1WkgyaFZCSTQ3LWl0TkE?oc=5"
-},
-{
 "t": "Going nowhere? Enjoy an existential journey at this new maze in South Korea",
 "s": "Wallpaper*",
 "d": "2026-12-18",
 "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RRWllblQ1UHU0TFJ1SEhILUVua3h3YzJfczRwOXVHUXRWbGZXX0NvWTZvUE85T3VIODA1UVpOVDZmejRvVnhCWldWNzRMRWlmdU9HVU9SVWRZU0RvV3REY1JJSkhITkd1Y3dJTW9aNmVaMmRIMmo4?oc=5"
+},
+{
+"t": "6th Seoul Biennale of Architecture and Urbanism Announces Theme: “Bringing Citizens’ Voices into the City and Architecture”",
+"s": "K-ARTNOW",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45eXo5TExfeXllUXFNSGotVl9IRE9GY3BjeGhVbUNEYWRPSzBGZEI1ck5MWnFWVG8wZUEzaUNJZG9JOGljQUk1UzM3NHQ0OFBWTFFtWjNYcy1ZZDQ?oc=5"
 },
 {
 "t": "A Preservationist's Palette: Architecture in Color, Thursday, December 17, 2026, 6:30 - 7:45pm EST - Smithsonian Event",
@@ -2237,12 +2231,6 @@
 "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3hSZWhPYVlmTmpJcHlpaTlQQkZoYmxvOHpNeGxzUU9kYk9LbjNjYlJVcktoZDExUnROTWRIbmdQQjBFbUdtS0RTWU8ySDEteERnSzZTY0JsbWdpbnBjUndvV3BJTmpPdlFPUGF1ZGNkS2NRWVhmQVNlRUJ5S0lfX0VIdw?oc=5"
 },
 {
-"t": "from miami to seoul, KCDF connects contemporary korean craft and the culture of collecting with broader audiences",
-"s": "Designboom",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVRlX0dfNVRXY29fZlFZLWNoNHJHY19YQklQczRaNUQwLU8zTUVVV2NKU1lWa2UyTkh4QVpXMEJxdGR2YXg4c29tYTJjS3J2NVVNU19yMzdsNEZjeHFaOHRVVE5DaDRYdGdsRXlCTDZBT2NqRmRoSnlUaFRZOGpaRm9NS21jcG9fVTZqZmlnOF8?oc=5"
-},
-{
 "t": "A Concrete Golf Club Amid the Korean Hills, Designed by LJL Architects and 2K1 Architecture",
 "s": "Architektura & Biznes",
 "d": "2026-12-21",
@@ -2253,6 +2241,12 @@
 "s": "The Korea Herald",
 "d": "2026-12-19",
 "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FeVVoZ0R5ZnNLLTJSR3pqUVlzc29Mc1dHV1ZyakJVTVlyanBjUTFTLURvUGkzWGRjZERDUUNNN3VXQVFMUWp4eTZWUXJWd21aV1dQNlJuWQ?oc=5"
+},
+{
+"t": "OMA Transforms a Former Reservoir into an Art Gallery",
+"s": "Archiproducts",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZ5NUEtN0ItMTNnaDlKT1VaUV9waXhiRGpSY1NFbzU2WHhRLTA0dzFZbDdCeDNpeVktQ1k2eS1qNGk1d2w1V3c5alpIVTF0TU9uRXRHODZFcXA5emZERExuVlU2Umx6SUNhMlkxY1NsMzFIeUswOTI3ZC1Jakc2T2VreG1QVHJnSXZ1ZHVhTDh4S1h4WVdxTThn?oc=5"
 }
 ]
 },
@@ -2263,6 +2257,12 @@
 "s": "더버터",
 "d": "2026-12-17",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWmdwaV9LQnl2dXQ4eURpV1JRSXo1Q1RmVXR2NVNGQlNQb1ZNblN3YTVuQU9MYzB1Vm0zVTVZZ2wwbmNhejVoSC0yMzJBN3V5YWJwVk5nOGdYV09jSjdTNmpMbWRWZTh6enc?oc=5"
+},
+{
+"t": "중기부-외교부, 재외공관 협업 中企 해외 진출 지원 강화",
+"s": "와우테일",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2T2wyYm81djU0OHU0MG8yVWlFcVNqZVNjelBJakNwYWFBYTdCa21mR0JBOXJLeWpUb1Bud3ZBbzFEQTJZTG00WHRHYklkQzQ?oc=5"
 },
 {
 "t": "다래전략사업화센터, 'Star★Star' 운영…스타트업 글로벌 투자유치·해외 진출 지원",
@@ -2277,16 +2277,16 @@
 "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFMU5oc0Y3WUZUeDhRYkZqZjZBMk9IdWZGeFZjcXc4a3JCTWx2elZxa2Z0Nnc4V2NrRGQ4cl9WaVkweTdDVHpRYQ?oc=5"
 },
 {
+"t": "K-뷰티 이어 AI·바이오헬스까지…재외공관 활용 해외 진출 지원 확대",
+"s": "매일일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yckpaZm5nSHpId2p2N3ZOYXVIelYySkNhTk0xbVpNS1UzdjdlaGtMa1NGalRqUmJEOHlBR2QxTWZzWFVuTEhTNUZBZkNaazgwY25JZDc0VTBYVW1EMVp2eWdFYUU?oc=5"
+},
+{
 "t": "와이앤아처, 방콕서 ‘A-STREAM’ 개최…국내 농식품 스타트업 6개사 해외 진출 지원",
 "s": "메가경제",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WRm9pQVJuRE9OX3VYUzBWVGdGaHJrWDZJZmhoNmFFVVZ2M2dBWGpPSm81VjE1bnYwRGFyU0t6dU1QLU1NcXpDc0taaUxENFZtLVJYeWNQZXZLNDlQU1ZqbkVjSWUtQkhUWENuSGdRSUhzMTBn0gFyQVVfeXFMTzJuQXV4MXFESWIySU8zdnQ4MDQ3RG1RTHlIX3dPYzhlWnYxQWVHcDdEcGh3blNIVXctbjUwWVJJb3d6RFkyYzRvWUh4c3c0VzJpemg0bDNiUGRFcFVQRnFqdWI3SmZ4TEtCbnZfTG5nWjR3?oc=5"
-},
-{
-"t": "韓 스타트업은 왜 미국행을 택했나…시장 규모와 성장 잠재력 1위",
-"s": "와우테일",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VRGExdTZ4Y0ZJazlWTnhzbkUyY004WDEyVHBsREJsWExvNE55WWxRRGI1Uk9TWkZDdDgxZ3FlMXE3UnNuZHkzcEJVRWVJeGM?oc=5"
 },
 {
 "t": "“대통령님을 초대합니다”…썬박 월드옥타 스타트업 위원장",
@@ -2295,25 +2295,13 @@
 "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44bktCbXVTeHhhNDdSLVN2S0JFVmJ3OWdoYkVvT0E5R3FQN0FwTEdhT1lRaWkxOUNuUnBoc1pLa0I5ajZiVFdMUUN6T29ITTBnQlg5RDV3U3QzOGdlSVdtVVE5RnFiellkaWg4NQ?oc=5"
 },
 {
-"t": "K-스타트업 중남미 진출 길 넓힌다…중기부, 페루와 협력 강화",
-"s": "매일일보",
-"d": "2026-12-17",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQWd1M1Zfd2ZJWEpnazNNSGRyWTdqNENUelNVWFpNMVExRGRhVUd3ZDFSQjFrX3JPMkdidmNrZ1pNY0lTVUhkbFphVjQ1NENRcl9KZW9oR1EzZzVlaTdzWmQzdEQ?oc=5"
-},
-{
-"t": "초기 투자 57% 상위 10곳 독식…美 진출해도 판로·규제 '이중고'",
-"s": "Daum",
-"d": "2026-12-20",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxU1ZNVEFGT3habFNONFBXQWctSVlPLUg0blRITDJ5Tmt6LWoyVnVRVl9aQ3JlakxISTBtODk3R1VvRm1RdXlFWUZxaw?oc=5"
+"t": "세계 29개 재외공관, 중소·벤처기업 해외 진출 지원 강화",
+"s": "ACN아시아콘텐츠뉴스",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SdnVFOXZnUWNWM0oxWmpBdWlvamhnTFQtWGxzc0dHNUNlY0hwcWlZVjFlNDlNbC0wc2dVMmNNaWtjeThnc3BXUTNBNFpKM2RvY1VBdWhaejdYLXZUeFZCaDhUUmUyMzhx?oc=5"
 }
 ],
 "en": [
-{
-"t": "K-Startup Night set for Jan. 5 at Harrah's: 108 Korean startups meet U.S. investors the night before CES",
-"s": "K-EnterTech Hub",
-"d": "2026-12-16",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYVE1CREtFbzY5N1lpSVNFckZ3RnI2eFFQemU1Yk14ZENjQUFDTUR0d0ZSQ0t5aXdleno4eFlTNGxmZmZTOFFmQ3FGdkdOZUtBQm5RRg?oc=5"
-},
 {
 "t": "Tighter Technology Controls Could Help Korean Startups Move Faster in China",
 "s": "KoreaTechDesk",
@@ -2325,6 +2313,18 @@
 "s": "shattered.io",
 "d": "2026-12-20",
 "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX1Bwczk0OG1vNDFLVlJvT0JFdi1NaEhzYXZqLTdzTUd2YjBFWjRFdFZiR095aHREbzBFWFM4Mnhadk5MTF9ZdUF5Yk5pLTBsVEluQjRMNkpnemJGeW5FY3dqdHFRUmJLZTU0RkJRRlFJVEtKRFJEX3djZlhVZjZrLVVKOUtkbk9iUVFfUzVRNA?oc=5"
+},
+{
+"t": "Northern Nevada Follows AI Manufacturing Boom With Closer Ties to Korea",
+"s": "K-EnterTech Hub",
+"d": "2026-12-21",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01QmctY0FkYlhMdTdadnV4SEVhYlNJQVBvZjhybDBFODg5RDhVVXIwRWJfS2UxUFZraXdEZmdWeVMxelo0RUUzMFZMVU1vY1NuNnlFdk5od1hiSWcwamJrZUhCdWZLdw?oc=5"
+},
+{
+"t": "Korean AI Agent Startup Pickle Raises $73M in Funding",
+"s": "Emergent",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5"
 },
 {
 "t": "CEO of startup basketball league calls Seoul 'exciting place' to open inaugural season",
@@ -2339,22 +2339,16 @@
 "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXYzOXNYNWxrdUZ3bWpIa3FBSVBkdDhxWm9CbDQwbnZjd2JkY3J2eWtub1NfV2lZcDdCOUUzMmxReWFHS3FlTlhjTzRXTHNwMmR5a3oySWlqaEM4LUZvN1hTZUZ3U2MyQ2stcnVVZGZXM2pzU3ZiYzd1bGFVSWFScnAwMElvUTJWeVpRamoya3M5ekhabFBNTUpzWjFCemZILTNEVlh2M1BaOGI1U3N6QzBR?oc=5"
 },
 {
-"t": "Gatda, Operator of ‘Bbeugi,’ Becomes First Korean Environmental Startup to Top KRW 10 Billion in Annual Revenue With Waste Services",
-"s": "코리아스타트업포스트",
-"d": "2026-12-21",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5URThLNjlYaGRqUzAxRkN2NjJWYTQ4QndEblF2cklsOWkyb0haMzN1a2k5YkdyT3NMR1JmUndfQml4Ti0ybDZud0lzZk9KYTZJdXM3Wg?oc=5"
-},
-{
-"t": "One in Four South Korean Startup Executives Blocked by Work-Hour Rules",
-"s": "매일경제",
-"d": "2026-12-15",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSmxVTmFNS3NLQWExMWhmbFUyZmgtcThxWWRzVWh4S1hhRnRLcXR6cW5EQUxFYlJkdjgzdm9UZlg5VzQ4ZU5YRVp3eHhqZ3NMMGJz?oc=5"
-},
-{
 "t": "[Korean Startup Interview] CuraPulse Packs Five Ultrasound Frequencies Into a Home Beauty Device Built to Pass Medical-Grade Safety Tests",
 "s": "Wowtale",
 "d": "2026-12-21",
 "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZcWxjbkd1NVN6T1N3eWtsYXhJZE0yNjRCUW5uX29wdGttUDBNeHZJZU5DbFRQU2Q4YS1MdnZ6a3NJbV9BeklmM1lkWW9oNWJUeXZn?oc=5"
+},
+{
+"t": "Why Satellite Giant Thales Is Testing Drone Radar With South Korean Startup Stellarvision",
+"s": "동아일보",
+"d": "2026-12-22",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZlR0Ym01UEpFWnRQdWVxN0EwbXVqVWpsNEVRelBWN1h0UGIyNDhnWG5KdVBjd21UZEtNd1RBaXFvdlZHWjRxQVFqal9MRWpURHgzWUQ3Q3hzaXVmQkpJdy1IOERGZw?oc=5"
 }
 ]
 }
@@ -2362,72 +2356,72 @@
 "videos": {
 "drama": [
 {
-"t": "How Grandpa Looks at His Grandson VS Son [The Return of Superman:Ep.646] | KBS WORLD TV 261220",
+"t": "She Wishes Her Family Happily Ever After💕 #TheReturnofSuperman | KBS WORLD TV",
 "c": "KBS WORLD TV",
-"v": "dNb3TjvYl8I",
-"d": "2026-12-21",
+"v": "hgGacwhNQ9k",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "Eunwoo & Jungwoo Take Over the Trendiest Spots [The Return of Superman:Ep.646] | KBS WORLD TV 261220",
+"t": "2026 Music Bank Top 100 Stages [EP.7: 40 - 31] | KBS WORLD TV",
 "c": "KBS WORLD TV",
-"v": "-sm8130bJpE",
-"d": "2026-12-21",
+"v": "W1vDQbj0sMY",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "Kwaktube’s Best Friend Reveals 20-Year Truth! [The Return of Superman:Ep.646] | KBS WORLD TV 261220",
+"t": "Listen page [EP.6] Three groups, one packed episode!| KBS WORLD TV",
 "c": "KBS WORLD TV",
-"v": "b-RM6zfq2Ek",
-"d": "2026-12-21",
+"v": "I2U2mqOPY1k",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "Taesan’s First Trip with Dad! [The Return of Superman:Ep.646] | KBS WORLD TV 261220",
+"t": "[HoWoo Recap] Eunwoo Doesn't Approve of Dad's Food🤣 [The Return of Superman] | KBS WORLD TV",
 "c": "KBS WORLD TV",
-"v": "F6hcOntVMuk",
-"d": "2026-12-21",
+"v": "9g8HeCSvDqQ",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "[61화 예고] 형도 다미 씨 좋아해? [엄마가 미쳤어요] | KBS 방송",
+"t": "[62화 예고] 저 진짜로 연애해 보려고요 [엄마가 미쳤어요] | KBS 방송",
 "c": "KBS Drama",
-"v": "RmpHBTzKrqA",
-"d": "2026-12-21",
+"v": "i8xGm_9m0i8",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "꾐에 빠진 아줌마 취급에 연애를 선언한 김희정 ＂우리 오늘부터 1일이에요＂ [엄마가 미쳤어요] | KBS 261221 방송",
+"t": "＂춥다 자기야~＂ 애칭을 정하는 공정환&김희정, 그 모습을 본 정민아! [엄마가 미쳤어요] | KBS 261222 방송",
 "c": "KBS Drama",
-"v": "j4GfgFu-AcU",
-"d": "2026-12-21",
+"v": "yp48OIExOiQ",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "＂집에서 뭘 보고 자란 거야＂ 로비에서 정민아를 혼내는 강경헌 [엄마가 미쳤어요] | KBS 261221 방송",
+"t": "＂따로 숨기는 건 없었으면 해＂ 강경헌에게 모든 것을 말해달라고 하는 남성진 [엄마가 미쳤어요] | KBS 261222 방송",
 "c": "KBS Drama",
-"v": "qC_cveDWTFU",
-"d": "2026-12-21",
+"v": "qSlzahOHROU",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "＂내 어시가 부당한 일을 당했을 때...!＂ 배지완에게 화를 내는 동하 [엄마가 미쳤어요] | KBS 261221 방송",
+"t": "＂내가 좀 도와줄게요＂ 정민아를 도와주려다 손을 베인 동하 [엄마가 미쳤어요] | KBS 261222 방송",
 "c": "KBS Drama",
-"v": "Honatf8c3Ck",
-"d": "2026-12-21",
+"v": "pj8e25f0QW8",
+"d": "2026-12-22",
 "o": 1
+},
+{
+"t": "define Aura 🔥🔥🔥💯 #youtubeshorts #subscribe",
+"c": "ARUN kashyap ",
+"v": "AO-m2T0t3Xk",
+"d": "2026-12-18"
 },
 {
 "t": "#pov she betrayed rumi😢 💔#mira #rumi #kdrama #kpop",
 "c": "Bright channel ",
 "v": "9MIym0Q3P4M",
 "d": "2026-12-15"
-},
-{
-"t": "Wait for my reaction 😅😂#hesysufran #vi #viral #kpop #trending #bts #danceedit #shorts",
-"c": "Sufran Khan",
-"v": "lqQmAKWNfro",
-"d": "2026-12-16"
 }
 ],
 "culture": [
@@ -2472,16 +2466,16 @@
 "d": "2026-12-19"
 },
 {
-"t": "Do you know why Koreangitsidydating Americans?#koreangirls#jetstaraustralia#southkoreaguide#seoul#",
-"c": "Jojoniya",
-"v": "tuiKGYjj4LI",
-"d": "2026-12-16"
-},
-{
 "t": "Cultura Explicada: por que coreano vira o rosto pra beber? | Itaewon Class",
 "c": "Projeto Pipoca",
 "v": "hEcJTFLpycA",
 "d": "2026-12-18"
+},
+{
+"t": "Do you know why Koreangitsidydating Americans?#koreangirls#jetstaraustralia#southkoreaguide#seoul#",
+"c": "Jojoniya",
+"v": "tuiKGYjj4LI",
+"d": "2026-12-16"
 },
 {
 "t": "Korean Culture Explained #ai #aishorts #southkorea #unitedstates #south #aivideo",
@@ -2498,59 +2492,59 @@
 ],
 "kpop": [
 {
-"t": "[#잇라직캠] BESTie HAE RYUNG (베스티 해령) - 연애의 조건 | it's Live X MBCkpop",
+"t": "[2026 MBC 가요대제전 티저] 2026년 마지막 밤, 올 한 해 우리를 웃고 울게 했던 음악과 아티스트를 향한 특별한 외침💌ㅣMBC261231 방송",
 "c": "MBCkpop",
-"v": "N5mrhjiWgq4",
-"d": "2026-12-21",
+"v": "bTbpXTCas40",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "[#잇라직캠] BESTie DAHYE (베스티 다혜) - 연애의 조건 | it's Live X MBCkpop",
+"t": "[2025 MBC 가요대제전] YB X 승민 무대로 나 돌아갈래 #YB #승민 #shorts",
 "c": "MBCkpop",
-"v": "PrbuHcA7lgA",
-"d": "2026-12-21",
+"v": "QG1XFuxeFDk",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "[#잇라직캠] BESTie YU-JI (베스티 유지) - 연애의 조건 | it's Live X MBCkpop",
+"t": "[2025 MBC 가요대제전] 리즈 같은 어른이 되게 해주세요 #IVE #리즈 #shorts",
 "c": "MBCkpop",
-"v": "YGautMvl7bQ",
-"d": "2026-12-21",
+"v": "p8Oaa3qObkw",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "[#잇라직캠] BESTie HYE-YEON (베스티 혜연) - 연애의 조건 | it's Live X MBCkpop",
+"t": "[#잇라직캠] Apink OH HAYOUNG (에이핑크 오하영) - Christmas Candlelight | it's Live X MBCkpop",
 "c": "MBCkpop",
-"v": "L7q0GBjRjfA",
-"d": "2026-12-21",
+"v": "o407bTp70WU",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "강승원x곽진언x소수빈 이 조합 대 찬성입니다🫶🏻 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+"t": "[선공개 현장직캠 4K] 라이즈 '전야 (前夜) (The Eve)' RIIZE 4K LIVECAM Ver. @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
 "c": "KBS Kpop",
-"v": "zBeqf_bVCDc",
-"d": "2026-12-21",
+"v": "M0YWuH_yw6Q",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "더 시즌즈 천재 음악감독님의 일종의 고백 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+"t": "[선공개] K-Fancam 라이즈 소희 직캠 '전야 (前夜) (The Eve)' (RIIZE SOHEE Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
 "c": "KBS Kpop",
-"v": "7c8uweH6_ZQ",
-"d": "2026-12-21",
+"v": "S7O-R5nKk3E",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "이 목소리로 오후를 기대면 그날 하루는 끝남...💖 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+"t": "[선공개] K-Fancam 라이즈 은석 직캠 '전야 (前夜) (The Eve)' (RIIZE EUNSEOK Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
 "c": "KBS Kpop",
-"v": "uATz6nI0ywE",
-"d": "2026-12-21",
+"v": "fXUGOntmedM",
+"d": "2026-12-22",
 "o": 1
 },
 {
-"t": "아 맞다 곽진언 발라드 가수였지 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+"t": "[선공개] K-Fancam 라이즈 앤톤 직캠 '전야 (前夜) (The Eve)' (RIIZE ANTON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
 "c": "KBS Kpop",
-"v": "lgBLBUpH9qM",
-"d": "2026-12-21",
+"v": "uyw_qwWDrfs",
+"d": "2026-12-22",
 "o": 1
 },
 {
@@ -2594,6 +2588,12 @@
 "d": "2026-12-18"
 },
 {
+"t": "Tantara... After the first 8 episodes, we already know a masterpiece is waiting for us 🤍🎹",
+"c": "𝑫𝒂𝒍𝒑𝒊 🌙",
+"v": "ne_MyvveXIs",
+"d": "2026-12-20"
+},
+{
 "t": "최유리 - 가리워진 길 피아노 반주 with AR | piano sheet | piano cover | ピアノ楽譜 | 악보 | 시그널2 OST",
 "c": "피아노정류장",
 "v": "LtjHwpjj6Zc",
@@ -2610,12 +2610,6 @@
 "c": "outlander stever",
 "v": "6TfR0T1jb0g",
 "d": "2026-12-18"
-},
-{
-"t": "Stay With Me (Goblin OST) - CHANYEOL & Punch [Piano Cover]",
-"c": "Piano Mood🎹",
-"v": "4XKd2hg0-w4",
-"d": "2026-12-15"
 }
 ],
 "food": [
@@ -2632,49 +2626,43 @@
 "d": "2026-12-15"
 },
 {
-"t": "뼈가 쏙 빠지는 5kg 대용량 간장 돼지갈비찜, 저압냄비 황금레시피#돼지갈비찜 #돼지갈비황금레시피 #저압냄비요리",
-"c": "쿡톡 (빛 & 소금)",
-"v": "WGeBImndfVo",
-"d": "2026-12-15"
-},
-{
-"t": "how I think each illit member would cook #shorts #illit #fypシ",
-"c": "luckygrl",
-"v": "FENHJE3lnRk",
-"d": "2026-12-15"
-},
-{
-"t": "Quick Masala Pasta 😋 #shorts #recipe #snacks #pasta #viral",
-"c": "Zesty Cookeries",
-"v": "AJoN0Zi00_w",
-"d": "2026-12-15"
-},
-{
 "t": "The BEST Shin Ramyun Toomba Hack #shinramyun #ramenhack #risotto #koreanfood #easyrecipe #buldak",
 "c": "koreanremy",
 "v": "IUFxUex_ANY",
 "d": "2026-12-16"
 },
 {
-"t": "한국 오자마자 먹은 쪽파라면 레시피🍜",
-"c": "젼언니 jeon_unni",
-"v": "Cyls7u-SsTU",
-"d": "2026-12-15"
+"t": "There is nothing stopping you from eating this for breakfast",
+"c": "Sara - Nutrient Matters",
+"v": "qJr9Grd1mKs",
+"d": "2026-12-20"
 },
 {
-"t": "🌶️ How are MILLIONS of Korean Tteokbokki (Spicy Rice Cakes) made inside a modern food factory? #food",
-"c": "Mega Food Process ",
-"v": "-knjoyj8XeU",
+"t": "Hundreds of Pork Hocks for One Free School Lunch #lunch #korea #free #school #students",
+"c": "Ngoc Tuyen",
+"v": "6NDEZar7FXo",
+"d": "2026-12-16"
+},
+{
+"t": "찐빵에 '버터' 넣었더니 팔아도 될 맛! 실패 없는 황금비율 레시피 #찐빵만들기 #앙버터찐빵 #수제팥앙금",
+"c": "쿡톡 (빛 & 소금)",
+"v": "8CrorUGPyWA",
+"d": "2026-12-17"
+},
+{
+"t": "Dinner with us 🤗 #dinnerwithme #dinnerideas #dinner #cooking #foodie",
+"c": "Official Erica Sherwood",
+"v": "hxW-xxgZQbw",
+"d": "2026-12-18"
+},
+{
+"t": "Homemade Korean rice whitening cream ❤️#koreanskincare #ricecream #glassskin",
+"c": "Glow with meeru ",
+"v": "gGgZ9YeYZVE",
 "d": "2026-12-15"
 }
 ],
 "beauty": [
-{
-"t": "Best bf and spf ever #nida #skincare #ad #affiliate #skincareroutine",
-"c": "Kaylee Nida",
-"v": "iS1BgCPLaFo",
-"d": "2026-12-15"
-},
 {
 "t": "mama sehari aku seneng banget kayaknya 🥰 #morlab #skincare #skincareroutine #beauty #beautytips",
 "c": "MORLAB OFFICIAL ",
@@ -2682,22 +2670,10 @@
 "d": "2026-12-16"
 },
 {
-"t": "Skincare routine for 8-12 yrs old ✨🌷#glowup #fyp #foryou #shorts",
-"c": "Beauty+change",
-"v": "j0nxxO3mCn8",
-"d": "2026-12-15"
-},
-{
 "t": "A little self-care for this mama-to-be 🫧🤍 Grab yourself a MEDIHEAL face mask! MEDIHEAL USA",
 "c": "Kirra Lee",
 "v": "V13Kcf62WOQ",
 "d": "2026-12-18"
-},
-{
-"t": "How to use baby oil🧴#babyoil #bodyoil #kbeauty #skincare #koreanskincare",
-"c": "kochacha",
-"v": "z9zlIDBXfBA",
-"d": "2026-12-15"
 },
 {
 "t": "Homemade Korean rice whitening cream ❤️#koreanskincare #ricecream #glassskin",
@@ -2712,24 +2688,36 @@
 "d": "2026-12-16"
 },
 {
+"t": "7 Skin Problems, 1 Solution! Simplify Your Skincare Routine ✨",
+"c": "Dr.Virali Dabhoya",
+"v": "4V9kf-Oln-o",
+"d": "2026-12-18"
+},
+{
 "t": "Korean Viral Cream 😍🔥 #trending #korean #seoul #pregnancy #skincare",
 "c": "Sandy's Life ",
 "v": "EHKVR7zM3Xk",
 "d": "2026-12-16"
+},
+{
+"t": "Jonibek axis-y tanlidi. Sizchi?😌",
+"c": "Yulduz Erkiniy",
+"v": "6FEb2ecq3vM",
+"d": "2026-12-16"
+},
+{
+"t": "Still can’t believe #nida #skincare #ad #koreanskincare #affiliate",
+"c": "Kaylee Nida",
+"v": "2E5Bml0bP6A",
+"d": "2026-12-18"
 }
 ],
 "medical": [
 {
-"t": "캐나다였으면 1년, 한국에선 며칠?",
-"c": "한국반응소",
-"v": "8MNmplzxASc",
-"d": "2026-12-15"
-},
-{
-"t": "\"한국 병원이 제 목숨을 살렸어요\" 미국 팟캐스트가 털어놓은 MRI 171달러 한국 병원 이야기",
-"c": "사건의 끝",
-"v": "UWk7dYFxGlY",
-"d": "2026-12-15"
+"t": "Kim K's skin got messed up in Korea? Watch this before your treatment 🇰🇷",
+"c": "Soo Beauty 수뷰티 ",
+"v": "C4w3phuSJ6U",
+"d": "2026-12-21"
 },
 {
 "t": "How's your trip to Korea? #shorts",
@@ -2738,16 +2726,16 @@
 "d": "2026-12-16"
 },
 {
-"t": "our K-Beauty experience in Seoul, Korea",
-"c": "the.tale.of.travel",
-"v": "Ld_DpS2UF3s",
-"d": "2026-12-15"
-},
-{
 "t": "a korean skincare experience you NEED to add to your itinerary 🇰🇷🧖🏽‍♀️ seoulistique seongsu",
 "c": "shivaniwithluv",
 "v": "Fn8txMb_eD4",
 "d": "2026-12-17"
+},
+{
+"t": "Why I Flew Across the World to See a Doctor",
+"c": "WHAT'S INSIDE? FAMILY",
+"v": "UHhAh9q2dgQ",
+"d": "2026-12-22"
 },
 {
 "t": "Korea Ma EPS worker ko Yearly Medical Checkup ll Korean Hospital Experience 🇰🇷",
@@ -2766,26 +2754,20 @@
 "c": "kbeauty and the local ",
 "v": "BJO9oBUJspU",
 "d": "2026-12-16"
+},
+{
+"t": "Planning a trip to Korea but worried about treatment downtime? 🧳",
+"c": "nohdglobal_official",
+"v": "X_JHVXHeUMQ",
+"d": "2026-12-18"
 }
 ],
 "travel": [
-{
-"t": "DOING 2 OF THESE ALREADY COVERS YOUR PLANE TICKET 🤯 #korea #koreatravel #seoul #seoultravel",
-"c": "sopheats",
-"v": "IUc8fuHdewk",
-"d": "2026-12-15"
-},
 {
 "t": "72hrs in the City that Never Sleeps: Seoul, South Korea",
 "c": "Doobydobap",
 "v": "j1MsLfyi7K8",
 "d": "2026-12-16"
-},
-{
-"t": "It’s 2am in Korea and your hungry 🤤",
-"c": "Gopali",
-"v": "kPqyR68cz6o",
-"d": "2026-12-15"
 },
 {
 "t": "✨ Gangnam Vlog ✨",
@@ -2794,10 +2776,10 @@
 "d": "2026-12-17"
 },
 {
-"t": "Why I left Seoul? 🇰🇷#lifeinkorea #foreignerinkorea #koreanculture",
-"c": "Palindri",
-"v": "rSra3j5ndCs",
-"d": "2026-12-15"
+"t": "Asking a Stranger in Seoul to Be Friends! ☕️ #shorts",
+"c": "howabout.official",
+"v": "-eD0E6TtEGA",
+"d": "2026-12-20"
 },
 {
 "t": "24 hour shopping challenge in Seoul south korea🫨",
@@ -2812,13 +2794,31 @@
 "d": "2026-12-19"
 },
 {
-"t": "친구 없는 도비의 생일 A Friendless Dobby's Birthday  #korea #seoul #travel #japan",
-"c": "도비썬 dobbyson",
-"v": "O5CK8kqJXEw",
-"d": "2026-12-15"
+"t": "A Girls' Day Out in Korea 🇰🇷 | Cafés, Cats & Chaos 😻✨🎀",
+"c": "Poonam Naruka ",
+"v": "zhZK9PQcs9A",
+"d": "2026-12-22"
+},
+{
+"t": "24 hrs in korea! 🇰🇷 (costco food court 🍕, salt bread 🍞, korean bagels 🥯, matcha 🍵) | VLOGMAS DAY 10",
+"c": "more meimei",
+"v": "iIb8KVHLiqA",
+"d": "2026-12-20"
+},
+{
+"t": "I left Seoul at 4 AM for a week in Busan",
+"c": "rebeccainkorea__",
+"v": "0U6Nb6mkrus",
+"d": "2026-12-16"
 }
 ],
 "webtoon": [
+{
+"t": "국어 괴물 표지 속 철수와 바둑이 #44교시생존수업 #웹툰",
+"c": "고닥스토리",
+"v": "kIT5kpvJ7fk",
+"d": "2026-12-22"
+},
 {
 "t": "The webtoon writer I admire most ✍️ Webtoon recommendations from a working manga writer",
 "c": "Mangaka Brandon Chen",
@@ -2826,16 +2826,16 @@
 "d": "2026-12-16"
 },
 {
-"t": "#manhwa #webtoonrecommendation #korean",
-"c": "kiki_sedits",
-"v": "yyPW70KwiGc",
-"d": "2026-12-16"
-},
-{
 "t": "Manager, What's Wrong With You? 💗 | Korean Webtoon Story Explained in Hindi",
 "c": "@janvi_sharma",
 "v": "nP3W9GBZt2k",
 "d": "2026-12-19"
+},
+{
+"t": "#manhwa #webtoonrecommendation #korean",
+"c": "kiki_sedits",
+"v": "yyPW70KwiGc",
+"d": "2026-12-16"
 },
 {
 "t": "''그날, 여우와 만났다'' | 웹툰『여우비 내리는 날에』2화 Part.2 |  [ 한국어 더빙 ]",
@@ -2860,12 +2860,6 @@
 "c": "Miss Omega",
 "v": "6j7GuW7gCuo",
 "d": "2026-12-18"
-},
-{
-"t": "I want both 😫 #bl #manhwa #yaoi #korean #blmanhwa #editfavmanhwa #recommended",
-"c": "Miss Omega",
-"v": "pHiSGqBpssQ",
-"d": "2026-12-16"
 }
 ],
 "film": [
@@ -2874,6 +2868,12 @@
 "c": "ComicVerse",
 "v": "wxyt8k-BIFk",
 "d": "2026-12-16"
+},
+{
+"t": "ஜாதியை எதிர்த்து கேள்வி கேட்கும் சிறுமி 😱/ #kathaipuyal #movie #filmexplain /",
+"c": "KATHAI PUYAL",
+"v": "4zHeH_gi3ZE",
+"d": "2026-12-18"
 },
 {
 "t": "One mistake turned his life upside down | movies explained in tamil | movies tamilan| tamil voice",
@@ -2906,16 +2906,10 @@
 "d": "2026-12-20"
 },
 {
-"t": "👽 An Alien Came to Earth and Started Searching for God! #shorts #tamilmovie #movie",
-"c": "Saj Kathaigal",
-"v": "aDXOcptJzyg",
-"d": "2026-12-17"
-},
-{
-"t": "This Girl Used Her Superpower to Destroy Black Magic 😱 #koreandrama #fantasystory #magic #kdrama",
-"c": "Vj EXPLANATION",
-"v": "jdQXEnHlHGs",
-"d": "2026-12-16"
+"t": "Berani Ganggu Muridnya? Hadapi Gurunya!😱",
+"c": "Rakit Film",
+"v": "S_C-lG-TbHA",
+"d": "2026-12-18"
 }
 ],
 "variety": [
@@ -2938,16 +2932,22 @@
 "d": "2026-12-16"
 },
 {
-"t": "what even is cortis about 😭 (new yt vid in the making rn 👀)  #cortis #funny",
-"c": "eomjii",
-"v": "niTdmS6ffXk",
-"d": "2026-12-17"
+"t": "[대탈출 : 도시괴담] 제작진은 다 생각이 있었구나... | 5-6화 비하인드 코멘터리 | TVING",
+"c": "TVING 티빙",
+"v": "brlscMIblkc",
+"d": "2026-12-19"
 },
 {
 "t": "예비신부 솔비, 천만 원대 그림 보여 주자 아이들이 던진 한마디",
 "c": "1분 찐 이슈",
 "v": "EKrA2P1Q9x4",
 "d": "2026-12-18"
+},
+{
+"t": "what even is cortis about 😭 (new yt vid in the making rn 👀)  #cortis #funny",
+"c": "eomjii",
+"v": "niTdmS6ffXk",
+"d": "2026-12-17"
 },
 {
 "t": "Jooheon reacts to Dayoung's 'hot girl' outfit like a real big brother 😂 #JOOHONEY #MONSTAX #DAYOUNG",
@@ -2960,12 +2960,6 @@
 "c": "KOCOWA TV",
 "v": "d4LTr2dSTvA",
 "d": "2026-12-16"
-},
-{
-"t": "Iroha did not gaf😭💔 #shorts #illit #katseye #trending #chicken #food #kpop #song #cute",
-"c": "౨・𝓘𝓽𝔃𝓛𝓪𝓲𝓵𝓪𝓱・ৎ",
-"v": "clVa4MmPAas",
-"d": "2026-12-15"
 }
 ],
 "fashion": [
@@ -2988,16 +2982,22 @@
 "d": "2026-12-17"
 },
 {
-"t": "Meesho Useful Finds Haul 😱 #meesho #meeshofinds #meeshohaul #useful #shorts #explore",
-"c": "The Priya Review",
-"v": "HqV2vWsAmTY",
-"d": "2026-12-15"
-},
-{
 "t": "been obsessed with this effortlessly chic style 🤍 #korea #fashion",
 "c": "Vivin Qiang",
 "v": "gVIc3l3M3hY",
 "d": "2026-12-16"
+},
+{
+"t": "Meesho Korean Bags 😍✨💖🔗🤌 #shorts",
+"c": "Tanisha ",
+"v": "Lnqmq4o5IOU",
+"d": "2026-12-17"
+},
+{
+"t": "Meesho cute Korean earrings 80/-🍒🌷 #meesho #shorts #ytshorts #shortsfeed #unboxing #fyp",
+"c": "Sunshine Ankita33🧿🪬",
+"v": "78WKVVNk2F0",
+"d": "2026-12-21"
 },
 {
 "t": "Meesho viral Korean outfit✨// #youtubeshorts #shorts #meeshohaul",
@@ -3006,16 +3006,10 @@
 "d": "2026-12-18"
 },
 {
-"t": "🔥 Viral Pullover for Men😲 | Best Pullover 2026😍 #mensfashion #shorts #fashion",
-"c": "FassuXstytle",
-"v": "LEmU2purT6M",
-"d": "2026-12-17"
-},
-{
-"t": "Went CRAZY over shopping in KOREA🛍️",
-"c": "RAJVEE GANDHI",
-"v": "KgINI4POSSo",
-"d": "2026-12-16"
+"t": "Meesho Useful Finds Haul 😱 #meesho #meeshofinds #meeshohaul #useful #shorts #explore",
+"c": "The Priya Review",
+"v": "931ZE3657nE",
+"d": "2026-12-21"
 }
 ],
 "game": [
@@ -3026,10 +3020,10 @@
 "d": "2026-12-20"
 },
 {
-"t": "Jam Tayang Berubah !! Busan OK vs KB Stars, Korean V-League 2026/2027 16/12/2026 Jadi pkl 17.05 WIB",
-"c": "Merah Putih Sport",
-"v": "6Gsw0UFat2M",
-"d": "2026-12-15"
+"t": "Boy Arnez Arabi cetak 109 poin dalam 6 laga dan masuk peringkat 19 top skor V-League Korea! Tapi...",
+"c": "GILAVOLI",
+"v": "fp23q-dX9hc",
+"d": "2026-12-19"
 },
 {
 "t": "The Norwegian Viking Saga in Korea",
@@ -3052,16 +3046,16 @@
 "d": "2026-12-19"
 },
 {
-"t": "How I Would Learn Korean in 2027 (If I Had to Start Over)",
-"c": "Korean with Ina",
-"v": "Ui3d4jBwGLM",
-"d": "2026-12-15"
-},
-{
 "t": "Can You Say These 5 Words in Korean? (Beginner Quiz)",
 "c": "Korean with Eva 🇰🇷",
 "v": "GpGnnV2_PD0",
 "d": "2026-12-16"
+},
+{
+"t": "📱 How to Answer the Phone in Korean #kdrama #learnkorean",
+"c": "تعلم اللغة الكورية learn korean ",
+"v": "Cv0ydybTveI",
+"d": "2026-12-21"
 },
 {
 "t": "Do you know this Korean etiquettes?🇰🇷🇰🇷#shorts #korea #korean #koreanlanguage",
@@ -3076,10 +3070,10 @@
 "d": "2026-12-16"
 },
 {
-"t": "📱 How to Answer the Phone in Korean #kdrama #learnkorean",
-"c": "تعلم اللغة الكورية learn korean ",
-"v": "Cv0ydybTveI",
-"d": "2026-12-21"
+"t": "🇰🇷 KOREAN Listening Practice for Beginners || 18 Real-Life Library Conversations 📖||TOPIK 1–2",
+"c": "Talk In Seoul",
+"v": "PDD5r9Wcx_Y",
+"d": "2026-12-20"
 },
 {
 "t": "10 Korean etiquettes for absolute beginners 🇰🇷🇰🇷#shorts #korea #korean #koreanlanguage",
@@ -3088,24 +3082,24 @@
 "d": "2026-12-18"
 },
 {
-"t": "🇰🇷 KOREAN Listening Practice for Beginners || 18 Real-Life Library Conversations 📖||TOPIK 1–2",
-"c": "Talk In Seoul",
-"v": "PDD5r9Wcx_Y",
-"d": "2026-12-20"
+"t": "Learn Korean in 1 Minute | EP1 : 안녕하세요🇰🇷 #shorts",
+"c": "Mina & Leo Korean",
+"v": "PT5vHJuB6HA",
+"d": "2026-12-16"
 }
 ],
 "books": [
+{
+"t": "Ghost Mansion 😱 | South Korean Horror Movie Hindi Dubbed | Must Watch Horror Movie",
+"c": "Cinepulse96",
+"v": "Dy57g9iOcCc",
+"d": "2026-12-18"
+},
 {
 "t": "Imagine a korean person understands you so deeply😭❤️#books #recommended",
 "c": "sanjhifyyy",
 "v": "SSh13_2UmKk",
 "d": "2026-12-17"
-},
-{
-"t": "한글 받침없는 동화책 추천드림!",
-"c": "동주C",
-"v": "UQXvCcOd0r0",
-"d": "2026-12-15"
 },
 {
 "t": "도파민 필요하면 읽어보세요…🫠👍🏻",
@@ -3126,12 +3120,6 @@
 "d": "2026-12-18"
 },
 {
-"t": "【とんそく子の本棚 #003】韓国語の固有語に強くなる！『韓国語の上級者になるための語彙力増強ブック』の中身と使い方",
-"c": "韓国語のHANA",
-"v": "LxOHzTvV8Dg",
-"d": "2026-12-15"
-},
-{
 "t": "5 Books RM Wants ARMY to Read",
 "c": "Facttan",
 "v": "ziRBggjqChE",
@@ -3142,6 +3130,12 @@
 "c": "낙수맘의 아이표 공부",
 "v": "gFVEI5DExS8",
 "d": "2026-12-16"
+},
+{
+"t": "MOST UNDERRATED BOOK EVER! #booktok #reader #koreanbook #books #bookboyfriend",
+"c": "SilverstarEditz ",
+"v": "FXNWLwS81uc",
+"d": "2026-12-21"
 }
 ],
 "art": [
@@ -3170,10 +3164,16 @@
 "d": "2026-12-19"
 },
 {
-"t": "CRAFT CHRONICLES ep.154 → The Silk that Sustains the Sounds of Japan",
-"c": "OTO from Tokyo",
-"v": "ZDtK9atjmmQ",
-"d": "2026-12-15"
+"t": "Inside Korea’s Traditional Gong Workshop – From Bronze to Beautiful Sound",
+"c": "King Process 👑",
+"v": "NjBUWwpk4Uw",
+"d": "2026-12-19"
+},
+{
+"t": "🌿 세계가 인정한 우리의 전통, 한지! (SUB)",
+"c": "국가유산채널(K-Heritage Channel)",
+"v": "31wQh49kzGU",
+"d": "2026-12-18"
 },
 {
 "t": "한국 전통 공예의 재해석, 작은 매듭을 거대하게?",
@@ -3186,12 +3186,6 @@
 "c": "Mini Cook Club",
 "v": "LH9LMEzKyVM",
 "d": "2026-12-19"
-},
-{
-"t": "Día de compras en Corea. 🇰🇷 #korea #corea #koreatravel #kpop #fyp",
-"c": "Verónica en Corea ",
-"v": "8FSjmxRz3Uc",
-"d": "2026-12-15"
 }
 ],
 "tech": [
@@ -3220,6 +3214,12 @@
 "d": "2026-12-16"
 },
 {
+"t": "Why has South Korea launched a free AI service? #SouthKorea #BBCNews",
+"c": "BBC News",
+"v": "4hQzeUt9Vvo",
+"d": "2026-12-15"
+},
+{
 "t": "한국의 최신 석유 기술 혁신이 전 세계를 놀라게 하고 있다!",
 "c": "한국의 미래 (Hangugui Mirae)",
 "v": "XD_flQjpofY",
@@ -3236,12 +3236,6 @@
 "c": "Tati Poate",
 "v": "s4B0wxVQ-2E",
 "d": "2026-12-18"
-},
-{
-"t": "해외에서 충격받은 한국 기술력",
-"c": "잼스잇",
-"v": "9JIKKlX7EMg",
-"d": "2026-12-16"
 }
 ],
 "sports": [
@@ -3250,12 +3244,6 @@
 "c": "GoalSparkHD",
 "v": "9W2raq886io",
 "d": "2026-12-16"
-},
-{
-"t": "Sejarah Tercipta! Momen Gila Indonesia vs Korsel AFC U-23 2024🤯⚽ #fypシ #afcu23asiancup2024 #timnas",
-"c": "Soccerverse ID",
-"v": "DAyp6ujqWEM",
-"d": "2026-12-15"
 },
 {
 "t": "미국 대학농구 30점 넣은 의문의 한국인?",
@@ -3282,25 +3270,25 @@
 "d": "2026-12-19"
 },
 {
+"t": "2 SERVICE ACE! Servis Mematikan Boy Arnez di Liga Voli Korea! 🔥🇮🇩 #voliindonesia",
+"c": "Korean Muslim Traveler",
+"v": "cO7bMiiG0lE",
+"d": "2026-12-18"
+},
+{
 "t": "Highlights | South Korea U-18 🇰🇷 vs Shizuoka Selection Team U-18 🇯🇵 | 2026 SBS Cup Youth Soccer",
 "c": "Whole Match Review",
 "v": "EQg-A6OvyVo",
 "d": "2026-12-20"
 },
 {
-"t": "Brazil vs South Korea (4-1) | Qatar World Cup 2022 Highlights | Neymar and Son #foryou #football",
-"c": "Box Rush",
-"v": "wABys5a0K0k",
-"d": "2026-12-15"
+"t": "INI SUDAH NGGAK MASUK AKAL! Boy Dinobatkan Pemain Asing Terbaik Duel Kyle Russell Berjalan Sengit",
+"c": "Cetakgol IDN",
+"v": "brs-V9VVA5s",
+"d": "2026-12-16"
 }
 ],
 "heritage": [
-{
-"t": "The memory I’ll never forget 🥹🫰🏻#korea #bts #hanbok #Koreanstyle 🩷🌸🎀🥰",
-"c": "Helloshreee",
-"v": "yT22_QQLIyw",
-"d": "2026-12-15"
-},
 {
 "t": "Me after wearing Hanbok🤭 || Anah in Korea 🇰🇷",
 "c": "Anah Vlogs",
@@ -3308,16 +3296,16 @@
 "d": "2026-12-18"
 },
 {
-"t": "Tried Korean traditional look🎀",
-"c": "RAJVEE GANDHI",
-"v": "Ahg2W0Czn3c",
-"d": "2026-12-16"
-},
-{
 "t": "경복궁에서 뽐낸 한푸 정작 중국에서 받는 취급 ㄷㄷ",
 "c": "별개다이쓔",
 "v": "Q6nIbQex4pY",
 "d": "2026-12-21"
+},
+{
+"t": "Tried Korean traditional look🎀",
+"c": "RAJVEE GANDHI",
+"v": "Ahg2W0Czn3c",
+"d": "2026-12-16"
 },
 {
 "t": "Wearing the beautiful hanbok 🇰🇷💜",
@@ -3342,15 +3330,15 @@
 "c": "Beyza Asel Koç",
 "v": "A0YzWul0_zY",
 "d": "2026-12-18"
+},
+{
+"t": "Gyeongbokgung Special Performance | Hanbok Dog Fire Show in Seoul · 경복궁 특별공연",
+"c": "Pocket Chaos",
+"v": "9FT47ETDmro",
+"d": "2026-12-18"
 }
 ],
 "drinks": [
-{
-"t": "赤貝の仲間、韓国のコマクを味わう",
-"c": "ソウルのコンさん서울권씨",
-"v": "kqM19H9OfEQ",
-"d": "2026-12-15"
-},
 {
 "t": "임산부도 마시는 논알콜 막걸리!",
 "c": "발효 할머니 정영옥",
@@ -3371,6 +3359,12 @@
 }
 ],
 "character": [
+{
+"t": "I Dropped an Egg at a Korean Sauna. My Knees Took Over. 🥚",
+"c": "Blame My Legs",
+"v": "UeW-cQoAXdA",
+"d": "2026-12-21"
+},
 {
 "t": "uma samba #pucca #fypシ #fypageシ #animation #garu",
 "c": "_.GUMB411Z ",
@@ -3396,6 +3390,12 @@
 "d": "2026-12-17"
 },
 {
+"t": "He Finally Met His Old Classmate... But Her Reaction! 😭💔 | Overgeared Hindi Dubbed #sadanime",
+"c": "SYT Lite ",
+"v": "tYe7D-EEtT0",
+"d": "2026-12-19"
+},
+{
 "t": "Who Cooks the Best Rumi Noodles? #kpopdemonhunters #shorts",
 "c": "K-POP",
 "v": "4YxuuVNqciI",
@@ -3406,18 +3406,6 @@
 "c": "K-POP",
 "v": "VuxA1bBR8rQ",
 "d": "2026-12-16"
-},
-{
-"t": "He turned the heat down all night. I woke up sweating. | Korean Countryside ASMR  #cozyanime",
-"c": "Grandma Oksun | Korean Countryside Anima",
-"v": "PjhwMckW-AI",
-"d": "2026-12-19"
-},
-{
-"t": "He Finally Met His Old Classmate... But Her Reaction! 😭💔 | Overgeared Hindi Dubbed #sadanime",
-"c": "SYT Lite ",
-"v": "tYe7D-EEtT0",
-"d": "2026-12-19"
 }
 ],
 "study": [
@@ -3464,10 +3452,10 @@
 "d": "2026-12-17"
 },
 {
-"t": "Americans Would NOT Survive Korean Exams! #usa",
-"c": "PojiPan ",
-"v": "4r_qx7NNGj8",
-"d": "2026-12-15"
+"t": "Seoul-girl vlog 🖇️ | exam week, late night study, morning workout, part-time job",
+"c": "Kate Shines",
+"v": "RgqHQILiLe8",
+"d": "2026-12-16"
 }
 ],
 "design": [
@@ -3484,12 +3472,6 @@
 "d": "2026-12-20"
 },
 {
-"t": "사유지에 누구나 걷는 골목을 연 건축가의 인사동 상가",
-"c": "건축가바라",
-"v": "2G35JFI82J0",
-"d": "2026-12-15"
-},
-{
 "t": "**The Genius Of Ancient Heating - How Korean Ondol Works!** #shorts #fireplace #ecofriendly",
 "c": "DesignSmart",
 "v": "bwfNw5i5eeM",
@@ -3500,6 +3482,12 @@
 "c": "60초 건축",
 "v": "ZM9IPiOApUQ",
 "d": "2026-12-19"
+},
+{
+"t": "대한민국 TOP1, 집 한채가 수천억인 아만서울이 성공할 수 밖에 없는 이유! AMAN SEOUL",
+"c": "강남코리아 gangnamkorea",
+"v": "i95lqAiwYiU",
+"d": "2026-12-21"
 },
 {
 "t": "韓国の建物、なぜ上の階だけ階段みたい？",
@@ -3514,19 +3502,13 @@
 "d": "2026-12-17"
 },
 {
-"t": "대한민국 TOP1, 집 한채가 수천억인 아만서울이 성공할 수 밖에 없는 이유! AMAN SEOUL",
-"c": "강남코리아 gangnamkorea",
-"v": "i95lqAiwYiU",
-"d": "2026-12-21"
+"t": "미국 최고 건축거장이 눈여겨본 바닥?",
+"c": "국뽕특보",
+"v": "fn9mDwlDXvk",
+"d": "2026-12-19"
 }
 ],
 "startup": [
-{
-"t": "스페이스X 출신이 만든 회사에 삼성이 꽂힌 이유",
-"c": "인물탐구",
-"v": "J9k0aX5cVSE",
-"d": "2026-12-15"
-},
 {
 "t": "런던행 비행기가 바꾼 VC의 투자운명 | Mido Capital 창업자 Bryan Kim",
 "c": "PLUS TV (플러스 TV)",
@@ -3568,6 +3550,12 @@
 "c": "Round Two With Jaclyn Siu",
 "v": "jSBKyVl9YZ0",
 "d": "2026-12-18"
+},
+{
+"t": "Invite-Only AI App Hit Millions of Users",
+"c": "MicFactory",
+"v": "MaT94gvMmbI",
+"d": "2026-12-20"
 }
 ]
 },
@@ -3586,19 +3574,13 @@
 "d": "2026-12-16"
 },
 {
-"t": "WHO DID IT BEST ???🤣🏆 #shorts #kpop #kpopdemonhunters #huntrix #rumi #mira #zoey #demon #challenge",
-"c": "Văn Giàu Official",
-"v": "P4RExAjEHkI",
-"d": "2026-12-08"
+"t": "아일릿 본인들이 봐도 깜짝 놀랄 일본 댄스학원의 커버 댄스 #shorts",
+"c": "원초적개그",
+"v": "rLj5wROUw28",
+"d": "2026-12-15"
 }
 ],
 "drama": [
-{
-"t": "「好きすぎて病気」告白の反応が違いすぎる…そのまま帰宅 vs 逃走【日韓ドラマ比較】#ウヨンウ #韓国ドラマ",
-"c": "しあわせ便り",
-"v": "jHbjYMLMFwI",
-"d": "2026-12-12"
-},
 {
 "t": "Jisoo And Lisa Feel Uncomfortable When Men Touch Them 😠 #shorts #blackpink #jisoo #lisa",
 "c": "TG KPOP",
@@ -3610,6 +3592,12 @@
 "c": "Seoul Unscripted",
 "v": "luT7hc8UudE",
 "d": "2026-12-14"
+},
+{
+"t": "Their reaction!!😅 #aesthetic #trending #fypシ゚viral #goviral #blackpink @Miniiieeৎ #song #shorts",
+"c": "Minii.moon♡",
+"v": "w5qx5ETVtMI",
+"d": "2026-12-18"
 }
 ],
 "music": [
@@ -3620,16 +3608,16 @@
 "d": "2026-12-12"
 },
 {
+"t": "Soda Pop Kpop Demon Hunters | Slow Piano Tutorial #shorts #piano #pianotutorial",
+"c": "Piano With Shariq",
+"v": "-SmnNsm-3DY",
+"d": "2026-12-18"
+},
+{
 "t": "KPop Demon Hunters - What It Sounds Like | Easy Piano Tutorial #kpopdemonhunters #shorts #piano",
 "c": "Piano With Shariq",
 "v": "7UQcPGGWMfk",
 "d": "2026-12-13"
-},
-{
-"t": "Kpop Demon Hunters 🔥 | Easy Piano Tutorial 🎹 #shorts #piano #music #pianotutorial",
-"c": "Piano With Shariq",
-"v": "Ozhba3t30Sc",
-"d": "2026-12-10"
 }
 ],
 "food": [
@@ -3654,16 +3642,16 @@
 ],
 "beauty": [
 {
+"t": "Americans selling Korean pimple patches #pov #girl #skincare #pimple #beauty #funny #shorts #reels",
+"c": "Hannasaur",
+"v": "t61vfIwyhz4",
+"d": "2026-12-18"
+},
+{
 "t": "Winter night makeup 🎀🎀 #shorts #trending #honestreview",
 "c": "Priyankaa Tyagi",
 "v": "KrB0NVrh_9g",
 "d": "2026-12-09"
-},
-{
-"t": "#shorts #kdrama",
-"c": "NEETU STORIES ",
-"v": "ehvRSGfJ_Eg",
-"d": "2026-12-16"
 },
 {
 "t": "Skincare routine for 8-12 yrs old ✨🌷#glowup #fyp #foryou #shorts",
@@ -3700,15 +3688,15 @@
 "d": "2026-12-18"
 },
 {
+"t": "Making kimchi alone? Koreans did the math #shorts",
+"c": "K-Food Explained",
+"v": "sexDRUD2XnQ",
+"d": "2026-12-20"
+},
+{
 "t": "If a Korean Yells \"Fighting!\" Don't Fight Back 😅 (화이팅 Meaning) 🇰🇷 #shorts",
 "c": "Real Korean Vibe",
 "v": "Ets6Mu_dpR8",
-"d": "2026-12-17"
-},
-{
-"t": "why does japanese have almost no swear words?  #japan #shorts",
-"c": "SHIKUMI — Japan Explained",
-"v": "K4x5bfsH5h0",
 "d": "2026-12-17"
 }
 ],
@@ -3726,10 +3714,10 @@
 "d": "2026-12-12"
 },
 {
-"t": "🟦 여기가 국내라고? 이국적인 겨울 여행지 BEST 5 #short #travel",
-"c": "방실이튜브",
-"v": "jmYQieQ9e_8",
-"d": "2026-12-19"
+"t": "Asking a Stranger in Seoul to Be Friends! ☕️ #shorts",
+"c": "howabout.official",
+"v": "-eD0E6TtEGA",
+"d": "2026-12-20"
 }
 ],
 "webtoon": [
@@ -3754,12 +3742,6 @@
 ],
 "film": [
 {
-"t": "Escape plan using just a single coin |movie explained in Tamil #shorts  #movie #viral #trend #latest",
-"c": "Hollywood Hunter",
-"v": "84vMziWFQkw",
-"d": "2026-12-08"
-},
-{
 "t": "கடைசி வரை பாருங்கள் | movie explained in 1 minute | movie explained in tamil | #shorts",
 "c": "KEEZ WORLD",
 "v": "2_2znYn8cvQ",
@@ -3770,6 +3752,12 @@
 "c": "Hollywood Hunter",
 "v": "fNAi9nXC8A0",
 "d": "2026-12-09"
+},
+{
+"t": "😱 A Fake Gorilla Caused Chaos Everywhere He Went! 🤣 #shorts #tamilmovie #movie",
+"c": "Saj Kathaigal",
+"v": "N8uiGe4u2iM",
+"d": "2026-12-13"
 }
 ],
 "variety": [
@@ -3794,12 +3782,6 @@
 ],
 "fashion": [
 {
-"t": "Mera Un-Aesthetic Haul 🤯🙏 #ytshorts #shorts",
-"c": "Dia Gautam",
-"v": "DmMgx1QY0p8",
-"d": "2026-12-08"
-},
-{
 "t": "Meesho BTS V Inspired Outfit Look 💜✨ #shorts #btsarmy #meeshofind #koreanfashion #taehyungoutfits",
 "c": "Saniya's stylesutra ",
 "v": "GMBu8X65sUU",
@@ -3810,14 +3792,12 @@
 "c": "Sunshine Ankita33🧿🪬",
 "v": "nMpKC3gTTLc",
 "d": "2026-12-11"
-}
-],
-"game": [
+},
 {
-"t": "PUBG Mobile 2026 Champions Korea - Team DK",
-"c": "GamingVerse",
-"v": "aohVVa5IPzE",
-"d": "2026-12-13"
+"t": "Meesho BTS V Inspired Aesthetic Outfit Look 😍 | Korean Fashion Haul  #meeshohaul #btsv #shorts #Tae",
+"c": "Saniya's stylesutra ",
+"v": "rfU-weQrTVI",
+"d": "2026-12-11"
 }
 ],
 "language": [
@@ -3874,10 +3854,10 @@
 "d": "2026-12-16"
 },
 {
-"t": "'한지' 유네스코 인류무형유산 등재..포항 ‘백추지’ 재조명 #shorts (포항MBC뉴스)",
-"c": "포항MBC NEWS",
-"v": "W_kSbq9RKaM",
-"d": "2026-12-08"
+"t": "This Korean Cloth Looks Like a Mondrian Painting | Case #132 #shorts",
+"c": "Floor F",
+"v": "MyC56oOIajM",
+"d": "2026-12-11"
 }
 ],
 "tech": [
@@ -3928,16 +3908,16 @@
 "d": "2026-12-11"
 },
 {
-"t": "한복 입고 궁궐 앞에 선 엄마, 안내문 보고 깜짝 #shorts",
-"c": "반했다 한국",
-"v": "cLfRHsOtdNA",
-"d": "2026-12-08"
+"t": "한국 온 김에 불쇼 보고 가🔥 케데헌 감성 경복궁 미니비숑 댄스챌린지 #Shorts",
+"c": "Pocket Chaos",
+"v": "mwKe0GJZDbw",
+"d": "2026-12-19"
 },
 {
-"t": "Wear hanbok and the palace is free. Every hanbok in Seoul is pastel. Except one. 🦇",
-"c": "Odile Vane | Goth in Seoul",
-"v": "bFUE0xasLTE",
-"d": "2026-12-08"
+"t": "[외국인 첫 한국 체험 EP.4] 한복 입고 궁 가 본 미국인 반응 #shorts",
+"c": "K바이럴",
+"v": "2Gf7Tx8TE1g",
+"d": "2026-12-19"
 }
 ],
 "drinks": [
@@ -3962,16 +3942,16 @@
 "d": "2026-12-13"
 },
 {
+"t": "I Dropped an Egg at a Korean Sauna. My Knees Took Over. 🥚",
+"c": "Blame My Legs",
+"v": "UeW-cQoAXdA",
+"d": "2026-12-21"
+},
+{
 "t": "One Smile Made Her Boyfriend Jealous! 😳❤️ | Anime Love Story #viral #trending #explore #yt #shorts",
 "c": "Moonlit_Us",
 "v": "qhGMYiCz4eQ",
 "d": "2026-12-19"
-},
-{
-"t": "짜장면 Jjajangmyeon | Korean Black Bean Noodles #foodanimation #koreanfood #shorts",
-"c": "Yummy World Story",
-"v": "lntmbuGFolE",
-"d": "2026-12-17"
 }
 ],
 "study": [
@@ -3988,10 +3968,10 @@
 "d": "2026-12-15"
 },
 {
-"t": "Finals #korea#indian#minivlog#shorts#shortvideo#daily#life#trending#fyp#viral#shortsfeed#youtube",
+"t": "Follow! #korea#indian#shorts#short#shortsfeed#shortsvideo#viral#trending#youtube#minivlog#fyp#life",
 "c": "KiKi Kam ",
-"v": "niF_aLyai-Y",
-"d": "2026-12-10"
+"v": "aN1lEJA9OZc",
+"d": "2026-12-08"
 }
 ],
 "design": [
@@ -4008,10 +3988,10 @@
 "d": "2026-12-11"
 },
 {
-"t": "Mini Masjid Making: Seoul Central Mosque 🕌🇰🇷 Korea's First #shorts",
-"c": "Minaret Works",
-"v": "6ALMwQiO6MI",
-"d": "2026-12-19"
+"t": "Why Seoul's Starfield Library Cost $5.3 Million but Is FREE! #shorts",
+"c": "SCENEUP",
+"v": "xenTWeQk0LM",
+"d": "2026-12-12"
 }
 ],
 "startup": [
@@ -4033,57 +4013,65 @@
 "v": "cqYQg-aHy8Q",
 "d": "2026-12-14"
 }
+],
+"game": [
+{
+"t": "PUBG Mobile 2026 Champions Korea - Team DK",
+"c": "GamingVerse",
+"v": "aohVVa5IPzE",
+"d": "2026-12-13"
+}
 ]
 },
 "fans": {
 "kpop": [
 {
-"t": "Who else but Red Velvet? They may have angelic voices, but their fishnet stockings and high heels scream naughty! Red Velvet - Bad Boy https…",
+"t": "#TuneTuesday #HandsHoldingHands HAN - Hold my hand [Stray Kids : SKZ-PLAYER] https://www.youtube.com/watch?v=DzBB7izZnZk #kPop #Han #HanJisu…",
 "s": "#kpop",
-"u": "https://mastodon.social/@girlbandgeek/117825867086264420",
+"u": "https://blorbo.social/@croptopjin/117829407227153042",
+"d": "2026-12-22"
+},
+{
+"t": "#KPop Happy birthday to our Byulie! 🎂 🥳 This is her present to us. Her voice really does suit these sorts of songs. 🥹 When Winter Comes - MA…",
+"s": "#kpop",
+"u": "https://mastodon.nz/@Xas/117829401621695928",
+"d": "2026-12-22"
+},
+{
+"t": "#TuneTuesday #HandsHoldingHands #KPop Hands Up - 2PM https://youtu.be/KgrB2KBZws4",
+"s": "#kpop",
+"u": "https://mastodon.nz/@Xas/117828649241433374",
+"d": "2026-12-22"
+},
+{
+"t": "Happy #TuneTuesday, it's #HandsHoldingHands this week and my brain is unable to think past this one, because guitar-Han is my favourite. :ab…",
+"s": "#kpop",
+"u": "https://apobangpo.space/@pixelcats/117829651312795563",
+"d": "2026-12-22"
+},
+{
+"t": "KPop-Fedi Challenge 2026 - Day 11 11. Most Danceable: What are you dancing around the house to when no one is watching!? Check out the Apoba…",
+"s": "#kpop",
+"u": "https://apobangpo.space/@dailykpoppics/117828204158689123",
+"d": "2026-12-22"
+},
+{
+"t": "#ApobangpoChristmas2026 Is it even Christmas if we don't listen to a bunch of versions of First Snow?! So, how about the Seoul Philharmonic …",
+"s": "#kpop",
+"u": "https://apobangpo.space/@pixelcats/117828130978413357",
+"d": "2026-12-22"
+},
+{
+"t": "Christmas Han! - 19 December 2026 #KPop #KPopDailyPic #KPopMemories #Han #StrayKids",
+"s": "#kpop",
+"u": "https://apobangpo.space/@dailykpoppics/117826787755105674",
 "d": "2026-12-21"
 },
 {
-"t": "9. Sub-Unit or Solo Release of the Year: Who brought something new outside their usual group? [12/20] I really love Soyeon's interpretation …",
+"t": "Seungkwani making cry before I've even had my morning coffee [LIVE] 승관의 몽환적인 마침표, Dream Serenade (SEUNGKWAN Solo) by W Korea https://www.you…",
 "s": "#kpop",
-"u": "https://mastodon.social/@girlbandgeek/117825763103966629",
-"d": "2026-12-21"
-},
-{
-"t": "#KPop20in2026 #KPopFediChallenge2026 10. Comfort Song: A song that got you through a hard moment, day .. or even the whole year?! I've been …",
-"s": "#kpop",
-"u": "https://c.im/@jemmesedi/117825989173179112",
-"d": "2026-12-21"
-},
-{
-"t": "#KPopMonday #NaughtyOrNice An SNSD classic. Girls' Generation 소녀시대 'Run Devil Run' MV https://www.youtube.com/watch?v=q_gfD3nvh-8 #KPop #SNS…",
-"s": "#kpop",
-"u": "https://ieji.de/@nikunashi/117822074429341690",
-"d": "2026-12-21"
-},
-{
-"t": "It's #MondayRandom10 time! Here's my second last Monday shuffle of the year. 1. V8 - girlsnboys 2. BIBI - Burn It (feat. DEAN) 3. Cravity - …",
-"s": "#kpop",
-"u": "https://apobangpo.space/@pixelcats/117823317830710165",
-"d": "2026-12-21"
-},
-{
-"t": "10. Comfort Song: A song that got you through a hard moment, day .. or even the whole year?! I can always count on AKMU to bring beautiful s…",
-"s": "#kpop",
-"u": "https://mastodon.social/@girlbandgeek/117825969987159219",
-"d": "2026-12-21"
-},
-{
-"t": "For this #KpopMonday with the theme #NaughtyOrNice is 'Oh my god' from #i_dle, featuring angels and devils, heaven and hell. https://youtu.b…",
-"s": "#kpop",
-"u": "https://ieji.de/@templarknight/117821433464627678",
-"d": "2026-12-21"
-},
-{
-"t": "For my final contribution, please enjoy 'Fallen Angel' by Blackpink's Jennie 🩷🤍🩷 Jennie - Fallen Angel https://youtu.be/s466YCiHfKw #Naughty…",
-"s": "#kpop",
-"u": "https://mastodon.social/@girlbandgeek/117825903133902071",
-"d": "2026-12-21"
+"u": "https://blorbo.social/@croptopjin/117829369597298787",
+"d": "2026-12-22"
 }
 ],
 "drama": [
@@ -4176,6 +4164,24 @@
 ],
 "beauty": [
 {
+"t": "Daiso Volcanic Scoria Capsule Pack: At $0.37, the Daiso Volcanic Scoria Capsule Pack is a cheap oil-control mask, but its rubbery scent and …",
+"s": "#kbeauty",
+"u": "https://mastodon.social/@kglownotes/117827277272462316",
+"d": "2026-12-22"
+},
+{
+"t": "MEDIPEEL Red Lacto Collagen Wrapping Mask: The [ATEEZ'S SAN] MEDIPEEL Red Lacto Collagen Wrapping Mask 70ml Double Set (+70ml) at $41.68 giv…",
+"s": "#kbeauty",
+"u": "https://mastodon.social/@kglownotes/117827276141028361",
+"d": "2026-12-22"
+},
+{
+"t": "MEDIHEAL Essential Mask (6 Options): MEDIHEAL Essential Mask 20 Sheets (6 Options) offers solid hydration at $26.50, though fit and essence …",
+"s": "#kbeauty",
+"u": "https://mastodon.social/@kglownotes/117827275021029847",
+"d": "2026-12-22"
+},
+{
 "t": "Fragrance check on my STYLEVANA haul: Purito panthenol cream: none listed beplain cleansing oil: no fragrance or essential oils TIRTIR match…",
 "s": "#kbeauty",
 "u": "https://mastodon.social/@neveenwood/117825575073012775",
@@ -4204,24 +4210,6 @@
 "s": "#kbeauty",
 "u": "https://mastodon.social/@kglownotes/117821599608105284",
 "d": "2026-12-21"
-},
-{
-"t": "Losy Kim ★2026 AWARDS★ Losy Kim PDRN Tinted Lip Ampoule (14 Colors): The ★2026 AWARDS★ Losy Kim PDRN Tinted Lip Ampoule (14 Colors) offers a…",
-"s": "#kbeauty",
-"u": "https://mastodon.social/@kglownotes/117821598498070431",
-"d": "2026-12-21"
-},
-{
-"t": "BONSEOP Skincare VONSEPT Retinol 500 IU Cream: At $3.70 at Daiso, VONSEPT Retinol 500 IU Cream 50 ml is an ultra-affordable starter cream, b…",
-"s": "#kbeauty",
-"u": "https://mastodon.social/@kglownotes/117815957056482972",
-"d": "2026-12-20"
-},
-{
-"t": "cepoLAB Biogenic Essence 90%: cepoLAB Biogenic Essence 90% 100ml suits fermented skincare fans seeking a watery first-step booster, but the …",
-"s": "#kbeauty",
-"u": "https://mastodon.social/@kglownotes/117815956004066002",
-"d": "2026-12-20"
 }
 ],
 "culture": [
@@ -4232,22 +4220,10 @@
 "d": "2026-12-21"
 },
 {
-"t": "Agenzia Nova: Usa-Corea del Sud: Trump lega presenza forze statunitensi al riequilibrio commerciale 19 dic 07:30 - (Agenzia Nova) - Il presi…",
+"t": "📖 Korean word of the day 근처 · geuncheo Nearby 🗣 근처에 식당이 있어요? Geuncheoe sikdangi isseoyo? “Is there a restaurant nearby?” 💡 Used to ask for n…",
 "s": "#korea",
-"u": "https://mastodon.ozioso.online/@ItalianNews/117811682630252190",
-"d": "2026-12-19"
-},
-{
-"t": "Agenzia Nova: Usa-Corea del Sud: Trump lega presenza forze statunitensi al riequilibrio commerciale (2) 19 dic 07:30 - (Agenzia Nova) - Il p…",
-"s": "#korea",
-"u": "https://mastodon.ozioso.online/@ItalianNews/117811643209525495",
-"d": "2026-12-19"
-},
-{
-"t": "Chinese Travel Vlogger Tours the DPRK https://lemmygrad.ml/post/13560532",
-"s": "#korea",
-"u": "https://lemmygrad.ml/post/13560532",
-"d": "2026-12-19"
+"u": "https://mastodon.social/@koreacompass/117828668915238834",
+"d": "2026-12-22"
 },
 {
 "t": "Tips for visiting #Korea? I'd say my odds of visiting are 50/50.",
@@ -4256,30 +4232,42 @@
 "d": "2026-12-21"
 },
 {
+"t": "Christmas shopping in Seoul, wholesale style: the third floor of Namdaemun Market's Daedo Arcade is packed with trees, ornaments, snow globe…",
+"s": "#korea",
+"u": "https://mastodon.social/@seolnotes/117819984221735343",
+"d": "2026-12-20"
+},
+{
 "t": "Seoul's first taxi with an empty driver's seat started carrying the public on Dec 15: one RideFlux-run Genesis GV80 on a ~4 km loop in Sanga…",
 "s": "#korea",
 "u": "https://mastodon.social/@seolnotes/117814322312103487",
 "d": "2026-12-19"
 },
 {
-"t": "Korean park golf course guide ⛳ 📍 청도파크골프장 — Cheongdo County 🕳 27 holes · Address, fees, hours & booking 🔗 https://golfjari.com/en/course/청도파…",
+"t": "Free browser-only calculators for 4 groups — 120 tools, no signup: · Business: true margin, break-even, landed cost + free 1-page store diag…",
 "s": "#korea",
-"u": "https://mastodon.social/@mobfas/117827135704391698",
+"u": "https://mastodon.social/@allcalc/117829174959935214",
 "d": "2026-12-22"
 },
 {
-"t": "While surprisingly news that #Iran was offered the chance to purchase a few #nukes from North #Korea was rejected at the time made it into #…",
+"t": "📝 New on Korea Compass Notes PC Bangs and Pro Gamers: How Korea Became an Esports Country From internet cafes after the 1997 financial crisi…",
 "s": "#korea",
-"u": "https://social.tchncs.de/@tychosoft/117826957076843567",
-"d": "2026-12-21"
+"u": "https://mastodon.social/@koreacompass/117828786958420609",
+"d": "2026-12-22"
+},
+{
+"t": "South Korea's Justice Ministry announces its support for an anti-discrimination bill that includes protections for LGBTQ people. Source: Los…",
+"s": "#korea",
+"u": "https://mastodon.social/@unclosetedmedia/117827253617586826",
+"d": "2026-12-22"
 }
 ],
 "travel": [
 {
-"t": "Couples threw their keys into the Namsan woods so their love would last forever. YTN says those keys threatened walkers and transformers, an…",
+"t": "Agenzia Nova: Corea del Nord: Kim annuncia nuove misure per rafforzare l'arsenale nucleare (2) 22 dic 04:29 - (Agenzia Nova) - Secondo alcun…",
 "s": "#seoul",
-"u": "https://mastodon.social/@seolnotes/117796626844424071",
-"d": "2026-12-16"
+"u": "https://mastodon.ozioso.online/@ItalianNews/117827961395784618",
+"d": "2026-12-22"
 },
 {
 "t": "Agenzia Nova: Corea del Sud-Usa: Seul, nessun colloquio con Washington su ritiro o riduzione delle sue truppe 21 dic 04:45 - (Agenzia Nova) …",
@@ -4326,12 +4314,6 @@
 ],
 "webtoon": [
 {
-"t": "New chapter of Blood Oaths with a *Double Update*!! 🩸🖤 Make sure you've read both parts of the chapter -- sometimes Webtoons sends notificat…",
-"s": "#webtoon",
-"u": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:6bcohtkbcyir3pvov7mwkets/post/3n55yrelkcs2n",
-"d": "2026-12-21"
-},
-{
 "t": "if someone out there encounters some guy named Micheal (that's how he spelt it) and he happens to have made a certain furry webtoon called D…",
 "s": "#webtoon",
 "u": "https://app.wafrn.net/fediverse/post/01a29113-4f34-76c0-b5f6-bcdedc649bbe",
@@ -4342,6 +4324,18 @@
 "s": "#webtoon",
 "u": "https://manganiello.tech/@nemo/117797170950596119",
 "d": "2026-12-16"
+},
+{
+"t": "Le aziende sudcoreane che vogliono trasformare i webtoon in serie animate con l’intelligenza artificiale https://fumettologica.it/2026/12/we…",
+"s": "#webtoon",
+"u": "https://fumettologica.it/2026/12/webtoon-animazione-intelligenza-artificiale-corea-del-sud/",
+"d": "2026-12-22"
+},
+{
+"t": "That last-train, shared-earbud kind of quiet says everything 🌙 Yeowoon & Haein are carrying My Bias Gets on the Last Train right now — Ch. 8…",
+"s": "#webtoon",
+"u": "https://mastodon.social/@mangaclub/117828729832158107",
+"d": "2026-12-22"
 },
 {
 "t": "Uriel stepping in front of Dokja with a wall of hellfire?? 😱 This ORV character spotlight lives in my head now. Chapter 315 is waiting here:…",
@@ -4366,12 +4360,6 @@
 "s": "#webtoon",
 "u": "https://fumettologica.it/2026/12/industria-webtoon-corea-del-sud/",
 "d": "2026-12-21"
-},
-{
-"t": "Suho carrying his father's shadow is still the coldest setup in manhwa right now 😱 Solo Leveling: Ragnarok Ch.75 — catch up here: https://re…",
-"s": "#webtoon",
-"u": "https://mastodon.social/@mangaclub/117824408052958961",
-"d": "2026-12-21"
 }
 ],
 "film": [
@@ -4394,6 +4382,12 @@
 "s": "#learnkorean",
 "u": "https://mastodon.social/@Language_Garage/117775750007768692",
 "d": "2026-12-12"
+},
+{
+"t": "📖 Korean word of the day 근처 · geuncheo Nearby 🗣 근처에 식당이 있어요? Geuncheoe sikdangi isseoyo? “Is there a restaurant nearby?” 💡 Used to ask for n…",
+"s": "#learnkorean",
+"u": "https://mastodon.social/@koreacompass/117828668915238834",
+"d": "2026-12-22"
 },
 {
 "t": "장식 jangshig (decorations): #Christmas #holidays in #Korean #LearnKorean #languages. Visit us to learn more. https://thelanguagegarage.com/th…",
@@ -4420,22 +4414,16 @@
 "d": "2026-12-12"
 },
 {
+"t": "📖 Korean word of the day 근처 · geuncheo Nearby 🗣 근처에 식당이 있어요? Geuncheoe sikdangi isseoyo? “Is there a restaurant nearby?” 💡 Used to ask for n…",
+"s": "#koreanlanguage",
+"u": "https://mastodon.social/@koreacompass/117828668915238834",
+"d": "2026-12-22"
+},
+{
 "t": "📖 Korean word of the day 가을 · gaeul Autumn 🗣 가을 단풍이 아름다워요. Gaeul danpungi areumdawoyo. “The autumn leaves are beautiful.” 💡 A popular season…",
 "s": "#koreanlanguage",
 "u": "https://mastodon.social/@koreacompass/117772045869504628",
 "d": "2026-12-12"
-},
-{
-"t": "📖 Korean word of the day 체면 · chemyeon Face; social dignity 🗣 체면을 지켜야 해요. Chemyeoneul jikyeoya haeyo. “You must save face.” 💡 Keeping one's …",
-"s": "#koreanlanguage",
-"u": "https://mastodon.social/@koreacompass/117760721182449741",
-"d": "2026-12-10"
-},
-{
-"t": "📖 Korean word of the day 정말 · jeongmal Really 🗣 정말 고마워요. Jeongmal gomawoyo. “Thank you so much.” 💡 Strengthens adjectives, like 'really' or …",
-"s": "#koreanlanguage",
-"u": "https://mastodon.social/@koreacompass/117749396547590290",
-"d": "2026-12-08"
 }
 ],
 "heritage": [
@@ -4577,5 +4565,5 @@
 "keep": 1
 }
 ],
-"etoday_last": 916256
+"etoday_last": 916272
 }
