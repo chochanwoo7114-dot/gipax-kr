@@ -1,0 +1,35 @@
+name: 윈도 실기 시험
+on: { push: { branches: [wintest] } }
+permissions: { contents: write }
+jobs:
+  t:
+    strategy: { fail-fast: false, matrix: { os: [windows-2022, windows-2025, windows-11-arm] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: 받기(암호)
+        shell: bash
+        run: |
+          set -e
+          git config user.name t; git config user.email t@t
+          openssl genrsa -out /tmp/k.pem 3072 2>/dev/null; openssl rsa -in /tmp/k.pem -pubout -out pub.pem 2>/dev/null
+          B=${{ matrix.os }}-$GITHUB_RUN_ID
+          git checkout -q --orphan key-$B; git rm -rfq --cached .; git add -f pub.pem; git commit -qm k; git push -q origin key-$B
+          for i in $(seq 90); do git fetch -q origin blob-$B 2>/dev/null && break; sleep 8; done
+          git show FETCH_HEAD:k.bin > /tmp/k.bin; git show FETCH_HEAD:p.bin > /tmp/p.bin
+          openssl pkeyutl -decrypt -inkey /tmp/k.pem -in /tmp/k.bin -pkeyopt rsa_padding_mode:oaep -out /tmp/a.txt
+          mkdir -p /c/bz; openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/a.txt -in /tmp/p.bin -out /c/bz/p.zip
+          git checkout -q -f wintest 2>/dev/null || git checkout -q -f ${{ github.sha }}
+          git push -q origin --delete key-$B blob-$B || true
+      - name: 안전 시험
+        shell: powershell
+        run: ./test.ps1 -Part A
+      - name: 실행 시험
+        if: always()
+        shell: powershell
+        run: ./test.ps1 -Part B
+      - name: 인터넷 초기화 시험
+        if: always()
+        shell: powershell
+        run: ./test.ps1 -Part C
