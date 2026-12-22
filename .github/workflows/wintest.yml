@@ -1,6 +1,6 @@
 name: 윈도 실기 시험
 on: { push: { branches: [wintest] } }
-permissions: { contents: write }
+permissions: { contents: read }
 jobs:
   t:
     strategy: { fail-fast: false, matrix: { os: [windows-2022, windows-2025, windows-11-arm] } }
@@ -8,21 +8,13 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - name: 받기(암호)
-        shell: bash
+      - name: 파일 놓기와 백신 검사
+        shell: powershell
         run: |
-          set -e
-          git config user.name t; git config user.email t@t
-          C="$RUNNER_TEMP/c"; mkdir -p "$C"; W="$PWD"
-          (cd "$C"; openssl genrsa -out k.pem 3072; openssl rsa -in k.pem -pubout -out pub.pem)
-          B=${{ matrix.os }}-$GITHUB_RUN_ID
-          cp "$C/pub.pem" .; git checkout -q --orphan key-$B; git rm -rfq --cached .; git add -f pub.pem; git commit -qm k; git push -q origin key-$B
-          for i in $(seq 90); do git fetch -q origin blob-$B 2>/dev/null && break; sleep 8; done
-          git show FETCH_HEAD:k.bin > "$C/k.bin"; git show FETCH_HEAD:p.bin > "$C/p.bin"
-          cd "$C"; openssl pkeyutl -decrypt -inkey k.pem -in k.bin -pkeyopt rsa_padding_mode:oaep -out a.txt
-          openssl enc -d -aes-256-cbc -pbkdf2 -pass file:a.txt -in p.bin -out p.zip; mkdir -p /c/bz; cp p.zip /c/bz/
-          cd "$W"; rm -f pub.pem; git checkout -q -f ${{ github.sha }}; ls
-          git push -q origin --delete key-$B blob-$B || true
+          New-Item -ItemType Directory C:\bz -Force | Out-Null; Copy-Item p.zip C:\bz\p.zip
+          Expand-Archive p.zip C:\bzscan -Force; Get-ChildItem C:\bzscan | ForEach-Object { $_.Name }
+          $m = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"; if (Test-Path $m) { & $m -SignatureUpdate | Out-Null; & $m -Scan -ScanType 3 -File C:\bzscan -DisableRemediation; Write-Host "백신 결과 코드 $LASTEXITCODE" } else { Write-Host '백신 없음' }
+          exit 0
       - name: 안전 시험
         shell: powershell
         run: ./test.ps1 -Part A
