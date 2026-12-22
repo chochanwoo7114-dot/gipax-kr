@@ -3408,11 +3408,13 @@
    "how": "자료: 다운로드 문서 AI자동차흥정_구매대행_홈10_1222.md 3장",
    "money": "예정가(문서 참조)",
    "home": "맡김AI",
-   "status": "todo",
+   "status": "live",
    "slug": "car1",
    "type": "car",
    "link_home": "맡김AI",
-   "priority": 1
+   "priority": 1,
+   "url": "https://www.gipax.kr/car1/",
+   "live_date": "2026-12-23"
   },
   {
    "no": 302,
@@ -3421,11 +3423,13 @@
    "how": "자료: 다운로드 문서 AI자동차흥정_구매대행_홈10_1222.md 3장",
    "money": "예정가(문서 참조)",
    "home": "GIP CALL DESK",
-   "status": "todo",
+   "status": "live",
    "slug": "car2",
    "type": "car",
    "link_home": "GIP CALL DESK",
-   "priority": 1
+   "priority": 1,
+   "url": "https://www.gipax.kr/car2/",
+   "live_date": "2026-12-23"
   },
   {
    "no": 303,
@@ -3434,11 +3438,13 @@
    "how": "자료: 다운로드 문서 AI자동차흥정_구매대행_홈10_1222.md 3장",
    "money": "예정가(문서 참조)",
    "home": "헬로법",
-   "status": "todo",
+   "status": "live",
    "slug": "car3",
    "type": "car",
    "link_home": "헬로법",
-   "priority": 1
+   "priority": 1,
+   "url": "https://www.gipax.kr/car3/",
+   "live_date": "2026-12-23"
   },
   {
    "no": 304,
