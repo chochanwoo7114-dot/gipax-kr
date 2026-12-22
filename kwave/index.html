@@ -790,5 +790,5 @@ fetch('data/kfeed.json',{cache:'no-store'}).then(function(r){return r.json()}).t
 <script src="welcome.js?v=20261212s" defer></script>
 <script src="pride100.js?v=1214b" defer></script>
 <script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=b.getAttribute('data-copy');(navigator.clipboard?navigator.clipboard.writeText(t+' https://www.gipax.kr/kwave/'):Promise.reject()).then(function(){var o=b.textContent;b.textContent='복사됨 · Copied';setTimeout(function(){b.textContent=o},1400)}).catch(function(){prompt('Copy',t)})});</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="kwave" defer></script></body>
 </html>

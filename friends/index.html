@@ -237,5 +237,5 @@ $('rv').textContent='답한 '+tot+'문항 중 "예" '+yes+'개입니다.';
 $('rn').innerHTML=weak.length?weak.map(function(w){return '<p class="note"><b>'+esc(w[0])+'</b> · 더 이야기할 것 '+w[1]+'개 — '+esc(w[2])+'</p>'}).join(''):'<p class="note">답한 영역은 모두 준비되어 있습니다. 상대와 결과를 나란히 놓고 한 번 더 확인해 보세요.</p>'}
 $('rq').addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(!b)return;st[b.dataset.k]=b.dataset.v;save();[].forEach.call($('rq').querySelectorAll('button[data-k="'+b.dataset.k+'"]'),function(x){x.setAttribute('aria-pressed',x===b)});draw();try{if(window.gtag)gtag('event','free_tool_use',{home:'friends',tool:'remarry'})}catch(e){}});
 $('rp').addEventListener('click',function(){window.print()});draw();var fl=0,ft='';function cf(){[].forEach.call(D.querySelectorAll('#clubs .ck'),function(c){c.hidden=!((!fl||+c.dataset.l<=fl)&&(!ft||c.dataset.t===ft))});[].forEach.call(D.querySelectorAll('#cf button'),function(b){b.setAttribute('aria-pressed',String(b.dataset.l!=null?+b.dataset.l===fl:b.dataset.t===ft))})}$('cf').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.l!=null)fl=+b.dataset.l;else ft=b.dataset.t;cf()});cf()})();</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="friends" defer></script></body>
 </html>

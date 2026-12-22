@@ -87,7 +87,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
     <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
   </div>
-  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용)</div>
+  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용)</div>
   <div id="cpbox" hidden style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:14px 18px;margin:0 0 14px"><b>내 쿠폰</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 저장된 쿠폰)</span><ul id="cpL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="mine" hidden style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:14px;padding:16px 18px;margin:0 0 18px"><b>내가 산 프로그램</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 기록된 결제만 보입니다)</span><ul id="mineL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="groups"></div>
@@ -158,6 +158,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 <script src="products.js"></script>
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js"></script>
+<script src="gpx-member.js"></script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
 (function(){
@@ -174,7 +175,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
       '<p class="grp-note">' + esc(g.note) + ' ' + esc(g.deliver) + '</p><div class="grid">';
     g.items.forEach(function(it){
       byId[it.id] = { it: it, g: g };
-      html += '<div class="card" id="' + it.id + '"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + '</span>' +
+      html += '<div class="card" id="' + it.id + '"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + (GIPM.coupons(it.price) ? ' <small style="font-size:13.5px;color:#B91C1C">무료 쿠폰 ' + GIPM.coupons(it.price) + '장</small>' : '') + '</span>' +
         '<button type="button" data-id="' + it.id + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div>';
     });
     html += '</div></section>';
@@ -252,7 +253,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     var method = document.querySelector('input[name=m]:checked').value;
     var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
     var pay = useCp ? GPXCOUPON.price(cur.it.price, useCp.rate) : cur.it.price;
-    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: pay, deliver: cur.g.deliver, coupon: useCp ? useCp.code : '' })); } catch (x) {}
+    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: pay, full: cur.it.price, deliver: cur.g.deliver, coupon: useCp ? useCp.code : '' })); } catch (x) {}
     var base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
     var req = { method: method, amount: { currency: 'KRW', value: pay }, orderId: orderId, orderName: cur.it.name,
       successUrl: base + 'success.html', failUrl: base + 'fail.html', customerEmail: email, customerName: name };

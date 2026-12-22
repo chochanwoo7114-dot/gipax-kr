@@ -133,5 +133,5 @@ q('#dl').onclick=function(){var r=[['구분','항목','결과','메모']];IT.for
 var c='\ufeff'+r.map(function(a){return a.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));a.download=KEY+'.csv';a.click()};
 q('#pr').onclick=function(){window.print()};q('#rs').onclick=function(){if(!confirm('입력한 내용을 모두 지울까요?'))return;S={};save();IT.forEach(function(x){q('#c'+x[0]).value='';q('#m'+x[0]).value=''});draw()};
 window.REDRAW=draw;draw()})();</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="precheck" defer></script></body>
 </html>

@@ -26,12 +26,14 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   <p id="dv" style="font-size:14.5px;color:#334155"></p>
   <div id="dlb" hidden style="margin:14px 0;padding:14px;border:1px solid #99F6E4;background:#F0FDFA;border-radius:12px"><b>상품 프로그램</b><p style="margin:6px 0;font-size:14.5px">상품 코드 <b id="dlc"></b> 전용 프로그램(작업표·준비 점검표·작업 요청서)을 내려받을 수 있습니다. 이 브라우저에서는 결제 센터의 「내가 산 프로그램」에서 다시 받을 수 있습니다.</p><button type="button" id="dlbtn" style="min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#0E8A7E;color:#fff;font-weight:700;font-size:15px;cursor:pointer">프로그램 내려받기</button><span id="dlm" style="margin-left:10px;font-size:14px"></span></div>
   <div id="cpb" hidden style="margin:14px 0;padding:16px;border:2px dashed #B91C1C;background:#FFF8E7;border-radius:12px"><b id="cpt" style="font-size:18px;color:#B91C1C"></b><p style="margin:6px 0;font-size:14.5px">다음에 <b>다른 상품</b>을 살 때 1번 쓸 수 있습니다. 이 브라우저에 저장했고, 그림 파일로도 내려받을 수 있습니다.</p><button type="button" id="cpd" style="min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#B91C1C;color:#fff;font-weight:700;font-size:15px;cursor:pointer">쿠폰 내려받기</button> <button type="button" id="cpc" style="min-height:44px;padding:0 14px;border:1px solid #CBD5E1;border-radius:8px;background:#fff;font-size:14px;cursor:pointer">코드 복사</button></div>
+  <div id="fcb" hidden style="margin:14px 0;padding:16px;border:2px solid #1E3A5F;border-radius:12px"><b id="fct" style="font-size:18px"></b><p id="fcp" style="margin:6px 0 10px;font-size:14.5px"></p><a class="btn" style="margin:0" href="/member/">무료 쿠폰 보기</a></div>
   <p style="font-size:13.5px;color:#475569">문의: 지팍스 고객센터 02-783-3114 · kjcho6024@hanmail.net</p>
   <a class="btn" href="./">결제 센터로 돌아가기</a>
 </div></div>
 <script src="products.js"></script>
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js"></script>
+<script src="gpx-member.js"></script>
 <script>
 (async function(){
   var q = new URLSearchParams(location.search), P = window.GIPAX_PAY;
@@ -46,13 +48,20 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   if (o.orderId === orderId && o.price !== amount) return done('bad', '금액이 맞지 않습니다', '결제를 진행하지 않았습니다. 고객센터로 연락해 주세요.');
   if (!P.confirmUrl) return done('wait', '결제 승인 대기', '결제 승인 서버를 연결하는 중입니다. 승인 전에는 실제로 돈이 빠져나가지 않습니다.');
   try {
-    var r = await fetch(P.confirmUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount, coupon: (o.orderId === orderId && o.coupon) ? o.coupon : undefined }) });
+    var r = await fetch(P.confirmUrl, { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, GIPM.token() ? { Authorization: 'Bearer ' + GIPM.token() } : {}), body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount, coupon: (o.orderId === orderId && o.coupon) ? o.coupon : undefined }) });
     var j = await r.json().catch(function(){ return {}; });
     if (r.ok) {
       done('ok', '결제가 완료되었습니다', j.method === '가상계좌' ? '안내된 가상계좌로 입금하시면 결제가 완료됩니다.' : '감사합니다. 결제가 정상적으로 완료되었습니다.');
       $('dv').textContent = o.deliver || '적어 주신 이메일로 상품을 보내 드립니다.';
       try { sessionStorage.removeItem('gpx_order'); } catch (x) {}
       if (o.coupon) GPXCOUPON.markUsed(o.coupon);
+      var fcn = GIPM.on ? GIPM.coupons(o.full || amount) : 0;
+      if (j.given || fcn) {
+        if (!j.given) GIPM.keepOrder({ paymentKey: paymentKey, orderId: orderId });
+        $('fct').textContent = '무료 서식 쿠폰 ' + (j.given || fcn) + '장';
+        $('fcp').textContent = j.given ? '회원 쿠폰함에 넣었습니다.' : '이 기기에서 회원으로 로그인하면 쿠폰함에 들어갑니다.' + (j.status !== 'DONE' ? ' 입금이 끝난 뒤에 받을 수 있습니다.' : '');
+        $('fcb').hidden = false;
+      }
       if (j.coupon && j.coupon.code) {
         var cpn = { code: j.coupon.code, rate: j.coupon.rate, exp: j.coupon.exp, from: j.coupon.from }; GPXCOUPON.keep(cpn);
         $('cpt').textContent = (cpn.rate === 50 ? '축하합니다! 50% 할인 쿠폰 당첨' : '40% 할인 쿠폰을 드립니다') + ' · ' + cpn.exp + '까지'; $('cpb').hidden = false;

@@ -1,0 +1,14 @@
+name = "gipax-pay"
+main = "confirm.js"
+compatibility_date = "2026-11-01"
+
+# 무료 데이터베이스(D1). 만든 뒤 번호를 적습니다.
+[[d1_databases]]
+binding = "DB"
+database_name = "gipax-member"
+database_id = "여기에-번호"
+
+# 할인 쿠폰 1회 사용 확인용 무료 저장소(KV)
+[[kv_namespaces]]
+binding = "COUPONS"
+id = "여기에-번호"

@@ -6,7 +6,11 @@
    ④ 구매 쿠폰(2026-12-22): 결제 완료 때 서버가 추첨 — 10번 중 1번 꼴로 50% 쿠폰, 나머지는 40% 쿠폰. 다음에 '다른 상품'을 살 때 1번만 사용.
       환경 변수(Secret) COUPON_SECRET 에 서명용 아무 긴 문자열, KV 바인딩 COUPONS(무료)를 연결하면 쿠폰 1회 사용을 막습니다.
    경로: POST / (결제 승인) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
+import { auth as signIn, member, grant, revoke, who } from './member.js';
+import { SCOPES, LIB } from './catalog.js';
+import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
 const PRICES = {
+  ...LIB, // 자료실 상품(LIB-L001 등), 부가세 포함
   'SUB-CALL-M1': 75900, 'SUB-CALL-M2': 207900, 'SUB-DUTY-M1': 11000, 'SUB-BOOK-S1': 31900, 'SUB-BOOK-S2': 64900, 'SUB-TRIO-M1': 107800, 'PASS-FAMILY-M1': 14900,
   'PCK-KIT': 11000, 'PCK-AFTER': 22000, 'PCK-REPORT': 33000, 'VAC-AD': 22000, 'VAC-KIT': 33000, 'VAC-KSC': 33000, 'LL-MONTH': 11000, 'LL-RENEW': 11000, 'LL-KIT': 22000, 'JS-KIT': 11000, 'JS-AFTER': 11000, 'JS-AUCTION': 22000, 'END-ESTATE': 22000,
   'CC-PROMPT': 53900, 'CC-CERT': 108900, 'CC-CIRCLE': 108900, 'CC-GPT': 163900, 'CC-NUM': 209000, 'CC-1ON1': 319000, 'CC-CAMP': 759000, 'CC-TEAM': 1089000,
@@ -100,23 +104,53 @@ const ALLOW_ORIGINS = ['https://www.gipax.kr', 'https://gipax.kr'];
 
 function cors(origin) {
   const o = ALLOW_ORIGINS.includes(origin) ? origin : ALLOW_ORIGINS[0];
-  return { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
+  return { 'Access-Control-Allow-Origin': o, 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, Authorization', 'Vary': 'Origin' };
 }
 function json(body, status, origin) {
   return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...cors(origin) } });
+}
+
+// 토스에 다시 물어 결제가 끝난 주문인지 확인
+async function ask(env, paymentKey) {
+  const q = await fetch('https://api.tosspayments.com/v1/payments/' + encodeURIComponent(paymentKey), { headers: { 'Authorization': 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':') } });
+  return q.ok ? q.json() : null;
+}
+async function paid(env, o) {
+  const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(o.orderId || '');
+  if (!m || !PRICES[m[1]] || typeof o.paymentKey !== 'string' || !env.TOSS_SECRET_KEY) return { error: '주문을 찾지 못했습니다.' };
+  const d = await ask(env, o.paymentKey);
+  if (!d || d.orderId !== o.orderId) return { error: '주문을 찾지 못했습니다.' };
+  if (d.status !== 'DONE') return { error: '결제가 끝나면 쿠폰을 드립니다.', status: d.status };
+  return { orderId: o.orderId, product: m[1], price: PRICES[m[1]] };
+}
+// 토스 웹훅: 결제가 모두 취소되면 쓰지 않은 쿠폰을 거둠. 내용은 믿지 않고 토스에 다시 물음
+async function hook(request, env) {
+  try {
+    const d = (await request.json()).data || {};
+    if (env.DB && env.TOSS_SECRET_KEY && typeof d.paymentKey === 'string') { const x = await ask(env, d.paymentKey); if (x && x.status === 'CANCELED') await revoke(env, x.orderId); }
+  } catch (e) { return new Response('retry', { status: 500 }); }
+  return new Response('ok');
 }
 
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
+    const path = new URL(request.url).pathname;
+    if (request.method === 'GET' && path.startsWith('/auth/') && env.DB && env.MEMBER_SECRET) return signIn(request, env);
+    if (path === '/hook' && request.method === 'POST') return hook(request, env);
     if (request.method !== 'POST') return json({ message: '허용되지 않은 요청입니다.' }, 405, origin);
     if (!ALLOW_ORIGINS.includes(origin)) return json({ message: '허용되지 않은 출처입니다.' }, 403, origin);
 
-    const path = new URL(request.url).pathname;
     let b;
     try { b = await request.json(); } catch { return json({ message: '요청 형식이 올바르지 않습니다.' }, 400, origin); }
-    const { paymentKey, orderId, amount } = b || {};
+    b = b || {};
+    if (env.DB && env.MEMBER_SECRET) {
+      const m = await member(path, b, request, env, { forms: FORMS, scopes: SCOPES, payment: (o) => paid(env, o) });
+      if (m) return json(m[0], m[1], origin);
+    }
+    if (path !== '/' && path !== '/dl') return json({ message: '없는 주소입니다.' }, 404, origin);
+    const { paymentKey, orderId, amount } = b;
     if (typeof paymentKey !== 'string' || typeof orderId !== 'string' || !Number.isInteger(amount)) return json({ message: '결제 정보가 부족합니다.' }, 400, origin);
 
     // 주문번호 형식: GPX-<상품ID>-<시간+난수>
@@ -151,7 +185,10 @@ export default {
     if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
     if (cp && env.COUPONS) await env.COUPONS.put(b.coupon.split('.')[1], orderId, { expirationTtl: 60 * 60 * 24 * 120 });
     const coupon = data.status === 'DONE' ? await issueCoupon(env, m[1], orderId) : null;
-    return json({ ok: true, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
+    // 회원이면 무료 서식 쿠폰을 바로 넣어 줌. 여기서 실패해도 결제는 끝난 것이므로 회원 화면에서 다시 받게 함
+    let given = 0;
+    if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, m[1], price)); } catch (e) {}
+    return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
       dl: data.status === 'DONE' ? dlKey(env, m[1]) : null, coupon }, 200, origin);
   }
 };

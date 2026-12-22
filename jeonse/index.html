@@ -141,5 +141,5 @@ function d(){var mv=n('mv'),r=mv?(n('sr')+n('dp'))/mv*100:0,el=q('ratio');el.inn
 try{localStorage.setItem('gip-jeonse-r',JSON.stringify([q('mv').value,q('sr').value,q('dp').value]))}catch(e){}}
 try{var v=JSON.parse(localStorage.getItem('gip-jeonse-r')||'null');if(v){q('mv').value=v[0];q('sr').value=v[1];q('dp').value=v[2]}}catch(e){}
 ['mv','sr','dp'].forEach(function(i){q(i).addEventListener('input',d)});d()})();</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="jeonse" defer></script></body>
 </html>

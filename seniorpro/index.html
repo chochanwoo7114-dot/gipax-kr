@@ -162,5 +162,5 @@ function req(){var f=F[+$('cF').value]||F[0],m=$('cM').value,d=$('cD').value.tri
 $('cOut').textContent='[경력 이음 전문가 요청서]\n필요한 분야: '+f[0]+'\n지금 문제: '+(d||f[2])+'\n추천 방식: '+rec+'\n희망 시작: '+p+'\n성과물: 자문 메모 또는 실행 계획(협의)\n\n※ 고용 계약이 아닌 자문·용역 계약으로 진행합니다.';$('cRec').textContent='추천: '+rec+' — '+f[0]+' 분야 경험자';}
 $('cSend').onclick=function(){track('request');location.href='mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[경력 이음] 기업 전문가 요청 - '+(F[+$('cF').value]||F[0])[0])+'&body='+encodeURIComponent($('cOut').textContent+'\n\n회사명·담당자 연락처: ');try{if(window.gtag)gtag('event','generate_lead',{home:'seniorpro',side:'company'})}catch(e){}};
 if(st.f!=null){$('pfF').value=st.f;$('cF').value=st.f}paintF();prof();req();})();</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="seniorpro" defer></script></body>
 </html>

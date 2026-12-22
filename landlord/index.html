@@ -134,5 +134,5 @@ q('exp').innerHTML=ex.length?'<b>계약 만료가 6개월 안에 오는 곳</b><
 q('add').onclick=function(){R.push({u:'',t:'',r:'',m:'',d:'',e:'',p:false});save();rows();draw()};
 q('dl').onclick=function(){var a=[['호실','임차인','월세','관리비','납부일','계약 만료일','이번 달']].concat(R.map(function(x){return [x.u,x.t,x.r,x.m,x.d,x.e,x.p?'받음':'안 받음']}));var c='\ufeff'+a.map(function(r){return r.map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')}).join('\n');var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([c],{type:'text/csv'}));l.download='임대인장부.csv';l.click()};
 q('pr').onclick=function(){window.print()};rows();draw()})();</script>
-</body>
+<script src="/pay/gpx-member.js" data-home="landlord" defer></script></body>
 </html>
