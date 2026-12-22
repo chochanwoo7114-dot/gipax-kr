@@ -1522,14 +1522,14 @@
   "BZ-TENK": {
    "name": "버그 파멸 1인용",
    "group": "bugzero",
-   "bytes": 14941,
-   "sha256": "0e73aeb03cbbad0edcc56b34fe8d3d40d4f43115081e5fa2ba92e83d6c3baf5a"
+   "bytes": 19244,
+   "sha256": "2d7ea61c07ca4fa81de1d500ce3d4e7531e704c740b1e9e3701270f81441a69f"
   },
   "BZ-OFFICE": {
    "name": "버그 파멸 사무실용",
    "group": "bugzero",
-   "bytes": 21233,
-   "sha256": "390ca8910cbdd40b4bd7d77c93d40249b47362a7af59f4d5311a2d8d823fbfe1"
+   "bytes": 25535,
+   "sha256": "dfdb1e1b9cce87cdf8d1478021ba57b20ac4551b8bfdf907f5b12d6b039cf138"
   }
  }
 }
