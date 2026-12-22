@@ -1,6 +1,6 @@
 {
- "at": "2026-12-22 20:59 UTC",
- "items": 1307,
+ "at": "2026-12-22 21:22 UTC",
+ "items": 1308,
  "data": [],
  "homes": [
   {
@@ -798,6 +798,13 @@
   {
    "n": "GIP 자료실",
    "u": "https://www.gipax.kr/library/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "양식 종합 백화점",
+   "u": "https://www.gipax.kr/forms/",
    "js": [],
    "bugs": [],
    "card": true
