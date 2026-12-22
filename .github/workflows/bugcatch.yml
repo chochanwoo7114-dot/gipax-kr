@@ -1,0 +1,46 @@
+name: 버그 지킴이 전체 점검
+# 매일 06:23(KST) 운영 홈 전부(PC·휴대폰)와 슈퍼앱 전 항목 자료를 점검. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '23 21 * * *'
+  push:
+    branches: [main]
+    paths: ['app/*.json', 'pay/products.js', 'pay/worker/confirm.js', 'bugcatch/core.js', 'ops/bugcatch/scan.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: bugcatch
+  cancel-in-progress: true
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q fonts-noto-cjk >/dev/null && pip install playwright -q && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: 배포 반영 대기 (푸시 때만)
+        if: github.event_name == 'push'
+        run: sleep 180
+      - id: run
+        run: python3 ops/bugcatch/scan.py --jobs 4
+        continue-on-error: true
+      - name: 결과 저장
+        run: |
+          git config user.name "gip-audit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ops/bugcatch/report.md ops/bugcatch/report.json || true
+          git diff --cached --quiet || (git commit -q -m "버그 지킴이 점검 결과 $(TZ=Asia/Seoul date '+%F %H:%M') [skip ci]" && git pull --rebase -q && git push -q)
+      - name: 문제가 있으면 알림, 풀리면 닫기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUT: ${{ steps.run.outcome }}
+        run: |
+          gh label create bugcatch --color C8102E 2>/dev/null || true
+          N=$(gh issue list --label bugcatch --state open --json number -q '.[0].number')
+          if [ "$OUT" = failure ]; then
+            head -c 50000 ops/bugcatch/report.md > /tmp/b.md || echo "점검기가 멈췄습니다. 실행 기록을 확인하세요." > /tmp/b.md
+            if [ -n "$N" ]; then gh issue edit "$N" --body-file /tmp/b.md; else gh issue create --title "버그 지킴이가 고칠 곳을 찾았습니다" --label bugcatch --body-file /tmp/b.md; fi
+            exit 1
+          elif [ -n "$N" ]; then gh issue close "$N" --comment "다시 점검한 결과 급한 문제가 없습니다."; fi

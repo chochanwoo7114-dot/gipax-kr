@@ -16,7 +16,7 @@ window.GIPAX_PAY = {
   confirmUrl: '',
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
-  online: ['firstsub','superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
+  online: ['bugcatch','firstsub','superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
@@ -201,6 +201,15 @@ window.GIPAX_PAY = {
         { id: 'LAW-PASS-1Y', name: '1년 전관 이용권', price: 129000, desc: '1F~13F 전부 · 법령 개정판 자동 교체' },
         { id: 'LAW-PASS-1YG', name: '1년 전관 + 글로벌', price: 199000, desc: '1F~14F 전부(해외 거래 한·영 계약서 포함)' }
       ]},
+    { id: 'bugcatch', brand: '버그 지킴이 · 홈페이지 오류 점검', home: 'https://www.gipax.kr/bugcatch/',
+      note: '홈페이지 화면과 코드에서 드러나는 오류를 찾아 정리하는 자료 상품입니다. 고치는 작업은 포함되지 않으며, 오류가 하나도 없는 상태를 약속하지 않습니다.',
+      deliver: '결제 후 점검할 홈페이지 주소를 알려 주시면 5영업일 안에 이메일로 점검표(PDF)를 보내 드립니다. 점검을 시작하기 전에 취소하면 전액 환불합니다. 결제 금액은 부가세 포함입니다.',
+      free: [
+        { id: 'BUG-FREE-33', name: '홈페이지 오류 33가지 점검', desc: '파일을 넣거나 버튼을 누르면 문제 자리와 고치는 법을 바로 안내', link: 'https://www.gipax.kr/bugcatch/#free' }
+      ],
+      items: [
+        { id: 'BUG-TENK', name: '홈페이지 오류 상세 점검표', price: 10000, desc: '홈페이지 1곳(최대 5쪽)을 PC·휴대폰 화면으로 열어 보고 급한 순서로 정리한 점검표(PDF) · 공급가 9,091원 + 부가세' }
+      ] },
     { id: 'cash', brand: '13주 자금표 CASH13 · 현금 생존 관리', home: 'https://www.gipax.kr/cashflow/',
       note: '앞으로 13주 동안 통장 잔액을 예측하고 모자라는 주를 미리 알려 드리는 자료·도구 상품입니다. 대출 중개·투자 권유·세무 대리는 포함되지 않습니다.',
       deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 결제 금액은 부가세 포함입니다.',

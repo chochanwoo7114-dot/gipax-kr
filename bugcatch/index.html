@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>버그 지킴이 — 내 홈페이지 오류를 무료로 찾고 고치는 법까지 | GIP</title>
+<meta name="description" content="홈페이지 파일을 넣거나 즐겨찾기 버튼을 누르면 깨진 그림, 갈 곳 없는 링크, 휴대폰 화면 밀림 같은 33가지 오류를 찾아 고치는 법을 알려 드립니다. 가입 없이 무료이며 파일은 밖으로 보내지 않습니다.">
+<link rel="canonical" href="https://www.gipax.kr/bugcatch/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="버그 지킴이 — 손님보다 먼저 홈페이지 오류를 찾습니다">
+<meta property="og:description" content="깨진 그림, 죽은 링크, 휴대폰 화면 밀림까지 33가지 무료 점검. 고치는 법도 함께 알려 드립니다.">
+<meta property="og:image" content="https://www.gipax.kr/bugcatch/og.png">
+<meta property="og:url" content="https://www.gipax.kr/bugcatch/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"버그 지킴이","url":"https://www.gipax.kr/bugcatch/","applicationCategory":"DeveloperApplication","operatingSystem":"All","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"GIP-QUANTUM · 국회일보사","telephone":"02-783-3114"}}</script>
+<style>
+:root{--ink:#1B2430;--red:#C8102E;--mark:#FFD23F;--paper:#E9EEF2;--line:#C6D0D9;--sub:#4A5767}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:#fff;color:var(--ink);font:17px/1.75 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+a{color:var(--red)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.top .w{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:900;font-size:21px}
+.top nav{margin-left:auto;display:flex;gap:18px}.top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:8px 0}
+.hero{background:var(--paper)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:44px;padding-bottom:48px}
+h1{font-size:clamp(31px,4.6vw,52px);line-height:1.22;letter-spacing:-.035em;margin:0 0 16px;font-weight:900}
+.hero p{margin:0 0 22px;font-size:18px;max-width:33em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border:0;border-radius:6px;background:var(--red);color:#fff;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.k{background:var(--ink)}.btn.l{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+/* 교정지: 잘못된 가게 홈페이지에 빨간 연필로 표시 */
+.proof{background:#fff;border:1px solid var(--line);padding:20px 20px 16px;transform:rotate(-1.2deg);position:relative}
+.proof .shop{font-weight:900;font-size:22px}
+.proof .pic{height:92px;background:repeating-linear-gradient(135deg,#f4f6f8 0 10px,#e6ebef 10px 20px);display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:14px;margin:10px 0}
+.proof ul{list-style:none;margin:0;padding:0}.proof li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #e6ebef;font-size:16px}
+.m{position:relative;display:inline-block;padding:0 7px}
+.m::before{content:"";position:absolute;inset:-4px -5px;border:3px solid var(--red);border-radius:48% 52% 55% 45%/60% 50% 50% 40%;transform:rotate(-2deg);pointer-events:none}
+.n{color:var(--red);font-weight:800;font-size:15px;display:block;text-align:right;margin:3px 0 0}
+.proof .n.l{text-align:left}
+section.s{padding:46px 0}
+h2{font-size:clamp(25px,3.2vw,34px);line-height:1.3;letter-spacing:-.03em;margin:0 0 8px;font-weight:900}
+h3{margin:0 0 6px;font-size:20px}
+.lead{margin:0 0 22px;color:var(--sub);max-width:44em}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.drop{display:block;border:2px dashed var(--ink);padding:26px 20px;text-align:center;cursor:pointer;background:var(--paper)}
+.drop.on{background:var(--mark)}.drop b{display:block;font-size:19px}.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.drop:focus-within{outline:3px solid var(--mark);outline-offset:2px}
+textarea{width:100%;min-height:128px;font:14px/1.5 Consolas,"D2Coding",monospace;border:1px solid #8695a3;border-radius:4px;padding:10px;margin:6px 0 10px;color:var(--ink)}
+label.t{font-weight:700;display:block;margin-top:16px}
+.bk{border-left:6px solid var(--mark);padding:2px 0 2px 18px}
+.bk ol{padding-left:20px;margin:10px 0}
+.bm{cursor:grab}
+#out{margin-top:30px}
+.sum{font-size:24px;font-weight:900;margin:0 0 4px}
+.f{border-top:1px solid var(--line);padding:14px 0}.f:last-child{border-bottom:1px solid var(--line)}
+.f summary{cursor:pointer;font-weight:700;font-size:18px;min-height:32px}
+.g{display:inline-block;min-width:58px;text-align:center;border-radius:4px;padding:0 8px;margin-right:8px;font-size:15px;font-weight:800;background:var(--paper);color:var(--ink)}
+.g1{background:var(--red);color:#fff}.g2{background:var(--mark)}
+.f p{margin:8px 0}.f ul{margin:6px 0;padding-left:20px}.f li{font:14px/1.6 Consolas,"D2Coding",monospace;word-break:break-all}
+.list{columns:3 240px;column-gap:30px;padding:0;margin:0;list-style:none}.list li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}
+.shop2{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--ink)}
+.shop2>div{padding:24px}.shop2>div+div{border-left:2px solid var(--ink)}
+.price{font-size:30px;font-weight:900;margin:2px 0 8px}.price small{font-size:15px;font-weight:500;color:var(--sub)}
+.note{font-size:15px;color:var(--sub)}
+.q details{border-bottom:1px solid var(--line);padding:13px 0}.q summary{font-weight:700;cursor:pointer;min-height:32px}
+footer{background:var(--ink);color:#DCE3EA;padding:26px 0;font-size:15px}footer a{color:#fff}
+@media(max-width:820px){.hero .w,.tool{grid-template-columns:1fr}.hero .w{padding-top:30px;gap:30px}.top nav{display:none}.shop2{grid-template-columns:1fr}.shop2>div+div{border-left:0;border-top:2px solid var(--ink)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><a class="brand" href="./"><img src="mark.png" alt="버그 지킴이 마크" width="42" height="42">버그 지킴이</a><nav aria-label="주 메뉴"><a href="#free">무료 점검</a><a href="#items">점검 항목</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav></div></header>
+<main>
+<div class="hero"><div class="w">
+  <div><h1>손님보다 먼저 홈페이지 오류를 찾습니다</h1>
+  <p>그림이 안 나오고, 전화 버튼이 안 눌리면 손님은 말없이 나갑니다. 홈페이지 파일을 넣거나 버튼을 한 번 누르면 33가지를 살펴보고 어디를 어떻게 고칠지 알려 드립니다.</p>
+  <div class="row"><a class="btn" href="#free">무료로 점검하기</a><button class="btn l" type="button" id="demo">예시로 먼저 보기</button></div></div>
+  <div class="proof" data-bugskip role="img" aria-label="오류가 있는 가게 홈페이지에 빨간 연필로 표시한 예시. 안 나오는 그림, undefined원으로 보이는 가격, 눌러도 안 걸리는 전화번호가 표시되어 있습니다.">
+    <div class="shop">행복꽃집</div>
+    <div class="pic"><span class="m">꽃사진.JPG</span></div><span class="n l">그림이 안 나옴. 파일 이름 확인</span>
+    <ul><li><span>장미 한 다발</span><span>35,000원</span></li><li><span>축하 화환</span><span class="m">undefined원</span></li></ul><span class="n">가격 자료가 비어 있음</span>
+    <ul><li><span>전화 주문</span><span class="m">02-123-ㅇㅇㅇㅇ</span></li></ul><span class="n">눌러도 안 걸림</span>
+  </div>
+</div></div>
+
+<section class="s" id="free"><div class="w">
+  <h2>무료 점검</h2>
+  <p class="lead">가입 없이 바로 씁니다. 넣은 파일과 내용은 이 브라우저 안에서만 읽고 어디로도 보내지 않습니다.</p>
+  <div class="tool">
+    <div><h3>파일로 점검하기</h3>
+      <label class="drop" id="drop"><input type="file" id="file" accept=".html,.htm,text/html" multiple><b>홈페이지 파일(html)을 여기에 놓으세요</b>눌러서 고를 수도 있습니다. 여러 개도 됩니다.</label>
+      <label class="t" for="src">소스를 붙여 넣어도 됩니다</label>
+      <textarea id="src" spellcheck="false" placeholder="홈페이지 화면에서 Ctrl+U 를 누르고, 전체를 복사해 붙여 넣으세요."></textarea>
+      <button class="btn k" type="button" id="go">붙여 넣은 소스 점검하기</button></div>
+    <div class="bk"><h3>열려 있는 화면을 그대로 점검하기</h3>
+      <p>안 나오는 그림, 옆으로 밀리는 화면처럼 실제로 열어 봐야 보이는 3가지까지 찾습니다. PC 크롬·엣지·웨일에서 쓰세요.</p>
+      <p><a class="btn bm" id="bm" href="https://www.gipax.kr/bugcatch/#free">버그 지킴이</a></p>
+      <ol><li>위 빨간 버튼을 마우스로 끌어 즐겨찾기 막대에 놓습니다.</li><li>점검할 홈페이지를 엽니다.</li><li>즐겨찾기 막대의 ‘버그 지킴이’를 누르면 오른쪽 아래에 결과가 나옵니다.</li></ol>
+      <p class="note">즐겨찾기 막대가 안 보이면 Ctrl+Shift+B 를 누르세요. 보안 설정으로 외부 도구를 막은 사이트에서는 열리지 않습니다. 그때는 왼쪽 파일 점검을 쓰세요.</p>
+      <button class="btn l" type="button" id="self">이 페이지로 시험해 보기</button></div>
+  </div>
+  <div id="out" aria-live="polite"></div>
+</div></section>
+
+<section class="s" id="items" style="background:var(--paper)"><div class="w"><h2>살펴보는 33가지</h2><p class="lead">파일로 30가지, 열린 화면에서는 3가지를 더 봅니다.</p><ul class="list" id="ilist"></ul></div></section>
+
+<section class="s" id="shop"><div class="w"><h2>상품</h2><p class="lead">무료 점검은 횟수 제한 없이 계속 무료입니다. 직접 보기 어려우면 점검표를 받아 보세요.</p>
+  <div class="shop2">
+    <div><h3>33가지 무료 점검</h3><p class="price">0원</p><p>문제가 있는 자리와 고치는 법, 점검표 파일 저장</p><a class="btn k" href="#free">무료로 점검하기</a></div>
+    <div><h3>홈페이지 오류 상세 점검표</h3><p class="price">10,000원 <small>부가세 포함</small></p><p>홈페이지 주소를 알려 주시면 PC와 휴대폰 화면을 열어 보고, 급한 순서로 정리한 점검표(PDF)를 이메일로 보내 드립니다. 1곳, 최대 5쪽까지입니다.</p><a class="btn" href="https://www.gipax.kr/pay/#BUG-TENK">상세 점검표 보기</a></div>
+  </div>
+  <p class="note">점검표에는 고치는 작업이 들어 있지 않습니다. 오류가 하나도 없는 상태를 약속하는 상품이 아닙니다.</p></div></section>
+
+<section class="s q" id="faq" style="background:var(--paper)"><div class="w"><h2>자주 묻는 질문</h2>
+  <details><summary>홈페이지 주소만 넣으면 안 되나요?</summary><p>브라우저는 안전 때문에 한 사이트에서 다른 사이트 내용을 읽지 못하게 막습니다. 그래서 파일을 넣거나, 점검할 화면에서 즐겨찾기 버튼을 누르는 방식을 씁니다.</p></details>
+  <details><summary>홈페이지 파일은 어떻게 구하나요?</summary><p>PC에서 홈페이지를 열고 Ctrl+S 를 누른 뒤 ‘웹페이지, HTML만’으로 저장하세요. 만든 업체에서 받은 html 파일이 있으면 그대로 넣어도 됩니다.</p></details>
+  <details><summary>카페24나 네이버에서 만든 홈페이지도 되나요?</summary><p>점검은 됩니다. 다만 만들기 도구가 자동으로 넣은 부분은 직접 고치지 못할 수 있으니, 점검표를 고객센터에 보내 문의하세요.</p></details>
+  <details><summary>문제가 없다고 나오면 완벽한 건가요?</summary><p>아닙니다. 자동 점검은 코드와 화면에서 드러나는 문제만 찾습니다. 결제, 로그인, 신청 접수는 직접 끝까지 눌러 확인하세요.</p></details>
+</div></section>
+</main>
+<footer><div class="w">GIP 운영 국회일보사 · 상품 판매 지팍스(GIPAX) · 대표전화 <a href="tel:027833114">02-783-3114</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a> · <a href="https://www.gipax.kr/pay/">결제 센터</a></div></footer>
+<script src="core.js"></script>
+<script>
+(function(){
+  var D=document,q=function(i){return D.getElementById(i)},B=window.GIPBug;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  var last=[];
+  function show(rs){
+    last=rs;
+    q('out').innerHTML=rs.map(function(x){var u=x.r.filter(function(r){return r.g===1}).length;
+      return '<p class="sum">'+(x.r.length?'문제 '+x.r.length+'가지를 찾았습니다':'찾은 문제가 없습니다')+'</p><p class="note">'+esc(x.t)+(x.r.length?' · 급하게 고칠 것 '+u+'가지':' · 결제와 신청은 직접 눌러 확인하세요')+'</p>'+x.r.map(function(r,i){return '<details class="f"'+(i<2?' open':'')+'><summary><span class="g g'+r.g+'">'+r.gn+'</span>'+esc(r.n)+' ('+r.c+'곳)</summary><p><b>고치는 법</b> '+esc(r.fix)+'</p><ul>'+r.w.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+(r.c>r.w.length?'<li>외 '+(r.c-r.w.length)+'곳</li>':'')+'</ul></details>'}).join('')}).join('<br>')
+      +'<p class="row" style="margin-top:18px"><button class="btn k" type="button" id="dl">점검표 저장</button></p>';
+    q('dl').onclick=function(){var a=D.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+last.map(function(x){return B.text(x.r,x.t)}).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='버그지킴이_점검표.txt';D.body.appendChild(a);a.click();a.remove()};
+    q('out').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+  }
+  function parse(s,t){var d=new DOMParser().parseFromString(s,'text/html');return{t:t,r:B.scan(d,false)}}
+  function msg(m){q('out').innerHTML='<p class="sum" style="font-size:19px">'+m+'</p>'}
+  function files(fs){fs=[].slice.call(fs).filter(function(f){return /\.html?$/i.test(f.name)});if(!fs.length)return msg('html 파일이 아닙니다. 이름이 .html 이나 .htm 으로 끝나는 파일을 넣어 주세요.');
+    Promise.all(fs.slice(0,20).map(function(f){return f.arrayBuffer().then(function(b){var s=new TextDecoder('utf-8').decode(b);if(/charset=["']?(euc-kr|ks_c_5601|cp949)/i.test(s.slice(0,2000)))s=new TextDecoder('euc-kr').decode(b);return parse(s,f.name)})})).then(show,function(){msg('파일을 읽지 못했습니다. 소스를 붙여 넣어 점검해 주세요.')})}
+  q('file').onchange=function(){files(this.files);this.value=''};
+  ['dragover','dragenter'].forEach(function(e){q('drop').addEventListener(e,function(x){x.preventDefault();this.classList.add('on')})});
+  ['dragleave','drop'].forEach(function(e){q('drop').addEventListener(e,function(x){x.preventDefault();this.classList.remove('on');if(e==='drop')files(x.dataTransfer.files)})});
+  q('go').onclick=function(){var s=q('src').value.trim();if(!/<[a-z!]/i.test(s))return msg('홈페이지 소스를 붙여 넣어 주세요. 홈페이지에서 Ctrl+U 를 누르면 소스가 열립니다.');show([parse(s,'붙여 넣은 소스')])};
+  q('demo').onclick=function(){show([parse('<html><head><title>행복꽃집</title></head><body><h1>행복꽃집</h1><img src="C:\\Users\\사진\\꽃.jpg"><p>축하 화환 undefined원</p><a href="tel:02-123-ㅇㅇㅇㅇ">전화 주문</a><a href="#map">오시는 길</a><img src="http://example.com/a.jpg" alt="장미"><button></button><form><input type="text"></form><script>function a( {<\/script></body></html>','예시: 행복꽃집')])};
+  var P='https://www.gipax.kr/bugcatch/panel.js';
+  q('bm').href='javascript:(function(){var s=document.createElement("script");s.src="'+P+'?"+Date.now();s.onerror=function(){alert("이 사이트는 외부 점검 도구를 막아 두었습니다. 파일 점검을 써 주세요.")};document.head.appendChild(s)})()';
+  q('bm').onclick=function(e){e.preventDefault();msg('이 버튼은 누르지 말고 즐겨찾기 막대로 끌어 놓으세요.')};
+  q('self').onclick=function(){var s=D.createElement('script');s.src='panel.js?'+Date.now();D.head.appendChild(s)};
+  q('ilist').innerHTML=B.list.map(function(c){return '<li>'+esc(c.n)+'</li>'}).join('');
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</body>
+</html>

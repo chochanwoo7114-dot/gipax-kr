@@ -86,7 +86,7 @@ footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
 <body>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="mark-192.png" alt="창업 도전실 마크" width="40" height="40"><span><b>창업 도전실</b><small>CHALLENGE LAB</small></span></a>
-  <nav aria-label="주 메뉴"><a href="#diag">자격 진단</a><a href="#pad">신청서 연습장</a><a href="#pass">붙은 뒤 할 일</a><a href="#fund">200만 원 규칙</a><a href="#mentor">멘토기관 고르기</a><a href="#story">성공 사례</a></nav>
+  <nav aria-label="주 메뉴"><a href="#diag">자격 진단</a><a href="#pad">신청서 연습장</a><a href="#wait">손님 확인표</a><a href="#pass">붙은 뒤 할 일</a><a href="#fund">200만 원 규칙</a><a href="#mentor">멘토기관 고르기</a><a href="#story">성공 사례</a></nav>
 </div></header>
 <div class="hero"><div class="w">
   <span class="kick">무료 상품 · 가입 없이 바로</span>
@@ -147,6 +147,40 @@ footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
   </div>
   </div></div>
 </div></section>
+
+<section class="s" id="wait" style="background:#fff"><div class="w">
+  <h2>무료 도전자 키트 ③ 만들기 전 손님 확인표</h2>
+  <p class="lead">제품부터 만들지 말고 대기 명단부터 받아 보세요. 아이디어를 넣으면 손님에게 물을 5가지 질문과 안내 글이 나오고, 모은 숫자를 넣으면 다음에 할 일을 알려 드립니다.</p>
+  <div class="grid2"><div class="card">
+   <div class="q"><label class="f" for="w_i">무엇을 만들 생각인가요</label><input id="w_i" value="동네 반찬가게 새벽 배달 앱"></div>
+   <div class="q"><label class="f" for="w_c">누가 살 사람인가요</label><input id="w_c" value="맞벌이 부부"></div>
+   <div class="q"><label class="f" for="w_p">생각하는 가격(원)</label><input id="w_p" inputmode="numeric" value="30000"></div>
+   <label class="f" for="w_t">대기 명단 안내 글과 5가지 질문</label><textarea id="w_t" readonly style="min-height:320px"></textarea>
+   <p style="margin:10px 0 0"><button class="btn" type="button" id="w_b">글 복사하기</button> <span id="w_m" role="status"></span></p>
+  </div>
+  <div class="card"><h3 style="margin:0 0 10px">모은 숫자로 판단하기</h3>
+   <div class="row2"><div><label class="f" for="w_n">대기 명단에 오른 사람(명)</label><input id="w_n" inputmode="numeric" value="0"></div><div><label class="f" for="w_y">그중 생각한 가격 이상을 고른 사람(명)</label><input id="w_y" inputmode="numeric" value="0"></div></div>
+   <div class="row2"><div><label class="f" for="w_k">직접 통화하거나 만난 사람(명)</label><input id="w_k" inputmode="numeric" value="0"></div><div><label class="f" for="w_s">지금까지 쓴 돈(원)</label><input id="w_s" inputmode="numeric" value="0"></div></div>
+   <div aria-live="polite"><p class="verdict" id="w_v"></p><ul class="out" id="w_o"></ul></div>
+   <p class="note">150명과 30명은 해외 창업가들이 쓰는 경험 기준입니다. 업종과 동네 크기에 따라 달라지며, 채워도 판매나 투자를 약속하지 않습니다. 아직 없는 제품이면 ‘준비 중’이라고 꼭 밝히고, 돈은 미리 받지 마세요. 연락처를 모을 때는 쓰는 목적과 보관 기간을 알리고 동의를 받으세요.</p>
+  </div></div>
+</div></section>
+<script>
+(function(){var D=document,q=function(i){return D.getElementById(i)},K='gip-wait3',num=function(i){return +String(q(i).value).replace(/[^\d]/g,'')||0},won=function(n){return n.toLocaleString('ko-KR')+'원'},F=['w_i','w_c','w_p','w_n','w_y','w_k','w_s'];
+function run(){var i=q('w_i').value.trim()||'(아이디어)',c=q('w_c').value.trim()||'(손님)',p=num('w_p')||10000,r=function(x){return won(Math.max(1000,Math.round(p*x/1000)*1000))};
+q('w_t').value='['+c+'을 위한 새 서비스, 대기 명단을 받습니다]\n'+i+'을(를) 준비하고 있습니다. 아직 만들기 전이며, 먼저 신청하신 분께 가장 먼저 알려 드립니다. 지금 결제는 없습니다.\n\n1. 지금 상황에 가장 가까운 것은?\n   ① 매일 겪는 일이다 ② 가끔 겪는다 ③ 곧 필요해질 것 같다\n2. 무엇이 가장 나아지면 좋겠습니까?\n   ① 시간 ② 비용 ③ 품질 ④ 마음 편한 것\n3. 지금까지 써 본 방법과, 그 방법이 아쉬웠던 점은?\n   ① 직접 한다 ② 다른 서비스를 쓴다 ③ 참고 지낸다 / 아쉬운 점: ______\n4. 얼마면 쓰시겠습니까?\n   ① 기본 '+r(.4)+' ② 표준 '+won(p)+' ③ 전부 맡김 '+r(2.5)+' ④ 무료일 때만\n5. 더 알려 주실 말이 있습니까? ______\n\n이름·연락처: ______ (오픈 안내에만 쓰고 1년 뒤 지웁니다)';
+var n=num('w_n'),y=num('w_y'),k=num('w_k'),s=num('w_s'),v,o=[];
+if(y>n)v='숫자를 확인하세요. 가격을 고른 사람이 전체보다 많습니다';
+else if(!n)v='먼저 안내 글을 올리세요';
+else{var R=Math.round(y/n*100);o.push('가격을 받아들인 비율 '+R+'%'+(s?' · 한 명 모으는 데 '+won(Math.round(s/n)):''));
+if(n<150)v='아직 만들지 마세요. '+(150-n)+'명 더 모아 보세요';else if(R<20)v='관심은 있지만 살 사람이 적습니다. 가격이나 대상을 바꾸세요';else if(k<30)v='반응이 있습니다. 만들기 전에 '+(30-k)+'명과 더 이야기하세요';else v='작은 시험판을 만들어 볼 때입니다';
+if(n<150)o.push('글을 올린 곳을 바꾸거나 첫 문장을 바꿔 한 번 더 올립니다. 두 가지를 동시에 올려 비교하면 빠릅니다.');if(k<30)o.push('3번 질문에 아쉬운 점을 길게 쓴 사람부터 전화합니다. 손님이 쓴 말을 그대로 홍보 글에 씁니다.');if(n>=150&&R>=20&&k>=30)o.push('가장 많이 고른 가격 하나만으로 8주 안에 팔 수 있는 가장 작은 것을 만듭니다.');}
+q('w_v').textContent=v;q('w_o').innerHTML=o.map(function(x){return '<li>'+x+'</li>'}).join('');
+try{localStorage.setItem(K,JSON.stringify(F.map(function(f){return q(f).value})))}catch(e){}}
+try{var L=JSON.parse(localStorage.getItem(K)||'null');if(L)F.forEach(function(f,i){q(f).value=L[i]})}catch(e){}
+F.forEach(function(f){q(f).addEventListener('input',run)});
+q('w_b').onclick=function(){var t=q('w_t');(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){q('w_m').textContent='복사했습니다. 카톡·밴드·블로그에 붙여 넣으세요.'},function(){t.select();q('w_m').textContent='글을 골라 두었습니다. Ctrl+C 로 복사하세요.'})};run()})();
+</script>
 
 <section class="s" id="pass"><div class="w">
   <h2>1라운드에 붙은 뒤 할 일 — 놓치면 감점·환수</h2>
