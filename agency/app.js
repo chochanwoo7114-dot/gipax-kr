@@ -59,3 +59,6 @@ const r=document.referrer,q={anonymize_ip:true,allow_google_signals:false,allow_
 const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+G;document.head.append(s);
 if(!w.__gipEv){w.__gipEv=1;let u=0;const home=location.hostname.replace(/^www\./,'')+location.pathname;document.addEventListener('input',()=>{if(!u&&!w['ga-disable-'+G]){u=1;gtag('event','gip_free_use',{gip_home:home})}},true)}
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[href*="#"]');if(a&&skip(a.hash.slice(1)))w['ga-disable-'+G]=true},true);addEventListener('hashchange',()=>{w['ga-disable-'+G]=!!skip(location.hash.slice(1))})}}
+
+/* 책 안내: 위급하거나 민감한 화면에서는 보이지 않는다 */
+{const put=()=>{const f=document.querySelector('footer');if(!f)return;let p=document.getElementById('bkmore');const off=false;if(!p){p=document.createElement('p');p.id='bkmore';const a=document.createElement('a');a.href='https://intelcore.kr/books/store/';a.textContent='국회일보사 책 더 알아보기';a.style.cssText='display:inline-block;padding:10px 16px;border:1px solid currentColor;border-radius:8px;font-weight:700;text-decoration:none';p.append(a);(f.querySelector('.w')||f).append(p)}p.hidden=off};setTimeout(put,300);addEventListener('hashchange',()=>setTimeout(put,50))}
