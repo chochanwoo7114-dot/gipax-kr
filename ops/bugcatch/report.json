@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 02:09 UTC",
- "items": 1311,
+ "at": "2026-12-23 02:49 UTC",
+ "items": 1312,
  "data": [],
  "homes": [
   {
@@ -587,6 +587,13 @@
    "js": [],
    "bugs": [],
    "card": true
+  },
+  {
+   "n": "빈틈 다풀어",
+   "u": "https://www.gipax.kr/teum/",
+   "js": [],
+   "bugs": [],
+   "card": false
   },
   {
    "n": "13주 자금표",
