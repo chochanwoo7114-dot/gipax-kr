@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 18:45 UTC",
- "items": 1313,
+ "at": "2026-12-23 20:30 UTC",
+ "items": 1316,
  "data": [],
  "homes": [
   {
@@ -626,6 +626,27 @@
   {
    "n": "견적서 해부기",
    "u": "https://www.gipax.kr/car3/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "수입차 할인 달력",
+   "u": "https://www.gipax.kr/car4/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "신차 재고·빠른 출고 찾기",
+   "u": "https://www.gipax.kr/car5/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "옵션·트림 고르기",
+   "u": "https://www.gipax.kr/car6/",
    "js": [],
    "bugs": [],
    "card": true
