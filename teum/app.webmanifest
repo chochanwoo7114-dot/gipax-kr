@@ -1,0 +1,1 @@
+{"name": "빈틈 다풀어", "short_name": "빈틈 다풀어", "id": "/teum/", "start_url": "/teum/", "scope": "/teum/", "display": "standalone", "background_color": "#ff5a24", "theme_color": "#ff5a24", "lang": "ko", "icons": [{"src": "/teum/i-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/teum/i-512.png", "sizes": "512x512", "type": "image/png"}]}
