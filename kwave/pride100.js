@@ -98,7 +98,7 @@
     }
     var ts = ALL.map(function (o) { return o.t; }), done = 0, need = Math.ceil(ts.length / 50), started = false;
     function start() { if (started) return; started = true;
-      var th = ALL.map(function (o, i) { return '<button type="button" tabindex="-1" data-i="' + i + '"><img src="' + src(o.t, 250) + '" alt="" loading="lazy" width="92" height="58"></button>'; }).join('');
+      var th = ALL.map(function (o, i) { return '<button type="button" tabindex="-1" data-i="' + i + '" aria-label="' + (i + 1) + '번째 그림 보기"><img src="' + src(o.t, 250) + '" alt="" loading="lazy" width="92" height="58"></button>'; }).join('');
       $('kpRoll').innerHTML = th + th; show(0); play(); }
     setTimeout(start, 6000);
     for (var k = 0; k < ts.length; k += 50) credits(ts.slice(k, k + 50));

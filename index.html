@@ -526,7 +526,7 @@ white-space:nowrap}
 .fact b{display:block;font-size:30.1px;color:var(--gold);font-family:var(--font-display)}
 .fact span{font-size:13.5px;color:var(--mute2)}
 section{padding:62px 0;border-bottom:1px solid var(--bd)}
-section:nth-child(even){background:#fff}
+section:where(:not(.hero)):nth-child(even){background:#fff}
 .lab{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:10px}
 h2{font-size:31.2px;margin-bottom:12px}
 .sub{color:var(--mute);font-size:15.5px;margin-bottom:32px;max-width:760px}
