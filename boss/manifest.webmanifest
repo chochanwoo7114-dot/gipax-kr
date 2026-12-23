@@ -1,0 +1,71 @@
+{
+ "name": "사장님 하루",
+ "short_name": "사장님 하루",
+ "id": "/boss/",
+ "start_url": "/boss/?from=app",
+ "scope": "/boss/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "ko",
+ "dir": "ltr",
+ "background_color": "#dfe9e3",
+ "theme_color": "#0c5c43",
+ "description": "장부, 직원 시간과 월급, 서류, 세금 신고일을 한 앱에서",
+ "categories": [
+  "business",
+  "finance",
+  "productivity"
+ ],
+ "icons": [
+  {
+   "src": "mark-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "mark-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "mark-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "장부",
+   "url": "/boss/#book",
+   "icons": [
+    {
+     "src": "mark-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "직원 월급",
+   "url": "/boss/#crew",
+   "icons": [
+    {
+     "src": "mark-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "서류 만들기",
+   "url": "/boss/#doc",
+   "icons": [
+    {
+     "src": "mark-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

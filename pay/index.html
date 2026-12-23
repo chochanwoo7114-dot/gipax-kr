@@ -255,7 +255,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     var method = document.querySelector('input[name=m]:checked').value;
     var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
     var pay = useCp ? GPXCOUPON.price(cur.it.price, useCp.rate) : cur.it.price;
-    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: pay, full: cur.it.price, deliver: cur.g.deliver, coupon: useCp ? useCp.code : '' })); } catch (x) {}
+    try { sessionStorage.setItem('gpx_order', JSON.stringify({ orderId: orderId, name: cur.it.name, price: pay, full: cur.it.price, deliver: cur.g.deliver, coupon: useCp ? useCp.code : '', from: sessionStorage.getItem('gpx_from') || '', id: cur.it.id || cur.it.code || '' })); } catch (x) {}
     var base = location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '');
     var req = { method: method, amount: { currency: 'KRW', value: pay }, orderId: orderId, orderName: cur.it.name,
       successUrl: base + 'success.html', failUrl: base + 'fail.html', customerEmail: email, customerName: name };
@@ -270,5 +270,5 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   };
 })();
 </script>
-</body>
+<script>/* 손님이 어느 홈에서 왔는지 결제 끝까지 들고 간다(주소만) */try{var gf=new URL(document.referrer);if(gf.pathname.indexOf('/pay/')!==0&&/(gipax|baroapp|matgimai|intelcore|globalinvestpartner|bizauto|policyfund|bojo24|newsengineai|kidsmoneyai|gipguard)\./.test(gf.hostname))sessionStorage.setItem('gpx_from',gf.hostname.replace('www.','')+gf.pathname)}catch(e){}</script></body>
 </html>

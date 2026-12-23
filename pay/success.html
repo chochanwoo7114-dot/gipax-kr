@@ -53,6 +53,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
     if (r.ok) {
       done('ok', '결제가 완료되었습니다', j.method === '가상계좌' ? '안내된 가상계좌로 입금하시면 결제가 완료됩니다.' : '감사합니다. 결제가 정상적으로 완료되었습니다.');
       $('dv').textContent = o.deliver || '적어 주신 이메일로 상품을 보내 드립니다.';
+      if (j.status === 'DONE' || (!j.status && j.method !== '가상계좌')) (function send(n){ if (window.gtag) gtag('event', 'purchase', { transaction_id: orderId, value: amount, currency: 'KRW', affiliation: o.from || 'gipax.kr/pay/', items: [{ item_id: o.id || o.name, item_name: o.name, price: amount, quantity: 1, affiliation: o.from || 'gipax.kr/pay/' }] }); else if (n) setTimeout(function(){ send(n - 1); }, 700); })(12);
       try { sessionStorage.removeItem('gpx_order'); } catch (x) {}
       if (o.coupon) GPXCOUPON.markUsed(o.coupon);
       var fcn = GIPM.on ? GIPM.coupons(o.full || amount) : 0;
@@ -80,5 +81,5 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   } catch (x) { done('bad', '연결이 끊겼습니다', '결제 승인 여부를 고객센터에서 확인해 드립니다.'); }
 })();
 </script>
-</body>
+<script src="https://baroapp.kr/shared/gip-bug.js?v=5" data-gip-bug="lite" defer></script></body>
 </html>
