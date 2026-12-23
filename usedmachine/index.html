@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>중고 설비·유휴 장비 — 새 설비 대신 중고가 맞는지, 놀리는 장비는 팔지 빌려줄지 계산합니다 | GIP</title>
+<meta name="description" content="중소기업 사장님을 위한 무료 중고 설비 판단 계산기. 신품과 중고 매물의 총비용·남은 사용 기간·납기를 비교하고, 놀리는 장비는 보유·임대·매각 중 무엇이 나은지 계산해 매물 소개 문안과 구매 전 확인표까지 만들어 드립니다.">
+<link rel="canonical" href="https://www.gipax.kr/usedmachine/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="중고 설비·유휴 장비 — 사도 될지, 팔지 빌려줄지 바로 계산">
+<meta property="og:description" content="신품과 중고 총비용 비교, 놀리는 장비의 보유·임대·매각 비교와 매물 소개 문안. 입력한 숫자는 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/usedmachine/og.png">
+<meta property="og:url" content="https://www.gipax.kr/usedmachine/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="mark.png">
+<link rel="apple-touch-icon" href="mark-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "중고 설비·유휴 장비 USED MACHINE", "url": "https://www.gipax.kr/usedmachine/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "description": "중소기업 사장님을 위한 무료 중고 설비 판단 계산기. 신품과 중고 매물의 총비용·남은 사용 기간·납기를 비교하고, 놀리는 장비는 보유·임대·매각 중 무엇이 나은지 계산해 매물 소개 문안과 구매 전 확인표까지 만들어 드립니다.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+h1,h2,h3,.verdict{word-break:keep-all}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+textarea{font:inherit;width:100%;border:1px solid #B8C6D3;border-radius:10px;padding:10px;min-height:220px;color:var(--ink);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.kpi div{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--sub)}
+.alert{background:#FFF7ED;border:1px solid #FED7AA;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.row2,.row3{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}
+.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:10px 0;border-bottom:1px solid var(--line);position:relative}
+.items td{border:0;padding:0}.items td:first-child{grid-column:1/-1;padding-right:42px}.items td.dc{position:absolute;right:0;top:10px}
+.items td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub);font-weight:700}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft,#shop,#nexthomes{display:none!important}}
+</style>
+
+<style>
+textarea.out{min-height:260px;font-size:15px;line-height:1.6}
+.chk label{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:15px}.chk input{width:auto;margin-top:5px}
+.tag{font-size:12px;font-weight:800;color:var(--sub)}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="mark.png" alt="중고 설비·유휴 장비 마크" width="40" height="40"><span><b>중고 설비·유휴 장비</b><small>USED MACHINE</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 판단 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>설비는 비싸고,<br>공장 구석엔 놀리는 장비가 있을 때</h1>
+  <p>사려는 설비는 신품과 중고 매물을 1년 비용으로 나란히 놓고 비교합니다. 놀리는 장비는 계속 갖고 있을 때 드는 돈과 빌려주거나 팔았을 때 들어오는 돈을 계산해 무엇부터 할지 알려 드립니다.</p>
+  <a class="btn" href="#tool">무료로 계산하기 →</a><a class="btn ghost" href="#shop">매물 비교표 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 내용은 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 중고 설비·유휴 장비 계산기</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 견적서와 장비 대장의 숫자로 바꾸면 결과가 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <b>① 사려는 설비 — 신품과 중고 비교</b>
+      <div class="row2" style="margin-top:8px">
+        <div><label class="f" for="an">설비 이름</label><input id="an" value="CNC 선반"></div>
+        <div><label class="f" for="nw">신품 가격(원)</label><input id="nw" class="m" inputmode="numeric" value="80,000,000"></div>
+      </div>
+      <div class="row3">
+        <div><label class="f" for="up">중고 매물 가격(원)</label><input id="up" class="m" inputmode="numeric" value="38,000,000"></div>
+        <div><label class="f" for="ag">매물 사용 연수(년)</label><input id="ag" inputmode="decimal" value="6"></div>
+        <div><label class="f" for="lf">통상 사용 기간(년)</label><input id="lf" inputmode="decimal" value="15"></div>
+      </div>
+      <div class="row3">
+        <div><label class="f" for="rp">중고 수리·정비 예상비(원)</label><input id="rp" class="m" inputmode="numeric" value="4,000,000"></div>
+        <div><label class="f" for="mvc">운반·설치비(원)</label><input id="mvc" class="m" inputmode="numeric" value="2,500,000"></div>
+        <div><label class="f" for="ld">신품 납기(개월)</label><input id="ld" inputmode="decimal" value="5"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="mp">설비를 돌리면 한 달에 더 남는 돈(원)</label><input id="mp" class="m" inputmode="numeric" value="3,000,000"></div>
+        <div><label class="f" for="ul">중고 바로 가동까지(개월)</label><input id="ul" inputmode="decimal" value="1"></div>
+      </div>
+      <div class="chk" id="chk"><b style="display:block;margin-top:6px">중고 설비 사기 전 확인표</b></div>
+      <b style="display:block;margin-top:14px">② 놀리는 장비 — 갖고 있기·빌려주기·팔기</b>
+      <div class="row2" style="margin-top:8px">
+        <div><label class="f" for="in">장비 이름</label><input id="in" value="사출기 2호기"></div>
+        <div><label class="f" for="rm">최근 12개월 중 가동한 달(개월)</label><input id="rm" inputmode="numeric" value="2"></div>
+      </div>
+      <div class="row3">
+        <div><label class="f" for="hc">1년 보관·보험·점검비(원)</label><input id="hc" class="m" inputmode="numeric" value="3,600,000"></div>
+        <div><label class="f" for="sv">지금 팔면 받을 금액(견적, 원)</label><input id="sv" class="m" inputmode="numeric" value="25,000,000"></div>
+        <div><label class="f" for="rt">빌려주면 받을 월 임대료(원)</label><input id="rt" class="m" inputmode="numeric" value="900,000"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="pl">앞으로 쓸 계획</label><select id="pl"><option value="none">당분간 없음</option><option value="year">1년 안에 다시 씀</option><option value="unk">잘 모르겠음</option></select></div>
+        <div><label class="f" for="dp">1년 동안 줄어드는 매각 금액(%)</label><input id="dp" inputmode="decimal" value="10"></div>
+      </div>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpi" id="kpi"></div>
+      <div id="alerts"></div>
+      <div class="scroll"><table aria-label="놀리는 장비 1년 비교"><thead><tr><th>놀리는 장비</th><th class="num">1년 뒤 손에 남는 돈(추정)</th><th>판단</th></tr></thead><tbody id="idle"></tbody></table></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">엑셀(CSV)로 내려받기</button> <button class="add" id="pp" type="button">인쇄·PDF 저장</button> <button class="add" id="rs" type="button">예시 숫자로 되돌리기</button></p>
+      <p class="note">'1년 뒤 손에 남는 돈'은 지금부터 1년 동안 들어오고 나가는 돈에, 1년 뒤 장비를 팔 때 받을 금액을 더한 어림값입니다. 세금·감가상각 회계 처리는 빼고 계산했습니다.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <b>놀리는 장비 매물 소개 문안</b> <span class="tag">위 숫자로 자동 작성 · 사진과 함께 올리세요</span>
+    <textarea class="out" id="letter" aria-label="매물 소개 문안"></textarea>
+    <p style="margin-top:10px"><button class="add" id="cp" type="button">문안 복사</button></p>
+    <p class="note">산업단지 입주기업 게시판, 업종 협동조합·협회, 지역 상공회의소처럼 같은 업종이 모이는 곳에 먼저 올리면 설비를 알아보는 사람에게 닿기 쉽습니다. 공공기관이 매각하는 설비는 한국자산관리공사 공매 시스템(온비드)에서 찾을 수 있습니다.</p>
+  </div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid3"><div class="card"><b>1. 견적 모으기</b><p class="note">신품 견적, 중고 매물 가격, 운반·설치·정비 견적을 받아 넣습니다. 매물은 2~3곳 이상 비교하세요.</p></div><div class="card"><b>2. 1년 비용으로 비교</b><p class="note">남은 사용 기간으로 나눈 1년 비용과, 빨리 돌려서 더 버는 돈까지 함께 봅니다. 확인표에서 빠진 칸을 채웁니다.</p></div><div class="card"><b>3. 놀리는 장비 정리</b><p class="note">보유·임대·매각 중 1년 뒤 더 남는 쪽을 고르고, 매물 소개 문안을 복사해 올립니다.</p></div></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 계산기는 계속 무료입니다. 매물을 대신 찾아 비교하거나 판단 자료가 필요할 때 아래 상품을 쓰세요.</p>
+  <div class="prod"><div class="card free"><h3>무료 중고 설비 계산기</h3><div class="price">0원</div><p class="note">이 페이지의 신품·중고 비교 · 사기 전 확인표 · 놀리는 장비 비교 · 매물 소개 문안</p><a class="btn" href="#tool">지금 쓰기</a></div><div class="card"><h3>중고 설비 매물 월 점검권</h3><div class="price">11,000원 <small>/ 월(부가세 포함)</small></div><p class="note">찾는 설비의 종류·규격·예산을 알려 주시면 매달 공개된 매물과 공매 공고를 같은 기준으로 골라 가격·사용 연수 비교표를 메일로 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#UM-MONTH">신청하기</a></div><div class="card"><h3>설비 도입·처분 판단 보고서</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">신품·중고·임차 비교, 남은 사용 기간별 1년 비용, 놀리는 장비의 보유·임대·매각 비교를 정리한 보고서(PDF·엑셀)를 드립니다. 감정평가서는 아닙니다.</p><a class="btn" href="https://www.gipax.kr/pay/#UM-REPORT">신청하기</a></div></div>
+  <div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">유휴 장비 정리 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">장비 대장 정리, 매물 소개서와 사진 목록, 올릴 곳 순서, 임대 계약 때 확인할 점검표, 인수인계 서식을 날짜별 실행표로 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#UM-PLAN">신청하기</a></div>
+  <p class="note">설비 매매·임대 중개, 감정평가, 대출·리스 중개는 하지 않습니다. 계산은 입력한 숫자에 따른 추정이며 실제 거래 가격과 다를 수 있습니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 숫자가 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다.</p></details><details><summary>통상 사용 기간은 어떻게 넣나요?</summary><p>같은 설비를 실제로 몇 년 쓰는지 제조사·정비 업체에 묻거나 회사의 지난 사용 기록을 넣으세요. 세법상 내용연수와 실제 사용 기간은 다를 수 있습니다.</p></details><details><summary>중고 설비를 살 때 가장 조심할 점은요?</summary><p>소유권과 담보(압류·리스) 여부, 실제 가동 상태, 부품·수리 지원 가능 여부입니다. 가동 영상을 받거나 직접 돌려 보고, 판매자에게 소유를 확인할 서류를 요청하세요.</p></details><details><summary>놀리는 장비를 빌려줄 때 무엇을 정해야 하나요?</summary><p>임대 기간, 월 임대료, 보증금, 고장·사고 때 책임, 보험, 반납 상태 기준을 계약서에 적어 두세요. 계약서 검토가 필요하면 전문가 연결을 도와 드립니다.</p></details>
+</div></section>
+
+<section class="s" id="nexthomes"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/together/">함께사요</a> — 설비·부품을 여러 회사가 함께 사서 단가 낮추기</li><li><a href="https://www.gipax.kr/margin/">남는장사</a> — 설비 비용을 원가에 넣고 납품단가 지키기</li><li><a href="https://www.gipax.kr/stock/">재고현금</a> — 놀리는 재고까지 현금으로 바꾸기</li><li><a href="https://www.gipax.kr/cashflow/">13주 자금표</a> — 설비 대금이 나가는 주의 통장 잔액 미리 보기</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  중고 설비·유휴 장비 USED MACHINE · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/">중소기업 지원 포털 100개 분야 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var D=document,$=function(i){return D.getElementById(i)};
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v==null?'':v).replace(/[^0-9.\-]/g,'');var x=parseFloat(v);return isNaN(x)?0:x};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function drop(k){try{localStorage.removeItem(k)}catch(e){}}
+  function csv(name,L){var b=new Blob(['\ufeff'+L.map(function(r){return r.map(function(c){c=String(c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download=name;D.body.appendChild(a);a.click();a.remove()}
+  function copyText(id,btn){var t=$(id);t.select();var done=function(){btn.textContent='복사했습니다';setTimeout(function(){btn.textContent='문안 복사'},1500)};try{navigator.clipboard.writeText(t.value).then(done,function(){D.execCommand('copy');done()})}catch(e){try{D.execCommand('copy');done()}catch(x){}}}
+  function fmtMoney(e){if(e.target.classList.contains('m')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}}
+
+
+  var KEY='gip-usedmachine-v1';
+  var CK=['가동 영상을 받았거나 직접 돌려 봤다','정비·수리 이력을 받았다','제조사 또는 정비 업체의 수리·부품 지원이 된다','소유권·담보(압류·리스) 여부를 서류로 확인했다','안전장치와 안전인증 표시가 그대로 있다','우리 공장 전력·공간·바닥 하중에 맞는다','운반·설치 책임과 비용을 누가 낼지 정했다','인수 뒤 고장 때 처리 조건을 적어 두었다'];
+  var DEFV={an:'CNC 선반',nw:'80,000,000',up:'38,000,000',ag:'6',lf:'15',rp:'4,000,000',mvc:'2,500,000',ld:'5',mp:'3,000,000',ul:'1',in:'사출기 2호기',rm:'2',hc:'3,600,000',sv:'25,000,000',rt:'900,000',pl:'none',dp:'10',ck:[0,1,0,0,1,1,0,0]};
+  var IDS=['an','nw','up','ag','lf','rp','mvc','ld','mp','ul','in','rm','hc','sv','rt','pl','dp'];
+  function pct(x){return (Math.round(x*10)/10).toLocaleString('ko-KR')+'%'}
+  function calc(){
+    var g=function(i){return num($(i).value)};
+    var nw=g('nw'),up=g('up'),ag=g('ag'),lf=g('lf'),rp=g('rp'),mv=g('mvc'),ld=g('ld'),mp=g('mp'),ul=g('ul');
+    var left=Math.max(lf-ag,0.5),usedTotal=up+rp+mv,usedYear=usedTotal/left,newYear=(nw+mv)/Math.max(lf,0.5);
+    var ref=nw*Math.max(1-ag/Math.max(lf,0.5),0),early=Math.max(ld-ul,0)*mp;
+    var ck=[].map.call(D.querySelectorAll('#chk input'),function(x){return x.checked?1:0}),ok=ck.reduce(function(a,b){return a+b},0);
+    var rm=g('rm'),hc=g('hc'),sv=g('sv'),rt=g('rt'),dp=g('dp')/100,pl=$('pl').value,sv1=sv*(1-dp);
+    var keep=-hc+sv1,rent=rt*12-hc+sv1,sell=sv;
+    var opts=[['계속 갖고 있기',keep],['빌려주기(12개월)',rent],['지금 팔기',sell]];
+    var best=opts.slice().sort(function(a,b){return b[1]-a[1]})[0];
+    return {nw:nw,up:up,ag:ag,lf:lf,left:left,usedTotal:usedTotal,usedYear:usedYear,newYear:newYear,ref:ref,early:early,ck:ck,ok:ok,rm:rm,hc:hc,sv:sv,rt:rt,pl:pl,opts:opts,best:best};
+  }
+  function render(){
+    var c=calc(),cheaper=c.usedYear<c.newYear;
+    $('verdict').textContent=$('an').value+': 중고가 1년 비용으로 '+won(Math.abs(c.newYear-c.usedYear))+'원 '+(cheaper?'쌉니다':'비쌉니다');
+    $('vsub').textContent='중고 총비용 '+won(c.usedTotal)+'원을 남은 '+(Math.round(c.left*10)/10)+'년으로 나누면 1년 '+won(c.usedYear)+'원, 신품은 1년 '+won(c.newYear)+'원입니다. 중고로 먼저 돌리면 납기 차이만큼 약 '+won(c.early)+'원을 더 벌 수 있습니다.';
+    $('kpi').innerHTML='<div><span>사용 연수로 어림한 기준가</span><b>'+won(c.ref)+'원</b></div><div><span>매물 가격 / 기준가</span><b>'+(c.ref?pct(c.up/c.ref*100):'-')+'</b></div>'+
+      '<div><span>사기 전 확인표</span><b>'+c.ok+' / '+CK.length+'</b></div><div><span>놀리는 장비 가동률</span><b>'+pct(Math.min(c.rm,12)/12*100)+'</b></div>';
+    var al='';
+    if(c.ref&&c.up>c.ref*1.1)al+='<div class="alert">매물 가격이 사용 연수로 어림한 기준가보다 높습니다. 상태가 특별히 좋은 이유가 있는지 묻고 다른 매물과 비교하세요.</div>';
+    if(c.ok<CK.length)al+='<div class="alert">사기 전 확인표에서 '+(CK.length-c.ok)+'칸이 비어 있습니다. 특히 소유권·담보 확인과 가동 확인은 계약 전에 꼭 하세요.</div>';
+    if(c.pl==='year')al+='<div class="alert">1년 안에 다시 쓸 계획이면 팔기보다 짧은 임대나 보유가 나을 수 있습니다.</div>';
+    $('alerts').innerHTML=al;
+    $('idle').innerHTML=c.opts.map(function(o){return '<tr><td>'+o[0]+'</td><td class="num">'+won(o[1])+'원</td><td>'+(o===c.best?'<span class="badge ok">가장 많이 남음</span>':'')+'</td></tr>'}).join('');
+    var t='[매각·임대] '+$('in').value+'\n\n'+
+      '- 상태: 최근 12개월 중 '+c.rm+'개월 가동, 정상 작동(가동 영상 제공 가능)\n'+
+      '- 희망 가격: 매각 '+won(c.sv)+'원 / 월 임대 '+won(c.rt)+'원 (협의 가능)\n'+
+      '- 위치: (시·군·구, 산업단지 이름)\n'+
+      '- 제조사·모델·제조 연도: (명판 사진 참고)\n'+
+      '- 정비 이력: (최근 정비일·교체 부품)\n'+
+      '- 인도 조건: 현장 확인 후 계약, 운반·설치 비용 부담은 협의\n'+
+      '- 문의: (담당자 이름·전화)\n\n'+
+      '사진 목록: 전체 모습, 명판, 조작반, 주요 부품, 가동 영상';
+    if(!$('letter').dataset.touched)$('letter').value=t;
+    var v={};IDS.forEach(function(i){v[i]=$(i).value});v.ck=c.ck;save(KEY,v);
+    window.__um=c;
+  }
+  function fill(v){IDS.forEach(function(i){if(v[i]!=null)$(i).value=v[i]});var ck=v.ck||[];[].forEach.call(D.querySelectorAll('#chk input'),function(x,i){x.checked=!!ck[i]})}
+  function init(){
+    $('chk').insertAdjacentHTML('beforeend',CK.map(function(t,i){return '<label><input type="checkbox" data-i="'+i+'"> '+t+'</label>'}).join(''));
+    var st=load(KEY);fill(st&&st.nw?st:DEFV);
+    D.addEventListener('input',function(e){if(e.target.id==='letter'){e.target.dataset.touched=1;return}fmtMoney(e);render()});
+    D.addEventListener('change',function(e){if(e.target.id!=='letter')render()});
+    $('pp').onclick=function(){window.print()};
+    $('cp').onclick=function(){copyText('letter',this)};
+    $('rs').onclick=function(){drop(KEY);delete $('letter').dataset.touched;fill(DEFV);render()};
+    $('dl').onclick=function(){var c=window.__um,L=[['구분','항목','값']];
+      L.push(['사려는 설비',$('an').value,'']);L.push(['','신품 1년 비용',Math.round(c.newYear)]);L.push(['','중고 총비용',c.usedTotal]);L.push(['','중고 1년 비용',Math.round(c.usedYear)]);L.push(['','납기 차이로 더 버는 돈',c.early]);L.push(['','사기 전 확인표',c.ok+'/'+CK.length]);
+      c.opts.forEach(function(o){L.push(['놀리는 장비 '+$('in').value,o[0],Math.round(o[1])])});
+      csv('중고설비_판단_'+new Date().toISOString().slice(0,10)+'.csv',L)};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+
+})();
+</script>
+</body>
+</html>

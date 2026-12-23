@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "template": "cashflow/index.html",
  "homes": [
   {
@@ -203,7 +203,7 @@
    "pain": "얼마 남는지 모르고 원자재가 올라도 납품가를 못 올림",
    "slug": "unitcost",
    "url": "https://www.gipax.kr/unitcost/",
-   "status": "todo",
+   "status": "live",
    "note": "2026-12-21 합친 홈: 옛 이름 「원가 계산기」 외 합친 분야 내용을 함께 담을 것"
   },
   {
@@ -213,7 +213,7 @@
    "pain": "설비는 비싸고 놀리는 장비는 많음",
    "slug": "usedmachine",
    "url": "https://www.gipax.kr/usedmachine/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 23,
@@ -231,7 +231,7 @@
    "pain": "공고를 올려도 지원자가 없음",
    "slug": "hire",
    "url": "https://www.gipax.kr/hire/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 25,
