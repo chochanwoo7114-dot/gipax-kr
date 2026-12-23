@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>버그 지킴이 점검기</title><meta name="description" content="인터넷 없이 쓰는 홈페이지·프로그램 화면 오류 점검기"><link rel="icon" href="data:,">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>버그 퇴치 프로그램 점검기</title><meta name="description" content="인터넷 없이 쓰는 홈페이지·프로그램 화면 오류 점검기"><link rel="icon" href="data:,">
 <style>
 :root{--ink:#1B2430;--red:#C8102E;--mark:#FFD23F;--paper:#E9EEF2;--line:#C6D0D9;--sub:#4A5767}
 *{box-sizing:border-box;min-width:0}
@@ -54,9 +54,9 @@ label.t{font-weight:700;display:block;margin-top:16px}
 .q details{border-bottom:1px solid var(--line);padding:13px 0}.q summary{font-weight:700;cursor:pointer;min-height:32px}
 footer{background:var(--ink);color:#DCE3EA;padding:26px 0;font-size:15px}footer a{color:#fff}
 @media(max-width:820px){.hero .w,.tool{grid-template-columns:1fr}.hero .w{padding-top:30px;gap:30px}.top nav{display:none}.shop2{grid-template-columns:1fr}.shop2>div+div{border-left:0;border-top:2px solid var(--ink)}}
-</style></head><body><main><section class="s"><div class="w"><h1 style="font-size:34px">버그 지킴이 점검기</h1><p class="lead">함께 받은 프로그램의 html 파일이나 내 홈페이지 파일을 넣으면 30가지 오류를 찾아 고치는 법을 알려 드립니다. 인터넷 없이 되고, 파일은 이 컴퓨터 밖으로 나가지 않습니다.</p>
-<label class="drop" id="drop"><input type="file" id="file" accept=".html,.htm,text/html" multiple><b>html 파일을 여기에 놓으세요</b>눌러서 고를 수도 있습니다.</label><label class="t" for="src">소스를 붙여 넣어도 됩니다</label><textarea id="src" spellcheck="false"></textarea><p class="row"><button class="btn k" type="button" id="go">붙여 넣은 소스 점검하기</button><button class="btn l" type="button" id="demo">예시로 먼저 보기</button></p><div id="out" aria-live="polite"></div><h2 style="margin-top:36px">살펴보는 항목</h2><ul class="list" id="ilist"></ul><p class="note">최신판과 열린 화면 점검: https://www.gipax.kr/bugcatch/ · 문의 02-783-3114</p></div></section></main><script>/*core:4b7082476ad370b7*/
-/* 버그 지킴이 점검 엔진 (2026-12-22)
+</style></head><body><main><section class="s"><div class="w"><h1 style="font-size:34px">버그 퇴치 프로그램 점검기</h1><p class="lead">함께 받은 프로그램의 html 파일이나 내 홈페이지 파일을 넣으면 30가지 오류를 찾아 고치는 법을 알려 드립니다. 인터넷 없이 되고, 파일은 이 컴퓨터 밖으로 나가지 않습니다.</p>
+<label class="drop" id="drop"><input type="file" id="file" accept=".html,.htm,text/html" multiple><b>html 파일을 여기에 놓으세요</b>눌러서 고를 수도 있습니다.</label><label class="t" for="src">소스를 붙여 넣어도 됩니다</label><textarea id="src" spellcheck="false"></textarea><p class="row"><button class="btn k" type="button" id="go">붙여 넣은 소스 점검하기</button><button class="btn l" type="button" id="demo">예시로 먼저 보기</button></p><div id="out" aria-live="polite"></div><h2 style="margin-top:36px">살펴보는 항목</h2><ul class="list" id="ilist"></ul><p class="note">최신판과 열린 화면 점검: https://www.gipax.kr/bugcatch/ · 문의 02-783-3114</p></div></section></main><script>/*core:72dec0eb4533b777*/
+/* 버그 퇴치 프로그램 점검 엔진 (2026-12-22)
    한 엔진을 세 곳에서 씁니다: ① 고객 무료 점검기(파일·붙여넣기) ② 즐겨찾기 버튼(열린 화면) ③ GIP 전체 홈 매일 점검(ops/bugcatch/scan.py)
    점검한 내용은 어디로도 보내지 않습니다. */
 (function (W) {
@@ -129,9 +129,9 @@ footer{background:var(--ink);color:#DCE3EA;padding:26px 0;font-size:15px}footer 
   }
   function scan(D, live) { return run(C, D).concat(live ? run(L, D) : []).sort(function (a, b) { return a.g - b.g || b.c - a.c; }); }
   function text(R, title) {
-    var s = '버그 지킴이 점검표\n대상: ' + (title || '-') + '\n점검일: ' + new Date().toLocaleString('ko-KR') + '\n찾은 문제: ' + R.length + '가지\n';
+    var s = '버그 퇴치 프로그램 점검표\n대상: ' + (title || '-') + '\n점검일: ' + new Date().toLocaleString('ko-KR') + '\n찾은 문제: ' + R.length + '가지\n';
     R.forEach(function (r, i) { s += '\n' + (i + 1) + '. [' + r.gn + '] ' + r.n + ' (' + r.c + '곳)\n   고치는 법: ' + r.fix + '\n' + r.w.map(function (w) { return '   - ' + w; }).join('\n') + '\n'; });
-    return s + '\n자동 점검은 코드와 화면에서 드러나는 문제를 찾습니다. 결제·로그인·접수 같은 실제 동작은 직접 눌러 확인하세요.\nGIP 버그 지킴이 · https://www.gipax.kr/bugcatch/\n';
+    return s + '\n자동 점검은 코드와 화면에서 드러나는 문제를 찾습니다. 결제·로그인·접수 같은 실제 동작은 직접 눌러 확인하세요.\nGIP 버그 퇴치 프로그램 · https://www.gipax.kr/bugcatch/\n';
   }
   W.GIPBug = { scan: scan, text: text, n: C.length, live: L.length, list: C.concat(L).map(function (c) { return { id: c[0], g: c[1], k: c[2], n: c[3], fix: c[4] }; }) };
 })(typeof window !== 'undefined' ? window : this);
@@ -145,7 +145,7 @@ footer{background:var(--ink);color:#DCE3EA;padding:26px 0;font-size:15px}footer 
     q('out').innerHTML=rs.map(function(x){var u=x.r.filter(function(r){return r.g===1}).length;
       return '<p class="sum">'+(x.r.length?'문제 '+x.r.length+'가지를 찾았습니다':'찾은 문제가 없습니다')+'</p><p class="note">'+esc(x.t)+(x.r.length?' · 급하게 고칠 것 '+u+'가지':' · 결제와 신청은 직접 눌러 확인하세요')+'</p>'+x.r.map(function(r,i){return '<details class="f"'+(i<2?' open':'')+'><summary><span class="g g'+r.g+'">'+r.gn+'</span>'+esc(r.n)+' ('+r.c+'곳)</summary><p><b>고치는 법</b> '+esc(r.fix)+'</p><ul>'+r.w.map(function(w){return '<li>'+esc(w)+'</li>'}).join('')+(r.c>r.w.length?'<li>외 '+(r.c-r.w.length)+'곳</li>':'')+'</ul></details>'}).join('')}).join('<br>')
       +'<p class="row" style="margin-top:18px"><button class="btn k" type="button" id="dl">점검표 저장</button></p>';
-    q('dl').onclick=function(){var a=D.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+last.map(function(x){return B.text(x.r,x.t)}).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='버그지킴이_점검표.txt';D.body.appendChild(a);a.click();a.remove()};
+    q('dl').onclick=function(){var a=D.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+last.map(function(x){return B.text(x.r,x.t)}).join('\n\n')],{type:'text/plain;charset=utf-8'}));a.download='버그퇴치프로그램_점검표.txt';D.body.appendChild(a);a.click();a.remove()};
     q('out').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
   }
   function parse(s,t){var d=new DOMParser().parseFromString(s,'text/html');return{t:t,r:B.scan(d,false)}}

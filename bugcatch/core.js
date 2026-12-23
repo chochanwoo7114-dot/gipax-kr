@@ -1,4 +1,4 @@
-/* 버그 지킴이 점검 엔진 (2026-12-22)
+/* 버그 퇴치 프로그램 점검 엔진 (2026-12-22)
    한 엔진을 세 곳에서 씁니다: ① 고객 무료 점검기(파일·붙여넣기) ② 즐겨찾기 버튼(열린 화면) ③ GIP 전체 홈 매일 점검(ops/bugcatch/scan.py)
    점검한 내용은 어디로도 보내지 않습니다. */
 (function (W) {
@@ -71,9 +71,9 @@
   }
   function scan(D, live) { return run(C, D).concat(live ? run(L, D) : []).sort(function (a, b) { return a.g - b.g || b.c - a.c; }); }
   function text(R, title) {
-    var s = '버그 지킴이 점검표\n대상: ' + (title || '-') + '\n점검일: ' + new Date().toLocaleString('ko-KR') + '\n찾은 문제: ' + R.length + '가지\n';
+    var s = '버그 퇴치 프로그램 점검표\n대상: ' + (title || '-') + '\n점검일: ' + new Date().toLocaleString('ko-KR') + '\n찾은 문제: ' + R.length + '가지\n';
     R.forEach(function (r, i) { s += '\n' + (i + 1) + '. [' + r.gn + '] ' + r.n + ' (' + r.c + '곳)\n   고치는 법: ' + r.fix + '\n' + r.w.map(function (w) { return '   - ' + w; }).join('\n') + '\n'; });
-    return s + '\n자동 점검은 코드와 화면에서 드러나는 문제를 찾습니다. 결제·로그인·접수 같은 실제 동작은 직접 눌러 확인하세요.\nGIP 버그 지킴이 · https://www.gipax.kr/bugcatch/\n';
+    return s + '\n자동 점검은 코드와 화면에서 드러나는 문제를 찾습니다. 결제·로그인·접수 같은 실제 동작은 직접 눌러 확인하세요.\nGIP 버그 퇴치 프로그램 · https://www.gipax.kr/bugcatch/\n';
   }
   W.GIPBug = { scan: scan, text: text, n: C.length, live: L.length, list: C.concat(L).map(function (c) { return { id: c[0], g: c[1], k: c[2], n: c[3], fix: c[4] }; }) };
 })(typeof window !== 'undefined' ? window : this);

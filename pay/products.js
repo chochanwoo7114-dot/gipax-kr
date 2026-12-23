@@ -201,12 +201,12 @@ window.GIPAX_PAY = {
         { id: 'LAW-PASS-1Y', name: '1년 전관 이용권', price: 129000, desc: '1F~13F 전부 · 법령 개정판 자동 교체' },
         { id: 'LAW-PASS-1YG', name: '1년 전관 + 글로벌', price: 199000, desc: '1F~14F 전부(해외 거래 한·영 계약서 포함)' }
       ]},
-    { id: 'bugcatch', brand: '버그 지킴이 · 홈페이지 오류 점검', home: 'https://www.gipax.kr/bugcatch/',
+    { id: 'bugcatch', brand: '버그 퇴치 프로그램 · 홈페이지 오류 점검', home: 'https://www.gipax.kr/bugcatch/',
       note: '홈페이지 화면과 코드에서 드러나는 오류를 찾아 정리하는 자료 상품입니다. 고치는 작업은 포함되지 않으며, 오류가 하나도 없는 상태를 약속하지 않습니다.',
       deliver: '결제 후 점검할 홈페이지 주소를 알려 주시면 5영업일 안에 이메일로 점검표(PDF)를 보내 드립니다. 점검을 시작하기 전에 취소하면 전액 환불합니다. 결제 금액은 부가세 포함입니다.',
       free: [
         { id: 'BUG-FREE-33', name: '홈페이지 오류 33가지 점검', desc: '파일을 넣거나 버튼을 누르면 문제 자리와 고치는 법을 바로 안내', link: 'https://www.gipax.kr/bugcatch/#free' },
-        { id: 'BUG-FREE-PC', name: '버그 지킴이 내려받기판', desc: '인터넷 없이 여는 점검기 · 홈페이지 파일에서 30가지 오류 찾기', link: 'https://www.gipax.kr/bugcatch/#get' }
+        { id: 'BUG-FREE-PC', name: '버그 퇴치 프로그램 내려받기판', desc: '인터넷 없이 여는 점검기 · 홈페이지 파일에서 30가지 오류 찾기', link: 'https://www.gipax.kr/bugcatch/#get' }
       ],
       items: [
         { id: 'BUG-TENK', name: '홈페이지 오류 상세 점검표', price: 10000, desc: '홈페이지 1곳(최대 5쪽)을 PC·휴대폰 화면으로 열어 보고 급한 순서로 정리한 점검표(PDF) · 공급가 9,091원 + 부가세' }

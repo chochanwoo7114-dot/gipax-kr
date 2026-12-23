@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""버그 지킴이 — GIP 전체 홈 매일 점검기 (무료: GitHub Actions)
+"""버그 퇴치 프로그램 — GIP 전체 홈 매일 점검기 (무료: GitHub Actions)
   1) 자료: 슈퍼앱의 운영 홈 + 준비 중 홈 전 항목(이름·분류·가격 표기·링크·결제 상품 연결), 결제표 두 곳의 가격 일치
-  2) 화면: 운영 홈 전부를 PC 1280px·휴대폰 390px 로 열어 bugcatch/core.js 엔진 + 스크립트 오류 + 상품 목록의 버그 지킴이 칸 확인
+  2) 화면: 운영 홈 전부를 PC 1280px·휴대폰 390px 로 열어 bugcatch/core.js 엔진 + 스크립트 오류 + 상품 목록의 버그 퇴치 프로그램 칸 확인
 사용: python3 ops/bugcatch/scan.py [--local 저장소들이_있는_폴더] [--only 글자]
 급함(1등급)·자료 오류가 있으면 종료 코드 1"""
 import argparse, collections, hashlib, json, mimetypes, os, re, sys, time
@@ -59,7 +59,7 @@ def data_check():
         if not os.path.isfile(p) or hashlib.sha256(open(p, 'rb').read()).hexdigest() != v['sha256']: E.append(f'무료 내려받기 파일이 없거나 바뀜: {f} — python3 ops/bugzero/build.py 실행')
     off = os.path.join(R, 'pay/bugcatch-offline.html')
     if not os.path.isfile(off) or core_id() not in open(off, encoding='utf-8').read(): E.append('동봉 점검기가 최신 엔진과 다름 — python3 ops/bugcatch/build_offline.py 실행')
-    if not any('bugcatch' in c['u'] for c in H.get('common', [])): E.append('공통 상품(버그 지킴이)이 슈퍼앱 목록에서 빠짐')
+    if not any('bugcatch' in c['u'] for c in H.get('common', [])): E.append('공통 상품(버그 퇴치 프로그램)이 슈퍼앱 목록에서 빠짐')
     return E, H['homes'], len(P['plans'])
 
 def core_id(): return 'core:' + hashlib.sha256(open(os.path.join(R, 'bugcatch/core.js'), 'rb').read()).hexdigest()[:16]
@@ -124,7 +124,7 @@ def report(a, E, homes, np, out):
     off = [r['n'] for r in out if not r['card'] and not re.search(r'/(bugcatch|bugzero|lifesignal|pay|app)/', r['u'])]
     bad = [r for r in out if r.get('down') or r['js'] or any(x['g'] == 1 for x in r['bugs'])]
     json.dump({'at': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'items': len(homes) + np, 'data': E, 'homes': out}, open(a.out + '.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    L = [f"# 버그 지킴이 점검 결과\n\n- 자료 {len(homes)+np}개 항목: 오류 {len(E)}건\n- 화면 {len(out)}곳 × PC·휴대폰: 급한 문제가 있는 홈 {len(bad)}곳\n- 상품 목록에 버그 지킴이가 안 보이는 홈: {', '.join(off) or '없음'}\n"] + [f'- {e}' for e in E]
+    L = [f"# 버그 퇴치 프로그램 점검 결과\n\n- 자료 {len(homes)+np}개 항목: 오류 {len(E)}건\n- 화면 {len(out)}곳 × PC·휴대폰: 급한 문제가 있는 홈 {len(bad)}곳\n- 상품 목록에 버그 퇴치 프로그램이 안 보이는 홈: {', '.join(off) or '없음'}\n"] + [f'- {e}' for e in E]
     for r in out:
         if r.get('down') or r['js'] or r['bugs']:
             L.append(f"\n## {r['n']} — {r['u']}\n"); r.get('down') and L.append(f"- [급함] {r['down']}"); L += [f'- [급함] 스크립트 오류: {j}' for j in r['js']]

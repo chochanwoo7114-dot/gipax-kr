@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""무료 내려받기 묶음 2개를 만듦: bugzero/BugZero_free.zip (버그 파멸), bugcatch/BugCatch_free.zip (버그 지킴이).
+"""무료 내려받기 묶음 2개를 만듦: bugzero/BugZero_free.zip (버그 파멸), bugcatch/BugCatch_free.zip (버그 퇴치 프로그램).
 BugZero.src.ps1, bugzero/data.js, pay/bugcatch-offline.html 가운데 하나라도 바뀌면 다시 실행. 같은 내용이면 늘 같은 파일이 나옴"""
 import zipfile, os, re, json, hashlib, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(H)); rd = lambda p: open(os.path.join(R, p), encoding='utf-8').read()
@@ -54,10 +54,10 @@ PC_휴대폰_해결안내서.html 을 두 번 누르면 인터넷 없이 열립�
 최신판 https://www.gipax.kr/bugzero/
 지팍스(GIPAX) · 고객센터 02-783-3114
 '''
-r2 = '''버그 지킴이 무료
+r2 = '''버그 퇴치 프로그램 무료
 
 1. 압축을 풉니다.
-2. 버그지킴이_점검기.html 을 두 번 누르면 인터넷 없이 열립니다.
+2. 버그퇴치프로그램_점검기.html 을 두 번 누르면 인터넷 없이 열립니다.
 3. 내 홈페이지 파일(html)을 끌어다 놓으면 30가지 오류를 찾고 고치는 법을 알려 드립니다.
 
 홈페이지 파일이 없으면 홈페이지를 열고 Ctrl+S 를 눌러 ‘웹페이지, HTML만’으로 저장하세요.
@@ -73,5 +73,5 @@ def pack(path, items):
             i = zipfile.ZipInfo(n, (2026, 12, 23, 9, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o644 << 16; z.writestr(i, b)
     b = open(os.path.join(R, path), 'rb').read(); assert zipfile.ZipFile(os.path.join(R, path)).testzip() is None; return {'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest()}
 m = {'bugzero/BugZero_free.zip': pack('bugzero/BugZero_free.zip', [('먼저읽어주세요.txt', txt(r1)), ('BugZero_점검만.cmd', cmd(chk)), ('BugZero_시작.cmd', cmd(go)), ('BugZero.ps1', ps), ('PC_휴대폰_해결안내서.html', guide.encode())]),
-     'bugcatch/BugCatch_free.zip': pack('bugcatch/BugCatch_free.zip', [('먼저읽어주세요.txt', txt(r2)), ('버그지킴이_점검기.html', off)])}
+     'bugcatch/BugCatch_free.zip': pack('bugcatch/BugCatch_free.zip', [('먼저읽어주세요.txt', txt(r2)), ('버그퇴치프로그램_점검기.html', off)])}
 json.dump(m, open(os.path.join(H, 'free.json'), 'w'), indent=1); print(m)

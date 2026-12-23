@@ -1,5 +1,5 @@
 /* 지팍스 프로그램 내려받기 — 결제 완료 때 받은 상품 열쇠로 암호화 파일(pay/dl/<코드>.gpk)을 풀어 ZIP 으로 저장
-   2026-12-22: 저장 직전에 파일마다 손상 검사(CRC)를 하고, 「버그지킴이」 점검기를 함께 넣어 줌. 손상된 파일은 저장하지 않음 */
+   2026-12-22: 저장 직전에 파일마다 손상 검사(CRC)를 하고, 「버그퇴치프로그램」 점검기를 함께 넣어 줌. 손상된 파일은 저장하지 않음 */
 (function(){
   var LS = 'gpx_dl_v1';
   function list(){ try { return JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) { return []; } }
@@ -36,8 +36,8 @@
   }
   async function pack(z){
     var d = await verify(z), F = [];
-    try { var r = await fetch('/pay/bugcatch-offline.html'); if (r.ok) { F.push({ name: '버그지킴이/버그지킴이_점검기.html', data: new Uint8Array(await r.arrayBuffer()) });
-      F.push({ name: '버그지킴이/먼저읽어주세요.txt', data: new TextEncoder().encode('\ufeff이 묶음은 내려받기 직전에 손상 검사를 통과했습니다. (' + new Date().toLocaleString('ko-KR') + ', 파일 ' + d.n + '개)\r\n\r\n버그지킴이_점검기.html 을 두 번 누르면 열립니다.\r\n받은 프로그램 화면이 이상하면 그 html 파일을 점검기에 넣어 보세요. 문제 자리와 고치는 법이 나옵니다.\r\n그래도 안 되면 점검표를 저장해 고객센터로 보내 주세요.\r\n\r\n고객센터 02-783-3114\r\n') }); } } catch (e) {} // 점검기를 못 받아도 상품은 그대로 드림
+    try { var r = await fetch('/pay/bugcatch-offline.html'); if (r.ok) { F.push({ name: '버그퇴치프로그램/버그퇴치프로그램_점검기.html', data: new Uint8Array(await r.arrayBuffer()) });
+      F.push({ name: '버그퇴치프로그램/먼저읽어주세요.txt', data: new TextEncoder().encode('\ufeff이 묶음은 내려받기 직전에 손상 검사를 통과했습니다. (' + new Date().toLocaleString('ko-KR') + ', 파일 ' + d.n + '개)\r\n\r\n버그퇴치프로그램_점검기.html 을 두 번 누르면 열립니다.\r\n받은 프로그램 화면이 이상하면 그 html 파일을 점검기에 넣어 보세요. 문제 자리와 고치는 법이 나옵니다.\r\n그래도 안 되면 점검표를 저장해 고객센터로 보내 주세요.\r\n\r\n고객센터 02-783-3114\r\n') }); } } catch (e) {} // 점검기를 못 받아도 상품은 그대로 드림
     return F.length ? add(z, d, F) : new Blob([z], { type: 'application/zip' });
   }
   async function get(dl){
