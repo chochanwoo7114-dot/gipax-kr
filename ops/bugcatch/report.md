@@ -8,7 +8,6 @@
 ## K-메디투어 — https://www.gipax.kr/meditour
 
 - [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <small> 就诊登机牌 / <small> 请提前15分钟到达。
-- [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <small> 就诊登机牌 / <small> 请提前15分钟到达。
 
 ## 한류지금 — https://www.gipax.kr/kwave/
 
