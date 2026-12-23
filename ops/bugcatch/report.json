@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 01:55 UTC",
- "items": 1310,
+ "at": "2026-12-23 02:09 UTC",
+ "items": 1311,
  "data": [],
  "homes": [
   {
@@ -577,6 +577,13 @@
   {
    "n": "다시 일터",
    "u": "https://www.gipax.kr/rejob/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "사회보장 다풀어",
+   "u": "https://www.gipax.kr/welfare/",
    "js": [],
    "bugs": [],
    "card": true
