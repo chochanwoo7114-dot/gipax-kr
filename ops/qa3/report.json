@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 09:16",
+ "at": "2026-12-23 12:42",
  "fail": 0,
  "homes": {
   "insa": [
@@ -595,7 +595,7 @@
     "n": 99,
     "name": "하단 순서: 어워즈→AI 100→안내 데스크 + 우측 패밀리 배너",
     "ok": true,
-    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 47"
+    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 46"
    },
    {
     "n": 100,
@@ -1197,7 +1197,7 @@
     "n": 99,
     "name": "하단 순서: 어워즈→AI 100→안내 데스크 + 우측 패밀리 배너",
     "ok": true,
-    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 47"
+    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 46"
    },
    {
     "n": 100,
@@ -1799,7 +1799,7 @@
     "n": 99,
     "name": "하단 순서: 어워즈→AI 100→안내 데스크 + 우측 패밀리 배너",
     "ok": true,
-    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 47"
+    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 46"
    },
    {
     "n": 100,
@@ -2401,7 +2401,7 @@
     "n": 99,
     "name": "하단 순서: 어워즈→AI 100→안내 데스크 + 우측 패밀리 배너",
     "ok": true,
-    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 47"
+    "info": "aw→gip-ai100 ai→gip-desk 하단배너 없음 우측 46"
    },
    {
     "n": 100,
