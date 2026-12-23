@@ -362,7 +362,7 @@ footer.ft b{color:var(--ink)}
     var kind=(f.querySelector('input[name=kind]:checked')||{}).value||'';
     var data={_subject:'[GIP 접수][남는장사·'+(kind==='상담'?'단가·절감 상담':'서로사줘 '+kind)+'] '+$('r-co').value.trim(),_template:'table',_captcha:'false','신청 내용':kind,'회사 이름':$('r-co').value.trim(),'업종·지역':$('r-ind').value.trim(),'품목과 조건':$('r-item').value.trim(),'담당자':$('r-name').value.trim(),'연락처':$('r-tel').value.trim(),'접수 페이지':location.href};
     var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='보내는 중';
-    fetch('https://formsubmit.co/ajax/chochanwoo7114@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+    fetch('https://script.google.com/macros/s/AKfycbxnUP6X57M3JTer8jl56So7u6NucBsU-rota2gJB8LC4-Cr-9x_79cWO_TGRRC6S2Kstg/exec',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8','Accept':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){msg.className='msg ok';msg.textContent='등록했습니다. 영업일 기준 2일 안에 담당자가 연락드립니다.';f.reset()}else throw 0})
       .catch(function(){msg.className='msg er';msg.textContent='보내지 못했습니다. 잠시 뒤 다시 누르시거나 02-783-3114로 전화 주세요.'})
       .then(function(){b.disabled=false;b.textContent='등록하기'});

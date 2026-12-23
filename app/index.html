@@ -176,7 +176,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
     <label class="f" for="j_type">구분</label><select class="f" id="j_type" name="구분"><option>서식·요청문 판매자</option><option>시간 단위 전문가(세무·노무·마케팅 등)</option><option>지역 파트너(사무소·협회·상공인 단체)</option><option>캐릭터·콘텐츠 협업</option></select>
     <div class="g2"><div><label class="f" for="j_name">이름·회사명</label><input class="f" id="j_name" name="이름" required></div><div><label class="f" for="j_ct">연락처(전화 또는 이메일)</label><input class="f" id="j_ct" name="연락처" required></div></div>
     <label class="f" for="j_msg">소개(분야·지역·경력)</label><textarea class="f" id="j_msg" name="소개"></textarea>
-    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="j_ok"> <span>[필수] 신청 검토와 연락을 위해 이름·연락처·소개를 수집하고, 검토 후 1년 보관 뒤 파기합니다. 내용은 무료 전송 서비스(FormSubmit)를 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="j_ok"> <span>[필수] 신청 검토와 연락을 위해 이름·연락처·소개를 수집하고, 검토 후 1년 보관 뒤 파기합니다. 내용은 GIP 구글 계정의 비공개 접수함과 메일함(국외 서버)에 바로 저장됩니다.</span></label>
     <button class="go" type="submit" style="border:0">신청하기</button> <span id="j_res" role="status"></span>
    </form>
   </div>
@@ -196,7 +196,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
     <div class="g2"><div><label class="f" for="i_q1">1. 지금 상황은 어떤가요</label><select class="f" id="i_q1" name="1 지금 상황" required><option value="">골라 주세요</option><option>예비 창업자</option><option>혼자 일하는 사장님</option><option>직원 1~4명</option><option>직원 5~49명</option><option>직원 50명 이상</option><option>개인·가족용</option></select></div><div><label class="f" for="i_q2">2. 무엇이 가장 나아지면 좋겠나요</label><select class="f" id="i_q2" name="2 바라는 결과" required><option value="">골라 주세요</option><option>시간이 줄었으면</option><option>비용이 줄었으면</option><option>매출이 늘었으면</option><option>실수·과태료를 막았으면</option><option>혼자 하기 어려운 일을 맡겼으면</option></select></div><div><label class="f" for="i_q3">3. 지금까지 어떻게 해 보셨나요</label><select class="f" id="i_q3" name="3 해 본 방법" required><option value="">골라 주세요</option><option>아직 아무것도 못 했다</option><option>엑셀·수첩으로 직접</option><option>다른 프로그램을 썼는데 불편</option><option>업체·전문가에게 맡겼는데 비쌈</option><option>주변에 물어봄</option></select></div><div><label class="f" for="i_q4">4. 얼마까지 쓸 수 있나요</label><select class="f" id="i_q4" name="4 쓸 수 있는 돈" required><option value="">골라 주세요</option><option>무료일 때만</option><option>한 번에 1만 원</option><option>한 달 1만~3만 원</option><option>한 달 3만~10만 원</option><option>한 달 10만 원 넘게도</option></select></div></div>
     <div class="g2"><div><label class="f" for="i_name">이름·회사명</label><input class="f" id="i_name" name="이름" required></div><div><label class="f" for="i_ct">연락처(전화 또는 이메일)</label><input class="f" id="i_ct" name="연락처" required></div></div>
     <label class="f" for="i_msg">5. 더 알려 주실 말(선택)</label><textarea class="f" id="i_msg" name="바라는 점" style="min-height:70px"></textarea>
-    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="i_ok"> <span>[필수] 서비스 기획과 오픈 안내를 위해 이름·연락처와 위 답변을 수집하고, 안내 후 1년 보관 뒤 파기합니다. 내용은 FormSubmit을 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+    <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="i_ok"> <span>[필수] 서비스 기획과 오픈 안내를 위해 이름·연락처와 위 답변을 수집하고, 안내 후 1년 보관 뒤 파기합니다. 내용은 GIP 구글 계정의 비공개 접수함과 메일함(국외 서버)에 바로 저장됩니다.</span></label>
     <button class="go" type="submit" style="border:0">대기 명단에 올리기</button> <span id="i_res" role="status"></span>
    </form>
   </div>
@@ -212,7 +212,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
      <label class="f" for="r_star">만족도</label><select class="f" id="r_star" name="만족도"><option value="5">★★★★★ 아주 좋음</option><option value="4">★★★★ 좋음</option><option value="3">★★★ 보통</option><option value="2">★★ 아쉬움</option><option value="1">★ 별로</option></select>
      <label class="f" for="r_txt">후기(무엇을 했고, 무엇이 좋았거나 아쉬웠나요)</label><textarea class="f" id="r_txt" name="후기" required></textarea>
      <div class="g2"><div><label class="f" for="r_biz">업종(선택)</label><input class="f" id="r_biz" name="업종" placeholder="예) 음식점, 제조"></div><div><label class="f" for="r_ct">연락처(사실 확인용, 게시 안 함)</label><input class="f" id="r_ct" name="연락처"></div></div>
-     <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="r_ok"> <span>[필수] 후기 게시와 사실 확인을 위해 내용·연락처를 수집합니다. 연락처는 게시하지 않으며 1년 뒤 파기합니다. 내용은 FormSubmit을 거쳐 GIP 메일함으로 전달됩니다.</span></label>
+     <label style="display:flex;gap:8px;margin:10px 0;font-size:14px"><input type="checkbox" id="r_ok"> <span>[필수] 후기 게시와 사실 확인을 위해 내용·연락처를 수집합니다. 연락처는 게시하지 않으며 1년 뒤 파기합니다. 내용은 GIP 구글 계정의 비공개 접수함과 메일함(국외 서버)에 바로 저장됩니다.</span></label>
      <button class="go" type="submit" style="border:0">후기 보내기</button> <span id="r_res" role="status"></span>
     </form>
    </div>
@@ -366,7 +366,7 @@ q('catChips').addEventListener('click',function(e){var c=e.target.closest('[data
 function send(form,res,ok,extra,done){form.addEventListener('submit',function(e){e.preventDefault();var r=q(res);if(!q(ok).checked){r.className='err';r.textContent='동의에 체크해 주세요.';return}
  var req=[].filter.call(form.querySelectorAll('[required]'),function(x){return !x.value.trim()});if(req.length){r.className='err';r.textContent='필수 칸을 채워 주세요.';req[0].focus();return}
  var fd={};[].forEach.call(form.elements,function(x){if(x.name)fd[x.name]=x.value});Object.assign(fd,extra());r.className='';r.textContent='보내는 중…';
- fetch('https://formsubmit.co/ajax/chochanwoo7114@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(){r.className='ok';r.textContent='접수됐습니다. 고맙습니다.';done&&done(fd);form.reset()}).catch(function(){r.className='err';r.textContent='전송이 안 됐습니다. 02-783-3114로 알려 주세요.'})})}
+ fetch('https://script.google.com/macros/s/AKfycbxnUP6X57M3JTer8jl56So7u6NucBsU-rota2gJB8LC4-Cr-9x_79cWO_TGRRC6S2Kstg/exec',{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8',Accept:'application/json'},body:JSON.stringify(fd)}).then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(j){if(!j||String(j.success)!=='true')throw 0;r.className='ok';r.textContent='접수됐습니다. 고맙습니다.';done&&done(fd);form.reset()}).catch(function(){r.className='err';r.textContent='전송이 안 됐습니다. 02-783-3114로 알려 주세요.'})})}
 send(q('joinForm'),'j_res','j_ok',function(){return{_subject:'[GIP 슈퍼앱] 판매자·전문가·파트너 신청',_template:'table',_captcha:'false',경로:'gipax.kr/app',추천코드:REF}});
 send(q('intForm'),'i_res','i_ok',function(){return{_subject:'[GIP 슈퍼앱] 대기 명단 — '+q('sf_val').value,_template:'table',_captcha:'false',경로:'gipax.kr/app',추천코드:REF}},function(fd){ST.int=(ST.int||[]).concat([fd['서비스']]);save();soon();try{if(window.gtag)gtag('event','gip_waitlist',{service:fd['서비스'],budget:fd['4 쓸 수 있는 돈']})}catch(e){}});
 send(q('revForm'),'r_res','r_ok',function(){return{_subject:'[GIP 슈퍼앱] 사장님 후기 노트',_template:'table',_captcha:'false',경로:'gipax.kr/app'}},function(fd){ST.rev.push({h:fd['홈'],s:fd['만족도'],t:fd['후기']});save()});
