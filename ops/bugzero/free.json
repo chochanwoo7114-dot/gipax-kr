@@ -1,0 +1,10 @@
+{
+ "bugzero/BugZero_free.zip": {
+  "bytes": 16667,
+  "sha256": "df7d9803da4025e7928bd690ef054ab72f55b21e4d01f5f90a1bcd86a9ebfdc9"
+ },
+ "bugcatch/BugCatch_free.zip": {
+  "bytes": 10639,
+  "sha256": "6a97ca318911185079791b5c56f221a3e831e85d48e1f010f14d4fd1364503e1"
+ }
+}

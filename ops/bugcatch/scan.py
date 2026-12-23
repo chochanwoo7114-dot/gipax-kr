@@ -54,6 +54,9 @@ def data_check():
         if len(b) != v['bytes'] or hashlib.sha256(b).hexdigest() != v['sha256']: E.append(f'내려받기 파일이 바뀌었거나 손상됨: {i}')
     E += [f'목록에 없는 내려받기 파일: {i}' for i in sorted(have - set(M))]
     E += [f'상품표에 없는 내려받기 파일: {i}' for i in sorted(set(M) - set(price))]
+    for f, v in json.load(open(os.path.join(R, 'ops/bugzero/free.json'))).items():   # 무료 내려받기 묶음
+        p = os.path.join(R, f)
+        if not os.path.isfile(p) or hashlib.sha256(open(p, 'rb').read()).hexdigest() != v['sha256']: E.append(f'무료 내려받기 파일이 없거나 바뀜: {f} — python3 ops/bugzero/build.py 실행')
     off = os.path.join(R, 'pay/bugcatch-offline.html')
     if not os.path.isfile(off) or core_id() not in open(off, encoding='utf-8').read(): E.append('동봉 점검기가 최신 엔진과 다름 — python3 ops/bugcatch/build_offline.py 실행')
     if not any('bugcatch' in c['u'] for c in H.get('common', [])): E.append('공통 상품(버그 지킴이)이 슈퍼앱 목록에서 빠짐')

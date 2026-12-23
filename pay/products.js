@@ -205,7 +205,8 @@ window.GIPAX_PAY = {
       note: '홈페이지 화면과 코드에서 드러나는 오류를 찾아 정리하는 자료 상품입니다. 고치는 작업은 포함되지 않으며, 오류가 하나도 없는 상태를 약속하지 않습니다.',
       deliver: '결제 후 점검할 홈페이지 주소를 알려 주시면 5영업일 안에 이메일로 점검표(PDF)를 보내 드립니다. 점검을 시작하기 전에 취소하면 전액 환불합니다. 결제 금액은 부가세 포함입니다.',
       free: [
-        { id: 'BUG-FREE-33', name: '홈페이지 오류 33가지 점검', desc: '파일을 넣거나 버튼을 누르면 문제 자리와 고치는 법을 바로 안내', link: 'https://www.gipax.kr/bugcatch/#free' }
+        { id: 'BUG-FREE-33', name: '홈페이지 오류 33가지 점검', desc: '파일을 넣거나 버튼을 누르면 문제 자리와 고치는 법을 바로 안내', link: 'https://www.gipax.kr/bugcatch/#free' },
+        { id: 'BUG-FREE-PC', name: '버그 지킴이 내려받기판', desc: '인터넷 없이 여는 점검기 · 홈페이지 파일에서 30가지 오류 찾기', link: 'https://www.gipax.kr/bugcatch/#get' }
       ],
       items: [
         { id: 'BUG-TENK', name: '홈페이지 오류 상세 점검표', price: 10000, desc: '홈페이지 1곳(최대 5쪽)을 PC·휴대폰 화면으로 열어 보고 급한 순서로 정리한 점검표(PDF) · 공급가 9,091원 + 부가세' }
@@ -214,11 +215,11 @@ window.GIPAX_PAY = {
       note: '윈도 PC의 흔한 문제를 번호로 골라 해결하는 프로그램과 휴대폰·PC 해결 안내서입니다. 부품 수리·파일 복구·해킹 피해 조사는 포함되지 않으며 모든 문제의 해결을 약속하지 않습니다.',
       deliver: '결제 후 바로 내려받습니다. 윈도 10·11용입니다. 결제 금액은 부가세 포함이며 자동으로 다시 결제되지 않습니다.',
       free: [
-        { id: 'BZ-FREE-40', name: 'PC·휴대폰 증상 40가지 찾기', desc: '증상을 적으면 쉬운 방법부터 차례로 안내', link: 'https://www.gipax.kr/bugzero/#sym' }
+        { id: 'BZ-FREE-40', name: 'PC·휴대폰 증상 40가지 찾기', desc: '증상을 적으면 쉬운 방법부터 차례로 안내', link: 'https://www.gipax.kr/bugzero/#sym' },
+        { id: 'BZ-FREE-PC', name: '버그 파멸 PC 프로그램', desc: '윈도 PC 1대 · 번호로 고르는 해결 프로그램 12가지 + 인터넷 없이 보는 해결 안내서', link: 'https://www.gipax.kr/bugzero/#shop' }
       ],
       items: [
-        { id: 'BZ-TENK', name: '버그 파멸 1인용', price: 10000, desc: '윈도 PC 1대 · 번호로 고르는 해결 프로그램 12가지 + 휴대폰·PC 해결 안내서(인터넷 없이 사용) · 공급가 9,091원 + 부가세' },
-        { id: 'BZ-OFFICE', name: '버그 파멸 사무실용', price: 33000, desc: '한 사업장 윈도 PC 10대까지 · 1인용 전체 + PC별 점검 기록표(엑셀) · 공급가 30,000원 + 부가세' }
+        { id: 'BZ-OFFICE', name: '버그 파멸 사무실용', price: 33000, desc: '한 사업장 윈도 PC 10대까지 사용 · 무료 프로그램 전체 + PC별 점검 기록표(엑셀) · 공급가 30,000원 + 부가세' }
       ] },
     { id: 'cash', brand: '13주 자금표 CASH13 · 현금 생존 관리', home: 'https://www.gipax.kr/cashflow/',
       note: '앞으로 13주 동안 통장 잔액을 예측하고 모자라는 주를 미리 알려 드리는 자료·도구 상품입니다. 대출 중개·투자 권유·세무 대리는 포함되지 않습니다.',
