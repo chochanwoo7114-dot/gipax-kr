@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수입차 할인 달력 — 이달 할인 조건을 한눈에 정리</title>
+<meta name="description" content="브랜드·차종별로 공개된 이달 할인 조건을 옮겨 적으면 조건 없는 할인과 조건부 할인을 나눠 실제 차감액과 마감까지 남은 날을 보여 줍니다. 신차 전용, 공개 정보 정리.">
+<link rel="canonical" href="https://www.gipax.kr/car4/">
+<meta name="theme-color" content="#14213D">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" href="/app/mark-192.png">
+<link rel="apple-touch-icon" href="/app/mark-192.png">
+<meta property="og:title" content="수입차 할인 달력 — 이달 할인 조건을 한눈에 정리">
+<meta property="og:description" content="브랜드·차종별로 공개된 이달 할인 조건을 옮겨 적으면 조건 없는 할인과 조건부 할인을 나눠 실제 차감액과 마감까지 남은 날을 보여 줍니다. 신차 전용, 공개 정보 정리.">
+<meta property="og:url" content="https://www.gipax.kr/car4/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.gipax.kr/app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "수입차 할인 달력", "url": "https://www.gipax.kr/car4/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "브랜드·차종별로 공개된 이달 할인 조건을 옮겨 적으면 조건 없는 할인과 조건부 할인을 나눠 실제 차감액과 마감까지 남은 날을 보여 줍니다. 신차 전용, 공개 정보 정리.", "publisher": {"@type": "Organization", "name": "지팍스(GIPAX)", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "할인 정보는 어디서 가져오나요?", "acceptedAnswer": {"@type": "Answer", "text": "브랜드가 공개한 프로모션 공지와 받은 견적서의 조건을 직접 옮겨 적어 정리하는 도구입니다. 알림 구독은 공개 정보 변경을 알려 드리는 방식으로 준비 중입니다."}}, {"@type": "Question", "name": "조건부 할인은 왜 따로 보나요?", "acceptedAnswer": {"@type": "Answer", "text": "지정 할부 이용·보유 차량 반납 같은 조건을 충족하지 못하면 받을 수 없기 때문입니다. 조건 충족 여부를 체크하면 실제 차감액이 다시 계산됩니다."}}, {"@type": "Question", "name": "할부나 리스 상품을 추천하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다."}}, {"@type": "Question", "name": "중고차 할인도 볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 신차만 다룹니다."}}]}</script>
+<style>
+:root{--ink:#14213D;--ac:#D9480F;--bg:#F6F4EF;--card:#fff;--mut:#5b6472;--line:#e2ded3;--hi:#FFD166}
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#1d2433;background:var(--bg);font-size:16px;line-height:1.6}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff}header.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;text-decoration:none}.logo small{display:block;font-weight:500;font-size:12px;opacity:.75}
+header nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#14213D 0%,#24365f 60%,#3a2a4f 100%);color:#fff;padding:40px 0 48px}
+.tag{display:inline-block;background:var(--hi);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:16px 0 12px}.hero p{max-width:720px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--hi);color:var(--ink)}.btn.o{border-color:#fff;color:#fff;margin-left:8px}
+section{padding:44px 0}h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 6px}.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:4px 0 8px;font-size:19px}.card .k{font-size:13px;font-weight:800;color:var(--ac)}
+.tool{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;min-width:0}
+.tool h3{margin:0 0 6px}
+label{display:block;font-weight:700;margin:10px 0 4px}input,select,textarea{width:100%;min-height:44px;font-size:16px;padding:8px 10px;border:1px solid #bbb;border-radius:10px;font-family:inherit}
+.ck label{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:8px 0}.ck input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.out{margin-top:14px;background:#FFF4DB;border-radius:12px;padding:14px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dl{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}.dl b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}th{background:#eef0f5}
+td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
+.link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
+footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="logo" href="https://www.gipax.kr/car4/">수입차 할인 달력<small>GIP 신차 구매 지원 · 구매자 편</small></a>
+<nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="w">
+<span class="tag">신차 전용 · 결제 오픈 예정</span>
+<h1>수입차 이달 할인,<br>조건까지 나눠서 보기</h1>
+<p>할인 금액이 커 보여도 지정 할부 이용이나 보유 차량 반납 같은 조건이 붙은 경우가 많습니다. 공개된 할인 조건을 옮겨 적으면 내가 실제로 받을 수 있는 할인과 마감일을 정리해 드립니다.</p>
+<a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
+</div></div>
+
+<section id="how"><div class="w">
+<h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
+<div class="grid">
+<article class="card"><div class="k">① 조건 나누기</div><h3>조건 없는 할인 / 조건부 할인</h3><ul><li>공개된 할인 조건을 두 가지로 구분</li><li>조건부 할인은 조건 충족 여부로 다시 계산</li><li>할부·리스 조건은 비교 정보로만 표시</li></ul></article><article class="card"><div class="k">② 마감 달력</div><h3>언제까지 유효한지</h3><ul><li>할인 마감일까지 남은 날 표시</li><li>마감이 가까운 순서로 정렬</li><li>같은 차종의 다음 달 조건은 다시 확인</li></ul></article><article class="card"><div class="k">③ 알림 구독(예정)</div><h3>관심 차종 조건이 바뀌면</h3><ul><li>관심 브랜드·차종 등록</li><li>공개 조건 변경 시 알림</li><li>특정 딜러 추천·알선 없음</li></ul></article>
+</div></div></section>
+
+<section id="free"><div class="w">
+<h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
+<div class="grid">
+<div class="tool"><h3>① 이달 조건 보기</h3><p class="note">브랜드 공지나 딜러 견적에서 확인한 할인 조건을 옮겨 적으세요. 아래 값은 예시입니다.</p>
+<div class="dl"><b>할인 조건 1</b><div class="row"><div><label for="n1">브랜드·차종</label><input id="n1" type="text" value="예시 A 차종"></div><div><label for="p1">차량 가격(원)</label><input id="p1" type="number" min="0" step="10000" value="62000000"></div><div><label for="c1">조건 없는 할인(원)</label><input id="c1" type="number" min="0" step="10000" value="2000000"></div><div><label for="k1">조건부 할인(원)</label><input id="k1" type="number" min="0" step="10000" value="1500000"></div><div><label for="d1">조건부 할인의 조건</label><input id="d1" type="text" value="지정 할부 이용 시"></div><div><label for="e1">할인 마감일</label><input id="e1" type="date" value="2026-12-31"></div></div></div><div class="dl"><b>할인 조건 2</b><div class="row"><div><label for="n2">브랜드·차종</label><input id="n2" type="text" value="예시 B 차종"></div><div><label for="p2">차량 가격(원)</label><input id="p2" type="number" min="0" step="10000" value="64500000"></div><div><label for="c2">조건 없는 할인(원)</label><input id="c2" type="number" min="0" step="10000" value="3500000"></div><div><label for="k2">조건부 할인(원)</label><input id="k2" type="number" min="0" step="10000" value="0"></div><div><label for="d2">조건부 할인의 조건</label><input id="d2" type="text" value=""></div><div><label for="e2">할인 마감일</label><input id="e2" type="date" value="2026-12-31"></div></div></div><div class="dl"><b>할인 조건 3</b><div class="row"><div><label for="n3">브랜드·차종</label><input id="n3" type="text" value="예시 C 차종"></div><div><label for="p3">차량 가격(원)</label><input id="p3" type="number" min="0" step="10000" value="60800000"></div><div><label for="c3">조건 없는 할인(원)</label><input id="c3" type="number" min="0" step="10000" value="1000000"></div><div><label for="k3">조건부 할인(원)</label><input id="k3" type="number" min="0" step="10000" value="2500000"></div><div><label for="d3">조건부 할인의 조건</label><input id="d3" type="text" value="보유 차량 반납 시"></div><div><label for="e3">할인 마감일</label><input id="e3" type="date" value="2027-01-15"></div></div></div><div class="ck"><label><input type="checkbox" id="meet">조건부 할인의 조건을 내가 충족할 수 있다</label></div>
+<div class="out" id="o1" aria-live="polite"></div>
+<p class="note">할인 조건은 판매사가 정하며 수시로 바뀝니다. 계약 전 판매사 공지로 다시 확인하세요. 금융 상품을 권유하지 않습니다.</p></div>
+<div class="tool"><h3>② 알림 신청 준비</h3><p class="note">관심 조건을 적으면 알림 신청에 쓸 요약을 만들어 드립니다(전송하지 않음).</p>
+<div class="row"><div><label for="wb">관심 브랜드</label><input id="wb" type="text" value="예시 브랜드"></div><div><label for="wm">관심 차종·트림</label><input id="wm" type="text" value="예시 세단 2.0"></div><div><label for="wx">예산 상한(원)</label><input id="wx" type="number" min="0" step="10000" value="65000000"></div><div><label for="wt">구매 예정 시기</label><select id="wt"><option>1개월 안</option><option selected>3개월 안</option><option>6개월 안</option></select></div></div>
+<div class="out" id="o2" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="price"><div class="w">
+<h2>요금(예정)</h2><p class="sub">모두 예정 가격이며 결제 오픈 후 확정합니다. 지금은 결제를 받지 않고 상담 신청만 받습니다.</p>
+<table><thead><tr><th>상품</th><th>예정 요금</th><th>신청</th></tr></thead><tbody>
+<tr><td>이달 조건 보기(이 페이지 도구)</td><td>무료</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>수입차 할인 알림 구독(월)</td><td>4,900원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>수입차 패키지(AI 신차 흥정 + 수입차 할인 달력 + 신차 재고·빠른 출고 찾기)</td><td>89,000원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr>
+</tbody></table>
+<p class="note">가격은 부가세 포함 예정가입니다. 상담 <a href="tel:02-783-3114">02-783-3114</a></p>
+</div></section>
+
+<section id="link"><div class="w">
+<div class="link"><h2>인텔코어에서 경제 흐름도 함께 보세요</h2><p>환율·금리처럼 차 값과 할부 조건에 영향을 주는 경제 흐름은 GIP의 경제 인텔리전스 홈 인텔코어에서 쉽게 정리해 드립니다. 투자 권유가 아닌 일반 정보입니다.</p><a class="btn p" href="https://intelcore.kr/" target="_blank" rel="noopener">인텔코어 보기</a></div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>자주 묻는 질문</h2>
+<details><summary>할인 정보는 어디서 가져오나요?</summary><p>브랜드가 공개한 프로모션 공지와 받은 견적서의 조건을 직접 옮겨 적어 정리하는 도구입니다. 알림 구독은 공개 정보 변경을 알려 드리는 방식으로 준비 중입니다.</p></details><details><summary>조건부 할인은 왜 따로 보나요?</summary><p>지정 할부 이용·보유 차량 반납 같은 조건을 충족하지 못하면 받을 수 없기 때문입니다. 조건 충족 여부를 체크하면 실제 차감액이 다시 계산됩니다.</p></details><details><summary>할부나 리스 상품을 추천하나요?</summary><p>아닙니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다.</p></details><details><summary>중고차 할인도 볼 수 있나요?</summary><p>아닙니다. 신차만 다룹니다.</p></details>
+</div></section>
+</main>
+<footer><div class="w">
+<p>수입차 할인 달력 · GIP 신차 구매 지원 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
+<p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://globalinvestpartner.com/">GIP 지주</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></p>
+<p>신차만 다룹니다(중고차 매매·알선·시세 판정·점검은 하지 않습니다). 딜러·판매사로부터 수수료나 리베이트를 받지 않습니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다. 표시 내용은 일반 정보이며 차 값 절감액을 보장하지 않습니다.</p>
+</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+var N=3;function dd(s){var t=new Date(s+'T23:59:59');if(isNaN(t))return null;return Math.ceil((t-new Date())/86400000)}
+function c1(){var m=$('meet').checked,L=[];for(var i=1;i<=N;i++){var p=n('p'+i),c=n('c'+i),k=n('k'+i),got=c+(m?k:0),d=dd($('e'+i).value);L.push({nm:$('n'+i).value||('조건 '+i),p:p,got:got,k:k,cd:$('d'+i).value,d:d})}
+L.sort(function(a,b){return (a.d===null?9e9:a.d)-(b.d===null?9e9:b.d)});
+var s=L.map(function(x){return x.nm+': 받을 수 있는 할인 '+won(x.got)+(x.p>0?' (차량가의 '+(x.got/x.p*100).toFixed(1)+'%)':'')+' → 할인 후 '+won(Math.max(0,x.p-x.got))+'\n  마감 '+(x.d===null?'날짜 없음':x.d<0?'지남':'D-'+x.d)+(x.k>0?' · 조건부 '+won(x.k)+(x.cd?' ('+x.cd+')':'')+(m?' 포함':' 제외'):'')}).join('\n');
+$('o1').textContent=s+'\n※ 마감이 가까운 순서입니다. 탁송·등록 비용까지 넣은 최종 총액은 견적서 해부기로 확인하세요.'}
+function c2(){$('o2').textContent='[알림 신청 요약]\n브랜드: '+($('wb').value||'-')+'\n차종·트림: '+($('wm').value||'-')+'\n예산 상한: '+won(n('wx'))+'\n구매 시기: '+$('wt').value+'\n받을 알림: 공개 할인 조건 변경·마감 임박\n※ 지금은 상담 전화(02-783-3114)로 신청을 받습니다.'}
+for(var i=1;i<=N;i++)['n','p','c','k','d','e'].forEach(function(f){$(f+i).addEventListener('input',c1)});$('meet').addEventListener('change',c1);['wb','wm','wx','wt'].forEach(function(f){$(f).addEventListener('input',c2);$(f).addEventListener('change',c2)});c1();c2();
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=50" defer></script>
+<script src="/pay/gpx-member.js" data-home="car4" defer></script></body>
+</html>
