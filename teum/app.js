@@ -1,8 +1,16 @@
 {const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const D=$('d')&&JSON.parse($('d').textContent),m=$('m');
-if(D){const K='teum'+D.no;let S={};if(!D.safe)try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(x){}
-const save=()=>{if(!D.safe)try{localStorage.setItem(K,JSON.stringify(S))}catch(x){}},say=t=>{$('say').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('say').textContent='',4000)};
+const say=t=>{$('say').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('say').textContent='',4000)};
 const copy=async t=>{try{await navigator.clipboard.writeText(t);say('복사했습니다. 붙여 넣어 쓰세요.')}catch(x){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();say(ok?'복사했습니다. 붙여 넣어 쓰세요.':'복사가 막혔습니다. 글을 길게 눌러 복사하세요.')}};
+const box=(q,mine,key)=>{const p=$('ap'),n=$('an');let base=q;p.value=q;const fit=t=>{t.style.height='auto';t.style.height=Math.min(560,t.scrollHeight+6)+'px'};fit(p);const keep=()=>{if(key)try{localStorage.setItem(key,n.value)}catch(x){}};if(key)try{n.value=localStorage.getItem(key)||''}catch(x){}if(n.value)fit(n);
+p.oninput=()=>fit(p);n.oninput=()=>{keep();fit(n)};$('ac').onclick=()=>copy(p.value);if($('am'))$('am').onclick=()=>{p.value=mine();fit(p);copy(p.value)};
+document.querySelectorAll('[data-ai]').forEach(a=>{const u=a.href;a.onclick=()=>{a.href=p.value==base&&a.dataset.ai!='m'?u+'?q='+encodeURIComponent(p.value):u;copy(p.value)}});
+$('av').onclick=async()=>{try{const t=await navigator.clipboard.readText();if(!t.trim())return say('복사한 글이 없습니다. AI 답을 먼저 복사하세요.');if(t.trim()==p.value.trim())return say('지금 복사된 것은 질문입니다. AI 답을 복사해 오세요.');n.value=(n.value?n.value+'\n\n':'')+t;keep();fit(n);say('답을 붙여 넣었습니다.')}catch(x){n.focus();say('창을 길게 눌러 붙여넣기를 고르세요. 컴퓨터는 Ctrl+V입니다.')}};
+$('ad').onclick=()=>n.value?copy(n.value):say('붙여 넣은 답이 없습니다.');$('ax').onclick=()=>{n.value='';keep();n.style.height='';say('답을 지웠습니다.')};
+$('as').onclick=()=>{if(!n.value)return say('붙여 넣은 답이 없습니다.');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff[질문]\n'+p.value+'\n\n[AI 답]\n'+n.value],{type:'text/plain;charset=utf-8'}));a.download='AI답_'+document.title.split(' — ')[0].replace(/[^가-힣A-Za-z0-9]+/g,'_')+'.txt';a.click();say('파일로 저장했습니다.')}};
+if(!D&&$('ap'))box($('ap').dataset.q,null,$('ap').dataset.safe?'':'teum'+location.pathname.split('/')[2]+'ai');
+if(D){const K='teum'+D.no;let S={};if(!D.safe)try{S=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(x){}
+const save=()=>{if(!D.safe)try{localStorage.setItem(K,JSON.stringify(S))}catch(x){}};
 const bar=(x='')=>`<div class="row"><button data-a="copy">복사</button><button class="q" data-a="print">인쇄</button>${x}<button class="q" data-a="reset">모두 지우기</button></div>`;
 const num=s=>{const v=parseFloat(String(s).replace(/,/g,''));return isFinite(v)?v:0},fmt=n=>(Math.abs(n)>=100?Math.round(n):Math.round(n*10)/10).toLocaleString('ko-KR');
 const ymd=d=>`${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일(${'일월화수목금토'[d.getDay()]})`,iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -31,7 +39,7 @@ m.addEventListener('click',x=>{const b=x.target.closest('button');if(!b)return;c
 const ASK={K:'아래 점검 항목을 하나씩 나에게 물어보고, 빠진 것과 그 까닭을 쉬운 말로 알려 줘.',S:'아래 순서를 내 상황에 맞게 다시 짜 주고, 단계마다 준비할 것을 알려 줘.',Q:'아래 질문을 내 상황에 맞게 고쳐 주고, 답을 들은 뒤 이어서 물을 것도 알려 줘.',R:'내가 적은 기록을 표로 정리하고, 되풀이되는 점과 이상한 점을 찾아 줘.',B:'아래 기준으로 후보를 견줄 수 있게 나에게 물어보고, 장점과 단점을 표로 만들어 줘.',W:'아래 내용이 들어간 글을 공손하고 짧게 써 줘. 없는 사실은 지어내지 마.',C:'아래 계산이 맞는지 다시 계산하고, 빠진 항목이 있으면 알려 줘.',D:'아래 날짜를 기준으로 할 일을 거꾸로 짜 줘. 기한이 바뀌었을 수 있으니 확인할 곳도 알려 줘.'};
 const base=()=>D.k=='D'?D.b+': (날짜)\n'+D.d.map(x=>'- '+x[0]).join('\n'):D.k=='C'?D.f.map(f=>`- ${f[0]}: (내 숫자)`).join('\n')+`\n- 구할 것: ${D.r}`:D.i.map(x=>'- '+x).join('\n');
 const ask=x=>`나는 '${D.th}' 문제로 도움이 필요해. 하려는 일은 '${D.t}'이야.\n${ASK[D.k]}\n\n${x||base()}\n\n먼저 나에게 꼭 필요한 것 세 가지만 물어봐. 어려운 말은 풀어 줘. 확실하지 않으면 모른다고 말하고, 법·금액·기한은 확인할 공식 기관을 함께 적어 줘.${D.med?' 진단하지 말고 의사에게 물을 말로 정리해 줘.':''}`;
-$('ap').textContent=ask();$('ac').onclick=()=>copy(ask());if($('am'))$('am').onclick=()=>copy(ask(text()));
+box(ask(),()=>ask(text()),D.safe?'':K+'ai');
 addEventListener('beforeinstallprompt',x=>{x.preventDefault();$('ins').hidden=false;$('ins').onclick=()=>{x.prompt();$('ins').hidden=true}})}
 if($('q')){let L;const go=async()=>{const k=$('q').value.trim().replace(/\s/g,'');if(!k){$('r').innerHTML='';return}L=L||await(await fetch('/teum/list.json')).json();const h=L.filter(x=>(x[1]+x[2]).replace(/\s/g,'').includes(k)).slice(0,24);$('r').innerHTML=h.map(x=>`<a href="/teum/${x[0]}/"><b>${e(x[1])}</b><span>${e(x[2])} · ${e(x[3])}</span></a>`).join('')||'<p>찾는 것이 없습니다. 더 짧은 낱말로 찾아 보세요.</p>'};$('q').oninput=go;$('f').onsubmit=x=>{x.preventDefault();go()}}
 }
