@@ -5,6 +5,7 @@
 ## 매일 하는 일(켜기인 항목만)
 1. 새 홈 1곳: plan.json 에서 status todo 이고 통제실에서 켜기인 항목 중 번호가 가장 작은 것 1곳을 gipax-kr/<slug>/ 로 만든다. 본보기 gipax-kr/sub/index.html. 무료 상품 2개(브라우저 안 계산기·진단·서식 생성기, 첫 화면에 예시 결과), 요금표(가격은 '예정' 표기, 결제 상품 등록은 대표 승인 후), FAQ, 바닥글 연락처.
 2. 검증: `python3 ops/qa100/qa100.py https://www.gipax.kr/<slug>/` 100/100 + `gip_guard.py site gipax-kr` 오류 0 일 때만 게시. 게시 후 plan.json status live, app/homes.json 등록, sitemap 추가.
+3-0. **(2026-12-23 변경) 새 홈 소개 글·리포스팅은 Metricool 이 아니라 `ops/sns/outbox.json` 에 넣는다**(형식·규칙은 `ops/sns/README.md`). Metricool 무료 한도(월 20건)가 12/18 에 끝나 예약해도 모두 실패한다. 하루 최대 1건, 기록에는 '예약'이 아니라 전날 글의 장부 결과(`matgimai-com/ops/threads/ledger.json` 의 '게시')를 적는다. Metricool 첫 댓글 작업은 1월 1일 한도가 풀린 뒤, 상태가 PENDING 이고 실제로 게시될 글에만 한다.
 3. 홍보: Metricool(blogId 8597785) 오늘 예약 글 중 firstCommentText 가 빈 instagram 글에 회사 계정 첫 댓글(홈 링크 + "더 자세한 기사는 thedailymoney.com에서 확인")을 넣는다. 새 홈 소개 글 1개를 다음 날 14:07 이후 빈 시간에 threads(+이미지 있으면 instagram)로 예약한다.
 4. 리포스팅: 7일 이상 지난 '오늘의 GIP 홈' 글 중 1개를 새 문장으로 다시 써 예약한다(같은 글 그대로 반복 금지).
 5. 통제실 시트의 J열(마지막 실행)·K열(오늘 한 일)을 갱신한다.
