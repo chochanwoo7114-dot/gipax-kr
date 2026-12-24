@@ -1,0 +1,1 @@
+{"id": "/all/", "name": "지팍스 전체 홈", "short_name": "전체 홈", "start_url": "/all/", "scope": "/all/", "display": "standalone", "lang": "ko", "background_color": "#ffffff", "theme_color": "#12305c", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
