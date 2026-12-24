@@ -1,0 +1,1 @@
+{"name": "시험 범위 나누기", "short_name": "시험 범위 나누기", "start_url": "/libapp/exam-range/", "scope": "/libapp/exam-range/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

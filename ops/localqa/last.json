@@ -1,0 +1,860 @@
+{
+"cn": {
+"hash": "6aedb2e396221879",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/cuigong": {
+"hash": "49b24c943f7197db",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/diandong": {
+"hash": "28c88b0261b1ba17",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/fangdai": {
+"hash": "c18c403f70fc25b2",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/fanzha": {
+"hash": "eb66cf0161844cdc",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/fenqi": {
+"hash": "6f9f32a3cf47bb9f",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/gaokao": {
+"hash": "b95048c554da6203",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/geshui": {
+"hash": "cff1839b3d67b1f7",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/hezu": {
+"hash": "2d26b16080961597",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/huijia": {
+"hash": "7f7641bf6ca1c5a8",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/jiaban": {
+"hash": "cf7906aa52327ee7",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/jietiao": {
+"hash": "fdf2262ab50cd458",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/kuaidi": {
+"hash": "fb72e97bd8808c01",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/nianjia": {
+"hash": "6ff8c9f68a5ca97f",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/peifu": {
+"hash": "8b24171a527eca87",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/qitian": {
+"hash": "5e848471fb59ad04",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/wuye": {
+"hash": "593444f4883d8867",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/yajin": {
+"hash": "4070b6f9a30767e4",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"cn/yufuka": {
+"hash": "5aa99ce4cc8de987",
+"langs": [
+"zh",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id": {
+"hash": "c03a90220623d325",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/arisan": {
+"hash": "d4b423f59c90628e",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/biaya-qris": {
+"hash": "80c75c224a3cdab0",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/bunga-cicilan": {
+"hash": "4ed3f762a8460f64",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/deposit-kos": {
+"hash": "05a5bab03c0f622f",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/gaji-telat": {
+"hash": "886a5282aafa7a6d",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/komplain-toko": {
+"hash": "8cc86d2363b207e0",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/kontrak-kompensasi": {
+"hash": "419321670812275b",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/lembur": {
+"hash": "d6ec43b8979a3f73",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/motor-listrik": {
+"hash": "daa14ba955963218",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/mudik": {
+"hash": "5f6779c8d3f78ba5",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/patungan": {
+"hash": "a1a469a2eb673ab1",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/pesangon": {
+"hash": "c6cb2b3e3a885a42",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/surat-utang": {
+"hash": "7f8b471ee45ee8a9",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/target-tabungan": {
+"hash": "bc389950c11349d5",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/tertipu": {
+"hash": "a1be9c1fe4fcaa33",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/thr": {
+"hash": "c819c09774789e5b",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/tiket-kereta": {
+"hash": "9b48eefd5f686a1e",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"id/token-listrik": {
+"hash": "930da4f7ed26bcf0",
+"langs": [
+"id",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in": {
+"hash": "8d2d2f1e160660aa",
+"langs": [
+"en",
+"hi",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/consumer-notice": {
+"hash": "7693c974a5834b38",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/emi-prepay": {
+"hash": "f838f28d5f4acc2e",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/exam-plan": {
+"hash": "100964235bef6251",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/final-settlement": {
+"hash": "9b5dc75f3e7d0b88",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/gold-bill": {
+"hash": "0558566b018526bd",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/gratuity": {
+"hash": "068efa0ae9d52a67",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/gst-split": {
+"hash": "b64ddb66111f39e2",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/loan-agent": {
+"hash": "680b674b119c35c0",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/overtime-double": {
+"hash": "192a3b33d190787e",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/power-bill": {
+"hash": "8f41f941f2289abc",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/rent-deposit": {
+"hash": "7f8df3e2f876be7f",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/rent-receipt": {
+"hash": "07fa53a79fe5587a",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/rti-request": {
+"hash": "e4356033af941b59",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/salary-tax": {
+"hash": "a49948843b62202f",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/scooter-switch": {
+"hash": "f2aefa31fa54d364",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/train-refund": {
+"hash": "1fcc99f2d0ceceaa",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/upi-wrong": {
+"hash": "0565ea54fc8c927d",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"in/wedding-budget": {
+"hash": "b68a13b13e929930",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp": {
+"hash": "08a2f9d299ac4d57",
+"langs": [
+"ja",
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/bousai": {
+"hash": "15f827c1b9474251",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/chingin": {
+"hash": "06cdf95ed7ebe447",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/cooling-off": {
+"hash": "696f1efd3de6df89",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/denki": {
+"hash": "bdf654a9d8a73e40",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/fukugyo": {
+"hash": "cdc782184327d620",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/hikkoshi": {
+"hash": "1ab2f4219d4b324c",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/iryohi": {
+"hash": "1ccad65a48d4fa3e",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/kaiko": {
+"hash": "a60cbb4965d511b1",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/kogaku": {
+"hash": "1eb2553ffcedad28",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/koshin": {
+"hash": "605ed3ad9f06c7cf",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/ribo": {
+"hash": "acb72b87ace70eff",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/sagi": {
+"hash": "7752427b0574dcbb",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/shoki": {
+"hash": "f26f646b39b57325",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/soon": {
+"hash": "95336ea1868a1c18",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/taishoku": {
+"hash": "a445ce2dc6667650",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/warikan": {
+"hash": "2c821adc95c8352f",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/yukyu": {
+"hash": "116a0e7d34f3db03",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"jp/zangyo": {
+"hash": "01fe9a735adaa45f",
+"langs": [
+"ja",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us": {
+"hash": "2ab3fca04ae438b7",
+"langs": [
+"en",
+"es",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/cancel-sub": {
+"hash": "9ea0ff728c32b5fe",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/car-loan": {
+"hash": "2200d37a2a851464",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/card-dispute": {
+"hash": "dbe8a07533ac4bbb",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/card-payoff": {
+"hash": "830632f372031e18",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/commute-cost": {
+"hash": "46e16ffee306adcd",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/credit-dispute": {
+"hash": "6f61d07b1d8a6c40",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/debt-letter": {
+"hash": "3111310faceaa7e8",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/final-pay": {
+"hash": "b1d8dbeb78f75900",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/flight-refund": {
+"hash": "86dbe5a40463c466",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/id-theft": {
+"hash": "c6482ed47392cc3d",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/itemized-bill": {
+"hash": "30f33743f62e9c90",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/lease-exit": {
+"hash": "024e539a3fadcd73",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/move-planner": {
+"hash": "2082818678bb22b1",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/overtime-check": {
+"hash": "cee0111717716a2a",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/repair-request": {
+"hash": "05e4ee53fd7b3ac2",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/roommate-split": {
+"hash": "fa6949be01341fc5",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/tip-split": {
+"hash": "ab5a4884b54ff2ac",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+},
+"us/unit-price": {
+"hash": "e3670bce077af491",
+"langs": [
+"en",
+"ko"
+],
+"score": 100,
+"fail": {}
+}
+}

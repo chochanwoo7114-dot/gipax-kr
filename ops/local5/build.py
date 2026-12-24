@@ -1,4 +1,14 @@
 import os,json,html,subprocess
+import re as _r
+_C='\u3001-\u30ff\u3400-\u9fff\uff01-\uff60\u201c\u201d';_F=dict(zip(',:?!;','，：？！；'))
+def PN(o):
+    '''중국어·일본어 문장부호를 전각으로(app.js 의 P 와 같은 규칙)'''
+    if isinstance(o,dict): return {k:PN(v) for k,v in o.items()}
+    if isinstance(o,(list,tuple)): return type(o)(PN(v) for v in o)
+    if not isinstance(o,str): return o
+    o=_r.sub('"([^"\n]*['+_C+'][^"\n]*)"',r'“\1”',o);o=_r.sub(r'\(([^()\n]*['+_C+r'][^()\n]*)\)',r'（\1）',o);o=_r.sub('(['+_C+r'])\(([^()\n]*)\)',r'\1（\2）',o)
+    o=_r.sub('(['+_C+'])[ ]?([,:?!;])[ ]?',lambda m:m[1]+_F[m[2]],o);o=_r.sub('([%0-9A-Za-z])([,:?!;])[ ]?(?=['+_C+'])',lambda m:m[1]+_F[m[2]],o)
+    return o
 E=html.escape;H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/';O=R+'local/'
 A=[('us','deposit-countdown','en','#14213d','#f6bd16','#14213d','#f3f5f9',"'Public Sans','Noto Sans KR',system-ui,sans-serif",'Public+Sans:wght@400;700;850&family=Noto+Sans+KR:wght@400;700;900','$','미국','보증금 돌려받기','주를 고르면 집주인이 보증금을 돌려줘야 하는 마지막 날이 나오고, 법 조문을 적은 영어 편지를 만들어 줍니다.','English, Español, 한국어'),
 ('cn','lizhi','zh-CN','#262626','#c8241c','#ffffff','#f7f4f2',"'Noto Sans SC','Noto Sans KR',sans-serif",'Noto+Sans+SC:wght@400;700;900&family=Noto+Sans+KR:wght@400;700;900','算','중국','퇴사 보상 계산','N, N+1, 2N 보상금을 계산하고 중국어 노동 중재 신청서와 증거 목록을 만들어 줍니다.','中文, 한국어'),
@@ -19,18 +29,19 @@ ad=s('Add','Agregar','기록하기','添加','記録する','जोड़ें'
 **{'del':s('Delete','Borrar','지우기','删除','消す','हटाएँ','Hapus')},
 note=s('Good to know','Bueno saber','알아 두세요','注意事项','知っておくこと','ज़रूरी बातें','Perlu diketahui'),
 eg=s('The first values are an example. Change them to yours. Everything stays on this device.','Los primeros datos son un ejemplo. Cámbielos por los suyos. Todo queda en este dispositivo.','처음 값은 예시입니다. 내 내용으로 바꾸세요. 적은 내용은 이 기기에만 남습니다.','初始内容是示例，请改成您自己的情况。所有内容只保存在本设备。','最初の数字は例です。ご自分の内容に変えてください。入力はこの端末だけに残ります。','पहले से भरी जानकारी उदाहरण है। अपनी जानकारी भरें। सब कुछ इसी डिवाइस पर रहता है।','Isian awal hanya contoh. Ganti dengan data Anda. Semua tersimpan di perangkat ini.'),
-free=s('Free. No sign-up. No fee taken from what you recover.','Gratis. Sin registro. No cobramos parte de lo que recupere.','무료이고 가입하지 않습니다. 되찾은 돈에서 수수료를 받지 않습니다.','免费使用，无需注册，不从您追回的钱中收费。','無料、登録不要。戻ったお金から手数料はいただきません。','मुफ़्त। साइन-अप नहीं। वापस मिले पैसे में से कोई फीस नहीं।','Gratis. Tanpa daftar. Tidak ada potongan dari uang Anda.'),
-run=s('Run by Assembly Daily News and GIPAX, Seoul, Korea. We are not a government office, bank or law firm.','Operado por Assembly Daily News y GIPAX, Seúl, Corea. No somos una oficina de gobierno, banco ni bufete.','국회일보사와 지팍스(GIPAX)가 서울에서 운영합니다. 정부 기관, 은행, 법률 사무소가 아닙니다.','由韩国首尔的国会日报社与GIPAX运营。我们不是政府机关、银行或律师事务所。','韓国ソウルの国会日報社とGIPAXが運営しています。官公庁、銀行、法律事務所ではありません。','इसे सियोल, कोरिया की Assembly Daily News और GIPAX चलाते हैं। हम सरकारी दफ्तर, बैंक या लॉ फर्म नहीं हैं।','Dikelola Assembly Daily News dan GIPAX di Seoul, Korea. Kami bukan kantor pemerintah, bank, atau firma hukum.'),
-more=s('Five apps for five countries','Cinco apps para cinco países','다른 나라 앱 보기','五个国家的应用','5か国のアプリ','पाँच देशों के ऐप','Aplikasi untuk lima negara'),
+free=s('Free. No sign-up. No fee taken from what you recover.','Gratis. Sin registro. No cobramos parte de lo que recupere.','무료이고 가입하지 않습니다. 되찾은 돈에서 수수료를 받지 않습니다.','免费使用，无需注册，不从您追回的钱中收费。','無料、登録不要。戻ったお金から手数料はいただきません。','मुफ़्त। साइन-अप नहीं। वापस मिले पैसे में से कोई फ़ीस नहीं।','Gratis. Tanpa daftar. Tidak ada potongan dari uang Anda.'),
+run=s('Run by Assembly Daily News and GIPAX, Seoul, Korea. We are not a government office, bank or law firm.','Operado por Assembly Daily News y GIPAX, Seúl, Corea. No somos una oficina de gobierno, banco ni bufete.','국회일보사와 지팍스(GIPAX)가 서울에서 운영합니다. 정부 기관, 은행, 법률 사무소가 아닙니다.','由韩国首尔的国会日报社与GIPAX运营。我们不是政府机关、银行或律师事务所。','韓国ソウルの国会日報社とGIPAXが運営しています。官公庁、銀行、法律事務所ではありません。','इसे सियोल, कोरिया की Assembly Daily News और GIPAX चलाते हैं। हम सरकारी दफ़्तर, बैंक या लॉ फ़र्म नहीं हैं।','Dikelola Assembly Daily News dan GIPAX di Seoul, Korea. Kami bukan kantor pemerintah, bank, atau firma hukum.'),
+more=s('Free apps for five countries','Apps gratis para cinco países','다른 나라 앱 보기','五个国家的免费应用','5か国の無料アプリ','पाँच देशों के मुफ़्त ऐप','Aplikasi gratis untuk lima negara'),
 gip=s('More from GIP: Korean business and K-culture','Más de GIP: negocios coreanos y cultura K','GIP 슈퍼 홈: 필요한 일 찾기','GIP更多服务：韩国商务与韩流文化','GIPのサービス：韓国ビジネスとKカルチャー','GIP की और सेवाएँ: कोरियाई बिज़नेस और K-कल्चर','Layanan GIP lainnya: bisnis Korea dan K-culture'),
 apps=s('19 free apps for daily life','19 apps gratis para el día a día','이 나라 무료 앱 19개 모두 보기','19个免费生活应用','暮らしの無料アプリ19','रोज़ के काम के 19 मुफ़्त ऐप','19 aplikasi gratis untuk sehari-hari'),
+pv=s('Privacy','Privacidad','개인정보처리방침','隐私政策','プライバシー','गोपनीयता','Kebijakan privasi'),
 inst=s('Install this app','Instalar la app','앱으로 설치','安装应用','アプリとして入れる','ऐप इंस्टॉल करें','Pasang aplikasi'),
 copied=s('Copied.','Copiado.','복사했습니다.','已复制。','コピーしました。','कॉपी हो गया।','Disalin.'),sel=s('Text selected. Press copy.','Texto seleccionado. Pulse copiar.','글을 골라 두었습니다. 복사를 눌러 주세요.','文字已选中，请按复制。','文章を選びました。コピーを押してください。','टेक्स्ट चुन लिया गया है। कॉपी दबाएँ।','Teks sudah dipilih. Tekan salin.'))
 os.makedirs(O,exist_ok=True)
 for f in('app.js','style.css'): open(O+f,'w').write(open(H+'/'+f).read())
 open(O+'s.js','w').write('window.S='+json.dumps(S,ensure_ascii=False)+';')
 open(O+'sw.js','w').write("var C='gip-local-2';self.addEventListener('install',function(e){self.skipWaiting()});self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf('gip-local-')==0&&x!=C}).map(function(x){return caches.delete(x)}))}).then(function(){return clients.claim()}))});self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||u.pathname.indexOf('/local/')!=0)return;e.respondWith(fetch(e.request).then(function(r){if(r.ok){var c=r.clone();caches.open(C).then(function(x){x.put(e.request,c)})}return r}).catch(function(){return caches.match(e.request,{ignoreSearch:true})}))});")
-TX=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs');const o={};for(const c of ['us','cn','jp','in','id']){const T=new Function(fs.readFileSync(process.argv[1]+'/'+c+'.js','utf8')+';return T')();o[c]={x:T.x,def:T.def,l:T.langs}}console.log(JSON.stringify(o))",H]))
+TX=PN(json.loads(subprocess.check_output(['node','-e',"const fs=require('fs');const o={};for(const c of ['us','cn','jp','in','id']){const T=new Function(fs.readFileSync(process.argv[1]+'/'+c+'.js','utf8')+';return T')();o[c]={x:T.x,def:T.def,l:T.langs}}console.log(JSON.stringify(o))",H])))
 GW=dict(us='/world/',cn='/zh/',jp='/world/ja/',id='/world/id/');GW['in']='/world/hi/'
 def t(k,c,tag='span',a=''):
     d=TX[c]['def'];v=(TX[c]['x'].get(k) or S.get(k))[d];return f'<{tag} data-t="{k}"{a}>{E(v)}</{tag}>'
@@ -48,8 +59,8 @@ for c,i,hl,k,p,pk,ti,ff,gf,g,kr,kn,kd,la in A:
 <section class="s tint"><div class="w two"><div>{T('doct','h2')}<pre id="doc" tabindex="0"></pre><div class="b np"><button type="button" class="bt" id="cp">{T('cp')}</button><button type="button" class="ln" id="sh">{T('share')}</button><button type="button" class="ln" id="sv">{T('sv')}</button><button type="button" class="ln" id="pr">{T('pr')}</button></div><p id="msg" role="status"></p></div>
 <div class="np"><div id="callb">{T('call','h2')}<pre id="call" tabindex="0"></pre><div class="b"><button type="button" class="ln" id="cc">{T('cp')}</button></div></div>{T('ctt','h2')}<ul class="c" id="ct"></ul></div></div></section>
 <section class="s np"><div class="w two"><div>{T('rec','h2')}{T('recp','p')}<form id="rf"><div><label for="r1">{T('r1')}</label><input id="r1" maxlength="120"></div><div><label for="r2">{T('r2')}</label><input id="r2" maxlength="80"></div><button class="bt" type="submit">{T('ad')}</button></form><ul id="rl"></ul>{T('none','p',a=' id="rn"')}</div><div>{T('note','h2')}<ul id="no"></ul></div></div></section><section class="s tint np"><div class="w"><p class="rel"><a href="/local/{c}/apps/">{T('apps')}</a></p></div></section></main>
-<footer class="np"><div class="w">{T('free','p')}{T('run','p')}<p>{t('gip',c,'a',f' class="gp" href="{GW[c]}"')}</p><p><a href="/local/">{T('more')}</a> &nbsp; <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> &nbsp; <a href="tel:+8227833114">+82-2-783-3114</a> &nbsp; <a href="https://www.gipax.kr/#privacy">Privacy</a></p></div></footer>
-<script src="/local/s.js?v=3"></script><script src="/local/{c}/t.js?v=3"></script><script src="/local/app.js?v=4"></script></body></html>''')
+<footer class="np"><div class="w">{T('free','p')}{T('run','p')}<p>{t('gip',c,'a',f' class="gp" href="{GW[c]}"')}</p><p><a href="/local/">{T('more')}</a> &nbsp; <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> &nbsp; <a href="tel:+8227833114">+82-2-783-3114</a> &nbsp; <a href="https://www.gipax.kr/#privacy">{T('pv')}</a></p></div></footer>
+<script src="/local/s.js?v=4"></script><script src="/local/{c}/t.js?v=4"></script><script src="/local/app.js?v=5"></script></body></html>''')
     open(O+c+'/t.js','w').write(open(f'{H}/{c}.js').read())
 # 한국어 안내 화면
 li=''.join(f'''<li style="--k:{k};--p:{p};--pk:{pk}"><a href="/local/{c}/"><img src="/local/{c}/icon.svg" alt="" width="84" height="84"><div><h2>{kr}: {kn}</h2><p lang="{hl}">{E(TX[c]['x']['name'][TX[c]['def']])}</p><p>{kd}</p><p class="l">{la}</p></div></a><a class="ko" href="/local/{c}/apps/?l=ko">{kr} 앱 19개 보기</a></li>''' for c,i,hl,k,p,pk,ti,ff,gf,g,kr,kn,kd,la in A)

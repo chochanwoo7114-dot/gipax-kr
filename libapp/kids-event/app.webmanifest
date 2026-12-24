@@ -1,0 +1,1 @@
+{"name": "어린이 행사 안전 점검", "short_name": "어린이 행사 안전 점검", "start_url": "/libapp/kids-event/", "scope": "/libapp/kids-event/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

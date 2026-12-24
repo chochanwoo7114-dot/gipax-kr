@@ -1,0 +1,1 @@
+{"name": "책 한 권 빌려주는 비용", "short_name": "책 한 권 빌려주는 비", "start_url": "/libapp/loan-cost/", "scope": "/libapp/loan-cost/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

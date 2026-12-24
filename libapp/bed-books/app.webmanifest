@@ -1,0 +1,1 @@
+{"name": "병실 책가방", "short_name": "병실 책가방", "start_url": "/libapp/bed-books/", "scope": "/libapp/bed-books/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

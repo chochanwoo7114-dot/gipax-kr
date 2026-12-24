@@ -1,0 +1,1 @@
+{"name": "목표까지 남은 달", "short_name": "목표까지 남은 달", "start_url": "/libapp/goal-left/", "scope": "/libapp/goal-left/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

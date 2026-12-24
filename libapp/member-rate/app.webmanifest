@@ -1,0 +1,1 @@
+{"name": "회원 비율과 빈 곳", "short_name": "회원 비율과 빈 곳", "start_url": "/libapp/member-rate/", "scope": "/libapp/member-rate/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

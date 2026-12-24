@@ -1,0 +1,1 @@
+{"name": "보고서 쓰는 날짜", "short_name": "보고서 쓰는 날짜", "start_url": "/libapp/report-plan/", "scope": "/libapp/report-plan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

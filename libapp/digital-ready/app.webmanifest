@@ -1,0 +1,1 @@
+{"name": "디지털 수업 전 점검", "short_name": "디지털 수업 전 점검", "start_url": "/libapp/digital-ready/", "scope": "/libapp/digital-ready/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

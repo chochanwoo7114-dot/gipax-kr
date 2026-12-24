@@ -1,0 +1,1 @@
+{"name": "책 읽어 주기 당번표", "short_name": "책 읽어 주기 당번표", "start_url": "/libapp/read-turns/", "scope": "/libapp/read-turns/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

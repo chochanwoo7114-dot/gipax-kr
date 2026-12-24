@@ -1,0 +1,1 @@
+{"name": "옛 신문 찾기", "short_name": "옛 신문 찾기", "start_url": "/libapp/old-paper/", "scope": "/libapp/old-paper/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

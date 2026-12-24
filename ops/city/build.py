@@ -1,7 +1,7 @@
 """우리 동네 앱 200 + 자치단체 243곳 화면. python3 ops/city/build.py"""
 import os,re,json,html,subprocess
 from openpyxl import load_workbook
-E=html.escape;H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/';O=R+'city/';V='?v=2'
+E=html.escape;H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/';O=R+'city/';V='?v=3'
 SITE='https://www.gipax.kr'
 def cities():
     f=H+'/cities.json'
@@ -21,7 +21,7 @@ def cities():
 C=cities()
 JS="global.window={};const fs=require('fs');const h=process.argv[1],o={};for(const f of['r','g']){new Function(fs.readFileSync(h+'/lib.js','utf8')+fs.readFileSync(h+'/'+f+'.js','utf8')+';window.DB=DB')();o[f]=Object.keys(window.DB).map(k=>{const a=window.DB[k];return{id:k,g:a.g,n:a.n,h:a.h,no:a.o.no||[],ct:a.o.ct||[]}})}console.log(JSON.stringify(o))"
 DB=json.loads(subprocess.check_output(['node','-e',JS,H]))
-CAT=dict(r=['민원과 서류','교통과 주차','쓰레기와 환경','안전과 재난','병원과 건강','어르신과 돌봄','아이와 교육','집과 이웃','일자리와 가게','농어촌과 마을'],g=['민원실','총무와 인사','기획과 예산','의회와 감사','계약과 회계','복지','안전과 건설','교통과 환경','홍보와 문화관광','농정, 경제, 인구'])
+CAT=dict(r=['민원과 서류','교통과 주차','쓰레기와 환경','안전과 재난','병원과 건강','어르신과 돌봄','아이와 교육','집과 동네','일자리와 가게','농어촌과 마을'],g=['민원실','총무와 인사','기획과 예산','의회와 감사','계약과 회계','복지','안전과 건설','교통과 환경','홍보와 문화관광','농정, 경제, 인구'])
 A={a['id']:dict(a,s=s,c=CAT[s][k//10]) for s in 'rg' for k,a in enumerate(DB[s])};assert len(A)==200
 def parts(f):
     s=open(f'{H}/{f}.js').read();return {re.match(r"(?:A|CK|SC)\('([^']+)'",x)[1]:x.strip() for x in re.split(r"^(?=(?:A|CK|SC)\(')|^/\* =+.*$",s,flags=re.M) if re.match(r"(?:A|CK|SC)\('",x or '')}
@@ -32,8 +32,9 @@ FONT='<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link 
 def head(t,d,u,side='r',icon='/city/icon.svg',x=''):
     k='#00613a' if side=='r' else '#0a4a9e'
     return f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title><meta name="description" content="{E(d)}"><link rel="canonical" href="{SITE}{u}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:url" content="{SITE}{u}"><meta property="og:image" content="{SITE}/city/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="{k}"><link rel="icon" href="{icon}" type="image/svg+xml">{FONT}<link rel="stylesheet" href="/city/style.css{V}">{x}</head>'
-NAV='<header class="np"><div class="w"><a class="br" href="/city/"><img src="/city/icon.svg" alt="" width="36" height="36">우리 동네 앱</a><nav><a href="/city/r/">주민 앱 100</a><a href="/city/g/">부서 앱 100</a><a href="/city/#local">243곳 화면</a><a href="/city/#buy">제작 상품</a></nav></div></header>'
+NAV='<header class="np"><div class="w"><a class="br" href="/city/"><img src="/city/icon.svg" alt="" width="36" height="36">우리 동네 앱</a><nav><a href="/city/r/">주민 앱 100</a><a href="/city/g/">부서 앱 100</a><a href="/city/#local">243곳 화면</a><a href="/city/bot/">보이스 봇</a><a href="/city/kit/">제작 상품</a></nav></div></header>'
 FOOT='<footer class="np"><div class="w"><p>국회일보사와 지팍스(GIPAX)가 만든 민간 안내입니다. 시청, 군청, 구청의 공식 누리집이 아닙니다.</p><p>적은 내용은 이 기기에만 남고 밖으로 보내지 않습니다. 안내는 참고용이며 법률, 세무, 의료 자문이 아닙니다. 2026년 12월 24일 확인.</p><p>판매 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477. 운영 국회일보사, 사업자등록번호 868-15-02223. <a href="tel:027833114">02-783-3114</a> <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> <a href="/#privacy">개인정보처리방침</a> <a href="/homes/">GIP 슈퍼 홈</a></p></div></footer>'
+BOT='<script src="/city/bot.js?v=1" defer></script>'
 def ic(g): return f'<i aria-hidden="true"{" class=s" if len(g)>1 else ""}>{E(g)}</i>'
 def li(a,q=''): return f'<li data-n="{E(a["n"]+" "+a["h"]+" "+a["c"])}"><a class="{a["s"]}" href="/city/{a["s"]}/{a["id"]}/{q}">{ic(a["g"])}<span><b>{E(a["n"])}</b>{E(a["h"])}</span></a></li>'
 # 앱 200
@@ -58,14 +59,16 @@ for s in 'rg':
 <section class="tint" style="margin-top:40px"><div class="w tw2"><div><h2>저장하거나 보낼 글</h2><pre id="doc" tabindex="0"></pre><div class="bs np"><button type="button" class="bt" id="cp">복사</button><button type="button" class="ln" id="wd">워드로 받기</button><button type="button" class="ln" id="pr">인쇄·PDF</button><button type="button" class="ln" id="sh" hidden>보내기</button></div><p id="msg" role="status"></p></div><div class="np"><h2>우리 동네</h2><p><strong id="cn"></strong> 이름이 글에 들어갑니다.</p><label for="cs">시·군·구 고르기</label><select id="cs"><option value="">고르지 않음</option></select><p style="margin-top:12px"><a id="ch" href="/city/"></a></p><h2 style="margin-top:28px">물어볼 곳</h2><ul class="ct">{ct}</ul></div></div></section>
 <section class="np"><div class="w tw2"><div><h2>기록장</h2><form id="rf"><div><label for="r1">오늘 있었던 일</label><input id="r1" maxlength="160"></div><button class="bt" type="submit">적기</button></form><ul id="rl"></ul><p id="rn">전화한 날, 접수번호, 담당자를 적어 두세요.</p></div><div><h2>알아 두세요</h2><ul>{no}</ul></div></div></section>
 <section class="tint np"><div class="w"><h2>{E(a['c'])} 앱 더 보기</h2><ul class="chips">{''.join(f'<li><a href="/city/{s}/{x["id"]}/">{E(x["n"])}</a></li>' for x in same)}<li><a href="/city/{s}/">{'주민' if s=='r' else '부서'} 앱 100개 모두</a></li></ul></div></section></main>{FOOT}
-<script src="/city/c.js{V}"></script><script src="/city/docx.js{V}"></script><script src="a.js{V}"></script><script src="/city/app.js{V}"></script></body></html>''')
+<script src="/city/c.js{V}"></script><script src="/city/docx.js{V}"></script><script src="a.js{V}"></script><script src="/city/app.js{V}"></script>{BOT}</body></html>''')
         put(f'{s}/{i}/a.js',LIB+SRC[i])
 SB="<script>(function(){var q=document.getElementById('q');q.oninput=function(){var v=q.value.replace(/\\s/g,'').toLowerCase(),n=0;document.querySelectorAll('.ap li').forEach(function(l){l.hidden=v&&l.dataset.n.replace(/\\s/g,'').toLowerCase().indexOf(v)<0;n+=!l.hidden});document.querySelectorAll('.gr').forEach(function(g){g.hidden=!g.querySelector('.ap li:not([hidden])')});document.getElementById('qn').textContent=v?n+'개를 찾았습니다.':''}})()</script>"
 def grp(s,q=''): return ''.join(f'<div class="gr"><h3 class="hd">{E(c)}</h3><ul class="ap">{"".join(li(A[a["id"]],q) for a in DB[s][k*10:k*10+10])}</ul></div>' for k,c in enumerate(CAT[s]))
 for s,t,d in(('r','주민이 자주 겪는 일 100가지','주차, 쓰레기, 병원, 돌봄처럼 자주 막히는 일을 계산하고 글로 만들어 드립니다.'),('g','행정 부서 일 100가지','민원실부터 농정까지 열 개 부서가 날마다 하는 계산과 문서를 줄여 드립니다.')):
     u=f'/city/{s}/';U.append(u)
-    put(f'{s}/index.html',head(t+' | 우리 동네 앱',d,u,s)+f'<body class="{"gov" if s=="g" else ""}">{NAV}<main><div class="w"><div class="sign"><h1>{t}</h1><p>{d}</p></div><section><label for="q">앱 찾기</label><input id="q" type="search" placeholder="예: 주차, 답변, 계약"><p id="qn" role="status"></p>{grp(s)}</section></div></main>{FOOT}{SB}</body></html>')
+    put(f'{s}/index.html',head(t+' | 우리 동네 앱',d,u,s)+f'<body class="{"gov" if s=="g" else ""}">{NAV}<main><div class="w"><div class="sign"><h1>{t}</h1><p>{d}</p></div><section><label for="q">앱 찾기</label><input id="q" type="search" placeholder="예: 주차, 답변, 계약"><p id="qn" role="status"></p>{grp(s)}</section></div></main>{FOOT}{SB}{BOT}</body></html>')
 exec(open(H+'/local.py').read())
+exec(open(H+'/kit.py').read())
+exec(open(H+'/bot.py').read())
 sm=R+'sitemap.xml';t=open(sm).read();new=[u for u in U if f'<loc>{SITE}{u}</loc>' not in t];open(sm,'w').write(t.replace('</urlset>',''.join(f'<url><loc>{SITE}{u}</loc></url>' for u in new)+'</urlset>'))
 put('sw.js',"var C='gip-city-1';self.addEventListener('install',function(){self.skipWaiting()});self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf('gip-city-')==0&&x!=C}).map(function(x){return caches.delete(x)}))}).then(function(){return clients.claim()}))});self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin||u.pathname.indexOf('/city/')!=0)return;e.respondWith(fetch(e.request).then(function(r){if(r.ok){var c=r.clone();caches.open(C).then(function(x){x.put(e.request,c)})}return r}).catch(function(){return caches.match(e.request,{ignoreSearch:true})}))});")
 print('앱',len(A),'자치단체',len(C),'주소',len(U),'새 주소',len(new))

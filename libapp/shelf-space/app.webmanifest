@@ -1,0 +1,1 @@
+{"name": "서가 몇 칸 필요할까", "short_name": "서가 몇 칸 필요할까", "start_url": "/libapp/shelf-space/", "scope": "/libapp/shelf-space/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

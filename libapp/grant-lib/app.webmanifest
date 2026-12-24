@@ -1,0 +1,1 @@
+{"name": "공모사업 신청 준비", "short_name": "공모사업 신청 준비", "start_url": "/libapp/grant-lib/", "scope": "/libapp/grant-lib/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

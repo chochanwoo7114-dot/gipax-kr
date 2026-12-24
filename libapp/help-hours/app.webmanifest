@@ -1,0 +1,1 @@
+{"name": "봉사 시간 확인서", "short_name": "봉사 시간 확인서", "start_url": "/libapp/help-hours/", "scope": "/libapp/help-hours/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

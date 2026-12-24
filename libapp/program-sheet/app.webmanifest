@@ -1,0 +1,1 @@
+{"name": "프로그램 한 장 계획서", "short_name": "프로그램 한 장 계획서", "start_url": "/libapp/program-sheet/", "scope": "/libapp/program-sheet/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

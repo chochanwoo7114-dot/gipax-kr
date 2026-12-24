@@ -5,14 +5,14 @@ O,S=B.O,B.S;LIB=open(H+'/lib.js').read()
 CO={a[0]:a for a in B.A};KN={a[0]:a[10] for a in B.A}
 S2={'apps':dict(en='19 free apps for daily life',zh='19个免费生活应用',ja='暮らしの無料アプリ19',id='19 aplikasi gratis untuk sehari-hari',ko='이 나라 무료 앱 19개 모두 보기')}
 SUB=dict(us=('Know the number, then send the letter','Pick what is bothering you. Each app gives a figure, the dates and the words to send.'),cn=('先算清楚,再写清楚','选一件让您头疼的事。每个应用都会给出金额、日期和可以直接发送的文字。'),jp=('まず計算、それから一通','困りごとを選んでください。金額、日付、そのまま送れる文章が出ます。'),id=('Hitung dulu, lalu kirim suratnya','Pilih masalah Anda. Tiap aplikasi memberi angka, tanggal, dan kalimat siap kirim.'))
-SUB['in']=SUB['us'];KO=('숫자부터 알고, 그 나라 말로 보내세요','필요한 일을 고르면 금액과 날짜, 보낼 글이 나옵니다.')
+SUB=B.PN(SUB);SUB['in']=SUB['us'];KO=('숫자부터 알고, 그 나라 말로 보내세요','필요한 일을 고르면 금액과 날짜, 보낼 글이 나옵니다.')
 def src(c):
     s=open(f'{H}/{c}.js').read();b=re.split(r"^(?=A\(')",s,flags=re.M);return b[0],{re.match(r"A\('([^']+)'",x)[1]:x.strip() for x in b[1:]}
 ALL=[]
 for c in CO:
     _,_,hl,k,p,pk,ti,ff,gf,*_r=CO[c];pre,D=src(c);d=B.TX[c]['def'];ids=list(D)
     X=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs');const c=process.argv[2],h=process.argv[1];const r=new Function('var CC=\"'+c+'\";'+fs.readFileSync(h+'/lib.js','utf8')+fs.readFileSync(h+'/'+c+'.js','utf8')+';var o={};Object.keys(DB).forEach(function(i){o[i]=Object.assign({g:DB[i].g},MAKE(i).x)});return o')();console.log(JSON.stringify(r))",H,c]))
-    assert len(ids)==18==len(X)
+    X=B.PN(X);assert len(ids)==18==len(X)
     row=''
     def item(u,g,n,h):
         return f'<li><a href="{u}"><i aria-hidden="true" style="font-size:{[0,30,24,18,14,13][min(5,len(g))]}px">{E(g)}</i><span><b class="lo">{E(n[d])}</b><b class="kk" lang="ko">{E(n["ko"])}</b><span class="lo">{E(h[d])}</span><span class="kk" lang="ko">{E(h["ko"])}</span></span></a></li>'
@@ -28,7 +28,7 @@ for c in CO:
         ld=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":nm,"url":u,"description":x['p'][d],"inLanguage":[d,'ko'],"applicationCategory":"UtilitiesApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},ensure_ascii=False)
         open(P+'t.js','w').write(f"var CC='{c}';"+LIB+pre+D[i]+f"\nvar T=MAKE('{i}');Object.assign(T.x,"+json.dumps({z:x[z] for z in('z0','z1','z2','z3','apps')},ensure_ascii=False)+");")
         def T(z,tag='span',a=''): return f'<{tag} data-t="{z}"{a}>{E((x.get(z) or S[z])[d])}</{tag}>'
-        v='?v=2';lk=''.join(f'<a href="/local/{c}/{r}/" data-t="z{j}">{E(X[r]["name"][d])}</a>' for j,r in enumerate(rel))
+        v='?v=3';lk=''.join(f'<a href="/local/{c}/{r}/" data-t="z{j}">{E(X[r]["name"][d])}</a>' for j,r in enumerate(rel))
         open(P+'index.html','w').write(f'''<!DOCTYPE html><html lang="{hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(nm)} | {E(x['h1'][d])}</title><meta name="description" content="{E(x['p'][d])}"><link rel="canonical" href="{u}"><meta property="og:title" content="{E(nm)}"><meta property="og:description" content="{E(x['p'][d])}"><meta property="og:url" content="{u}"><meta property="og:image" content="{u}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="{k}"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={gf}&display=swap"><link rel="stylesheet" href="/local/style.css?v=3"><style>:root{{--k:{k};--p:{p};--pk:{pk};--t:{ti};--ff:{ff}}}</style><script type="application/ld+json">{ld}</script></head><body>
 <header class="np"><div class="w"><a class="br" href="/local/{c}/apps/"><img src="icon.svg" alt="" width="38" height="38">{T('name')}</a><div class="lg" role="group" aria-label="Language"></div></div></header>
 <main><div class="hero"><div class="w">{T('h1','h1')}{T('p','p')}</div></div>
@@ -37,8 +37,8 @@ for c in CO:
 <div class="np"><div id="callb">{T('call','h2')}<pre id="call" tabindex="0"></pre><div class="b"><button type="button" class="ln" id="cc">{T('cp')}</button></div></div>{T('ctt','h2')}<ul class="c" id="ct"></ul></div></div></section>
 <section class="s np"><div class="w two"><div>{T('rec','h2')}{T('recp','p')}<form id="rf"><div><label for="r1">{T('r1')}</label><input id="r1" maxlength="120"></div><div><label for="r2">{T('r2')}</label><input id="r2" maxlength="80"></div><button class="bt" type="submit">{T('ad')}</button></form><ul id="rl"></ul>{T('none','p',' id="rn"')}</div><div>{T('note','h2')}<ul id="no"></ul></div></div></section>
 <section class="s tint np"><div class="w"><h2><a href="/local/{c}/apps/" data-t="apps">{E(S2['apps'][d])}</a></h2><p class="rel">{lk}</p></div></section></main>
-<footer class="np"><div class="w">{T('free','p')}{T('run','p')}<p>{T('gip','a',f' class="gp" href="{B.GW[c]}"')}</p><p><a href="/local/">{T('more')}</a> &nbsp; <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> &nbsp; <a href="tel:+8227833114">+82-2-783-3114</a> &nbsp; <a href="https://www.gipax.kr/#privacy">Privacy</a></p></div></footer>
-<script src="/local/s.js?v=3"></script><script src="t.js{v}"></script><script src="/local/app.js?v=4"></script></body></html>''')
+<footer class="np"><div class="w">{T('free','p')}{T('run','p')}<p>{T('gip','a',f' class="gp" href="{B.GW[c]}"')}</p><p><a href="/local/">{T('more')}</a> &nbsp; <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a> &nbsp; <a href="tel:+8227833114">+82-2-783-3114</a> &nbsp; <a href="https://www.gipax.kr/#privacy">{T('pv')}</a></p></div></footer>
+<script src="/local/s.js?v=4"></script><script src="t.js{v}"></script><script src="/local/app.js?v=5"></script></body></html>''')
         row+=item(f'/local/{c}/{i}/',g,x['name'],x['h1'])
     h,q=SUB[c];os.makedirs(O+c+'/apps',exist_ok=True);u=f'https://www.gipax.kr/local/{c}/apps/';ALL.append(u);t=S2['apps'][d]
     open(O+c+'/apps/index.html','w').write(f'''<!DOCTYPE html><html lang="{hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)} | GIP</title><meta name="description" content="{E(q)}"><link rel="canonical" href="{u}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(q)}"><meta property="og:url" content="{u}"><meta property="og:image" content="https://www.gipax.kr/local/{c}/og.png"><meta name="theme-color" content="{k}"><link rel="icon" href="/local/{c}/icon.svg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={gf}&display=swap"><link rel="stylesheet" href="/local/style.css?v=3"><style>:root{{--k:{k};--p:{p};--pk:{pk};--t:{ti};--ff:{ff}}}</style></head><body class="ap">

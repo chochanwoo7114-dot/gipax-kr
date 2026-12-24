@@ -1,0 +1,1 @@
+{"name": "책으로 놀기 카드", "short_name": "책으로 놀기 카드", "start_url": "/libapp/book-play/", "scope": "/libapp/book-play/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

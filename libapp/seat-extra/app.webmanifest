@@ -1,0 +1,1 @@
+{"name": "몇 명을 받을까", "short_name": "몇 명을 받을까", "start_url": "/libapp/seat-extra/", "scope": "/libapp/seat-extra/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

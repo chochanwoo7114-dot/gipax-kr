@@ -1,0 +1,1 @@
+{"name": "주말과 저녁 근무표", "short_name": "주말과 저녁 근무표", "start_url": "/libapp/weekend-turn/", "scope": "/libapp/weekend-turn/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

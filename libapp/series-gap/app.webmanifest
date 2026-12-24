@@ -1,0 +1,1 @@
+{"name": "빠진 권 찾기", "short_name": "빠진 권 찾기", "start_url": "/libapp/series-gap/", "scope": "/libapp/series-gap/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

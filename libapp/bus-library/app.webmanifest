@@ -1,0 +1,1 @@
+{"name": "이동도서관 하루 노선", "short_name": "이동도서관 하루 노선", "start_url": "/libapp/bus-library/", "scope": "/libapp/bus-library/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

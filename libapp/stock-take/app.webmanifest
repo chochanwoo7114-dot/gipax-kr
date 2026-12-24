@@ -1,0 +1,1 @@
+{"name": "장서점검 일정", "short_name": "장서점검 일정", "start_url": "/libapp/stock-take/", "scope": "/libapp/stock-take/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

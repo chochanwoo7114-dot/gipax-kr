@@ -1,0 +1,1 @@
+{"name": "주인공에게 쓰는 편지", "short_name": "주인공에게 쓰는 편지", "start_url": "/libapp/book-letter/", "scope": "/libapp/book-letter/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

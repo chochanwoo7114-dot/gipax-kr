@@ -1,0 +1,1 @@
+{"name": "한 해 성과 글", "short_name": "한 해 성과 글", "start_url": "/libapp/year-story/", "scope": "/libapp/year-story/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "냉난방비 견주기", "short_name": "냉난방비 견주기", "start_url": "/libapp/cool-cost/", "scope": "/libapp/cool-cost/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

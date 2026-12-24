@@ -1,0 +1,1 @@
+{"name": "서평 분량 나누기", "short_name": "서평 분량 나누기", "start_url": "/libapp/essay-split/", "scope": "/libapp/essay-split/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

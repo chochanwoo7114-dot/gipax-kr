@@ -1,0 +1,1 @@
+{"name": "책이 도는 횟수", "short_name": "책이 도는 횟수", "start_url": "/libapp/book-turn/", "scope": "/libapp/book-turn/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

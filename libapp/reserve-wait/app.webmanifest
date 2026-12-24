@@ -1,0 +1,1 @@
+{"name": "예약 순서 기다리기", "short_name": "예약 순서 기다리기", "start_url": "/libapp/reserve-wait/", "scope": "/libapp/reserve-wait/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

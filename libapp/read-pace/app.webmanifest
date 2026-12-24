@@ -1,0 +1,1 @@
+{"name": "다 읽는 날 계산", "short_name": "다 읽는 날 계산", "start_url": "/libapp/read-pace/", "scope": "/libapp/read-pace/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

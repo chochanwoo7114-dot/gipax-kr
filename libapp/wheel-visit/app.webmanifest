@@ -1,0 +1,1 @@
+{"name": "휠체어로 가기 전 확인", "short_name": "휠체어로 가기 전 확인", "start_url": "/libapp/wheel-visit/", "scope": "/libapp/wheel-visit/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

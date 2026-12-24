@@ -1,0 +1,1 @@
+{"name": "마을 이야기 듣기", "short_name": "마을 이야기 듣기", "start_url": "/libapp/town-voice/", "scope": "/libapp/town-voice/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

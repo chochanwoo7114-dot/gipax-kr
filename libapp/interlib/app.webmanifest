@@ -1,0 +1,1 @@
+{"name": "다른 도서관 책 받는 날", "short_name": "다른 도서관 책 받는 ", "start_url": "/libapp/interlib/", "scope": "/libapp/interlib/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

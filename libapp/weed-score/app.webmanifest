@@ -1,0 +1,1 @@
+{"name": "솎아 낼 책 점수", "short_name": "솎아 낼 책 점수", "start_url": "/libapp/weed-score/", "scope": "/libapp/weed-score/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

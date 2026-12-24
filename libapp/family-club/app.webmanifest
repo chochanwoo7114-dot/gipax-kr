@@ -1,0 +1,1 @@
+{"name": "가족 책 모임", "short_name": "가족 책 모임", "start_url": "/libapp/family-club/", "scope": "/libapp/family-club/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "강사에게 줄 돈", "short_name": "강사에게 줄 돈", "start_url": "/libapp/speaker-pay/", "scope": "/libapp/speaker-pay/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

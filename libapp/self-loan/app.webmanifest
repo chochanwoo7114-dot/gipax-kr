@@ -1,0 +1,1 @@
+{"name": "무인대출기 효과 계산", "short_name": "무인대출기 효과 계산", "start_url": "/libapp/self-loan/", "scope": "/libapp/self-loan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f3a5f", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
