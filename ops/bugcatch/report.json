@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24 03:01 UTC",
- "items": 1318,
+ "at": "2026-12-24 04:01 UTC",
+ "items": 1319,
  "data": [],
  "homes": [
   {
@@ -797,6 +797,13 @@
   {
    "n": "캠퍼스 서식방",
    "u": "https://www.gipax.kr/campus/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "콘텐츠 수익",
+   "u": "https://www.gipax.kr/earn/",
    "js": [],
    "bugs": [],
    "card": true
