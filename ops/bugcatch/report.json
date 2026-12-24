@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24 01:44 UTC",
- "items": 1316,
+ "at": "2026-12-24 02:37 UTC",
+ "items": 1318,
  "data": [],
  "homes": [
   {
@@ -734,6 +734,20 @@
   {
    "n": "노쇼 막는 예약문자",
    "u": "https://www.gipax.kr/noshow/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "AI 기업 캠페인 고르는 법",
+   "u": "https://www.gipax.kr/campaign/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "회사 소개 한 벌",
+   "u": "https://www.gipax.kr/intro/",
    "js": [],
    "bugs": [],
    "card": true
