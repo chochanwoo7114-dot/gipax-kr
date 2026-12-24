@@ -22,7 +22,7 @@ $('doc').textContent=o.doc;$('call').textContent=o.call||'';$('callb').hidden=!o
 function rl(){var u=$('rl');u.textContent='';rec.forEach(function(x,n){var i=el('li'),b=el('button','ln',L(S.del));b.type='button';b.onclick=function(){rec.splice(n,1);rl();keep()};i.append(el('b','',U.date(x[0])),el('span','',x[1]+(x[2]?' / '+x[2]:'')),b);u.append(i)});$('rn').hidden=!!rec.length}
 var S=window.S;
 function stat(){D.documentElement.lang={zh:'zh-CN'}[lang]||lang;D.querySelectorAll('[data-t]').forEach(function(e){var k=e.dataset.t;e.textContent=L(T.x[k]||S[k])});var n=$('no');n.textContent='';T.no.forEach(function(x){n.append(el('li','',L(x)))});var c=$('ct');c.textContent='';T.ct.forEach(function(x){var i=el('li'),a=el('a','',x[1]);a.href=x[2];if(/^http/.test(x[2])){a.target='_blank';a.rel='noopener'}i.append(el('span','',L(x[0])),a);c.append(i)});
-D.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==lang)})}
+var gp=D.querySelector('.gp');if(!gp.dataset.h)gp.dataset.h=gp.getAttribute('href');gp.href=lang=='ko'?'/homes/':lang=='es'?'/world/es/':T.def!='en'&&lang=='en'?'/world/':T.id=='five-day-fraud-kit'&&lang=='en'?'/world/':gp.dataset.h;D.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==lang)})}
 function all(){stat();form();run();rl()}
 T.langs.forEach(function(x){var b=el('button','',x[1]);b.type='button';b.dataset.l=x[0];b.lang=x[0];b.onclick=function(){lang=x[0];all()};D.querySelector('.lg').append(b)});
 function say(t){$('msg').textContent=L(t)}
