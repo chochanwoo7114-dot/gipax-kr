@@ -1,0 +1,1 @@
+{"name": "예열해야 하나", "short_name": "예열해야 하나", "start_url": "/sme/s0-preheat/", "scope": "/sme/s0-preheat/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

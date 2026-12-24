@@ -1,0 +1,1 @@
+{"name": "도면에서 빠진 것 찾기", "short_name": "도면에서 빠진 것 찾기", "start_url": "/sme/s0-drawing/", "scope": "/sme/s0-drawing/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

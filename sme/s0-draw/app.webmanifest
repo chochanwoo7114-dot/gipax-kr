@@ -1,0 +1,1 @@
+{"name": "컵 모양 재료 크기", "short_name": "컵 모양 재료 크기", "start_url": "/sme/s0-draw/", "scope": "/sme/s0-draw/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

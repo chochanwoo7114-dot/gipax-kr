@@ -1,0 +1,1 @@
+{"name": "가공비 견적", "short_name": "가공비 견적", "start_url": "/sme/s0-cycle-quote/", "scope": "/sme/s0-cycle-quote/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

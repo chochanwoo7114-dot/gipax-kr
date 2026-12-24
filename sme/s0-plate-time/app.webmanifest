@@ -1,0 +1,1 @@
+{"name": "도금 시간 구하기", "short_name": "도금 시간 구하기", "start_url": "/sme/s0-plate-time/", "scope": "/sme/s0-plate-time/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

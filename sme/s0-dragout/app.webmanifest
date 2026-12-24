@@ -1,0 +1,1 @@
+{"name": "묻어 나가는 약품", "short_name": "묻어 나가는 약품", "start_url": "/sme/s0-dragout/", "scope": "/sme/s0-dragout/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

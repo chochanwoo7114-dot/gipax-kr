@@ -1,0 +1,1 @@
+{"name": "빛 센서 안전거리", "short_name": "빛 센서 안전거리", "start_url": "/sme/s0-light-curtain/", "scope": "/sme/s0-light-curtain/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "기계 옮기기 준비", "short_name": "기계 옮기기 준비", "start_url": "/sme/s0-move/", "scope": "/sme/s0-move/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "지게차 아침 점검", "short_name": "지게차 아침 점검", "start_url": "/sme/s0-forklift/", "scope": "/sme/s0-forklift/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

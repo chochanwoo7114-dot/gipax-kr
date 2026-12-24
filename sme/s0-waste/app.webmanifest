@@ -1,0 +1,1 @@
+{"name": "지정폐기물 보관 날짜", "short_name": "지정폐기물 보관 날짜", "start_url": "/sme/s0-waste/", "scope": "/sme/s0-waste/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

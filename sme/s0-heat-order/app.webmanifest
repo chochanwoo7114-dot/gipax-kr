@@ -1,0 +1,1 @@
+{"name": "열처리 주문서", "short_name": "열처리 주문서", "start_url": "/sme/s0-heat-order/", "scope": "/sme/s0-heat-order/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "조립 사람 나누기", "short_name": "조립 사람 나누기", "start_url": "/sme/s0-assy/", "scope": "/sme/s0-assy/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

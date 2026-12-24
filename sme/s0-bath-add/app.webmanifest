@@ -1,0 +1,1 @@
+{"name": "약품 얼마나 더 넣나", "short_name": "약품 얼마나 더 넣나", "start_url": "/sme/s0-bath-add/", "scope": "/sme/s0-bath-add/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

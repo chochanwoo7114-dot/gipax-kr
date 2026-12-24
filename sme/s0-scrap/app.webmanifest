@@ -1,0 +1,1 @@
+{"name": "고철값 제대로 받기", "short_name": "고철값 제대로 받기", "start_url": "/sme/s0-scrap/", "scope": "/sme/s0-scrap/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "경도로 강도 어림", "short_name": "경도로 강도 어림", "start_url": "/sme/s0-hard/", "scope": "/sme/s0-hard/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

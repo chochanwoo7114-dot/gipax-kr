@@ -1,0 +1,1 @@
+{"name": "온도와 치수", "short_name": "온도와 치수", "start_url": "/sme/s0-temp-size/", "scope": "/sme/s0-temp-size/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

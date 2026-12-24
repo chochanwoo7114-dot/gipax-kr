@@ -1,0 +1,1 @@
+{"name": "주물 식는 시간", "short_name": "주물 식는 시간", "start_url": "/sme/s0-cool-cast/", "scope": "/sme/s0-cool-cast/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

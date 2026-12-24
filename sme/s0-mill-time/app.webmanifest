@@ -1,0 +1,1 @@
+{"name": "밀링 가공 시간", "short_name": "밀링 가공 시간", "start_url": "/sme/s0-mill-time/", "scope": "/sme/s0-mill-time/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

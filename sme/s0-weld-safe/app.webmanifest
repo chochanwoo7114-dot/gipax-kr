@@ -1,0 +1,1 @@
+{"name": "용접하기 전 불과 연기", "short_name": "용접하기 전 불과 연기", "start_url": "/sme/s0-weld-safe/", "scope": "/sme/s0-weld-safe/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

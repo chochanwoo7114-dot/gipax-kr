@@ -1,0 +1,1 @@
+{"name": "물 아끼는 헹굼", "short_name": "물 아끼는 헹굼", "start_url": "/sme/s0-rinse/", "scope": "/sme/s0-rinse/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

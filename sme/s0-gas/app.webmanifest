@@ -1,0 +1,1 @@
+{"name": "용접 가스 얼마나", "short_name": "용접 가스 얼마나", "start_url": "/sme/s0-gas/", "scope": "/sme/s0-gas/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
