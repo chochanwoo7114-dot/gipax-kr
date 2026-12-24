@@ -1,0 +1,1 @@
+{"name": "콘텐츠 수익", "short_name": "콘텐츠 수익", "start_url": "/earn/", "scope": "/earn/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f3d3e", "icons": [{"src": "mark.png", "sizes": "512x512", "type": "image/png"}]}
