@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""GIP 슈퍼 홈 만들기: 열린 홈을 다시 세고 관 50장, 홈앤드홈 연동표, 검색 자료, 엑셀용 표를 새로 씀.
+새 홈을 열 때: open.json 에 {"H12-001":"/주소/"} 를 더하고 이 파일을 실행. --live 는 바깥 주소도 열어 봄."""
+import json,os,html,sys,re,csv,urllib.request,datetime
+E=lambda s:html.escape(str(s));B=os.path.dirname(os.path.abspath(__file__));G=os.path.normpath(B+'/../..')+'/';O=G+'homes/'
+rows=json.load(open(B+'/rows.json'));halls=json.load(open(B+'/halls.json'))
+today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d')
+def exists(u):
+    p=u.split('#')[0].split('?')[0].strip('/');return any(os.path.exists(G+x) for x in(p+'/index.html',p+'.html')) or p==''
+ch=0;op=json.load(open(B+'/open.json')) if os.path.exists(B+'/open.json') else {}
+for r in rows:
+    if r['id'] in op and not r.get('u') and exists(op[r['id']]): r['u']=op[r['id']];r['d']=today;ch=1
+bad=[]
+for r in rows:
+    u=r.get('u')
+    if not u: continue
+    if u.startswith('/'):
+        if not exists(u): bad.append((r['id'],r['n'],u))
+    elif '--live' in sys.argv:
+        try: urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 GIP-check'}),timeout=25).close()
+        except Exception as x: print('주의 바깥 주소 응답 없음',r['n'],u,str(x)[:60])
+badid={b[0] for b in bad}
+if ch: json.dump(rows,open(B+'/rows.json','w'),ensure_ascii=False,separators=(',',':'))
+for b in bad: print('파일 없음, 준비 중으로 돌림',b)
+ok=lambda r:bool(r.get('u')) and r['id'] not in badid
+P=lambda r:r['id'][-3:].lstrip('0');rep=re.findall(r'<li><a href="([^"]+)"[^>]*?(?:title="([^"]*)")?[^>]*><img src="([^"]+)"[^>]*><span>(.*?)</span><i lang="en">(.*?)</i>',open(G+'all/index.html').read())
+sec=re.findall(r'<h2>(.*?) <small>.*?</h2>(.*?)</section>',open(G+'all/index.html').read(),re.S)
+N=sum(map(ok,rows));F=lambda n:f'{n:,}';cnt={h['no']:sum(ok(r) for r in rows if r['h']==h['no']) for h in halls};name={h['no']:h['n'] for h in halls}
+CSS=open(B+'/style.css').read();os.makedirs(O,exist_ok=True)
+if not os.path.exists(O+'style.css') or open(O+'style.css').read()!=CSS: open(O+'style.css','w').write(CSS)
+def page(path,t,d,body,js=True):
+    h=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title><meta name="description" content="{E(d)}"><link rel="canonical" href="https://www.gipax.kr/homes/{path}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:image" content="https://www.gipax.kr/homes/og.png"><meta property="og:url" content="https://www.gipax.kr/homes/{path}"><meta name="theme-color" content="#0d2a4f"><link rel="icon" href="/homes/icon-192.png"><link rel="apple-touch-icon" href="/homes/icon-192.png"><link rel="manifest" href="/homes/app.webmanifest"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap"><link rel="stylesheet" href="/homes/style.css?v={len(CSS)}"></head><body><a class="skip" href="#main">본문 바로가기</a><header class="top"><div class="w"><a class="br" href="/homes/"><img src="/homes/icon-192.png" alt="" width="40" height="40">GIP 슈퍼 홈</a><nav aria-label="주요 메뉴"><a href="/homes/#halls">50개 관</a><a href="/homes/link/">연동표</a><a href="/homes/#rep">대표 홈</a></nav></div></header><main id="main">{body}</main><footer><div class="w"><p>「준비 중」으로 적힌 홈은 아직 열지 않았습니다. 정부나 공공기관이 운영하는 곳이 아닙니다.</p><p>GIP 운영 국회일보사 · 상품 판매 지팍스(GIPAX) · 대표전화 <a href="tel:027833114">02-783-3114</a></p><p><a href="https://www.thedailymoney.com/">더 자세한 기사는 데일리머니에서 확인</a> <a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></p><p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> <a href="https://www.gipax.kr/#terms">이용약관</a></p></div></footer>{'<script src="/homes/app.js?v=1" defer></script>' if js else ''}</body></html>'''
+    f=O+path+('' if path.endswith('.html') else 'index.html');os.makedirs(os.path.dirname(f),exist_ok=True)
+    if not os.path.exists(f) or open(f).read()!=h: open(f,'w').write(h)
+def win(h):
+    a=b=''
+    for i,r in enumerate(rows[(h-1)*100:h*100]):
+        s=f'M{i%10*6+1} {i//10*7+1}h4v5h-4z'
+        if ok(r): a+=s
+        else: b+=s
+    return f'<svg viewBox="0 0 60 71" aria-hidden="true"><path class="off" d="{b}"/><path class="on" d="{a}"/></svg>'
+def lk(r,c=''):
+    return f'<a href="{E(r["u"])}">{E(r["n"])}</a>' if ok(r) else f'<span class="no">{E(r["n"])}</span>'
+def ext(a): return f'<a href="{E(a[1])}">{E(a[0])}</a>'
+fl={}
+for h in halls: fl.setdefault((h['f'],h['fn']),[]).append(h)
+search='<form id="f" role="search"><label for="q">무엇이 필요하세요?</label><input id="q" type="search" placeholder="예: 상속, 곰팡이, 근로계약서" autocomplete="off"></form><div id="r" aria-live="polite"></div>'
+tower=''.join(f'<section class="fl" aria-label="{f}층 {E(n)}"><h3><b>{f}층</b>{E(n)}</h3><div class="hs">'+''.join(f'<a href="/homes/{h["no"]}/">{win(h["no"])}<b>{E(h["n"])}</b><span>{str(cnt[h["no"]])+"곳 열림" if cnt[h["no"]] else "준비 중"}</span></a>' for h in hs)+'</div></section>' for (f,n),hs in sorted(fl.items(),reverse=True))
+new=[r for r in rows if r.get('d') and ok(r)];new.sort(key=lambda r:r['d'],reverse=True);nh=[]
+for r in new:
+    if r['h'] not in nh: nh.append(r['h'])
+newb=''.join(f'<div class="nw"><h3><a href="/homes/{x}/">{x}관 {E(name[x])}</a></h3><p>{" · ".join(lk(r) for r in [q for q in new if q["h"]==x][::13][:8])}</p></div>' for x in nh[:3])
+reps=''.join(f'<h3>{E(t)}</h3><ul class="rp">'+re.sub(r'src="m/','src="/all/m/',re.sub(r' target="_blank" rel="noopener"','',re.search(r'<ul>(.*?)</ul>',b,re.S)[1]))+'</ul>' for t,b in sec)
+ex=[r for r in rows if ok(r) and ok(rows[r['x']]) and ok(rows[r['o']])];ex=[next(r for r in ex if r['h']==k) for k in(41,46,50)]
+page('',f'GIP 슈퍼 홈 | 필요한 홈을 한 번에 찾는 곳',f'지팍스가 여는 홈 5,000곳을 50개 관에 100곳씩 모았습니다. 지금 {F(N)}곳이 열려 있고 이름으로 바로 찾습니다.',
+f'''<section class="hero"><div class="w"><h1>필요한 일을 넣으면<br>맞는 홈이 나옵니다</h1><p>홈 5,000곳을 50개 관에 100곳씩 모읍니다. 지금 <strong>{F(N)}곳</strong>이 열려 있습니다.</p>{search}</div></section>
+<section class="tw" id="halls"><div class="w"><h2>불 켜진 창이 열린 홈입니다</h2><p>창 하나가 홈 한 곳입니다. 관을 누르면 홈 100곳과 연동표가 나옵니다.</p><div class="bd">{tower}</div></div></section>
+<section class="w s"><h2>새로 불을 켠 관</h2>{newb}</section>
+<section class="lkb"><div class="w s"><h2>홈에서 홈으로 이어집니다</h2><p>일 하나를 끝내면 다음에 할 일이 생깁니다. 홈마다 이어서 볼 홈을 정해 두었습니다.</p><ol class="ch">{''.join(f'<li>{lk(r)}{lk(rows[r["x"]])}{lk(rows[r["o"]])}</li>' for r in ex)}</ol><p class="bt"><a class="b" href="/homes/link/">50개 관 연동표 보기</a><a class="b o" href="/homes/link/homes5000.csv" download>5,000곳 연동표 내려받기</a></p></div></section>
+<section class="w s" id="rep"><h2>대표 홈 {len(rep)}곳</h2><p>마크가 있는 큰 홈입니다. 누르면 바로 열립니다.</p>{reps}</section>''')
+for h in halls:
+    x=h['no'];rs=rows[(x-1)*100:x*100];th=[]
+    for r in rs:
+        if r['t'] not in th: th.append(r['t'])
+    n=cnt[x]
+    def tr(r):
+        s=ok(r)
+        return f'<tr id="n{P(r)}"{"" if s else " class=w8"}><th scope="row"><i>{P(r)}</i>{lk(r)}{"" if s else "<em>준비 중</em>"}</th><td data-l="같은 주제">{lk(rows[r["x"]])}</td><td data-l="다른 관">{lk(rows[r["o"]])}<small><a href="/homes/{rows[r["o"]]["h"]}/">{E(name[rows[r["o"]]["h"]])}</a></small></td><td data-l="대표 홈">{ext(r["a"])}</td></tr>'
+    body=f'''<section class="hh"><div class="w"><div><p><a href="/homes/#halls">{h["f"]}층 {E(h["fn"])}</a></p><h1>{E(h["n"])}</h1><p>홈 100곳 가운데 <strong>{n}곳</strong>이 열려 있습니다. {E(h["why"])}.</p><p class="to">이어지는 관 {''.join(f'<a href="/homes/{t}/">{E(name[t])}</a>' for t in h["to"])}</p></div>{win(x)}</div></section>
+<div class="w s"><div class="ct"><label><input type="checkbox" id="only"> 열린 홈만 보기</label><nav aria-label="주제">{''.join(f'<a href="#t{i+1}">{E(t)}</a>' for i,t in enumerate(th))}</nav></div>'''
+    for i,t in enumerate(th):
+        body+=f'<section class="th" id="t{i+1}"><h2>{E(t)}</h2><table><thead><tr><th scope="col">홈</th><th scope="col">같은 주제의 다음 홈</th><th scope="col">다른 관의 홈</th><th scope="col">함께 쓰는 대표 홈</th></tr></thead><tbody>'+''.join(tr(r) for r in rs if r['t']==t)+'</tbody></table></section>'
+    pv,nxt=(x-2)%50+1,x%50+1
+    body+=f'<p class="pn"><a class="b o" href="/homes/{pv}/">이전 관 {E(name[pv])}</a><a class="b" href="/homes/{nxt}/">다음 관 {E(name[nxt])}</a></p></div>'
+    page(f'{x}/',f'{h["n"]} 홈 100곳과 연동표 | GIP 슈퍼 홈',f'{h["n"]} 홈 100곳의 이름과 이어지는 홈을 한 표로 봅니다. 지금 {n}곳이 열려 있습니다.',body)
+M={}
+for r in rows: k=(r['h'],rows[r['o']]['h']);M[k]=M.get(k,0)+1
+mx=''.join(f'<tr><th scope="row"><a href="/homes/{h["no"]}/"><i>{h["no"]}</i>{E(h["n"])}</a></th>'+''.join((f'<td class="v" style="--a:{min(100,M[(h["no"],k)]+14)}%" title="{E(h["n"])}에서 {E(name[k])}(으)로 {M[(h["no"],k)]}곳">{M[(h["no"],k)]}</td>' if (h['no'],k) in M else '<td class="me"></td>' if k==h['no'] else '<td></td>') for k in name)+'</tr>' for h in halls)
+page('link/','50개 관 연동표 | GIP 슈퍼 홈','50개 관이 서로 몇 곳씩 이어지는지 보여 주는 표와, 관마다 홈 100곳의 연동표 50장입니다.',f'''<section class="hh"><div class="w"><div><h1>홈앤드홈 연동표</h1><p>관마다 홈 100곳이 어느 관으로 이어지는지 셌습니다. 관 이름을 누르면 홈 하나하나의 연동표가 나옵니다.</p><p class="bt"><a class="b y" href="/homes/link/homes5000.csv" download>5,000곳 연동표 내려받기</a></p></div></div></section>
+<div class="w s"><h2>관마다 가장 많이 이어지는 곳</h2><ul class="ll">{''.join(f'<li><a href="/homes/{h["no"]}/"><i>{h["no"]}</i>{E(h["n"])}</a><span>{"".join(f"<a href=/homes/{t}/>{E(name[t])} <b>{v}</b></a>" for v,t in sorted(((v,k[1]) for k,v in M.items() if k[0]==h["no"]),reverse=True)[:3])}</span></li>' for h in halls)}</ul>
+<h2>50 × 50 전체 표</h2><p>왼쪽 관의 홈 100곳이 위쪽 번호의 관으로 몇 곳씩 가는지 적었습니다.</p><div class="sc" tabindex="0" role="region" aria-label="50개 관 전체 연동표"><table class="mx"><thead><tr><th scope="col">관</th>{''.join(f'<th scope="col" title="{E(name[k])}">{k}</th>' for k in name)}</tr></thead><tbody>{mx}</tbody></table></div></div>''',False)
+with open(O+'link/homes5000.csv','w',newline='',encoding='utf-8-sig') as f:
+    c=csv.writer(f);c.writerow(['번호','층','관','주제','홈','상태','주소','같은 주제의 다음 홈','다른 관','다른 관의 홈','함께 쓰는 대표 홈'])
+    ab=lambda u:'https://www.gipax.kr'+u if u and u.startswith('/') else (u or '')
+    hm={h['no']:h for h in halls}
+    for r in rows: o=rows[r['o']];c.writerow([r['id'][1:],f"{hm[r['h']]['f']}층 {hm[r['h']]['fn']}",f"{r['h']}관 {name[r['h']]}",r['t'],r['n'],'열림' if ok(r) else '준비 중',ab(r.get('u')) if ok(r) else '',rows[r['x']]['n'],f"{o['h']}관 {name[o['h']]}",o['n'],r['a'][0]])
+seen={re.sub(r'^https?://(www\.)?(gipax\.kr)?','',r['u']).rstrip('/') for r in rows if ok(r)}
+S=[[r['n'],r['h'],r['u'] if ok(r) else 0,r['t'],int(P(r))] for r in rows]+[[a[3],0,a[0],a[1],0] for a in rep if re.sub(r'^https?://(www\.)?(gipax\.kr)?','',a[0]).rstrip('/') not in seen]
+json.dump(dict(h=[name[k] for k in name],r=S),open(O+'list.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(at=today,open=N,total=len(rows),halls=cnt,bad=[b[0] for b in bad]),open(B+'/status.json','w'),ensure_ascii=False)
+print('열린 홈',N,'/',len(rows),'대표',len(rep),'검색',len(S),'끊긴 주소',len(bad))
+sys.exit(1 if bad else 0)

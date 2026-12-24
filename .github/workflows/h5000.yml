@@ -1,0 +1,26 @@
+name: GIP 슈퍼 홈 매일 갱신
+# 매일 아침 6시(KST) 무렵: 5,000칸 가운데 열린 홈을 다시 세고 관 50장과 연동표를 새로 씀. 끊긴 주소는 준비 중으로 돌림. 무료(GitHub Actions)
+on:
+  schedule:
+    - cron: '9 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: h5000
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - id: b
+        run: python3 ops/h5000/build.py --live
+        continue-on-error: true
+      - run: |
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add homes ops/h5000
+          git diff --cached --quiet || git commit -q -m "GIP 슈퍼 홈 갱신 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*8)); done
+      - if: steps.b.outcome == 'failure'
+        run: echo "끊긴 주소가 있습니다. ops/h5000/status.json 의 bad 를 보세요."; exit 1
