@@ -1,7 +1,7 @@
 import json,subprocess,html,re
 E=html.escape;R='/home/claude/gipax-kr/';W=R+'forms/write/'
 D=json.loads(subprocess.check_output(['node','-e',"global.window=global;require('"+W+"defs.js');console.log(JSON.stringify(FD.map(x=>({id:x.id,n:x.n,g:x.g,p:x.p}))))"]))
-C='?v=1'
+C='?v=2'
 def page(path,t,d,body,js=''):
     u='https://www.gipax.kr/forms/write/'+path
     import os;os.makedirs(W+path,exist_ok=True)
