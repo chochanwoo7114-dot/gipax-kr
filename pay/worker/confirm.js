@@ -5,7 +5,8 @@
       암호화된 프로그램 파일은 https://www.gipax.kr/pay/dl/<상품코드>.gpk 에 있고, 결제 완료 화면이 열쇠로 풀어 내려받게 합니다.
    ④ 구매 쿠폰(2026-12-22): 결제 완료 때 서버가 추첨 — 10번 중 1번 꼴로 50% 쿠폰, 나머지는 40% 쿠폰. 다음에 '다른 상품'을 살 때 1번만 사용.
       환경 변수(Secret) COUPON_SECRET 에 서명용 아무 긴 문자열, KV 바인딩 COUPONS(무료)를 연결하면 쿠폰 1회 사용을 막습니다.
-   경로: POST / (결제 승인) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
+   경로: POST / (결제 승인) · POST /pass (작은 홈 이용권 확인: paymentKey·orderId) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
+import '../gpx-home.js';
 import { auth as signIn, member, grant, revoke, who } from './member.js';
 import { SCOPES, LIB } from './catalog.js';
 import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
@@ -75,6 +76,11 @@ const PRICES = {
   // 홈마다 1만 원 상품 1개 (2026-12-22)
   'FIRSTSUB-TENK': 10000, 'SUPERAPP-TENK': 10000, 'LANDPLAN-TENK': 10000, 'AUCTION-TENK': 10000, 'NPL-TENK': 10000, 'LANDPENSION-TENK': 10000, 'BRAND100-TENK': 10000, 'CHALLENGE-TENK': 10000, 'REJOB-TENK': 10000, 'LEASE-TENK': 10000, 'DEBT-TENK': 10000, 'PRECHECK-TENK': 10000, 'VACANCY-TENK': 10000, 'LANDLORD-TENK': 10000, 'JEONSE-TENK': 10000, 'BINJIP-TENK': 10000, 'GOVAI-TENK': 10000, 'RULEKEEP-TENK': 10000, 'CARECENTER-TENK': 10000, 'TAXPRO-TENK': 10000, 'CDOUTCOME-TENK': 10000, 'DFAMILY-TENK': 10000, 'WORKCARE-TENK': 10000, 'CARER-TENK': 10000, 'BAEUM-TENK': 10000, 'DONGHAENG-TENK': 10000, 'SAFEHOME-TENK': 10000, 'SENIORPRO-TENK': 10000, 'SENIOR-TENK': 10000, 'ANSIM-TENK': 10000, 'ENDING-TENK': 10000, 'DIGITAL-TENK': 10000, 'REMARRY-TENK': 10000, 'CEOCLASS-TENK': 10000, 'MARGIN-TENK': 10000, 'INSA-TENK': 10000, 'JODAL-TENK': 10000, 'SAFETY-TENK': 10000, 'GUARD-TENK': 10000, 'REVIEW-TENK': 10000, 'WEBSTUDIO-TENK': 10000, 'NEWS-TENK': 10000, 'AGENTBUILD-TENK': 10000, 'CONTENT-TENK': 10000, 'AITX-TENK': 10000, 'DUB-TENK': 10000, 'BIZAUTO-TENK': 10000, 'SOLO-TENK': 10000, 'POLICY-TENK': 10000, 'CREATOR-TENK': 10000
 };
+// 할인 쿠폰을 쓸 수 있는 상품. pay/products.js 의 couponOk 와 같아야 합니다(2026-12-24)
+const COUPON_OK = new Set(['CC-PROMPT','LAW-LIFE','LAW-CERT','LAW-SET','LAW-SPECIAL','LAW-DISPUTE','LAW-VIP','LAW-GLOBAL','LAW-PASS-7D','LAW-PASS-1Y','LAW-SUB','LAW-PASS-1YG','LAW-SUB-G','BZ-OFFICE','SPD-RULE','BAE-KIT','BAE-ORG','DF-GUIDE','DF-ORG','CARE-GUIDE','DONG-NOTE','SEN-GUIDE','END-NOTE','END-ESTATE','END-ORG','DIG-GUIDE','DIG-CLASS','PCK-KIT','PCK-AFTER','VAC-AD','VAC-KIT','VAC-KSC','LL-RENEW','LL-KIT','JS-KIT','JS-AFTER','JS-AUCTION','PLAN-TRACK','PLAN-LAND','AUC-SEARCH','AUC-BID','AUC-RIGHTS','AUC-APT','AUC-VILLA','AUC-SHOP','AUC-LAND','AUC-FACTORY','AUC-EVICT','NPL-MAP','LP-KIT','LP-DOCS','BR-NAME','BR-PROMISE','BR-STORY','BR-SYMBOL','BR-HERO','BR-PRICE','BR-VOICE','BR-FANS','BR-BOOK','CH-KIT','CH-IR','RJ-KIT','RJ-SIDE','LS-KIT','LS-LETTER','DEBT-KIT','BJ-START','BJ-CALC','BJ-GRANT','BJ-JP','BJ-LEASE','BJ-STAY','BJ-OWNER','BJ-COMPARE','GOV-EDU','GOV-MINWON','REM-AGREE','TXP-KIT','RK-KIT','EMP-KIT','CTR-EVAL','CTR-HIRE','CTR-INTEG','CTR-CCTV','WC-RULE','INSA-KIT','INSA-PAYBOOK','INSA-ONBOARD','INSA-OFFBOARD','INSA-MW2027','INSA-FOREIGN','INSA-PRO','INSA-SUB','BAD-DOCS','BAD-XLS','BAD-ORDER','BAD-PREVENT','BAD-INSURE','BAD-BADDEBT','BAD-PRO','BAD-SUB','JODAL-DOCS','JODAL-START','JODAL-CERT','SAFE-RISK','SAFE-SYSTEM','SAFE-MANUAL','SAFE-EDU','SAFE-TBM','SAFE-SUB','SAFE-PPE','SAFE-CHECK','SAFE-YEAR','SAFE-MONTH','GRD-PW','GRD-PHISH','SOLO-KIT','PF-KIT']);
+// 자료실: 파일로 내려받는 상품만. L182~L189(점검표 세트)와 L190~L264(홈 1만 원 맞춤 상품)는 상황에 맞춰 만들어 드리므로 뺍니다
+const couponOk = (id) => { const l = /^LIB-L(\d+)/.exec(id); return l ? !(+l[1] >= 182 && +l[1] <= 264) : COUPON_OK.has(id); };
+
 function dlKey(env, code) {
   let keys = {};
   try { keys = JSON.parse(env.DL_KEYS || '{}'); } catch (e) {}
@@ -113,6 +119,10 @@ function json(body, status, origin) {
   return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...cors(origin) } });
 }
 
+// ── 작은 홈 이용권 ── 코드·가격·기한 규칙은 pay/gpx-home.js 한 곳에 있음
+const H = globalThis.GPXHOME;
+const priceOf = (id) => (Object.hasOwn(PRICES, id) ? PRICES[id] : H.price(id));
+const passOf = (product, at) => { const u = H.until(product, at); return u ? { product, until: u } : null; };
 // 토스에 다시 물어 결제가 끝난 주문인지 확인
 async function ask(env, paymentKey) {
   const q = await fetch('https://api.tosspayments.com/v1/payments/' + encodeURIComponent(paymentKey), { headers: { 'Authorization': 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':') } });
@@ -120,11 +130,11 @@ async function ask(env, paymentKey) {
 }
 async function paid(env, o) {
   const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(o.orderId || '');
-  if (!m || !PRICES[m[1]] || typeof o.paymentKey !== 'string' || !env.TOSS_SECRET_KEY) return { error: '주문을 찾지 못했습니다.' };
+  if (!m || !priceOf(m[1]) || typeof o.paymentKey !== 'string' || !env.TOSS_SECRET_KEY) return { error: '주문을 찾지 못했습니다.' };
   const d = await ask(env, o.paymentKey);
   if (!d || d.orderId !== o.orderId) return { error: '주문을 찾지 못했습니다.' };
   if (d.status !== 'DONE') return { error: '결제가 끝나면 쿠폰을 드립니다.', status: d.status };
-  return { orderId: o.orderId, product: m[1], price: PRICES[m[1]] };
+  return { orderId: o.orderId, product: m[1], price: priceOf(m[1]), at: d.approvedAt };
 }
 // 토스 웹훅: 결제가 모두 취소되면 쓰지 않은 쿠폰을 거둠. 내용은 믿지 않고 토스에 다시 물음
 async function hook(request, env) {
@@ -152,15 +162,23 @@ export default {
       const m = await member(path, b, request, env, { forms: FORMS, scopes: SCOPES, payment: (o) => paid(env, o) });
       if (m) return json(m[0], m[1], origin);
     }
+    if (path === '/pass') {
+      // 이용권 확인: 토스에 결제 상태를 다시 물어 끝난 결제만 열어 줌. 환불하면 닫힘
+      const o = await paid(env, b);
+      if (o.error) return json({ message: o.status ? '입금이 끝나면 열립니다.' : '이용권을 찾지 못했습니다.', status: o.status }, 409, origin);
+      const p = passOf(o.product, o.at);
+      return p ? json({ ok: true, pass: p }, 200, origin) : json({ message: '이용권을 찾지 못했습니다.' }, 404, origin);
+    }
     if (path !== '/' && path !== '/dl') return json({ message: '없는 주소입니다.' }, 404, origin);
     const { paymentKey, orderId, amount } = b;
     if (typeof paymentKey !== 'string' || typeof orderId !== 'string' || !Number.isInteger(amount)) return json({ message: '결제 정보가 부족합니다.' }, 400, origin);
 
     // 주문번호 형식: GPX-<상품ID>-<시간+난수>
     const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(orderId);
-    const price = m ? PRICES[m[1]] : undefined;
+    const price = m ? priceOf(m[1]) : undefined;
     let cp = null;
     if (b.coupon) {
+      if (!m || !couponOk(m[1])) return json({ message: '할인 쿠폰은 내려받는 상품에만 쓸 수 있습니다.' }, 400, origin);
       cp = await readCoupon(env, b.coupon);
       const today = new Date().toISOString().slice(0, 10);
       if (!cp || cp.e < today || cp.p === (m && m[1]) || ![40, 50].includes(cp.r)) return json({ message: '쿠폰을 쓸 수 없습니다. (기간 만료·같은 상품·잘못된 쿠폰)' }, 400, origin);
@@ -192,6 +210,6 @@ export default {
     let given = 0;
     if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, m[1], price)); } catch (e) {}
     return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
-      dl: data.status === 'DONE' ? dlKey(env, m[1]) : null, coupon }, 200, origin);
+      dl: data.status === 'DONE' ? dlKey(env, m[1]) : null, pass: data.status === 'DONE' ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
   }
 };

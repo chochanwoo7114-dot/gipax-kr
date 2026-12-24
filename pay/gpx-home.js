@@ -1,0 +1,69 @@
+/* 생활 안내(teum)·국민 불편(relief) 작은 홈의 상품 코드·가격·이용권. 결제 센터, 작은 홈, 승인 서버가 이 파일 하나를 같이 씁니다.
+   ON 을 true 로 바꾸면 작은 홈에 사기 단추가 나오고 유료 도구가 이용권으로 열립니다. products.js 의 clientKey·confirmUrl 을 넣은 뒤에만 켭니다(ops/next/check.js 가 확인).
+   코드: TEUM-H0123-P03 낱개 · TEUM-H0123-A 이 홈 · TEUM-T013-K147 세 홈(주제 안의 1·4·7번째, 0은 10번째) · TEUM-T013-P 주제 · TEUM-S02-Y 분야 1년 · TEUM-S02-M 분야 한 달
+         RLF-H101-P02 낱개 · RLF-H101-P12 한 묶음. 가격은 모두 부가세 포함, 이용 기간은 1년(분야 구독만 한 달) */
+(function (W) {
+  var ON = false, KEY = 'gpx_pass_v1';
+  var SC = ['이별과 상속', '법원과 관청 혼자 하기', '몸이 불편할 때', '외국인과 동포', '농촌·어촌·산촌', '현장과 플랫폼에서 일하기', '모임과 단체 꾸리기', '탈것과 길', '집과 건물 다툼', '온라인과 AI 시대'];
+  var FREE = [7, 35, 91, 99]; // 누구나 무료인 주제: 팔지 않음
+  var TT = { 2: ['AI 질문 10가지', 1000], 3: ['실행 계획표', 3000], 4: ['서류 준비함', 1000], 5: ['상담 질문지', 2000], 6: ['통화·상담 기록장', 2000], 7: ['보내는 글 3가지', 5000], 8: ['비용 비교표', 5000], 9: ['맡은 일 나누기표', 3000], 10: ['기한 달력', 3000], 11: ['한 장 정리본', 10000] };
+  var RT = ['', '신청·민원 글 만들기', '서류함', '기한 계산기', '돈·시간 계산기', '질문지', '처리 순서표', '통화·상담 기록장', '정보공개 청구서', '재검토 요청서', '제도 개선 제안서', '한 묶음 이용권'];
+  var RP = { w: [0, 10000, 11000, 12000, 13000, 13000, 14000, 15000, 16000, 17000, 19000, 69000], n: [0, 10000, 12000, 15000, 19000, 19000, 19000, 24000, 24000, 29000, 35000, 120000], b: [0, 10000, 19000, 19000, 29000, 29000, 29000, 39000, 39000, 49000, 59000, 190000] };
+  var RG = 'cncnncnnnnncncnnncnnnnnnnnnccnnnnnncnncnnccwnnnncncnnnnbccnnbnnbcnnnnnwbncwbcnnnncbcnnnnnbwnbcncnwwnnnbwnbnbbbbwnnbcnbbnbnnnbnnwnnnwnnbnnwwcnnnnbnnbnnnbbbbnnbwcwbnnnncbwnnnbbnnbnwcbbnbwnwnbbwnnbnnnnbnwnnbnbnnnbnnwnnbbnbbnnbnwnnwcbnnnwwccnbnwwnnnbbbwnnnnnnnnncnnbbwnbbnbnnnnwnbncwbnnnnnnnnwnnwbbbwwnbnnnnwnwnnnwnbwnwbwnnnnnnnbnwnnbnwnncwnnwbbcbnnnnnbbwnnnnnwwnwwnwbnnnnbnnnwnnnccbnbcnnnnnbnnnwnnnnnncwnwnnbnnnnwnnnbwwnwnnbnbnnwbnwbwnnwnnbbnwwbbnnnnwnbnnwnwnbnnwbnnnnnnnwnwwbnnnwwbnnbcwnncnnwnbnnbnnnwn'; // 국민 불편 1~500번 홈의 가격 묶음. c 는 위급한 분야라 모두 무료
+  var vat = function (n) { return Math.round(n * 1.1); }, p2 = function (n) { return ('0' + n).slice(-2); }, p3 = function (n) { return ('00' + n).slice(-3); }, p4 = function (n) { return ('000' + n).slice(-4); };
+  // 코드 → 상품. 팔지 않는 코드면 null
+  function item(id) {
+    var m, x = null;
+    if ((m = /^TEUM-S(\d\d)-([YM])$/.exec(id))) { if (SC[m[1] - 1]) x = { k: 'S', sc: +m[1], name: '생활 안내 ' + (m[2] === 'Y' ? '분야 패키지 1년' : '분야 구독 1개월') + ' · ' + SC[m[1] - 1], base: m[2] === 'Y' ? 100000 : 10000, mon: m[2] === 'M' }; }
+    else if ((m = /^TEUM-T(\d{3})-(P|K(\d)(\d)(\d))$/.exec(id))) {
+      var t = +m[1]; if (t < 1 || t > 100 || FREE.indexOf(t) >= 0) return null;
+      if (m[2] === 'P') x = { k: 'T', t: t, name: '생활 안내 주제 패키지 · ' + t + '번 주제', base: 50000 };
+      else { var a = [m[3], m[4], m[5]].map(function (d) { return +d || 10; }); if (!(a[0] < a[1] && a[1] < a[2])) return null; x = { k: 'K', hs: a.map(function (i) { return (t - 1) * 10 + i; }), name: '생활 안내 세 홈 패키지 · ' + a.map(function (i) { return (t - 1) * 10 + i; }).join('·') + '번 홈', base: 30000 }; }
+    } else if ((m = /^TEUM-H(\d{4})-(A|P(\d\d))$/.exec(id))) {
+      var h = +m[1]; if (h < 1 || h > 1000 || FREE.indexOf(Math.ceil(h / 10)) >= 0) return null;
+      if (m[2] === 'A') x = { k: 'H', h: h, name: '생활 안내 ' + h + '번 홈 패키지', base: 20000 };
+      else if (TT[+m[3]]) x = { k: 'P', h: h, p: +m[3], name: '생활 안내 ' + h + '번 홈 · ' + TT[+m[3]][0], base: TT[+m[3]][1] };
+    } else if ((m = /^RLF-H(\d{3})-P(\d\d)$/.exec(id))) {
+      var g = RP[RG[m[1] - 1]], n = g && +m[2] <= 12 ? g[m[2] - 1] : 0; if (!n) return null;
+      x = { k: 'R', r: 1, h: +m[1], p: +m[2], name: '국민 불편 ' + +m[1] + '번 홈 · ' + RT[m[2] - 1], base: n };
+    }
+    if (!x) return null;
+    x.id = id; x.price = vat(x.base); x.term = x.mon ? '한 달' : '1년'; return x;
+  }
+  function price(id) { var x = item(String(id)); return x ? x.price : 0; }
+  // 이용 기한: 승인된 날(한국 시각)부터 1년 또는 한 달. 31일에 사면 다음 달 말일
+  function until(id, at) {
+    var x = item(id), t = new Date(at); if (!x || isNaN(t)) return '';
+    var k = new Date(t.getTime() + 9 * 36e5), y = k.getUTCFullYear() + (x.mon ? 0 : 1), mo = k.getUTCMonth() + (x.mon ? 1 : 0);
+    return new Date(Date.UTC(y, mo, Math.min(k.getUTCDate(), new Date(Date.UTC(y, mo + 1, 0)).getUTCDate()))).toISOString().slice(0, 10);
+  }
+  // 이 이용권으로 그 홈의 그 도구를 쓸 수 있는가. p 가 없으면 홈 전체
+  function covers(id, r, h, p) {
+    var x = item(id); if (!x || !!x.r !== !!r) return false;
+    if (r) return x.h === h && (x.p === 12 || x.p === p);
+    return x.k === 'S' ? Math.ceil(h / 100) === x.sc : x.k === 'T' ? Math.ceil(h / 10) === x.t : x.k === 'K' ? x.hs.indexOf(h) >= 0 : x.h === h && (x.k === 'H' || x.p === p);
+  }
+  // ── 이 브라우저의 이용권 ── {o 주문번호, k 결제키, until, at 마지막 확인}
+  function list() { try { var L = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(L) ? L : []; } catch (e) { return []; } }
+  function save(L) { try { localStorage.setItem(KEY, JSON.stringify(L.slice(0, 60))); return true; } catch (e) { return false; } }
+  function pid(x) { var m = /^GPX-([A-Z0-9-]+)-[a-z0-9]{10,}$/.exec(x && x.o || ''); return m ? m[1] : ''; }
+  function keep(x) { return save([x].concat(list().filter(function (y) { return y.o !== x.o; }))); }
+  function drop(o) { save(list().filter(function (y) { return y.o !== o; })); }
+  function code(x) { return x.o + '~' + x.k; }
+  function parse(t) { var m = /^(GPX-[A-Z0-9-]+-[a-z0-9]{10,})~(\S{5,200})$/.exec(String(t).trim()); return m && item(pid({ o: m[1] })) ? { o: m[1], k: m[2], until: '' } : null; }
+  function today() { return new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10); }
+  // 열림 여부: {until} 열림 · {wait} 입금 전이거나 한 달 넘게 확인하지 않아 다시 확인할 것 · null 없음
+  function find(r, h, p) {
+    var t = today(), w = null, b = null;
+    list().forEach(function (x) { if (!covers(pid(x), r, h, p)) return; if (x.until && x.until < t) return; if (!x.until || !(Date.now() - (x.at || 0) < 30 * 864e5)) w = w || { wait: 1 }; else if (!b || x.until > b.until) b = { until: x.until }; });
+    return b || w;
+  }
+  W.GPXHOME = { on: ON, item: item, price: price, until: until, covers: covers, list: list, pid: pid, keep: keep, drop: drop, code: code, parse: parse, find: find, today: today, p2: p2, p3: p3, p4: p4 };
+  // 작은 홈에 넣는 구매 상자
+  W.GPXHOME.box = function (id, f, back) {
+    var x = item(id); if (!x) return ''; var w = x.price.toLocaleString('ko-KR') + '원', q = '/pay/pass/?b=' + encodeURIComponent(back), s = 'style="display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:8px;background:#0b5560;color:#fff;font-weight:700;text-decoration:none"';
+    if (!ON) return '<p>결제 준비 중입니다. 결제가 열리면 여기서 살 수 있습니다. 부가세를 더하면 ' + w + '이고 ' + x.term + ' 동안 씁니다.</p>';
+    if (f && f.until) return '<p><b>' + f.until + '까지 쓸 수 있습니다.</b></p>';
+    return (f ? '<p>산 이용권을 한 번 확인해 주세요. <a href="' + q + '">이용권 확인하기</a></p>' : '') + '<p><a ' + s + ' href="/pay/#' + id + '">' + w + '에 사기</a></p><p>부가세를 포함한 값이고 ' + x.term + ' 동안 씁니다. 자동으로 다시 결제되지 않습니다. <a href="' + q + '">이용권 코드가 있어요</a></p>';
+  };
+})(typeof window === 'undefined' ? globalThis : window);

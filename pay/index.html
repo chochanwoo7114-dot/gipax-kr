@@ -87,7 +87,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
     <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
   </div>
-  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용)</div>
+  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>내려받는 다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용. 사람이 맞춰 드리는 상품·상담·대행에는 쓰지 못합니다)</div>
   <div id="cpbox" hidden style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:14px 18px;margin:0 0 14px"><b>내 쿠폰</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 저장된 쿠폰)</span><ul id="cpL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="mine" hidden style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:14px;padding:16px 18px;margin:0 0 18px"><b>내가 산 프로그램</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 기록된 결제만 보입니다)</span><ul id="mineL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="groups"></div>
@@ -157,9 +157,10 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div class="act"><button type="button" class="cancel" id="oCancel">닫기</button><button type="button" class="pay" id="oPay">결제하기</button></div>
 </form></dialog>
 
-<script src="products.js?v=1223s"></script>
+<script src="products.js?v=1224a"></script>
+<script src="gpx-home.js?v=1224b"></script>
 <script src="gpx-dl.js"></script>
-<script src="gpx-coupon.js"></script>
+<script src="gpx-coupon.js?v=1224a"></script>
 <script src="gpx-member.js"></script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
@@ -170,7 +171,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   var ready = !!(P.clientKey && window.TossPayments);
   var byId = {};
   var html = '';
-  var ON = P.online || null, hidden = {};
+  var ON = P.online ? P.online.concat(P.clientKey ? P.afterOpen || [] : []) : null, hidden = {};
   P.groups.forEach(function(g){ if (ON && ON.indexOf(g.id) < 0) { hidden[g.id] = g; g.items.forEach(function(it){ hidden[it.id] = g; }); } });
   P.groups.filter(function(g){ return !hidden[g.id]; }).forEach(function(g){
     html += '<section class="grp" id="' + g.id + '"><div class="grp-h"><h2>' + esc(g.brand) + '</h2><a href="' + g.home + '">상품 소개 보기 →</a></div>' +
@@ -182,8 +183,16 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     });
     html += '</div></section>';
   });
-  document.getElementById('groups').innerHTML = html;
   var hk = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+  // 작은 홈 상품: 코드를 달고 오면 그 상품 하나를 맨 위에 보여 줌
+  var hx = !byId[hk] && GPXHOME.item(hk);
+  if (hx) {
+    delete hidden[hk];
+    var hg0 = { id: 'home', brand: hx.r ? '국민 불편 다풀어' : 'AI로 배우는 생활 안내', deliver: '결제가 끝나면 이 기기에서 바로 열립니다. 결제 완료 화면의 이용권 코드를 다른 기기에 넣으면 그 기기에서도 씁니다. ' + hx.term + ' 동안 쓰고, 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.' };
+    byId[hk] = { it: { id: hk, name: hx.name, price: hx.price }, g: hg0 };
+    html = '<section class="grp"><div class="grp-h"><h2>' + esc(hg0.brand) + '</h2></div><p class="grp-note">준비와 순서를 돕는 도구입니다. 법률·노무·세무 대리나 진단·치료를 하지 않습니다. ' + hg0.deliver + '</p><div class="grid"><div class="card" id="' + hk + '"><b>' + esc(hx.name) + '</b><span class="d">' + hx.term + ' 동안 씁니다 · 공급가 ' + won(hx.base) + ' + 부가세</span><span class="p">' + won(hx.price) + '</span><button type="button" data-id="' + hk + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div></div></section>' + html;
+  }
+  document.getElementById('groups').innerHTML = html;
   if (hk && hidden[hk]) { var hg = hidden[hk], nb = document.createElement('div'); nb.className = 'consult'; nb.innerHTML = '<b>' + esc(hg.brand) + '</b> 상품은 상담 후 맞춤 견적으로 안내해 드립니다.<br>전화 <a href="tel:0227833114">02-783-3114</a> · <a href="' + hg.home + '">상품 소개 페이지에서 상담 신청</a>'; document.getElementById('groups').insertBefore(nb, document.getElementById('groups').firstChild); nb.scrollIntoView({block:'center'}); }
   else if (location.hash) { var tg = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (tg) setTimeout(function(){ tg.scrollIntoView({block:'center'}); tg.style.outline='3px solid #D4AF37'; }, 60); }
 
@@ -223,6 +232,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     var sel = document.getElementById('cpSel'), U = GPXCOUPON.usable(cur.it.id); useCp = null;
     sel.innerHTML = '<option value="">쓰지 않음</option>' + U.map(function(c, i){ return '<option value="' + i + '">' + c.rate + '% 할인 (' + c.exp + '까지) → ' + won(GPXCOUPON.price(cur.it.price, c.rate)) + '</option>'; }).join('');
     sel.onchange = function(){ useCp = sel.value === '' ? null : U[+sel.value]; document.getElementById('dPrice').textContent = useCp ? won(GPXCOUPON.price(cur.it.price, useCp.rate)) + ' (정가 ' + won(cur.it.price) + ')' : won(cur.it.price); };
+    document.getElementById('cpPick').hidden = !GPXCOUPON.ok(cur.it.id);
     if (U.length) { sel.value = '0'; sel.onchange(); }
   }
   document.getElementById('cpAdd').onclick = function(){

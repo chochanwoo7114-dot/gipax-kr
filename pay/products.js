@@ -18,6 +18,11 @@ window.GIPAX_PAY = {
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
   online: ['bugcatch','bugzero','firstsub','superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
   consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
+  // 40%·50% 할인 쿠폰을 쓸 수 있는 상품: 내려받는 파일과 서식 이용권만. 사람이 맞춰 주는 일·상담·대행·월 점검에는 쓰지 못합니다(2026-12-24 대표 결정)
+  // 승인 서버(worker/confirm.js)의 COUPON_OK 와 같아야 하며 ops/next/check.js 가 맞춰 봅니다. 자료실(LIB-) 상품은 승인 서버의 couponOk 규칙을 따릅니다
+  couponOk: ['CC-PROMPT','LAW-LIFE','LAW-CERT','LAW-SET','LAW-SPECIAL','LAW-DISPUTE','LAW-VIP','LAW-GLOBAL','LAW-PASS-7D','LAW-PASS-1Y','LAW-SUB','LAW-PASS-1YG','LAW-SUB-G','BZ-OFFICE','SPD-RULE','BAE-KIT','BAE-ORG','DF-GUIDE','DF-ORG','CARE-GUIDE','DONG-NOTE','SEN-GUIDE','END-NOTE','END-ESTATE','END-ORG','DIG-GUIDE','DIG-CLASS','PCK-KIT','PCK-AFTER','VAC-AD','VAC-KIT','VAC-KSC','LL-RENEW','LL-KIT','JS-KIT','JS-AFTER','JS-AUCTION','PLAN-TRACK','PLAN-LAND','AUC-SEARCH','AUC-BID','AUC-RIGHTS','AUC-APT','AUC-VILLA','AUC-SHOP','AUC-LAND','AUC-FACTORY','AUC-EVICT','NPL-MAP','LP-KIT','LP-DOCS','BR-NAME','BR-PROMISE','BR-STORY','BR-SYMBOL','BR-HERO','BR-PRICE','BR-VOICE','BR-FANS','BR-BOOK','CH-KIT','CH-IR','RJ-KIT','RJ-SIDE','LS-KIT','LS-LETTER','DEBT-KIT','BJ-START','BJ-CALC','BJ-GRANT','BJ-JP','BJ-LEASE','BJ-STAY','BJ-OWNER','BJ-COMPARE','GOV-EDU','GOV-MINWON','REM-AGREE','TXP-KIT','RK-KIT','EMP-KIT','CTR-EVAL','CTR-HIRE','CTR-INTEG','CTR-CCTV','WC-RULE','INSA-KIT','INSA-PAYBOOK','INSA-ONBOARD','INSA-OFFBOARD','INSA-MW2027','INSA-FOREIGN','INSA-PRO','INSA-SUB','BAD-DOCS','BAD-XLS','BAD-ORDER','BAD-PREVENT','BAD-INSURE','BAD-BADDEBT','BAD-PRO','BAD-SUB','JODAL-DOCS','JODAL-START','JODAL-CERT','SAFE-RISK','SAFE-SYSTEM','SAFE-MANUAL','SAFE-EDU','SAFE-TBM','SAFE-SUB','SAFE-PPE','SAFE-CHECK','SAFE-YEAR','SAFE-MONTH','GRD-PW','GRD-PHISH','SOLO-KIT','PF-KIT'],
+  // 결제 키를 넣으면 온라인 판매에 저절로 더해지는 묶음
+  afterOpen: ['teum'],
   groups: [
     { id: 'stock', brand: '재고현금 · 잠든 재고를 현금으로', home: 'https://www.gipax.kr/stock/',
       note: '재고 처분 준비·판로 연결 상품입니다. 판매 성사와 처분 가격을 약속하지 않습니다. 팔린 뒤 받는 처분 수수료(판매 금액의 8%)는 이 상품들과 별개입니다.',
@@ -882,6 +887,31 @@ window.GIPAX_PAY = {
       items: [
         { id: 'CREATOR-TENK', name: '경력 책방 CREATOR SCHOOL 1만 원 맞춤 점검표', price: 10000, desc: '우리 회사 상황을 적어 주시면 맞춤 점검표(PDF)를 이메일로 보내 드립니다 · 공급가 9,091원 + 부가세' },
         { id: 'CR-EDIT', name: '1:1 원고 첨삭(A4 20쪽)', price: 209000, desc: '40년 기자 기준으로 구성·문장 첨삭 · 공급가 190,000원 + 부가세' }
+      ]}
+    ,{ id: 'teum', brand: 'AI로 배우는 생활 안내 · 분야 이용권', home: 'https://www.gipax.kr/teum/',
+      note: '준비와 순서를 돕는 도구입니다. 법률·노무·세무 대리나 진단·치료를 하지 않습니다.',
+      deliver: '결제가 끝나면 이 기기에서 바로 열립니다. 결제 완료 화면의 이용권 코드를 다른 기기에 넣으면 그 기기에서도 씁니다. 1년 패키지의 전자책은 적어 주신 이메일로 보내 드립니다. 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.',
+      items: [
+        { id: 'TEUM-S01-Y', name: '생활 안내 분야 패키지 1년 · 이별과 상속', price: 110000, desc: '이별과 상속 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 이 가운데 10곳은 누구나 무료입니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S01-M', name: '생활 안내 분야 구독 1개월 · 이별과 상속', price: 11000, desc: '이별과 상속 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 이 가운데 10곳은 누구나 무료입니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S02-Y', name: '생활 안내 분야 패키지 1년 · 법원과 관청 혼자 하기', price: 110000, desc: '법원과 관청 혼자 하기 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S02-M', name: '생활 안내 분야 구독 1개월 · 법원과 관청 혼자 하기', price: 11000, desc: '법원과 관청 혼자 하기 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S03-Y', name: '생활 안내 분야 패키지 1년 · 몸이 불편할 때', price: 110000, desc: '몸이 불편할 때 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S03-M', name: '생활 안내 분야 구독 1개월 · 몸이 불편할 때', price: 11000, desc: '몸이 불편할 때 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S04-Y', name: '생활 안내 분야 패키지 1년 · 외국인과 동포', price: 110000, desc: '외국인과 동포 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 이 가운데 10곳은 누구나 무료입니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S04-M', name: '생활 안내 분야 구독 1개월 · 외국인과 동포', price: 11000, desc: '외국인과 동포 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 이 가운데 10곳은 누구나 무료입니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S05-Y', name: '생활 안내 분야 패키지 1년 · 농촌·어촌·산촌', price: 110000, desc: '농촌·어촌·산촌 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S05-M', name: '생활 안내 분야 구독 1개월 · 농촌·어촌·산촌', price: 11000, desc: '농촌·어촌·산촌 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S06-Y', name: '생활 안내 분야 패키지 1년 · 현장과 플랫폼에서 일하기', price: 110000, desc: '현장과 플랫폼에서 일하기 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S06-M', name: '생활 안내 분야 구독 1개월 · 현장과 플랫폼에서 일하기', price: 11000, desc: '현장과 플랫폼에서 일하기 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S07-Y', name: '생활 안내 분야 패키지 1년 · 모임과 단체 꾸리기', price: 110000, desc: '모임과 단체 꾸리기 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S07-M', name: '생활 안내 분야 구독 1개월 · 모임과 단체 꾸리기', price: 11000, desc: '모임과 단체 꾸리기 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S08-Y', name: '생활 안내 분야 패키지 1년 · 탈것과 길', price: 110000, desc: '탈것과 길 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S08-M', name: '생활 안내 분야 구독 1개월 · 탈것과 길', price: 11000, desc: '탈것과 길 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S09-Y', name: '생활 안내 분야 패키지 1년 · 집과 건물 다툼', price: 110000, desc: '집과 건물 다툼 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S09-M', name: '생활 안내 분야 구독 1개월 · 집과 건물 다툼', price: 11000, desc: '집과 건물 다툼 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' },
+        { id: 'TEUM-S10-Y', name: '생활 안내 분야 패키지 1년 · 온라인과 AI 시대', price: 110000, desc: '온라인과 AI 시대 분야의 주제 10개, 홈 100곳의 도구를 1년 동안 모두 씁니다. 이 가운데 20곳은 누구나 무료입니다. 전자책 『AI 활용해야 살아남는다』를 함께 드립니다 · 공급가 100,000원 + 부가세' },
+        { id: 'TEUM-S10-M', name: '생활 안내 분야 구독 1개월 · 온라인과 AI 시대', price: 11000, desc: '온라인과 AI 시대 분야의 주제 10개, 홈 100곳의 도구를 한 달 동안 모두 씁니다. 이 가운데 20곳은 누구나 무료입니다. 자동으로 다시 결제되지 않습니다 · 공급가 10,000원 + 부가세' }
       ]}
   ]
 };
