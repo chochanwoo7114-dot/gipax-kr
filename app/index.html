@@ -380,7 +380,7 @@ function start(d){DATA=d;if(PL&&!q('p-soon').hidden)soon();CAT=d.cats;var f=0,p=
  [].forEach.call(D.querySelectorAll('input[name=who]'),function(x){x.checked=x.value===ST.who});[].forEach.call(D.querySelectorAll('input[name=w]'),function(x){x.checked=ST.w.indexOf(x.value)>=0});
  chips();svc();rec();var h=location.hash.slice(1);if(['rec','day','all','new','soon','rev','board','me','join'].indexOf(h)>=0)setTimeout(function(){tab(h)},0)}
 fetch('plans.json?v=15').then(function(r){return r.json()}).then(function(j){PL=j;q('stN').textContent=j.plans.length;if(!q('p-soon').hidden)soon()}).catch(function(){});
-fetch('homes.json?v=18').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
+fetch('homes.json?v=19').then(function(r){return r.json()}).then(start).catch(function(){q('recList').innerHTML='<div class="empty">목록을 불러오지 못했습니다. 새로 고침해 주세요.</div>'});
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 })();
 </script>
