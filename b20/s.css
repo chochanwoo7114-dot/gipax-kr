@@ -15,3 +15,5 @@ footer{background:#1c1f24;color:#dfe3e8;padding:28px 0;font-size:14px}footer a{c
 @media(max-width:480px){.g{grid-template-columns:1fr}.card{padding:20px 16px}nav{margin-left:0;gap:16px}.bar{padding-top:8px;padding-bottom:8px;gap:2px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header,footer,.hero,form,.res,.law,#price,#faq,.near,.bt,.paper h2,.sm,[id^=gip],[id^=gcd]{display:none!important}#free{margin:0;padding:0}.tool{display:block}.card{border:0;padding:0}pre{max-height:none;background:none;padding:0}}
+
+#gip-bubble+#free,#gip-bubble~#free{margin-top:0}
