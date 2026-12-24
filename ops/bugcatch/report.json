@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24 20:30 UTC",
- "items": 1322,
+ "at": "2026-12-24 23:28 UTC",
+ "items": 1324,
  "data": [],
  "homes": [
   {
@@ -13,6 +13,20 @@
   {
    "n": "사장님 하루",
    "u": "https://www.gipax.kr/boss/",
+   "js": [],
+   "bugs": [],
+   "card": false
+  },
+  {
+   "n": "대학 앱",
+   "u": "https://www.gipax.kr/univ/",
+   "js": [],
+   "bugs": [],
+   "card": false
+  },
+  {
+   "n": "중소기업 앱",
+   "u": "https://www.gipax.kr/sme/",
    "js": [],
    "bugs": [],
    "card": false
@@ -392,20 +406,7 @@
    "n": "일하며 돌봄",
    "u": "https://www.gipax.kr/workcare/",
    "js": [],
-   "bugs": [
-    {
-     "id": "img",
-     "g": 1,
-     "gn": "급함",
-     "k": "화면",
-     "n": "안 나오는 그림",
-     "fix": "그림 주소와 파일 이름(대문자·소문자)을 확인하고 다시 올리세요.",
-     "c": 1,
-     "w": [
-      "<img> /workcare/mark.svg?v=2"
-     ]
-    }
-   ],
+   "bugs": [],
    "card": true
   },
   {
