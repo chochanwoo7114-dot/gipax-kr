@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구매 방식·보조금 비교 — 일시불·할부·리스·렌트 총비용</title>
+<link rel="icon" type="image/svg+xml" href="/car8/mark.svg?v=1"><link rel="icon" type="image/png" sizes="192x192" href="/car8/mark-192.png?v=1"><link rel="apple-touch-icon" href="/car8/mark-192.png?v=1">
+<meta name="description" content="신차를 일시불·할부·리스·렌트로 살 때 같은 기간 실제 부담을 비교하고, 전기차 보조금을 반영한 실구매가를 계산합니다. 금융 상품 권유 없는 비교 정보.">
+<link rel="canonical" href="https://www.gipax.kr/car8/">
+<meta name="theme-color" content="#14213D">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<meta property="og:title" content="구매 방식·보조금 비교 — 일시불·할부·리스·렌트 총비용">
+<meta property="og:description" content="신차를 일시불·할부·리스·렌트로 살 때 같은 기간 실제 부담을 비교하고, 전기차 보조금을 반영한 실구매가를 계산합니다. 금융 상품 권유 없는 비교 정보.">
+<meta property="og:url" content="https://www.gipax.kr/car8/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.gipax.kr/car8/mark-og.png?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "구매 방식·보조금 비교", "url": "https://www.gipax.kr/car8/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "신차를 일시불·할부·리스·렌트로 살 때 같은 기간 실제 부담을 비교하고, 전기차 보조금을 반영한 실구매가를 계산합니다. 금융 상품 권유 없는 비교 정보.", "publisher": {"@type": "Organization", "name": "지팍스(GIPAX)", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "할부나 리스 상품을 소개해 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 대출이나 금융 상품을 알선하지 않고, 받은 견적끼리 비교하는 정보만 드립니다."}}, {"@type": "Question", "name": "남는 차 가치는 어떻게 정하나요?", "acceptedAnswer": {"@type": "Answer", "text": "사용자가 정하는 가정값입니다. GIP는 시세를 판정하지 않습니다. 같은 값으로 넣으면 방식끼리 공정하게 비교됩니다."}}, {"@type": "Question", "name": "전기차 보조금은 얼마나 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "차종·지역·시기·자격에 따라 다릅니다. 무공해차 통합누리집(ev.or.kr)과 거주지 지자체 공고에서 확인하세요."}}, {"@type": "Question", "name": "중고차 할부도 비교되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 신차만 다룹니다."}}]}</script>
+<style>
+:root{--ink:#14213D;--ac:#D9480F;--bg:#F6F4EF;--card:#fff;--mut:#5b6472;--line:#e2ded3;--hi:#FFD166}
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#1d2433;background:var(--bg);font-size:16px;line-height:1.6}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff}header.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;text-decoration:none}.logo small{display:block;font-weight:500;font-size:12px;opacity:.75}
+header nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#14213D 0%,#24365f 60%,#3a2a4f 100%);color:#fff;padding:40px 0 48px}
+.tag{display:inline-block;background:var(--hi);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:16px 0 12px}.hero p{max-width:720px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--hi);color:var(--ink)}.btn.o{border-color:#fff;color:#fff;margin-left:8px}
+section{padding:44px 0}h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 6px}.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:4px 0 8px;font-size:19px}.card .k{font-size:13px;font-weight:800;color:var(--ac)}
+.tool{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;min-width:0}
+.tool h3{margin:0 0 6px}
+label{display:block;font-weight:700;margin:10px 0 4px}input,select,textarea{width:100%;min-height:44px;font-size:16px;padding:8px 10px;border:1px solid #bbb;border-radius:10px;font-family:inherit}
+.ck label{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:8px 0}.ck input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.out{margin-top:14px;background:#FFF4DB;border-radius:12px;padding:14px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dl{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}.dl b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}th{background:#eef0f5}
+td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
+.link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
+footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="logo" href="https://www.gipax.kr/car8/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car8/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>구매 방식·보조금 비교<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
+<nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="w">
+<span class="tag">신차 전용 · 비교 정보 · 금융 알선 없음</span>
+<h1>월 납입금이 아니라,<br>기간 전체 부담으로 비교</h1>
+<p>월 납입금만 보면 리스·렌트가 가벼워 보이지만, 기간이 끝났을 때 남는 것까지 따지면 달라집니다. 받은 견적 숫자로 네 가지 방식을 같은 기준에서 비교해 드립니다.</p>
+<a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
+</div></div>
+
+<section id="how"><div class="w">
+<h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
+<div class="grid">
+<article class="card"><div class="k">① 같은 기간</div><h3>네 방식 나란히</h3><ul><li>일시불·할부·리스·렌트</li><li>이자·보험료 반영</li><li>남는 차 가치 가정값 반영</li></ul></article><article class="card"><div class="k">② 전기차</div><h3>보조금 반영</h3><ul><li>국고·지자체 보조금 입력</li><li>충전기 설치 비용</li><li>공식 누리집 확인 안내</li></ul></article><article class="card"><div class="k">③ 맞춤 비교표(예정)</div><h3>사람이 정리</h3><ul><li>받은 견적서로 비교표 작성</li><li>계약 조건 차이 표시</li><li>금융 상품 권유·알선 없음</li></ul></article>
+</div></div></section>
+
+<section id="free"><div class="w">
+<h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
+<div class="grid">
+<div class="tool"><h3>① 구매 방식 총비용 계산기</h3><p class="note">받은 견적의 숫자를 넣으면 같은 기간 동안 나가는 돈을 비교합니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="p">차 값(원)</label><input id="p" type="number" min="0" step="10000" value="40000000"></div><div><label for="mo">비교 기간(개월)</label><input id="mo" type="number" min="0" step="1" value="48"></div><div><label for="dp">할부 선수금(원)</label><input id="dp" type="number" min="0" step="10000" value="10000000"></div><div><label for="apr">할부 연 금리(%)</label><input id="apr" type="number" min="0" step="0.1" value="5.5"></div><div><label for="ls">리스 월 납입(원)</label><input id="ls" type="number" min="0" step="10000" value="650000"></div><div><label for="ld">리스 보증금(원)</label><input id="ld" type="number" min="0" step="10000" value="4000000"></div><div><label for="lr">리스 만기 인수가(원)</label><input id="lr" type="number" min="0" step="10000" value="16000000"></div><div><label for="rt">렌트 월 요금(보험 포함, 원)</label><input id="rt" type="number" min="0" step="10000" value="780000"></div><div><label for="ins">일시불·할부 시 연 보험료(원)</label><input id="ins" type="number" min="0" step="10000" value="1100000"></div><div><label for="rv">기간 끝에 남는 차 가치(예상, 원)</label><input id="rv" type="number" min="0" step="10000" value="18000000"></div></div><div class="out" id="o1" aria-live="polite"></div><p class="note">계산은 판매사·금융사가 준 숫자를 그대로 쓰는 비교일 뿐입니다. 남는 차 가치는 사용자가 정하는 가정값이며 시세를 판정하지 않습니다. 취득세·자동차세 등은 방식마다 부담 주체가 달라 계약서에서 확인하세요.</p></div><div class="tool"><h3>② 전기차 보조금 반영 실구매가</h3><p class="note">보조금은 차종·지역·시기마다 다릅니다. 무공해차 통합누리집(ev.or.kr)과 지자체 공고에서 확인한 금액을 넣으세요. 아래 값은 예시입니다.</p><div class="row"><div><label for="ep">전기차 차 값(원)</label><input id="ep" type="number" min="0" step="10000" value="50000000"></div><div><label for="gs">국고 보조금(원)</label><input id="gs" type="number" min="0" step="10000" value="3000000"></div><div><label for="ls2">지자체 보조금(원)</label><input id="ls2" type="number" min="0" step="10000" value="1500000"></div><div><label for="ex">추가 지원(원)</label><input id="ex" type="number" min="0" step="10000" value="0"></div></div><div class="ck"><label><input type="checkbox" id="chg">집·회사에 충전기 설치 비용도 넣기</label></div><div><label for="cg">충전기 설치 비용(원)</label><input id="cg" type="number" min="0" step="10000" value="1000000"></div><div class="out" id="o2" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="price"><div class="w">
+<h2>요금(예정)</h2><p class="sub">모두 예정 가격이며 결제 오픈 후 확정합니다. 지금은 결제를 받지 않고 상담 신청만 받습니다.</p>
+<table><thead><tr><th>상품</th><th>예정 요금</th><th>신청</th></tr></thead><tbody>
+<tr><td>구매 방식 총비용 계산기·보조금 실구매가(이 페이지 도구)</td><td>무료</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>맞춤 구매 방식 비교표(1개 차종)</td><td>19,900원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>신차 패키지(AI 신차 흥정 + 견적서 해부기 + 계약·인도 체크)</td><td>89,000원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr>
+</tbody></table>
+<p class="note">가격은 부가세 포함 예정가입니다. 상담 <a href="tel:02-783-3114">02-783-3114</a></p>
+</div></section>
+
+<section id="link"><div class="w">
+<div class="link"><h2>보조24에서 다른 지원금도 찾아보세요</h2><p>GIP 보조24에서 사업자·개인이 받을 수 있는 지원금과 정책자금 정보를 무료로 조회할 수 있습니다.</p><a class="btn p" href="https://bojo24.co.kr/" target="_blank" rel="noopener">보조24 바로 가기</a></div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>자주 묻는 질문</h2>
+<details><summary>할부나 리스 상품을 소개해 주나요?</summary><p>아닙니다. 대출이나 금융 상품을 알선하지 않고, 받은 견적끼리 비교하는 정보만 드립니다.</p></details><details><summary>남는 차 가치는 어떻게 정하나요?</summary><p>사용자가 정하는 가정값입니다. GIP는 시세를 판정하지 않습니다. 같은 값으로 넣으면 방식끼리 공정하게 비교됩니다.</p></details><details><summary>전기차 보조금은 얼마나 받나요?</summary><p>차종·지역·시기·자격에 따라 다릅니다. 무공해차 통합누리집(ev.or.kr)과 거주지 지자체 공고에서 확인하세요.</p></details><details><summary>중고차 할부도 비교되나요?</summary><p>아닙니다. 신차만 다룹니다.</p></details>
+</div></section>
+</main>
+<footer><div class="w">
+<p>구매 방식·보조금 비교 · GIP 신차 구매 지원 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
+<p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://globalinvestpartner.com/">GIP 지주</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></p>
+<p>신차만 다룹니다(중고차 매매·알선·시세 판정·점검은 하지 않습니다). 딜러·판매사로부터 수수료나 리베이트를 받지 않습니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다. 표시 내용은 일반 정보이며 차 값 절감액을 보장하지 않습니다. 보조금은 정부·지자체 공고 기준이며 예산 소진 시 받지 못할 수 있습니다.</p>
+</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function pmt(P,r,m){if(m<=0)return 0;if(r<=0)return P/m;return P*r/(1-Math.pow(1+r,-m))}
+function run(){var p=n('p'),m=Math.max(1,Math.round(n('mo'))),y=m/12,ins=n('ins')*y,rv=n('rv');
+var cash=p+ins-rv;var loan=Math.max(0,p-n('dp')),mp=pmt(loan,n('apr')/100/12,m),inst=n('dp')+mp*m+ins-rv;
+var lease=n('ls')*m,leaseBuy=n('ls')*m+n('lr')-rv,rent=n('rt')*m;
+var L=[['일시불',cash],['할부',inst],['리스(반납)',lease],['렌트(반납)',rent]];var s=m+'개월 기준 실제 부담(남는 차 가치 반영)\n';
+s+='· 일시불: '+won(cash)+'\n· 할부: 월 '+won(mp)+' → '+won(inst)+' (이자 '+won(Math.max(0,mp*m-loan))+')\n· 리스 반납: '+won(lease)+' (보증금은 돌려받는 것으로 가정)\n· 리스 인수: '+won(leaseBuy)+'\n· 렌트 반납: '+won(rent);
+L.sort(function(a,b){return a[1]-b[1]});s+='\n\n이 숫자 기준 부담이 가장 적은 방식: '+L[0][0]+'\n※ 일시불은 목돈을 쓰는 데 따른 이자 손실은 넣지 않은 값입니다.\n※ 금융 상품 권유가 아닌 비교 정보입니다.';$('o1').textContent=s;
+var e=n('ep'),sub=n('gs')+n('ls2')+n('ex'),c=$('chg').checked?n('cg'):0,net=Math.max(0,e-sub)+c;
+$('o2').textContent='보조금 합계: '+won(sub)+'\n'+(c?'충전기 설치: +'+won(c)+'\n':'')+'실구매가(예상): '+won(net)+'\n※ 보조금은 예산 소진·자격 요건에 따라 못 받을 수 있습니다.'}
+document.querySelectorAll('#free input,#free select').forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run();
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=50" defer></script>
+<script src="/pay/gpx-member.js" data-home="car8" defer></script></body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신차 부대비용 계산 — 취득세·공채·보험·탁송까지 실제 총액</title>
+<link rel="icon" type="image/svg+xml" href="/car7/mark.svg?v=1"><link rel="icon" type="image/png" sizes="192x192" href="/car7/mark-192.png?v=1"><link rel="apple-touch-icon" href="/car7/mark-192.png?v=1">
+<meta name="description" content="신차 차 값에 취득세·공채·등록비·보험료·탁송료를 더해 실제로 내는 총액을 계산합니다. 견적서에 빠진 부대비용 점검표까지 무료.">
+<link rel="canonical" href="https://www.gipax.kr/car7/">
+<meta name="theme-color" content="#14213D">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<meta property="og:title" content="신차 부대비용 계산 — 취득세·공채·보험·탁송까지 실제 총액">
+<meta property="og:description" content="신차 차 값에 취득세·공채·등록비·보험료·탁송료를 더해 실제로 내는 총액을 계산합니다. 견적서에 빠진 부대비용 점검표까지 무료.">
+<meta property="og:url" content="https://www.gipax.kr/car7/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.gipax.kr/car7/mark-og.png?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "신차 부대비용 계산", "url": "https://www.gipax.kr/car7/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "신차 차 값에 취득세·공채·등록비·보험료·탁송료를 더해 실제로 내는 총액을 계산합니다. 견적서에 빠진 부대비용 점검표까지 무료.", "publisher": {"@type": "Organization", "name": "지팍스(GIPAX)", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "취득세는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "부가세를 뺀 차 값(과세표준)에 세율을 곱합니다. 비영업용 승용차는 일반적으로 7%, 경차는 4%이며 감면 조건은 위택스나 관할 시·군·구청에서 확인하세요."}}, {"@type": "Question", "name": "공채 비용은 왜 지역마다 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "차를 등록할 때 사야 하는 공채의 매입 기준이 시·도마다 다르고, 바로 할인해 넘길 때의 비용도 날마다 달라집니다. 등록 대행 견적에 적힌 금액을 넣으세요."}}, {"@type": "Question", "name": "세금 신고를 대신 해 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 계산과 점검 정보만 드립니다. 신고·납부는 본인이 하시거나 판매사 등록 대행을 이용하세요."}}, {"@type": "Question", "name": "중고차 부대비용도 계산되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 신차만 다룹니다."}}]}</script>
+<style>
+:root{--ink:#14213D;--ac:#D9480F;--bg:#F6F4EF;--card:#fff;--mut:#5b6472;--line:#e2ded3;--hi:#FFD166}
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#1d2433;background:var(--bg);font-size:16px;line-height:1.6}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff}header.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;text-decoration:none}.logo small{display:block;font-weight:500;font-size:12px;opacity:.75}
+header nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#14213D 0%,#24365f 60%,#3a2a4f 100%);color:#fff;padding:40px 0 48px}
+.tag{display:inline-block;background:var(--hi);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:16px 0 12px}.hero p{max-width:720px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--hi);color:var(--ink)}.btn.o{border-color:#fff;color:#fff;margin-left:8px}
+section{padding:44px 0}h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 6px}.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:4px 0 8px;font-size:19px}.card .k{font-size:13px;font-weight:800;color:var(--ac)}
+.tool{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;min-width:0}
+.tool h3{margin:0 0 6px}
+label{display:block;font-weight:700;margin:10px 0 4px}input,select,textarea{width:100%;min-height:44px;font-size:16px;padding:8px 10px;border:1px solid #bbb;border-radius:10px;font-family:inherit}
+.ck label{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:8px 0}.ck input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.out{margin-top:14px;background:#FFF4DB;border-radius:12px;padding:14px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dl{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}.dl b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}th{background:#eef0f5}
+td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
+.link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
+footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="logo" href="https://www.gipax.kr/car7/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car7/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>신차 부대비용 계산<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
+<nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="w">
+<span class="tag">신차 전용 · 무료 계산기</span>
+<h1>차 값만 보지 말고,<br>실제로 내는 총액부터</h1>
+<p>신차를 사면 차 값 말고도 취득세, 공채, 번호판·등록 비용, 보험료, 탁송료가 붙습니다. 견적서 숫자를 넣으면 실제로 나가는 돈을 한 번에 계산해 드립니다.</p>
+<a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
+</div></div>
+
+<section id="how"><div class="w">
+<h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
+<div class="grid">
+<article class="card"><div class="k">① 세금</div><h3>취득세 계산</h3><ul><li>부가세를 뺀 금액 기준</li><li>차 종류별 일반 세율 선택</li><li>감면액은 직접 반영</li></ul></article><article class="card"><div class="k">② 부대비용</div><h3>공채·등록·보험·탁송</h3><ul><li>지역마다 다른 공채 비용</li><li>첫해 보험료 포함</li><li>용품·코팅 따로 표시</li></ul></article><article class="card"><div class="k">③ 비교</div><h3>견적끼리 같은 기준</h3><ul><li>할인 반영 최종 총액</li><li>견적서 해부기와 연결</li><li>특정 딜러 추천·알선 없음</li></ul></article>
+</div></div></section>
+
+<section id="free"><div class="w">
+<h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
+<div class="grid">
+<div class="tool"><h3>① 신차 총액 계산기</h3><p class="note">견적서의 차 값(부가세 포함 판매가)과 부대비용을 적으세요. 아래 값은 예시입니다.</p><div class="row"><div><label for="p">차 값(원)</label><input id="p" type="number" min="0" step="10000" value="35000000"></div><div><label for="kind">차 종류(취득세율)</label><select id="kind"><option value="7">일반 승용차(비영업용) 7%</option><option value="4">경차 4%</option><option value="5">승합·화물 등 5%</option><option value="0">직접 입력</option></select></div><div><label for="rate">직접 입력 세율(%)</label><input id="rate" type="number" min="0" step="0.1" value="7"></div><div><label for="cut">취득세 감면액(원)</label><input id="cut" type="number" min="0" step="10000" value="0"></div><div><label for="bond">공채 할인 비용(원)</label><input id="bond" type="number" min="0" step="10000" value="150000"></div><div><label for="fee">번호판·등록 수수료(원)</label><input id="fee" type="number" min="0" step="10000" value="50000"></div><div><label for="ins">첫해 자동차보험료(원)</label><input id="ins" type="number" min="0" step="10000" value="1100000"></div><div><label for="del">탁송료(원)</label><input id="del" type="number" min="0" step="10000" value="200000"></div><div><label for="acc">용품·코팅 등 추가(원)</label><input id="acc" type="number" min="0" step="10000" value="0"></div><div><label for="dc">받은 할인(원)</label><input id="dc" type="number" min="0" step="10000" value="500000"></div></div><div class="out" id="o1" aria-live="polite"></div><p class="note">취득세는 차 값에서 부가세를 뺀 금액(과세표준)에 세율을 곱해 셈합니다. 전기차·하이브리드·다자녀·장애인 감면, 지역별 공채 매입 기준은 조건과 시기에 따라 다르니 위택스(wetax.go.kr)나 관할 시·군·구청에서 확인하세요.</p></div><div class="tool"><h3>② 계약 전 부대비용 점검표</h3><p class="note">견적서에 들어 있는지 표시하면 빠진 항목을 알려 드립니다.</p><div class="ck"><label><input type="checkbox" id="c1" checked>취득세가 금액으로 적혀 있다</label><label><input type="checkbox" id="c2">공채 매입·할인 비용이 적혀 있다</label><label><input type="checkbox" id="c3" checked>번호판·등록 대행 비용이 적혀 있다</label><label><input type="checkbox" id="c4" checked>탁송료가 적혀 있다</label><label><input type="checkbox" id="c5">첫해 보험료를 따로 알아봤다</label><label><input type="checkbox" id="c6">용품·코팅이 선택인지 필수인지 확인했다</label></div><div class="out" id="o2" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="price"><div class="w">
+<h2>요금(예정)</h2><p class="sub">모두 예정 가격이며 결제 오픈 후 확정합니다. 지금은 결제를 받지 않고 상담 신청만 받습니다.</p>
+<table><thead><tr><th>상품</th><th>예정 요금</th><th>신청</th></tr></thead><tbody>
+<tr><td>신차 총액 계산기·부대비용 점검표(이 페이지 도구)</td><td>무료</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>견적서 해부 점검(견적서 해부기)</td><td>건당 9,900원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>신차 패키지(AI 신차 흥정 + 견적서 해부기 + 계약·인도 체크)</td><td>89,000원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr>
+</tbody></table>
+<p class="note">가격은 부가세 포함 예정가입니다. 상담 <a href="tel:02-783-3114">02-783-3114</a></p>
+</div></section>
+
+<section id="link"><div class="w">
+<div class="link"><h2>세무도움에서 사업자 세무도 함께 살펴보세요</h2><p>차를 사업에 쓰신다면 GIP 세무도움의 1인·중소기업 세무 자동화 도구로 장부와 비용 정리를 이어서 할 수 있습니다.</p><a class="btn p" href="https://www.gipax.kr/tax/" target="_blank" rel="noopener">세무도움 바로 가기</a></div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>자주 묻는 질문</h2>
+<details><summary>취득세는 어떻게 계산하나요?</summary><p>부가세를 뺀 차 값(과세표준)에 세율을 곱합니다. 비영업용 승용차는 일반적으로 7%, 경차는 4%이며 감면 조건은 위택스나 관할 시·군·구청에서 확인하세요.</p></details><details><summary>공채 비용은 왜 지역마다 다른가요?</summary><p>차를 등록할 때 사야 하는 공채의 매입 기준이 시·도마다 다르고, 바로 할인해 넘길 때의 비용도 날마다 달라집니다. 등록 대행 견적에 적힌 금액을 넣으세요.</p></details><details><summary>세금 신고를 대신 해 주나요?</summary><p>아닙니다. 계산과 점검 정보만 드립니다. 신고·납부는 본인이 하시거나 판매사 등록 대행을 이용하세요.</p></details><details><summary>중고차 부대비용도 계산되나요?</summary><p>아닙니다. 신차만 다룹니다.</p></details>
+</div></section>
+</main>
+<footer><div class="w">
+<p>신차 부대비용 계산 · GIP 신차 구매 지원 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
+<p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://globalinvestpartner.com/">GIP 지주</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></p>
+<p>신차만 다룹니다(중고차 매매·알선·시세 판정·점검은 하지 않습니다). 딜러·판매사로부터 수수료나 리베이트를 받지 않습니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다. 표시 내용은 일반 정보이며 차 값 절감액을 보장하지 않습니다. 세율·감면은 법령과 지자체 기준에 따라 바뀔 수 있으니 계약 전 위택스나 관할 관청에서 확인하세요.</p>
+</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+var TIP=['취득세','공채 매입·할인 비용','번호판·등록 비용','탁송료','첫해 보험료','용품·코팅 선택 여부'];
+function run(){var p=n('p'),k=$('kind').value,r=k==='0'?n('rate'):parseFloat(k);var base=p/1.1,tax=Math.max(0,Math.floor(base*r/100/10)*10-n('cut'));
+var add=n('bond')+n('fee')+n('ins')+n('del')+n('acc'),tot=p-n('dc')+tax+add;
+$('o1').textContent='취득세 과세표준(부가세 제외): '+won(base)+'\n취득세('+r+'%) 감면 반영: '+won(tax)+'\n공채·등록·보험·탁송·용품: '+won(add)+'\n받은 할인: -'+won(n('dc'))+'\n\n실제로 내는 총액(예상): '+won(tot)+'\n차 값보다 '+won(tot-p)+' 더 듭니다.';
+var miss=[];for(var i=1;i<=6;i++)if(!$('c'+i).checked)miss.push('· '+TIP[i-1]);$('o2').textContent=miss.length?'확인할 항목 '+miss.length+'가지\n'+miss.join('\n')+'\n※ 판매사에 금액을 적어 달라고 요청하세요.':'6가지 모두 확인했습니다. 최종 총액을 다른 견적과 비교하세요.'}
+document.querySelectorAll('#free input,#free select').forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run();
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=50" defer></script>
+<script src="/pay/gpx-member.js" data-home="car7" defer></script></body>
+</html>

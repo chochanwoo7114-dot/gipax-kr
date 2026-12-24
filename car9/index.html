@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사업자·법인 차량 도우미 — 비용처리 체크와 여러 대 일괄 견적</title>
+<link rel="icon" type="image/svg+xml" href="/car9/mark.svg?v=1"><link rel="icon" type="image/png" sizes="192x192" href="/car9/mark-192.png?v=1"><link rel="apple-touch-icon" href="/car9/mark-192.png?v=1">
+<meta name="description" content="사업자·법인이 신차를 살 때 업무용 승용차 비용처리 한도를 가늠하고, 여러 대 일괄 견적 요청서를 바로 만듭니다. 세무 신고는 세무사 연결까지.">
+<link rel="canonical" href="https://www.gipax.kr/car9/">
+<meta name="theme-color" content="#14213D">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<meta property="og:title" content="사업자·법인 차량 도우미 — 비용처리 체크와 여러 대 일괄 견적">
+<meta property="og:description" content="사업자·법인이 신차를 살 때 업무용 승용차 비용처리 한도를 가늠하고, 여러 대 일괄 견적 요청서를 바로 만듭니다. 세무 신고는 세무사 연결까지.">
+<meta property="og:url" content="https://www.gipax.kr/car9/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.gipax.kr/car9/mark-og.png?v=1">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "사업자·법인 차량 도우미", "url": "https://www.gipax.kr/car9/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "사업자·법인이 신차를 살 때 업무용 승용차 비용처리 한도를 가늠하고, 여러 대 일괄 견적 요청서를 바로 만듭니다. 세무 신고는 세무사 연결까지.", "publisher": {"@type": "Organization", "name": "지팍스(GIPAX)", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "계산 결과대로 비용처리가 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 일반적인 한도에 비춘 가늠일 뿐이며 업종·차종·보험 요건에 따라 달라집니다. 실제 신고는 세무사와 확인하세요."}}, {"@type": "Question", "name": "세무 신고를 대신 해 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 자료 정리와 점검까지만 돕고, 신고가 필요하면 세무 전문가를 연결해 드립니다."}}, {"@type": "Question", "name": "일괄 협상 대행 비용은 언제 내나요?", "acceptedAnswer": {"@type": "Answer", "text": "지금은 결제를 받지 않고 상담 신청만 받습니다. 요금은 결제 오픈 후 확정합니다."}}, {"@type": "Question", "name": "중고 법인차도 도와주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 신차만 다룹니다."}}]}</script>
+<style>
+:root{--ink:#14213D;--ac:#D9480F;--bg:#F6F4EF;--card:#fff;--mut:#5b6472;--line:#e2ded3;--hi:#FFD166}
+*{box-sizing:border-box}body{margin:0;font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;color:#1d2433;background:var(--bg);font-size:16px;line-height:1.6}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{background:var(--ink);color:#fff}header.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;text-decoration:none}.logo small{display:block;font-weight:500;font-size:12px;opacity:.75}
+header nav a{color:#fff;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(135deg,#14213D 0%,#24365f 60%,#3a2a4f 100%);color:#fff;padding:40px 0 48px}
+.tag{display:inline-block;background:var(--hi);color:var(--ink);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.25;margin:16px 0 12px}.hero p{max-width:720px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn.p{background:var(--hi);color:var(--ink)}.btn.o{border-color:#fff;color:#fff;margin-left:8px}
+section{padding:44px 0}h2{font-size:clamp(22px,3.4vw,30px);margin:0 0 6px}.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:4px 0 8px;font-size:19px}.card .k{font-size:13px;font-weight:800;color:var(--ac)}
+.tool{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;min-width:0}
+.tool h3{margin:0 0 6px}
+label{display:block;font-weight:700;margin:10px 0 4px}input,select,textarea{width:100%;min-height:44px;font-size:16px;padding:8px 10px;border:1px solid #bbb;border-radius:10px;font-family:inherit}
+.ck label{display:flex;gap:8px;align-items:flex-start;font-weight:600;margin:8px 0}.ck input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.out{margin-top:14px;background:#FFF4DB;border-radius:12px;padding:14px;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dl{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px}.dl b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}th{background:#eef0f5}
+td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
+.link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
+footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
+.note{font-size:13px;color:var(--mut)}
+@media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+<a class="logo" href="https://www.gipax.kr/car9/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car9/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>사업자·법인 차량 도우미<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
+<nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="w">
+<span class="tag">신차 전용 · 사업자·법인</span>
+<h1>회사 차 살 때,<br>비용처리 한도부터 확인</h1>
+<p>업무용 승용차는 감가상각 한도와 운행기록부 여부에 따라 비용으로 인정되는 금액이 달라집니다. 숫자를 넣어 미리 가늠하고, 여러 대를 살 때는 같은 조건의 견적 요청서로 비교하세요.</p>
+<a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
+</div></div>
+
+<section id="how"><div class="w">
+<h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
+<div class="grid">
+<article class="card"><div class="k">① 비용처리 체크</div><h3>한도 미리 가늠</h3><ul><li>연 800만 원 감가상각 한도</li><li>운행기록부 여부 반영</li><li>보험 요건 확인</li></ul></article><article class="card"><div class="k">② 일괄 견적</div><h3>여러 대 같은 조건</h3><ul><li>대당 최종 총액 요청</li><li>여러 판매사에 같은 내용</li><li>특정 딜러 추천·알선 없음</li></ul></article><article class="card"><div class="k">③ 일괄 협상 대행(예정)</div><h3>구매자 편에서 협상</h3><ul><li>딜러 수수료·리베이트 없음</li><li>계약 직전까지 조건 정리</li><li>세무 신고는 세무사 연결</li></ul></article>
+</div></div></section>
+
+<section id="free"><div class="w">
+<h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
+<div class="grid">
+<div class="tool"><h3>① 업무용 승용차 비용처리 체크</h3><p class="note">한 대 기준으로 1년 비용을 넣으면 일반적인 한도에 비춰 비용으로 인정될 수 있는 금액을 가늠합니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="p">차 취득가(원)</label><input id="p" type="number" min="0" step="10000" value="60000000"></div><div><label for="oth">연 유지비(유류·보험·수리·자동차세 등, 원)</label><input id="oth" type="number" min="0" step="10000" value="7000000"></div><div><label for="biz">업무 사용 비율(%)</label><input id="biz" type="number" min="0" step="1" value="90"></div><div><label for="log">운행기록부</label><select id="log"><option value="1">작성한다</option><option value="0">작성하지 않는다</option></select></div></div><div class="ck"><label><input type="checkbox" id="ins" checked>임직원 전용 자동차보험 등 보험 요건을 갖췄다</label></div><div class="out" id="o1" aria-live="polite"></div><p class="note">업무용 승용차는 일반적으로 5년 정액법 감가상각, 감가상각비 연 800만 원 한도(넘는 금액은 다음 해로 이월), 운행기록부를 쓰지 않으면 관련 비용 연 1,500만 원까지 인정됩니다. 경차·9인승 이상 승합 등은 제외될 수 있습니다. 실제 신고는 세무사와 확인하세요.</p></div><div class="tool"><h3>② 여러 대 일괄 견적 요청서 만들기</h3><p class="note">빈칸을 채우면 딜러에게 보낼 견적 요청서가 만들어집니다. 아래 값은 예시입니다.</p><label for="co">회사 이름(선택)</label><input id="co" type="text" value="(회사명)"><div class="row"><div><label for="md">차종·트림</label><input id="md" type="text" value="중형 세단 기본 트림"></div><div><label for="qty">대수</label><input id="qty" type="number" min="0" step="1" value="3"></div><div><label for="when">희망 출고 시기</label><input id="when" type="text" value="3개월 이내"></div><div><label for="way">구매 방식</label><select id="way"><option>일시불</option><option>할부</option><option>리스</option><option>렌트</option></select></div></div><div class="out" id="o2" aria-live="polite"></div></div>
+</div></div></section>
+
+<section id="price"><div class="w">
+<h2>요금(예정)</h2><p class="sub">모두 예정 가격이며 결제 오픈 후 확정합니다. 지금은 결제를 받지 않고 상담 신청만 받습니다.</p>
+<table><thead><tr><th>상품</th><th>예정 요금</th><th>신청</th></tr></thead><tbody>
+<tr><td>비용처리 체크·일괄 견적 요청서(이 페이지 도구)</td><td>무료</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>여러 대 일괄 협상 대행</td><td>대당 290,000원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr><tr><td>신차 패키지(AI 신차 흥정 + 견적서 해부기 + 계약·인도 체크)</td><td>89,000원</td><td><a class="btn" href="tel:02-783-3114">상담 신청</a></td></tr>
+</tbody></table>
+<p class="note">가격은 부가세 포함 예정가입니다. 상담 <a href="tel:02-783-3114">02-783-3114</a></p>
+</div></section>
+
+<section id="link"><div class="w">
+<div class="link"><h2>세무도움에서 장부와 비용 정리를 이어서</h2><p>GIP 세무도움의 1인·중소기업 세무 자동화 도구로 차량 비용을 장부에 정리하고, 신고는 세무사와 확인하세요.</p><a class="btn p" href="https://www.gipax.kr/tax/" target="_blank" rel="noopener">세무도움 바로 가기</a></div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>자주 묻는 질문</h2>
+<details><summary>계산 결과대로 비용처리가 되나요?</summary><p>아닙니다. 일반적인 한도에 비춘 가늠일 뿐이며 업종·차종·보험 요건에 따라 달라집니다. 실제 신고는 세무사와 확인하세요.</p></details><details><summary>세무 신고를 대신 해 주나요?</summary><p>아닙니다. 자료 정리와 점검까지만 돕고, 신고가 필요하면 세무 전문가를 연결해 드립니다.</p></details><details><summary>일괄 협상 대행 비용은 언제 내나요?</summary><p>지금은 결제를 받지 않고 상담 신청만 받습니다. 요금은 결제 오픈 후 확정합니다.</p></details><details><summary>중고 법인차도 도와주나요?</summary><p>아닙니다. 신차만 다룹니다.</p></details>
+</div></section>
+</main>
+<footer><div class="w">
+<p>사업자·법인 차량 도우미 · GIP 신차 구매 지원 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
+<p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://globalinvestpartner.com/">GIP 지주</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></p>
+<p>신차만 다룹니다(중고차 매매·알선·시세 판정·점검은 하지 않습니다). 딜러·판매사로부터 수수료나 리베이트를 받지 않습니다. 할부·리스는 비교 정보만 드리며 대출이나 금융 상품을 알선하지 않습니다. 표시 내용은 일반 정보이며 차 값 절감액을 보장하지 않습니다. 세무 내용은 일반 정보이며 세무 신고 대리를 하지 않습니다.</p>
+</div></footer>
+<script>
+(function(){
+function $(i){return document.getElementById(i)}
+function n(i){var v=parseFloat($(i).value);return isFinite(v)&&v>0?v:0}
+function won(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function run(){var p=n('p'),dep=p/5,cap=8000000,depOK=Math.min(dep,cap),carry=Math.max(0,dep-cap),tot=dep+n('oth'),r=Math.min(100,n('biz'))/100,log=$('log').value==='1',ok=$('ins').checked;
+var biz=log?tot*r:Math.min(tot,15000000);var depPart=tot>0?biz*dep/tot:0,depOver=Math.max(0,depPart-cap),allow=biz-depOver;
+var s='연 감가상각비(5년 정액): '+won(dep)+'\n차 관련 비용 합계: '+won(tot)+'\n'+(log?'업무 사용 비율 '+Math.round(r*100)+'% 반영: ':'운행기록부 없음 → 연 1,500만 원까지: ')+won(biz)+'\n감가상각비 800만 원 한도 초과분(다음 해 이월): '+won(depOver)+'\n\n올해 비용으로 인정될 수 있는 금액(가늠): '+won(allow);
+if(!ok)s+='\n\n⚠ 보험 요건을 갖추지 않으면 비용 인정이 크게 줄 수 있습니다. 세무사와 확인하세요.';$('o1').textContent=s+'\n※ 일반 정보이며 세무 신고 대리가 아닙니다.';
+var q=Math.max(1,Math.round(n('qty')));$('o2').textContent='[신차 견적 요청]\n요청: '+($('co').value||'(회사명)')+'\n차종·트림: '+$('md').value+'\n대수: '+q+'대 · 구매 방식: '+$('way').value+'\n희망 출고: '+$('when').value+'\n\n요청 사항\n1) 탁송·용품·등록 비용까지 포함한 대당 최종 총액\n2) 여러 대 일괄 구매 조건(할인·출고 순서)\n3) 견적 유효 기간\n※ 여러 판매사에 같은 내용으로 요청합니다.'}
+document.querySelectorAll('#free input,#free select').forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run();
+})();
+</script>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=50" defer></script>
+<script src="/pay/gpx-member.js" data-home="car9" defer></script></body>
+</html>
