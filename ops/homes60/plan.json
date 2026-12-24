@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "template": "cashflow/index.html",
  "homes": [
   {
@@ -240,7 +240,7 @@
    "pain": "비자·고용허가·숙소·통역이 복잡",
    "slug": "foreign",
    "url": "https://www.gipax.kr/foreign/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 26,
@@ -259,7 +259,7 @@
    "pain": "교대 근무 짜기와 대타 구하기",
    "slug": "shift",
    "url": "https://www.gipax.kr/shift/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 28,
@@ -268,7 +268,7 @@
    "pain": "직원이 급전 때문에 그만둠",
    "slug": "ewa",
    "url": "https://www.gipax.kr/ewa/",
-   "status": "todo"
+   "status": "live"
   },
   {
    "no": 29,

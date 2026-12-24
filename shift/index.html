@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>근무표 도우미 — 교대 근무표를 4주치 자동으로 짜고 대타를 찾습니다 | GIP</title><link rel="icon" type="image/svg+xml" href="/shift/mark.svg?v=1"><link rel="icon" type="image/png" sizes="192x192" href="/shift/mark-192.png?v=1"><link rel="apple-touch-icon" href="/shift/mark-192.png?v=1">
+<link rel="manifest" href="/shift/app.webmanifest"><meta name="theme-color" content="#0F2A4A">
+<meta name="description" content="교대 근무를 하는 중소기업·매장 사장님을 위한 무료 4주 근무표 만들기. 직원 명단과 교대별 시간·필요 인원을 넣으면 주 휴무와 근무 사이 휴식을 지키는 근무표를 짜고, 주 52시간·야간 근무 시간을 점검하고, 빠진 사람의 대타 후보와 요청 문자를 만들어 줍니다.">
+<link rel="canonical" href="https://www.gipax.kr/shift/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="근무표 도우미 — 4주 교대 근무표와 대타 찾기">
+<meta property="og:description" content="직원 명단과 교대 시간만 넣으면 4주 근무표, 주 52시간 점검, 대타 후보가 바로 나옵니다. 입력한 내용은 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/shift/og.png?v=1">
+<meta property="og:url" content="https://www.gipax.kr/shift/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "근무표 도우미 SHIFT BOARD", "url": "https://www.gipax.kr/shift/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "description": "교대 근무를 하는 중소기업·매장 사장님을 위한 무료 4주 근무표 만들기. 직원 명단과 교대별 시간·필요 인원을 넣으면 주 휴무와 근무 사이 휴식을 지키는 근무표를 짜고, 주 52시간·야간 근무 시간을 점검하고, 빠진 사람의 대타 후보와 요청 문자를 만들어 줍니다.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "입력한 내용이 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다."}}, {"@type": "Question", "name": "근무표는 어떤 규칙으로 짜나요?", "acceptedAnswer": {"@type": "Answer", "text": "날마다 이른 교대부터 그 주 근무 시간이 적은 사람을 먼저 넣습니다. 1인 주 최대 근무일과 근무 사이 최소 휴식 시간을 넘기지 않으며, 사람이 모자라면 빈자리로 표시합니다."}}, {"@type": "Question", "name": "주 52시간은 누구에게 적용되나요?", "acceptedAnswer": {"@type": "Answer", "text": "상시 5명 이상 사업장은 1주 법정 근로 40시간에 연장근로 12시간까지, 합쳐서 52시간을 넘길 수 없습니다. 근무표는 휴게를 뺀 시간으로 계산합니다."}}, {"@type": "Question", "name": "야간 근무 수당은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "오후 10시부터 오전 6시 사이에 일한 시간은 상시 5명 이상 사업장이면 통상임금의 50% 이상을 더 줍니다. 근무표의 야간 시간에 시급의 절반을 곱하면 더 줄 금액을 가늠할 수 있습니다."}}]}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+h1,h2,h3,.verdict{word-break:keep-all}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+textarea{font:inherit;width:100%;border:1px solid #B8C6D3;border-radius:10px;padding:10px;min-height:220px;color:var(--ink);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.kpi div{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--sub)}
+.alert{background:#FFF7ED;border:1px solid #FED7AA;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.row2,.row3{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}
+.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:10px 0;border-bottom:1px solid var(--line);position:relative}
+.items td{border:0;padding:0}.items td:first-child{grid-column:1/-1;padding-right:42px}.items td.dc{position:absolute;right:0;top:10px}
+.items td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub);font-weight:700}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft,#shop,#nexthomes{display:none!important}}
+</style>
+<style>
+.rost{font-size:13px;border-collapse:collapse}.rost th,.rost td{padding:4px 3px;text-align:center;border:1px solid var(--line);white-space:nowrap}.rost td:first-child,.rost th:first-child{text-align:left;position:sticky;left:0;background:#fff;z-index:1}
+.rost .we{background:#F8FAFC}.c0{background:#DCFCE7}.c1{background:#DBEAFE}.c2{background:#EDE9FE}.c3{background:#FEF3C7}.c4{background:#FCE7F3}.gap{background:#FFEDD5;color:var(--red);font-weight:800}
+textarea.out{min-height:150px;font-size:15px}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="/shift/mark.svg?v=1" alt="근무표 도우미 마크" width="40" height="40"><span><b>근무표 도우미</b><small>SHIFT BOARD</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 근무표 만들기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>교대 근무표 짜기와<br>대타 구하기를 한 번에</h1>
+  <p>직원 명단과 교대별 시간·필요 인원만 넣으면 4주치 근무표를 자동으로 짭니다. 주 휴무, 근무 사이 휴식, 주 52시간을 지키는지 점검하고, 갑자기 빠진 사람이 생기면 대신 들어갈 수 있는 사람과 요청 문자를 바로 보여 드립니다.</p>
+  <a class="btn" href="#tool">무료로 근무표 만들기 →</a><a class="btn ghost" href="#shop">매달 근무표 받아 보기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 내용은 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 4주 교대 근무표</h2>
+  <p class="lead">예시로 직원 9명, 3교대가 들어 있습니다. 우리 가게·공장 내용으로 바꾸면 근무표가 바로 다시 짜집니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <div class="row3">
+        <div><label class="f" for="d0">시작일(월요일 기준)</label><input id="d0" type="date"></div>
+        <div><label class="f" for="mx">1인 주 최대 근무일</label><input id="mx" inputmode="numeric" value="5"></div>
+        <div><label class="f" for="rest">근무 사이 최소 휴식(시간)</label><input id="rest" inputmode="numeric" value="11"></div>
+      </div>
+      <label class="f" for="staff">직원 명단(한 줄에 한 명)</label>
+      <textarea id="staff" style="min-height:150px"></textarea>
+      <div class="scroll"><table class="items" aria-label="교대 시간과 필요 인원" style="margin-top:10px">
+        <thead><tr><th>교대 이름</th><th>시작</th><th>끝</th><th class="num">휴게(분)</th><th class="num">필요 인원</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <button class="add" id="addRow" type="button">+ 교대 추가</button> <button class="add" id="rs" type="button">예시로 되돌리기</button>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpi" id="kpi"></div>
+      <div id="alerts"></div>
+      <div class="scroll"><table aria-label="직원별 근무 시간"><thead><tr><th>직원</th><th class="num">4주 근무</th><th class="num">주 최대</th><th class="num">야간</th><th>상태</th></tr></thead><tbody id="sum"></tbody></table></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">근무표 내려받기(CSV)</button> <button class="add" id="pp" type="button">인쇄·PDF 저장</button></p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px"><b>4주 근무표</b> <span class="note" id="legend"></span>
+    <div class="scroll" style="margin-top:8px"><table class="rost" id="rost" aria-label="4주 근무표"></table></div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <b>갑자기 빠진 사람 대타 찾기</b>
+    <div class="row3" style="margin-top:10px">
+      <div><label class="f" for="sd">날짜</label><select id="sd"></select></div>
+      <div><label class="f" for="sp">빠지는 사람</label><select id="sp"></select></div>
+      <div><label class="f" for="cn">연락처(문자에 넣을 번호)</label><input id="cn" value="010-0000-0000"></div>
+    </div>
+    <div id="sub"></div>
+    <textarea class="out" id="msg" aria-label="대타 요청 문자"></textarea>
+    <p><button class="add" id="cp" type="button">문안 복사</button></p>
+    <p class="note">5명 이상 사업장은 연장근로를 포함해 주 52시간을 넘길 수 없고, 오후 10시부터 오전 6시 사이 야간근로에는 통상임금의 50% 이상을 더 줘야 합니다. 휴게는 4시간 일하면 30분 이상, 8시간이면 1시간 이상을 근무 중에 줍니다. 근무 사이 휴식 시간은 피로를 줄이기 위해 이 도구가 지키는 규칙이며 바꿀 수 있습니다.</p>
+  </div>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid3"><div class="card"><b>1. 직원·교대 넣기</b><p class="note">직원 이름을 한 줄에 한 명씩 넣고, 교대마다 시작·끝 시각과 휴게, 필요 인원을 넣습니다.</p></div><div class="card"><b>2. 근무표 확인</b><p class="note">4주 근무표와 직원별 근무 시간이 바로 나옵니다. 빈자리·52시간 초과·휴무 없음 표시를 먼저 고치세요.</p></div><div class="card"><b>3. 대타 찾기</b><p class="note">빠지는 날과 사람을 고르면 휴식과 52시간을 지키며 들어갈 수 있는 사람과 요청 문자가 나옵니다.</p></div></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 근무표는 계속 무료입니다. 매달 근무표를 대신 짜거나 교대 방식을 바꾸고 싶을 때 아래 상품을 쓰세요.</p>
+  <div class="prod"><div class="card free"><h3>무료 4주 근무표 만들기</h3><div class="price">0원</div><p class="note">이 페이지의 4주 자동 근무표 · 주 52시간·휴무·야간 점검 · 대타 후보와 요청 문자 · CSV 내려받기</p><a class="btn" href="#tool">지금 쓰기</a></div><div class="card"><h3>근무표 월 작성권</h3><div class="price">11,000원 <small>/ 월(부가세 포함)</small></div><p class="note">다음 달 휴가·요청 근무일을 보내 주시면 같은 규칙으로 한 달 근무표를 짜서 엑셀과 인쇄용 PDF로 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#SHIFT-MONTH">신청하기</a></div><div class="card"><h3>교대 근무 점검 보고서</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">최근 근무표를 받아 주 근무 시간, 야간·휴일 근무, 휴게·휴무, 한쪽으로 몰린 근무를 점검한 보고서(PDF·엑셀)를 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#SHIFT-REPORT">신청하기</a></div></div><div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">교대제 개편 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">2교대·3교대·4조 2교대 등 바꿀 수 있는 방식을 비교하고, 필요 인원과 바꾸는 순서, 직원 안내 문안을 날짜별 실행표로 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#SHIFT-PLAN">신청하기</a></div>
+  <p class="note">노무 대리와 직업소개·인력 알선은 하지 않습니다. 근무표 점검은 입력한 내용에 따른 참고용이며 법률 자문이 아닙니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 내용이 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다.</p></details><details><summary>근무표는 어떤 규칙으로 짜나요?</summary><p>날마다 이른 교대부터 그 주 근무 시간이 적은 사람을 먼저 넣습니다. 1인 주 최대 근무일과 근무 사이 최소 휴식 시간을 넘기지 않으며, 사람이 모자라면 빈자리로 표시합니다.</p></details><details><summary>주 52시간은 누구에게 적용되나요?</summary><p>상시 5명 이상 사업장은 1주 법정 근로 40시간에 연장근로 12시간까지, 합쳐서 52시간을 넘길 수 없습니다. 근무표는 휴게를 뺀 시간으로 계산합니다.</p></details><details><summary>야간 근무 수당은 어떻게 계산하나요?</summary><p>오후 10시부터 오전 6시 사이에 일한 시간은 상시 5명 이상 사업장이면 통상임금의 50% 이상을 더 줍니다. 근무표의 야간 시간에 시급의 절반을 곱하면 더 줄 금액을 가늠할 수 있습니다.</p></details>
+</div></section>
+
+<section class="s" id="nexthomes"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/insa/">인사도움</a> — 임금명세서·주휴·연차 계산</li><li><a href="https://www.gipax.kr/ewa/">급여 미리 받기 도움</a> — 이미 일한 만큼 급여를 먼저 주는 제도 만들기</li><li><a href="https://www.gipax.kr/hire/">채용 공고 도움</a> — 모자라는 사람을 뽑는 공고 점검</li><li><a href="https://www.gipax.kr/workcare/">일하며 돌봄</a> — 돌봄 때문에 근무 시간을 바꿔야 하는 직원 돕기</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  근무표 도우미 SHIFT BOARD · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/">중소기업 지원 포털 100개 분야 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var D=document,$=function(i){return D.getElementById(i)};
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v==null?'':v).replace(/[^0-9.\-]/g,'');var x=parseFloat(v);return isNaN(x)?0:x};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function drop(k){try{localStorage.removeItem(k)}catch(e){}}
+  function csv(name,L){var b=new Blob(['\ufeff'+L.map(function(r){return r.map(function(c){c=String(c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download=name;D.body.appendChild(a);a.click();a.remove()}
+  function copyText(id,btn){var t=$(id);t.select();var done=function(){btn.textContent='복사했습니다';setTimeout(function(){btn.textContent='문안 복사'},1500)};try{navigator.clipboard.writeText(t.value).then(done,function(){D.execCommand('copy');done()})}catch(e){try{D.execCommand('copy');done()}catch(x){}}}
+  function fmtMoney(e){if(e.target.classList.contains('m')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}}
+
+
+
+  var KEY='gip-shift-v1',CLS=['c0','c1','c2','c3','c4'];
+  var DEFS='직원1\n직원2\n직원3\n직원4\n직원5\n직원6\n직원7\n직원8\n직원9';
+  var DEFR=[['주간','07:00','15:00',60,2],['오후','15:00','23:00',60,2],['야간','23:00','07:00',60,1]];
+  var WD=['월','화','수','목','금','토','일'];
+  function tm(v){var m=/^(\d{1,2}):(\d{2})$/.exec(String(v||'').trim());return m?(+m[1])*60+(+m[2]):null}
+  function monday(d){d=new Date(d);var k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);d.setHours(0,0,0,0);return d}
+  function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  function dd(i){var d=new Date(window.__d0);d.setDate(d.getDate()+i);return d}
+  function md(i){var d=dd(i);return (d.getMonth()+1)+'/'+d.getDate()+'('+WD[i%7]+')'}
+  function addRow(r){
+    var tr=D.createElement('tr');
+    tr.innerHTML='<td data-l="교대 이름"><input class="nm" aria-label="교대 이름" value="'+esc(r[0])+'"></td><td data-l="시작"><input class="a" aria-label="시작 시각" value="'+esc(r[1])+'" placeholder="07:00"></td><td data-l="끝"><input class="b" aria-label="끝 시각" value="'+esc(r[2])+'" placeholder="15:00"></td>'+
+      '<td data-l="휴게(분)"><input class="br" aria-label="휴게 분" inputmode="numeric" value="'+esc(r[3])+'" style="text-align:right"></td><td data-l="필요 인원"><input class="n" aria-label="필요 인원" inputmode="numeric" value="'+esc(r[4])+'" style="text-align:right"></td><td class="dc"><button class="del" type="button" aria-label="교대 삭제">×</button></td>';
+    $('rows').appendChild(tr);
+  }
+  function shifts(){var S=[];[].forEach.call(D.querySelectorAll('#rows tr'),function(tr,i){var q=function(c){return tr.querySelector(c).value};var a=tm(q('.a')),b=tm(q('.b'));if(a==null||b==null)return;if(b<=a)b+=1440;var br=num(q('.br')),n=Math.max(0,Math.min(20,Math.round(num(q('.n')))));
+    var night=0;for(var k=-1;k<=1;k++){var s0=k*1440+1320,s1=s0+480;night+=Math.max(0,Math.min(b,s1)-Math.max(a,s0))}
+    S.push({k:i,nm:q('.nm')||('교대'+(i+1)),a0:q('.a'),b0:q('.b'),a:a,b:b,h:Math.max(0,(b-a-br))/60,night:night/60,n:n})});return S}
+  function staff(){return $('staff').value.split('\n').map(function(s){return s.trim()}).filter(Boolean).slice(0,60)}
+  function build(){
+    var P=staff(),S=shifts(),mx=Math.max(1,Math.min(7,Math.round(num($('mx').value))||5)),rest=num($('rest').value)*60,N=P.length;
+    var G=P.map(function(){return new Array(28).fill(-1)}),last=P.map(function(){return -1e9}),wh=P.map(function(){return [0,0,0,0]}),wd=P.map(function(){return [0,0,0,0]}),tot=P.map(function(){return 0}),nt=P.map(function(){return 0}),gaps=[];
+    var order=S.slice().sort(function(x,y){return x.a-y.a});
+    for(var d=0;d<28;d++){var w=Math.floor(d/7);
+      order.forEach(function(s){
+        var c=[];for(var p=0;p<N;p++){if(G[p][d]>=0||wd[p][w]>=mx)continue;if(d*1440+s.a-last[p]<rest)continue;c.push(p)}
+        c.sort(function(x,y){return (wh[x][w]-wh[y][w])||(tot[x]-tot[y])||(((x-d)%N+N)%N-((y-d)%N+N)%N)});
+        var take=c.slice(0,s.n);take.forEach(function(p){G[p][d]=s.k;last[p]=d*1440+s.b;wh[p][w]+=s.h;wd[p][w]++;tot[p]+=s.h;nt[p]+=s.night});
+        if(take.length<s.n)gaps.push({d:d,s:s,miss:s.n-take.length});
+      })}
+    var off=P.map(function(p,i){return Math.min.apply(null,wd[i].map(function(x){return 7-x}))});
+    return {P:P,S:S,G:G,wh:wh,wd:wd,tot:tot,nt:nt,gaps:gaps,off:off,mx:mx,rest:rest};
+  }
+  function sk(c,k){for(var i=0;i<c.S.length;i++)if(c.S[i].k===k)return c.S[i];return null}
+  function subs(c,d,p){
+    var k=c.G[p]?c.G[p][d]:-1;if(k<0)return {s:null,L:[]};var s=sk(c,k),w=Math.floor(d/7),L=[];
+    c.P.forEach(function(nm,q){if(q===p||c.G[q][d]>=0)return;
+      var ok=true;for(var x=Math.max(0,d-1);x<=Math.min(27,d+1);x++){var kk=c.G[q][x];if(kk<0||x===d)continue;var t=sk(c,kk);if(x<d&&d*1440+s.a-(x*1440+t.b)<c.rest)ok=false;if(x>d&&x*1440+t.a-(d*1440+s.b)<c.rest)ok=false}
+      if(!ok)return;var nh=c.wh[q][w]+s.h;if(nh>52||c.wd[q][w]>=6)return;L.push({nm:nm,h:nh,days:c.wd[q][w]+1})});
+    L.sort(function(a,b){return a.h-b.h});return {s:s,L:L};
+  }
+  function render(){
+    window.__d0=monday($('d0').value||new Date());var c=build();window.__shift=c;
+    var need=c.S.reduce(function(a,s){return a+s.n},0)*28,miss=c.gaps.reduce(function(a,g){return a+g.miss},0),over=c.P.filter(function(p,i){return Math.max.apply(null,c.wh[i])>52}).length,noOff=c.P.filter(function(p,i){return c.off[i]<1}).length,ntot=c.nt.reduce(function(a,b){return a+b},0);
+    $('verdict').textContent=!c.P.length?'직원 명단을 넣어 주세요':miss?'4주 동안 빈자리 '+miss+'칸 — 사람이 모자랍니다':'4주 근무표 완성 — 빈자리 없음';
+    $('vsub').textContent=miss?'첫 빈자리: '+md(c.gaps[0].d)+' '+c.gaps[0].s.nm+'. 직원을 늘리거나, 주 최대 근무일·필요 인원을 다시 확인하세요.':'모든 교대에 필요한 인원이 들어갔습니다. 직원별 주 근무 시간과 휴무를 아래에서 확인하세요.';
+    $('kpi').innerHTML='<div><span>4주 필요한 칸</span><b>'+need+'칸</b></div><div><span>빈자리</span><b>'+miss+'칸</b></div><div><span>주 52시간 넘는 사람</span><b>'+over+'명</b></div><div><span>4주 야간 근무 합계</span><b>'+Math.round(ntot)+'시간</b></div>';
+    var al='';if(over)al+='<div class="alert">주 52시간을 넘는 직원이 있습니다. 5명 이상 사업장이면 법 위반이 될 수 있으니 교대를 다시 나누세요.</div>';
+    if(noOff)al+='<div class="alert">한 주에 쉬는 날이 하루도 없는 직원이 있습니다. 1주에 평균 1회 이상 유급휴일을 줘야 합니다.</div>';
+    if(c.S.some(function(s){return s.h>=4&&(s.b-s.a-s.h*60)<30||s.h>=8&&(s.b-s.a-s.h*60)<60}))al+='<div class="alert">휴게 시간이 짧은 교대가 있습니다. 4시간 근무에 30분, 8시간 근무에 1시간 이상 휴게를 넣으세요.</div>';
+    $('alerts').innerHTML=al;
+    $('sum').innerHTML=c.P.map(function(p,i){var m=Math.max.apply(null,c.wh[i]);return '<tr><td>'+esc(p)+'</td><td class="num">'+Math.round(c.tot[i]*10)/10+'시간</td><td class="num">'+Math.round(m*10)/10+'시간</td><td class="num">'+Math.round(c.nt[i]*10)/10+'시간</td><td>'+(m>52?'<span class="badge bad">52시간 초과</span>':c.off[i]<1?'<span class="badge bad">휴무 없음</span>':m>40?'<span class="badge warn">연장 있음</span>':'<span class="badge ok">좋음</span>')+'</td></tr>'}).join('');
+    var h='<tr><th>직원</th>';for(var d=0;d<28;d++)h+='<th class="'+(d%7>4?'we':'')+'">'+md(d)+'</th>';h+='</tr>';
+    c.P.forEach(function(p,i){h+='<tr><td>'+esc(p)+'</td>';for(var d=0;d<28;d++){var k=c.G[i][d],s=k>=0?sk(c,k):null;h+='<td class="'+(s?CLS[c.S.indexOf(s)%5]:(d%7>4?'we':''))+'">'+(s?esc(s.nm.slice(0,2)):'휴')+'</td>'}h+='</tr>'});
+    if(c.gaps.length){h+='<tr><td class="gap">빈자리</td>';for(var d2=0;d2<28;d2++){var g=c.gaps.filter(function(x){return x.d===d2}).reduce(function(a,x){return a+x.miss},0);h+='<td class="'+(g?'gap':'')+'">'+(g||'')+'</td>'}h+='</tr>'}
+    $('rost').innerHTML=h;
+    $('legend').textContent=c.S.map(function(s){return s.nm+' '+s.a0+'~'+s.b0}).join(' · ')+' · 휴 = 쉬는 날';
+    var sd=$('sd').value,sp=$('sp').value;
+    $('sd').innerHTML=Array.apply(null,{length:28}).map(function(x,i){return '<option value="'+i+'">'+md(i)+'</option>'}).join('');
+    var di=sd!==''&&+sd<28?+sd:0;$('sd').value=di;
+    var on=c.P.map(function(p,i){return i}).filter(function(i){return c.G[i][di]>=0});
+    $('sp').innerHTML=on.map(function(i){return '<option value="'+i+'">'+esc(c.P[i])+' ('+esc(sk(c,c.G[i][di]).nm)+')</option>'}).join('');
+    if(sp!==''&&on.indexOf(+sp)>=0)$('sp').value=sp;
+    var pi=on.length?+$('sp').value:-1,r=pi>=0?subs(c,di,pi):{s:null,L:[]};
+    $('sub').innerHTML=!r.s?'<p class="note">이날 근무하는 사람이 없습니다.</p>':r.L.length?'<p><b>대신 들어갈 수 있는 사람</b> (그 주 근무 시간이 적은 순)</p><ol>'+r.L.slice(0,5).map(function(x){return '<li>'+esc(x.nm)+' — 들어가면 그 주 '+Math.round(x.h*10)/10+'시간, '+x.days+'일 근무</li>'}).join('')+'</ol>':'<div class="alert">근무 사이 휴식과 주 52시간을 지키면서 들어갈 수 있는 사람이 없습니다. 교대를 나누거나 단기 인력을 알아보세요.</div>';
+    if(r.s&&!$('msg').dataset.touched)$('msg').value='[대타 요청] '+md(di)+' '+r.s.nm+' '+r.s.a0+'~'+r.s.b0+' 근무를 대신해 주실 분을 찾습니다.\n'+(r.L.length?'가능하신 분: '+r.L.slice(0,3).map(function(x){return x.nm}).join(', ')+'\n':'')+'가능하시면 '+$('cn').value+' 로 답장 부탁드립니다. 연장·야간 근무 수당은 규정대로 드립니다.';
+    save(KEY,{d0:$('d0').value,mx:$('mx').value,rest:$('rest').value,staff:$('staff').value,rows:[].map.call(D.querySelectorAll('#rows tr'),function(tr){return ['.nm','.a','.b','.br','.n'].map(function(q){return tr.querySelector(q).value})})});
+  }
+  function fill(st){$('staff').value=st?st.staff:DEFS;$('mx').value=st?st.mx:5;$('rest').value=st?st.rest:11;$('rows').innerHTML='';(st?st.rows:DEFR).forEach(addRow)}
+  function init(){
+    var st=load(KEY);$('d0').value=ymd(monday(st&&st.d0?st.d0:new Date()));fill(st&&st.rows?st:null);
+    D.addEventListener('input',function(e){if(e.target.id==='msg'){e.target.dataset.touched=1;return}if(e.target.id!=='sd'&&e.target.id!=='sp')delete $('msg').dataset.touched;render()});
+    D.addEventListener('change',function(e){if(e.target.id==='msg')return;if(e.target.id==='sd'||e.target.id==='sp')delete $('msg').dataset.touched;render()});
+    D.addEventListener('click',function(e){if(e.target.classList.contains('del')){e.target.closest('tr').remove();render()}});
+    $('addRow').onclick=function(){addRow(['새 교대','09:00','18:00',60,1]);render()};
+    $('rs').onclick=function(){drop(KEY);fill(null);delete $('msg').dataset.touched;render()};
+    $('pp').onclick=function(){window.print()};
+    $('cp').onclick=function(){copyText('msg',this)};
+    $('dl').onclick=function(){var c=window.__shift,h=['직원'];for(var d=0;d<28;d++)h.push(ymd(dd(d)));var L=[h];c.P.forEach(function(p,i){L.push([p].concat(c.G[i].map(function(k){return k>=0?sk(c,k).nm:'휴무'})))});csv('4주_근무표_'+ymd(window.__d0)+'.csv',L)};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>

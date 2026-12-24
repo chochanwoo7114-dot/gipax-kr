@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>급여 미리 받기 도움 — 이미 일한 만큼 급여를 먼저 주는 회사 제도를 만듭니다 | GIP</title><link rel="icon" type="image/svg+xml" href="/ewa/mark.svg?v=1"><link rel="icon" type="image/png" sizes="192x192" href="/ewa/mark-192.png?v=1"><link rel="apple-touch-icon" href="/ewa/mark-192.png?v=1">
+<link rel="manifest" href="/ewa/app.webmanifest"><meta name="theme-color" content="#0F2A4A">
+<meta name="description" content="직원이 급한 돈 때문에 그만두지 않도록, 이미 일한 만큼의 임금 일부를 급여일 전에 먼저 주는 회사 내부 제도를 설계하는 무료 계산기와 서식 만들기. 월급·근무일·한도를 넣으면 먼저 줄 수 있는 금액과 급여일 정산액, 회사가 미리 준비할 돈, 신청서·운영 규정 초안이 바로 나옵니다.">
+<link rel="canonical" href="https://www.gipax.kr/ewa/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="급여 미리 받기 도움 — 이미 일한 만큼 먼저 주는 제도">
+<meta property="og:description" content="월급·근무일·한도만 넣으면 먼저 줄 수 있는 금액과 정산액, 신청서·운영 규정 초안이 나옵니다. 입력한 내용은 브라우저 밖으로 나가지 않습니다.">
+<meta property="og:image" content="https://www.gipax.kr/ewa/og.png?v=1">
+<meta property="og:url" content="https://www.gipax.kr/ewa/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "급여 미리 받기 도움 PAY EARLY", "url": "https://www.gipax.kr/ewa/", "applicationCategory": "BusinessApplication", "inLanguage": "ko", "description": "직원이 급한 돈 때문에 그만두지 않도록, 이미 일한 만큼의 임금 일부를 급여일 전에 먼저 주는 회사 내부 제도를 설계하는 무료 계산기와 서식 만들기. 월급·근무일·한도를 넣으면 먼저 줄 수 있는 금액과 급여일 정산액, 회사가 미리 준비할 돈, 신청서·운영 규정 초안이 바로 나옵니다.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "provider": {"@type": "Organization", "name": "GIP-QUANTUM · 국회일보사", "telephone": "02-783-3114"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "입력한 내용이 어디에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다."}}, {"@type": "Question", "name": "직원에게 돈을 빌려주는 것과 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "이 제도는 직원이 이미 일한 만큼의 임금을 급여일보다 일찍 주는 것입니다. 일하지 않은 기간의 돈을 빌려주는 것이 아니므로 이자나 수수료를 받지 않고, 급여일에 먼저 준 금액을 뺀 나머지를 지급합니다."}}, {"@type": "Question", "name": "법으로 꼭 줘야 하는 경우도 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "근로기준법 제45조는 출산·질병·재해 등 비상한 경우의 비용에 쓰려고 직원이 청구하면 급여일 전이라도 이미 일한 만큼의 임금을 주도록 정하고 있습니다. 이때는 회사가 정한 한도와 관계없이 지급해야 합니다."}}, {"@type": "Question", "name": "세금과 4대 보험은 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "먼저 준 금액도 그달 임금의 일부이므로 세금과 4대 보험료는 정기 급여일에 그달 임금 전체를 기준으로 원래대로 계산합니다. 회사 급여 처리 방식에 맞게 담당 세무사와 확인하세요."}}]}</script>
+<style>
+:root{--ink:#0F2A4A;--teal:#0E8A7E;--teal2:#14B8A6;--red:#C2410C;--amb:#B45309;--bg:#F5F8FA;--line:#D7E0E8;--sub:#475569}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+a{color:var(--teal)}
+header.top{background:#fff;border-bottom:1px solid var(--line)}
+header.top .w{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:21px;letter-spacing:-.02em}.brand small{display:block;font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.1em}
+header.top nav{margin-left:auto;display:flex;gap:14px;font-size:15px;font-weight:600}header.top nav a{color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(135deg,#0F2A4A,#134E5E);color:#fff}
+.hero .w{max-width:1120px;margin:0 auto;padding:44px 16px 40px}
+.kick{display:inline-block;background:rgba(20,184,166,.2);color:#99F6E4;border:1px solid rgba(153,246,228,.4);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.02em}
+.hero p{font-size:18px;max-width:720px;margin:0 0 18px;color:#E2E8F0}
+.btn{display:inline-block;background:var(--teal2);color:#06232A;font-weight:800;border-radius:12px;padding:13px 20px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);margin-left:8px}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+section.s{padding:36px 0}
+h2{font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.lead{color:var(--sub);margin:0 0 18px}
+h1,h2,h3,.verdict{word-break:keep-all}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}header.top nav{display:none}.btn.ghost{margin:10px 0 0}}
+label.f{display:block;font-weight:700;font-size:15px;margin:0 0 6px}
+input,select{font:inherit;border:1px solid #B8C6D3;border-radius:10px;padding:9px 10px;width:100%;background:#fff;color:var(--ink)}
+textarea{font:inherit;width:100%;border:1px solid #B8C6D3;border-radius:10px;padding:10px;min-height:220px;color:var(--ink);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:middle}
+th{font-size:13px;color:var(--sub);font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items td input,.items td select{padding:7px 8px;font-size:15px}
+.del{border:0;background:#F1F5F9;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--sub)}
+.add{border:1px dashed #94A3B8;background:#fff;border-radius:10px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:10px}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.ok{background:#DCFCE7;color:#166534}.warn{background:#FEF3C7;color:#92400E}.bad{background:#FFEDD5;color:var(--red)}
+.verdict{font-size:20px;font-weight:800;margin:0 0 6px}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.kpi div{background:#F1F5F9;border-radius:12px;padding:10px 12px}.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.kpi span{font-size:13px;color:var(--sub)}
+.alert{background:#FFF7ED;border:1px solid #FED7AA;border-radius:12px;padding:10px 12px;font-size:15px;margin:10px 0}
+.next ol{margin:8px 0 0;padding-left:20px}.next li{margin:6px 0}
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.prod{grid-template-columns:1fr}}
+.prod .card h3{margin:0 0 6px;font-size:19px}.price{font-size:24px;font-weight:800;margin:6px 0}.price small{font-size:13px;color:var(--sub);font-weight:600}
+.free{border:2px solid var(--teal2)}
+.note{font-size:14px;color:var(--sub)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:700;cursor:pointer}
+footer.ft{border-top:1px solid var(--line);background:#fff;margin-top:20px}
+footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
+@media(max-width:600px){.row2,.row3{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}
+.items thead{display:none}.items tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;padding:10px 0;border-bottom:1px solid var(--line);position:relative}
+.items td{border:0;padding:0}.items td:first-child{grid-column:1/-1;padding-right:42px}.items td.dc{position:absolute;right:0;top:10px}
+.items td[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--sub);font-weight:700}}
+@media print{header.top,.hero .btn,.items .del,.add,#gip-qm,#gcd-bottom,#gip-go,footer.ft,#shop,#nexthomes{display:none!important}}
+</style>
+<style>
+textarea.out{min-height:240px;font-size:15px;line-height:1.6}
+.chk label{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:15px}.chk input{width:auto;margin-top:5px}
+.tag{font-size:12px;font-weight:800;color:var(--sub)}
+</style>
+<script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="brand" href="./"><img src="/ewa/mark.svg?v=1" alt="급여 미리 받기 도움 마크" width="40" height="40"><span><b>급여 미리 받기 도움</b><small>PAY EARLY</small></span></a>
+  <nav aria-label="주 메뉴"><a href="#tool">무료 제도 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
+</div></header>
+
+<div class="hero"><div class="w">
+  <span class="kick">무료 상품 · 가입 없이 바로</span>
+  <h1>직원이 급전 때문에<br>그만두지 않게</h1>
+  <p>급여일까지 버티기 힘든 직원에게 이미 일한 만큼의 임금 일부를 먼저 주는 회사 내부 제도를 만들어 보세요. 대출이 아니라 일한 대가를 일찍 주는 것이라 이자도 수수료도 없습니다. 한도와 정산 금액, 회사가 미리 준비할 돈을 계산하고 신청서와 운영 규정 초안을 바로 만들어 드립니다.</p>
+  <a class="btn" href="#tool">무료로 제도 계산하기 →</a><a class="btn ghost" href="#shop">규정·서식 묶음 받기</a>
+  <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 내용은 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
+</div></div>
+
+<main>
+<section class="s" id="tool"><div class="w">
+  <h2>무료 급여 미리 받기 제도 계산기·서식 만들기</h2>
+  <p class="lead">예시 숫자가 들어 있습니다. 우리 회사 숫자로 바꾸면 금액과 서식이 바로 바뀝니다.</p>
+  <div class="grid2">
+    <div class="card">
+      <b>직원 한 명 기준</b>
+      <div class="row2" style="margin-top:8px">
+        <div><label class="f" for="pay">월급(세전, 원)</label><input id="pay" class="m" inputmode="numeric" value="2,800,000"></div>
+        <div><label class="f" for="pd">정기 급여일(매월 며칠)</label><input id="pd" inputmode="numeric" value="10"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="wd">이번 달 이미 일한 날</label><input id="wd" inputmode="numeric" value="12"></div>
+        <div><label class="f" for="sd">이번 달 일하기로 한 날(소정근로일)</label><input id="sd" inputmode="numeric" value="22"></div>
+      </div>
+      <div class="row2">
+        <div><label class="f" for="want">신청하려는 금액(원)</label><input id="want" class="m" inputmode="numeric" value="500,000"></div>
+        <div><label class="f" for="got">이번 달 이미 먼저 받은 금액(원)</label><input id="got" class="m" inputmode="numeric" value="0"></div>
+      </div>
+      <b style="display:block;margin-top:6px">회사 규칙</b>
+      <div class="row3" style="margin-top:8px">
+        <div><label class="f" for="rt">한도(일한 임금의 %)</label><input id="rt" inputmode="numeric" value="50"></div>
+        <div><label class="f" for="ct">월 신청 횟수</label><input id="ct" inputmode="numeric" value="2"></div>
+        <div><label class="f" for="mn">1회 최소 금액(원)</label><input id="mn" class="m" inputmode="numeric" value="100,000"></div>
+      </div>
+      <div class="row3">
+        <div><label class="f" for="co">회사 이름</label><input id="co" value="○○산업"></div>
+        <div><label class="f" for="n">직원 수</label><input id="n" inputmode="numeric" value="20"></div>
+        <div><label class="f" for="use">쓸 것 같은 직원 비율(%)</label><input id="use" inputmode="numeric" value="30"></div>
+      </div>
+    </div>
+    <div class="card" aria-live="polite">
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="vsub"></p>
+      <div class="kpi" id="kpi"></div>
+      <div id="alerts"></div>
+      <div class="scroll"><table aria-label="급여일 정산"><tbody id="calc"></tbody></table></div>
+      <p style="margin-top:12px"><button class="add" id="dl" type="button">계산표 내려받기(CSV)</button> <button class="add" id="pp" type="button">인쇄·PDF 저장</button> <button class="add" id="rs" type="button">예시로 되돌리기</button></p>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:18px">
+    <div class="card"><b>직원 신청서</b> <span class="tag">위 숫자로 자동 작성 · 고쳐 써도 됩니다</span>
+      <textarea class="out" id="form" aria-label="급여 미리 받기 신청서"></textarea>
+      <p><button class="add" id="cp1" type="button">문안 복사</button></p></div>
+    <div class="card"><b>회사 운영 규정 초안</b> <span class="tag">취업규칙에 넣기 전 직원 의견을 들어 주세요</span>
+      <textarea class="out" id="rule" aria-label="운영 규정 초안"></textarea>
+      <p><button class="add" id="cp2" type="button">문안 복사</button></p></div>
+  </div>
+  <p class="note">근로기준법 제45조에 따라 직원이 출산·질병·재해나 혼인·사망, 부득이한 사유로 1주 이상 귀향하는 등 비상한 경우의 비용에 쓰려고 청구하면, 회사는 급여일 전이라도 이미 일한 만큼의 임금을 줘야 합니다. 이 경우에는 회사가 정한 한도와 관계없이 지급해야 합니다. 이 도구는 제도 설계를 돕는 참고용이며, 세금·4대 보험 처리와 규정 효력은 노무·세무 전문가에게 확인하세요.</p>
+</div></section>
+
+<section class="s" id="how" style="background:#fff"><div class="w">
+  <h2>쓰는 법 3단계</h2>
+  <div class="grid3"><div class="card"><b>1. 회사 규칙 정하기</b><p class="note">먼저 줄 수 있는 한도(일한 임금의 몇 %), 월 신청 횟수, 1회 최소 금액을 정합니다. 처음에는 50%, 월 2회로 시작해 보세요.</p></div><div class="card"><b>2. 직원 금액 확인</b><p class="note">직원의 월급과 이번 달 일한 날을 넣으면 먼저 받을 수 있는 금액과 급여일 정산 금액이 바로 나옵니다.</p></div><div class="card"><b>3. 서식으로 운영</b><p class="note">신청서와 운영 규정 초안을 복사해 고쳐 쓰고, 직원 의견을 들은 뒤 시행합니다. 임금명세서에 먼저 준 금액을 꼭 적으세요.</p></div></div>
+</div></section>
+
+<section class="s" id="shop"><div class="w">
+  <h2>더 편하게 쓰는 상품</h2>
+  <p class="lead">무료 계산기는 계속 무료입니다. 서식을 회사에 맞춰 받거나 도입 순서를 정리하고 싶을 때 아래 상품을 쓰세요.</p>
+  <div class="prod"><div class="card free"><h3>무료 급여 미리 받기 계산기</h3><div class="price">0원</div><p class="note">이 페이지의 한도·정산 계산 · 회사 준비 자금 · 신청서·운영 규정 초안 · CSV 내려받기</p><a class="btn" href="#tool">지금 쓰기</a></div><div class="card"><h3>급여 미리 받기 월 정산 점검권</h3><div class="price">11,000원 <small>/ 월(부가세 포함)</small></div><p class="note">매달 먼저 지급한 내역과 급여 자료를 보내 주시면 한도·정산 금액과 임금명세서 기재가 맞는지 점검해 메일로 보내 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#EWA-MONTH">신청하기</a></div><div class="card"><h3>운영 규정·신청서·안내문 서식 묶음</h3><div class="price">33,000원 <small>(부가세 포함)</small></div><p class="note">회사 규칙에 맞춘 운영 규정, 신청서, 직원 안내문, 정산 대장(엑셀)을 한글·워드 파일로 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#EWA-RULE">신청하기</a></div></div><div class="card" style="margin-top:16px"><h3 style="margin:0 0 6px">급여 미리 받기 도입 실행표 — 54,890원(부가세 포함)</h3><p class="note" style="margin:0 0 10px">직원 의견 듣기, 한도 정하기, 자금 준비, 첫 달 시범 운영, 정산 점검까지 날짜별 도입 실행표와 직원 설명 문안을 만들어 드립니다.</p><a class="btn" href="https://www.gipax.kr/pay/#EWA-PLAN">신청하기</a></div>
+  <p class="note">대출·금전 중개와 노무·세무 대리는 하지 않습니다. 이 제도는 회사가 직원에게 이미 일한 임금을 먼저 주는 것이며, 계산은 입력한 숫자에 따른 참고용입니다.</p>
+</div></section>
+
+<section class="s" id="faq" style="background:#fff"><div class="w">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>입력한 내용이 어디에 저장되나요?</summary><p>이 브라우저 안(로컬 저장소)에만 저장됩니다. 서버로 보내지 않으며, 다른 컴퓨터에서는 보이지 않습니다.</p></details><details><summary>직원에게 돈을 빌려주는 것과 무엇이 다른가요?</summary><p>이 제도는 직원이 이미 일한 만큼의 임금을 급여일보다 일찍 주는 것입니다. 일하지 않은 기간의 돈을 빌려주는 것이 아니므로 이자나 수수료를 받지 않고, 급여일에 먼저 준 금액을 뺀 나머지를 지급합니다.</p></details><details><summary>법으로 꼭 줘야 하는 경우도 있나요?</summary><p>근로기준법 제45조는 출산·질병·재해 등 비상한 경우의 비용에 쓰려고 직원이 청구하면 급여일 전이라도 이미 일한 만큼의 임금을 주도록 정하고 있습니다. 이때는 회사가 정한 한도와 관계없이 지급해야 합니다.</p></details><details><summary>세금과 4대 보험은 어떻게 하나요?</summary><p>먼저 준 금액도 그달 임금의 일부이므로 세금과 4대 보험료는 정기 급여일에 그달 임금 전체를 기준으로 원래대로 계산합니다. 회사 급여 처리 방식에 맞게 담당 세무사와 확인하세요.</p></details>
+</div></section>
+
+<section class="s" id="nexthomes"><div class="w">
+  <h2>같은 고민, 다음 단계</h2>
+  <div class="card next"><ol><li><a href="https://www.gipax.kr/insa/">인사도움</a> — 임금명세서·주휴·연차·퇴직금 계산</li><li><a href="https://www.gipax.kr/cashflow/">13주 자금표</a> — 먼저 나갈 돈을 넣고 통장 잔액 미리 보기</li><li><a href="https://www.gipax.kr/shift/">근무표 도우미</a> — 교대 근무표 짜고 대타 찾기</li><li><a href="https://www.gipax.kr/workcare/">일하며 돌봄</a> — 직원 돌봄 부담 덜어 주기</li></ol></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+  급여 미리 받기 도움 PAY EARLY · GIP-QUANTUM 중소기업 지원 시스템 · 운영 국회일보사 · 판매자 지팍스(GIPAX, 사업자등록번호 882-01-04477) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
+  <a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://ceo100portal.kr/">중소기업 지원 포털 100개 분야 모두 보기</a>
+</div></footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var D=document,$=function(i){return D.getElementById(i)};
+  var won=function(n){return (n<0?'-':'')+Math.abs(Math.round(n)).toLocaleString('ko-KR')};
+  var num=function(v){v=String(v==null?'':v).replace(/[^0-9.\-]/g,'');var x=parseFloat(v);return isNaN(x)?0:x};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  function drop(k){try{localStorage.removeItem(k)}catch(e){}}
+  function csv(name,L){var b=new Blob(['\ufeff'+L.map(function(r){return r.map(function(c){c=String(c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(',')}).join('\n')],{type:'text/csv'}),a=D.createElement('a');a.href=URL.createObjectURL(b);a.download=name;D.body.appendChild(a);a.click();a.remove()}
+  function copyText(id,btn){var t=$(id);t.select();var done=function(){btn.textContent='복사했습니다';setTimeout(function(){btn.textContent='문안 복사'},1500)};try{navigator.clipboard.writeText(t.value).then(done,function(){D.execCommand('copy');done()})}catch(e){try{D.execCommand('copy');done()}catch(x){}}}
+  function fmtMoney(e){if(e.target.classList.contains('m')){var p=e.target.selectionStart,l=e.target.value.length;e.target.value=won(num(e.target.value));try{e.target.setSelectionRange(p+e.target.value.length-l,p+e.target.value.length-l)}catch(x){}}}
+
+
+
+  var KEY='gip-ewa-v1';
+  var IDS=['pay','pd','wd','sd','want','got','rt','ct','mn','co','n','use'];
+  var DEFV={pay:'2,800,000',pd:'10',wd:'12',sd:'22',want:'500,000',got:'0',rt:'50',ct:'2',mn:'100,000',co:'○○산업',n:'20',use:'30'};
+  function calc(){
+    var g=function(i){return num($(i).value)},pay=g('pay'),wd=g('wd'),sd=Math.max(1,g('sd')),rt=Math.min(100,Math.max(0,g('rt'))),want=g('want'),got=g('got'),mn=g('mn');
+    var earned=Math.round(pay*Math.min(wd,sd)/sd),cap=Math.max(0,Math.floor(earned*rt/100/1000)*1000-got),ok=want>=mn&&want<=cap,give=Math.min(want,cap);
+    var company=Math.round(g('n')*g('use')/100)*cap;
+    return {pay:pay,wd:wd,sd:sd,rt:rt,want:want,got:got,mn:mn,earned:earned,cap:cap,ok:ok,give:give,rest:pay-got-(ok?want:0),company:company,ct:g('ct'),pd:g('pd')};
+  }
+  function render(){
+    var c=calc(),co=$('co').value.trim()||'회사';
+    $('verdict').textContent=c.cap<=0?'지금은 먼저 받을 수 있는 금액이 없습니다':c.ok?'신청 금액 '+won(c.want)+'원을 먼저 줄 수 있습니다':c.want<c.mn?'1회 최소 금액('+won(c.mn)+'원)보다 적습니다':'신청 금액이 한도보다 '+won(c.want-c.cap)+'원 많습니다';
+    $('vsub').textContent='이번 달 이미 일한 임금은 '+won(c.earned)+'원이고, 회사 규칙('+c.rt+'%)에 따른 한도는 '+won(c.cap)+'원입니다.';
+    $('kpi').innerHTML='<div><span>이미 일한 임금</span><b>'+won(c.earned)+'원</b></div><div><span>먼저 받을 수 있는 한도</span><b>'+won(c.cap)+'원</b></div><div><span>급여일에 정산할 금액(세전)</span><b>'+won(c.rest)+'원</b></div><div><span>회사가 미리 준비할 돈(최대)</span><b>'+won(c.company)+'원</b></div>';
+    var al='';
+    if(c.rt>70)al+='<div class="alert">한도가 높으면 급여일에 받을 돈이 너무 적어져 다음 달에 또 신청하게 됩니다. 처음에는 일한 임금의 50% 안팎에서 시작해 보세요.</div>';
+    if(c.ct>4)al+='<div class="alert">월 신청 횟수가 많으면 정산 실수가 늘어납니다. 월 2회 안팎을 권합니다.</div>';
+    if(c.company>0)al+='<div class="alert">직원 '+$('n').value+'명 중 '+$('use').value+'%가 한도까지 신청하면 급여일 전에 최대 '+won(c.company)+'원이 먼저 나갑니다. <a href="https://www.gipax.kr/cashflow/">13주 자금표</a>에 넣어 통장 잔액을 확인하세요.</div>';
+    $('alerts').innerHTML=al;
+    $('calc').innerHTML='<tr><td>월급(세전)</td><td class="num">'+won(c.pay)+'원</td></tr><tr><td>이번 달 일한 날 / 소정근로일</td><td class="num">'+c.wd+'일 / '+c.sd+'일</td></tr><tr><td>이미 일한 임금</td><td class="num">'+won(c.earned)+'원</td></tr><tr><td>이번 달 이미 먼저 받은 금액</td><td class="num">'+won(c.got)+'원</td></tr><tr><td>이번에 먼저 받는 금액</td><td class="num"><b>'+won(c.ok?c.want:0)+'원</b></td></tr><tr><td>급여일('+c.pd+'일) 정산 금액(세전)</td><td class="num"><b>'+won(c.rest)+'원</b></td></tr>';
+    var today=new Date(),td=today.getFullYear()+'년 '+(today.getMonth()+1)+'월 '+today.getDate()+'일';
+    $('form').value='급여 일부 먼저 받기 신청서\n\n'+co+' 대표님 귀하\n\n이름: \n소속·직무: \n신청 금액: '+won(c.want)+'원\n(이번 달 이미 일한 날 '+c.wd+'일, 이미 일한 임금 '+won(c.earned)+'원, 회사 한도 '+won(c.cap)+'원)\n받을 계좌: (급여 계좌와 같음)\n지급 희망일: \n\n신청 사유(해당하면 표시, 쓰지 않아도 됩니다)\n[ ] 출산·질병·재해  [ ] 혼인·사망  [ ] 1주 이상 귀향  [ ] 생활비 등 기타\n\n저는 위 금액이 이미 일한 대가를 먼저 받는 것이며, 정기 급여일('+c.pd+'일)에 이 금액을 뺀 나머지를 받는 데 동의합니다. 세금과 4대 보험료는 급여일에 원래대로 정산됩니다.\n\n'+td+'\n신청인:            (서명)';
+    $('rule').value=co+' 급여 일부 먼저 지급 운영 규정(초안)\n\n제1조(목적) 직원이 급여일 전에 급한 돈이 필요할 때 이미 일한 만큼의 임금 일부를 먼저 지급하여 생활 안정을 돕는다.\n제2조(대상) 수습 기간을 포함한 모든 직원.\n제3조(한도) 신청일까지 이미 일한 임금의 '+c.rt+'% 안에서, 1회 '+won(c.mn)+'원 이상 1,000원 단위로 신청한다.\n제4조(횟수) 한 달에 '+c.ct+'회까지 신청할 수 있다.\n제5조(비용) 회사는 이 제도로 이자·수수료 등 어떤 비용도 받지 않는다.\n제6조(지급) 신청서를 받은 날부터 2영업일 안에 급여 계좌로 지급한다.\n제7조(정산) 정기 급여일('+c.pd+'일)에 그달 임금에서 먼저 지급한 금액을 뺀 나머지를 지급하고, 임금명세서에 먼저 지급한 금액과 날짜를 적는다.\n제8조(비상시 지급) 출산·질병·재해, 혼인·사망, 부득이한 사유로 1주 이상 귀향하는 등 근로기준법이 정한 비상한 경우에는 제3조·제4조와 관계없이 이미 일한 만큼의 임금을 지급한다.\n제9조(퇴사) 퇴사할 때는 마지막 임금과 함께 정산한다.\n제10조(비밀 유지) 신청 사실과 사유는 담당자만 알고 다른 목적으로 쓰지 않으며, 신청을 이유로 불이익을 주지 않는다.\n\n부칙 이 규정은 직원 의견을 들은 뒤 '+today.getFullYear()+'년 '+(today.getMonth()+1)+'월 '+today.getDate()+'일부터 시행한다.';
+    var v={};IDS.forEach(function(i){v[i]=$(i).value});save(KEY,v);
+    window.__ewa=c;
+  }
+  function fill(v){IDS.forEach(function(i){if(v[i]!=null)$(i).value=v[i]})}
+  function init(){
+    var st=load(KEY);fill(st&&st.pay!=null?st:DEFV);
+    D.addEventListener('input',function(e){if(e.target.tagName==='TEXTAREA')return;fmtMoney(e);render()});
+    $('pp').onclick=function(){window.print()};
+    $('cp1').onclick=function(){copyText('form',this)};
+    $('cp2').onclick=function(){copyText('rule',this)};
+    $('rs').onclick=function(){drop(KEY);fill(DEFV);render()};
+    $('dl').onclick=function(){var c=window.__ewa;csv('급여미리받기_계산_'+new Date().toISOString().slice(0,10)+'.csv',[['항목','금액(원)'],['월급(세전)',c.pay],['이미 일한 임금',c.earned],['한도',c.cap],['신청 금액',c.want],['급여일 정산 금액(세전)',c.rest],['회사가 미리 준비할 돈(최대)',c.company]])};
+    render();
+  }
+  if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+</body>
+</html>
