@@ -1,0 +1,18 @@
+/* 우리 동네 앱 200 공통 도구. 칸 표시: '이름 종류 글자=처음값' (n 숫자, t 글, d 날짜, s 고르기, k 확인칸, a 긴 글) */
+var DB={},A=function(id,g,n,h,f,c,o){DB[id]={g:g,n:n,h:h,f:f,c:c,o:o||{}}},HD='2026-12-25 2027-01-01 2027-02-06 2027-02-07 2027-02-08 2027-02-09 2027-03-01 2027-05-01 2027-05-03 2027-05-05 2027-05-13 2027-06-06 2027-07-17 2027-07-19 2027-08-15 2027-08-16 2027-09-14 2027-09-15 2027-09-16 2027-10-03 2027-10-04 2027-10-09 2027-10-11 2027-12-25 2027-12-27'.split(' ');
+var pd=function(s){return new Date(s+'T00:00')},is=function(d){return isNaN(d)?'':d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)},TD=is(new Date()),P=function(s,n){var d=pd(s);d.setDate(d.getDate()+Math.round(n));return is(d)},MO=function(s,n){var d=pd(s),x=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+n);d.setDate(Math.min(x,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return is(d)},DF=function(a,b){return Math.round((pd(b)-pd(a))/864e5)},OFF=function(s){return pd(s).getDay()%6==0||HD.indexOf(s)>=0};
+var BZ=function(s,n){n=Math.min(500,n);while(n>0){s=P(s,1);if(!OFF(s))n--}return s},BI=function(s,n){while(OFF(s))s=P(s,1);return n>1?BZ(s,n-1):s},PB=function(s,n){n=Math.min(500,n);while(n>0){s=P(s,-1);if(!OFF(s))n--}return s};
+var N=function(n,d){return(isFinite(n)?+n:0).toLocaleString('ko-KR',{maximumFractionDigits:d==null?1:d})},W=function(n){return N(Math.round(n),0)+'원'},D=function(s){var d=pd(s);return isNaN(d)?'-':d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일('+'일월화수목금토'[d.getDay()]+')'},DV=function(a,b){return b?a/b:0};
+var J=function(w,a,b){w=String(w);var c=w.charCodeAt(w.length-1);return w+(c>=0xac00&&c<=0xd7a3&&(c-0xac00)%28?a:b)};
+var CT=window.CITY||{},TO=function(){return CT.to?CT.to+' 귀하':'시장·군수·구청장 귀하'},CN=function(){return CT.n||'우리 시·군·구'};
+/* 주민이 내는 글 */
+var LT=function(t,b,v,to){return t+'\n\n받는 곳: '+(to||TO())+'\n날짜: '+D(TD)+'\n\n'+b+'\n\n이름: '+v.nm+' (서명)\n연락처: '+(v.ph||'')};
+/* 부서에서 쓰는 글 */
+var GM=function(t,x,to){return '수신: '+(to||'')+'\n제목: '+t+'\n\n'+x.map(function(a,i){return(i+1)+'. '+a}).join('\n\n')+'\n\n끝.'};
+var ME=['nm t 이름=홍길동','ph t 연락처=010-0000-0000'];
+/* 점검표: 'ㄱ|ㄴ' 항목마다 확인칸, 앞에 !를 붙이면 급한 것 */
+var CK=function(id,g,n,h,items,o){o=o||{};var it=items.split('|'),f=(o.f||[]).concat(it.map(function(x,i){return'c'+i+' k '+x.replace(/^!/,'')}));A(id,g,n,h,f,function(v){var no=it.filter(function(x,i){return!v['c'+i]}),u=no.filter(function(x){return x[0]=='!'});no=no.map(function(x){return x.replace(/^!/,'')});return{m:u.length?'late':'',h:no.length?'남은 것 '+no.length+'가지':'모두 확인했습니다',s:u.length?'급한 것부터: '+u[0].slice(1):no.length?'표시하지 않은 것이 아래 글에 모입니다.':(o.ok||'이 표를 저장해 두세요.'),r:[['확인한 것',it.length-no.length+' / '+it.length]],tl:o.t?o.t(v):[],doc:n+'\n'+D(TD)+(o.d?'\n'+o.d(v):'')+'\n\n아직 남은 것\n'+(no.map(function(x){return'[ ] '+x}).join('\n')||'없음')+'\n\n확인한 것\n'+(it.filter(function(x,i){return v['c'+i]}).map(function(x){return'[v] '+x.replace(/^!/,'')}).join('\n')||'없음')}},o)};
+/* 순서표: 기준 날짜에서 앞뒤로 */
+var SC=function(id,g,n,h,lb,d,rows,o){o=o||{};A(id,g,n,h,['d d '+lb+'='+d].concat(o.f||[]),function(v){var x=DF(TD,v.d),t=rows.map(function(a){return[P(v.d,a[0]),a[1]]}),nx=t.slice().sort(function(a,b){return a[0]<b[0]?-1:1}).filter(function(a){return a[0]>=TD})[0];return{h:x>=0?x+'일 남았습니다':-x+'일 지났습니다',s:nx?'다음 할 일: '+nx[1]+' ('+D(nx[0])+')':'모든 날짜가 지났습니다.',r:o.r?o.r(v):[],tl:t}},o)};
+var LS=function(s){return String(s||'').split(/[,\n]/).map(function(x){return x.trim()}).filter(Boolean)};
+CK('conflict-check','충','이해충돌 확인','결재 전에 가족과 돈을 확인하세요','!가족이나 친척이 신청인이 아님|!내가 일했던 회사가 아님(2년 안)|!내 땅이나 가족 땅이 대상이 아님|직무 관련자와 돈을 거래하지 않음|퇴직한 동료와 사적으로 만나지 않음|부서 물품을 개인 일에 쓰지 않음',{f:['w t 다루는 일=○○ 용역 계약'],d:function(v){return'일: '+v.w+'\n\n해당되면 안 날부터 14일 안에 글로 신고하고 일을 바꿔 맡습니다.'}});
