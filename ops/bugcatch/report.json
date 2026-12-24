@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 20:30 UTC",
+ "at": "2026-12-24 00:41 UTC",
  "items": 1316,
  "data": [],
  "homes": [
@@ -182,32 +182,7 @@
    "n": "한류지금",
    "u": "https://www.gipax.kr/kwave/",
    "js": [],
-   "bugs": [
-    {
-     "id": "tiny",
-     "g": 3,
-     "gn": "다듬기",
-     "k": "휴대폰",
-     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
-     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
-     "c": 1,
-     "w": [
-      "<p id=\"kpCr\"> Photo: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons"
-     ]
-    },
-    {
-     "id": "tiny",
-     "g": 3,
-     "gn": "다듬기",
-     "k": "휴대폰",
-     "n": "읽기 어려운 작은 글씨(11픽셀 미만)",
-     "fix": "본문은 16픽셀, 작은 안내도 12픽셀 이상으로 키우세요.",
-     "c": 1,
-     "w": [
-      "<p id=\"kpCr\"> Photo: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons"
-     ]
-    }
-   ],
+   "bugs": [],
    "card": true
   },
   {
