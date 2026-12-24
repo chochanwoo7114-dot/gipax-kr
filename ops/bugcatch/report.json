@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24 18:46 UTC",
- "items": 1319,
+ "at": "2026-12-24 20:30 UTC",
+ "items": 1322,
  "data": [],
  "homes": [
   {
@@ -635,6 +635,27 @@
   {
    "n": "옵션·트림 고르기",
    "u": "https://www.gipax.kr/car6/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "신차 부대비용 계산",
+   "u": "https://www.gipax.kr/car7/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "구매 방식·보조금 비교",
+   "u": "https://www.gipax.kr/car8/",
+   "js": [],
+   "bugs": [],
+   "card": true
+  },
+  {
+   "n": "사업자·법인 차량 도우미",
+   "u": "https://www.gipax.kr/car9/",
    "js": [],
    "bugs": [],
    "card": true
