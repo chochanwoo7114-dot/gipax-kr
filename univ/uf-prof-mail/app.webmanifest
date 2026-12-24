@@ -1,0 +1,1 @@
+{"name": "교수님께 메일", "short_name": "교수님께 메일", "start_url": "/univ/uf-prof-mail/", "scope": "/univ/uf-prof-mail/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

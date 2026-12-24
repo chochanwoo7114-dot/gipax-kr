@@ -1,0 +1,1 @@
+{"name": "단어 다시 보는 날", "short_name": "단어 다시 보는 날", "start_url": "/univ/up-word-box/", "scope": "/univ/up-word-box/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

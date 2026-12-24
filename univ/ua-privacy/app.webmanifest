@@ -1,0 +1,1 @@
+{"name": "학생 정보 다루기 점검", "short_name": "학생 정보 다루기 점검", "start_url": "/univ/ua-privacy/", "scope": "/univ/ua-privacy/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

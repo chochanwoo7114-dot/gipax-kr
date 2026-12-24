@@ -1,0 +1,1 @@
+{"name": "자격증 공부 계획", "short_name": "자격증 공부 계획", "start_url": "/univ/up-cert-plan/", "scope": "/univ/up-cert-plan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

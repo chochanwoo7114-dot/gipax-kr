@@ -1,0 +1,1 @@
+{"name": "통학할까 자취할까", "short_name": "통학할까 자취할까", "start_url": "/univ/uf-commute/", "scope": "/univ/uf-commute/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

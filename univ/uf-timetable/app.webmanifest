@@ -1,0 +1,1 @@
+{"name": "시간표 겹침 확인", "short_name": "시간표 겹침 확인", "start_url": "/univ/uf-timetable/", "scope": "/univ/uf-timetable/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

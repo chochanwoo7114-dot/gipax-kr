@@ -1,0 +1,1 @@
+{"name": "설문 점수 요약", "short_name": "설문 점수 요약", "start_url": "/univ/up-likert/", "scope": "/univ/up-likert/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

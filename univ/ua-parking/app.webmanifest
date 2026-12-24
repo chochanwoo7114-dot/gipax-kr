@@ -1,0 +1,1 @@
+{"name": "캠퍼스 주차 요금", "short_name": "캠퍼스 주차 요금", "start_url": "/univ/ua-parking/", "scope": "/univ/ua-parking/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

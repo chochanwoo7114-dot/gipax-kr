@@ -1,0 +1,1 @@
+{"name": "몇 시에 잘까", "short_name": "몇 시에 잘까", "start_url": "/univ/uf-sleep-time/", "scope": "/univ/uf-sleep-time/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

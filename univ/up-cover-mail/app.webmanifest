@@ -1,0 +1,1 @@
+{"name": "지원 메일 쓰기", "short_name": "지원 메일 쓰기", "start_url": "/univ/up-cover-mail/", "scope": "/univ/up-cover-mail/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

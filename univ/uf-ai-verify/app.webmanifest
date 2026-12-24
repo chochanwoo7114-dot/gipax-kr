@@ -1,0 +1,1 @@
+{"name": "AI 답 확인하기", "short_name": "AI 답 확인하기", "start_url": "/univ/uf-ai-verify/", "scope": "/univ/uf-ai-verify/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "강의실 쓰는 비율", "short_name": "강의실 쓰는 비율", "start_url": "/univ/ua-room-use/", "scope": "/univ/ua-room-use/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "아이디어 골라내기", "short_name": "아이디어 골라내기", "start_url": "/univ/up-idea-score/", "scope": "/univ/up-idea-score/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

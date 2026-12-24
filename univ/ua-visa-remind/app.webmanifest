@@ -1,0 +1,1 @@
+{"name": "체류 연장 알림", "short_name": "체류 연장 알림", "start_url": "/univ/ua-visa-remind/", "scope": "/univ/ua-visa-remind/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

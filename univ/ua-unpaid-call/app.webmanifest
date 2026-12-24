@@ -1,0 +1,1 @@
+{"name": "미납 학생 연락 글", "short_name": "미납 학생 연락 글", "start_url": "/univ/ua-unpaid-call/", "scope": "/univ/ua-unpaid-call/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

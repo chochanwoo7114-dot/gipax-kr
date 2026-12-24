@@ -1,5 +1,6 @@
 /* 생활 안내(teum)·국민 불편(relief) 작은 홈의 상품 코드·가격·이용권. 결제 센터, 작은 홈, 승인 서버가 이 파일 하나를 같이 씁니다.
    ON 을 true 로 바꾸면 작은 홈에 사기 단추가 나오고 유료 도구가 이용권으로 열립니다. products.js 의 clientKey·confirmUrl 을 넣은 뒤에만 켭니다(ops/next/check.js 가 확인).
+   학생 심화 앱(univ): UNIV-P001 낱개 · UNIV-C01 갈래 10개 · UNIV-ALL 100개 6개월
    코드: TEUM-H0123-P03 낱개 · TEUM-H0123-A 이 홈 · TEUM-T013-K147 세 홈(주제 안의 1·4·7번째, 0은 10번째) · TEUM-T013-P 주제 · TEUM-S02-Y 분야 1년 · TEUM-S02-M 분야 한 달
          RLF-H101-P02 낱개 · RLF-H101-P12 한 묶음. 가격은 모두 부가세 포함, 이용 기간은 1년(분야 구독만 한 달) */
 (function (W) {
@@ -27,19 +28,28 @@
       var g = RP[RG[m[1] - 1]], n = g && +m[2] <= 12 ? g[m[2] - 1] : 0; if (!n) return null;
       x = { k: 'R', r: 1, h: +m[1], p: +m[2], name: '국민 불편 ' + +m[1] + '번 홈 · ' + RT[m[2] - 1], base: n };
     }
+    else if ((m = /^UNIV-(P(\d{3})|C(\d\d)|ALL)$/.exec(id))) {
+      var UC = ['자기소개서와 서류', '면접', '자격증과 어학', '리포트, 통계, 발표', '대학원과 연구', '공모전과 포트폴리오', '창업과 부업', '교환학생과 해외', '졸업과 첫 직장', '전공 계산 도구'];
+      if (m[1] === 'ALL') x = { k: 'U', all: 1, name: '학생 심화 앱 100개 · 6개월', fix: 9900, half: true };
+      else if (m[3]) { if (+m[3] < 1 || +m[3] > 10) return null; x = { k: 'U', c: +m[3], name: '학생 심화 앱 · ' + UC[m[3] - 1] + ' 10개', fix: 4900 }; }
+      else { if (+m[2] < 1 || +m[2] > 100) return null; x = { k: 'U', h: +m[2], name: '학생 심화 앱 ' + +m[2] + '번', fix: 1900 }; }
+      x.base = Math.round(x.fix / 1.1);
+    }
     if (!x) return null;
-    x.id = id; x.price = vat(x.base); x.term = x.mon ? '한 달' : '1년'; return x;
+    x.id = id; x.price = x.fix || vat(x.base); x.term = x.mon ? '한 달' : x.half ? '6개월' : '1년'; return x;
   }
   function price(id) { var x = item(String(id)); return x ? x.price : 0; }
   // 이용 기한: 승인된 날(한국 시각)부터 1년 또는 한 달. 31일에 사면 다음 달 말일
   function until(id, at) {
     var x = item(id), t = new Date(at); if (!x || isNaN(t)) return '';
-    var k = new Date(t.getTime() + 9 * 36e5), y = k.getUTCFullYear() + (x.mon ? 0 : 1), mo = k.getUTCMonth() + (x.mon ? 1 : 0);
+    var k = new Date(t.getTime() + 9 * 36e5), y = k.getUTCFullYear() + (x.mon || x.half ? 0 : 1), mo = k.getUTCMonth() + (x.mon ? 1 : x.half ? 6 : 0);
     return new Date(Date.UTC(y, mo, Math.min(k.getUTCDate(), new Date(Date.UTC(y, mo + 1, 0)).getUTCDate()))).toISOString().slice(0, 10);
   }
   // 이 이용권으로 그 홈의 그 도구를 쓸 수 있는가. p 가 없으면 홈 전체
   function covers(id, r, h, p) {
-    var x = item(id); if (!x || !!x.r !== !!r) return false;
+    var x = item(id); if (!x) return false;
+    if (x.k === 'U' || r === 'u') return x.k === 'U' && r === 'u' && (!!x.all || x.c === Math.ceil(h / 10) || x.h === h);
+    if (!!x.r !== !!r) return false;
     if (r) return x.h === h && (x.p === 12 || x.p === p);
     return x.k === 'S' ? Math.ceil(h / 100) === x.sc : x.k === 'T' ? Math.ceil(h / 10) === x.t : x.k === 'K' ? x.hs.indexOf(h) >= 0 : x.h === h && (x.k === 'H' || x.p === p);
   }

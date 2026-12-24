@@ -1,0 +1,1 @@
+{"name": "학자금 대출 갚기", "short_name": "학자금 대출 갚기", "start_url": "/univ/uf-loan-plan/", "scope": "/univ/uf-loan-plan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "전공 고르기 점수표", "short_name": "전공 고르기 점수표", "start_url": "/univ/uf-major-pick/", "scope": "/univ/uf-major-pick/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

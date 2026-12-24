@@ -1,0 +1,1 @@
+{"name": "교생 수업안 시간", "short_name": "교생 수업안 시간", "start_url": "/univ/up-lesson/", "scope": "/univ/up-lesson/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

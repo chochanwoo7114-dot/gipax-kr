@@ -1,0 +1,1 @@
+{"name": "셔틀버스 몇 대일까", "short_name": "셔틀버스 몇 대일까", "start_url": "/univ/ua-shuttle/", "scope": "/univ/ua-shuttle/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

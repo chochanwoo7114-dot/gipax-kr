@@ -1,0 +1,1 @@
+{"name": "휴대폰을 잃어버렸을 때", "short_name": "휴대폰을 잃어버렸을 때", "start_url": "/univ/uf-lost-phone/", "scope": "/univ/uf-lost-phone/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

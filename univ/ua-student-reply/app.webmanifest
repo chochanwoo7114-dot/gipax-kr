@@ -1,0 +1,1 @@
+{"name": "학생회 요구 답변서", "short_name": "학생회 요구 답변서", "start_url": "/univ/ua-student-reply/", "scope": "/univ/ua-student-reply/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

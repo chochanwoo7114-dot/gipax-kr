@@ -1,0 +1,1 @@
+{"name": "수강 신청 준비", "short_name": "수강 신청 준비", "start_url": "/univ/uf-sugang/", "scope": "/univ/uf-sugang/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "운동 약속 만들기", "short_name": "운동 약속 만들기", "start_url": "/univ/uf-exercise/", "scope": "/univ/uf-exercise/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "학생회비와 회비 따지기", "short_name": "학생회비와 회비 따지기", "start_url": "/univ/uf-fee-back/", "scope": "/univ/uf-fee-back/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

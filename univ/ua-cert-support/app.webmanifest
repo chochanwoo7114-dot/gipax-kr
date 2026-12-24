@@ -1,0 +1,1 @@
+{"name": "자격증 응시료 지원", "short_name": "자격증 응시료 지원", "start_url": "/univ/ua-cert-support/", "scope": "/univ/ua-cert-support/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

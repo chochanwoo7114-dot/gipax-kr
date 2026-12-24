@@ -1,0 +1,1 @@
+{"name": "용액 만들기", "short_name": "용액 만들기", "start_url": "/univ/up-solution/", "scope": "/univ/up-solution/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

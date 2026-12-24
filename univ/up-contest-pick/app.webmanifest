@@ -1,0 +1,1 @@
+{"name": "공모전 고르기", "short_name": "공모전 고르기", "start_url": "/univ/up-contest-pick/", "scope": "/univ/up-contest-pick/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

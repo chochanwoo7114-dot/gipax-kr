@@ -1,0 +1,1 @@
+{"name": "한 달 생활비 나누기", "short_name": "한 달 생활비 나누기", "start_url": "/univ/uf-month-budget/", "scope": "/univ/uf-month-budget/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "등록금 돌려받는 글", "short_name": "등록금 돌려받는 글", "start_url": "/univ/uf-refund-ask/", "scope": "/univ/uf-refund-ask/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

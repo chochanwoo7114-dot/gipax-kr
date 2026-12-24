@@ -1,0 +1,1 @@
+{"name": "룸메이트 약속표", "short_name": "룸메이트 약속표", "start_url": "/univ/uf-roommate/", "scope": "/univ/uf-roommate/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

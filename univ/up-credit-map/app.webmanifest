@@ -1,0 +1,1 @@
+{"name": "학점 인정 표", "short_name": "학점 인정 표", "start_url": "/univ/up-credit-map/", "scope": "/univ/up-credit-map/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

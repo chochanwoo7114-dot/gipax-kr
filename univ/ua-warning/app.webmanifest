@@ -1,0 +1,1 @@
+{"name": "학사경고 학생 묶기", "short_name": "학사경고 학생 묶기", "start_url": "/univ/ua-warning/", "scope": "/univ/ua-warning/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

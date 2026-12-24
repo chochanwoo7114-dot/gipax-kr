@@ -1,0 +1,1 @@
+{"name": "동아리 지원금 안내", "short_name": "동아리 지원금 안내", "start_url": "/univ/ua-club-money/", "scope": "/univ/ua-club-money/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

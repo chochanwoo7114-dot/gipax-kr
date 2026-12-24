@@ -1,0 +1,1 @@
+{"name": "성적 이의신청 답변", "short_name": "성적 이의신청 답변", "start_url": "/univ/ua-grade-appeal/", "scope": "/univ/ua-grade-appeal/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "마지막에 물어볼 질문", "short_name": "마지막에 물어볼 질문", "start_url": "/univ/up-ask-back/", "scope": "/univ/up-ask-back/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

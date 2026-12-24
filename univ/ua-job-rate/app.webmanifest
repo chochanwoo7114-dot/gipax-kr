@@ -1,0 +1,1 @@
+{"name": "취업률 미리 보기", "short_name": "취업률 미리 보기", "start_url": "/univ/ua-job-rate/", "scope": "/univ/ua-job-rate/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

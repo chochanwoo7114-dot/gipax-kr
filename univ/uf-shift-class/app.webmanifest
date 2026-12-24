@@ -1,0 +1,1 @@
+{"name": "알바와 수업 겹침", "short_name": "알바와 수업 겹침", "start_url": "/univ/uf-shift-class/", "scope": "/univ/uf-shift-class/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

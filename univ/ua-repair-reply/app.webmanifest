@@ -1,0 +1,1 @@
+{"name": "시설 고장 답변", "short_name": "시설 고장 답변", "start_url": "/univ/ua-repair-reply/", "scope": "/univ/ua-repair-reply/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

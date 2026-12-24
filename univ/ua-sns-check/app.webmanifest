@@ -1,0 +1,1 @@
+{"name": "홍보 글 효과", "short_name": "홍보 글 효과", "start_url": "/univ/ua-sns-check/", "scope": "/univ/ua-sns-check/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "신입생 맞이 점검", "short_name": "신입생 맞이 점검", "start_url": "/univ/ua-orientation/", "scope": "/univ/ua-orientation/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

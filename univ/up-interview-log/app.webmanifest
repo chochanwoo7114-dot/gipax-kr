@@ -1,0 +1,1 @@
+{"name": "면접 돌아보기", "short_name": "면접 돌아보기", "start_url": "/univ/up-interview-log/", "scope": "/univ/up-interview-log/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "병원에서 할 말", "short_name": "병원에서 할 말", "start_url": "/univ/uf-doctor-note/", "scope": "/univ/uf-doctor-note/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

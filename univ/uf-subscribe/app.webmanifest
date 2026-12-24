@@ -1,0 +1,1 @@
+{"name": "구독료 정리", "short_name": "구독료 정리", "start_url": "/univ/uf-subscribe/", "scope": "/univ/uf-subscribe/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#6d1b34", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
