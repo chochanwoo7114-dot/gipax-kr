@@ -1,0 +1,1 @@
+{"name": "직원 공지 쉽게 쓰기", "short_name": "직원 공지 쉽게 쓰기", "start_url": "/sme/sa-notice-staff/", "scope": "/sme/sa-notice-staff/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "원재료값 올랐을 때 단가", "short_name": "원재료값 올랐을 때 단", "start_url": "/sme/sa-index-price/", "scope": "/sme/sa-index-price/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

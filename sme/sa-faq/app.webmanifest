@@ -1,0 +1,1 @@
+{"name": "자주 묻는 질문 모으기", "short_name": "자주 묻는 질문 모으기", "start_url": "/sme/sa-faq/", "scope": "/sme/sa-faq/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -6,11 +6,11 @@
 <ul id="L"></ul><p id="s" role="status"></p><p><a class="go" id="bk" href="/teum/">홈으로 돌아가기</a></p>
 <h2>다른 기기에서 샀나요?</h2><label for="c">이용권 코드</label><textarea id="c" autocomplete="off" spellcheck="false"></textarea><button type="button" id="ad">이용권 열기</button>
 <p>코드는 결제 완료 화면에 있습니다. 찾지 못하면 고객센터 <a href="tel:0227833114">02-783-3114</a>로 연락해 주세요.</p></main>
-<script src="../products.js?v=1224k"></script><script src="../gpx-home.js?v=1225a"></script>
+<script src="../products.js?v=1224k"></script><script src="../gpx-home.js?v=1225b"></script>
 <script>
 (function(){
   var H = GPXHOME, U = window.GIPAX_PAY.confirmUrl, $ = function(i){ return document.getElementById(i); };
-  var b = new URLSearchParams(location.search).get('b') || ''; if (/^\/(teum|relief|univ)\/[a-z0-9-]+\/$/.test(b)) $('bk').href = b;
+  var b = new URLSearchParams(location.search).get('b') || ''; if (/^\/(teum|relief|univ|sme)\/[a-z0-9-]+\/$/.test(b)) $('bk').href = b;
   function draw(){
     var L = H.list(), t = H.today(); $('L').textContent = '';
     if (!L.length) { $('L').innerHTML = '<li>이 기기에 담긴 이용권이 없습니다.</li>'; return; }

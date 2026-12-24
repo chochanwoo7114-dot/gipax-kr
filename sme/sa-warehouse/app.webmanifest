@@ -1,0 +1,1 @@
+{"name": "창고 크기 어림", "short_name": "창고 크기 어림", "start_url": "/sme/sa-warehouse/", "scope": "/sme/sa-warehouse/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

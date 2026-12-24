@@ -1,0 +1,1 @@
+{"name": "새 직원 90일 돕기", "short_name": "새 직원 90일 돕기", "start_url": "/sme/sa-first-90/", "scope": "/sme/sa-first-90/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

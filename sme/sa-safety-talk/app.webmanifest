@@ -1,0 +1,1 @@
+{"name": "아침 안전 한마디", "short_name": "아침 안전 한마디", "start_url": "/sme/sa-safety-talk/", "scope": "/sme/sa-safety-talk/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

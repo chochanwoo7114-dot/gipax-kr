@@ -1,0 +1,1 @@
+{"name": "비상 재고 얼마나", "short_name": "비상 재고 얼마나", "start_url": "/sme/sa-safe-stock/", "scope": "/sme/sa-safe-stock/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

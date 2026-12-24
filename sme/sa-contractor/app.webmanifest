@@ -1,0 +1,1 @@
+{"name": "외부 업체 들어올 때", "short_name": "외부 업체 들어올 때", "start_url": "/sme/sa-contractor/", "scope": "/sme/sa-contractor/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

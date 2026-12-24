@@ -1,0 +1,1 @@
+{"name": "상품별로 진짜 남는 돈", "short_name": "상품별로 진짜 남는 돈", "start_url": "/sme/sa-sale-mix/", "scope": "/sme/sa-sale-mix/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

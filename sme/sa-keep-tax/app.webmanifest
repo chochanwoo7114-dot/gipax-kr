@@ -1,0 +1,1 @@
+{"name": "버려도 되는 장부", "short_name": "버려도 되는 장부", "start_url": "/sme/sa-keep-tax/", "scope": "/sme/sa-keep-tax/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

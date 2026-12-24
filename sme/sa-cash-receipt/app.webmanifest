@@ -1,0 +1,1 @@
+{"name": "현금영수증 안 끊으면", "short_name": "현금영수증 안 끊으면", "start_url": "/sme/sa-cash-receipt/", "scope": "/sme/sa-cash-receipt/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

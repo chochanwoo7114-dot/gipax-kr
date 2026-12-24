@@ -1,0 +1,1 @@
+{"name": "현장 정리 점검", "short_name": "현장 정리 점검", "start_url": "/sme/sa-5s/", "scope": "/sme/sa-5s/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

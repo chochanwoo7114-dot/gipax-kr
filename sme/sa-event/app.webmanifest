@@ -1,0 +1,1 @@
+{"name": "작은 행사 안내문", "short_name": "작은 행사 안내문", "start_url": "/sme/sa-event/", "scope": "/sme/sa-event/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

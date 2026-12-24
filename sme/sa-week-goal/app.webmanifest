@@ -1,0 +1,1 @@
+{"name": "이번 주 할 일 세 가지", "short_name": "이번 주 할 일 세 가", "start_url": "/sme/sa-week-goal/", "scope": "/sme/sa-week-goal/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

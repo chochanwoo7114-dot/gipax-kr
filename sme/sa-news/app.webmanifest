@@ -1,0 +1,1 @@
+{"name": "동네 신문에 보낼 소식", "short_name": "동네 신문에 보낼 소식", "start_url": "/sme/sa-news/", "scope": "/sme/sa-news/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

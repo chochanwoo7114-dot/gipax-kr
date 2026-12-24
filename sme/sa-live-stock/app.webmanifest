@@ -1,0 +1,1 @@
+{"name": "행사 준비 재고", "short_name": "행사 준비 재고", "start_url": "/sme/sa-live-stock/", "scope": "/sme/sa-live-stock/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

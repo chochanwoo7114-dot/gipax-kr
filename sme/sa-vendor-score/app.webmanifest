@@ -1,0 +1,1 @@
+{"name": "거래하는 업체 성적표", "short_name": "거래하는 업체 성적표", "start_url": "/sme/sa-vendor-score/", "scope": "/sme/sa-vendor-score/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

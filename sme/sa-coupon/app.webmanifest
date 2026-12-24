@@ -1,0 +1,1 @@
+{"name": "쿠폰 주면 남을까", "short_name": "쿠폰 주면 남을까", "start_url": "/sme/sa-coupon/", "scope": "/sme/sa-coupon/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

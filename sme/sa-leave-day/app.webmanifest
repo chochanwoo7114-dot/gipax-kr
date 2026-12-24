@@ -1,0 +1,1 @@
+{"name": "직원 그만둔 날 할 일", "short_name": "직원 그만둔 날 할 일", "start_url": "/sme/sa-leave-day/", "scope": "/sme/sa-leave-day/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

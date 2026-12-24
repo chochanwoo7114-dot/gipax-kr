@@ -1,0 +1,1 @@
+{"name": "감독관 온다고 할 때", "short_name": "감독관 온다고 할 때", "start_url": "/sme/sa-inspect-come/", "scope": "/sme/sa-inspect-come/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

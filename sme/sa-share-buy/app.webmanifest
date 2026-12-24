@@ -1,0 +1,1 @@
+{"name": "함께 사면 얼마나 싸질까", "short_name": "함께 사면 얼마나 싸질", "start_url": "/sme/sa-share-buy/", "scope": "/sme/sa-share-buy/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

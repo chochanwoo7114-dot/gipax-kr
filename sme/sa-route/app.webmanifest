@@ -1,0 +1,1 @@
+{"name": "배송 비용 한 건 얼마", "short_name": "배송 비용 한 건 얼마", "start_url": "/sme/sa-route/", "scope": "/sme/sa-route/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

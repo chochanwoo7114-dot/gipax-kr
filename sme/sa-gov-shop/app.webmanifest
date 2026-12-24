@@ -1,0 +1,1 @@
+{"name": "공공기관에 팔 준비", "short_name": "공공기관에 팔 준비", "start_url": "/sme/sa-gov-shop/", "scope": "/sme/sa-gov-shop/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

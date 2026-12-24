@@ -1,0 +1,1 @@
+{"name": "거래처 추천글 부탁", "short_name": "거래처 추천글 부탁", "start_url": "/sme/sa-review-ask/", "scope": "/sme/sa-review-ask/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "바쁜 주 늘리고 한가한 주 줄이기", "short_name": "바쁜 주 늘리고 한가한", "start_url": "/sme/sa-flex-week/", "scope": "/sme/sa-flex-week/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

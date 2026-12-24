@@ -1,0 +1,1 @@
+{"name": "우리 회사 임금표 짜기", "short_name": "우리 회사 임금표 짜기", "start_url": "/sme/sa-wage-table/", "scope": "/sme/sa-wage-table/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

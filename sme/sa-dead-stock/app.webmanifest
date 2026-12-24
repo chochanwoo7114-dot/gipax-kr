@@ -1,0 +1,1 @@
+{"name": "잠자는 재고 깨우기", "short_name": "잠자는 재고 깨우기", "start_url": "/sme/sa-dead-stock/", "scope": "/sme/sa-dead-stock/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

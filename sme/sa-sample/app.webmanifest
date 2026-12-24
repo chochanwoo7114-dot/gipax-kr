@@ -1,0 +1,1 @@
+{"name": "몇 개 뽑아 검사할까", "short_name": "몇 개 뽑아 검사할까", "start_url": "/sme/sa-sample/", "scope": "/sme/sa-sample/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

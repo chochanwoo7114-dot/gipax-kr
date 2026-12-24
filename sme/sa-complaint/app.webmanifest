@@ -1,0 +1,1 @@
+{"name": "불량 신고 답장", "short_name": "불량 신고 답장", "start_url": "/sme/sa-complaint/", "scope": "/sme/sa-complaint/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

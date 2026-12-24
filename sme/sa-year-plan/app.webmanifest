@@ -1,0 +1,1 @@
+{"name": "내년 목표 숫자로 쪼개기", "short_name": "내년 목표 숫자로 쪼개", "start_url": "/sme/sa-year-plan/", "scope": "/sme/sa-year-plan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

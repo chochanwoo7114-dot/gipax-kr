@@ -1,0 +1,1 @@
+{"name": "일감 없어 쉴 때 줄 돈", "short_name": "일감 없어 쉴 때 줄 ", "start_url": "/sme/sa-idle-pay/", "scope": "/sme/sa-idle-pay/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

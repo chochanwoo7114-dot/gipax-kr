@@ -1,0 +1,1 @@
+{"name": "포장비 줄이기", "short_name": "포장비 줄이기", "start_url": "/sme/sa-pack-cost/", "scope": "/sme/sa-pack-cost/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

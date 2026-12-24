@@ -1,0 +1,1 @@
+{"name": "지원사업 넣을까 말까", "short_name": "지원사업 넣을까 말까", "start_url": "/sme/sa-support-fit/", "scope": "/sme/sa-support-fit/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

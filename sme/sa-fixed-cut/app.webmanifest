@@ -1,0 +1,1 @@
+{"name": "고정비 줄일 순서", "short_name": "고정비 줄일 순서", "start_url": "/sme/sa-fixed-cut/", "scope": "/sme/sa-fixed-cut/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

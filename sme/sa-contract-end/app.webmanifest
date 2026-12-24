@@ -1,0 +1,1 @@
+{"name": "계약 끝나는 날 모아 보기", "short_name": "계약 끝나는 날 모아 ", "start_url": "/sme/sa-contract-end/", "scope": "/sme/sa-contract-end/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

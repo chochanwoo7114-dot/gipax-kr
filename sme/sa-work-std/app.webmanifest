@@ -1,0 +1,1 @@
+{"name": "작업 표준서 한 장", "short_name": "작업 표준서 한 장", "start_url": "/sme/sa-work-std/", "scope": "/sme/sa-work-std/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

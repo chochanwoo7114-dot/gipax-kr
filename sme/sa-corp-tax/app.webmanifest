@@ -1,0 +1,1 @@
+{"name": "법인세 어림", "short_name": "법인세 어림", "start_url": "/sme/sa-corp-tax/", "scope": "/sme/sa-corp-tax/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

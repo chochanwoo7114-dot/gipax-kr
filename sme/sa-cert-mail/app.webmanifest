@@ -1,0 +1,1 @@
+{"name": "내용증명 쓰기", "short_name": "내용증명 쓰기", "start_url": "/sme/sa-cert-mail/", "scope": "/sme/sa-cert-mail/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "AI에게 일 시키는 글", "short_name": "AI에게 일 시키는 글", "start_url": "/sme/sa-ai-ask/", "scope": "/sme/sa-ai-ask/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

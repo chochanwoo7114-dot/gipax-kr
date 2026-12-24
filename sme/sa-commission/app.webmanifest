@@ -1,0 +1,1 @@
+{"name": "영업 수당 짜기", "short_name": "영업 수당 짜기", "start_url": "/sme/sa-commission/", "scope": "/sme/sa-commission/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "연봉 올리면 회사 부담", "short_name": "연봉 올리면 회사 부담", "start_url": "/sme/sa-raise-plan/", "scope": "/sme/sa-raise-plan/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

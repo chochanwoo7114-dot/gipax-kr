@@ -1,0 +1,1 @@
+{"name": "한 쪽 상품 안내서", "short_name": "한 쪽 상품 안내서", "start_url": "/sme/sa-catalog/", "scope": "/sme/sa-catalog/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "세무사에게 보낼 질문", "short_name": "세무사에게 보낼 질문", "start_url": "/sme/sa-tax-ask/", "scope": "/sme/sa-tax-ask/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "손님이 찾는 말 고르기", "short_name": "손님이 찾는 말 고르기", "start_url": "/sme/sa-search-word/", "scope": "/sme/sa-search-word/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

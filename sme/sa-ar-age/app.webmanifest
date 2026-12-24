@@ -1,0 +1,1 @@
+{"name": "받을 돈 나이표", "short_name": "받을 돈 나이표", "start_url": "/sme/sa-ar-age/", "scope": "/sme/sa-ar-age/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

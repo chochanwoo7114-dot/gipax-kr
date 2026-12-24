@@ -1,0 +1,1 @@
+{"name": "세금계산서 늦지 않기", "short_name": "세금계산서 늦지 않기", "start_url": "/sme/sa-einvoice/", "scope": "/sme/sa-einvoice/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

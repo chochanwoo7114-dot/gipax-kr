@@ -1,0 +1,1 @@
+{"name": "한 거래처에 기대는 정도", "short_name": "한 거래처에 기대는 정", "start_url": "/sme/sa-customer-one/", "scope": "/sme/sa-customer-one/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

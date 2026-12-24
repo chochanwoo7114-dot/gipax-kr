@@ -1,0 +1,1 @@
+{"name": "상자 몇 개 실리나", "short_name": "상자 몇 개 실리나", "start_url": "/sme/sa-pallet/", "scope": "/sme/sa-pallet/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

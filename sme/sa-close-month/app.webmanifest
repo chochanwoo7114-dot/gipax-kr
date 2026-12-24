@@ -1,0 +1,1 @@
+{"name": "월 마감 점검표", "short_name": "월 마감 점검표", "start_url": "/sme/sa-close-month/", "scope": "/sme/sa-close-month/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

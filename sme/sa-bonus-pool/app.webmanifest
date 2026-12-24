@@ -1,0 +1,1 @@
+{"name": "성과급 줄 수 있는 돈", "short_name": "성과급 줄 수 있는 돈", "start_url": "/sme/sa-bonus-pool/", "scope": "/sme/sa-bonus-pool/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

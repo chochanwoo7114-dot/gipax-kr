@@ -1,0 +1,1 @@
+{"name": "배송 늦을 때 문자", "short_name": "배송 늦을 때 문자", "start_url": "/sme/sa-notice-delay/", "scope": "/sme/sa-notice-delay/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

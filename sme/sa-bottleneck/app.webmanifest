@@ -1,0 +1,1 @@
+{"name": "가장 막히는 공정", "short_name": "가장 막히는 공정", "start_url": "/sme/sa-bottleneck/", "scope": "/sme/sa-bottleneck/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

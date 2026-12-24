@@ -1,0 +1,1 @@
+{"name": "통장으로 며칠 버티나", "short_name": "통장으로 며칠 버티나", "start_url": "/sme/sa-cash-days/", "scope": "/sme/sa-cash-days/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

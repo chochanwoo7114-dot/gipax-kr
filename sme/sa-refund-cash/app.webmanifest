@@ -1,0 +1,1 @@
+{"name": "환불과 불량으로 새는 돈", "short_name": "환불과 불량으로 새는 ", "start_url": "/sme/sa-refund-cash/", "scope": "/sme/sa-refund-cash/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

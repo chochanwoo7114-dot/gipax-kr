@@ -1,0 +1,1 @@
+{"name": "위험성평가 점수", "short_name": "위험성평가 점수", "start_url": "/sme/sa-risk/", "scope": "/sme/sa-risk/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

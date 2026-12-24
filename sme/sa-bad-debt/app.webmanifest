@@ -1,0 +1,1 @@
+{"name": "떼인 돈 부가세 돌려받기", "short_name": "떼인 돈 부가세 돌려받", "start_url": "/sme/sa-bad-debt/", "scope": "/sme/sa-bad-debt/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

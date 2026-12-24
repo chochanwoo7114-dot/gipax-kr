@@ -1,0 +1,1 @@
+{"name": "수입하면 진짜 얼마", "short_name": "수입하면 진짜 얼마", "start_url": "/sme/sa-import-cost/", "scope": "/sme/sa-import-cost/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

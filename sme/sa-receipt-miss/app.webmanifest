@@ -1,0 +1,1 @@
+{"name": "증빙 없는 돈 찾기", "short_name": "증빙 없는 돈 찾기", "start_url": "/sme/sa-receipt-miss/", "scope": "/sme/sa-receipt-miss/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

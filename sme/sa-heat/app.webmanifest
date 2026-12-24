@@ -1,0 +1,1 @@
+{"name": "더운 날 쉬는 시간", "short_name": "더운 날 쉬는 시간", "start_url": "/sme/sa-heat/", "scope": "/sme/sa-heat/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

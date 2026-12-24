@@ -1,0 +1,1 @@
+{"name": "부가세 따로 모으기", "short_name": "부가세 따로 모으기", "start_url": "/sme/sa-vat-set/", "scope": "/sme/sa-vat-set/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

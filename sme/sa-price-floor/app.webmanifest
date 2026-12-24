@@ -1,0 +1,1 @@
+{"name": "이 값 밑으로는 안 팝니다", "short_name": "이 값 밑으로는 안 팝", "start_url": "/sme/sa-price-floor/", "scope": "/sme/sa-price-floor/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

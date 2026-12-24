@@ -1,0 +1,1 @@
+{"name": "가지급금 이자 확인", "short_name": "가지급금 이자 확인", "start_url": "/sme/sa-loan-owner/", "scope": "/sme/sa-loan-owner/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

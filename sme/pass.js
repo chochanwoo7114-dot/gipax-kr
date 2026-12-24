@@ -1,0 +1,1 @@
+(function(){var X=window.GPXHOME,n=+document.body.dataset.p;if(!X||!n)return;var b=document.getElementById("pb"),f=X.find("m",n);if(b)b.innerHTML=X.box("SME-ALL",f,location.pathname);if(X.on&&!(f&&f.until)){document.querySelector(".mp").inert=true;document.querySelector(".mp").style.opacity=.35;var d=document.getElementById("doc");if(d)d.closest("section").hidden=true}})();

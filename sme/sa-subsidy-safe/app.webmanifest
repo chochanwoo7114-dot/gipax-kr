@@ -1,0 +1,1 @@
+{"name": "안전 설비 지원 셈", "short_name": "안전 설비 지원 셈", "start_url": "/sme/sa-subsidy-safe/", "scope": "/sme/sa-subsidy-safe/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

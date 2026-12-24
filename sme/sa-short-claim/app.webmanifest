@@ -1,0 +1,1 @@
+{"name": "모자라거나 깨져 왔을 때", "short_name": "모자라거나 깨져 왔을 ", "start_url": "/sme/sa-short-claim/", "scope": "/sme/sa-short-claim/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

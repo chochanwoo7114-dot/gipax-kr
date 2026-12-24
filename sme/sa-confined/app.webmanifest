@@ -1,0 +1,1 @@
+{"name": "탱크와 맨홀 들어가기 전", "short_name": "탱크와 맨홀 들어가기 ", "start_url": "/sme/sa-confined/", "scope": "/sme/sa-confined/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "하도급대금 60일 확인", "short_name": "하도급대금 60일 확인", "start_url": "/sme/sa-sub-60/", "scope": "/sme/sa-sub-60/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "면접 점수표", "short_name": "면접 점수표", "start_url": "/sme/sa-interview-score/", "scope": "/sme/sa-interview-score/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

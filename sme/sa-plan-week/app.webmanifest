@@ -1,0 +1,1 @@
+{"name": "이번 주 생산 순서", "short_name": "이번 주 생산 순서", "start_url": "/sme/sa-plan-week/", "scope": "/sme/sa-plan-week/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "유통기한 먼저 나갈 순서", "short_name": "유통기한 먼저 나갈 순", "start_url": "/sme/sa-expire/", "scope": "/sme/sa-expire/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "고객 정보 지키기", "short_name": "고객 정보 지키기", "start_url": "/sme/sa-privacy/", "scope": "/sme/sa-privacy/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "하나를 몇 초에", "short_name": "하나를 몇 초에", "start_url": "/sme/sa-takt/", "scope": "/sme/sa-takt/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

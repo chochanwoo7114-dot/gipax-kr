@@ -1,0 +1,1 @@
+{"name": "입찰 넣을까 말까", "short_name": "입찰 넣을까 말까", "start_url": "/sme/sa-bid-price/", "scope": "/sme/sa-bid-price/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

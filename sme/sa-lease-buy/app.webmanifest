@@ -1,0 +1,1 @@
+{"name": "설비를 살까 빌릴까", "short_name": "설비를 살까 빌릴까", "start_url": "/sme/sa-lease-buy/", "scope": "/sme/sa-lease-buy/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
