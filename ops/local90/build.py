@@ -19,16 +19,16 @@ for c in CO:
     first=B.TX[c]['x'];row+=item(f'/local/{c}/',CO[c][9],first['name'],first['h1'])
     for n,i in enumerate(ids):
         x=X[i];P=f'{O}{c}/{i}/';os.makedirs(P,exist_ok=True);u=f'https://www.gipax.kr/local/{c}/{i}/';ALL.append(u)
-        rel=[ids[(n+j)%18] for j in(1,2,3,6)];x.update({f'r{j}':X[r]['name'] for j,r in enumerate(rel)},apps=S2['apps'])
+        rel=[ids[(n+j)%18] for j in(1,2,3,6)];x.update({f'z{j}':X[r]['name'] for j,r in enumerate(rel)},apps=S2['apps'])
         g=x['g'];fs={1:270,2:200,3:140,4:110}.get(len(g),90)
         if any(ord(z)>0x2e80 for z in g): fs=250
         svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" fill="{p}"/><path d="M0 392h512v120H0z" fill="{k}"/><text x="256" y="{205+fs*.36:.0f}" text-anchor="middle" font-family="Noto Sans CJK SC,Noto Sans,sans-serif" font-weight="900" font-size="{fs}" fill="{pk}">{E(g)}</text></svg>'
         open(P+'icon.svg','w').write(svg);nm=x['name'][d]
         json.dump(dict(name=nm,short_name=nm[:24],start_url=f'/local/{c}/{i}/',scope=f'/local/{c}/{i}/',display='standalone',background_color='#ffffff',theme_color=k,lang=hl,icons=[dict(src=f'icon-{z}.png',sizes=f'{z}x{z}',type='image/png',purpose=q) for z in(192,512) for q in('any','maskable')]),open(P+'app.webmanifest','w'),ensure_ascii=False)
         ld=json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":nm,"url":u,"description":x['p'][d],"inLanguage":[d,'ko'],"applicationCategory":"UtilitiesApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},ensure_ascii=False)
-        open(P+'t.js','w').write(f"var CC='{c}';"+LIB+pre+D[i]+f"\nvar T=MAKE('{i}');Object.assign(T.x,"+json.dumps({z:x[z] for z in('r0','r1','r2','r3','apps')},ensure_ascii=False)+");")
+        open(P+'t.js','w').write(f"var CC='{c}';"+LIB+pre+D[i]+f"\nvar T=MAKE('{i}');Object.assign(T.x,"+json.dumps({z:x[z] for z in('z0','z1','z2','z3','apps')},ensure_ascii=False)+");")
         def T(z,tag='span',a=''): return f'<{tag} data-t="{z}"{a}>{E((x.get(z) or S[z])[d])}</{tag}>'
-        v='?v=1';lk=''.join(f'<a href="/local/{c}/{r}/" data-t="r{j}">{E(X[r]["name"][d])}</a>' for j,r in enumerate(rel))
+        v='?v=2';lk=''.join(f'<a href="/local/{c}/{r}/" data-t="z{j}">{E(X[r]["name"][d])}</a>' for j,r in enumerate(rel))
         open(P+'index.html','w').write(f'''<!DOCTYPE html><html lang="{hl}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(nm)} | {E(x['h1'][d])}</title><meta name="description" content="{E(x['p'][d])}"><link rel="canonical" href="{u}"><meta property="og:title" content="{E(nm)}"><meta property="og:description" content="{E(x['p'][d])}"><meta property="og:url" content="{u}"><meta property="og:image" content="{u}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="{k}"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={gf}&display=swap"><link rel="stylesheet" href="/local/style.css?v=3"><style>:root{{--k:{k};--p:{p};--pk:{pk};--t:{ti};--ff:{ff}}}</style><script type="application/ld+json">{ld}</script></head><body>
 <header class="np"><div class="w"><a class="br" href="/local/{c}/apps/"><img src="icon.svg" alt="" width="38" height="38">{T('name')}</a><div class="lg" role="group" aria-label="Language"></div></div></header>
 <main><div class="hero"><div class="w">{T('h1','h1')}{T('p','p')}</div></div>
