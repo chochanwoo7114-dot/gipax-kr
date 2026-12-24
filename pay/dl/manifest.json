@@ -1,1529 +1,2567 @@
 {
- "ver": "2026.12.20",
+ "ver": "2026.12.24",
  "items": {
+  "STOCK-TENK": {
+   "name": "재고 무료 등록 상세판",
+   "group": "stock",
+   "bytes": 15366,
+   "sha256": "f3115e187d03a151dfdbf24fc40706ef5e57d9861dc0f3809a85ffa3fbea7070"
+  },
   "SK-AUDIT": {
    "name": "장기 재고 실사·분류 리포트",
    "group": "stock",
-   "bytes": 7671,
-   "sha256": "b26395def902055470576e401660915b4fe358180b53fa7fb9252866fa0ce513"
+   "bytes": 15303,
+   "sha256": "f5b45f178390e7ade7d29011fb4c039513e130b8a6fe914168496acf10547c60"
   },
   "SK-PRICE": {
    "name": "재고 처분 가격 산정표",
    "group": "stock",
-   "bytes": 7630,
-   "sha256": "324463aae8e5ea934619d1026e31166ccf8acab881449076ee74d230f4028712"
+   "bytes": 15708,
+   "sha256": "fb921034b0a4a8942901e23827cb13f6484b67c03aefbe297a6c05580dc6b353"
   },
   "SK-LIST": {
    "name": "재고 판매 목록·상세페이지 20품목",
    "group": "stock",
-   "bytes": 7624,
-   "sha256": "16e344bf4ced6c2956a0e6ee3e4ed207cb397ca7b3913f65a21ae8b6a1d2eaf3"
+   "bytes": 14955,
+   "sha256": "a7537769d8864066502d74ee87ea7c589a67b51484ac1462ec2b724a58367dcf"
   },
   "SK-BUYER": {
    "name": "재고 매입처 목록 30곳",
    "group": "stock",
-   "bytes": 7642,
-   "sha256": "e0d6a876d1136ed0729e9256e97bcd6bdf6f87429b1a5f559089752283fa1d53"
+   "bytes": 15292,
+   "sha256": "8eb8208ef18b464bc1aeb2379cb7f7ffaab4ad67dc79ede079dea4a961c55c1f"
   },
   "SK-B2B": {
    "name": "B2B 재고 거래처 등록 대행(3곳)",
    "group": "stock",
-   "bytes": 7624,
-   "sha256": "bdd9235f46afa4b5b7f5b55b13813b97b6e9a0f4e2aec78962e13093b98e423d"
+   "bytes": 15126,
+   "sha256": "db223b4d21f610fabcc03ca3b77e3e34278a12d696ea306acb5db6e5cf43cb69"
   },
   "SK-EXPORT": {
    "name": "해외 재고 판로 조사",
    "group": "stock",
-   "bytes": 7624,
-   "sha256": "9c2874920b452c2405b26450a459edddd0a389451001ee8f32a66b5b45877c25"
+   "bytes": 14921,
+   "sha256": "f97ecbdde7e30e0921724a32a8e9dbf058d3c9882da6c4d6db0a7445f577c696"
   },
   "SK-BUNDLE": {
    "name": "재고 묶음 상품 기획",
    "group": "stock",
-   "bytes": 7627,
-   "sha256": "9af8db6e96d8391dd561d194d6f4167ac789f4ac5495fd219936fbe7210004b9"
+   "bytes": 15423,
+   "sha256": "a0e75ce5c498cd064a681c9462ac8635fdf31514b168f5f99541238c7c1367b8"
   },
   "SK-DONATE": {
    "name": "재고 기부 준비 자료",
    "group": "stock",
-   "bytes": 7650,
-   "sha256": "a8be592f538430b055ccceeec0ba6981ac6d5df59b7a1adf3b272cb15adeb5e2"
+   "bytes": 15277,
+   "sha256": "06577d1a0e128e3d3c97b8dbeceb3e81a5a50537f1653799378bc72c98aad3ac"
   },
   "SK-PREVENT": {
    "name": "재고 예방 발주 기준표",
    "group": "stock",
-   "bytes": 7640,
-   "sha256": "9b02e16a9930efb1d4d9a76187a130853bbae2adf076e69bde393479e241a87e"
+   "bytes": 15562,
+   "sha256": "127b72a47f1db6a22fc2f2d9eeec472a006223c1d577061a330ad7ccb37f269b"
   },
   "SK-MONTH": {
    "name": "재고 회전 관리 월 구독(1개월)",
    "group": "stock",
-   "bytes": 7627,
-   "sha256": "8481fdbd6ae3fd256e157fe27d76af6f14a2e8239b5d9a746aae4cc172981ffa"
+   "bytes": 15183,
+   "sha256": "5069b53b81c4093e50e2f06a41cda611a5b83bec6ab4cce358371458ffdeee1c"
+  },
+  "TOGETHER-TENK": {
+   "name": "공동구매 효과 미리보기 상세판",
+   "group": "together",
+   "bytes": 15533,
+   "sha256": "ea4ff25a721e053ed668c1b70f2ce2afcc78667b7c0203c69d0f1f5c58397d3e"
   },
   "TG-RFQ": {
    "name": "품목 1개 묶음 견적 대행",
    "group": "together",
-   "bytes": 7569,
-   "sha256": "05aca141f4892f993ef49607437de53ceff59941812f9e1c3d28b3a44b6950e0"
+   "bytes": 15319,
+   "sha256": "2f4625c012961d48033d5139d64e99b2b523cc1d3a40868d8ad1eb522b780550"
   },
   "TG-SPEC": {
    "name": "구매 사양서·규격 표준화",
    "group": "together",
-   "bytes": 7618,
-   "sha256": "1e4287bfb2a61543ea5bac735468f48e962d36df692fe21865878f3bc31761cb"
+   "bytes": 14837,
+   "sha256": "2ea084dad6ee02288afaa3443839d16b5db1329310a79d88fb0f2c3f5a506d18"
   },
   "TG-AUDIT": {
    "name": "연간 구매 절감 진단",
    "group": "together",
-   "bytes": 7644,
-   "sha256": "bccf7626d7f69bfc3ab21d6ddf12e0365065f7aa9d1c198bcc585d4f35064680"
+   "bytes": 15411,
+   "sha256": "fa2ac5a3be448904450ac3afdd2c39ded74f0829ba69ddc879dfa263f35740e3"
   },
   "TG-CONTRACT": {
    "name": "단가 계약서·납품 조건 점검",
    "group": "together",
-   "bytes": 7745,
-   "sha256": "084dfd8501884aa43a8df9c927c36c94ae6688ed3952977b764180d3dc538216"
+   "bytes": 118280,
+   "sha256": "8276e29313009925fe0c4a8a181d2438486b73fead7c8c59d79720527631b103"
   },
   "TG-FIXED": {
    "name": "전기·통신·보험 계약 공동 재견적",
    "group": "together",
-   "bytes": 7652,
-   "sha256": "c39a1dae264e63779f39df5475370640ae1d7a26eb667f16f0a5077175b20d37"
+   "bytes": 15296,
+   "sha256": "2e07e139697ec8603a599c8fae7592476cc44abe6f807a4825d81b42d6e0e73b"
   },
   "TG-LOGI": {
    "name": "공동 물류·배송 묶음 설계",
    "group": "together",
-   "bytes": 7630,
-   "sha256": "3a927365eccd8b73f80c9af6b22c5aee2ebc4a3c3e587fe5c2e7527acac0ee71"
+   "bytes": 15324,
+   "sha256": "1be0be93de0631c49810004a5d8bdd355aecf9e467a3730bfbe1065a4034a0a0"
   },
   "TG-COOP": {
    "name": "협동조합·공동구매 모임 설립 키트",
    "group": "together",
-   "bytes": 7674,
-   "sha256": "942d1a242ec1009475d881a6c3ba3eb0761b348604f5f98ee451e95aa431a539"
+   "bytes": 147622,
+   "sha256": "d5ff06fad9a49488672e84dae7b7ba87caf4a05e294fa620a593edc9763ddc9c"
   },
   "TG-TENDER": {
    "name": "공급사 공개 경쟁 견적 운영(1회)",
    "group": "together",
-   "bytes": 7667,
-   "sha256": "a8d09837c176e89bbd74b3cfd41eee747f3e6829ad59f5fbe6376b6c41e4797a"
+   "bytes": 15340,
+   "sha256": "7066649f271aa25750239e431469f432e9b655bf3994a1646e3c48e08fd5d556"
   },
   "TG-MONTH": {
    "name": "구매 대행 월 구독(1개월·5품목)",
    "group": "together",
-   "bytes": 7610,
-   "sha256": "789903a4d38b7e4249db3c814e20092ad5de14bcbfbe30449460ddea5eed6fb8"
+   "bytes": 15237,
+   "sha256": "ad33c23a4ace218ab3aeb54dba9f69b6f3f79cffef4bfc2980dda86eae52834a"
   },
   "TG-YEAR": {
    "name": "연간 구매 파트너(12개월)",
    "group": "together",
-   "bytes": 7594,
-   "sha256": "ee5b8afc2dbe83de3cdcc59439f10b69563a8118395354e47b5aa8532c0ee5dc"
+   "bytes": 15316,
+   "sha256": "52968b0c61b07bcc982f0a308a3660fc9541e32c85a83b9b540256fdd3941e00"
+  },
+  "HALFDAY-TENK": {
+   "name": "필요 분야 무료 상담 상세판",
+   "group": "halfday",
+   "bytes": 15404,
+   "sha256": "76b0f1bd0beafa4a49bc0368e0c803549844cdc80675bac0eeb341c91745c751"
   },
   "HD-DIAG": {
    "name": "반나절 경영 진단(1회 4시간)",
    "group": "halfday",
-   "bytes": 7635,
-   "sha256": "81d24dcd2363a899d94559760e51b5533bbbf64ed208a6b6af736fc446eccc91"
+   "bytes": 15141,
+   "sha256": "8adbe26eb4ef4329e5cdd96a10a1c36b555e277d750492ec3ef9635527d47645"
   },
   "HD-ONE": {
    "name": "분야 전문가 반나절 1회",
    "group": "halfday",
-   "bytes": 7591,
-   "sha256": "8f8d7a2a2061e1f83c62c7ef3abedf6aebb9a30c9dee299b59c46cde3cb07e6c"
+   "bytes": 14862,
+   "sha256": "b2aaeff02bfcd25a1caae38d9437e15ec7b68ec9f4e6c60a63c36acb3ab6143d"
   },
   "HD-CASH": {
    "name": "13주 자금 흐름표 구축",
    "group": "halfday",
-   "bytes": 7602,
-   "sha256": "59af37c543a40b2c6fc99e9a8922542cd4352db8e648a56bfc241ae2850a4fad"
+   "bytes": 15201,
+   "sha256": "21e316e1083d71af31f91335bb310a12b02e8a07ac3eb473e8c024c3fc97c5cb"
   },
   "HD-BOARD": {
    "name": "월간 경영회의 진행(1개월)",
    "group": "halfday",
-   "bytes": 7567,
-   "sha256": "5dae41adccae2c8d1cbbc07ab1639aaa0cf286fdd8e39cf6bf5afc83794fc27a"
+   "bytes": 14977,
+   "sha256": "6b86787fa94983aa201079f5fdbabf5900d075a56f4beb2f88aab08c619c8fd7"
   },
   "HD-BUDGET": {
    "name": "연간 사업계획·예산 수립",
    "group": "halfday",
-   "bytes": 7606,
-   "sha256": "0db9ea89e0530dd2ef9a946c3350c8d638085b35f77c48c8fbd7422e27cba686"
+   "bytes": 15251,
+   "sha256": "e256bae0b23b88602253da8d3a0bdecf09f05585d21be065db63baedc3d20258"
   },
   "HD-MKT": {
    "name": "90일 마케팅 실행 계획",
    "group": "halfday",
-   "bytes": 7581,
-   "sha256": "829a980a519ddca19295dfc0af14e2e064cd74c3ffd97b11ed2768e028f0fd69"
+   "bytes": 15183,
+   "sha256": "bac1bb87ab95cafcd224a46431bf5a0519e81b7a45aa56e1b3ce7fed097320d0"
   },
   "HD-HR": {
    "name": "인사 제도 기본 설계",
    "group": "halfday",
-   "bytes": 7588,
-   "sha256": "4b98f6d7bcc0daef13ae84641fc234814f84f96b73a0e04cdfa50dafa00ba4a4"
+   "bytes": 15264,
+   "sha256": "ceb1922706da6f0efa449af5e632de0ca57af08da317f82aa72a6d90ec58709c"
   },
   "HD-PLAN": {
    "name": "대출·투자용 사업계획서 정리",
    "group": "halfday",
-   "bytes": 7655,
-   "sha256": "8c4d5f51e7f3452b7d11fa7e4519170c190be1897eb599237c51acbc3a052a76"
+   "bytes": 14855,
+   "sha256": "8278bd89a5aeb02e696b7ab199177b25291f3d1c6b0c84fb7c77533ed2079f54"
   },
   "HD-MONTH": {
    "name": "월 4회 반나절 자문(1개 분야·1개월)",
    "group": "halfday",
-   "bytes": 7597,
-   "sha256": "09bc58fca996a7ef2bec0ec0ee70dadca3414b05525e64c44479a9b79885af56"
+   "bytes": 14890,
+   "sha256": "e8d09f445498a88e18621afdb2832e766c91ed1c7153b0b03c2399b278e2bb1c"
   },
   "HD-Q3": {
    "name": "3개월 반나절 자문(1개 분야)",
    "group": "halfday",
-   "bytes": 7579,
-   "sha256": "c803a2d03dee29d414f01882c0c0f1cb36f7f810b37c7084a960bf5a1a177b0f"
+   "bytes": 15277,
+   "sha256": "50daa0c0347fed125f41dfe012c38ae8440f291f62006f1a236195e2b41a43ff"
+  },
+  "EXPORT-TENK": {
+   "name": "정부 수출 지원 길잡이 상세판",
+   "group": "export",
+   "bytes": 15379,
+   "sha256": "64c373b2c663fa11b849af697e4b70de5ae677b0f46e11f29bd3a6b9300ed5a1"
   },
   "EX-HS": {
    "name": "HS코드·관세율 조사(품목 3개)",
    "group": "export",
-   "bytes": 7503,
-   "sha256": "15c3791710b4f527c3637d32e40633137672f6df31fbd853115f99acac0468b5"
+   "bytes": 14932,
+   "sha256": "a83452610d75128ead88a23f99866a46485a749adc79c4410676ef50c2be0a63"
   },
   "EX-SAMPLE": {
    "name": "견적서·샘플 발송 서식 키트",
    "group": "export",
-   "bytes": 7613,
-   "sha256": "b4ffbeadf96b020c899a02123c5306e88844d7b1713f70833c8ee8875827f4ff"
+   "bytes": 306402,
+   "sha256": "ec4807d9c4eb36f3e7248bf3d2abd296e64d81616dde391d3d6176fc96378352"
   },
   "EX-KIT": {
    "name": "영문 회사소개서·바이어 제안서",
    "group": "export",
-   "bytes": 7496,
-   "sha256": "7a40d629a3f58973eb8e1c2f4728a96df4c0458f88eb9df8dd9a03a08a9106f9"
+   "bytes": 14798,
+   "sha256": "09eca72355c39452d520caa6c50c15b965d691ce48455a88baa223107f3a2226"
   },
   "EX-FTA": {
    "name": "FTA 원산지 기준 점검표",
    "group": "export",
-   "bytes": 7534,
-   "sha256": "794b465eaeaffb4c8676908d99d8bef09b73fcc9fc762ef30faeba05ce093906"
+   "bytes": 15199,
+   "sha256": "5977746dee91da48ac2a657e73e0b15befbd5e3defd0a7a2274115923905ab44"
   },
   "EX-VOUCHER": {
    "name": "수출바우처 신청 서류 준비",
    "group": "export",
-   "bytes": 7569,
-   "sha256": "a0f3776b6cef2693057622d16c7f64521f1282c9d9a86def9bcbc0b8667ce0aa"
+   "bytes": 14785,
+   "sha256": "e62b3c30d38f42f1031753cf15cbe8e4263dde96076ab9062aec2fb9fc98963c"
   },
   "EX-MATCH": {
    "name": "해외 바이어 목록 30곳",
    "group": "export",
-   "bytes": 7532,
-   "sha256": "4fc4d51a3f1672b11cb7c9ef7263a6e61abc5dcd6e336782c07e03ce0029c21b"
+   "bytes": 14942,
+   "sha256": "227352abbba0375881b0ff365dbc3b5ab0f623bbe59a9729c4ba1f56e3a267b7"
   },
   "EX-MALL": {
    "name": "해외 B2B 플랫폼 입점 대행(1곳)",
    "group": "export",
-   "bytes": 7561,
-   "sha256": "11559bcbb59766cf136a60efa89bd096cea0cc4939395778433c8ec48c01665c"
+   "bytes": 14920,
+   "sha256": "f3024d0f93323247b405fbb25e07feb130090d9c5cad2fae34ac5cd3e1f108bb"
   },
   "EX-MAIL": {
    "name": "바이어 연락 대행 30곳",
    "group": "export",
-   "bytes": 7505,
-   "sha256": "41d5d203ac0b79e669e1ada8d550701a9dd4ce771af7b2f63490084d20438733"
+   "bytes": 14899,
+   "sha256": "9db73f3f8acdacdbd4b01ace0c841426b3a9a9eb14d67a6e7ff159b1373779c9"
   },
   "EX-SHOW": {
    "name": "해외 전시회 참가 준비 패키지",
    "group": "export",
-   "bytes": 7569,
-   "sha256": "cb4f5b173532ea70713ff26a1abbf5369d6d1d5b41a64df0fdd6e8b68c1a16d9"
+   "bytes": 15292,
+   "sha256": "c21ef3c334a65ed6910888dd53f5b92adef340e8636254d897760962128053f3"
   },
   "EX-MONTH": {
    "name": "수출 실무 월 동행(1개월·월 4회)",
    "group": "export",
-   "bytes": 7565,
-   "sha256": "a42d77b7910abb39b8fe660e4c4ee97b3c50bbc977e87b1c16f27770ccf659b8"
+   "bytes": 14878,
+   "sha256": "9110deb88bafe72421fca825055aa9baa0884f7a16d63a3aaa0f41743ccfa91a"
+  },
+  "REVIEW-TENK": {
+   "name": "리뷰 이벤트 법 기준 점검 상세판",
+   "group": "review",
+   "bytes": 15387,
+   "sha256": "292685fd449300036552ae315d15b37beb451c848aa87ff07329473147736c1b"
   },
   "RV-30": {
    "name": "불만 리뷰 답글 30건 집중 정리",
    "group": "review",
-   "bytes": 7492,
-   "sha256": "b132c4ca6a2cbd357d9c0740cf6f8635f12139c20b7946c5d78d4174034227f9"
+   "bytes": 15014,
+   "sha256": "dd3cff759b58d715254b0d7dae273e7232c413298baf74f1c54d4771ca31edf9"
   },
   "RV-MONTH": {
    "name": "리뷰 답글 대행 월 구독(1개월)",
    "group": "review",
-   "bytes": 7568,
-   "sha256": "6a7bd72fda2153b15a9474876ff3805b1a60ac49d1e639c67a7e3f32b9f03969"
+   "bytes": 14884,
+   "sha256": "3b23f6d95a26bd8193d703059757cb47a0aef844095ab388ab938f0e5167fc4c"
   },
   "RV-AUDIT": {
    "name": "평판 진단 리포트",
    "group": "review",
-   "bytes": 7512,
-   "sha256": "4861b545ec86deb00e9c2773bb19072a2a988cf2e9763f0351daf66d45e7d2e0"
+   "bytes": 15207,
+   "sha256": "d2911afe3207cecdae87082889a95579ba749e2ae976580ee90890c060a342f5"
   },
   "RV-PROFILE": {
    "name": "지도·플랫폼 업체정보 정비(3곳)",
    "group": "review",
-   "bytes": 7615,
-   "sha256": "897cbc4bd4602735696645252086662f07e348940660dc8a28b8eee1023e37d2"
+   "bytes": 14838,
+   "sha256": "b499746536b7aa4e300ac9eb9963d5400e3230ab35d96cb37bf0d47af5868f60"
   },
   "RV-GUIDE": {
    "name": "매장 응대 매뉴얼·답글 문구집",
    "group": "review",
-   "bytes": 7544,
-   "sha256": "083081114c4f6dd9dcfd61a8b0a7b3a9e954db447c7cc20801e104d987750138"
+   "bytes": 124548,
+   "sha256": "bdf8c503f43619e76025f3b2678697647950c8cf87b2e4dde79043e08ebca04e"
   },
   "RV-REPORT": {
    "name": "경쟁 매장 리뷰 비교 리포트",
    "group": "review",
-   "bytes": 7554,
-   "sha256": "5801e057537335f0e739045c27a97d684694c068103e21d5c2e2ac8fe7dfba3a"
+   "bytes": 14633,
+   "sha256": "a024d818f52316c65afbf0a7f7663b115a13d0e310effd47ca8d9327104db3aa"
   },
   "RV-MULTI": {
    "name": "다지점 답글 대행 월 구독(3지점·1개월)",
    "group": "review",
-   "bytes": 7561,
-   "sha256": "1171756a66f88feb07af93f1b162f17a841724029d92abd7024827868f4ade9e"
+   "bytes": 15213,
+   "sha256": "20c0cea512c0d75e44371e8f44992143dde7733b5adcdb33f9b0576242aa4df9"
   },
   "RV-EDU": {
    "name": "직원 응대 교육 1회(2시간)",
    "group": "review",
-   "bytes": 7532,
-   "sha256": "2753edf237350101e3d8fcb7fa10d895f3243c69547a19ba7d18a4fad5a735f4"
+   "bytes": 14839,
+   "sha256": "9f2b3af09bf9bdcc75d9a4a5af608f19527f1296ab792d717431857ee4598e29"
   },
   "RV-CRISIS": {
    "name": "평판 위기 대응 패키지",
    "group": "review",
-   "bytes": 7563,
-   "sha256": "ec4e734e1d157fcca0569cad19fe26fdca7b58860bdf3f42908abbcd2b4f489e"
+   "bytes": 14879,
+   "sha256": "7439f651c33d31790de1b6aca7db8d31b61008b9b250577ca514e612f0894353"
   },
   "RV-YEAR": {
    "name": "리뷰 답글 대행 1년",
    "group": "review",
-   "bytes": 7492,
-   "sha256": "be2bd4ba5fd68ab62836c9f8cc0ab5b78298abd08e8c2150b26447ce41c4e337"
+   "bytes": 14759,
+   "sha256": "c3d84eb61c0caca9c37b8082583adfa72623b06495ba7da8ce0f22ad085eb42e"
+  },
+  "FIRSTSUB-TENK": {
+   "name": "우리 회사 의무 달력 진단 상세판",
+   "group": "firstsub",
+   "bytes": 15484,
+   "sha256": "d34a0fc54eb5111305a16f6e2685fce6f97ace2ce47df1984bed7e6915a95a34"
+  },
+  "SUB-CALL-M1": {
+   "name": "AI 전화 접수원 기본 1개월(100분)",
+   "group": "firstsub",
+   "bytes": 15151,
+   "sha256": "132584293196515a018e2088babb12a747de5b15c73dde5eaf5e0878389362fb"
+  },
+  "SUB-CALL-M2": {
+   "name": "AI 전화 접수원 중간 1개월(300분)",
+   "group": "firstsub",
+   "bytes": 15060,
+   "sha256": "78fc1fb7be1b65dd5b8ea14fd2009e373b4ccf8f22d1acec96d77054ad392be6"
+  },
+  "SUB-DUTY-M1": {
+   "name": "법정 의무 달력 알림 1개월",
+   "group": "firstsub",
+   "bytes": 14931,
+   "sha256": "cd986e00f5c1aa7950d78530ed51447f11989ab5fa4ae81398f250e798ef6031"
+  },
+  "SUB-BOOK-S1": {
+   "name": "경리 자동 분류 솔로 1개월(직원 1명)",
+   "group": "firstsub",
+   "bytes": 15126,
+   "sha256": "7c85c7fe603a795b4cc8fb5e643935bf6e82277d31d715d14cf6dd967abba22e"
+  },
+  "SUB-BOOK-S2": {
+   "name": "경리 자동 분류 스몰 1개월(직원 2~4명)",
+   "group": "firstsub",
+   "bytes": 15394,
+   "sha256": "555e9cdf286932a8adb38c897534f46fb278ef087e521898d7480a2d80b6ac45"
+  },
+  "SUB-TRIO-M1": {
+   "name": "3종 묶음 1개월(전화 기본·의무 알림·경리 솔로)",
+   "group": "firstsub",
+   "bytes": 15110,
+   "sha256": "e245015fc8368e2f1d7d66132093f9292efc3e7511532d1d483409e6d15a56f2"
+  },
+  "PASS-FAMILY-M1": {
+   "name": "GIP 패밀리 패스 1개월",
+   "group": "firstsub",
+   "bytes": 15120,
+   "sha256": "417ebcaca35a5f5086079b6ad0ebc3f9781531ae218606251dab4d101d818a97"
+  },
+  "IEUM-TENK": {
+   "name": "승계 꿀팁 20 · 절세 10 · 사례별 100가지 안내 상세판",
+   "group": "ieum",
+   "bytes": 15527,
+   "sha256": "062ee3e4ad9368af45311a4c0b2886c2d0e80a85b6c3eb23398751c1cce7674f"
   },
   "IE-CHECK": {
    "name": "승계 준비 정밀 진단 리포트",
    "group": "ieum",
-   "bytes": 7633,
-   "sha256": "ba89269797006e30475fb1f5fd393fd4ec1e080b929d3131786521d695098044"
+   "bytes": 14935,
+   "sha256": "384a5423eda7b0e12c725b2fe081b784423e21cb7698b370f248e7f08eb718db"
   },
   "IE-VALUE": {
    "name": "비상장주식 가치 간이 평가",
    "group": "ieum",
-   "bytes": 7678,
-   "sha256": "cfc11ec43fc16d077ebfd6740e5a1f74ab4e58ca9faf37f8744ac4f1296777e5"
+   "bytes": 15421,
+   "sha256": "df890149ec41fc18ef39916b6696697fd3863bdc0647b2871f265d6ba8877260"
   },
   "IE-CLEAN": {
    "name": "승계 걸림돌 정리 점검표",
    "group": "ieum",
-   "bytes": 7665,
-   "sha256": "48529f118df012d9031b2b3a7b026b2e479a1dc840d7e313e53c426a954f7597"
+   "bytes": 15028,
+   "sha256": "3c0031bbac78585e87b702a55d77608f7097a07e52f053e05cbf899e912c6174"
   },
   "IE-SIM": {
    "name": "승계 경로별 세금 비교",
    "group": "ieum",
-   "bytes": 7624,
-   "sha256": "4f822e73146925bad3c29f0f9063b7dc318a821bf72bfe21e5c09e5e1c13b9bd"
+   "bytes": 15252,
+   "sha256": "7a9821f2daf5cdaaae76fd75ac56adb01033fd214c741630fbf79650cd6fc530"
   },
   "IE-RULE": {
    "name": "정관·주주 약정·임원 퇴직금 규정 점검",
    "group": "ieum",
-   "bytes": 7688,
-   "sha256": "acbdd39ad55cf3a6738ddf84728f7b03aef9c1c7e2520c62bfd97921349b3554"
+   "bytes": 14994,
+   "sha256": "7acbfdd0e128b538da784678975b8b2601f5a7d7d0142413b36e13bb9373b7c1"
   },
   "IE-FAMILY": {
    "name": "가족 승계 회의 진행(2회)",
    "group": "ieum",
-   "bytes": 7604,
-   "sha256": "3fdc3f1156883d7151e052beb613e8940534c4fbf0a7c6da76ff33eecf5db6a4"
+   "bytes": 14889,
+   "sha256": "e3dd261297aec564105e1f79787893cbfbb8bc8aa170b665ab55d1ecb69fd979"
   },
   "IE-PLAN": {
    "name": "10년 승계 로드맵 설계",
    "group": "ieum",
-   "bytes": 7639,
-   "sha256": "6d3013a3400f2896a2b34032f970f91a8b13c8f4e4fdf55c6130cdc6bb97e3c7"
+   "bytes": 14924,
+   "sha256": "2a84c43ba960bc4b542e5c5a92613b470f4e759be06c56d82654b2b5156d16cd"
   },
   "IE-3RD": {
    "name": "제3자 승계 준비 패키지",
    "group": "ieum",
-   "bytes": 7623,
-   "sha256": "aeeaa42c7982fb888a9e066ffddfb3cf2cb6b4ae594066a9158e634cd896ce32"
+   "bytes": 15400,
+   "sha256": "82231494f0eb811345b90854109c0f3634c0db7552c8bc6a80602ebaf5eb9f6d"
   },
   "IE-CARE": {
    "name": "승계 후 사후관리 1년 점검",
    "group": "ieum",
-   "bytes": 7601,
-   "sha256": "10c129ee3e08d46fc393bf801d158d58f797764324130b3f138c5882cffdd4b6"
+   "bytes": 15316,
+   "sha256": "b89cc705bfc9659ab9ae0b964586d48714af7a88ce4a0e201df054f632d3f77d"
   },
   "IE-HEIR": {
    "name": "후계자 육성 12개월 과정",
    "group": "ieum",
-   "bytes": 7599,
-   "sha256": "b11f894891e6868ca28838fdb15bd7c44f120d2997b6f2f9ef65879fd20387ad"
+   "bytes": 14872,
+   "sha256": "c43340dbc628856cc380e65568a9a2a97c35063f1ef029f912f9899ead348c49"
+  },
+  "CEOCLASS-TENK": {
+   "name": "수업 목록 둘러보기 상세판",
+   "group": "ceoclass",
+   "bytes": 15328,
+   "sha256": "11b53b713a20ac3f23d645dae1c4f4dc656bc95d42dd6ad9bbaf6d813d9852ee"
   },
   "CC-MONTH": {
    "name": "사장님 공부방 월 회원(1개월)",
    "group": "ceoclass",
-   "bytes": 7520,
-   "sha256": "c77553497960796927665d9be4308c820a5ad7cd1483262fa6d0ace35e4fbf4c"
+   "bytes": 14810,
+   "sha256": "35b63843790e85cba577518512ec59e66d8965f287e12532d64f83faf230183c"
   },
   "CC-PROMPT": {
    "name": "업종별 AI 지시문 300선",
    "group": "ceoclass",
-   "bytes": 7502,
-   "sha256": "dcf8dafe8ad0584fcd5619a262ae56d5871860d8214f2c920dc3afc2abae3309"
+   "bytes": 346261,
+   "sha256": "c3f5375b3e44d6436062490fccc0bb6f1e44797427adb6764dd67343941301b6"
   },
   "CC-CERT": {
    "name": "수료 과제 첨삭 + 수료증",
    "group": "ceoclass",
-   "bytes": 7469,
-   "sha256": "b5b7a7779050a7a259107882c4b122e13a5928b8e2ad9ed49309cf8f53eca905"
+   "bytes": 14716,
+   "sha256": "29e7baf83c5d7a4836d75a3c7445643609fb8cb1a75d290eaf34e4ec7147cde9"
   },
   "CC-CIRCLE": {
    "name": "대표 학습 모임 월 회원(1개월)",
    "group": "ceoclass",
-   "bytes": 7510,
-   "sha256": "27a96dd5962ce8b8491bc5bb6cf0de04060f2891612b1da76ba560ed227b7625"
+   "bytes": 14744,
+   "sha256": "039db66f40b85ddabb4e2bb2b58f0a5377f3f8b9d7ea5887442bd17166919513"
   },
   "CC-GPT": {
    "name": "AI 실무 1일 특강(온라인 4시간)",
    "group": "ceoclass",
-   "bytes": 7563,
-   "sha256": "37ee6b8957f4f82b51f0ef434efd9cd3a425f966b64380fb5575ebf6067e78b3"
+   "bytes": 15255,
+   "sha256": "d45619205fd8004430cc27314a09ea8be24df3c6c902c8abbf303a34a5e7ebd4"
   },
   "CC-NUM": {
    "name": "대표의 숫자 읽기 4주 과정",
    "group": "ceoclass",
-   "bytes": 7511,
-   "sha256": "db3813c4713c5cfeabe8d073c045753ded29768affc8706ac032d941860dac24"
+   "bytes": 15119,
+   "sha256": "03a821c84028e712122033d841000f858bafa3e47689cc1050a315091e129930"
   },
   "CC-YEAR": {
    "name": "사장님 공부방 1년 회원",
    "group": "ceoclass",
-   "bytes": 7437,
-   "sha256": "84332c72d21ce2b024b023db0d65ca3c8ce6ff20524baa66be20a5297d3e2fe5"
+   "bytes": 14782,
+   "sha256": "70a19157734af477cc8bffc89a00ffb2d904f603df0df8803096eb84144cdceb"
   },
   "CC-1ON1": {
    "name": "대표 1:1 AI 코칭(90분)",
    "group": "ceoclass",
-   "bytes": 7485,
-   "sha256": "2672590dfb12835c9839ede7d01f5ab451130964d63c02958558d807cfd1f8fb"
+   "bytes": 15176,
+   "sha256": "28e903df3d2e68444976735e53b52e578d68ccebec115e85088aeaf52dd1556a"
   },
   "CC-CAMP": {
    "name": "8주 AI 경영 부트캠프",
    "group": "ceoclass",
-   "bytes": 7505,
-   "sha256": "b4fc5eb74e619f47d28133735f0530e44e3280c42f3fe70956a7ecec94b7946b"
+   "bytes": 14803,
+   "sha256": "2b18e829273f7a8cf3f318043d82fb7e2554bc315d8dc566018dbafdd58903e8"
   },
   "CC-TEAM": {
    "name": "직원 AI 교육(사내 방문 3시간)",
    "group": "ceoclass",
-   "bytes": 7496,
-   "sha256": "fa476a613c7da7498e31a55fdc8b147d7fab86e0c8abcec9f3ee62dc051e9669"
+   "bytes": 14750,
+   "sha256": "2eb6da2e982e0e1732fba4a5ab83fea147b25fcf51b7512a2df39e43644ad227"
+  },
+  "MARGIN-TENK": {
+   "name": "남는장사 1만 원 맞춤 점검표",
+   "group": "margin",
+   "bytes": 15108,
+   "sha256": "3b9e747820889d5ac51e45fc13ff0eb76b08c674e021bd04c4244b96e3435528"
   },
   "MG-LINK": {
    "name": "납품단가 연동 준비 패키지",
    "group": "margin",
-   "bytes": 7565,
-   "sha256": "810f169a3de34309e4c9b4bf07308d2d88c67140a64ac45af8d9306540beb393"
+   "bytes": 15318,
+   "sha256": "1436e01f2e9fb1315a1d9140bae59aedad20f0dd47a0a8b1fe34c25bb4dd0cf0"
   },
   "MG-WATCH": {
    "name": "단가 감시 월 구독(1개월)",
    "group": "margin",
-   "bytes": 7610,
-   "sha256": "8f64396564d8a56cdcdd8d3167c22dd92d4e2fcec5e21fcf343ba45a1eca1500"
+   "bytes": 15538,
+   "sha256": "6ee125b9d06458b79932ee871e65c6555f7e3ddbec7c94abb89f1f8c969f4402"
+  },
+  "CEO-TENK": {
+   "name": "CEO 고민 해결 센터 1만 원 맞춤 점검표",
+   "group": "ceo",
+   "bytes": 15225,
+   "sha256": "8e134278f67a063efbfac360b34a919f77b83312dd19176c298623e2a7cd8519"
   },
   "CEO-CHECK": {
    "name": "CEO 8대 고민 정밀 진단 리포트",
    "group": "ceo",
-   "bytes": 7845,
-   "sha256": "5da699b223cd9a7b5d462747583ffdbf1cedf0673a69662a9d048a5612002e26"
+   "bytes": 15693,
+   "sha256": "6e816723110d37bf84ae07fdf9ed505921cc6254e334165f65cca2263dc80b2a"
   },
   "CEO-DESK": {
    "name": "CEO 경영 비서 월 구독(1개월)",
    "group": "ceo",
-   "bytes": 7839,
-   "sha256": "c3aec992b84ae87171ab53ca5d920eb6f929cbc2e3b1d9ae098d70c5f3c3740e"
+   "bytes": 14910,
+   "sha256": "d1ab9390a643d272924019e9934c50a3e241a1e370be37681865d21cde557409"
   },
   "CEO-SALES90": {
    "name": "90일 매출 회복 프로그램",
    "group": "ceo",
-   "bytes": 7820,
-   "sha256": "aa94175928d14d51ca2d8e092b63035dd0d50fa99446aaba205f37557658c23f"
+   "bytes": 15372,
+   "sha256": "73212c129b368f1588e039593df5b4ee41fc1c9f9693e6561c32341a732114cb"
+  },
+  "LAW-TENK": {
+   "name": "헬로법 Hello Law 1만 원 맞춤 점검표",
+   "group": "law",
+   "bytes": 15000,
+   "sha256": "fce6aaf2f62c3811a334d10f37d3edb9593955d114a8c2915cbd95d903762bfa"
   },
   "LAW-LIFE": {
    "name": "생활·증명 서식 1종",
    "group": "law",
-   "bytes": 7310,
-   "sha256": "3d1ea1da13ef354b52e399e71cb190af6e7b639cd874f46e95593d92269aae4a"
+   "bytes": 374898,
+   "sha256": "1cf566ad8d598fc835cbad62ae205ad9d9eb8067974c649daf8dcc9b4e0bd878"
   },
   "LAW-CERT": {
    "name": "내용증명 서식 1종",
    "group": "law",
-   "bytes": 7252,
-   "sha256": "12f5b45dc44f679b17f7a04a6897f88a2cbf732451cbd0001064d2c42aafa1ea"
+   "bytes": 396853,
+   "sha256": "482c0a73470007ceff708b9a78c87e2fe2a88d72788573cf2f21100ee835590d"
   },
   "LAW-SET": {
    "name": "상황별 세트",
    "group": "law",
-   "bytes": 7250,
-   "sha256": "f319ba7f6854280e3d20ffb6ef3d97d1198c507bb1d8c434e8e0d88d967715d8"
+   "bytes": 809662,
+   "sha256": "a3b67135408100ebd00110ac406d81cd678cb1f61bef1f20c7489d57b121c100"
   },
   "LAW-SPECIAL": {
    "name": "특별 세트",
    "group": "law",
-   "bytes": 7249,
-   "sha256": "01b45edb28d82066e6acfe118845a302f6111be523d3c610873b1cd256fb2d71"
+   "bytes": 1519645,
+   "sha256": "06608a4ff753939847f1270f6657404fef84f1f4dd469ad295b3cddb64c731c5"
   },
   "LAW-DISPUTE": {
    "name": "분쟁 대응 세트",
    "group": "law",
-   "bytes": 7368,
-   "sha256": "ed3a6791b9d10036533449c9964d250fcb970c73419718dd811a981704bc744a"
+   "bytes": 882256,
+   "sha256": "a84117ec5077f9abadb345a1e4f404715a40d0774b8aac2cbeae4dda4c6b6c4b"
   },
   "LAW-VIP": {
    "name": "VIP 법인 세트",
    "group": "law",
-   "bytes": 7238,
-   "sha256": "66980b904eaa8aa8bfbee63c5be536b57b5941897df96bd3ce37f866e6cd761b"
+   "bytes": 1104523,
+   "sha256": "23ab32cdf092bc6a103eb07933376a8d2924b3a3fc5f79da77572def5c317a80"
   },
   "LAW-GLOBAL": {
    "name": "해외 거래 세트",
    "group": "law",
-   "bytes": 7326,
-   "sha256": "cd9a8c60a12dabd9375db83fb9d5f44e488702e0d1e7b8f2f89106852f098cda"
+   "bytes": 593889,
+   "sha256": "1080bd5a059f4942eba01dabc3c679e50f9182df4397b07c028389fb29cee980"
   },
   "LAW-PASS-7D": {
    "name": "7일 이용권",
    "group": "law",
-   "bytes": 7331,
-   "sha256": "e8ed058fa90bef676bf2f291474eccf6c26199771fabe50c7796455fe54a9112"
+   "bytes": 4814465,
+   "sha256": "8e36258fd2a6611f26786b18a0fff8f0fdfb3cb148b29712ecba1db9a08bc43c"
   },
   "LAW-PASS-1Y": {
    "name": "1년 전관 이용권",
    "group": "law",
-   "bytes": 7365,
-   "sha256": "7cd424207346e84ff982499ecf2051e93b8959fb6cb8c1cb51a11709bc89621b"
+   "bytes": 4998445,
+   "sha256": "477b3d64ef386abaaa9f2dcaede9af39792cdc95d60ac57d156778d64a80a2d8"
+  },
+  "LAW-SUB": {
+   "name": "전관 월 구독(1개월)",
+   "group": "law",
+   "bytes": 14696,
+   "sha256": "6b7670bf22be0e0b0ca3ca14fc9de09bbd72aae1322dae410abef5f333c3f513"
   },
   "LAW-PASS-1YG": {
    "name": "1년 전관 + 글로벌",
    "group": "law",
-   "bytes": 7393,
-   "sha256": "96aef8d07b23de857f7107df682126f838399a788f312978808472a65d01ac3a"
-  },
-  "CASH-WEEKLY": {
-   "name": "13주 자금표 월 이용권",
-   "group": "cash",
-   "bytes": 7472,
-   "sha256": "bb8455d6edbb328ea7319fe964d500b8d2ee50ca2ec9052ec1d32fda3a507dcc"
-  },
-  "CASH-REPORT": {
-   "name": "금융기관 제출용 자금계획서",
-   "group": "cash",
-   "bytes": 7528,
-   "sha256": "4aee12571afa33b479a4e6e7afa1fd76df8f6db136f5e130ef5d97020dcf316a"
-  },
-  "CASH-PLAN": {
-   "name": "13주 생존 실행표",
-   "group": "cash",
-   "bytes": 7527,
-   "sha256": "a2315071fb78ec4f5ee64f5b013862f42e38f2bf49d42f287d254581ebc2ab14"
-  },
-  "REFI-MONTH": {
-   "name": "갈아타기 월 점검권",
-   "group": "refi",
-   "bytes": 7650,
-   "sha256": "170efb97af8c10a20321b5560d8dab432e4d2749c221c3240d43bdf9999eda2c"
-  },
-  "REFI-REPORT": {
-   "name": "보유 대출 정리·비교 보고서",
-   "group": "refi",
-   "bytes": 7727,
-   "sha256": "af4b6db25b5c70cf2d471eaf9b583718d76568b16eea9275e17fb6da06b3a700"
-  },
-  "REFI-PLAN": {
-   "name": "맞춤 갈아타기 실행표",
-   "group": "refi",
-   "bytes": 7657,
-   "sha256": "1b11e208df6c71ff8ee2bfa7d039249e8315047d8289d7248093d18252479beb"
-  },
-  "CRED-MONTH": {
-   "name": "신용 관리 월 점검권",
-   "group": "bizcredit",
-   "bytes": 7740,
-   "sha256": "1157745ba01ba5851c725364d6ecef8e6933e417c5683757a9a6f69eea6d1f31"
-  },
-  "CRED-REPORT": {
-   "name": "신용 관리 점검 보고서",
-   "group": "bizcredit",
-   "bytes": 7715,
-   "sha256": "003bf508424ad78a0f7a529a3ce54ce1c32ec55880e328ecb6b3228d40da2114"
-  },
-  "CRED-PLAN": {
-   "name": "90일 신용 관리 실행표",
-   "group": "bizcredit",
-   "bytes": 7726,
-   "sha256": "4202824dba0c11fda1532608156d290400b2f24c4ce1dda07e405f10159c6aa8"
-  },
-  "RBF-MONTH": {
-   "name": "매출 연동 자금 월 점검권",
-   "group": "rbf",
-   "bytes": 7710,
-   "sha256": "911bd946adcc132f12f9db598bdee03b89d106adac45cece4ca4fad03622bd3f"
-  },
-  "RBF-REPORT": {
-   "name": "제안 조건 비교표",
-   "group": "rbf",
-   "bytes": 7790,
-   "sha256": "0f4060d9fd3849751c2ec1bee4233e4bd2addcc9acf5677aef327246af2042ed"
-  },
-  "RBF-PLAN": {
-   "name": "담보 없는 자금 준비 실행표",
-   "group": "rbf",
-   "bytes": 7746,
-   "sha256": "3e57624ef30e43bfa09800478522ab58e4743d5be1d8db458e08fd55ed034d89"
-  },
-  "BAE-MONTH": {
-   "name": "시니어 배움터 월 수강권",
-   "group": "baeum",
-   "bytes": 7550,
-   "sha256": "7d2c28f39c4a0c9a3af86336b5417146d35f3963f96a0e57891a79fe56d455bb"
-  },
-  "BAE-KIT": {
-   "name": "집에서 보는 큰 글씨 교재 묶음",
-   "group": "baeum",
-   "bytes": 7618,
-   "sha256": "620af633f078c5be55ad0984c8aa6249ecbf7d53c6379d7d574365ea6e34661a"
-  },
-  "BAE-ORG": {
-   "name": "복지관·지자체 단체 수업 프로그램",
-   "group": "baeum",
-   "bytes": 7642,
-   "sha256": "105039faea8923446e7cc8b914f6c7a70ed442c9664bd34a94b2eed388fdb86d"
-  },
-  "CDR-BASE": {
-   "name": "AI 상담원 월 기본 이용권(해결 30건 포함)",
-   "group": "cdoutcome",
-   "bytes": 7752,
-   "sha256": "0d38abdf54ecd6d467543cc4a27aa029e417e7756d99ca719e927976ee3a6786"
-  },
-  "CDR-100": {
-   "name": "해결 100건 충전",
-   "group": "cdoutcome",
-   "bytes": 7727,
-   "sha256": "b05aa40f3964e00a1c14dd02b59e3124cd886a0d9d8c0e2a29797d21e737440d"
-  },
-  "CDR-SETUP": {
-   "name": "업종 맞춤 설정(병원·식당·쇼핑몰 등)",
-   "group": "cdoutcome",
-   "bytes": 7829,
-   "sha256": "741aa7a874e85419bc1c9e84871c6d4996a387dda5a6029bbb09637b913fb563"
-  },
-  "DF-GUIDE": {
-   "name": "치매 가족 지원 제도 안내서",
-   "group": "dfamily",
-   "bytes": 7750,
-   "sha256": "b1d0dd7d7ab2d403c67d347d30fe49bb9b9701a30cb4d518b5e672f90bf4d1b6"
-  },
-  "DF-PLAN": {
-   "name": "우리 가족 치매 지원 맞춤 신청 순서표",
-   "group": "dfamily",
-   "bytes": 7701,
-   "sha256": "73350b2c64d7e89839d0a47eb93f839285d743188792ab6923ffd819fee7c179"
-  },
-  "DF-ORG": {
-   "name": "통합돌봄 지역특화서비스 제안 키트",
-   "group": "dfamily",
-   "bytes": 7832,
-   "sha256": "71630dc110007ba68268937b15619e37923d8c70e4cfc1ab953c45aedf094e19"
-  },
-  "CARE-MONTH": {
-   "name": "돌봄 가족 안부 전화 월 이용권",
-   "group": "carer",
-   "bytes": 7712,
-   "sha256": "fa537e595f3a4907b105f8bb7bda9a5f112ea4fb23c1824861116b16a7a5d510"
-  },
-  "CARE-GUIDE": {
-   "name": "돌봄 가족 쉼 제도 안내서",
-   "group": "carer",
-   "bytes": 7792,
-   "sha256": "a3ae279ef11625e16b950ff99b186f42a050a186fba8db8105cfe203ce52fdc3"
-  },
-  "CARE-PLAN": {
-   "name": "가족 돌봄 분담 계획표",
-   "group": "carer",
-   "bytes": 7665,
-   "sha256": "f400e0242a342a52f4cc41ed168af08c63cf873c15fc67c2671723d363c630cc"
-  },
-  "DONG-NOTE": {
-   "name": "큰 글씨 진료 준비 노트 묶음",
-   "group": "donghaeng",
-   "bytes": 7515,
-   "sha256": "4000070e46cdaf866b60c25c526a26c9a04ebcdcd48e766f0d13c7bea9cc88bd"
-  },
-  "DONG-PLAN": {
-   "name": "부모님 병원 관리 가족 계획표",
-   "group": "donghaeng",
-   "bytes": 7504,
-   "sha256": "3b647fb1b12ca20d92ec553e3f5fd744d38d49d9d4c2fd3ae60fd6f5371311d0"
-  },
-  "HOME-REPORT": {
-   "name": "우리 집 안전 진단 리포트",
-   "group": "safehome",
-   "bytes": 7609,
-   "sha256": "5f62a29e87255f55d07973e322e9fd86ac134ff71b564829307b1f414bd37d14"
-  },
-  "HOME-PLAN": {
-   "name": "집 개조 실행표·견적 비교표",
-   "group": "safehome",
-   "bytes": 7583,
-   "sha256": "657f7a18b4a170bf19ea89486c827e67e935232d3cc804a01953803c717338fd"
-  },
-  "EXP-PROFILE": {
-   "name": "시니어 전문가 경력 프로필·자문 메뉴 정리",
-   "group": "seniorpro",
-   "bytes": 7762,
-   "sha256": "96e0773a1dd2079475bbc728a37cb19d9e5c6772630e5928379121df4795eafc"
-  },
-  "EXP-BRIEF": {
-   "name": "기업 전문가 요청서·과업 지시서 작성",
-   "group": "seniorpro",
-   "bytes": 7727,
-   "sha256": "7e546c6065fb83c656ee6fc57284cf2c8a202469433ce40f66ae2ae7833921d5"
-  },
-  "SEN-GUIDE": {
-   "name": "요양·재활·장례 가족 안내서",
-   "group": "senior",
-   "bytes": 7761,
-   "sha256": "2c66876fdfe215617ae0a4267ef02093e5b095706fda48873c821c9047fd5833"
-  },
-  "SEN-AFTER": {
-   "name": "임종 후 행정 처리 맞춤 순서표",
-   "group": "senior",
-   "bytes": 7877,
-   "sha256": "3f148513f2a1ff4ce90be0a32d0bb27d3c3b7a6e736e7d9e52fdc0065a447e7f"
-  },
-  "SEN-PLAN": {
-   "name": "부모님 돌봄 경로 맞춤 실행표",
-   "group": "senior",
-   "bytes": 7894,
-   "sha256": "5370f8a969ab89e4f945071bbfc49b2c663ba357a4e7d752a4b882905eda2468"
-  },
-  "ANSIM-REPORT": {
-   "name": "부모님 생활 안심 점검 리포트",
-   "group": "ansim",
-   "bytes": 7834,
-   "sha256": "2f7bb0363c5b5c26486dcbf9d4d045f550b57552ef522ea706a718427bac40f0"
-  },
-  "ANSIM-PLAN": {
-   "name": "형제자매 돌봄 분담 실행표",
-   "group": "ansim",
-   "bytes": 7823,
-   "sha256": "530dbdb075b4406d8c5978ffa373cdc0966879d188f88779b933fcbe75661470"
-  },
-  "END-NOTE": {
-   "name": "마무리 노트 서식 묶음",
-   "group": "ending",
-   "bytes": 7658,
-   "sha256": "91ba1f1f67605023d45eba25c9554002bd375489adcdb41cc3849900b586eda0"
-  },
-  "END-PLAN": {
-   "name": "가족 마무리 준비 맞춤 실행표",
-   "group": "ending",
-   "bytes": 7702,
-   "sha256": "61a521a9aef4e16cb24d023feeab1b7d4cfba6715cef3da904c5d49d14406892"
-  },
-  "DIG-MONTH": {
-   "name": "폰 도우미 월 이용권",
-   "group": "digital",
-   "bytes": 7698,
-   "sha256": "0e5ac67d90b37df6edd58880aa091a87935ca2912690b0b87d499268964f067c"
-  },
-  "DIG-GUIDE": {
-   "name": "큰 글씨 스마트폰 따라하기 책자",
-   "group": "digital",
-   "bytes": 7650,
-   "sha256": "c0aec5c7f99453b930f03624796fde5450ec12097ebb0bf33c97e0a98dbfb591"
-  },
-  "DIG-CLASS": {
-   "name": "경로당·복지관 사기 예방 교육 키트",
-   "group": "digital",
-   "bytes": 7677,
-   "sha256": "fc934bd771a0f397e04ad4b6d7a72eb8b0a48f7f62dc1e32643e11169641a5d3"
-  },
-  "BJ-START": {
-   "name": "빈집 처리 첫걸음 키트",
-   "group": "binjip",
-   "bytes": 7856,
-   "sha256": "37d4b8d82a4d8b35dd03812b59a654ec70646740da660d29c1d2f7828cf698ad"
-  },
-  "BJ-MANAGE": {
-   "name": "빈집 관리 알림 월 이용권",
-   "group": "binjip",
-   "bytes": 7897,
-   "sha256": "fb57a93464798a8f571595a3ec54bdf5e446d71dc6459a81d02e0bb900ef3142"
-  },
-  "BJ-CALC": {
-   "name": "빈집 재생 수익 계산표",
-   "group": "binjip",
-   "bytes": 7853,
-   "sha256": "78a48df2713bf7ecfafd130663dd2c623d621c86a2546ec5b975443ee626323c"
-  },
-  "BJ-GRANT": {
-   "name": "빈집 철거·수리 지원금 신청 키트",
-   "group": "binjip",
-   "bytes": 7897,
-   "sha256": "6560bda90bc3b81392bc303849f64ddbe91dd22b9f7fa4f2495e5f49766f8a50"
-  },
-  "BJ-JP": {
-   "name": "일본 빈집 안내서(한국인용)",
-   "group": "binjip",
-   "bytes": 7931,
-   "sha256": "b7944435883582dbb9cd07231ed4140334a825b6f0a632d34e192b0f6fb6ca9d"
-  },
-  "BJ-LEASE": {
-   "name": "빈집 장기 임대(서브리스) 계약 준비 키트",
-   "group": "binjip",
-   "bytes": 8068,
-   "sha256": "1fc2ebf1fbe0709416192a3aefe1ec18be6ec456b9eee9d2204d5c81e423c876"
-  },
-  "BJ-STAY": {
-   "name": "빈집재생민박 준비 키트",
-   "group": "binjip",
-   "bytes": 7895,
-   "sha256": "753f514ee46625870cb26698d9e3bf1aa69579a381344dadecf1569cad97567e"
-  },
-  "BJ-OWNER": {
-   "name": "빈집 소유자 설득 자료 세트(마을·사회적기업용)",
-   "group": "binjip",
-   "bytes": 7972,
-   "sha256": "5b6267ee981cc3b37e16183eb0e8c689be8e384873d37cd765f5e787fe3dd765"
-  },
-  "BJ-COMPARE": {
-   "name": "한일 빈집 정책·재생 모델 비교 리포트",
-   "group": "binjip",
-   "bytes": 8056,
-   "sha256": "a235b04f1efa4acbd161eb2aee59fa67259956688e106995df9753465a76ac44"
-  },
-  "BJ-PLAN": {
-   "name": "빈집 재생 사업계획서 초안",
-   "group": "binjip",
-   "bytes": 7878,
-   "sha256": "40f719ab5c4fda3922c7af8113e63cb70eaa40fb406ec0b69629e010546b4d03"
-  },
-  "GOV-DOC": {
-   "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)",
-   "group": "govai",
-   "bytes": 7856,
-   "sha256": "1b1b06cfb6462ff7b1e3e1bf36084fc8e2c6604a2a3a29f91bb4de46781005d1"
-  },
-  "GOV-FAQ": {
-   "name": "민원 지식 정리(자주 묻는 질문 50개)",
-   "group": "govai",
-   "bytes": 7863,
-   "sha256": "fe122eac37065b4679b11077596e348cd4806aa9e8fc2af67f7969f9365c6809"
-  },
-  "GOV-EDU": {
-   "name": "공무원·직원 AI 실습 키트(부서 단위)",
-   "group": "govai",
-   "bytes": 7817,
-   "sha256": "024cbd1cdf3360a7ce5190aa3e27c7808e329a28232ad1c3b6cd6795f6563e27"
-  },
-  "GOV-MONTH": {
-   "name": "공공 AI 소식·실습 월 이용권",
-   "group": "govai",
-   "bytes": 7814,
-   "sha256": "8c9f23dc51b82d6905fc8e5cce41b5b26efc235996bbd5698cfe98ce0ac48e50"
-  },
-  "GOV-MINWON": {
-   "name": "민원 답변 문안 표준화 키트",
-   "group": "govai",
-   "bytes": 7829,
-   "sha256": "22f9f2f905606d511dfa11c5ee078349062f35709150775c86486df11255ecd8"
-  },
-  "GOV-GUIDE": {
-   "name": "기관 AI 활용 지침(내부 규정) 초안",
-   "group": "govai",
-   "bytes": 7975,
-   "sha256": "1f5fa2ad3c7296b6188372a1b2c3e09fec6a4c97f8f1e643c31aeae02d6efae8"
-  },
-  "GOV-PLAIN": {
-   "name": "쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)",
-   "group": "govai",
-   "bytes": 7837,
-   "sha256": "622cee4d3524acf13ad946803a1dfd0a0fa6b88f47d00a6f11a28712cf463914"
-  },
-  "GOV-MULTI": {
-   "name": "외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)",
-   "group": "govai",
-   "bytes": 7910,
-   "sha256": "5b3b46afb40e2eb0130225ded2f5d52acaf293f49b53c58327cc34935448b2d9"
-  },
-  "GOV-RFP": {
-   "name": "AI 도입 사업 기획서·과업지시서 초안",
-   "group": "govai",
-   "bytes": 7889,
-   "sha256": "bcf74f5d6946bd61126c2daca3faffa7a00dac5e200bb269d53232e75490f3f2"
-  },
-  "GOV-MEASURE": {
-   "name": "AI 시범 도입 성과 측정 보고서",
-   "group": "govai",
-   "bytes": 7877,
-   "sha256": "5e5c389bf07dde3dc51c01a90fd621b191ab9f588c25160b7ddb33259eedd53a"
-  },
-  "REM-AGREE": {
-   "name": "재혼 전 재산 약정 서식 묶음",
-   "group": "remarry",
-   "bytes": 7754,
-   "sha256": "96a79f40beffcbc00bac6013ad3269f92021426ad989bed930c33306fc246619"
-  },
-  "REM-PLAN": {
-   "name": "재혼 가족 준비 실행표",
-   "group": "remarry",
-   "bytes": 7659,
-   "sha256": "1b23cbe40eea303a8891238f6b162005cd3353acbb04c2cb25d6343069945157"
-  },
-  "TXP-START": {
-   "name": "AI 기장 비서 스타터 월 이용권(직원 2명·거래처 50곳)",
-   "group": "taxpro",
-   "bytes": 7623,
-   "sha256": "8cb0ac494581b38bb7a2b60fdfe4c445623815d200ebc434e4bf8f25a5565e3e"
-  },
-  "TXP-PRO": {
-   "name": "AI 기장 비서 프로 월 이용권(직원 5명·거래처 150곳)",
-   "group": "taxpro",
-   "bytes": 7592,
-   "sha256": "da5a32f4be250284ca97b957f0f7439753edb1eb34674a3dfd6271931da58a62"
-  },
-  "TXP-SEAT": {
-   "name": "AI 기장 비서 직원 1명 추가(월)",
-   "group": "taxpro",
-   "bytes": 7518,
-   "sha256": "4de61785a1fb9ab9dc64c98b5e81b24e50eb7db7d0ec8481cbc2b8076f804c99"
-  },
-  "TXP-KIT": {
-   "name": "거래처 자료 요청 서식 묶음",
-   "group": "taxpro",
-   "bytes": 7536,
-   "sha256": "9225229de0020c67789ac675ca69b46d949aa3f7f4a52f62c9eb7a581d03e11e"
-  },
-  "TXP-SETUP": {
-   "name": "세무사 사무소 맞춤 설정",
-   "group": "taxpro",
-   "bytes": 7562,
-   "sha256": "2d07fb97ccde32e070d7971d20cc10147d211e7c72d307a7b943848b5b4a925b"
-  },
-  "TAX-SEASON-VAT": {
-   "name": "부가세 신고 시즌 이용권",
-   "group": "tax",
-   "bytes": 7412,
-   "sha256": "d71a1368a6b3a338cd7c7c42052e96593af81e768f5b6ba2fe8e002ad21bad75"
-  },
-  "TAX-SEASON-INC": {
-   "name": "종소세 신고 시즌 이용권",
-   "group": "tax",
-   "bytes": 7459,
-   "sha256": "fe608bc704b14353d121a9ade8655640e8d5cfcc0f6aa7ab17480baeb410193c"
-  },
-  "MTG-FULL-1": {
-   "name": "충전권 전체(100%) 1장",
-   "group": "mtg",
-   "bytes": 7093,
-   "sha256": "5e35ed5537379c4cbae101cb3b69d0b81915af4a958dbd03dee086189b6da8ae"
-  },
-  "MTG-FULL-5": {
-   "name": "충전권 전체(100%) 5장",
-   "group": "mtg",
-   "bytes": 7074,
-   "sha256": "d8d8caebb235c4cc71c18de4ef68128e038963aaa49719206cc139b550e64e3d"
-  },
-  "MTG-FULL-10": {
-   "name": "충전권 전체(100%) 10장",
-   "group": "mtg",
-   "bytes": 7089,
-   "sha256": "5510cd2c09ae168e70c5060cb1ac84cd7d2ad2c1a2195d367ab2e10436d4adc3"
-  },
-  "RK-MONTH": {
-   "name": "기준 변경 알림·월간 자체 점검 이용권(기관 단위)",
-   "group": "rulekeep",
-   "bytes": 7613,
-   "sha256": "a79220a0c907a62d6f09a3b134229aa60f8917f18f255cb09b996614238dcadb"
-  },
-  "RK-KIT": {
-   "name": "분야별 기준 서식·점검표 묶음",
-   "group": "rulekeep",
-   "bytes": 7873,
-   "sha256": "6c034ed2b66ebb2b4bb9600f8d0e106b0bdcc634e084c548313882e73db9e3e5"
-  },
-  "RND-CHECK": {
-   "name": "R&D·지원사업 정산 사전 점검 보고서(100건 이내)",
-   "group": "rulekeep",
-   "bytes": 7761,
-   "sha256": "763dec5c79a960f3ddd2f9e6e8a255130fe83570198e031d937106ce1b06004f"
-  },
-  "RND-ADD": {
-   "name": "R&D·지원사업 정산 점검 100건 추가",
-   "group": "rulekeep",
-   "bytes": 7515,
-   "sha256": "a32e0ff8b32bd938aad713475c3a4561029e7c55d68b8379c9e37c8d422cfe3c"
-  },
-  "EMP-KIT": {
-   "name": "고용장려금 요건 점검표·서식 묶음",
-   "group": "rulekeep",
-   "bytes": 7657,
-   "sha256": "7f64a26620cf109353cc2ddd78d5f8c9cbe39d90bac53f3c5ffe0355029dd1c2"
-  },
-  "FUEL-MONTH": {
-   "name": "유가보조금 월간 주유 기록 점검 보고서(차량 5대까지)",
-   "group": "rulekeep",
-   "bytes": 7637,
-   "sha256": "47d862eb9fc9833f0c03047ffef35e5a36e6eb8e5c7204a8088ba6fdf7914dad"
-  },
-  "RK-AUDIT": {
-   "name": "우리 기관 맞춤 자체 점검 보고서",
-   "group": "rulekeep",
-   "bytes": 7667,
-   "sha256": "48c9bf8a84f2294948b34a5a32474379e7f6c437e0a491147b7158e97d027cf1"
-  },
-  "CTR-MONTH": {
-   "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
-   "group": "carecenter",
-   "bytes": 7810,
-   "sha256": "fa76504cff3a00f889fd71fb90f72730f3536ea8dfd0c5466817edd213d162a9"
-  },
-  "CTR-EVAL": {
-   "name": "공단 정기평가 대비 서식·점검표 묶음",
-   "group": "carecenter",
-   "bytes": 7669,
-   "sha256": "0c01e39adfb226dbce922989eea330ea99cb1aa9bf338b4f3760854f2c3bd179"
-  },
-  "CTR-HIRE": {
-   "name": "요양보호사 채용·신입 교육 키트",
-   "group": "carecenter",
-   "bytes": 7678,
-   "sha256": "90491cd7bff06ce79b79d19db73d951e8c32e6a881da6c795978da2e14509b39"
-  },
-  "CTR-INTEG": {
-   "name": "통합재가 전환 준비 키트",
-   "group": "carecenter",
-   "bytes": 7879,
-   "sha256": "73055c3f7346297fbef29de6266d12fde67df66533e81c6a7dc17560354e4cb2"
-  },
-  "CTR-GUARD": {
-   "name": "부정수급 예방 월 이용권",
-   "group": "carecenter",
-   "bytes": 7914,
-   "sha256": "fd0ad345d436adadb2333f8838e8df31d73ef9aabb98dfc5666262bc946dbab6"
-  },
-  "CTR-CCTV": {
-   "name": "요양시설 CCTV 운영 관리 키트",
-   "group": "carecenter",
-   "bytes": 7799,
-   "sha256": "31a69f8c6db6be15c0668d051091ab4d3c8013c75b74333506341dafc5e85ccf"
-  },
-  "WC-MONTH": {
-   "name": "직원 돌봄 상담 월 이용권(회사 단위)",
-   "group": "workcare",
-   "bytes": 7729,
-   "sha256": "d21e1acd4cb7a7e55ad416473a1ad6f13a4182ab1a986c2a15be24d09eb1b81a"
-  },
-  "WC-RULE": {
-   "name": "가족돌봄 사내 규정·서식 묶음",
-   "group": "workcare",
-   "bytes": 7719,
-   "sha256": "7db984684975741ba64bf06a0135174cf49140e5bd807fbc68810beb6d2cb6c1"
-  },
-  "WC-PLAN": {
-   "name": "돌봄 직원 근무 조정 계획표",
-   "group": "workcare",
-   "bytes": 7641,
-   "sha256": "17378a423ebd3c4795b6d169f26e50ebad065c35f7e6ea3666c78fe18fa3ea5a"
-  },
-  "INSA-KIT": {
-   "name": "근로계약서·임금명세서 서식 묶음",
-   "group": "insa",
-   "bytes": 7515,
-   "sha256": "f3f77d7e7a04c588d81f97bd320391fa6a5a109f07956644a2a3f5fb6ee3d138"
-  },
-  "INSA-PAYBOOK": {
-   "name": "엑셀 급여대장 자동 계산 파일",
-   "group": "insa",
-   "bytes": 7595,
-   "sha256": "cf2d0ed2f7e9adf36ddf8358d5069420ac46c8fde4283f6b9c880bc76ce3055a"
-  },
-  "INSA-ONBOARD": {
-   "name": "첫 직원 채용 키트",
-   "group": "insa",
-   "bytes": 7562,
-   "sha256": "c8f8c56ab950bfb32a659b1eccc2d5f14b1b618af9e4a8d0782441fa290f860a"
-  },
-  "INSA-OFFBOARD": {
-   "name": "퇴사 정산 키트",
-   "group": "insa",
-   "bytes": 7546,
-   "sha256": "c311972f8e6993ff0dbc35b10fa75a5e5a1d476a9a5c48609a981af11fe9a0b7"
-  },
-  "INSA-MW2027": {
-   "name": "2027 최저임금 대비 인건비 계획표",
-   "group": "insa",
-   "bytes": 7581,
-   "sha256": "a32602f3f981e142f053c20c199b731a49d6149d03a7f97cace5d9404ab9e8bd"
-  },
-  "INSA-FOREIGN": {
-   "name": "외국인 직원 한·영 서식 묶음",
-   "group": "insa",
-   "bytes": 7557,
-   "sha256": "506f3c891ecb885c0e6168b0db10fabcdf34d3196eb17eabba37d3342dde698f"
-  },
-  "INSA-REPORT": {
-   "name": "노무 건강검진 심화 리포트",
-   "group": "insa",
-   "bytes": 7598,
-   "sha256": "d8b83f90fea5390c49d0cd3e71637e6f5624e70686f1b446ad4c6713ade5ba3d"
-  },
-  "INSA-CLASS": {
-   "name": "사장님 노무 기초 온라인 강의",
-   "group": "insa",
-   "bytes": 7538,
-   "sha256": "a41ce76d5faad3cc732c94faff80d13a53d1bee9d4da7e1dd7ba593627858d7f"
-  },
-  "INSA-MONTH": {
-   "name": "월 명세서 작성 지원(5명까지, 1개월)",
-   "group": "insa",
-   "bytes": 7586,
-   "sha256": "059eca59990e0007c0ef530855ff3a0ba08681ad858f5642636564401dcce692"
-  },
-  "INSA-PRO": {
-   "name": "인사도움 연간 이용권",
-   "group": "insa",
-   "bytes": 7490,
-   "sha256": "c027f6aa0a4c7b9772696ef5e9c6f692d1bde44f24dd1431dacf9eaff9fbb998"
-  },
-  "BAD-DOCS": {
-   "name": "채권 회수 서식 묶음",
-   "group": "baddon",
-   "bytes": 7656,
-   "sha256": "c21348c6234ea0cb3beacc72e6f11aea9e25ba00b787bab5ba38aa27dad8e58e"
-  },
-  "BAD-XLS": {
-   "name": "엑셀 미수금 장부",
-   "group": "baddon",
-   "bytes": 7595,
-   "sha256": "7cd69a1fcfc5cd891c8178ea241249a50dae307b07c98323554e328fe4a51573"
-  },
-  "BAD-ORDER": {
-   "name": "지급명령 신청 준비 키트",
-   "group": "baddon",
-   "bytes": 7666,
-   "sha256": "1277f9a7260a00d85d3dcc25d7d93c1982e2fe0202ee1dd2852ead1eed663455"
-  },
-  "BAD-PREVENT": {
-   "name": "외상 거래 조건 표준 세트",
-   "group": "baddon",
-   "bytes": 7652,
-   "sha256": "552793ffe81420a4af22ff99cea1c4539a2e23bfb6b05cfd8f2e3126fc2eb7f1"
-  },
-  "BAD-INSURE": {
-   "name": "매출채권보험·자금 지원 준비 가이드",
-   "group": "baddon",
-   "bytes": 7611,
-   "sha256": "9450e224b34ef41888fff425feafb4ad82f0cb948a88c8dffed8002314db1927"
-  },
-  "BAD-BADDEBT": {
-   "name": "대손세액공제 준비 키트",
-   "group": "baddon",
-   "bytes": 7657,
-   "sha256": "d977f6e90a0e786fc09ba7cacced525717143e6c33212795f9a8e052c31f86da"
-  },
-  "BAD-CASH": {
-   "name": "3개월 현금흐름 진단 리포트",
-   "group": "baddon",
-   "bytes": 7626,
-   "sha256": "cb5a43a2712c1cf1a502b6be27a4c99d4e5b9303daa5bd6a06937214dbfdf301"
-  },
-  "BAD-CREDIT": {
-   "name": "거래처 신용 점검 리포트",
-   "group": "baddon",
-   "bytes": 7631,
-   "sha256": "e54d521b212d1ca57ece314a16db92046a4b4cf2c7d7a745ff15818c3f873bfa"
-  },
-  "BAD-CLASS": {
-   "name": "떼이지 않는 외상 관리 강의",
-   "group": "baddon",
-   "bytes": 7618,
-   "sha256": "ce72b5f7a2e8c3b14810cf6b61224533f935129c3359a15691e67507fd0d9536"
-  },
-  "BAD-PRO": {
-   "name": "받을돈 지킴이 연간 이용권",
-   "group": "baddon",
-   "bytes": 7556,
-   "sha256": "fb29eb7a46f9cb4b2c1970dd2e049b91fb268b0c47a9ca47a2072ff784159bb3"
-  },
-  "JODAL-DOCS": {
-   "name": "입찰 서류 체크·양식 묶음",
-   "group": "jodal",
-   "bytes": 7589,
-   "sha256": "54b6ab5217a77ae5e4550f0299eebba822a2d0374b9f163b4c98f69e828b0881"
-  },
-  "JODAL-START": {
-   "name": "첫 입찰 시작 키트",
-   "group": "jodal",
-   "bytes": 7565,
-   "sha256": "cee0c648df7a0507e2d0ed86366ed24a7d6eb3f42de702804ff1492280b59c4a"
-  },
-  "JODAL-CERT": {
-   "name": "우대 인증 준비 가이드",
-   "group": "jodal",
-   "bytes": 7566,
-   "sha256": "0531012f17abbe5a1b65173500d1b3061862238ace4e067e2832aa15f2a942d0"
-  },
-  "JODAL-REPORT": {
-   "name": "공고 1건 분석 리포트",
-   "group": "jodal",
-   "bytes": 7574,
-   "sha256": "d5b6100fdcbdb11672be55ed9a39d5030fb538eba04f4317f2fe712c23de48aa"
-  },
-  "JODAL-HISTORY": {
-   "name": "입찰 기록 분석 리포트",
-   "group": "jodal",
-   "bytes": 7599,
-   "sha256": "c4b115d550c83a9ffa7ba926997d77a91fab2091ccfc57ea69dc1838c6d8d1ce"
-  },
-  "JODAL-ALERT": {
-   "name": "주간 맞춤 공고 정리(1개월)",
-   "group": "jodal",
-   "bytes": 7591,
-   "sha256": "d5d2bc7d898a4aa21c3d6fb4e7e5ac7266464ac46b927251b17e91422578c379"
-  },
-  "JODAL-CLASS": {
-   "name": "처음 하는 공공조달 강의",
-   "group": "jodal",
-   "bytes": 7593,
-   "sha256": "01accdf7f5885c1526bf0342820d39f07065e4c5cb74e19f0a26cabbb52dbda6"
-  },
-  "JODAL-PPT": {
-   "name": "발표 자료 디자인(20쪽 이내)",
-   "group": "jodal",
-   "bytes": 7530,
-   "sha256": "9e7f1f9f6bdeb3f8f3324d17656624ee7b595c125cb8450913b107c417e7619f"
-  },
-  "JODAL-PROPOSAL": {
-   "name": "제안서 초안 작성(용역 1건)",
-   "group": "jodal",
-   "bytes": 7691,
-   "sha256": "f2d5d1e8edac2cbf998a681aca152ce0b0d50b106145492701b916aae651437f"
-  },
-  "JODAL-PRO": {
-   "name": "조달도움 연간 이용권",
-   "group": "jodal",
-   "bytes": 7522,
-   "sha256": "c1b5e6be11525bd050094b05c9216d4c502f24c44d8f42f651558b82b03a8a6e"
-  },
-  "SAFE-RISK": {
-   "name": "업종별 위험성평가 서식 묶음",
-   "group": "safety",
-   "bytes": 7692,
-   "sha256": "f4bf83e03c296a4a8d86b32f04fd5115bd98898d65132aa4f9cdaddc65e410d3"
-  },
-  "SAFE-SYSTEM": {
-   "name": "안전보건관리체계 9대 조치 문서 세트",
-   "group": "safety",
-   "bytes": 7726,
-   "sha256": "b7a23300198c97f797e4ce53bb7d537f709b5de850965b45ad73af2e71d11cd9"
-  },
-  "SAFE-MANUAL": {
-   "name": "중대재해 대비 비상 대응 매뉴얼 세트",
-   "group": "safety",
-   "bytes": 7632,
-   "sha256": "e48d47d333be1ea88540c438b32fa2917a7d8d6884b97725707ce9559f960def"
-  },
-  "SAFE-EDU": {
-   "name": "안전보건교육 일지·교안 묶음",
-   "group": "safety",
-   "bytes": 7523,
-   "sha256": "b85922e6097c1d604355799d01849aeafbd69c14cc156052c12f2e519839bb12"
-  },
-  "SAFE-TBM": {
-   "name": "작업 전 안전점검 회의(TBM) 일지·카드 묶음",
-   "group": "safety",
-   "bytes": 7570,
-   "sha256": "f064c73528adbb816f86da33a3516bf41232ab610fe1fb60fc19e909771467e5"
-  },
-  "SAFE-SUB": {
-   "name": "도급·용역 안전 평가표·계약 부속 서식",
-   "group": "safety",
-   "bytes": 7603,
-   "sha256": "a1e03a0839265dd658efbf9d1c803e9f91018a373d9290ae7779fbe24bab72d7"
-  },
-  "SAFE-PPE": {
-   "name": "보호구 지급 대장·점검표",
-   "group": "safety",
-   "bytes": 7507,
-   "sha256": "04d8dc34ee6ce3989c4c97dbd61eda74e9004a8886d884c63233c4c64df86ccd"
-  },
-  "SAFE-CHECK": {
-   "name": "반기 점검 보고서 서식(대표 보고용)",
-   "group": "safety",
-   "bytes": 7550,
-   "sha256": "e1978be7664ddf011e60d38b7a2ab4c0518166576b0a7e669b0b415de0e40fc3"
-  },
-  "SAFE-YEAR": {
-   "name": "안전도움 연간 이용권",
-   "group": "safety",
-   "bytes": 7506,
-   "sha256": "25c10883da1f91ad78e73c442994d73e2d26797e4680e84206cf61941cd4f543"
-  },
-  "SAFE-PRO": {
-   "name": "안전도움 PRO 이용권",
-   "group": "safety",
-   "bytes": 7594,
-   "sha256": "0cb134f7e7bdc78b1cea4ac1197b010d3b6a064bb567745ce7e8495920fc9c10"
-  },
-  "GRD-10F": {
-   "name": "10단 방화벽 정밀 진단 리포트",
-   "group": "guard",
-   "bytes": 7896,
-   "sha256": "4000060c571df8f44983b09f767858b2cec7e28aca1a42f9cb64996ab1cbec4e"
-  },
-  "GRD-QRISK": {
-   "name": "양자 위험 평가 리포트",
-   "group": "guard",
-   "bytes": 7839,
-   "sha256": "823755bcc01e34c22c01e4656282c697040836abfd7e0cdda094e229062efc59"
-  },
-  "GRD-CBOM": {
-   "name": "암호 자산 목록화·PQC 전환 로드맵",
-   "group": "guard",
-   "bytes": 8016,
-   "sha256": "51c466dc2f6e423698580494b97c69055168323ebac803585d37b1811c9cab0c"
-  },
-  "GRD-MAIL": {
-   "name": "메일 위조 방지 설정 지원",
-   "group": "guard",
-   "bytes": 7898,
-   "sha256": "a6b76d639fa6237f01b0f66edd51d722661b4fc8f7353c6c0fe6e6df5232c4df"
-  },
-  "GRD-HDR": {
-   "name": "홈페이지 보안 헤더 점검·설정 파일",
-   "group": "guard",
-   "bytes": 7867,
-   "sha256": "ed28f749a4dd7542a45d382ffdcbff2672fd26cfd151401ce11697c116bb1eb8"
-  },
-  "GRD-PW": {
-   "name": "직원 계정 보안 키트",
-   "group": "guard",
-   "bytes": 7793,
-   "sha256": "8d4c602d7183dd256ea54d34f6ffe2bfc392662d8375b8037454adda16e1aeff"
-  },
-  "GRD-PHISH": {
-   "name": "피싱 대응 직원 교육 키트",
-   "group": "guard",
-   "bytes": 7830,
-   "sha256": "9474de5faf836caaff83dc06eefa48cd5ba5d3f1509c4b79e048c73695a41b2c"
-  },
-  "GRD-BACKUP": {
-   "name": "랜섬웨어 대비 백업·복구 설계",
-   "group": "guard",
-   "bytes": 7916,
-   "sha256": "b4b1215bc1679c3acdfa605a3b1104be5b42932817bbf76747c502694d433b0e"
-  },
-  "GRD-IR": {
-   "name": "사고 대응 플레이북 맞춤 작성",
-   "group": "guard",
-   "bytes": 7895,
-   "sha256": "da5e7face72a7905a83eda310a3d3053dfb1172e81b96acab2b71a3f6abc89de"
-  },
-  "GRD-Q10": {
-   "name": "퀀텀 10단 연간 이용권",
-   "group": "guard",
-   "bytes": 7880,
-   "sha256": "56fc21de62136fabb74a86ad8e800d1b9892ef53a2252aa15abc8fd3774ee0ad"
-  },
-  "BAL-1": {
-   "name": "물풍선 1개",
-   "group": "balloon",
-   "bytes": 7357,
-   "sha256": "d769fc8f456a1151460e408bede6dcc6f0ec34c184a61e0028e69153f971c1a0"
-  },
-  "BAL-5": {
-   "name": "물풍선 5개",
-   "group": "balloon",
-   "bytes": 7447,
-   "sha256": "4afbba0fe64f606e13b957d5016da1ea1e5c717230dfbb1c046e0c01e66874d8"
-  },
-  "BAL-10": {
-   "name": "물풍선 10개",
-   "group": "balloon",
-   "bytes": 7414,
-   "sha256": "ca98d4dff499c31f1973acae525252597cead1d7de7b1f8b33415315eb887115"
-  },
-  "BAL-30": {
-   "name": "물풍선 30개",
-   "group": "balloon",
-   "bytes": 7469,
-   "sha256": "89e88ff23a4cce008fccff3fae6ff83905da7d2a708223675e7d8da3f29dd6fd"
-  },
-  "BAL-100": {
-   "name": "물풍선 100개",
-   "group": "balloon",
-   "bytes": 7566,
-   "sha256": "42fe6731429051d1e38c541901ec1959fb67f3d19ac325f5ba32562890d33434"
-  },
-  "ALL-CEO3": {
-   "name": "올인원 3종(인사·세무·안전) 1년",
-   "group": "bundle",
-   "bytes": 7597,
-   "sha256": "17933bacb0136cd35ad80b419554f3f18672503c01503234c26b2db8419b806d"
-  },
-  "ALL-CEO6": {
-   "name": "올인원 5종(인사·세무·법률·받을돈·안전) 1년",
-   "group": "bundle",
-   "bytes": 7633,
-   "sha256": "39e37ac98181a0a5364fac727f621ee008809b318f2a278c36fffeb8bc2403ac"
-  },
-  "ALL-CEOPRO": {
-   "name": "올인원 PRO(5종 + 조달도움 연간) 1년",
-   "group": "bundle",
-   "bytes": 7587,
-   "sha256": "dfe3a21acb13469908b346c32b26f52dc712c4bd30cb6310cdca41ba94769eb8"
-  },
-  "WEB-SITE": {
-   "name": "기업 홈페이지 제작(기본 5쪽)",
-   "group": "webstudio",
-   "bytes": 7458,
-   "sha256": "35827f6fd7010d16f495516b19a6214ca2a0b312600e7b1b016834f2452770c7"
-  },
-  "WEB-LAND": {
-   "name": "상품 랜딩페이지 1쪽",
-   "group": "webstudio",
-   "bytes": 7403,
-   "sha256": "9f09062a8b083ce0bec7f39ca7a686634352e7a87f4480109737f2f56b85e9f6"
-  },
-  "WEB-CARE": {
-   "name": "홈페이지 월 관리(1개월)",
-   "group": "webstudio",
-   "bytes": 7444,
-   "sha256": "434f40753e936a1298781171e33d60ec19186a2b3ef9412f591b2d6c9e05a315"
-  },
-  "NEWS-PR": {
-   "name": "보도자료 작성·배포 1건",
-   "group": "news",
-   "bytes": 7504,
-   "sha256": "274f6482a341cc803fe647c3de0c9e062b4ba592821dba34f69db0a7126b71d7"
-  },
-  "NEWS-PR3": {
-   "name": "보도자료 3건 묶음",
-   "group": "news",
-   "bytes": 7381,
-   "sha256": "6d59f96d798185d79e3e0b9de5e04a757793dad62196ce095f96ff74462c9c75"
-  },
-  "NEWS-IR": {
-   "name": "분기 IR 자료 패키지",
-   "group": "news",
-   "bytes": 7366,
-   "sha256": "7a8c8eb7f41b3898bda6e749277237496ca936379604908fc9b6d0275e64b42b"
-  },
-  "AGB-BUILD": {
-   "name": "업종별 AI 상담원 구축",
-   "group": "agentbuild",
-   "bytes": 7524,
-   "sha256": "9e6d3287260078e4831d7c18c83097459b5a8ef45719e265266ef68be863fe07"
-  },
-  "AGB-CARE": {
-   "name": "AI 상담원 유지보수(1개월)",
-   "group": "agentbuild",
-   "bytes": 7455,
-   "sha256": "748eb9c1d99dd30fd395fbe5ef4a8e7711c557de72cab5483349066fe7ec5566"
-  },
-  "AA-MONTH": {
-   "name": "통합 구독 1개월",
-   "group": "allaccess",
-   "bytes": 7390,
-   "sha256": "2218eef8f56d4a9d657bf6aa11b2d5da0f225644f8e12fa3e72c5b5da88d3e75"
-  },
-  "AA-YEAR": {
-   "name": "통합 구독 1년",
-   "group": "allaccess",
-   "bytes": 7306,
-   "sha256": "f66aca80d9a13e0b01ccd8a6c06c9d63be8d6c22a3e937cc6915f30c438f6f9a"
-  },
-  "CF-MONTH": {
-   "name": "블로그·SNS 월 패키지(1개월)",
-   "group": "content",
-   "bytes": 7415,
-   "sha256": "342e99ae765cd23b1358f95b7dd6fbf105073d346235c33992eb18ed810a3d93"
-  },
-  "CF-SHORTS": {
-   "name": "쇼츠 월 패키지(8편)",
-   "group": "content",
-   "bytes": 7415,
-   "sha256": "9cc38108989b8b697d075f60ac98d0cf16eddfbc6dd15ef6b4de5748173ca602"
-  },
-  "AITX-DIAG": {
-   "name": "업종 AI 전환 진단 리포트",
-   "group": "aitx",
-   "bytes": 7486,
-   "sha256": "b4c53c5c6f4e5acf2385adfb0d4e28c913a58dd2ffde0d98ad83cb4f1ab0cecc"
-  },
-  "DUB-1": {
-   "name": "영상 1편 더빙(10분 이내·1개 언어)",
-   "group": "dub",
-   "bytes": 7341,
-   "sha256": "3fd33f9bb3b5f12848f5db271eff55dbb506b6b7ff9eed18786812b2a905fb40"
-  },
-  "DUB-3": {
-   "name": "영상 1편 3개 언어 더빙",
-   "group": "dub",
-   "bytes": 7301,
-   "sha256": "3892dd935ad6de4e7c42926c0086ce3fec1e3a2d21e513200cdf39b3689c973d"
-  },
-  "KB-START": {
-   "name": "수출 시작 패키지",
-   "group": "kbeauty",
-   "bytes": 7508,
-   "sha256": "1c8d3b85e9af2325601af5a35ac78094bdb9ce506ecf427a3643030e40bf65da"
-  },
-  "BIZ-AUTO1": {
-   "name": "업무 자동화 1건 설정",
-   "group": "bizauto",
-   "bytes": 7320,
-   "sha256": "3d4163602a9b1545d7e79651553b38f923819d04a0ebdb972f2a5e57ba32fef1"
-  },
-  "SOLO-KIT": {
-   "name": "1인 창업 시작 키트",
-   "group": "solo",
-   "bytes": 7316,
-   "sha256": "b9a5e96b2eeea4fa5b0aee66318007a72a41ed259f9465383b2c6f1a688e685c"
-  },
-  "QL-MONTH": {
-   "name": "정량 분석 교육 1개월",
-   "group": "qlens",
-   "bytes": 7329,
-   "sha256": "ddb25c9e77d4537b2377a5fb3e958e66f05a4dd6b336760972653f7f16569ccb"
-  },
-  "MED-BOT": {
-   "name": "다국어 상담봇 1개월",
-   "group": "meditour",
-   "bytes": 7407,
-   "sha256": "fe17191dcfca1e5a025bda83a2d59fad6a3947b3b41df7cd33c7fa7f7a576aaf"
-  },
-  "PF-KIT": {
-   "name": "사업계획서 작성 키트",
-   "group": "policy",
-   "bytes": 7272,
-   "sha256": "dc8c5bcf8c09f4f2cf9f649ce42f1a07b8cefd8ff9be24d7c2ce9f8afd2d1899"
-  },
-  "CR-EDIT": {
-   "name": "1:1 원고 첨삭(A4 20쪽)",
-   "group": "creator",
-   "bytes": 7236,
-   "sha256": "580b027552ab201bd7cc72bf7d6761070be24616142c9fe78ea08214a2f2fc3c"
+   "bytes": 9978260,
+   "sha256": "00eb8b2f02437197165dc408a4014bc05f6dd614492ef8bfc7f17b68d62d47e7"
+  },
+  "LAW-SUB-G": {
+   "name": "전관 + 글로벌 월 구독(1개월)",
+   "group": "law",
+   "bytes": 14862,
+   "sha256": "b220e71f5a78c2b98fde95ac55233cb3e7f380bfa1ce8606a67025d4be5dc47b"
+  },
+  "BUG-TENK": {
+   "name": "홈페이지 오류 상세 점검표",
+   "group": "bugcatch",
+   "bytes": 15051,
+   "sha256": "4886d3265ef46077df544f2a719f7cf6adac268449cd54d0e8837db2bea0d526"
   },
   "BZ-OFFICE": {
    "name": "버그 파멸 사무실용",
    "group": "bugzero",
-   "bytes": 25535,
-   "sha256": "dfdb1e1b9cce87cdf8d1478021ba57b20ac4551b8bfdf907f5b12d6b039cf138"
+   "bytes": 120067,
+   "sha256": "0840b418756014cb4a223b16bddec7cc75e43f37ec1dcab776582f65ad52661f"
+  },
+  "CASH-TENK": {
+   "name": "13주 자금표 CASH13 1만 원 맞춤 점검표",
+   "group": "cash",
+   "bytes": 14928,
+   "sha256": "016392e3bbb93c8f3b818139fb14d42d3972723a1f286843fbc27833c2f82850"
+  },
+  "CASH-WEEKLY": {
+   "name": "13주 자금표 월 이용권",
+   "group": "cash",
+   "bytes": 15101,
+   "sha256": "02d4e3b217ac56c2d84c34aec452f83929c79214909d9803c94e835759e1ba16"
+  },
+  "CASH-REPORT": {
+   "name": "금융기관 제출용 자금계획서",
+   "group": "cash",
+   "bytes": 15179,
+   "sha256": "47a2e3ea1751e719a338a8960c60b81bbd3577a65610a7cdf128c3a806ec9e2a"
+  },
+  "CASH-PLAN": {
+   "name": "13주 생존 실행표",
+   "group": "cash",
+   "bytes": 15239,
+   "sha256": "f4516f1d8d7f40d604bde7a21e4c68fa27376dc37cd0257a8df50530efea36bb"
+  },
+  "REFI-TENK": {
+   "name": "금리 갈아타기 도움 REFI CHECK 1만 원 맞춤 점검표",
+   "group": "refi",
+   "bytes": 15035,
+   "sha256": "09c38bf97721b69682b13a3dee7afa5f86b6ac0f6f60242696f8c4f222593be9"
+  },
+  "REFI-MONTH": {
+   "name": "갈아타기 월 점검권",
+   "group": "refi",
+   "bytes": 15313,
+   "sha256": "351359481b30fe44b834945c48e250b7d53e2041a0329ac9f7608a717a0c1e6c"
+  },
+  "REFI-REPORT": {
+   "name": "보유 대출 정리·비교 보고서",
+   "group": "refi",
+   "bytes": 15392,
+   "sha256": "4971e97f1d9a50f5bb46811f9e82f479b1c58c6842e36336e3b74d9e973fbc4b"
+  },
+  "REFI-PLAN": {
+   "name": "맞춤 갈아타기 실행표",
+   "group": "refi",
+   "bytes": 15390,
+   "sha256": "a14f1f629563b13caf2cd52168515573199f665267914215a8126b1631f95805"
+  },
+  "BIZCREDIT-TENK": {
+   "name": "사업자 신용 키우기 CREDIT UP 1만 원 맞춤 점검표",
+   "group": "bizcredit",
+   "bytes": 15065,
+   "sha256": "320090e7bbd45ba0c454b28fb0666747f7c5e7ed6e3c60ac7584b1819acc85cc"
+  },
+  "CRED-MONTH": {
+   "name": "신용 관리 월 점검권",
+   "group": "bizcredit",
+   "bytes": 15030,
+   "sha256": "c84d248c163753dd92fa8e26d908d6c516810aec1665a2cac6f8ff179b3c2614"
+  },
+  "CRED-REPORT": {
+   "name": "신용 관리 점검 보고서",
+   "group": "bizcredit",
+   "bytes": 15339,
+   "sha256": "0e5f9213140d42c361017abff1f9c5dcf3118b3a73870b13ecfc842e7314e9f9"
+  },
+  "CRED-PLAN": {
+   "name": "90일 신용 관리 실행표",
+   "group": "bizcredit",
+   "bytes": 15026,
+   "sha256": "665a32a05d3281a65f648d703bea6d78e2760342647ede09e38f7707fd871274"
+  },
+  "RBF-TENK": {
+   "name": "매출 연동 자금 REVENUE LINK 1만 원 맞춤 점검표",
+   "group": "rbf",
+   "bytes": 15099,
+   "sha256": "43071dbe9226e5a3aaef489c883228a78039fcac468ad9c9d15be35d51066e98"
+  },
+  "RBF-MONTH": {
+   "name": "매출 연동 자금 월 점검권",
+   "group": "rbf",
+   "bytes": 15219,
+   "sha256": "c28467868d9324ca1035e1853b06deacfb486e6c610135c8d2e4319dd5545883"
+  },
+  "RBF-REPORT": {
+   "name": "제안 조건 비교표",
+   "group": "rbf",
+   "bytes": 15439,
+   "sha256": "2d4c6c678f59f41d6bb50901f08853c7b1586557df68d659a4415377325a5841"
+  },
+  "RBF-PLAN": {
+   "name": "담보 없는 자금 준비 실행표",
+   "group": "rbf",
+   "bytes": 15465,
+   "sha256": "ad529b7b4ab7434dda3709a333a3b69ddb1aaaf178dd0ec6af16d673c86c3de4"
+  },
+  "BAEUM-TENK": {
+   "name": "시니어 배움터 SENIOR CLASS 1만 원 맞춤 점검표",
+   "group": "baeum",
+   "bytes": 15002,
+   "sha256": "5dd823027357850c563406fdd0ec264c19b6efcc554ce2e7582643ea3a944f6e"
+  },
+  "BAE-MONTH": {
+   "name": "시니어 배움터 월 수강권",
+   "group": "baeum",
+   "bytes": 14698,
+   "sha256": "4ae1e2cb94afb4f7dec62081831dfad626134a41f80a7b49ad79bfae805e9aeb"
+  },
+  "BAE-KIT": {
+   "name": "집에서 보는 큰 글씨 교재 묶음",
+   "group": "baeum",
+   "bytes": 448043,
+   "sha256": "318dfc4ac4e9cb40a0248d9a2cb0d5260f4c0df070a11638ec9f1ad3b84db15c"
+  },
+  "BAE-ORG": {
+   "name": "복지관·지자체 단체 수업 프로그램",
+   "group": "baeum",
+   "bytes": 302976,
+   "sha256": "056415c81e8f117178cc04215fbf55f5e0daa4a1839e503fd302b0e6a1d79621"
+  },
+  "CDOUTCOME-TENK": {
+   "name": "AI 전화상담원 GIP CALL DESK 1만 원 맞춤 점검표",
+   "group": "cdoutcome",
+   "bytes": 15203,
+   "sha256": "264991cfcd06b1fe14d07c361ff9db6498f50b206c09494d0f1c3a905ac97523"
+  },
+  "CDR-BASE": {
+   "name": "AI 상담원 월 기본 이용권(해결 30건 포함)",
+   "group": "cdoutcome",
+   "bytes": 15065,
+   "sha256": "4242171178c921fcb919c9ff3dcbbfe8dcaf0ddc546513552a96d58fd72a21de"
+  },
+  "CDR-100": {
+   "name": "해결 100건 충전",
+   "group": "cdoutcome",
+   "bytes": 15250,
+   "sha256": "d5606d080a7a2a055a179650c6c42b8d96c8fef6a053f693776799ad9f7ffe8e"
+  },
+  "CDR-SETUP": {
+   "name": "업종 맞춤 설정(병원·식당·쇼핑몰 등)",
+   "group": "cdoutcome",
+   "bytes": 15000,
+   "sha256": "5a781604d295c498324d5645b1c91005d7c43a3f647a2efee95bbc05c73afe92"
+  },
+  "DFAMILY-TENK": {
+   "name": "돌봄 가족 지원 1만 원 맞춤 점검표",
+   "group": "dfamily",
+   "bytes": 15077,
+   "sha256": "3cdd87b515006ee79448f2ff25ac0ba8584117c4a36e23efc5c23121cfc9a3ed"
+  },
+  "DF-GUIDE": {
+   "name": "치매 가족 지원 제도 안내서",
+   "group": "dfamily",
+   "bytes": 99270,
+   "sha256": "ab169aeaa2a52b8781a0d91d17480c78c2354178396f5791d0aa6ba74d991181"
+  },
+  "DF-PLAN": {
+   "name": "우리 가족 치매 지원 맞춤 신청 순서표",
+   "group": "dfamily",
+   "bytes": 15109,
+   "sha256": "20493304a86a4566f49ca7b5c6b61a79a52f236789780de776ca0162d5a85442"
+  },
+  "DF-ORG": {
+   "name": "통합돌봄 지역특화서비스 제안 키트",
+   "group": "dfamily",
+   "bytes": 131317,
+   "sha256": "ab21d7d86b27cfc1b9278638f2483cf0ddf1cf99d6eb2a21b1d2ec2d527f0d0d"
+  },
+  "CARER-TENK": {
+   "name": "돌봄 가족 지원 CARE FAMILY 1만 원 맞춤 점검표",
+   "group": "carer",
+   "bytes": 14939,
+   "sha256": "b8647922d85f3c513a8f69e47468f6b479d504bccf5960fcc8f0e67b748808c1"
+  },
+  "CARE-MONTH": {
+   "name": "돌봄 가족 안부 전화 월 이용권",
+   "group": "carer",
+   "bytes": 14933,
+   "sha256": "afa1e5cceba7ec430e91b536369a1068aac69fbeb45482d742d798e9a10e87bb"
+  },
+  "CARE-GUIDE": {
+   "name": "돌봄 가족 쉼 제도 안내서",
+   "group": "carer",
+   "bytes": 94934,
+   "sha256": "0a9756344ca601b7f81c4267abd9e2f853aa9db3104b757d623bc1aa4ad6f82a"
+  },
+  "CARE-PLAN": {
+   "name": "가족 돌봄 분담 계획표",
+   "group": "carer",
+   "bytes": 15306,
+   "sha256": "cbf78a5e77275e434126275febdb14ef0e37e3d67bdea0659f8ab57b0645214c"
+  },
+  "DONGHAENG-TENK": {
+   "name": "부모님 안심 1만 원 맞춤 점검표",
+   "group": "donghaeng",
+   "bytes": 14951,
+   "sha256": "bc5529f5ad314cb61ce3ed8420264ff96446c167878d9c727b3fe1256d03b6cf"
+  },
+  "DONG-NOTE": {
+   "name": "큰 글씨 진료 준비 노트 묶음",
+   "group": "donghaeng",
+   "bytes": 285506,
+   "sha256": "cd54cf454537a3b076934b2bb0d8531f52972d82bcbb25d9d16b2d4619ba8fed"
+  },
+  "DONG-PLAN": {
+   "name": "부모님 병원 관리 가족 계획표",
+   "group": "donghaeng",
+   "bytes": 14824,
+   "sha256": "ef64a090e9a5ca67332408cef03bf628298923a44e35d44b2b4aa522436c1680"
+  },
+  "SAFEHOME-TENK": {
+   "name": "집 고쳐 살기 SAFE HOME 1만 원 맞춤 점검표",
+   "group": "safehome",
+   "bytes": 14949,
+   "sha256": "519cfa4af953c4f1c83405c63d41ca7c96e2822b1eb4263619d7b99cbdd3781a"
+  },
+  "HOME-REPORT": {
+   "name": "우리 집 안전 진단 리포트",
+   "group": "safehome",
+   "bytes": 14960,
+   "sha256": "7f676349e2b89461522436e3b973a0fbb6b6593bee8bbdc2652d6450ad13343d"
+  },
+  "HOME-PLAN": {
+   "name": "집 개조 실행표·견적 비교표",
+   "group": "safehome",
+   "bytes": 15333,
+   "sha256": "04079e15c3ee7950a55480afb749a9d757d33037ef7c5fc0b1c1d4daa78ed4bd"
+  },
+  "INV-TENK": {
+   "name": "대금 흐름 관리 PAY FLOW 1만 원 맞춤 점검표",
+   "group": "inv",
+   "bytes": 15029,
+   "sha256": "48d85210485e18c00c3c93513d193c888f1db81cfaf0c73c4d59223550b92ed1"
+  },
+  "INV-MONTH": {
+   "name": "대금 흐름 월 점검권",
+   "group": "inv",
+   "bytes": 15234,
+   "sha256": "d42510ed2fc61afea7d2d95441c35d93276b359da9b79ab58b763169a591094a"
+  },
+  "INV-REPORT": {
+   "name": "거래처별 대금 조건 정리표",
+   "group": "inv",
+   "bytes": 15421,
+   "sha256": "3d95196c0d1ee1b704dc89275373aff0501be56ab0567973f5e9ee15d487187e"
+  },
+  "INV-PLAN": {
+   "name": "대금 조건 협의 실행표",
+   "group": "inv",
+   "bytes": 15488,
+   "sha256": "c84d21c55daef14c383ab208d0e51b71f8b52cd1fb0d1f70dec44e9d8a62a2bb"
+  },
+  "SPEND-TENK": {
+   "name": "법인카드 1만 원 맞춤 점검표",
+   "group": "spend",
+   "bytes": 14942,
+   "sha256": "b0ba378dc194d1581af409d735a9810abcc25b267fdb6eebbc2edce5c04d0d60"
+  },
+  "SPD-MONTH": {
+   "name": "경비 월 점검권",
+   "group": "spend",
+   "bytes": 14975,
+   "sha256": "395d7f5ce01dd14da0666465c0bebc16cd5d9c4cbeda2031f3eab125a1f38d79"
+  },
+  "SPD-RULE": {
+   "name": "사내 경비 규정·서식 묶음",
+   "group": "spend",
+   "bytes": 323740,
+   "sha256": "7ecab79ca78c1e5ec94a832ea859bd39f77b9a6cc5f9d68d499b2aef1d5fdb42"
+  },
+  "SPD-PLAN": {
+   "name": "경비 통제 실행표",
+   "group": "spend",
+   "bytes": 15302,
+   "sha256": "bbc4bbf6c75e5e0a61977ef9ac5424407ad5d0766ca2090ce0efeaed061eff85"
+  },
+  "FXG-TENK": {
+   "name": "환율 위험 관리 FX GUARD 1만 원 맞춤 점검표",
+   "group": "fxg",
+   "bytes": 15104,
+   "sha256": "0f96751cf90f4f87cd1a290116a8a31f80413e8fbf70062b58a1e691f2fa04e1"
+  },
+  "FXG-MONTH": {
+   "name": "환율 월 점검권",
+   "group": "fxg",
+   "bytes": 15401,
+   "sha256": "40331b1359d10005d49364a4f51deb7ff6b0acbfdc1bb6613e459038c3716532"
+  },
+  "FXG-REPORT": {
+   "name": "환율 영향 보고서",
+   "group": "fxg",
+   "bytes": 15509,
+   "sha256": "b093d5a58703868dc68dfde1621cbb732727aa71496b0ea20b5a40cdcf9644d3"
+  },
+  "FXG-PLAN": {
+   "name": "환율 대응 실행표",
+   "group": "fxg",
+   "bytes": 15385,
+   "sha256": "9eaceaa29c1c2d3c0bb3d0f716d1c3993a1c3bec5fb5af31a326db76da864386"
+  },
+  "ENG-MONTH": {
+   "name": "전기요금 월 점검권",
+   "group": "energyh",
+   "bytes": 15380,
+   "sha256": "99b8e5c296c036fe92e7f88d90e93c31c5a1899c146b747f6e44313248cbc027"
+  },
+  "ENG-REPORT": {
+   "name": "에너지 비용 진단 보고서",
+   "group": "energyh",
+   "bytes": 15332,
+   "sha256": "f93d9cd28f5c626420bede2e16fadcf4c737a1f6e980a256947843df268e4fdc"
+  },
+  "ENG-PLAN": {
+   "name": "에너지 절감 실행표",
+   "group": "energyh",
+   "bytes": 15463,
+   "sha256": "b207cadf2d6a8ad1d9c1eaa22cc85001e855292773c59b79ad01673c94d6d4b4"
+  },
+  "LOG-MONTH": {
+   "name": "물류비 월 점검권",
+   "group": "logisticsh",
+   "bytes": 15211,
+   "sha256": "7dcfa41befdcd2766c79e7d23caa62ef906a78f96c2b8b8e4c117d1e61d5f539"
+  },
+  "LOG-REPORT": {
+   "name": "물류비 진단 보고서",
+   "group": "logisticsh",
+   "bytes": 15444,
+   "sha256": "8187d844bc3dead10474a7861b1159a9e5a88b29afd933b37a09a830745b08cd"
+  },
+  "LOG-PLAN": {
+   "name": "물류비 절감 실행표",
+   "group": "logisticsh",
+   "bytes": 15404,
+   "sha256": "ec8adab4d562958b5457c891f39799b74aed6f529a6426e9ab77a594b6b9fff3"
+  },
+  "FIX-MONTH": {
+   "name": "고정비 월 점검권",
+   "group": "subcuth",
+   "bytes": 15293,
+   "sha256": "5e3506963e04b2678c5444d5d6bb0774de5a1268a88aa8313c6e7c58e63cb213"
+  },
+  "FIX-REPORT": {
+   "name": "고정비·보험 진단 보고서",
+   "group": "subcuth",
+   "bytes": 15171,
+   "sha256": "1f4385fce00b7352e41d4c8feb079d072d728df9f78dde6fa955788ad8b7c5f7"
+  },
+  "FIX-PLAN": {
+   "name": "고정비 정리 실행표",
+   "group": "subcuth",
+   "bytes": 15281,
+   "sha256": "e9d26a6e035509411bee7c7b9f13a8cd994162e628838b1cd08c5a8b70c2085b"
+  },
+  "UC-MONTH": {
+   "name": "원가 월 점검권",
+   "group": "unitcosth",
+   "bytes": 15312,
+   "sha256": "41401adb24f81704b861e1a488b9bde1c1a5af1f2bbddb02edfbd9b131b83620"
+  },
+  "UC-REPORT": {
+   "name": "원가·연동 진단 보고서",
+   "group": "unitcosth",
+   "bytes": 15497,
+   "sha256": "4a0405d9a665a89f81bc2760efc3f7dcc7cccba349c6c8029e3d067201149a3d"
+  },
+  "UC-PLAN": {
+   "name": "납품단가 협의 실행표",
+   "group": "unitcosth",
+   "bytes": 15344,
+   "sha256": "4f12134725e9a484fb46ab89f3994fd4b7fb236967b5b950e6b02e6064c749f2"
+  },
+  "UM-MONTH": {
+   "name": "중고 설비 매물 월 점검권",
+   "group": "usedmachineh",
+   "bytes": 15010,
+   "sha256": "bc4a311b35a1ab3c5e28ec93813a09fb12029483965339828510fc992ddcce0a"
+  },
+  "UM-REPORT": {
+   "name": "설비 도입·처분 판단 보고서",
+   "group": "usedmachineh",
+   "bytes": 15524,
+   "sha256": "404a891065ccc79a1a1d062b8f0f03bb18aae8033aa0862dc692614344067596"
+  },
+  "UM-PLAN": {
+   "name": "유휴 장비 정리 실행표",
+   "group": "usedmachineh",
+   "bytes": 14900,
+   "sha256": "51ba2bd5a5480424b1c03397f881bde53195cdcd1fcaa0d334261c0200644ef0"
+  },
+  "HIRE-MONTH": {
+   "name": "채용 공고 월 점검권",
+   "group": "hireh",
+   "bytes": 15145,
+   "sha256": "0bda7dfac400aef9d1abce6a8631756ac76dbae7af484b932640f0924109468f"
+  },
+  "HIRE-WRITE": {
+   "name": "채용 공고문 3종 작성",
+   "group": "hireh",
+   "bytes": 14849,
+   "sha256": "3a90a48cc7e36c6cdc5b486e19c4221284ede91987ee08682400b50869182687"
+  },
+  "HIRE-PLAN": {
+   "name": "30일 채용 실행표",
+   "group": "hireh",
+   "bytes": 14782,
+   "sha256": "ed0da51b0dbb4254110c129b2cb3ff97aec0b069a0ab537e0405725ec8eb2966"
+  },
+  "SENIORPRO-TENK": {
+   "name": "경력 이음 SENIOR PRO 1만 원 맞춤 점검표",
+   "group": "seniorpro",
+   "bytes": 15118,
+   "sha256": "6eb4ef34d90467d4d0b22738a55f7ec2806feafbd569e9df19c79045d688692a"
+  },
+  "EXP-PROFILE": {
+   "name": "시니어 전문가 경력 프로필·자문 메뉴 정리",
+   "group": "seniorpro",
+   "bytes": 14930,
+   "sha256": "974d6b3d0aa3b07bddc358c6aaf9d93b89fc39da2f6f600f1a1ba3916b9c6e3e"
+  },
+  "EXP-BRIEF": {
+   "name": "기업 전문가 요청서·과업 지시서 작성",
+   "group": "seniorpro",
+   "bytes": 15015,
+   "sha256": "b46b90ac669e6a804d332ab8360e3d464247e9d4e47dd07890d2ba1f25336252"
+  },
+  "SENIOR-TENK": {
+   "name": "시니어 이음 SENIOR LINK 1만 원 맞춤 점검표",
+   "group": "senior",
+   "bytes": 15208,
+   "sha256": "b587fbfd0d346d10005dbd21b527bf0940e92df0541fa4d4adddb97c164f5a00"
+  },
+  "SEN-GUIDE": {
+   "name": "요양·재활·장례 가족 안내서",
+   "group": "senior",
+   "bytes": 132609,
+   "sha256": "eb80a196468438932c4bd139ec1d98560031e368520614190e1f28e87f900aa4"
+  },
+  "SEN-AFTER": {
+   "name": "임종 후 행정 처리 맞춤 순서표",
+   "group": "senior",
+   "bytes": 15108,
+   "sha256": "38e33e6073b7ef78c299563ebfeceaaf878ff6c7a0e0f0ceb589b1930cf6c256"
+  },
+  "SEN-PLAN": {
+   "name": "부모님 돌봄 경로 맞춤 실행표",
+   "group": "senior",
+   "bytes": 15548,
+   "sha256": "9feb96c534cd8953741e4c0327382fcab1a667654a62bbe7c33cb0c425f5acf9"
+  },
+  "ANSIM-TENK": {
+   "name": "부모님 안심 PARENT CARE 1만 원 맞춤 점검표",
+   "group": "ansim",
+   "bytes": 15018,
+   "sha256": "ec4cc73a3b9de9dbdfb681663b77f6a58df3aadd2b8f42e43cc11acbb22045bf"
+  },
+  "ANSIM-REPORT": {
+   "name": "부모님 생활 안심 점검 리포트",
+   "group": "ansim",
+   "bytes": 14939,
+   "sha256": "8cf283ee6a39bba4e3318d6ab8570cef22ba570042f265edd804b14c1bf2a45b"
+  },
+  "ANSIM-PLAN": {
+   "name": "형제자매 돌봄 분담 실행표",
+   "group": "ansim",
+   "bytes": 15291,
+   "sha256": "be55ca60a05a75fb154547ea7fc1c27b31de853916759900d8a2e58504191462"
+  },
+  "ENDING-TENK": {
+   "name": "마무리 준비 창구 LIFE NOTE 1만 원 맞춤 점검표",
+   "group": "ending",
+   "bytes": 15130,
+   "sha256": "fcb31c8373c1637a40b75d75c4fbc50726a9d2cd2e569d5fc2aa348ab9fbc341"
+  },
+  "END-NOTE": {
+   "name": "마무리 노트 서식 묶음",
+   "group": "ending",
+   "bytes": 115371,
+   "sha256": "3f584810945a9710dfb36cfaf6a0bd23d0e2ff4d38447474cf4d0cf03c26564f"
+  },
+  "END-ESTATE": {
+   "name": "상속 부동산 정리 키트",
+   "group": "ending",
+   "bytes": 141319,
+   "sha256": "dea8e7a528cb0b7253ce2172f5ae43da3a9acc5a2bfa9307bb715a31bdf2a144"
+  },
+  "END-PLAN": {
+   "name": "가족 마무리 준비 맞춤 실행표",
+   "group": "ending",
+   "bytes": 14927,
+   "sha256": "f7dd3d4b8756b663aafb719954c0f3f3a9374ee0bed9d3a62ce9fd685e9914ea"
+  },
+  "END-ORG": {
+   "name": "기관용 마무리 준비 교육 키트",
+   "group": "ending",
+   "bytes": 219101,
+   "sha256": "45db8d6f587494fe9bdb17652bb1e77c754da31c2187ff150c3d3c78ff7cbfd8"
+  },
+  "DIGITAL-TENK": {
+   "name": "시니어 배움터 1만 원 맞춤 점검표",
+   "group": "digital",
+   "bytes": 15011,
+   "sha256": "c0b6365a03a4cc284d65badd87beccf0d6ad30b22a3f09cecec7a7ee5f7aaadf"
+  },
+  "DIG-MONTH": {
+   "name": "폰 도우미 월 이용권",
+   "group": "digital",
+   "bytes": 14846,
+   "sha256": "7882dd0972883eec093c0d2cc8e2b1ac4336b3fcc5e3e6d741c88329f0307734"
+  },
+  "DIG-GUIDE": {
+   "name": "큰 글씨 스마트폰 따라하기 책자",
+   "group": "digital",
+   "bytes": 136285,
+   "sha256": "4cb2fa7596ef9e8066c3671f49cbda3cfae422ceee9f3a5d9333d7a46cbdc57d"
+  },
+  "DIG-CLASS": {
+   "name": "경로당·복지관 사기 예방 교육 키트",
+   "group": "digital",
+   "bytes": 347702,
+   "sha256": "da794305384eff2b409361d21ba336bdfdaaaeb408810badf4bc1c5ab57f5571"
+  },
+  "PRECHECK-TENK": {
+   "name": "입주 점검 1만 원 맞춤 점검표",
+   "group": "precheck",
+   "bytes": 15091,
+   "sha256": "fdae5bad01ddc3970852ebe166ee4114c69056a2332fa135624ba5ddca912fab"
+  },
+  "PCK-KIT": {
+   "name": "하자 접수 서식·사진 정리 키트",
+   "group": "precheck",
+   "bytes": 128171,
+   "sha256": "5c3a763e414f4e2dae1b4fbf3c9fc339f24182fc90415b6dee4a15c5106670be"
+  },
+  "PCK-AFTER": {
+   "name": "입주 후 1년 하자보수 일정 키트",
+   "group": "precheck",
+   "bytes": 127281,
+   "sha256": "c33f787efebc8f7739c23b0b8db9590a4fdbb46d3869135a6b31ea7478a0854e"
+  },
+  "PCK-REPORT": {
+   "name": "하자 목록 제출용 보고서 정리",
+   "group": "precheck",
+   "bytes": 15127,
+   "sha256": "2a0c4940b5163cee126188df3d3194c7629c57b5dc594b5424c92a307ed93c11"
+  },
+  "VACANCY-TENK": {
+   "name": "상가 공실 1만 원 맞춤 점검표",
+   "group": "vacancy",
+   "bytes": 15099,
+   "sha256": "89644a98188d5c8f582c04af9a2efca089943454fd2c770bcc60f0dac36c3249"
+  },
+  "VAC-AD": {
+   "name": "임차인 모집 문안·안내문 세트",
+   "group": "vacancy",
+   "bytes": 164131,
+   "sha256": "9b18bda24cb01cdb0a759847d454067689d39e3a1ee08cf72b84cc9151ba272a"
+  },
+  "VAC-KIT": {
+   "name": "상가 공실 해소 실행 키트",
+   "group": "vacancy",
+   "bytes": 115663,
+   "sha256": "39f606fc614b35587a3a26ea48935d9de4f895b61267469c1806d693b169a0bf"
+  },
+  "VAC-KSC": {
+   "name": "지식산업센터 공실 대응 키트",
+   "group": "vacancy",
+   "bytes": 129093,
+   "sha256": "b06e69171e75f723080a089a7624ab60afe2671f65f51111bbef4c5f7ab72467"
+  },
+  "LANDLORD-TENK": {
+   "name": "임대인 장부 1만 원 맞춤 점검표",
+   "group": "landlord",
+   "bytes": 15027,
+   "sha256": "43e3695028c6abdb9b72b571cfdef752786deb97ce9430d4d5190a5f5cf071f7"
+  },
+  "LL-MONTH": {
+   "name": "임대인 장부 알림 월 이용권",
+   "group": "landlord",
+   "bytes": 15220,
+   "sha256": "5a53943ce2fbe7bc543690379b281fcb7a0a42043e8c4aa1d79d7ea809e3f588"
+  },
+  "LL-RENEW": {
+   "name": "계약 만료·갱신 준비 키트",
+   "group": "landlord",
+   "bytes": 127681,
+   "sha256": "451b8b6e778511550ad95b8c4bed2a286cf8f18ff888f799ef0732e90f33c1ea"
+  },
+  "LL-KIT": {
+   "name": "임대차 관리 서식 키트",
+   "group": "landlord",
+   "bytes": 131345,
+   "sha256": "8eaab312ba7e56a4a8dfbf1baff4d69b02c488868fec705806eb905732ac54b7"
+  },
+  "JEONSE-TENK": {
+   "name": "전세 안심 1만 원 맞춤 점검표",
+   "group": "jeonse",
+   "bytes": 15056,
+   "sha256": "b520a37143f87a5e8ff0b4d0abfd103386ab9a512e40ba5de9798d86b2a37c1f"
+  },
+  "JS-KIT": {
+   "name": "전세 계약 전 점검 키트",
+   "group": "jeonse",
+   "bytes": 142562,
+   "sha256": "c66e19100bb9ce4303b9e90d9474e7c0858e48696e0b2d0f0608d4ae38cabe1d"
+  },
+  "JS-AFTER": {
+   "name": "계약 후 꼭 할 일 키트",
+   "group": "jeonse",
+   "bytes": 131729,
+   "sha256": "04792f5a96903bc8a15e7ccd2d2e6083f9e862d247b4071496e51fcee1d5aa85"
+  },
+  "JS-AUCTION": {
+   "name": "세입자를 위한 경매 기초 교재",
+   "group": "jeonse",
+   "bytes": 106670,
+   "sha256": "e08dffa06afd5f74f133053b76a4c699c9f4dc67c3b800348397a3b74f305b3a"
+  },
+  "SUPERAPP-TENK": {
+   "name": "GIP 슈퍼앱 1만 원 맞춤 점검표",
+   "group": "superapp",
+   "bytes": 14966,
+   "sha256": "de55b08d357248b41ec0bf61d959e4f22c0e10bf84938cbe219b0c9c1b254e6c"
+  },
+  "SA-TEST": {
+   "name": "해외 소량 테스트 판매 기획서",
+   "group": "superapp",
+   "bytes": 15444,
+   "sha256": "7f2bd4f9958a97ca036c1ca0adf8b006e116993032f86c006965462610925959"
+  },
+  "SA-FUND": {
+   "name": "해외 크라우드펀딩 출시 기획서",
+   "group": "superapp",
+   "bytes": 15182,
+   "sha256": "fc85507f80835415d9c435dba3703dcc686cd680c0de16f27f345ff582c57965"
+  },
+  "LANDPLAN-TENK": {
+   "name": "땅 개발 소식 확인소 1만 원 맞춤 점검표",
+   "group": "landplan",
+   "bytes": 14987,
+   "sha256": "29408191b36370f2a067f7fa472dcd48ad0adefa8b0d38a047d81d60fe40a0a1"
+  },
+  "PLAN-TRACK": {
+   "name": "정부 개발 계획 추적표",
+   "group": "landplan",
+   "bytes": 69054,
+   "sha256": "7c3b72c59a93d5629ea184757b445ce9b6cbeb6cf7bcd2b8ea092abf56f65802"
+  },
+  "PLAN-LAND": {
+   "name": "땅 사기 전 점검 키트",
+   "group": "landplan",
+   "bytes": 136049,
+   "sha256": "6b85fafc426bc25dbd03bf50ff4618ca136478f2ecd8d58e41709196cedf912d"
+  },
+  "PLAN-REPORT": {
+   "name": "우리 지역 개발 계획 맞춤 정리",
+   "group": "landplan",
+   "bytes": 14955,
+   "sha256": "cd63fff4dffb66b36aa13040b08aca3e19dc8936543b13ce9c6e95653a9dfd88"
+  },
+  "AUCTION-TENK": {
+   "name": "경공매 최저가 내비 1만 원 맞춤 점검표",
+   "group": "auction",
+   "bytes": 15255,
+   "sha256": "864a5063c3cbcac141ceb0f22a969ed06b4025fb839c60734ce170867fdcf8da"
+  },
+  "AUC-SEARCH": {
+   "name": "전국 최저가 물건 찾기 검색 설정표",
+   "group": "auction",
+   "bytes": 115116,
+   "sha256": "87c08df4239bb3b2f2868dac995bb2808cbdbd74fc73de5dd439e309be40d9c2"
+  },
+  "AUC-BID": {
+   "name": "입찰 상한가 계산 엑셀",
+   "group": "auction",
+   "bytes": 66740,
+   "sha256": "6657c018c4ee98f940fbbeeb25523de25ac3ed6b58738c5fcca9c36049e377bb"
+  },
+  "AUC-RIGHTS": {
+   "name": "권리분석 실전 점검표",
+   "group": "auction",
+   "bytes": 135544,
+   "sha256": "67eb2daac1b63d22739689e125aea93bd11fe039fcbbd645122dcb786704b42c"
+  },
+  "AUC-APT": {
+   "name": "아파트 경공매 전략 키트",
+   "group": "auction",
+   "bytes": 128871,
+   "sha256": "02cce53cd137cce3118b0a53dc22853e6c026913e87c2a1787315925c14eb048"
+  },
+  "AUC-VILLA": {
+   "name": "빌라·다세대·오피스텔 전략 키트",
+   "group": "auction",
+   "bytes": 133590,
+   "sha256": "a106803f16014757babd317c60f3a0e9fcbe01ebb53297cedaadc4208a6107be"
+  },
+  "AUC-SHOP": {
+   "name": "상가·업무시설 전략 키트",
+   "group": "auction",
+   "bytes": 121566,
+   "sha256": "2d2d06c547a37ac598b8f2a59cad4fac0ccdf89bdc385889bb6470a42c8130f4"
+  },
+  "AUC-LAND": {
+   "name": "토지·농지 전략 키트",
+   "group": "auction",
+   "bytes": 130576,
+   "sha256": "ad837ad0fb4038d5e3647c719b783a6ebd6b4daa45144cdc358c9b637b95b754"
+  },
+  "AUC-FACTORY": {
+   "name": "공장·창고 전략 키트",
+   "group": "auction",
+   "bytes": 132471,
+   "sha256": "df48e28fe334ceb94fc77d8c911aa3ca3c2f45aed04ebb72eee4e93beee651d4"
+  },
+  "AUC-EVICT": {
+   "name": "명도 대응 서식팩",
+   "group": "auction",
+   "bytes": 140947,
+   "sha256": "128eeed83616985adc964351d7f1172c6fe07a0c0f4ebeadbc9bc2b8715b1c57"
+  },
+  "AUC-PLAN": {
+   "name": "맞춤 물건 조건 리포트",
+   "group": "auction",
+   "bytes": 14981,
+   "sha256": "809f9d032338c4cc63748f9823d0cec87d87219125e9f48575077fb3d5670235"
+  },
+  "NPL-TENK": {
+   "name": "부실채권 바로 알기 1만 원 맞춤 점검표",
+   "group": "npl",
+   "bytes": 14952,
+   "sha256": "1a7e2c7cd084a35249b5106eba5f7b04d92d3c0f925a78dcc34eab45542da3a0"
+  },
+  "NPL-MAP": {
+   "name": "부실채권 시장 지도 보고서",
+   "group": "npl",
+   "bytes": 106955,
+   "sha256": "e40b09c377eb9128c01d936ff9c111faadffae2d571dc554c16ea1afe03ddc1a"
+  },
+  "LANDPENSION-TENK": {
+   "name": "잠든 땅 연금 1만 원 맞춤 점검표",
+   "group": "landpension",
+   "bytes": 15036,
+   "sha256": "2022c214c244125ff627c404c74e9da734ece5cf1629cb7834b7a65822d5a917"
+  },
+  "LP-KIT": {
+   "name": "땅 연금 신청 준비 키트",
+   "group": "landpension",
+   "bytes": 151477,
+   "sha256": "3fd924c44a7ae508c43fd4bb7d4c3d01aa57c233ee71b381520fb3befcc0019a"
+  },
+  "LP-DOCS": {
+   "name": "묶인 땅·도로 땅 보상 따라하기 키트",
+   "group": "landpension",
+   "bytes": 139187,
+   "sha256": "91c34106a16b5a78c941aa9a7e19cc4f0bd93550900cb18c34b1a0760c9ac73c"
+  },
+  "LP-PLAN": {
+   "name": "우리 땅 맞춤 활용 실행표",
+   "group": "landpension",
+   "bytes": 15046,
+   "sha256": "55ffdff0f52a21ada9809b04f6d0b7c242895c1fd0d05c8691b088a7306ad230"
+  },
+  "BRAND100-TENK": {
+   "name": "100년 브랜드 공방 1만 원 맞춤 점검표",
+   "group": "brand100",
+   "bytes": 15176,
+   "sha256": "ecdae3064f3f9c35c37f295aee00467b554934045e49517481892efa63f1a709"
+  },
+  "BR-NAME": {
+   "name": "브랜드 이름 짓기 키트",
+   "group": "brand100",
+   "bytes": 101306,
+   "sha256": "f4b59bd4e84fef8206e6ad3320832ad23a560ac8851b7c0fcbebdd14d0d621a3"
+  },
+  "BR-PROMISE": {
+   "name": "한 문장 약속·브랜드 정의 키트",
+   "group": "brand100",
+   "bytes": 128544,
+   "sha256": "618c81d2742ffb07e542afb6361f130e111abc27136171decc4b18edf4b62c63"
+  },
+  "BR-STORY": {
+   "name": "창업 이야기 쓰기 키트",
+   "group": "brand100",
+   "bytes": 119239,
+   "sha256": "343dee0b9c4acf58f7057a514ec31ab97d71d32ef6b7167060ac097b75f0509d"
+  },
+  "BR-SYMBOL": {
+   "name": "로고·색·상징 기획 키트",
+   "group": "brand100",
+   "bytes": 103925,
+   "sha256": "213d394d55ce1092cce9cf2d071c98007d94310fd88825669f770f295493399d"
+  },
+  "BR-HERO": {
+   "name": "간판 상품 하나 키우기 키트",
+   "group": "brand100",
+   "bytes": 113876,
+   "sha256": "616b8b70005bd5e2b853f010531871f8d8e1403bc348415224dec700f782bbb8"
+  },
+  "BR-PRICE": {
+   "name": "제값 받는 가격 설계 키트",
+   "group": "brand100",
+   "bytes": 115858,
+   "sha256": "d1b4e2594a050a26704a925e6ec75e8ea90d8fe3684502573159f8ba0993682c"
+  },
+  "BR-VOICE": {
+   "name": "말투·슬로건 키트",
+   "group": "brand100",
+   "bytes": 138798,
+   "sha256": "7baf75f01f121ba1b4bd4dd306b3c59dbbd4fc76fc474a550eee6ab725a88696"
+  },
+  "BR-FANS": {
+   "name": "단골·팬 모임 만들기 키트",
+   "group": "brand100",
+   "bytes": 124096,
+   "sha256": "cb258b1a5870feb9b413f563aa376b57a624cb0fd11637b2e83bd50f76c29c9f"
+  },
+  "BR-BOOK": {
+   "name": "100년 브랜드 비법 100선 교재",
+   "group": "brand100",
+   "bytes": 216109,
+   "sha256": "a0eafd46549d12d3cbf235b64dafdcd783c799e70940503adbfa7f359225dcbf"
+  },
+  "BR-PLAN": {
+   "name": "우리 회사 브랜드 90일 맞춤 실행표",
+   "group": "brand100",
+   "bytes": 14959,
+   "sha256": "0325bab527d9711bc6c48f4ee4affea1d2b5e3845f2da62970137ae234baf9d0"
+  },
+  "CHALLENGE-TENK": {
+   "name": "창업 도전실 1만 원 맞춤 점검표",
+   "group": "challenge",
+   "bytes": 15034,
+   "sha256": "a8b72e4ec1638496b109034c910d4b780416432a21614fc86922b8c526547c32"
+  },
+  "CH-KIT": {
+   "name": "도전자 키트 심화판",
+   "group": "challenge",
+   "bytes": 194930,
+   "sha256": "0b0416f709ed177d48c2c4aa72e702ed1194afef73d2a0f27c49de835dc5e637"
+  },
+  "CH-IR": {
+   "name": "공개 IR 발표 준비 키트",
+   "group": "challenge",
+   "bytes": 150731,
+   "sha256": "46bc63f847149eb06b5f19b99916406f02f1a2feab8d058d340bbf953f0c1125"
+  },
+  "CH-REVIEW": {
+   "name": "신청서 초안 점검 의견서",
+   "group": "challenge",
+   "bytes": 14827,
+   "sha256": "1967c9decbff4cf24ea36a3c35a5ae9ef2db6e6158bc8f8e3d3fc9ac10c39977"
+  },
+  "REJOB-TENK": {
+   "name": "다시 일터 1만 원 맞춤 점검표",
+   "group": "rejob",
+   "bytes": 14968,
+   "sha256": "ce591937948378525145deff645cecb2109b2992a12abe5cd83fbeb8cf7cae9d"
+  },
+  "RJ-KIT": {
+   "name": "AI 시대 이력서 다시 쓰기 키트",
+   "group": "rejob",
+   "bytes": 152763,
+   "sha256": "1994f1a4edcaf7b59b067a36a09b5e1c9c7e50d4ef5aa5b8e81e03017dca69b3"
+  },
+  "RJ-SIDE": {
+   "name": "혼자 버는 첫 수익 만들기 키트",
+   "group": "rejob",
+   "bytes": 134709,
+   "sha256": "95e7821a7aeefd375d65b52887cf50987332b7bfc26f3b49617c8b3da5d4724f"
+  },
+  "RJ-PLAN": {
+   "name": "30일 재취업 맞춤 실행표",
+   "group": "rejob",
+   "bytes": 14869,
+   "sha256": "cabdb758b0d31c00eaf30659c906fe706840f2804ce434b2ffb2edbeee3bfd0d"
+  },
+  "LEASE-TENK": {
+   "name": "상가 공실 해소 1만 원 맞춤 점검표",
+   "group": "lease",
+   "bytes": 15010,
+   "sha256": "67d23d316bbfa8ad799c2c35596558d63c49fc3d92c7a27694e372f18f0546d8"
+  },
+  "LS-KIT": {
+   "name": "재계약·임대료 협상 준비 키트",
+   "group": "lease",
+   "bytes": 107459,
+   "sha256": "4eaa1d966f101880bd55aab7e47a8e7608a356eaf15730c844d3fea653ed4e29"
+  },
+  "LS-LETTER": {
+   "name": "갱신 요구·증액 협의 문안 세트",
+   "group": "lease",
+   "bytes": 127778,
+   "sha256": "af66c9dd4a713d0326eebbbae4f0ca62112ce046be14395a0031ea802a8e4320"
+  },
+  "LS-PLAN": {
+   "name": "우리 가게 재계약 맞춤 실행표",
+   "group": "lease",
+   "bytes": 14638,
+   "sha256": "df4bed74fe8918625a0a9ab4b7bbbee6962d107fa95466586a55ba898fe945a0"
+  },
+  "DEBT-TENK": {
+   "name": "보조24 빚 길잡이 1만 원 맞춤 점검표",
+   "group": "debt",
+   "bytes": 15086,
+   "sha256": "0a55a1fa2601659df6cbe07506ed0fdc492249a2f066689de54cb3f09c75016e"
+  },
+  "DEBT-KIT": {
+   "name": "채무조정 제도 안내 교육 키트(기관용)",
+   "group": "debt",
+   "bytes": 358475,
+   "sha256": "76561d06ddd4b04fbb9685f26b07dd47cf867322833664366d24e0a6ec9fb78e"
+  },
+  "DEBT-BRIEF": {
+   "name": "서민금융 제도 변경 월간 브리핑(기관용)",
+   "group": "debt",
+   "bytes": 15133,
+   "sha256": "756b19661a80b64ed7003a44f28bf4fa6ffb9584ec342fd56ddfc0f75ac346cf"
+  },
+  "BINJIP-TENK": {
+   "name": "빈집 이음 EMPTY HOUSE LINK 1만 원 맞춤 점검표",
+   "group": "binjip",
+   "bytes": 15351,
+   "sha256": "09cd830afc9680f453e606209be42144d82ad80b564277b9e47f9b2a1fe98cd4"
+  },
+  "BJ-START": {
+   "name": "빈집 처리 첫걸음 키트",
+   "group": "binjip",
+   "bytes": 126657,
+   "sha256": "c7b17213a1baf7d64041783024080c151d4d9dea9c926916987fe4ec43eea731"
+  },
+  "BJ-MANAGE": {
+   "name": "빈집 관리 알림 월 이용권",
+   "group": "binjip",
+   "bytes": 15102,
+   "sha256": "485e9b571632b06daf8aa92835f2212fc3c5e8e2be99eebbdd388781e301fb64"
+  },
+  "BJ-CALC": {
+   "name": "빈집 재생 수익 계산표",
+   "group": "binjip",
+   "bytes": 67534,
+   "sha256": "523ab071ff1cbe5eed8c6b95ba00fe1a0af07c48601eafbbebddea39f201d533"
+  },
+  "BJ-GRANT": {
+   "name": "빈집 철거·수리 지원금 신청 키트",
+   "group": "binjip",
+   "bytes": 128736,
+   "sha256": "e021667b202b307ee5718a2506491a9a474cb61cf93667370d9f7f599b68847b"
+  },
+  "BJ-JP": {
+   "name": "일본 빈집 안내서(한국인용)",
+   "group": "binjip",
+   "bytes": 123691,
+   "sha256": "d87279213ad307e65621ede96ec6761cfb7ceb9c95d2345daf611f07ab90daa2"
+  },
+  "BJ-LEASE": {
+   "name": "빈집 장기 임대(서브리스) 계약 준비 키트",
+   "group": "binjip",
+   "bytes": 121820,
+   "sha256": "6bd5e0854d184f59595398b48c8be8f7a78ea829e2ed9bf8d2dc7bdf19cada7a"
+  },
+  "BJ-STAY": {
+   "name": "빈집재생민박 준비 키트",
+   "group": "binjip",
+   "bytes": 139656,
+   "sha256": "623af5058795975ffbf5cc66afc477647e2947f89a7f8d6fdb85f34dd45bb125"
+  },
+  "BJ-OWNER": {
+   "name": "빈집 소유자 설득 자료 세트(마을·사회적기업용)",
+   "group": "binjip",
+   "bytes": 154238,
+   "sha256": "e3b696dd9f63d0c67a1ba80dbeadc8462d5e4ddd6c41a3983dceb17da93e1862"
+  },
+  "BJ-COMPARE": {
+   "name": "한일 빈집 정책·재생 모델 비교 리포트",
+   "group": "binjip",
+   "bytes": 136705,
+   "sha256": "50c0cc3c2152d310900ba5ddd45836b0364568c7a3c59e2f7e8f7fd99e9eaeca"
+  },
+  "BJ-PLAN": {
+   "name": "빈집 재생 사업계획서 초안",
+   "group": "binjip",
+   "bytes": 15348,
+   "sha256": "632ff3eee09fb7e32fc8e55272da6c6f3b955e5cbe3bdf9d40fc1cefb7ac3a1a"
+  },
+  "GOVAI-TENK": {
+   "name": "공공 AI 이음 PUBLIC AI LINK 1만 원 맞춤 점검표",
+   "group": "govai",
+   "bytes": 15309,
+   "sha256": "e3fb79e43546cc5a454a39f7f6103f14b372c4a051b201c66e3745e454d6e5aa"
+  },
+  "GOV-DOC": {
+   "name": "공공문서 AI 준비 변환(공개 문서 100쪽 이내)",
+   "group": "govai",
+   "bytes": 15025,
+   "sha256": "8f7764d626ad4b1440d8cb3931d052ece509a3df42cf8ae986897feb5b11bf3e"
+  },
+  "GOV-FAQ": {
+   "name": "민원 지식 정리(자주 묻는 질문 50개)",
+   "group": "govai",
+   "bytes": 15183,
+   "sha256": "b300847159d8cad31ab4213e9529d5ef0c7b52d15365c59d29a9e16bca47498c"
+  },
+  "GOV-EDU": {
+   "name": "공무원·직원 AI 실습 키트(부서 단위)",
+   "group": "govai",
+   "bytes": 167921,
+   "sha256": "67567d314650221e1efc11524673911e64977a56358edf7675864234a9ea47ef"
+  },
+  "GOV-MONTH": {
+   "name": "공공 AI 소식·실습 월 이용권",
+   "group": "govai",
+   "bytes": 15084,
+   "sha256": "78836bd40b305b1945ba31b1481e39e50bc2aea367abe2ea85e5a69bf694fdd1"
+  },
+  "GOV-MINWON": {
+   "name": "민원 답변 문안 표준화 키트",
+   "group": "govai",
+   "bytes": 119773,
+   "sha256": "7bbb38c5a7e27be5aadfa0035e53bd1423abe6b67d85a4c9ba6232a427621781"
+  },
+  "GOV-GUIDE": {
+   "name": "기관 AI 활용 지침(내부 규정) 초안",
+   "group": "govai",
+   "bytes": 125397,
+   "sha256": "733319ba7922d255539cc1ced00b8147516aef73b63de529b2daf9859581198c"
+  },
+  "GOV-PLAIN": {
+   "name": "쉬운 말 안내문 다듬기(공개 문서 20쪽 이내)",
+   "group": "govai",
+   "bytes": 14986,
+   "sha256": "511b453ecc3203bc8d221e57863344689ae4bb9a66727bfdedff0c5c67ed0119"
+  },
+  "GOV-MULTI": {
+   "name": "외국인 주민 다국어 안내문(공개 안내문 5쪽, 5개 언어)",
+   "group": "govai",
+   "bytes": 15045,
+   "sha256": "cebfe6eba2cf2ab54c849eacae745038347c992287cb82aa899f92320b9b1659"
+  },
+  "GOV-RFP": {
+   "name": "AI 도입 사업 기획서·과업지시서 초안",
+   "group": "govai",
+   "bytes": 15066,
+   "sha256": "82e5767010a789b22a0e5e4f20954fa6c9067abecf433164f709f5eaebdaeb69"
+  },
+  "GOV-MEASURE": {
+   "name": "AI 시범 도입 성과 측정 보고서",
+   "group": "govai",
+   "bytes": 15447,
+   "sha256": "5248157dc681c871b72d4d68997fe9a772635aad0bb36d90d92a28ab08b61e88"
+  },
+  "REMARRY-TENK": {
+   "name": "시니어 친구 찾기 1만 원 맞춤 점검표",
+   "group": "remarry",
+   "bytes": 14935,
+   "sha256": "22f7b17ce6c138c78eae79515cdf25247751246380c47ae9060a62f6ceb6a0ea"
+  },
+  "REM-AGREE": {
+   "name": "재혼 전 재산 약정 서식 묶음",
+   "group": "remarry",
+   "bytes": 125484,
+   "sha256": "d75a2871bb99b904afbd2a437465f0a7603a2ed4a955e86b140250a6a4de1c83"
+  },
+  "REM-PLAN": {
+   "name": "재혼 가족 준비 실행표",
+   "group": "remarry",
+   "bytes": 14947,
+   "sha256": "cd5855c9b79a6b809d5a02818538c378f2508e8ce5eed9ada8943f92da37746f"
+  },
+  "TAXPRO-TENK": {
+   "name": "세무도움 1만 원 맞춤 점검표",
+   "group": "taxpro",
+   "bytes": 15068,
+   "sha256": "22bf11809273b770affd76321d2292660c8d7937b63ff65e9b901589800d7f6a"
+  },
+  "TXP-START": {
+   "name": "AI 기장 비서 스타터 월 이용권(직원 2명·거래처 50곳)",
+   "group": "taxpro",
+   "bytes": 14891,
+   "sha256": "bc4a703cb92dfb57ee30c7c929dc7f92cc3d37cf36e19a84a39e1875474ff0f7"
+  },
+  "TXP-PRO": {
+   "name": "AI 기장 비서 프로 월 이용권(직원 5명·거래처 150곳)",
+   "group": "taxpro",
+   "bytes": 15015,
+   "sha256": "4c89183dd34d2f7262eea81ac469633294ac6f92ce16ff7fc35809fbdc759133"
+  },
+  "TXP-SEAT": {
+   "name": "AI 기장 비서 직원 1명 추가(월)",
+   "group": "taxpro",
+   "bytes": 14917,
+   "sha256": "ab2cb50f7f64454d7dbf0c52c6b29dcd7c3585d0cc9ac78d5ff3f740536055e7"
+  },
+  "TXP-KIT": {
+   "name": "거래처 자료 요청 서식 묶음",
+   "group": "taxpro",
+   "bytes": 135454,
+   "sha256": "2d603d656b7faeab10338ad83fd7707126926ab4917e34fde7bbf6aca094c738"
+  },
+  "TXP-SETUP": {
+   "name": "세무사 사무소 맞춤 설정",
+   "group": "taxpro",
+   "bytes": 14780,
+   "sha256": "40e8538c42b0d1bd1fff0c2bfe038d0fb6f15d1f52b2badecf5e7ef81d6af3ab"
+  },
+  "TAX-TENK": {
+   "name": "세무도움 TAXAUTO 1만 원 맞춤 점검표",
+   "group": "tax",
+   "bytes": 14804,
+   "sha256": "34aa0a17af6dc89a25cbf9f480d9872a60137ee6d3ff6b28e92bdcf0a4249f09"
+  },
+  "TAX-SEASON-VAT": {
+   "name": "부가세 신고 시즌 이용권",
+   "group": "tax",
+   "bytes": 156259,
+   "sha256": "47ac8920ead9b6e2a6ecf3099afbbe9e07904eda8b110624e9a62779bc7b71e8"
+  },
+  "TAX-SEASON-INC": {
+   "name": "종소세 신고 시즌 이용권",
+   "group": "tax",
+   "bytes": 162849,
+   "sha256": "4866268d701dd14312893c9535e02b62e951fd089b634834bd3efe422a2c4d2c"
+  },
+  "MTG-TENK": {
+   "name": "맡김AI 1만 원 맞춤 점검표",
+   "group": "mtg",
+   "bytes": 14657,
+   "sha256": "4cd82b6998e38e482116ac133e8d02ca8bbe5ca56c4de8aab25baadf2119044b"
+  },
+  "MTG-FULL-1": {
+   "name": "충전권 전체(100%) 1장",
+   "group": "mtg",
+   "bytes": 14393,
+   "sha256": "bbb13527043d9a839ddf3a4e94cea8871cb530b7030ced464e1e59d0331084f6"
+  },
+  "MTG-FULL-5": {
+   "name": "충전권 전체(100%) 5장",
+   "group": "mtg",
+   "bytes": 14407,
+   "sha256": "f7d81e04ff3ba70ada423078d0b6348ef3814383171c0375ba22336cba3ae62d"
+  },
+  "MTG-FULL-10": {
+   "name": "충전권 전체(100%) 10장",
+   "group": "mtg",
+   "bytes": 14555,
+   "sha256": "e38087cf78d8b8ef34d1ad0b8467e7b2aa508dd2d0f48d14c6e2055904763a15"
+  },
+  "RULEKEEP-TENK": {
+   "name": "기준지킴 RULE KEEPER 1만 원 맞춤 점검표",
+   "group": "rulekeep",
+   "bytes": 15260,
+   "sha256": "bed271074da128d356064ed9a17478241ce915731c291d3a0a79d49d1859d894"
+  },
+  "RK-MONTH": {
+   "name": "기준 변경 알림·월간 자체 점검 이용권(기관 단위)",
+   "group": "rulekeep",
+   "bytes": 14931,
+   "sha256": "b79e4532696311c0908d1bf5ce1cdbed0a72b998b4b73a941e43ae031f2febfb"
+  },
+  "RK-KIT": {
+   "name": "분야별 기준 서식·점검표 묶음",
+   "group": "rulekeep",
+   "bytes": 172444,
+   "sha256": "2f6b1581646124cc499ffc282d4eb0963857dbea0c3161e2c6b3683bfdec956c"
+  },
+  "RND-CHECK": {
+   "name": "R&D·지원사업 정산 사전 점검 보고서(100건 이내)",
+   "group": "rulekeep",
+   "bytes": 15134,
+   "sha256": "0418cbe5a7cb74ae8628318eb19dcb0122d2e1213efd8c0d4524ca1478aaca71"
+  },
+  "RND-ADD": {
+   "name": "R&D·지원사업 정산 점검 100건 추가",
+   "group": "rulekeep",
+   "bytes": 14898,
+   "sha256": "66ecd4d64534f0e543bcc136fe1d7e51675435991849978ea812541650d1aae9"
+  },
+  "EMP-KIT": {
+   "name": "고용장려금 요건 점검표·서식 묶음",
+   "group": "rulekeep",
+   "bytes": 116490,
+   "sha256": "80cfcbaf9109cf8d28d6cca5f943ef01897c08ce33117ea3952bb9036a524394"
+  },
+  "FUEL-MONTH": {
+   "name": "유가보조금 월간 주유 기록 점검 보고서(차량 5대까지)",
+   "group": "rulekeep",
+   "bytes": 15394,
+   "sha256": "a7bde05edd64d541a977242b07ed276605d9a67df72d2d56b8edce98b2bfc362"
+  },
+  "RK-AUDIT": {
+   "name": "우리 기관 맞춤 자체 점검 보고서",
+   "group": "rulekeep",
+   "bytes": 15323,
+   "sha256": "0102683e7f2fd5889d4f232023f112658bf28ef9132ca8a49533b28ffc33dd22"
+  },
+  "CARECENTER-TENK": {
+   "name": "돌봄센터 도우미 CARE CENTER AI 1만 원 맞춤 점검표",
+   "group": "carecenter",
+   "bytes": 15249,
+   "sha256": "ab82929f2b432ab539c4253c1055b5ef5004fc0b95e8727995d9fef209d74d2e"
+  },
+  "CTR-MONTH": {
+   "name": "보호자 문의 AI 응대 월 이용권(센터 단위)",
+   "group": "carecenter",
+   "bytes": 14991,
+   "sha256": "91142774ca29c5e4afd6650f73c2d2bc08783665b5171adbf61d17acd3b5a7de"
+  },
+  "CTR-EVAL": {
+   "name": "공단 정기평가 대비 서식·점검표 묶음",
+   "group": "carecenter",
+   "bytes": 135457,
+   "sha256": "2c0a26a8ca74129920784b6be17ca8eec166630f87db3a439f7df7ad7c9f23a2"
+  },
+  "CTR-HIRE": {
+   "name": "요양보호사 채용·신입 교육 키트",
+   "group": "carecenter",
+   "bytes": 156900,
+   "sha256": "161573364bf903cfbcf3bb6787beb5dbf7e8ead364f5ba9e2e619194101075cb"
+  },
+  "CTR-INTEG": {
+   "name": "통합재가 전환 준비 키트",
+   "group": "carecenter",
+   "bytes": 134681,
+   "sha256": "4d75f8f3f77e19288039aec7d558265fa7a6bcf37ac1bc7f6fd2815a336e1529"
+  },
+  "CTR-GUARD": {
+   "name": "부정수급 예방 월 이용권",
+   "group": "carecenter",
+   "bytes": 132213,
+   "sha256": "4f13f6563e0ea506ad8c25b9134329f687c4e051c17fbca86e891b6fc4076629"
+  },
+  "CTR-CCTV": {
+   "name": "요양시설 CCTV 운영 관리 키트",
+   "group": "carecenter",
+   "bytes": 147770,
+   "sha256": "a3c47174197e4c1c24fdd78984155afbcd0360a824bc1b0f1a67c1695196dbc8"
+  },
+  "WORKCARE-TENK": {
+   "name": "일하며 돌봄 WORK & CARE 1만 원 맞춤 점검표",
+   "group": "workcare",
+   "bytes": 15116,
+   "sha256": "656f49dfacb362ef5323b0a73dabb7e91b3ed811734027340e18dbe3a699642e"
+  },
+  "WC-MONTH": {
+   "name": "직원 돌봄 상담 월 이용권(회사 단위)",
+   "group": "workcare",
+   "bytes": 14851,
+   "sha256": "52b5f498bb94591052dfcee1e34914776d6859eefdd70c2d003652652541a8fd"
+  },
+  "WC-RULE": {
+   "name": "가족돌봄 사내 규정·서식 묶음",
+   "group": "workcare",
+   "bytes": 140151,
+   "sha256": "f743a4b5d8fbde771b6f8d743a2e35d521e3c235dc424fd43616f2570f196ed3"
+  },
+  "WC-PLAN": {
+   "name": "돌봄 직원 근무 조정 계획표",
+   "group": "workcare",
+   "bytes": 14861,
+   "sha256": "0da09d702c784fde31e687aa41a08d295fb12a77de78a0511d3fc4cbc5f8aedd"
+  },
+  "INSA-TENK": {
+   "name": "인사도움 HR PAY AUTO 1만 원 맞춤 점검표",
+   "group": "insa",
+   "bytes": 15252,
+   "sha256": "a8a4df40d85f83208e5847b23d43eb8bebd6c8ced402190b6d9c18eb69f884c0"
+  },
+  "INSA-KIT": {
+   "name": "근로계약서·임금명세서 서식 묶음",
+   "group": "insa",
+   "bytes": 282460,
+   "sha256": "89ca9c5e0f4a150efd596bbd27f11a82770afaa94e31df80c1cdaaca5457265f"
+  },
+  "INSA-PAYBOOK": {
+   "name": "엑셀 급여대장 자동 계산 파일",
+   "group": "insa",
+   "bytes": 65591,
+   "sha256": "38bd7683cab11b2076b0c28714c139486def1f9a8df0b990f65b77bc54fa38d8"
+  },
+  "INSA-ONBOARD": {
+   "name": "첫 직원 채용 키트",
+   "group": "insa",
+   "bytes": 193049,
+   "sha256": "fdb9cafb1104c26128d3d091934b49fd0353a357a94ee8971c605b1b772d6d2f"
+  },
+  "INSA-OFFBOARD": {
+   "name": "퇴사 정산 키트",
+   "group": "insa",
+   "bytes": 101908,
+   "sha256": "476db424740d8707bb2d16ddc44fb6023dbbad63d881046f16aeba028051333f"
+  },
+  "INSA-MW2027": {
+   "name": "2027 최저임금 대비 인건비 계획표",
+   "group": "insa",
+   "bytes": 62500,
+   "sha256": "2baa67177f3e14864e3630d26c4e9fa770cd029447a2c77e68a34ec8c4b5af0b"
+  },
+  "INSA-FOREIGN": {
+   "name": "외국인 직원 한·영 서식 묶음",
+   "group": "insa",
+   "bytes": 272970,
+   "sha256": "d15e516be63d5ff935f2e1c296d12d17fe8ea9eef7885f6990c6a93d75baa9b8"
+  },
+  "INSA-REPORT": {
+   "name": "노무 건강검진 심화 리포트",
+   "group": "insa",
+   "bytes": 14919,
+   "sha256": "09303b82ed465ef63e4fa2a5581bc11e692fa92080491dd1c20e80f0073cdf47"
+  },
+  "INSA-CLASS": {
+   "name": "사장님 노무 기초 온라인 강의",
+   "group": "insa",
+   "bytes": 117529,
+   "sha256": "226420b39ebafc73df0b721c53b343855a674ee3fd33aa28b69d896b94295983"
+  },
+  "INSA-MONTH": {
+   "name": "월 명세서 작성 지원(5명까지, 1개월)",
+   "group": "insa",
+   "bytes": 15669,
+   "sha256": "15cb8248716e4c80c39b5c513aa1da7b952278aa561e27c6aeda1d6f4574070c"
+  },
+  "INSA-PRO": {
+   "name": "인사도움 연간 이용권",
+   "group": "insa",
+   "bytes": 1052125,
+   "sha256": "bd9a855f4af05e296462dd65fdecbced946ad222b08ae2590c505d1b25ce0ed4"
+  },
+  "INSA-SUB": {
+   "name": "인사도움 월 구독(1개월)",
+   "group": "insa",
+   "bytes": 14878,
+   "sha256": "a9dfe8f32bf614a88e542a56415fb1f7d270516a4235ed18675b88eb4035d8e4"
+  },
+  "BADDON-TENK": {
+   "name": "받을돈 지킴이 RECEIVABLES AUTO 1만 원 맞춤 점검표",
+   "group": "baddon",
+   "bytes": 15335,
+   "sha256": "5d5bf03d52dd9b0f1dc4c930f3ba8a81c3d75b637a3b9e9cb7071455fefea2f6"
+  },
+  "BAD-DOCS": {
+   "name": "채권 회수 서식 묶음",
+   "group": "baddon",
+   "bytes": 337973,
+   "sha256": "6321048f5087287a432a79c520bc8667e3e16caaf8cf11e3f5ac46fe34c177a5"
+  },
+  "BAD-XLS": {
+   "name": "엑셀 미수금 장부",
+   "group": "baddon",
+   "bytes": 30059,
+   "sha256": "04e38f1f21f4c39ef25906a0ea761b69c0ab4defa22fc9ff515d2376c51fe78e"
+  },
+  "BAD-ORDER": {
+   "name": "지급명령 신청 준비 키트",
+   "group": "baddon",
+   "bytes": 122821,
+   "sha256": "667c44215cb895891220047a289fd5086cda6d62ac1dc564e1f89d56f5f30204"
+  },
+  "BAD-PREVENT": {
+   "name": "외상 거래 조건 표준 세트",
+   "group": "baddon",
+   "bytes": 263185,
+   "sha256": "cc8cd7c5bee148d4206a00b62dc64f54698f9de7d5e3c4d8bc001d6838ac4bca"
+  },
+  "BAD-INSURE": {
+   "name": "매출채권보험·자금 지원 준비 가이드",
+   "group": "baddon",
+   "bytes": 80790,
+   "sha256": "24d6ca631002db338812a9d805b6cade972374aae2103d5365faba723fdc2de3"
+  },
+  "BAD-BADDEBT": {
+   "name": "대손세액공제 준비 키트",
+   "group": "baddon",
+   "bytes": 109778,
+   "sha256": "e8b467a528856ebbb2d0c2f2324c5678bd9381b427e7a45b5fa9bb3a56d5c336"
+  },
+  "BAD-CASH": {
+   "name": "3개월 현금흐름 진단 리포트",
+   "group": "baddon",
+   "bytes": 14912,
+   "sha256": "70c6341ee9119ac125bf37c9184bff017c03fd2bb08afed688810634e7d1c6a9"
+  },
+  "BAD-CREDIT": {
+   "name": "거래처 신용 점검 리포트",
+   "group": "baddon",
+   "bytes": 15458,
+   "sha256": "db0b0394a4d0084609096911c7a6e1602cc4fe51395f7d91f207a1854391a707"
+  },
+  "BAD-CLASS": {
+   "name": "떼이지 않는 외상 관리 강의",
+   "group": "baddon",
+   "bytes": 116186,
+   "sha256": "31497ba0f517a828cdba4db3159f28d09f65e4af424830810f7d621e4903360d"
+  },
+  "BAD-PRO": {
+   "name": "받을돈 지킴이 연간 이용권",
+   "group": "baddon",
+   "bytes": 1016493,
+   "sha256": "edef53f3bea72d5fc983516eaf22b5ebffe8efa749e787da11dc657d9c512aa0"
+  },
+  "BAD-SUB": {
+   "name": "받을돈 지킴이 월 구독(1개월)",
+   "group": "baddon",
+   "bytes": 14806,
+   "sha256": "8f131482544578b38996553aacc1e0052e2fee9d3d1b91c4915042ac2a178f7e"
+  },
+  "JODAL-TENK": {
+   "name": "조달도움 PROCUREMENT AUTO 1만 원 맞춤 점검표",
+   "group": "jodal",
+   "bytes": 15267,
+   "sha256": "06b860256bb89e8056dbc0d3ec65750128763b2b60589f2176b35d5ab2351c1b"
+  },
+  "JODAL-DOCS": {
+   "name": "입찰 서류 체크·양식 묶음",
+   "group": "jodal",
+   "bytes": 124225,
+   "sha256": "92a4926f88b64f2cb60aa73ba10496f42548f6f9a0c58aebbb232201e118556e"
+  },
+  "JODAL-START": {
+   "name": "첫 입찰 시작 키트",
+   "group": "jodal",
+   "bytes": 118131,
+   "sha256": "41ce03f8beb39d4cee5a35d4ff8c0bbf935c90c41f08d624fd462c4b82dab806"
+  },
+  "JODAL-CERT": {
+   "name": "우대 인증 준비 가이드",
+   "group": "jodal",
+   "bytes": 86112,
+   "sha256": "0d424a29579dbfd7257d722c4ccf4a9b3f36c5613a7f91acec283fc538807791"
+  },
+  "JODAL-REPORT": {
+   "name": "공고 1건 분석 리포트",
+   "group": "jodal",
+   "bytes": 14863,
+   "sha256": "c5365515bc5b033aa400bf65dcb51806c83985506577b3c8db5100422ce88f72"
+  },
+  "JODAL-HISTORY": {
+   "name": "입찰 기록 분석 리포트",
+   "group": "jodal",
+   "bytes": 15535,
+   "sha256": "3cf226e8f69607138f5ea3abff7456841eef3ceac88d4b0e7b18ddbe8beef65a"
+  },
+  "JODAL-ALERT": {
+   "name": "주간 맞춤 공고 정리(1개월)",
+   "group": "jodal",
+   "bytes": 14985,
+   "sha256": "5d9cd9f63ef267794bab129c04cca6f2de1dd8b685121c21c628909eef5ae412"
+  },
+  "JODAL-CLASS": {
+   "name": "처음 하는 공공조달 강의",
+   "group": "jodal",
+   "bytes": 115717,
+   "sha256": "b2f4b67f78df936bd9a196000c55900a24ce631e27af76e27ab252476243f845"
+  },
+  "JODAL-PPT": {
+   "name": "발표 자료 디자인(20쪽 이내)",
+   "group": "jodal",
+   "bytes": 14850,
+   "sha256": "707a02a8c7a942d85280ef49a23ab13cc40d84a0c862e7568c123edb997864de"
+  },
+  "JODAL-PROPOSAL": {
+   "name": "제안서 초안 작성(용역 1건)",
+   "group": "jodal",
+   "bytes": 15028,
+   "sha256": "d845182810beb0d1de87adf76e90004e37f4007c8f59099c0a6e667980e9467c"
+  },
+  "JODAL-PRO": {
+   "name": "조달도움 연간 이용권",
+   "group": "jodal",
+   "bytes": 428582,
+   "sha256": "e8e260172c23b95223d6f830f7eb353abaf593e0d19ba69b6b3b63296b7812f3"
+  },
+  "JODAL-SUB": {
+   "name": "조달도움 월 구독(1개월)",
+   "group": "jodal",
+   "bytes": 14847,
+   "sha256": "9778d7495f1850754bfd2be7a459551085c7f25f805f48c690246ab6a939e203"
+  },
+  "SAFETY-TENK": {
+   "name": "안전도움 SAFETY 1만 원 맞춤 점검표",
+   "group": "safety",
+   "bytes": 15360,
+   "sha256": "bef3864bcc66a08856b678ba07b79944b7457970f75b4f0180e6b49a52e6a66e"
+  },
+  "SAFE-RISK": {
+   "name": "업종별 위험성평가 서식 묶음",
+   "group": "safety",
+   "bytes": 160675,
+   "sha256": "cd649accde608ef5948d22e4e6783d4085ca4a943d5a0dbd9df2e6ff62202f29"
+  },
+  "SAFE-SYSTEM": {
+   "name": "안전보건관리체계 9대 조치 문서 세트",
+   "group": "safety",
+   "bytes": 151478,
+   "sha256": "93240ec06af49ab0905338579e46ce84632e71b49a04ea5ea599dc4b21c0f9bb"
+  },
+  "SAFE-MANUAL": {
+   "name": "중대재해 대비 비상 대응 매뉴얼 세트",
+   "group": "safety",
+   "bytes": 140536,
+   "sha256": "e690cf57f6613e5bdfea335d19f52fd7ad5da3318901a49eb558f32f5a9b3ff3"
+  },
+  "SAFE-EDU": {
+   "name": "안전보건교육 일지·교안 묶음",
+   "group": "safety",
+   "bytes": 137248,
+   "sha256": "bb557f83d99053f7e9f5b6487fa7e50ca56780a068f328c9257809705c89add9"
+  },
+  "SAFE-TBM": {
+   "name": "작업 전 안전점검 회의(TBM) 일지·카드 묶음",
+   "group": "safety",
+   "bytes": 160931,
+   "sha256": "f9dfc5174cc8e034ed35dbec7ab9a07814aebabd3ad1958f941d2e6902694b92"
+  },
+  "SAFE-SUB": {
+   "name": "도급·용역 안전 평가표·계약 부속 서식",
+   "group": "safety",
+   "bytes": 124381,
+   "sha256": "191fc5a644fd5502a511bc8fa8d60649635bb85c146e45c0c8b7ea2830214a68"
+  },
+  "SAFE-PPE": {
+   "name": "보호구 지급 대장·점검표",
+   "group": "safety",
+   "bytes": 109718,
+   "sha256": "9c5668367bd8199f09ca18bd27f563c533b0909e82798f0529cbf7060ac73277"
+  },
+  "SAFE-CHECK": {
+   "name": "반기 점검 보고서 서식(대표 보고용)",
+   "group": "safety",
+   "bytes": 115818,
+   "sha256": "1bd401a0f90d182a8cf9857c58c1c0215f6a003e48879a285a7bfcca64afec25"
+  },
+  "SAFE-YEAR": {
+   "name": "안전도움 연간 이용권",
+   "group": "safety",
+   "bytes": 1048523,
+   "sha256": "9ad835fb7d9c9adea8ca0ebafe92a37ddd648f654c24bf74cbb03eac053d7d5f"
+  },
+  "SAFE-MONTH": {
+   "name": "안전도움 월 구독(1개월)",
+   "group": "safety",
+   "bytes": 14827,
+   "sha256": "e6e3c58afeecfedf116e0bc61a6d51d7414dbcd820387c1f3e9b75de3205c454"
+  },
+  "SAFE-PRO": {
+   "name": "안전도움 PRO 이용권",
+   "group": "safety",
+   "bytes": 1055752,
+   "sha256": "a2d492f684300c0f25d639d04af456ea300a2f5be2f23d54dd4cc52304564004"
+  },
+  "SAFE-PRO-SUB": {
+   "name": "안전도움 PRO 월 구독(1개월)",
+   "group": "safety",
+   "bytes": 15223,
+   "sha256": "06468e45090932356d068f18176c65bca532fcb03afb3ad152390937e64ffbf4"
+  },
+  "GUARD-TENK": {
+   "name": "GIP 보안관 GUARD 1만 원 맞춤 점검표",
+   "group": "guard",
+   "bytes": 15457,
+   "sha256": "2d472089c35ceb8fdd969804c46ddc86a54c589bf6a3b7d93322a260b1597907"
+  },
+  "GRD-10F": {
+   "name": "10단 방화벽 정밀 진단 리포트",
+   "group": "guard",
+   "bytes": 15470,
+   "sha256": "b8bba1bd06286c2191583a08c1b70ca386de568e69fa0d551b00393189764276"
+  },
+  "GRD-QRISK": {
+   "name": "양자 위험 평가 리포트",
+   "group": "guard",
+   "bytes": 15398,
+   "sha256": "03bf937f1282858f603702b267469082a7c46b8642fd4d3506c00ec079989d27"
+  },
+  "GRD-CBOM": {
+   "name": "암호 자산 목록화·PQC 전환 로드맵",
+   "group": "guard",
+   "bytes": 15422,
+   "sha256": "4650cc1db65d6f00efb2adc5cff74eac7e806a01c99b8c7f39a994bcd97fd60b"
+  },
+  "GRD-MAIL": {
+   "name": "메일 위조 방지 설정 지원",
+   "group": "guard",
+   "bytes": 15073,
+   "sha256": "09cfb67e95bdbce2f4ff4311e9421ada63888f59ebee6d07703ee66479ce076e"
+  },
+  "GRD-HDR": {
+   "name": "홈페이지 보안 헤더 점검·설정 파일",
+   "group": "guard",
+   "bytes": 15149,
+   "sha256": "2fb37d53d0bfd798a34b4686ae6095f07654338041492045aa98a6b6f5067a30"
+  },
+  "GRD-PW": {
+   "name": "직원 계정 보안 키트",
+   "group": "guard",
+   "bytes": 124388,
+   "sha256": "14480c8cca577465873e89c718e1d0c8d64004a33ee9cb9648910b1eda49073f"
+  },
+  "GRD-PHISH": {
+   "name": "피싱 대응 직원 교육 키트",
+   "group": "guard",
+   "bytes": 190531,
+   "sha256": "2e18412333f1127181fd97da2db5d2a9782adb1bcb247caead8a37acb0a3e6dc"
+  },
+  "GRD-BACKUP": {
+   "name": "랜섬웨어 대비 백업·복구 설계",
+   "group": "guard",
+   "bytes": 15343,
+   "sha256": "ff6f8a2464549cea8d0d5ef29ea69d77b88b17ccfbb8d65a002956f1ec30cd68"
+  },
+  "GRD-IR": {
+   "name": "사고 대응 플레이북 맞춤 작성",
+   "group": "guard",
+   "bytes": 14948,
+   "sha256": "3c41dfbc143868f91e8d4ad447c938322e2d35ca67a23641701498a8acef2e78"
+  },
+  "GRD-Q10": {
+   "name": "퀀텀 10단 연간 이용권",
+   "group": "guard",
+   "bytes": 314978,
+   "sha256": "e74783a4479626f6a6cc7c5d9d3c60044eec4d25ca0175af681cbf8c2f3fa802"
+  },
+  "GRD-SUB": {
+   "name": "퀀텀 10단 월 구독(1개월)",
+   "group": "guard",
+   "bytes": 15121,
+   "sha256": "f8648525cd29536731de3218890ee1346d1fc1d40d49a82cb8a1db3bfd5ee243"
+  },
+  "BALLOON-TENK": {
+   "name": "감사 물풍선 — GIP 40개 홈 응원 결제 1만 원 맞춤 점검표",
+   "group": "balloon",
+   "bytes": 15113,
+   "sha256": "64450e457fc3be3f7bc6fb6ed08312164a59efd84433cc15617f14270c0c5de1"
+  },
+  "BAL-1": {
+   "name": "물풍선 1개",
+   "group": "balloon",
+   "bytes": 128065,
+   "sha256": "10dc040318d0b826706a44907f1a1a8513e8ed69e642261fd0894c3dcc35adad"
+  },
+  "BAL-5": {
+   "name": "물풍선 5개",
+   "group": "balloon",
+   "bytes": 197438,
+   "sha256": "7ccb74c9fcd7453685587e7df2584fe06f55021e9e4e706f0238b9e6dfd43a47"
+  },
+  "BAL-10": {
+   "name": "물풍선 10개",
+   "group": "balloon",
+   "bytes": 255082,
+   "sha256": "aa47e3e24863e47af876ec5985726a5aa82f59ca602afad5347c3ee004b8b2ef"
+  },
+  "BAL-30": {
+   "name": "물풍선 30개",
+   "group": "balloon",
+   "bytes": 333601,
+   "sha256": "43ddc383f27f5aee1eb71ef95ea5da5fb777c80bb11e3a5e146a46b5abd25d29"
+  },
+  "BAL-100": {
+   "name": "물풍선 100개",
+   "group": "balloon",
+   "bytes": 340995,
+   "sha256": "a81d335ad9d409c411d330936f123b6f9d011c26b13ecbe52882502692de6322"
+  },
+  "BUNDLE-TENK": {
+   "name": "작은 회사 올인원 이용권 — 6개 홈 1년 묶음 1만 원 맞춤 점검표",
+   "group": "bundle",
+   "bytes": 15072,
+   "sha256": "8da130aafc8a59bd9bf28871979318be293994e1fe96cb876b2b0b2a0d2c5b7b"
+  },
+  "ALL-CEO3": {
+   "name": "올인원 3종(인사·세무·안전) 1년",
+   "group": "bundle",
+   "bytes": 2396257,
+   "sha256": "21a5e8ce6df9d624ebd8af5b00c396da14772a706d6f5eed5bbdbd45f3cc0a9f"
+  },
+  "ALL-SUB3": {
+   "name": "올인원 3종 월 구독(1개월)",
+   "group": "bundle",
+   "bytes": 14753,
+   "sha256": "d52a3598439ae48b04050ee00b900683e2ec61b1efd622ea92a88a22a5884e7c"
+  },
+  "ALL-CEO6": {
+   "name": "올인원 5종(인사·세무·법률·받을돈·안전) 1년",
+   "group": "bundle",
+   "bytes": 8395282,
+   "sha256": "fc6ebdf502e5d7f9965201fb2975e97524c1dd1a09f21c3c15579ac21bc3ddf8"
+  },
+  "ALL-SUB5": {
+   "name": "올인원 5종 월 구독(1개월)",
+   "group": "bundle",
+   "bytes": 14791,
+   "sha256": "33b96ec89deba0ae931efc52eba78108b52e5b11292b64c4c4442a4d6bb87ebd"
+  },
+  "ALL-CEOPRO": {
+   "name": "올인원 PRO(5종 + 조달도움 연간) 1년",
+   "group": "bundle",
+   "bytes": 8809657,
+   "sha256": "78ef910cbf26e8b08dcd2bc3543349306474c9dbed5574dad689737e7c571185"
+  },
+  "ALL-SUBPRO": {
+   "name": "올인원 PRO 월 구독(1개월)",
+   "group": "bundle",
+   "bytes": 14785,
+   "sha256": "e9f6c7ea7558cc8d478f21a1899d8ff8da5f53cc51029e7da1c8552a0c49a757"
+  },
+  "WEBSTUDIO-TENK": {
+   "name": "AI 웹스튜디오 1만 원 맞춤 점검표",
+   "group": "webstudio",
+   "bytes": 15009,
+   "sha256": "64598f31a09caaf685d655eba753cb83b2a8f514e240700ca217afcffc2a6351"
+  },
+  "WEB-SITE": {
+   "name": "기업 홈페이지 제작(기본 5쪽)",
+   "group": "webstudio",
+   "bytes": 14761,
+   "sha256": "18f275700c0e62d66e411f7076607d334bf9ad413fb11e088fe50f51391d7186"
+  },
+  "WEB-LAND": {
+   "name": "상품 랜딩페이지 1쪽",
+   "group": "webstudio",
+   "bytes": 14669,
+   "sha256": "6f4d8b38f3bd2e7f897381eae085c6201668049a2848366f4d739eaf0603bde1"
+  },
+  "WEB-CARE": {
+   "name": "홈페이지 월 관리(1개월)",
+   "group": "webstudio",
+   "bytes": 14798,
+   "sha256": "c26a2c6c2494821831cf2e1694cbbb5323d57102b836f5960ca489c5e66bde6d"
+  },
+  "NEWS-TENK": {
+   "name": "뉴스 엔진 NEWS ENGINE 1만 원 맞춤 점검표",
+   "group": "news",
+   "bytes": 15117,
+   "sha256": "2b534f4ea3ddf7a3401a6cdc36206c1172e49f4e9c26260bec39f78fa1103da9"
+  },
+  "NEWS-PR": {
+   "name": "보도자료 작성·배포 1건",
+   "group": "news",
+   "bytes": 14851,
+   "sha256": "ef97876efec9bf57b25e24a919f24104df6bf5ce012ea1e9a704f100021cc4a4"
+  },
+  "NEWS-PR3": {
+   "name": "보도자료 3건 묶음",
+   "group": "news",
+   "bytes": 14699,
+   "sha256": "eb9e312467b14b4f421b2ec93ec775f1dad8540e574750fb6d38d71fe87b1477"
+  },
+  "NEWS-IR": {
+   "name": "분기 IR 자료 패키지",
+   "group": "news",
+   "bytes": 14953,
+   "sha256": "092547de2cabcd138cabbe41f3750101ae51a56e06d0d39859dd67ae3b660e10"
+  },
+  "AGENTBUILD-TENK": {
+   "name": "밤낮상담원 AGENT BUILD 1만 원 맞춤 점검표",
+   "group": "agentbuild",
+   "bytes": 15006,
+   "sha256": "d850354ef64d033a2c92c440b84ad8c30f4fffe2f1294149019f853ddffaaf8f"
+  },
+  "AGB-BUILD": {
+   "name": "업종별 AI 상담원 구축",
+   "group": "agentbuild",
+   "bytes": 14723,
+   "sha256": "4f2c343f260be242f718c235230f015f97c7841d1044e0804ec89853e5f6aa8d"
+  },
+  "AGB-CARE": {
+   "name": "AI 상담원 유지보수(1개월)",
+   "group": "agentbuild",
+   "bytes": 14733,
+   "sha256": "cab438bb9df91b8fd5618af4aa4e1f7c13a59afa0de1e4e033a33ee665024a21"
+  },
+  "ALLACCESS-TENK": {
+   "name": "통합 구독 ALL-ACCESS 1만 원 맞춤 점검표",
+   "group": "allaccess",
+   "bytes": 14975,
+   "sha256": "f0f213633455f4f582c633e634c8632a6fb0f0f5df816c70db76b9d8be356b82"
+  },
+  "AA-MONTH": {
+   "name": "통합 구독 1개월",
+   "group": "allaccess",
+   "bytes": 14659,
+   "sha256": "3fe075753d04a501f0c5aecd34658920a0b1ccfcfd6b1ed0db5c7e023e7e2f7d"
+  },
+  "AA-YEAR": {
+   "name": "통합 구독 1년",
+   "group": "allaccess",
+   "bytes": 14656,
+   "sha256": "623b4a08df1df2958cc92e6b132c24c77f7d6c7391f5ed0338ed259951d3bb85"
+  },
+  "CONTENT-TENK": {
+   "name": "콘텐츠방앗간 CONTENT FACTORY 1만 원 맞춤 점검표",
+   "group": "content",
+   "bytes": 15002,
+   "sha256": "990885f1137f0cf103e5bbba6df346120dca43ebcb8e7588ebec65ca3ef6e081"
+  },
+  "CF-MONTH": {
+   "name": "블로그·SNS 월 패키지(1개월)",
+   "group": "content",
+   "bytes": 14721,
+   "sha256": "9136dba888b122f77aa55cdab0dcd7b26587f4f18487ec1f1b113f608b844bd7"
+  },
+  "CF-SHORTS": {
+   "name": "쇼츠 월 패키지(8편)",
+   "group": "content",
+   "bytes": 14881,
+   "sha256": "6a2aa788bb85f3fa1dbdec8a0b3a2ad82b83c136ef3f26cdef54c64ec30817ca"
+  },
+  "AITX-TENK": {
+   "name": "일터새단장 GIP-AITX 1만 원 맞춤 점검표",
+   "group": "aitx",
+   "bytes": 15049,
+   "sha256": "a9514e8f84e77feec0beec78ea0aee3d8299d05115267f7b03b5570cc193e115"
+  },
+  "AITX-DIAG": {
+   "name": "업종 AI 전환 진단 리포트",
+   "group": "aitx",
+   "bytes": 15269,
+   "sha256": "c222a72f82176ad4e486b692988c9876f809e89908c1300f511ee90abf306986"
+  },
+  "DUB-TENK": {
+   "name": "다국어 영상 GIPAX DUB 1만 원 맞춤 점검표",
+   "group": "dub",
+   "bytes": 14900,
+   "sha256": "f363f1286f5bb11c7d30cba9a4fcaec3cdeb8301ee53076259f5b8ef779acaa9"
+  },
+  "DUB-1": {
+   "name": "영상 1편 더빙(10분 이내·1개 언어)",
+   "group": "dub",
+   "bytes": 14692,
+   "sha256": "f82b3bc9ebee40f2704e971d5bebc4b04fe7dca840cc49509cdb8674a0d7fecb"
+  },
+  "DUB-3": {
+   "name": "영상 1편 3개 언어 더빙",
+   "group": "dub",
+   "bytes": 14595,
+   "sha256": "f2459b209084aaf29512f78ed7245a887138dbdd6773a9883d54dde7b2984c95"
+  },
+  "KBEAUTY-TENK": {
+   "name": "뷰티수출관 K-BEAUTY EXPORT 1만 원 맞춤 점검표",
+   "group": "kbeauty",
+   "bytes": 15033,
+   "sha256": "4b0684bf4e31a9eeb36a58de9bb53ae0301d8c24fec840e554a1862bf71896a9"
+  },
+  "KB-START": {
+   "name": "수출 시작 패키지",
+   "group": "kbeauty",
+   "bytes": 15170,
+   "sha256": "9dc451ee3847d49f34eba88cd03481fada00808a1a9f7bb1322ba5cd0c0563aa"
+  },
+  "BIZAUTO-TENK": {
+   "name": "일손덜기 BIZAUTO 1만 원 맞춤 점검표",
+   "group": "bizauto",
+   "bytes": 15009,
+   "sha256": "614f690e6021af79636467ff22ebde51a8ad4a290734d1ab92bf2c2af28cddcd"
+  },
+  "BIZ-AUTO1": {
+   "name": "업무 자동화 1건 설정",
+   "group": "bizauto",
+   "bytes": 14812,
+   "sha256": "eecb9cd206dfd315940604115366f3c61c0a4d2c36812723e9424153abb4a075"
+  },
+  "SOLO-TENK": {
+   "name": "나홀로사장 SOLO AI 1만 원 맞춤 점검표",
+   "group": "solo",
+   "bytes": 14887,
+   "sha256": "b3015de64df3e881c78400d19b277861601c11d1ebc22ee219a784ca3522af90"
+  },
+  "SOLO-KIT": {
+   "name": "1인 창업 시작 키트",
+   "group": "solo",
+   "bytes": 329004,
+   "sha256": "646bde87df745e4436882dc7ca70a5fd0405352f6bf0ec1d5485c08c882a3810"
+  },
+  "QLENS-TENK": {
+   "name": "큐렌즈 Q-LENS 1만 원 맞춤 점검표",
+   "group": "qlens",
+   "bytes": 15005,
+   "sha256": "0d6509e6470de1cf9c28b1ac4e2bcc01ae0cd173d0389dd9d19ffbc6bd30ec2f"
+  },
+  "QL-MONTH": {
+   "name": "정량 분석 교육 1개월",
+   "group": "qlens",
+   "bytes": 15188,
+   "sha256": "00123a5be45c71efb98c59d1900675696f2e30e032a72961d95f1f479edbc7d6"
+  },
+  "MEDITOUR-TENK": {
+   "name": "K-메디투어 1만 원 맞춤 점검표",
+   "group": "meditour",
+   "bytes": 15078,
+   "sha256": "d2e557b308ad254c6b1ee0dcad98b5bcee8730e4461568d27d1c766cc5ac1231"
+  },
+  "MED-BOT": {
+   "name": "다국어 상담봇 1개월",
+   "group": "meditour",
+   "bytes": 14846,
+   "sha256": "162da766b13d9f9562f88617385f311e861c85a325b53d81b943bc6cc584b6eb"
+  },
+  "POLICY-TENK": {
+   "name": "정책자금 POLICY FUND 1만 원 맞춤 점검표",
+   "group": "policy",
+   "bytes": 14931,
+   "sha256": "2045f4775094430720af338d1079c86df387aaba03e155b06c59583530850371"
+  },
+  "PF-KIT": {
+   "name": "사업계획서 작성 키트",
+   "group": "policy",
+   "bytes": 220118,
+   "sha256": "c881b6fcc484e845c9ed3d00c5728b1097fef2877cca505f75a1024f86ede90e"
+  },
+  "CREATOR-TENK": {
+   "name": "경력 책방 CREATOR SCHOOL 1만 원 맞춤 점검표",
+   "group": "creator",
+   "bytes": 14925,
+   "sha256": "0fed623c1d22e2e8285822b75cf0a632325a7834bd0ad243cc3c60b6b3611fde"
+  },
+  "CR-EDIT": {
+   "name": "1:1 원고 첨삭(A4 20쪽)",
+   "group": "creator",
+   "bytes": 14571,
+   "sha256": "2981a3ef0d06a099ec9a633ba727e36ae2e0aa87424514665fcd5930e71c4516"
   }
  }
 }

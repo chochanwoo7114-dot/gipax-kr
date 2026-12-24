@@ -1,7 +1,7 @@
 /* 지팍스 결제 승인 서버 — Cloudflare Workers(무료 요금제)용
    배포 시 환경 변수(Secret) TOSS_SECRET_KEY 에 토스페이먼츠 시크릿 키를 넣습니다. 키는 이 파일에 절대 적지 않습니다.
    하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출
-   ③ 결제 완료(DONE)면 그 상품 코드의 프로그램 열쇠만 돌려줌 — 환경 변수(Secret) DL_KEYS 에 {"상품코드":"열쇠"} JSON 을 넣습니다(키는 이 파일에 적지 않음).
+   ③ 결제 완료(DONE)면 그 상품 코드의 프로그램 열쇠만 돌려줌 — 환경 변수(Secret) DL_MASTER 에 상품 열쇠 원본 값을 넣습니다(값은 이 파일에 적지 않음).
       암호화된 프로그램 파일은 https://www.gipax.kr/pay/dl/<상품코드>.gpk 에 있고, 결제 완료 화면이 열쇠로 풀어 내려받게 합니다.
    ④ 구매 쿠폰(2026-12-22): 결제 완료 때 서버가 추첨 — 10번 중 1번 꼴로 50% 쿠폰, 나머지는 40% 쿠폰. 다음에 '다른 상품'을 살 때 1번만 사용.
       환경 변수(Secret) COUPON_SECRET 에 서명용 아무 긴 문자열, KV 바인딩 COUPONS(무료)를 연결하면 쿠폰 1회 사용을 막습니다.
@@ -9,6 +9,7 @@
 import '../gpx-home.js';
 import { auth as signIn, member, grant, revoke, who } from './member.js';
 import { SCOPES, LIB } from './catalog.js';
+import { DL } from './dl-list.js'; // 내려받기 파일이 있는 상품 코드
 import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
 const PRICES = {
   ...LIB, // 자료실 상품(LIB-L001 등), 부가세 포함
@@ -81,10 +82,12 @@ const COUPON_OK = new Set(['CC-PROMPT','LAW-LIFE','LAW-CERT','LAW-SET','LAW-SPEC
 // 자료실: 파일로 내려받는 상품만. L182~L189(점검표 세트)와 L190~L264(홈 1만 원 맞춤 상품)는 상황에 맞춰 만들어 드리므로 뺍니다
 const couponOk = (id) => { const l = /^LIB-L(\d+)/.exec(id); return l ? !(+l[1] >= 182 && +l[1] <= 264) : COUPON_OK.has(id); };
 
-function dlKey(env, code) {
-  let keys = {};
-  try { keys = JSON.parse(env.DL_KEYS || '{}'); } catch (e) {}
-  return keys[code] ? { code, key: keys[code], file: 'https://www.gipax.kr/pay/dl/' + code + '.gpk' } : null;
+// 상품 열쇠 = HMAC-SHA256(DL_MASTER, 상품코드). Cloudflare 비밀 값은 하나에 5KB까지라 열쇠 목록 대신 원본 값 하나만 둡니다.
+export async function dlKey(env, code) {
+  if (!DL.has(code) || !env.DL_MASTER) return null;
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(env.DL_MASTER), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const u = new Uint8Array(await crypto.subtle.sign('HMAC', k, new TextEncoder().encode(code)));
+  return { code, key: btoa(String.fromCharCode(...u)), file: 'https://www.gipax.kr/pay/dl/' + code + '.gpk' };
 }
 
 // ── 구매 쿠폰 ── 코드 = 본문(base64url JSON) + '.' + 서명 앞 24자. 서명 키는 COUPON_SECRET(파일에 적지 않음)
@@ -194,7 +197,7 @@ export default {
       const d = await q.json().catch(() => ({}));
       if (!q.ok || d.orderId !== orderId || d.totalAmount !== amount) return json({ message: '결제 내역을 찾지 못했습니다.' }, 404, origin);
       if (d.status !== 'DONE') return json({ message: '입금(결제)이 끝나면 내려받을 수 있습니다.', status: d.status }, 409, origin);
-      return json({ ok: true, dl: dlKey(env, m[1]) }, 200, origin);
+      return json({ ok: true, dl: await dlKey(env, m[1]) }, 200, origin);
     }
 
     const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
@@ -210,6 +213,6 @@ export default {
     let given = 0;
     if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, m[1], price)); } catch (e) {}
     return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
-      dl: data.status === 'DONE' ? dlKey(env, m[1]) : null, pass: data.status === 'DONE' ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
+      dl: data.status === 'DONE' ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
   }
 };

@@ -7,7 +7,7 @@ GUIDE=guide_html()+extra_html()
 HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(os.path.dirname(HERE))
 E=html.escape
 CSS=open(os.path.join(HERE,'style.css'),encoding='utf-8').read()
-P=[('SAFE-RISK','업종별 위험성평가 서식 묶음',19900,'제조·음식점·건설·물류·사무실·미용 등 업종별 위험요인 예시와 3단계·체크리스트 서식(HWP·DOCX·엑셀)'),
+P=[('SAFE-RISK','업종별 위험성평가 서식 묶음',19900,'제조·음식점·건설·물류·사무실·미용 등 업종별 위험요인 예시와 3단계·체크리스트 서식(DOCX·엑셀)'),
  ('SAFE-SYSTEM','안전보건관리체계 9대 조치 문서 세트',39000,'경영방침·목표, 예산, 유해위험 확인 절차, 의견 청취, 비상 대응, 도급 기준까지 9가지 조치 서식과 작성 예시'),
  ('SAFE-MANUAL','중대재해 대비 비상 대응 매뉴얼 세트',19900,'추락·끼임·화재·질식 상황별 대응 순서, 비상 연락망, 훈련 기록지'),
  ('SAFE-EDU','안전보건교육 일지·교안 묶음',14900,'정기·채용 시·작업 변경 교육 일지와 업종별 교안, 서명부'),

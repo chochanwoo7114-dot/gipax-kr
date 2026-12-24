@@ -2,7 +2,7 @@
 
 1. Cloudflare 계정에 로그인하고 `npx wrangler d1 create gipax-member`, `npx wrangler kv namespace create COUPONS` 로 나온 번호를 `wrangler.toml` 에 적습니다.
 2. `npx wrangler d1 execute gipax-member --remote --file schema.sql`
-3. 비밀 값은 `npx wrangler secret put 이름` 으로만 넣습니다: TOSS_SECRET_KEY, DL_KEYS, COUPON_SECRET, MEMBER_SECRET, KAKAO_ID, KAKAO_KEY (네이버·구글은 있는 것만).
+3. 비밀 값은 `npx wrangler secret put 이름` 으로만 넣습니다: TOSS_SECRET_KEY, DL_MASTER, COUPON_SECRET, MEMBER_SECRET, KAKAO_ID, KAKAO_KEY (네이버·구글은 있는 것만).
    카카오 등 로그인 앱의 돌아올 주소는 `https://서버주소/auth/cb/kakao` 입니다.
 4. 무료 서식 본문 `forms.json` 은 공개하지 않는 보관 파일에서 가져와 이 폴더에 둡니다.
 5. `npx wrangler deploy` 뒤 토스 웹훅(결제 상태 변경) 주소를 `https://서버주소/hook` 으로 등록합니다.
