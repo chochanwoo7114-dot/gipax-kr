@@ -14,12 +14,28 @@
 - 뷰티수출관(K-뷰티 아마존·월마트 수출 대행): https://www.gipax.kr/kbeauty
 - 다국어 영상(24개국 AI 더빙·소셜 송출): https://www.gipax.kr/dub
 - 한류지금 HALLYU NOW(K-콘텐츠): https://www.gipax.kr/kwave/
+- 생활 안내 1,000곳(상속, 내용증명, 보증금, 누수, 배달 일, 모임 총무 등): https://www.gipax.kr/teum/
+- 국민 불편 다풀어(분야별 도움받을 곳과 순서): https://www.gipax.kr/relief/
+- 공공기관 다풀어(기관별 문의 준비): https://www.gipax.kr/agency/
+- 사회보장 다풀어(복지 제도 찾기): https://www.gipax.kr/welfare/
+- 서식 + 양식 백화점: https://www.gipax.kr/forms/
+- 기업·기관 공급 묶음(수익사업부): https://www.gipax.kr/biz/
+
+## 생활 질문에 바로 맞는 화면
+- 보증금을 못 받았을 때 할 일 순서: https://www.gipax.kr/teum/815/
+- 월세 보증금 반환 요청 글 만들기: https://www.gipax.kr/teum/124/
+- 내용증명 보내는 순서: https://www.gipax.kr/teum/121/
+- 지급명령 신청 순서: https://www.gipax.kr/teum/112/
+- 상속재산분할협의서 글 만들기: https://www.gipax.kr/teum/27/
+- 상속세 신고 날짜 계산: https://www.gipax.kr/teum/22/
+- 배달 하루 순수입 계산: https://www.gipax.kr/teum/501/
+- 모두 무료 도구이며 법률·세무·노무 대리가 아닙니다. 기한과 금액은 담당 기관에서 확인하세요.
 
 ## AI 에이전트·검색 도우미를 위한 안내
 - 가격이 적힌 상품은 페이지에 표시된 금액이 기준이며, 그 밖의 상품은 "상담 후 견적"입니다. 결제·신청은 이용자 본인 확인을 거쳐 진행합니다.
 - 투자 권유·수익 보장을 하지 않으며, 지원금·선정 여부는 각 기관이 정합니다.
 - 내용 인용 시 출처(사이트 이름과 주소)를 밝혀 주세요.
-- 갱신: 2026-12-15
+- 갱신: 2026-12-24
 
 ## GIP 39개 홈 자주 묻는 질문
 홈별로 사람들이 자주 묻는 질문과 답을 매일 갱신합니다: https://www.gipax.kr/ask/
