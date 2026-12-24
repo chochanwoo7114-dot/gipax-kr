@@ -22,3 +22,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 (claude-hud 는 설치 후 세션 안에서 `/claude-hud:setup` 한 번)
 
 공통 원칙: 콘텐츠팀 절차(matgimai-com/ops/content-team/SKILL.md) — 디자인 → 보안 점검 → 검수 → 배포 → 보고. 투자 권유·수익 보장 금지, 지어낸 숫자 금지, 비밀번호·키는 파일에 쓰지 않음, 무료 도구만.
+
+## 앱을 만들거나 고칠 때
+반드시 gipax-kr/ops/APP_MANUAL.md 를 먼저 읽고 따릅니다. 개수가 아니라 쓰는 사람에게 꼭 필요한 앱이 목적입니다.
