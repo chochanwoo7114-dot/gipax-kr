@@ -4,7 +4,7 @@ function dt(s){return new Date(s+'T00:00')}
 var U={iso:iso,dt:dt,today:iso(new Date()),add:function(s,n){var d=dt(s);d.setDate(d.getDate()+n);return iso(d)},mon:function(s,n){var d=dt(s),x=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+n);d.setDate(Math.min(x,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return iso(d)},diff:function(a,b){return Math.round((dt(b)-dt(a))/864e5)},
 biz:function(s,n){var d=dt(s);while(n>0){d.setDate(d.getDate()+1);if(d.getDay()%6)n--}return iso(d)},
 money:function(n){return new Intl.NumberFormat(T.loc,{style:'currency',currency:T.cur,maximumFractionDigits:T.dec||0}).format(n||0)},
-date:function(s,l){return dt(s).toLocaleDateString(l||{en:'en-US',es:'es-US',ko:'ko-KR',zh:'zh-CN',ja:'ja-JP',hi:'hi-IN',id:'id-ID'}[lang]||T.loc,{year:'numeric',month:'long',day:'numeric'})}};
+date:function(s,l){return isNaN(dt(s))?'-':dt(s).toLocaleDateString(l||{en:'en-US',es:'es-US',ko:'ko-KR',zh:'zh-CN',ja:'ja-JP',hi:'hi-IN',id:'id-ID'}[lang]||T.loc,{year:'numeric',month:'long',day:'numeric'})}};
 var L=function(o){return o==null?'':typeof o=='string'?o:o[lang]||o[T.def]};window.L=L;window.U=U;
 function el(t,c,x){var e=D.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var def={};T.f.forEach(function(x){def[x.k]=typeof x.d=='function'?x.d(U):x.d});var v=Object.assign({},def);
@@ -18,11 +18,11 @@ i.addEventListener(x.t=='k'||x.t=='s'?'change':'input',function(){v[x.k]=x.t=='k
 function val(){var o={};T.f.forEach(function(x){var y=v[x.k];o[x.k]=x.t=='n'?Math.max(0,+y||0):x.t=='d'?(/^\d{4}-\d\d-\d\d$/.test(y)&&!isNaN(dt(y))?y:def[x.k]):y});return o}
 function run(){var o=T.calc(val());last=o;$('oh').textContent=o.h;$('os').textContent=o.s;$('res').dataset.m=o.m||'';var r=$('or');r.textContent='';o.r.forEach(function(x){var d=el('div');d.append(el('dt','',x[0]),el('dd','',x[1]));r.append(d)});
 var t=$('tl');t.textContent='';o.tl.slice().sort(function(a,b){return a[0]<b[0]?-1:a[0]>b[0]?1:0}).forEach(function(x){var i=el('li',x[0]<U.today?'past':x[0]==U.today?'now':'');var m=el('time','',U.date(x[0]));m.dateTime=x[0];i.append(m,el('span','',x[1]));t.append(i)});
-$('doc').textContent=o.doc;$('call').textContent=o.call||'';$('callb').hidden=!o.call;keep()}
+var tw=$('tlw');if(tw)tw.hidden=$('ic').hidden=!o.tl.length;$('os').hidden=!o.s;$('doc').textContent=o.doc;$('call').textContent=o.call||'';$('callb').hidden=!o.call;keep()}
 function rl(){var u=$('rl');u.textContent='';rec.forEach(function(x,n){var i=el('li'),b=el('button','ln',L(S.del));b.type='button';b.onclick=function(){rec.splice(n,1);rl();keep()};i.append(el('b','',U.date(x[0])),el('span','',x[1]+(x[2]?' / '+x[2]:'')),b);u.append(i)});$('rn').hidden=!!rec.length}
 var S=window.S;
 function stat(){D.documentElement.lang={zh:'zh-CN'}[lang]||lang;D.querySelectorAll('[data-t]').forEach(function(e){var k=e.dataset.t;e.textContent=L(T.x[k]||S[k])});var n=$('no');n.textContent='';T.no.forEach(function(x){n.append(el('li','',L(x)))});var c=$('ct');c.textContent='';T.ct.forEach(function(x){var i=el('li'),a=el('a','',x[1]);a.href=x[2];if(/^http/.test(x[2])){a.target='_blank';a.rel='noopener'}i.append(el('span','',L(x[0])),a);c.append(i)});
-var gp=D.querySelector('.gp');if(!gp.dataset.h)gp.dataset.h=gp.getAttribute('href');gp.href=lang=='ko'?'/homes/':lang=='es'?'/world/es/':T.def!='en'&&lang=='en'?'/world/':T.id=='five-day-fraud-kit'&&lang=='en'?'/world/':gp.dataset.h;D.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==lang)})}
+D.querySelectorAll('a[href*="/local/"]').forEach(function(a){if(/^\/local\/\w\w\//.test(a.pathname))a.href=a.pathname+(lang=='ko'?'?l=ko':'')});var gp=D.querySelector('.gp');if(!gp.dataset.h)gp.dataset.h=gp.getAttribute('href');gp.href=lang=='ko'?'/homes/':lang=='es'?'/world/es/':T.def!='en'&&lang=='en'?'/world/':T.id=='five-day-fraud-kit'&&lang=='en'?'/world/':gp.dataset.h;D.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==lang)})}
 function all(){stat();form();run();rl()}
 T.langs.forEach(function(x){var b=el('button','',x[1]);b.type='button';b.dataset.l=x[0];b.lang=x[0];b.onclick=function(){lang=x[0];all()};D.querySelector('.lg').append(b)});
 function say(t){$('msg').textContent=L(t)}
