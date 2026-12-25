@@ -26,6 +26,18 @@ def fill(x,c):
     return re.sub(r'\{(f1|f2|f3|f4|g1|mo|s1|s2|q1|q2|q3|y2)\}',lambda m:str(f[m[1]]),x) if isinstance(x,str) else type(x)(fill(y,c) for y in x)
 K2='s2 s3 s4 s4b p1 p2 p3 p4 p5 pks pkc tr tr1 td tr2 trb fk3 fk4 rg rgn rg0 rk0 rk1 rk2 sb pkt r7 r8 r0 ff ffd f1r f2r f3r f4r f5r ffb fk5 ref'.split()
 REG=json.load(open(O+'reg.json'))
+# 현지화 지원: ops/support/scan.py 가 나눈 목록. 더운 나라에서는 눈·난방 앱을 뺀다
+SUP={l:open(f'{O}s/{l}.txt',encoding='utf8').read().strip().split('\n') for l in LN};SA=json.load(open(R+'/ops/support/all.json'))['items'];SE=json.load(open(R+'/ops/support/en.json'));WARM={'id','sg','th','vn','hk','ae','sa','br'}
+lv=lambda c,r:0 if r[4]==0 else 3 if (c in WARM and 'c' in r[6]) or ('p' in r[6] and c in('id','ae','sa')) else r[4]
+def cnt(c):
+    n=[0]*4
+    for r in SA:
+        if r[4] or r[5]==c:n[lv(c,r)]+=1
+    return n
+def sup(c,l,t):
+    m=[e(x) for x in SUP[l]];n=cnt(c);assert len(m)==17
+    f=lambda i,k:f'<div><dt>{m[2+i]}</dt><dd>{n[k]:,}</dd></div>'
+    return f'''<section class="k" id="sup"><div class="w"><h2>{m[0]}</h2><p class="lead">{m[1].replace('{n}',f'{sum(n[1:]):,}')}</p><dl class="sv">{f(0,0) if n[0] else ''}{f(1,1)}{f(2,2)}{f(3,3)}</dl><button class="btn l" id="sl" aria-expanded="false" aria-controls="sg">{m[13]}</button><div id="sg" hidden>{'' if l in('en','ko') else f'<p>{m[14]}</p>'}<div id="sx"></div></div><h3 class="ap">{m[6]}</h3><dl class="so">{''.join('<div><dt>%s</dt><dd>%s</dd></div>'%tuple(x.split('|')) for x in m[7:12])}</dl><p class="lead" style="margin-top:16px">{m[12]}</p><button class="btn" data-k="q">{m[16]}</button></div></section>'''
 KEY='h1 sub b1 b2 live la lw set s1 s2 s3 s4 s5 setn sec apt ap1 ap2 pk pkn cs csn nt r1 r2 r2b r3 r4 r5 r6 w1 w2 no close today f fk fk1 fk2 fo fn fe fs ft fc fb ok ng fv fx fo2 ms mb'.split()
 def load(l):
     a=open(f'{O}l/{l}.txt',encoding='utf8').read().strip().split('\n');assert len(a)==147,(l,len(a));n=len(KEY);assert n==53,n
@@ -37,7 +49,7 @@ def head(l,title,desc,path,idx=True,alt=''):
     f=FT.get(l,'Noto+Sans');return f'''<!DOCTYPE html>
 <html lang="{'pt-BR' if l=='pt' else l}"{' dir="rtl"' if l=='ar' else ''}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{CSP}">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="https://www.gipax.kr{path}">{'' if idx else '<meta name="robots" content="noindex">'}{alt}<link rel="icon" href="/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#1c1d4f"><meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="https://www.gipax.kr{path}"><meta property="og:image" content="{B}og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={f}:wght@400;700;800&amp;display=swap"><style>:root{{--ff:"{f.replace('+',' ')}",system-ui,sans-serif}}</style><link rel="stylesheet" href="/global/style.css?v=6"></head>'''
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={f}:wght@400;700;800&amp;display=swap"><style>:root{{--ff:"{f.replace('+',' ')}",system-ui,sans-serif}}</style><link rel="stylesheet" href="/global/style.css?v=7"></head>'''
 BUG='<script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script>'
 def terms(t,c): return '<dl>'+''.join('<div><dt>%s</dt><dd>%s</dd></div>'%tuple(re.sub(r'KRW \d[\d,]*\d',r'<strong class="nw">\g<0></strong>',x) for x in map(e,t[k].split('|'))) for k in(['r0','r1']+(['r2'] if W['sold'].get(c,0)<W['quota'][0] else [])+['r2b','r8','r7','r3','r4','r5','r6']))+'</dl>'
 def page(c,ko,nm,p,l,ls):
@@ -52,7 +64,7 @@ def page(c,ko,nm,p,l,ls):
         for b in dict.fromkeys(x[2] for x in rs if x[0]==k):rg.append(((b if ix==1 else REG['big'].get(b,b)) if k==0 else t[f'rk{k}'],[x[ix] for x in rs if x[0]==k and x[2]==b]))
     note=f'<p class="st">{t["no"]}</p>' if no else f'{terms(T[l],c)}<p class="st">{t["w1"]}</p><p class="sm">{t["w2"]}</p>'
     free='' if no else f'''<section class="k wash" id="free"><div class="w fr"><div><h2>{t['ff']}</h2><p>{t['ffd']}</p><button class="btn" data-k="f">{t['ffb']}</button></div><dl>{''.join('<div><dt>%s</dt><dd>%s</dd></div>'%tuple(t[k].split('|')) for k in('f1r','f2r','f3r','f4r','f5r'))}</dl></div></section>'''
-    js={'rf':T[l]['ref'],'S':[x[1] for x in T[l]['S']],'KS':[x[0] for x in T['ko']['S']],'ok':T[l]['ok'],'ng':T[l]['ng'],'fv':T[l]['fv'],'c':ko,'cc':c,'l':l}
+    js={'sn':[x[0] for x in T[l]['S'][:4]]+[SUP[l][15]],'wm':int(c in WARM),'rf':T[l]['ref'],'S':[x[1] for x in T[l]['S']],'KS':[x[0] for x in T['ko']['S']],'ok':T[l]['ok'],'ng':T[l]['ng'],'fv':T[l]['fv'],'c':ko,'cc':c,'l':l}
     return head(l,f'GIPAX {nm} | {T[l]["h1"]}',T[l]['sub'],url(c,l,p),l==p or (l in dict((x[0],x[4]) for x in C)[c]),alt)+f'''<body>
 <div class="w top"><a class="b" href="/global/"><img src="/icon-192.png" alt="" width="32" height="32">GIPAX {e(nm)}</a><nav class="lg" aria-label="Language">{langs}</nav></div>
 <main><div class="hero"><div class="w hg"><div><h1>{t['h1']}</h1><p class="s">{t['sub']}</p><div class="bt"><button class="btn" id="on">{t['b1']}</button><a class="btn o" href="#req">{t['b2']}</a></div></div>
@@ -62,16 +74,18 @@ def page(c,ko,nm,p,l,ls):
 <section class="k"><div class="w"><h2>{t['pk']}</h2><p class="lead">{t['pkn']}</p><p class="lead">{t['setn']}</p><table class="pk"><tbody>{''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{krw(pr["pk"][i])}</td></tr>' for i,(a,b) in enumerate(T[l]['P']))}{''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{krw(pr["pk2"][i])}</td></tr>' for i,(a,b) in enumerate(T[l]['P2']))}</tbody></table><h3 class="ap">{t['apt']}</h3><table class="pk"><tbody>{''.join('<tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>'%(*t[k].split('|'),krw(pr['app'][i])) for i,k in enumerate(('ap1','ap2')))}</tbody></table></div></section>
 <section class="k wash"><div class="w"><h2>{t['cs']}</h2><p class="lead">{t['csn']}</p><div class="cs">{''.join(f'<div><h3>{e(g)}</h3><ul>{"".join(f"<li>{e(x)}</li>" for x in v)}</ul></div>' for g,v in T[l]['G'])}</div></div></section>
 <section class="k"><div class="w"><h2>{t['sec']}</h2><ul class="sc">{''.join(f'<li><b>{e(a)}</b>{e(b)}</li>' for a,b in T[l]['S'])}</ul></div></section>
+{sup(c,l,t)}
 <section class="k wash"><div class="w"><h2>{t['rg'].replace('{n}',str(len(rs)))}</h2><p class="lead">{t['rgn']}</p><dl class="rg">{''.join(f'<div><dt>{e(g)}</dt><dd>{e(sep.join(v))}</dd></div>' for g,v in rg)}</dl></div></section>
 <section class="k" id="terms"><div class="w nt" style="padding-top:22px"><h2>{t['nt']}</h2>{note}</div></section>
 {free}<section class="k" id="req"><div class="w"><h2>{t['f']}</h2><p id="rf" class="rf" hidden></p><form id="fm" novalidate><label>{t['fk']}<select id="k">{kinds}</select></label><label>{t['fs']}<select id="s">{''.join(f'<option value="{i}">{e(x[0])}</option>' for i,x in enumerate(T[l]['S']))}</select></label><label>{t['rg0']}<select id="r"><option value="">-</option>{''.join(f'<optgroup label="{e(g)}">'+''.join(f'<option>{e(x)}</option>' for x in v)+'</optgroup>' for g,v in rg)}</select></label><label>{t['fo']}<input id="o" maxlength="80" autocomplete="organization"></label><label>{t['fn']}<input id="n" maxlength="60" autocomplete="name"></label><label class="x">{t['fe']}<input id="e" type="email" maxlength="100" autocomplete="email" dir="ltr"></label><label class="x">{t['ft']}<textarea id="t" rows="4" maxlength="1500"></textarea></label><label class="ck x"><input type="checkbox" id="c"><span>{t['fc']}</span></label><button class="btn" id="b">{t['fb']}</button><p id="m" class="x" role="status"></p></form></div></section></main>
 <footer><div class="w"><p>{t['fx']}</p><p>{t['fo2']}</p><p>Assembly Daily News (국회일보사), CEO Cho Chan Woo, 868-15-02223. GIPAX (지팍스), 882-01-04477. Seoul, Korea. <a href="tel:+82-2-783-3353" dir="ltr">+82-2-783-3353</a><a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p><p><a href="/#privacy" lang="ko">개인정보처리방침</a><a href="/#terms" lang="ko">이용약관</a><a href="/global/">GIPAX 24</a></p></div></footer>
 <dialog id="dg" class="nt" aria-labelledby="dh"><div class="in"><h2 id="dh" tabindex="-1">{t['nt']}</h2><p><strong>{e(nm)}</strong></p>{note if no else f'<p class="st">{t["w1"]}</p>{terms(T[l],c)}<p class="sm">{t["w2"]}</p>'}</div><div class="f"><button class="btn" id="go">{t['fk2'] if no else t['fk1']}</button><button class="btn l" id="cl">{t['close']}</button><button class="btn l" id="td">{t['today']}</button></div></dialog>
-<script id="d" type="application/json">{json.dumps(js,ensure_ascii=False).replace('<','\\u003c')}</script><script src="/global/g.js?v=3" defer></script>{BUG}</body></html>'''
+<script id="d" type="application/json">{json.dumps(js,ensure_ascii=False).replace('<','\\u003c')}</script><script src="/global/g.js?v=4" defer></script>{BUG}</body></html>'''
 mw=lambda i:(lambda a:f'{a[0]:,}만 원' if a[0]==a[-1] else f'나라에 따라 {a[0]:,}만~{a[-1]:,}만 원')(sorted(fee(c[0])[i]//10000 for c in C if c[0] not in NO))
 HF=f'나라마다 처음 {W["quota"][0]}곳은 구축비가 {mw(0)}이고 그다음은 {mw(1)}입니다. 그다음부터는 계약할 때 {W["dn"]}%를 내고 나머지는 {W["mo"]}개월 안에 판매 대금에서 나눠 냅니다.'
 G=R+'/global/';os.makedirs(G,exist_ok=True)
 for f in('style.css','g.js','sales.js'):open(G+f,'w').write(open(O+f).read())
+json.dump([[r[3],r[1],SE.get(r[0],''),int('c' in r[6])] for r in SA if r[4]==1 and 1<=r[3]<=5],open(G+'apps.json','w'),ensure_ascii=False,separators=(',',':'))
 U=['/global/']
 for c,ko,nm,p,x in C:
     ls=[p]+x+(['en'] if 'en' not in [p]+x else [])+['ko']
