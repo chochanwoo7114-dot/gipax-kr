@@ -1,0 +1,104 @@
+Biến việc giấy tờ thành ứng dụng đơn giản
+Giảm việc lặp lại cho cơ quan, thư viện, trường đại học và doanh nghiệp nhỏ. Mở ngay trên điện thoại, không cần cài đặt.
+Xem điều kiện đối tác
+Hỏi báo giá
+Đang dùng được
+{n} ứng dụng đời sống, miễn phí
+Hướng dẫn siêu ứng dụng bằng tiếng Việt
+Một lĩnh vực nhận được gì
+Trang web riêng cho lĩnh vực
+100 ứng dụng miễn phí cho địa phương
+300 ứng dụng có sẵn, chỉnh theo luật và ngôn ngữ trong nước
+300 ứng dụng chuyên ngành
+Kết nối điện thoại và trò chuyện AI
+Chúng tôi làm ứng dụng theo từng đợt sau khi ký hợp đồng và chỉ mở ứng dụng đạt 100 mục kiểm tra. Hiện chưa sẵn sàng tất cả.
+14 lĩnh vực
+Năm gói
+Giá cho một đơn vị trong một năm, chưa gồm thuế. Đây là giá dự kiến. Báo giá bằng văn bản là giá cuối cùng.
+Công việc thay đổi như thế này
+Đây là 30 thay đổi chúng tôi hướng tới, không phải kết quả của đơn vị có thật.
+Điều kiện đối tác bán hàng tại địa phương
+Tiền đặt cọc|Không có
+Chi phí|KRW 100,000,000 để xây dựng hệ thống và trang web, chưa gồm thuế
+Số lượng|Tối đa 100 đối tác mỗi nước, theo thứ tự ký hợp đồng
+Bạn nhận được|Trang web một lĩnh vực, hệ thống bán hàng, đào tạo và 12 tháng sửa lỗi
+Việc của bạn|Giới thiệu với đơn vị địa phương, hỗ trợ báo giá và hợp đồng, nhận câu hỏi đầu tiên
+Các bước|Đăng ký quan tâm, nhận hồ sơ đúng luật trong nước, xem xét, ký hợp đồng, xây dựng
+Hiện chúng tôi chỉ nhận đăng ký quan tâm. Xin đừng gửi tiền.
+Hoa hồng và khu vực sẽ ghi trong hợp đồng. Chúng tôi không hứa hẹn thu nhập. Đây không phải lời đề nghị ký hợp đồng.
+Hiện chúng tôi không tuyển đối tác tại nước này. Chỉ nhận yêu cầu báo giá của các đơn vị.
+Đóng
+Không hiện lại hôm nay
+Gửi câu hỏi
+Bạn cần gì?
+Quan tâm làm đối tác
+Báo giá cho đơn vị
+Tên đơn vị hoặc công ty
+Họ tên
+Email
+Lĩnh vực
+Nội dung
+Chúng tôi thu thập thông tin này để trả lời bạn. Chúng tôi xóa sau một năm, hoặc sớm hơn nếu bạn yêu cầu. Dữ liệu lưu trên máy chủ Google ngoài Hàn Quốc.
+Gửi
+Đã nhận. Số của bạn là {n}.
+Không gửi được. Vui lòng thử lại sau ít phút.
+Vui lòng kiểm tra ô trống và ô đồng ý.
+Bản dịch này do AI thực hiện và chưa được người bản địa kiểm tra. Bản tiếng Hàn và tiếng Anh là căn cứ.
+Trang này do một công ty tư nhân Hàn Quốc làm, không phải trang chính thức của cơ quan nhà nước.
+Đề xuất ứng dụng giảm việc lặp lại hằng ngày
+Xin chào, chúng tôi là GIPAX tại Seoul, Hàn Quốc. Chúng tôi đề xuất các ứng dụng giảm việc lặp lại hằng ngày của quý đơn vị. Tệp đính kèm giới thiệu các gói và 30 thay đổi có thể có. Nếu quan tâm, xin trả lời email này. Nếu không muốn nhận thư, xin cho biết, chúng tôi sẽ không gửi nữa.
+Chính quyền địa phương|Rác thải, báo hỏng và biểu mẫu ở một nơi
+Thư viện|Chỗ ngồi, đặt sách và sự kiện trên một màn hình
+Trường đại học|Hướng dẫn tân sinh viên, thời khóa biểu và thủ tục trên điện thoại
+Doanh nghiệp nhỏ|Báo giá, tồn kho và bảng lương không cần bảng tính
+Cơ sở chăm sóc|Ghi chép chăm sóc và báo tin cho gia đình một lần
+Quản lý chung cư|Báo sửa chữa, phí quản lý và xe khách
+Trường học|Thư gửi phụ huynh, báo nghỉ và đồ cần mang
+Cơ quan công|Thông báo dễ hiểu và nhiều thứ tiếng
+Khu công nghiệp và phòng thương mại|Tin hội viên, mua chung và kiểm tra an toàn
+Chợ và tiểu thương|Tìm cửa hàng, sự kiện và sổ ghi nợ
+Quỹ tín dụng địa phương|Danh sách giấy tờ và đặt lịch tại quầy
+Nhà trẻ, mẫu giáo|Đưa đón, nhờ cho uống thuốc và sổ liên lạc
+Phòng khám và bệnh viện|Đồ cần mang và chỉ đường
+Trung tâm xã hội và người khuyết tật|Đăng ký lớp và bản dễ đọc
+Khởi đầu|100 ứng dụng miễn phí và màn hình đầu có tên đơn vị
+Cơ bản|Gói Khởi đầu thêm 100 ứng dụng có sẵn
+Mở rộng|Gói Khởi đầu thêm 300 ứng dụng có sẵn
+Chuyên ngành|Gói Mở rộng thêm 300 ứng dụng chuyên ngành
+Đầy đủ|Gói Chuyên ngành thêm trang web riêng và kết nối AI. Từ năm thứ hai KRW 12,900,000
+Quầy tiếp nhận
+Màn hình trả lời trước các câu hỏi thường gặp
+Câu hỏi ban đêm được sắp xếp vào buổi sáng
+Tìm ngay đúng bộ phận phụ trách
+Cuộc gọi được tóm tắt thành ghi chú ngắn
+Xem thứ tự chờ trên điện thoại
+Giấy tờ
+Nhập một lần, dùng cho nhiều biểu mẫu
+Báo giấy tờ còn thiếu trước khi nộp
+Thông báo khó trở nên dễ hiểu
+Đơn giấy chuyển sang điện thoại
+Biểu mẫu cũ được thay tại một nơi
+Đặt lịch và ngày tháng
+Lịch đặt phòng không bị trùng
+Hạn nộp được báo sớm
+Tự đăng ký và hủy sự kiện
+Lịch làm việc xếp đúng quy định
+Sau cuộc họp còn lại việc cần làm và người phụ trách
+Tiền
+Báo giá và hóa đơn làm trên một màn hình
+Không bỏ lỡ ngày thu tiền
+Chi tiêu được ghi trong ngày
+Đặt vật tư trước khi hết
+Kiểm tra điều kiện hỗ trợ trước khi nộp đơn
+An toàn
+Báo hỏng kèm ảnh và vị trí
+Điền bảng kiểm tra trên điện thoại
+Việc nguy hiểm chỉ bắt đầu sau khi kiểm tra
+Mở số liên lạc khẩn cấp bằng một chạm
+Hồ sơ tai nạn được ghi đầy đủ
+Thông báo và ngôn ngữ
+Người nước ngoài đọc thông báo bằng tiếng của họ
+Có chữ lớn và đọc thành tiếng
+Chỉ báo cho người cần biết
+Sửa một lần, mọi thông báo đều đổi
+Vấn đề nhiều người nêu được sửa trước

@@ -476,4 +476,6 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 - Português (Brasil): https://www.gipax.kr/world/pt/
 - العربية (الإمارات · السعودية): https://www.gipax.kr/world/ar/
 - [중소기업 앱](https://www.gipax.kr/sme/): 업종과 고민을 고르면 할 일이 나오는 회사 앱. 무료 앱 100개, 공통 실무 앱 200개, 협동조합 847곳 화면 견본
+- [조합원 앱 활용 동영상 특강](https://www.gipax.kr/sme/class/): 외상값, 기계값, AI에게 맡길 일, 안전 점검을 따라 하는 무료 6강과 찾아가는 AI 특강 반나절
+- [GIPAX 24개국](https://www.gipax.kr/global/): 나라 말로 보는 업무 앱 상품 다섯 가지와 현지 판매 파트너 모집 요강
 - [대학 앱](https://www.gipax.kr/univ/): 학생 무료 100개, 학생 심화 100개, 대학 행정 100개
