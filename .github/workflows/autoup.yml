@@ -1,0 +1,24 @@
+name: 홈과 앱 자동 업데이트
+# 매일 04:29 KST: 승인된 고침(ops/autoup/rules.json)을 20 → 200 → 1,000 → 전체 화면으로 하루 한 단계씩 넓힌다. 새 오류가 있으면 되돌리고 멈춘다
+on:
+  schedule:
+    - cron: '29 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: autoup
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright -q && python3 -m playwright install --with-deps chromium >/dev/null
+      - run: python3 ops/autoup/autoup.py
+      - name: commit
+        run: |
+          git config user.name "gip-autoup-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -q -m "자동 업데이트 $(TZ=Asia/Seoul date +%F)" && git pull --rebase -q && git push -q)
