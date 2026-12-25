@@ -1,0 +1,29 @@
+[
+{
+"id": "2026-12-25",
+"t": "비 그친 골목",
+"seed": 1225,
+"key": 5,
+"bpm": 74,
+"mood": "cafe",
+"by": 0,
+"L": {
+"ko": "비 그친 골목",
+"en": "After the Rain, an Alley",
+"ja": "雨上がりの路地",
+"zh-Hans": "雨后的小巷",
+"zh-Hant": "雨後的小巷",
+"de": "Die Gasse nach dem Regen",
+"fr": "La ruelle après la pluie",
+"es": "El callejón después de la lluvia",
+"pt": "O beco depois da chuva",
+"it": "Il vicolo dopo la pioggia",
+"vi": "Con hẻm sau cơn mưa",
+"th": "ตรอกหลังฝน",
+"id": "Gang Selepas Hujan",
+"hi": "बारिश के बाद की गली",
+"ar": "الزقاق بعد المطر"
+},
+"dur": 162
+}
+]
