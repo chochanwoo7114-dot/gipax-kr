@@ -65,7 +65,7 @@ JS = r"""() => {
   ogt:meta('og:title'), ogi:meta('og:image'), icon:!!q('link[rel~=icon],link[rel=apple-touch-icon]'), vp:!!q('meta[name=viewport]'),
   h1:qa('h1').length, noalt:imgs.filter(i=>!i.hasAttribute('alt')).length, broken:imgs.filter(i=>i.complete&&i.currentSrc&&i.naturalWidth===0&&getComputedStyle(i).display!=='none').map(i=>i.currentSrc.slice(0,90)),
   noopener:ext.filter(a=>!/noopener|noreferrer/.test(a.rel)).length, nameless:nameless.length, missingHash,
-  tel:/02-783-3114|027833114|\+82-2-783-3114/.test(txt+document.documentElement.innerHTML), biz:/국회일보사|868-15-02223|지팍스|GIPAX/i.test(txt),
+  tel:/02-783-3114|027833114|\+82-2-783-3114/.test(txt+document.documentElement.innerHTML), biz:/국회일보사|882-01-04477|지팍스|GIPAX/i.test(txt),
   privacy:/개인정보|privacy/i.test(txt), ld:qa('script[type="application/ld+json"]').length, banners:qa('section.gbw-row, #gip-banners-mobile').length,
   noindex:/noindex/i.test(meta('robots')), unlabeled:unlabeled.length, text:txt.slice(0,200000), links,
   over: document.documentElement.scrollWidth-window.innerWidth, mixed:[...document.querySelectorAll('[src^="http:"],link[href^="http:"]')].length }

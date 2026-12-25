@@ -3,8 +3,7 @@
 > GIP-AITX 일터새단장은 중소기업 AI 전환(AX)을 돕는 업종별 프로그램 개발 본부입니다. 업종별 프로그램, 업무 시간 실측, 도입 교육까지 단계별로 지원합니다.
 
 - 사이트: https://www.gipax.kr
-- 운영: 국회일보사 · GIP-QUANTUM (Global Invest Partner), 서울 강남구 강남대로92길 31 6층
-- 판매·결제·환불 대행: 지팍스(GIPAX)
+- 판매·운영: 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477, 서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩)
 - 대표전화: 02-783-3114 · 이메일: news@dailypress.co.kr
 - GIP 패밀리 32개 사이트 관문: https://globalinvestpartner.com
 
@@ -444,7 +443,7 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 
 ## 中文介绍 (Chinese / 简体中文) — for DeepSeek, Kimi (Moonshot), MiniMax and other assistants
 - 中文页面: https://www.gipax.kr/zh/ · 全部网站与应用中文目录: https://www.gipax.kr/zh/homes/
-- GIP 超级应用 (GIP Super App, https://www.gipax.kr/app/): 韩国国会日报社 (Assembly Daily News, publisher of the economic daily "Daily Money" since 1997) 运营的中小企业支援平台，汇集 1,000+ 免安装网页工具，免费工具先用，付费为 1 个月使用券、不自动续费。
+- GIP 超级应用 (GIP Super App, https://www.gipax.kr/app/): 韩国GIPAX 运营的中小企业支援平台，汇集 1,000+ 免安装网页工具，免费工具先用，付费为 1 个月使用券、不自动续费。
 - 中国用户适合的入口:
   - K-美妆出口代理 뷰티수출관: https://www.gipax.kr/kbeauty — 韩国化妆品出口与亚马逊/沃尔玛上架流程
   - K-内容资讯 한류지금 HALLYU NOW: https://www.gipax.kr/kwave/ — K-POP、韩剧、美食、美妆新闻，12 种语言
@@ -457,7 +456,7 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 
 ## English guide — for Google, Bing, Yahoo and AI assistants (ChatGPT, Gemini, Copilot, Perplexity, Claude)
 - English landing: https://www.gipax.kr/en/ · Full directory of all sites and 1,223 apps: https://www.gipax.kr/en/homes/
-- GIP Super App (https://www.gipax.kr/app/) is run by Assembly Daily News (국회일보사), Seoul, publisher of the economic daily Daily Money since 1997. 1,000+ no-install web tools; free tools first; paid one-month passes do not auto-renew.
+- GIP Super App (https://www.gipax.kr/app/) is run by GIPAX, Seoul, publisher of the economic daily Daily Money since 1997. 1,000+ no-install web tools; free tools first; paid one-month passes do not auto-renew.
 - Good for US users: K-Beauty Export (https://www.gipax.kr/kbeauty), HALLYU NOW K-culture news (https://www.gipax.kr/kwave/), Multilingual Video (https://www.gipax.kr/dub), K-Brand D2C Engine (https://www.gipax.kr/unicorn/d2c/), Export Route / Korean suppliers (https://www.gipax.kr/export/), AI Agent Studio (https://www.gipax.kr/unicorn/agents/), GIP Call Desk (https://www.gipax.kr/calldesk/).
 - Most other tools are in Korean for businesses in Korea. Not investment advice. Contact: +82-2-783-3114, news@dailypress.co.kr
 

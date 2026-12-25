@@ -57,7 +57,7 @@ def run(only=None):
                     k=re.search('[가-힣][^\n]{0,20}',body);f(5,not k,k and k[0])
                 else: f(7,all(re.search('[가-힣]',x) for x in [h1,g.inner_text('#oh') if not re.fullmatch(r'(?:Rp|[\W\d])*',g.inner_text('#oh')) else '가']+g.evaluate("[...document.querySelectorAll('#fm label')].map(e=>e.textContent)") if x.strip() not in('GST',)),h1)
                 if lg in('zh','ja','hi'):
-                    z=re.sub(r'https?://\S+|\S+@\S+|[\w.]+\.(?:gov|org|jp|cn|kr|in|com|go)\S*|Assembly Daily News|RBI Responsible[^.,।]*Directions, 2026','',full0 or t);k=re.search(r'(?:\b[A-Za-z]{3,}\b[ ,]+){4,}',z);f(6,not k,k and k[0])
+                    z=re.sub(r'https?://\S+|\S+@\S+|[\w.]+\.(?:gov|org|jp|cn|kr|in|com|go)\S*|GIPAX|RBI Responsible[^.,।]*Directions, 2026','',full0 or t);k=re.search(r'(?:\b[A-Za-z]{3,}\b[ ,]+){4,}',z);f(6,not k,k and k[0])
                 if lg=='id': k=re.search(r'\b(the|your|and|with|please|for the)\b',body,re.I);f(6,not k,k and k[0])
                 if lg in('en','es'): k=re.search(r'[\u0600-\u06ff\u0e00-\u0e7f\u0400-\u04ff\u3040-\u30ff\u4e00-\u9fff]',body.replace('ja',''));f(8,not k,k and k[0])
                 else: k=re.search(r'[\u0600-\u06ff\u0e00-\u0e7f\u0400-\u04ff]',body);f(8,not k,k and k[0])

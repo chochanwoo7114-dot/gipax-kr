@@ -80,7 +80,7 @@ async def main():
     broken=await pg.evaluate("[...document.images].filter(i=>i.complete&&i.naturalWidth===0&&(i.currentSrc||i.src)&&!/^https?:/.test(i.currentSrc||i.src)).map(i=>(i.currentSrc||i.src).split('/').slice(-2).join('/'))")
     c(14,'깨진 이미지·누락 파일 0',not broken and not BAD404,{'img':broken[:4],'404':sorted(set(BAD404))[:6]})
     c(15,'데스크톱 가로 넘침 0',info['ov']<=1,info['ov'])
-    c(16,'사업자 정보 표기','868-15-02223' in T or '국회일보사' in T,'')
+    c(16,'사업자 정보 표기','882-01-04477' in T or '국회일보사' in T,'')
     c(17,'대표전화 02-783-3114','02-783-3114' in T,'')
     c(18,'개인정보처리방침 안내','개인정보' in T,'')
     c(19,'환불·청약철회 안내',('환불' in T) or ('청약철회' in T),'')
