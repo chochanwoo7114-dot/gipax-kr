@@ -87,7 +87,7 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
   </section>
 </main>
 <footer><div class="wrap" id="biz"></div></footer>
-<script src="../products.js?v=1224k"></script>
+<script src="../products.js?v=1226a"></script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
 (function(){
@@ -113,8 +113,8 @@ document.getElementById('toOrder').onclick=function(){if(total())location.hash='
 document.getElementById('guest').onclick=function(){location.hash=total()?'#order':'#list'};
 document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+(S.mailOrderNo?esc(S.mailOrderNo):'진행 중')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="#refund">환불 규정</a>';
 document.getElementById('rfcs').textContent=S.tel+' · '+S.email;
-// 결제창 키: products.js 의 clientKey. 비어 있으면 토스페이먼츠가 공개한 문서용 시험 키(돈이 빠지지 않음)를 쓴다
-var ck=P.clientKey||'test_ck_D5GePWvyJnrK0W0k6q8gLzN97Eoq';if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;
+// 결제창 키: products.js 의 clientKey(실제) 또는 testKey(토스 심사용 시험)
+var ck=P.clientKey||P.testKey||'';if(!ck){var pb=document.getElementById('payBtn');pb.disabled=true;pb.textContent='결제 준비 중'}if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;
 document.getElementById('payBtn').onclick=async function(){var err=document.getElementById('err');err.textContent='';
 var nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim(),ph=document.getElementById('ph').value.replace(/[^0-9]/g,'');
 if(!total()){err.textContent='장바구니가 비어 있습니다.';return}if(!nm){err.textContent='이름을 적어 주세요.';return}
