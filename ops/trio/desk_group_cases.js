@@ -1,0 +1,5 @@
+(()=>{'use strict';const $=i=>document.getElementById(i),B=[...document.querySelectorAll('.tb button')];
+B.forEach(b=>b.onclick=()=>{const f=b.dataset.f;B.forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('.cs').forEach(s=>{let n=0;s.querySelectorAll('li').forEach(l=>{const h=!!f&&l.dataset.s!=f;l.hidden=h;h||n++});s.hidden=!n})});
+$('fm-x').value='쓴 서비스: \n쓰기 전: \n쓴 뒤: \n쓴 기간: ';
+$('cp').onclick=async()=>{const t=`회원사 여러분, 신고 날짜나 계약서 한 줄을 빠뜨려 돈과 시간을 잃는 일을 함께 줄여 보시길 권합니다.\n\n월급, 세금, 계약, 안전에 쓰는 무료 화면을 필요한 것만 골라 써 보세요. 가입하지 않고 바로 열립니다.\n${location.origin}/desk/group/100/\n\n외국 기업이 비슷한 일을 바꿔 얻은 사례 100가지도 원문과 함께 볼 수 있습니다. 지팍스를 쓴 결과는 아니니 참고로만 보시고, 써 보신 뒤 달라진 점을 알려 주시면 다른 회원사에 도움이 됩니다.\n${location.origin}/desk/group/cases/\n\n지팍스가 만들고 운영합니다. 문의 02-783-3114`;try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}$('cm').textContent='복사했습니다. 단체 이름을 넣어 회원사에 보내세요.'}
+})();
