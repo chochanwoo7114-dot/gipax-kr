@@ -23,3 +23,5 @@ footer{background:var(--k);color:#efe3da;padding:26px 0 40px;font-size:15px}foot
 @media(max-width:900px){.gd .pr{grid-template-columns:1fr 1fr}}@media(max-width:420px){.gd .pr button{padding:12px;min-height:0}.gd .pr b{font-size:16px}.gd .pr em{font-size:20px}.gd .pr span{font-size:15px}}@media print{.gd .pr,body.pg .tool,body.pg .two,body.pg .or{display:none}}
 .gd h3{font-size:21px;font-weight:900;margin:22px 0 0}.gd .pk button{background:var(--o);min-height:0}.pt2{padding:0}.pt2 h3{font-size:20px;margin:6px 0}.pt td{text-align:right}
 .win{padding-top:26px;padding-bottom:26px}
+
+.qa h2{font-size:21px;margin-bottom:4px}.qa p{font-size:18px;margin:0}main>section.qa{padding-bottom:0}
