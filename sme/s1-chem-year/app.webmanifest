@@ -1,0 +1,1 @@
+{"name": "화학 공장 한 해 달력", "short_name": "화학 공장 한 해 달력", "start_url": "/sme/s1-chem-year/", "scope": "/sme/s1-chem-year/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

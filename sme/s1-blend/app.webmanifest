@@ -1,0 +1,1 @@
+{"name": "재생 재료 섞는 비율", "short_name": "재생 재료 섞는 비율", "start_url": "/sme/s1-blend/", "scope": "/sme/s1-blend/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

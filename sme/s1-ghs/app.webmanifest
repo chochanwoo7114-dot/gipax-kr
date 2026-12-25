@@ -1,0 +1,1 @@
+{"name": "경고 그림 고르기", "short_name": "경고 그림 고르기", "start_url": "/sme/s1-ghs/", "scope": "/sme/s1-ghs/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "시험성적서 만들기", "short_name": "시험성적서 만들기", "start_url": "/sme/s1-coa/", "scope": "/sme/s1-coa/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

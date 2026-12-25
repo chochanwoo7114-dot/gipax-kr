@@ -1,0 +1,1 @@
+{"name": "함께 두면 안 되는 것", "short_name": "함께 두면 안 되는 것", "start_url": "/sme/s1-separate/", "scope": "/sme/s1-separate/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

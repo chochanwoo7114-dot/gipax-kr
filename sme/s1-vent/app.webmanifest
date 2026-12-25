@@ -1,0 +1,1 @@
+{"name": "작업장 환기 얼마나", "short_name": "작업장 환기 얼마나", "start_url": "/sme/s1-vent/", "scope": "/sme/s1-vent/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

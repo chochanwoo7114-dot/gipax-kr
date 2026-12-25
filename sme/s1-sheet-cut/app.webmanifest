@@ -1,0 +1,1 @@
+{"name": "판 한 장에 몇 벌", "short_name": "판 한 장에 몇 벌", "start_url": "/sme/s1-sheet-cut/", "scope": "/sme/s1-sheet-cut/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

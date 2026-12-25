@@ -1,0 +1,1 @@
+{"name": "원료값 바뀌면 단가 얼마", "short_name": "원료값 바뀌면 단가 얼", "start_url": "/sme/s1-resin-price/", "scope": "/sme/s1-resin-price/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

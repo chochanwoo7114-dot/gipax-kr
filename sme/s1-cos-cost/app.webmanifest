@@ -1,0 +1,1 @@
+{"name": "화장품 한 병 원가", "short_name": "화장품 한 병 원가", "start_url": "/sme/s1-cos-cost/", "scope": "/sme/s1-cos-cost/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

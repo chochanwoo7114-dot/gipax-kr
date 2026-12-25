@@ -1,0 +1,1 @@
+{"name": "알약 무게 고른가", "short_name": "알약 무게 고른가", "start_url": "/sme/s1-tab-weight/", "scope": "/sme/s1-tab-weight/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

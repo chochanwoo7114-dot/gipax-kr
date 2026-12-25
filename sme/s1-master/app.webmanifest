@@ -1,0 +1,1 @@
+{"name": "색소 얼마나 넣을까", "short_name": "색소 얼마나 넣을까", "start_url": "/sme/s1-master/", "scope": "/sme/s1-master/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

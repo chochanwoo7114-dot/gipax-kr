@@ -1,0 +1,1 @@
+{"name": "한 번에 쏘는 무게", "short_name": "한 번에 쏘는 무게", "start_url": "/sme/s1-shot/", "scope": "/sme/s1-shot/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

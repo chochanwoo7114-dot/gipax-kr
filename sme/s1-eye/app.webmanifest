@@ -1,0 +1,1 @@
+{"name": "눈 씻는 곳 거리", "short_name": "눈 씻는 곳 거리", "start_url": "/sme/s1-eye/", "scope": "/sme/s1-eye/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

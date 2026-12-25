@@ -1,0 +1,1 @@
+{"name": "용기 새는지 시험", "short_name": "용기 새는지 시험", "start_url": "/sme/s1-leak/", "scope": "/sme/s1-leak/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

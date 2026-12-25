@@ -1,0 +1,1 @@
+{"name": "색 바꿀 때 버리는 값", "short_name": "색 바꿀 때 버리는 값", "start_url": "/sme/s1-change/", "scope": "/sme/s1-change/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "함량 맞춰 더 넣기", "short_name": "함량 맞춰 더 넣기", "start_url": "/sme/s1-potency/", "scope": "/sme/s1-potency/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

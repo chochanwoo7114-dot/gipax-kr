@@ -1,0 +1,1 @@
+{"name": "뜨거운 재료 조심", "short_name": "뜨거운 재료 조심", "start_url": "/sme/s1-burn/", "scope": "/sme/s1-burn/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

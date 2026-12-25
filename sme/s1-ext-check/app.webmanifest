@@ -1,0 +1,1 @@
+{"name": "압출 줄 멈추기 전후", "short_name": "압출 줄 멈추기 전후", "start_url": "/sme/s1-ext-check/", "scope": "/sme/s1-ext-check/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

@@ -1,0 +1,1 @@
+{"name": "청정실 바람 횟수", "short_name": "청정실 바람 횟수", "start_url": "/sme/s1-clean-room/", "scope": "/sme/s1-clean-room/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

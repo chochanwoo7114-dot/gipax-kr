@@ -1,0 +1,1 @@
+{"name": "원료 받을 때 확인", "short_name": "원료 받을 때 확인", "start_url": "/sme/s1-resin-in/", "scope": "/sme/s1-resin-in/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

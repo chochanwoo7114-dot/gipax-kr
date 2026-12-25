@@ -1,0 +1,1 @@
+{"name": "용량이 모자라지 않나", "short_name": "용량이 모자라지 않나", "start_url": "/sme/s1-cos-fill/", "scope": "/sme/s1-cos-fill/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0f4f5c", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
