@@ -106,3 +106,29 @@ Letra grande y lectura en voz alta
 Solo se avisa a quien lo necesita
 Un cambio actualiza todos los avisos
 Primero se arreglan las quejas más frecuentes
+100 aplicaciones gratis
+300 aplicaciones comunes para cualquier organización
+100 aplicaciones especializadas por sector
+100 aplicaciones locales según las normas y el idioma del país
+100 aplicaciones gratis y pantalla inicial con su nombre
+Inicio más 100 aplicaciones comunes
+Inicio más 300 aplicaciones comunes
+Amplio más 100 aplicaciones especializadas de un sector
+Especial más 100 aplicaciones locales, sitio web propio y conexión con IA. {y2} desde el segundo año
+Inicio más 100 aplicaciones especializadas de este sector
+País|Inicio más 100 aplicaciones locales
+Pruebe antes de decidir
+Un día gratis
+Su organización elige una aplicación y la usa un día sin coste. Tras su solicitud le decimos por correo qué aplicaciones están abiertas y la fecha.
+30 minutos en línea|Vemos la pantalla juntos y explicamos paquetes, precios y pasos. Díganos qué día le viene bien.
+Solicitar
+Un día gratis
+30 minutos en línea
+{n} zonas
+Las grandes ciudades se dividen en distritos. Elija su zona y preparamos la pantalla con ese nombre.
+Zona
+Dentro de las grandes ciudades
+Provincias y estados
+Ciudades
+La parte de la sede central se calcula sobre el precio de lista, no sobre un precio rebajado.
+Diez paquetes

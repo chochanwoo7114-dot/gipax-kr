@@ -106,3 +106,29 @@ Ada huruf besar dan pembacaan suara
 Hanya yang perlu yang diberi tahu
 Sekali ubah, semua pengumuman berubah
 Keluhan terbanyak diperbaiki lebih dulu
+100 aplikasi gratis
+300 aplikasi umum untuk semua lembaga
+100 aplikasi khusus untuk tiap bidang
+100 aplikasi lokal sesuai aturan dan bahasa di Indonesia
+100 aplikasi gratis dan layar awal dengan nama lembaga Anda
+Paket Mulai ditambah 100 aplikasi umum
+Paket Mulai ditambah 300 aplikasi umum
+Paket Luas ditambah 100 aplikasi khusus satu bidang
+Paket Khusus ditambah 100 aplikasi lokal, situs web sendiri, dan sambungan AI. {y2} mulai tahun kedua
+Paket Mulai ditambah 100 aplikasi khusus bidang ini
+Lokal|Paket Mulai ditambah 100 aplikasi lokal
+Coba dulu, baru putuskan
+Satu hari gratis
+Lembaga Anda memilih satu aplikasi dan memakainya sehari tanpa biaya. Setelah Anda meminta, kami mengirim email tentang aplikasi yang sudah dibuka dan tanggalnya.
+30 menit daring|Kita melihat layar bersama dan membahas paket, harga, dan langkahnya. Beri tahu hari yang cocok.
+Ajukan
+Satu hari gratis
+30 menit daring
+{n} wilayah
+Kota besar dibagi ke wilayah yang lebih kecil. Pilih wilayah Anda, lalu kami menyiapkan layar dengan nama itu.
+Wilayah
+Di dalam kota besar
+Provinsi
+Kota
+Bagian kantor pusat dihitung dari harga resmi, bukan dari harga diskon.
+Sepuluh paket

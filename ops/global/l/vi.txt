@@ -106,3 +106,29 @@ Có chữ lớn và đọc thành tiếng
 Chỉ báo cho người cần biết
 Sửa một lần, mọi thông báo đều đổi
 Vấn đề nhiều người nêu được sửa trước
+100 ứng dụng miễn phí
+300 ứng dụng chung cho mọi đơn vị
+100 ứng dụng chuyên ngành cho mỗi lĩnh vực
+100 ứng dụng địa phương theo quy định và ngôn ngữ trong nước
+100 ứng dụng miễn phí và màn hình đầu có tên đơn vị
+Gói Khởi đầu thêm 100 ứng dụng chung
+Gói Khởi đầu thêm 300 ứng dụng chung
+Gói Mở rộng thêm 100 ứng dụng chuyên ngành của một lĩnh vực
+Gói Chuyên ngành thêm 100 ứng dụng địa phương, trang web riêng và kết nối AI. Từ năm thứ hai {y2}
+Gói Khởi đầu thêm 100 ứng dụng chuyên ngành của lĩnh vực này
+Trong nước|Gói Khởi đầu thêm 100 ứng dụng địa phương
+Dùng thử rồi hãy quyết định
+Một ngày miễn phí
+Đơn vị chọn một ứng dụng và dùng một ngày không mất tiền. Sau khi nhận yêu cầu, chúng tôi gửi email cho biết ứng dụng đang mở và ngày dùng.
+30 phút trực tuyến|Chúng tôi cùng xem màn hình và giải thích gói, giá và các bước. Hãy cho biết ngày phù hợp.
+Đăng ký
+Một ngày miễn phí
+30 phút trực tuyến
+{n} khu vực
+Hãy chọn khu vực khi gửi câu hỏi, chúng tôi sẽ chuẩn bị màn hình mang tên khu vực đó.
+Khu vực
+Trong thành phố lớn
+Tỉnh và thành phố trực thuộc trung ương
+Khu vực đô thị
+Phần của trụ sở được tính theo giá niêm yết, không theo giá đã giảm.
+Mười gói

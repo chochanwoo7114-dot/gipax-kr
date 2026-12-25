@@ -106,3 +106,29 @@ Testo grande e lettura ad alta voce
 Si avvisa solo chi ne ha bisogno
 Una modifica aggiorna tutti gli avvisi
 I problemi più frequenti si risolvono per primi
+100 app gratuite
+300 app comuni per ogni ente
+100 app specialistiche per ogni settore
+100 app locali per le regole e la lingua del Paese
+100 app gratuite e schermata iniziale con il suo nome
+Avvio più 100 app comuni
+Avvio più 300 app comuni
+Ampio più 100 app specialistiche di un settore
+Specialistico più 100 app locali, sito web dedicato e collegamento all’IA. {y2} dal secondo anno
+Avvio più 100 app specialistiche di questo settore
+Paese|Avvio più 100 app locali
+Provi prima di decidere
+Un giorno gratis
+Il suo ente sceglie un’app e la usa per un giorno senza costi. Dopo la richiesta le scriviamo quali app sono disponibili e la data.
+30 minuti online|Guardiamo insieme lo schermo e spieghiamo pacchetti, prezzi e passaggi. Ci indichi il giorno che preferisce.
+Fare richiesta
+Un giorno gratis
+30 minuti online
+{n} zone
+Le grandi città sono divise in municipi. Scelga la sua zona e prepariamo la schermata con quel nome.
+Zona
+Dentro le grandi città
+Regioni e cantoni
+Città
+La quota della sede centrale si calcola sul prezzo di listino, non sul prezzo scontato.
+Dieci pacchetti

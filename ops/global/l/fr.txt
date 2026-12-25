@@ -106,3 +106,29 @@ Grands caractères et lecture à voix haute
 Seules les personnes concernées sont prévenues
 Une correction met à jour tous les avis
 Les plaintes fréquentes sont traitées d’abord
+100 applis gratuites
+300 applis communes pour tout organisme
+100 applis spécialisées par secteur
+100 applis locales adaptées aux règles et à la langue du pays
+100 applis gratuites et un écran d’accueil à votre nom
+Départ plus 100 applis communes
+Départ plus 300 applis communes
+Large plus 100 applis spécialisées pour un secteur
+Spécialisée plus 100 applis locales, votre site web et l’assistance IA. {y2} dès la deuxième année
+Départ plus 100 applis spécialisées pour ce secteur
+Pays|Départ plus 100 applis locales
+Essayez avant de décider
+Une journée gratuite
+Votre organisme choisit une appli et l’utilise une journée sans frais. Après votre demande, nous vous indiquons par e-mail les applis disponibles et la date.
+Présentation en ligne de 30 minutes|Nous regardons l’écran ensemble et expliquons les offres, les prix et les étapes. Indiquez le jour qui vous convient.
+Faire la demande
+Une journée gratuite
+Présentation en ligne de 30 minutes
+{n} zones
+Les grandes villes sont divisées en arrondissements ou quartiers. Choisissez votre zone et nous préparons l’écran à son nom.
+Zone
+Dans les grandes villes
+Régions et cantons
+Villes
+La part du siège est calculée sur le prix catalogue, et non sur un prix remisé.
+Dix offres
