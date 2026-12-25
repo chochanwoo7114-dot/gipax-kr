@@ -16,14 +16,14 @@ def rate(c):
 fee=lambda c:W['cof'].get(c) or W['fee']  # 나라별 구축비 [처음, 그다음]. cof 에 없으면 공통값
 dn=lambda c:round(fee(c)[1]*W['dn']/100/10000)*10000  # 그다음 구축비 가운데 계약할 때 내는 돈
 def check():
-    assert set(W)=={'v','pk','pk2','y2','app','fee','quota','share','co','sold','cof','free','dn'} and not set(W['co'])-{x[0] for x in C};z=[rate(x[0]) for x in C]
+    assert set(W)=={'v','pk','pk2','y2','app','fee','quota','share','co','sold','cof','free','dn','mo'} and not set(W['co'])-{x[0] for x in C};z=[rate(x[0]) for x in C]
     for r in z:assert len(r['pk'])==5 and r['pk']==sorted(set(r['pk'])) and r['pk'][0]>=100000 and r['pk'][4]<=1e9 and r['pk'][0]<=r['y2']<=r['pk'][4] and 0<r['app'][0]<=r['app'][1]<r['pk'][0] and len(r['pk2'])==5 and all(r['pk'][0]<x<r['pk'][4] for x in r['pk2']),r
-    assert all(len(f)==2 and 0<f[0]<=f[1] for f in W['cof'].values()) and set(W['cof'])<={x[0] for x in C} and 0<W['free']<100-W['share'][0] and 0<W['dn']<100
+    assert all(len(f)==2 and 0<f[0]<=f[1] for f in W['cof'].values()) and set(W['cof'])<={x[0] for x in C} and 0<W['free']<100-W['share'][0] and 0<W['dn']<100 and 1<=W['mo']<=60
     assert all(0<=x<=100 for x in W['share']) and 0<W['fee'][0]<=W['fee'][1] and 0<W['quota'][0]<W['quota'][1]
 check();krw=lambda n:f'KRW {n:,}'
 def fill(x,c):
-    f=dict(f1=krw(fee(c)[0]),f2=krw(fee(c)[1]),f3=krw(dn(c)),f4=krw(fee(c)[1]-dn(c)),g1=W['free'],s1=W['share'][0],s2=W['share'][1],q1=W['quota'][0],q2=W['quota'][1],q3=W['quota'][0]+1,y2=krw(rate(c)['y2']))
-    return re.sub(r'\{(f1|f2|f3|f4|g1|s1|s2|q1|q2|q3|y2)\}',lambda m:str(f[m[1]]),x) if isinstance(x,str) else type(x)(fill(y,c) for y in x)
+    f=dict(f1=krw(fee(c)[0]),f2=krw(fee(c)[1]),f3=krw(dn(c)),f4=krw(fee(c)[1]-dn(c)),g1=W['free'],mo=W['mo'],s1=W['share'][0],s2=W['share'][1],q1=W['quota'][0],q2=W['quota'][1],q3=W['quota'][0]+1,y2=krw(rate(c)['y2']))
+    return re.sub(r'\{(f1|f2|f3|f4|g1|mo|s1|s2|q1|q2|q3|y2)\}',lambda m:str(f[m[1]]),x) if isinstance(x,str) else type(x)(fill(y,c) for y in x)
 K2='s2 s3 s4 s4b p1 p2 p3 p4 p5 pks pkc tr tr1 td tr2 trb fk3 fk4 rg rgn rg0 rk0 rk1 rk2 sb pkt r7 r8 r0 ff ffd f1r f2r f3r f4r f5r ffb fk5 ref'.split()
 REG=json.load(open(O+'reg.json'))
 KEY='h1 sub b1 b2 live la lw set s1 s2 s3 s4 s5 setn sec apt ap1 ap2 pk pkn cs csn nt r1 r2 r2b r3 r4 r5 r6 w1 w2 no close today f fk fk1 fk2 fo fn fe fs ft fc fb ok ng fv fx fo2 ms mb'.split()
@@ -69,7 +69,7 @@ def page(c,ko,nm,p,l,ls):
 <dialog id="dg" class="nt" aria-labelledby="dh"><div class="in"><h2 id="dh" tabindex="-1">{t['nt']}</h2><p><strong>{e(nm)}</strong></p>{note if no else f'<p class="st">{t["w1"]}</p>{terms(T[l],c)}<p class="sm">{t["w2"]}</p>'}</div><div class="f"><button class="btn" id="go">{t['fk2'] if no else t['fk1']}</button><button class="btn l" id="cl">{t['close']}</button><button class="btn l" id="td">{t['today']}</button></div></dialog>
 <script id="d" type="application/json">{json.dumps(js,ensure_ascii=False).replace('<','\\u003c')}</script><script src="/global/g.js?v=3" defer></script>{BUG}</body></html>'''
 mw=lambda i:(lambda a:f'{a[0]:,}만 원' if a[0]==a[-1] else f'나라에 따라 {a[0]:,}만~{a[-1]:,}만 원')(sorted(fee(c[0])[i]//10000 for c in C if c[0] not in NO))
-HF=f'나라마다 처음 {W["quota"][0]}곳은 구축비가 {mw(0)}이고 그다음은 {mw(1)}입니다. 그다음부터는 계약할 때 {W["dn"]}%를 내고 나머지는 판매 대금에서 나눠 냅니다.'
+HF=f'나라마다 처음 {W["quota"][0]}곳은 구축비가 {mw(0)}이고 그다음은 {mw(1)}입니다. 그다음부터는 계약할 때 {W["dn"]}%를 내고 나머지는 {W["mo"]}개월 안에 판매 대금에서 나눠 냅니다.'
 G=R+'/global/';os.makedirs(G,exist_ok=True)
 for f in('style.css','g.js','sales.js'):open(G+f,'w').write(open(O+f).read())
 U=['/global/']

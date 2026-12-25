@@ -23,7 +23,7 @@ Das sind 30 Änderungen, die wir anstreben. Es sind keine Ergebnisse echter Einr
 Bedingungen für Vertriebspartner
 Kaution|Keine
 Kosten, erste {q1} Partner|{f1} für System und Website, ohne Steuer. {s1} % der Verkaufserlöse gehen an die Zentrale
-Kosten, ab Partner {q3}|{f2} für die gleiche Leistung: {f3} bei Vertragsabschluss, die übrigen {f4} in Teilen aus den Verkaufserlösen. {s2} % der Verkaufserlöse gehen an die Zentrale
+Kosten, ab Partner {q3}|{f2} für die gleiche Leistung: {f3} bei Vertragsabschluss, die übrigen {f4} innerhalb von {mo} Monaten in Teilen aus den Verkaufserlösen, ein Rest ist dann sofort fällig. {s2} % der Verkaufserlöse gehen an die Zentrale
 Plätze|Bis zu {q2} je Land, in der Reihenfolge der Vertragsabschlüsse
 Sie erhalten|Website für einen Bereich, Vertriebssystem, Schulung und 12 Monate Korrekturen
 Ihre Aufgabe|Einrichtungen informieren, bei Angebot und Vertrag helfen, erste Anfragen annehmen

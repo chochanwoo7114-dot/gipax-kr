@@ -23,7 +23,7 @@ Sono 30 cambiamenti a cui puntiamo. Non sono risultati di enti reali.
 Condizioni per i partner di vendita
 Cauzione|Nessuna
 Costo, primi {q1} partner|{f1} per sistema e sito, tasse escluse. Il {s1}% del ricavato delle vendite va alla sede centrale
-Costo, dal partner {q3}|{f2} per lo stesso lavoro: {f3} alla firma, i restanti {f4} a rate dal ricavato delle vendite. Il {s2}% del ricavato delle vendite va alla sede centrale
+Costo, dal partner {q3}|{f2} per lo stesso lavoro: {f3} alla firma, i restanti {f4} entro {mo} mesi, a rate dal ricavato delle vendite, con saldo a quella data. Il {s2}% del ricavato delle vendite va alla sede centrale
 Posti|Fino a {q2} per Paese, in ordine di firma del contratto
 Lei riceve|Sito di un settore, sistema di vendita, formazione e 12 mesi di correzioni
 Il suo compito|Informare gli enti, aiutare con preventivi e contratti, ricevere le prime richieste

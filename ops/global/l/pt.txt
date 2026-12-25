@@ -23,7 +23,7 @@ São 30 mudanças que buscamos. Não são resultados de organizações reais.
 Condições para parceiros de venda
 Caução|Nenhuma
 Custo, primeiros {q1} parceiros|{f1} pelo sistema e site, impostos à parte. {s1}% do valor das vendas vai para a sede
-Custo, a partir do parceiro {q3}|{f2} pelo mesmo trabalho: {f3} na assinatura e os {f4} restantes em partes, com o dinheiro das vendas. {s2}% do valor das vendas vai para a sede
+Custo, a partir do parceiro {q3}|{f2} pelo mesmo trabalho: {f3} na assinatura e os {f4} restantes em até {mo} meses, em partes e com o dinheiro das vendas; o que sobrar é pago nessa data. {s2}% do valor das vendas vai para a sede
 Vagas|Até {q2} por país, na ordem de assinatura do contrato
 Você recebe|Site de um setor, sistema de vendas, treinamento e 12 meses de correções
 Sua tarefa|Informar organizações, ajudar com orçamentos e contratos, receber os primeiros contatos

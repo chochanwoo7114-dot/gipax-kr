@@ -23,7 +23,7 @@ Son 30 cambios que buscamos. No son resultados de organizaciones reales.
 Condiciones para socios de venta
 Fianza|Ninguna
 Coste, primeros {q1} socios|{f1} por el sistema y el sitio web, impuestos aparte. El {s1}% del dinero de las ventas va a la sede central
-Coste, desde el socio {q3}|{f2} por el mismo trabajo: {f3} al firmar y los {f4} restantes por partes, con el dinero de las ventas. El {s2}% del dinero de las ventas va a la sede central
+Coste, desde el socio {q3}|{f2} por el mismo trabajo: {f3} al firmar y los {f4} restantes en {mo} meses, por partes y con el dinero de las ventas; lo que quede se paga en esa fecha. El {s2}% del dinero de las ventas va a la sede central
 Plazas|Hasta {q2} por país, por orden de firma del contrato
 Usted recibe|Sitio web de un sector, sistema de ventas, formación y 12 meses de correcciones
 Su tarea|Informar a organizaciones, ayudar con presupuestos y contratos, atender las primeras consultas

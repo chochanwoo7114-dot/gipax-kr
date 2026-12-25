@@ -23,7 +23,7 @@ Voici 30 changements que nous visons. Ce ne sont pas des résultats d’organism
 Conditions des partenaires commerciaux
 Dépôt de garantie|Aucun
 Coût, {q1} premiers partenaires|{f1} pour le système et le site, hors taxes. {s1} % du produit des ventes est versé au siège
-Coût, à partir du {q3}e|{f2} pour la même prestation : {f3} à la signature, puis {f4} en plusieurs fois sur le produit des ventes. {s2} % du produit des ventes est versé au siège
+Coût, à partir du {q3}e|{f2} pour la même prestation : {f3} à la signature, puis {f4} sous {mo} mois, en plusieurs fois sur le produit des ventes, le solde étant dû à cette date. {s2} % du produit des ventes est versé au siège
 Places|Jusqu’à {q2} par pays, dans l’ordre de signature des contrats
 Vous recevez|Un site pour un secteur, un système de vente, une formation et 12 mois de corrections
 Votre rôle|Informer les organismes, aider aux devis et contrats, recevoir les premières demandes

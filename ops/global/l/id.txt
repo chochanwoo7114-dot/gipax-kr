@@ -23,7 +23,7 @@ Ini 30 perubahan yang kami tuju, bukan hasil dari lembaga nyata.
 Syarat mitra penjualan setempat
 Uang jaminan|Tidak ada
 Biaya, {q1} mitra pertama|{f1} untuk membangun sistem dan situs web, belum termasuk pajak. {s1}% hasil penjualan disetor ke kantor pusat
-Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama: {f3} saat tanda tangan kontrak, sisa {f4} dibayar bertahap dari hasil penjualan. {s2}% hasil penjualan disetor ke kantor pusat
+Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama: {f3} saat tanda tangan kontrak, sisa {f4} dibayar bertahap dari hasil penjualan dalam {mo} bulan, dan kekurangannya dilunasi pada saat itu. {s2}% hasil penjualan disetor ke kantor pusat
 Jumlah|Paling banyak {q2} mitra per negara, menurut urutan tanda tangan kontrak
 Anda menerima|Situs web satu bidang, sistem penjualan, pelatihan, dan perbaikan selama 12 bulan
 Tugas Anda|Memperkenalkan ke lembaga setempat, membantu penawaran dan kontrak, menerima pertanyaan pertama

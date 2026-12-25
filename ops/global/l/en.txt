@@ -23,7 +23,7 @@ These are 30 changes we aim for. They are not results from real organisations.
 Local sales partner terms
 Deposit|None
 Fee, first {q1} partners|{f1} for building the system and website, tax not included. {s1}% of sales proceeds go to head office
-Fee, from partner {q3}|{f2} for the same work: {f3} at signing, and the remaining {f4} in parts out of sales proceeds. {s2}% of sales proceeds go to head office
+Fee, from partner {q3}|{f2} for the same work: {f3} at signing, and the remaining {f4} within {mo} months in parts out of sales proceeds, with any balance due at that point. {s2}% of sales proceeds go to head office
 Places|Up to {q2} per country, in the order contracts are signed
 You get|A website for one sector, a sales system, training and 12 months of fixes
 You do|Tell local organisations, help with quotes and contracts, take first enquiries
