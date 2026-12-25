@@ -23,7 +23,7 @@ Das sind 30 Änderungen, die wir anstreben. Es sind keine Ergebnisse echter Einr
 Bedingungen für Vertriebspartner
 Kaution|Keine
 Kosten, erste {q1} Partner|{f1} für System und Website, ohne Steuer. {s1} % der Verkaufserlöse gehen an die Zentrale
-Kosten, ab Partner {q3}|{f2} für die gleiche Leistung. {s2} % der Verkaufserlöse gehen an die Zentrale
+Kosten, ab Partner {q3}|{f2} für die gleiche Leistung: {f3} bei Vertragsabschluss, die übrigen {f4} in Teilen aus den Verkaufserlösen. {s2} % der Verkaufserlöse gehen an die Zentrale
 Plätze|Bis zu {q2} je Land, in der Reihenfolge der Vertragsabschlüsse
 Sie erhalten|Website für einen Bereich, Vertriebssystem, Schulung und 12 Monate Korrekturen
 Ihre Aufgabe|Einrichtungen informieren, bei Angebot und Vertrag helfen, erste Anfragen annehmen
@@ -132,3 +132,16 @@ Länder und Kantone
 Städte
 Der Anteil der Zentrale wird vom Listenpreis berechnet, nicht vom Rabattpreis.
 Zehn Pakete
+Gebiet|Je Region und Bereich gibt es nur einen Aufbaupartner
+Vertrag ab Partner {q3}|Erst wenn die Apps für dieses Land offen sind und alle ersten {q1} Partner einen Verkauf verzeichnet haben
+Ohne Kosten beginnen|Sie können ohne Aufbaukosten mit Empfehlungen beginnen. Ihre Provision beträgt {g1} % des vom Kunden gezahlten Betrags
+Kostenlos als Empfehlungspartner beginnen
+Wir erstellen keine eigene Website. Sie stellen Einrichtungen diese Seite mit Ihrer Nummer vor. Sie müssen kein Aufbaupartner werden.
+Kosten|Keine. Website und Verkaufssystem sind nicht enthalten
+Sie erhalten|Einen Empfehlungslink mit Ihrer Nummer, eine Produktübersicht in der Landessprache und 30 Minuten Online-Vorstellung
+Ihre Aufgabe|Einrichtungen ansprechen. Angebot, Vertrag und Zahlung übernimmt die Zentrale
+Provision|{g1} % des vom Kunden gezahlten Betrags ohne Steuer, nach Zahlungseingang bei der Zentrale. Für das Anwerben anderer Partner gibt es kein Geld
+Gebiet|Kein Gebietsschutz. Bitte nicht für einen Bereich in einer Region werben, die ein Aufbaupartner betreut
+Als kostenloser Empfehlungspartner melden
+Interesse als kostenloser Empfehlungspartner
+Partner {n} hat Sie empfohlen. Bei einem Vertrag erhält dieser Partner eine Provision. Ihr Preis bleibt gleich.

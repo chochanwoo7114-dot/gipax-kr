@@ -23,7 +23,7 @@ Công việc thay đổi như thế này
 Điều kiện đối tác bán hàng tại địa phương
 Tiền đặt cọc|Không có
 Chi phí, {q1} đối tác đầu tiên|{f1} để xây dựng hệ thống và trang web, chưa gồm thuế. {s1}% tiền bán hàng chuyển về trụ sở
-Chi phí, từ đối tác thứ {q3}|{f2} cho cùng công việc. {s2}% tiền bán hàng chuyển về trụ sở
+Chi phí, từ đối tác thứ {q3}|{f2} cho cùng công việc: trả {f3} khi ký hợp đồng, {f4} còn lại trả dần từ tiền bán hàng. {s2}% tiền bán hàng chuyển về trụ sở
 Số lượng|Tối đa {q2} đối tác mỗi nước, theo thứ tự ký hợp đồng
 Bạn nhận được|Trang web một lĩnh vực, hệ thống bán hàng, đào tạo và 12 tháng sửa lỗi
 Việc của bạn|Giới thiệu với đơn vị địa phương, hỗ trợ báo giá và hợp đồng, nhận câu hỏi đầu tiên
@@ -132,3 +132,16 @@ Tỉnh và thành phố trực thuộc trung ương
 Khu vực đô thị
 Phần của trụ sở được tính theo giá niêm yết, không theo giá đã giảm.
 Mười gói
+Khu vực|Mỗi khu vực chỉ có một đối tác xây dựng cho mỗi lĩnh vực
+Ký từ đối tác thứ {q3}|Sau khi ứng dụng của nước này đã mở và cả {q1} đối tác đầu tiên đều có ghi nhận bán hàng
+Bắt đầu không mất phí|Bạn có thể bắt đầu bằng việc giới thiệu, không mất phí xây dựng. Hoa hồng là {g1}% số tiền khách hàng trả
+Bắt đầu miễn phí với vai trò đối tác giới thiệu
+Chúng tôi không làm trang web riêng. Bạn giới thiệu chính trang này, có gắn mã số của bạn, cho các cơ quan. Bạn không bắt buộc phải trở thành đối tác xây dựng.
+Chi phí|Không có. Không bao gồm trang web và hệ thống bán hàng
+Bạn nhận được|Đường dẫn giới thiệu có mã số của bạn, tài liệu sản phẩm bằng tiếng địa phương và 30 phút giới thiệu trực tuyến
+Việc cần làm|Giới thiệu với các cơ quan. Trụ sở lo báo giá, hợp đồng và thanh toán
+Hoa hồng|{g1}% số tiền khách hàng trả, chưa gồm thuế, trả sau khi trụ sở nhận được tiền. Không trả tiền cho việc tuyển thêm đối tác
+Khu vực|Không có khu vực độc quyền. Không quảng bá lĩnh vực đã có đối tác xây dựng phụ trách trong khu vực đó
+Đăng ký làm đối tác miễn phí
+Quan tâm làm đối tác giới thiệu miễn phí
+Bạn được đối tác {n} giới thiệu. Nếu bạn ký hợp đồng, đối tác này nhận hoa hồng. Giá của bạn không thay đổi.

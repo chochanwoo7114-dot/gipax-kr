@@ -23,7 +23,7 @@ Ini 30 perubahan yang kami tuju, bukan hasil dari lembaga nyata.
 Syarat mitra penjualan setempat
 Uang jaminan|Tidak ada
 Biaya, {q1} mitra pertama|{f1} untuk membangun sistem dan situs web, belum termasuk pajak. {s1}% hasil penjualan disetor ke kantor pusat
-Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama. {s2}% hasil penjualan disetor ke kantor pusat
+Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama: {f3} saat tanda tangan kontrak, sisa {f4} dibayar bertahap dari hasil penjualan. {s2}% hasil penjualan disetor ke kantor pusat
 Jumlah|Paling banyak {q2} mitra per negara, menurut urutan tanda tangan kontrak
 Anda menerima|Situs web satu bidang, sistem penjualan, pelatihan, dan perbaikan selama 12 bulan
 Tugas Anda|Memperkenalkan ke lembaga setempat, membantu penawaran dan kontrak, menerima pertanyaan pertama
@@ -132,3 +132,16 @@ Provinsi
 Kota
 Bagian kantor pusat dihitung dari harga resmi, bukan dari harga diskon.
 Sepuluh paket
+Wilayah|Hanya satu mitra pembangunan per bidang di setiap wilayah
+Kontrak mulai mitra ke-{q3}|Setelah aplikasi untuk negara ini dibuka dan semua dari {q1} mitra pertama mencatat penjualan
+Mulai tanpa biaya|Anda bisa mulai dengan merekomendasikan, tanpa biaya pembangunan. Komisi Anda {g1}% dari jumlah yang dibayar pelanggan
+Mulai gratis sebagai mitra rekomendasi
+Kami tidak membuat situs web terpisah. Anda memperkenalkan halaman ini, dengan nomor Anda, kepada lembaga. Anda tidak harus menjadi mitra pembangunan.
+Biaya|Tidak ada. Situs web dan sistem penjualan tidak termasuk
+Yang Anda terima|Tautan rekomendasi dengan nomor Anda, panduan produk dalam bahasa setempat, dan penjelasan online 30 menit
+Tugas Anda|Memperkenalkan kepada lembaga. Penawaran, kontrak, dan pembayaran diurus kantor pusat
+Komisi|{g1}% dari jumlah yang dibayar pelanggan, belum termasuk pajak, dibayar setelah kantor pusat menerima uang. Tidak ada bayaran untuk merekrut mitra lain
+Wilayah|Tanpa wilayah eksklusif. Jangan mempromosikan bidang di wilayah yang sudah dipegang mitra pembangunan
+Daftar sebagai mitra gratis
+Minat menjadi mitra rekomendasi gratis
+Anda direkomendasikan oleh mitra {n}. Jika Anda menandatangani kontrak, mitra ini menerima komisi. Harga Anda tidak berubah.

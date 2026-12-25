@@ -23,7 +23,7 @@ Son 30 cambios que buscamos. No son resultados de organizaciones reales.
 Condiciones para socios de venta
 Fianza|Ninguna
 Coste, primeros {q1} socios|{f1} por el sistema y el sitio web, impuestos aparte. El {s1}% del dinero de las ventas va a la sede central
-Coste, desde el socio {q3}|{f2} por el mismo trabajo. El {s2}% del dinero de las ventas va a la sede central
+Coste, desde el socio {q3}|{f2} por el mismo trabajo: {f3} al firmar y los {f4} restantes por partes, con el dinero de las ventas. El {s2}% del dinero de las ventas va a la sede central
 Plazas|Hasta {q2} por país, por orden de firma del contrato
 Usted recibe|Sitio web de un sector, sistema de ventas, formación y 12 meses de correcciones
 Su tarea|Informar a organizaciones, ayudar con presupuestos y contratos, atender las primeras consultas
@@ -132,3 +132,16 @@ Provincias y estados
 Ciudades
 La parte de la sede central se calcula sobre el precio de lista, no sobre un precio rebajado.
 Diez paquetes
+Zona|Un solo socio constructor por sector en cada zona
+Firma desde el socio {q3}|Cuando las apps de este país estén abiertas y los primeros {q1} socios tengan todos una venta registrada
+Empezar sin pagar|Puede empezar recomendando clientes, sin coste de creación. Su comisión es el {g1}% de lo que paga el cliente
+Empiece gratis como socio de recomendación
+No creamos un sitio web aparte. Usted presenta esta página, con su número, a las instituciones. No tiene que hacerse socio constructor.
+Coste|Ninguno. No incluye sitio web ni sistema de ventas
+Recibe|Un enlace con su número, una guía de productos en el idioma local y 30 minutos de explicación en línea
+Su tarea|Presentar la oferta a las instituciones. La sede central se ocupa del presupuesto, el contrato y el cobro
+Comisión|El {g1}% de lo que paga el cliente, sin impuestos, después de que la sede central reciba el dinero. No se paga por captar a otros socios
+Zona|Sin zona exclusiva. No promocione un sector en una zona que ya lleva un socio constructor
+Registrarse como socio gratuito
+Interés en ser socio de recomendación gratuito
+Le recomendó el socio {n}. Si firma un contrato, este socio recibe una comisión. Su precio no cambia.

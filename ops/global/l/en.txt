@@ -23,7 +23,7 @@ These are 30 changes we aim for. They are not results from real organisations.
 Local sales partner terms
 Deposit|None
 Fee, first {q1} partners|{f1} for building the system and website, tax not included. {s1}% of sales proceeds go to head office
-Fee, from partner {q3}|{f2} for the same work. {s2}% of sales proceeds go to head office
+Fee, from partner {q3}|{f2} for the same work: {f3} at signing, and the remaining {f4} in parts out of sales proceeds. {s2}% of sales proceeds go to head office
 Places|Up to {q2} per country, in the order contracts are signed
 You get|A website for one sector, a sales system, training and 12 months of fixes
 You do|Tell local organisations, help with quotes and contracts, take first enquiries
@@ -132,3 +132,16 @@ States and provinces
 Cities
 Head office’s share is calculated on the list price, not on a discounted price.
 Ten packages
+Territory|Only one build partner per sector in each region
+When partner {q3} can sign|After the apps for this country are open and all of the first {q1} partners have recorded a sale
+Start without a fee|You can begin by introducing customers, with no build fee. Your commission is {g1}% of what the customer pays
+Start free as a referral partner
+We do not build a separate website. You introduce organisations with this page, marked with your own number. You do not have to become a build partner.
+Fee|None. A website and sales system are not included
+You receive|A referral link with your number, a product guide in the local language, and a 30-minute online briefing
+Your work|Introduce organisations. Head office handles quotes, contracts and payment
+Commission|{g1}% of what the customer pays, tax not included, paid after head office receives the money. Nothing is paid for recruiting other partners
+Territory|No exclusive territory. Do not promote a sector in a region already held by a build partner
+Register as a free referral partner
+Register interest as a free referral partner
+You were referred by partner {n}. If you sign a contract, this partner receives a commission. Your price stays the same.

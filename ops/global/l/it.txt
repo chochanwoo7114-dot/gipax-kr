@@ -23,7 +23,7 @@ Sono 30 cambiamenti a cui puntiamo. Non sono risultati di enti reali.
 Condizioni per i partner di vendita
 Cauzione|Nessuna
 Costo, primi {q1} partner|{f1} per sistema e sito, tasse escluse. Il {s1}% del ricavato delle vendite va alla sede centrale
-Costo, dal partner {q3}|{f2} per lo stesso lavoro. Il {s2}% del ricavato delle vendite va alla sede centrale
+Costo, dal partner {q3}|{f2} per lo stesso lavoro: {f3} alla firma, i restanti {f4} a rate dal ricavato delle vendite. Il {s2}% del ricavato delle vendite va alla sede centrale
 Posti|Fino a {q2} per Paese, in ordine di firma del contratto
 Lei riceve|Sito di un settore, sistema di vendita, formazione e 12 mesi di correzioni
 Il suo compito|Informare gli enti, aiutare con preventivi e contratti, ricevere le prime richieste
@@ -132,3 +132,16 @@ Regioni e cantoni
 Città
 La quota della sede centrale si calcola sul prezzo di listino, non sul prezzo scontato.
 Dieci pacchetti
+Zona|Un solo partner costruttore per settore in ogni zona
+Contratto dal partner {q3}|Quando le app per questo Paese sono aperte e tutti i primi {q1} partner hanno registrato una vendita
+Iniziare senza costi|Può iniziare segnalando clienti, senza costi di creazione. La provvigione è il {g1}% di quanto paga il cliente
+Iniziare gratis come partner segnalatore
+Non creiamo un sito a parte. Lei presenta agli enti questa pagina con il Suo numero. Non è necessario diventare partner costruttore.
+Costo|Nessuno. Sito e sistema di vendita non sono compresi
+Riceve|Un link con il Suo numero, una guida ai prodotti nella lingua locale e 30 minuti di presentazione online
+Il Suo compito|Presentare l’offerta agli enti. Preventivo, contratto e pagamento spettano alla sede centrale
+Provvigione|Il {g1}% di quanto paga il cliente, tasse escluse, dopo l’incasso della sede centrale. Nessun compenso per reclutare altri partner
+Zona|Nessuna esclusiva. Non promuova un settore in una zona affidata a un partner costruttore
+Registrarsi come partner gratuito
+Interesse come partner segnalatore gratuito
+Lei è stato segnalato dal partner {n}. In caso di contratto, questo partner riceve una provvigione. Il Suo prezzo non cambia.

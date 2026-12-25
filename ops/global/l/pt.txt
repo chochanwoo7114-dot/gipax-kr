@@ -23,7 +23,7 @@ São 30 mudanças que buscamos. Não são resultados de organizações reais.
 Condições para parceiros de venda
 Caução|Nenhuma
 Custo, primeiros {q1} parceiros|{f1} pelo sistema e site, impostos à parte. {s1}% do valor das vendas vai para a sede
-Custo, a partir do parceiro {q3}|{f2} pelo mesmo trabalho. {s2}% do valor das vendas vai para a sede
+Custo, a partir do parceiro {q3}|{f2} pelo mesmo trabalho: {f3} na assinatura e os {f4} restantes em partes, com o dinheiro das vendas. {s2}% do valor das vendas vai para a sede
 Vagas|Até {q2} por país, na ordem de assinatura do contrato
 Você recebe|Site de um setor, sistema de vendas, treinamento e 12 meses de correções
 Sua tarefa|Informar organizações, ajudar com orçamentos e contratos, receber os primeiros contatos
@@ -132,3 +132,16 @@ Estados
 Cidades
 A parte da sede é calculada sobre o preço de tabela, não sobre um preço com desconto.
 Dez pacotes
+Região|Só um parceiro construtor por setor em cada região
+Contrato a partir do parceiro {q3}|Quando os apps deste país estiverem abertos e todos os primeiros {q1} parceiros tiverem uma venda registrada
+Começar sem pagar|Você pode começar indicando clientes, sem custo de criação. Sua comissão é de {g1}% do valor pago pelo cliente
+Comece grátis como parceiro de indicação
+Não criamos um site separado. Você apresenta esta página, com o seu número, às instituições. Não é preciso virar parceiro construtor.
+Custo|Nenhum. Site e sistema de vendas não estão incluídos
+Você recebe|Um link com o seu número, um guia de produtos no idioma local e 30 minutos de explicação on-line
+Seu trabalho|Apresentar a oferta às instituições. Orçamento, contrato e pagamento ficam com a sede
+Comissão|{g1}% do valor pago pelo cliente, sem impostos, depois que a sede receber o dinheiro. Nada é pago por recrutar outros parceiros
+Região|Sem região exclusiva. Não promova um setor em uma região atendida por um parceiro construtor
+Registrar como parceiro grátis
+Interesse em ser parceiro de indicação grátis
+Você foi indicado pelo parceiro {n}. Se assinar um contrato, esse parceiro recebe uma comissão. O seu preço não muda.
