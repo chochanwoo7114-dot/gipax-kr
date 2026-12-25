@@ -5,7 +5,7 @@ Nessuna cauzione|Prezzi visibili prima|Durata di un anno alla volta|App acquista
 Un giorno di prova gratuita|Si decide dopo 30 minuti di presentazione online|Si apre da un link, senza installare|Si aggiunge al sito con un pulsante|Si comincia da un solo ufficio
 Meno dati riscritti|I documenti mancanti sono segnalati prima|I calcoli li fa lo schermo|I nuovi seguono i passaggi|Meno carta e stampe
 Informazioni anche fuori orario|Lettura nella propria lingua|Testo ingrandibile|Domande preparate sul telefono|Si sa prima cosa portare
-Con il nome del Suo ente|Adatto a norme e lingua locali|100 app del settore tra cui scegliere|Preparato con il nome della zona|Telefono e chat IA collegabili
+Con il nome del suo ente|Adatto a norme e lingua locali|100 app del settore tra cui scegliere|Preparato con il nome della zona|Telefono e chat IA collegabili
 100 controlli prima dell’apertura|Schermate verificate due volte al giorno|In caso di guasto si torna all’ultima versione corretta|Errori corretti durante il contratto|Domande alla sede per telefono o e-mail
 20 fastidi in meno, 20 comodità in più
 Il fastidio|Come diventa più facile
@@ -35,13 +35,13 @@ Incassare tutte le quote di sale ed eventi|Ricevere iscrizioni a corsi a pagamen
 100 modi di ampliare le entrate con 5.000 app pronte
 È un piano. Oggi non è tutto disponibile e non promettiamo guadagni. Alcune voci richiedono un’autorizzazione nel Paese.
 Accesso|Un’app per un anno|Pacchetto di settore|Accesso mensile|Accesso a semestre|Accesso per eventi|Per numero di addetti|Più sedi|Famiglia|Regalo|Versione senza pubblicità
-Per gli enti|App con il Suo nome|Sito dedicato|App di zona|Schermata per ufficio|Moduli da carta a digitale|Collegamento al sito|Dominio proprio|Pagina delle app|Pagina evento|Guida turistica
+Per gli enti|App con il suo nome|Sito dedicato|App di zona|Schermata per ufficio|Moduli da carta a digitale|Collegamento al sito|Dominio proprio|Pagina delle app|Pagina evento|Guida turistica
 Pacchetti per mestiere|Ristoranti|Parrucchieri|Cantieri|Fabbriche|Aziende agricole|Alloggi|Trasporti|Negozi online|Scuole private|Gestione immobili
 Servizi IA|Telefono IA|Chat IA|Riassunti|Verbali|Aiuto interpretariato|Testi semplificati|Lettura di carte da foto|Smistamento richieste|Automazione|Guida vocale
 Formazione|Corso online|Formazione in sede|Lezione sull’IA|Basi digitali|Manuali ed e-book|Corso per formatori|Corso con attestato|Doposcuola|Corsi di mestiere|Abbonamento video
 Gestione affidata|Cura mensile|Aggiornamento testi|Inserimento dati|Traduzione e revisione|Controllo schermate|Controllo accessibilità|Controllo sicurezza|Risposte ai clienti|Notiziari|Rapporti statistici
 Collegamenti|Quote su prenotazioni|Quote su ordini|Acquisti di gruppo|Mercato locale|Contatto con esperti|Annunci di lavoro|Noleggio attrezzature|Consegne|Biglietti eventi|Mercato dell’usato
-Pubblicità e alleanze|Spazi per negozi|Sponsor di settore|Buoni partner|Progetti con associazioni|Operatori telefonici|Informazioni bancarie|Forniture per ufficio|Libri e media|App con marchi|Stand condivisi
+Pubblicità e alleanze|Spazi per negozi|Sponsor di settore|Buoni sconto dei partner|Progetti con associazioni|Operatori telefonici|Informazioni bancarie|Forniture per ufficio|Libri e media|App con marchi|Stand condivisi
 Dati e strumenti|Statistiche senza nomi|Rapporti sui problemi locali|Rapporti di settore|Sondaggi|Raccolte di moduli|Licenze di calcolatori|Licenze API|Schermate modello|Invio messaggi|Spazio in più
-Altri Paesi|Licenza per Paese|Partner costruttori|Partner gratuiti|Fornitura a marchio Suo|Gare pubbliche|Paesi vicini|Pacchetto per migranti|Pacchetto per turisti|Associazioni coreane all’estero|App di scambio
+Altri Paesi|Licenza per Paese|Partner di realizzazione|Partner gratuiti|Fornitura a marchio suo|Gare pubbliche|Paesi vicini|Pacchetto per migranti|Pacchetto per turisti|Associazioni coreane all’estero|App di scambio
 Proposta per i partner di vendita locali

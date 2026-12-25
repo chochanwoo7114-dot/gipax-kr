@@ -5,7 +5,7 @@ Sem caução|Preços visíveis antes|Prazo de um ano por vez|Apps avulsos, um a 
 Um dia de teste grátis|Decida após 30 minutos de explicação on-line|Abre por um link, sem instalar|Entra no seu site como um botão|Comece em um só departamento
 Menos dados repetidos|Avisa antes quais papéis faltam|A tela faz as contas|Funcionários novos seguem os passos|Menos papel e impressão
 Informação fora do horário|Leitura no próprio idioma|Letra maior|Pedidos preparados em um celular|Todos sabem o que levar
-Com o nome da sua instituição|Adaptado às regras e ao idioma local|100 apps do seu setor para escolher|Preparado com o nome da sua região|Telefone e chat com IA opcionais
+Com o nome da sua organização|Adaptado às regras e ao idioma local|100 apps do seu setor para escolher|Preparado com o nome da sua região|Telefone e chat com IA opcionais
 100 verificações antes de abrir|Telas verificadas duas vezes por dia|Em caso de falha, volta à última tela correta|Erros corrigidos durante o contrato|Dúvidas à sede por telefone ou e-mail
 20 incômodos a menos, 20 facilidades a mais
 O incômodo|Como fica mais fácil
@@ -43,5 +43,5 @@ Gestão contratada|Cuidado mensal|Troca de textos|Entrada de dados|Tradução e 
 Intermediação|Taxa por reserva|Taxa por pedido|Compra em grupo|Mercado local|Contato com especialistas|Avisos de emprego|Aluguel de equipamentos|Entregas|Ingressos de eventos|Mercado de usados
 Anúncios e alianças|Espaços para lojas|Patrocínio por setor|Cupons de parceiros|Projetos com associações|Operadoras de telefonia|Informação bancária|Material de escritório|Livros e mídia|Apps com marcas|Estandes em feiras
 Dados e ferramentas|Estatísticas sem nomes|Relatórios de problemas locais|Relatórios por ramo|Pesquisas|Coleções de formulários|Licenças de calculadoras|Licenças de API|Telas modelo|Envio de avisos|Mais espaço
-Outros países|Licença por país|Parceiros construtores|Parceiros grátis|Fornecimento com sua marca|Licitações públicas|Países vizinhos|Pacote para migrantes|Pacote para turistas|Associações coreanas no exterior|Apps de intercâmbio
+Outros países|Licença por país|Parceiros implementadores|Parceiros grátis|Fornecimento com sua marca|Licitações públicas|Países vizinhos|Pacote para migrantes|Pacote para turistas|Associações coreanas no exterior|Apps de intercâmbio
 Proposta para parceiros de venda locais

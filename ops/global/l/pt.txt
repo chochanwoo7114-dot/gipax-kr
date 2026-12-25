@@ -13,9 +13,9 @@ Um site feito para o setor
 Ligação com telefone e chat de IA
 Criamos os apps por etapas depois do contrato e abrimos só os que passam em 100 verificações. Hoje nem tudo está pronto.
 14 setores
-Escolher aplicativos avulsos
-Um aplicativo do dia a dia|Dinheiro, equipe, contratos ou estoque, para qualquer organização
-Um aplicativo especializado|Feito para o trabalho de um setor
+Escolher apps avulsos
+Um app do dia a dia|Dinheiro, equipe, contratos ou estoque, para qualquer organização
+Um app especializado|Feito para o trabalho de um setor
 Cinco pacotes
 Preço por organização e por ano, sem impostos. São preços previstos. O orçamento escrito define o preço final.
 Como o trabalho muda
@@ -106,20 +106,20 @@ Letras grandes e leitura em voz alta
 Só quem precisa recebe o aviso
 Uma mudança atualiza todos os avisos
 As queixas mais comuns são resolvidas primeiro
-100 aplicativos grátis
-300 aplicativos comuns para qualquer organização
-100 aplicativos especializados por setor
-100 aplicativos locais para as regras e a língua do país
-100 aplicativos grátis e tela inicial com o seu nome
-Início mais 100 aplicativos comuns
-Início mais 300 aplicativos comuns
-Amplo mais 100 aplicativos especializados de um setor
-Especial mais 100 aplicativos locais, site próprio e ligação com IA. {y2} a partir do segundo ano
-Início mais 100 aplicativos especializados deste setor
-País|Início mais 100 aplicativos locais
+100 apps grátis
+300 apps comuns para qualquer organização
+100 apps especializados por setor
+100 apps locais para as regras e a língua do país
+100 apps grátis e tela inicial com o seu nome
+Início mais 100 apps comuns
+Início mais 300 apps comuns
+Amplo mais 100 apps especializados de um setor
+Especial mais 100 apps locais, site próprio e ligação com IA. {y2} a partir do segundo ano
+Início mais 100 apps especializados deste setor
+País|Início mais 100 apps locais
 Experimente antes de decidir
 Um dia grátis
-Sua organização escolhe um aplicativo e usa por um dia sem custo. Depois do pedido, informamos por e-mail os aplicativos abertos e a data.
+Sua organização escolhe um app e usa por um dia sem custo. Depois do pedido, informamos por e-mail os apps abertos e a data.
 30 minutos on-line|Vemos a tela juntos e explicamos pacotes, preços e etapas. Diga qual dia é melhor para você.
 Pedir
 Um dia grátis
@@ -132,16 +132,16 @@ Estados
 Cidades
 A parte da sede é calculada sobre o preço de tabela, não sobre um preço com desconto.
 Dez pacotes
-Região|Só um parceiro construtor por setor em cada região
+Região|Só um parceiro implementador por setor em cada região
 Contrato a partir do parceiro {q3}|Quando os apps deste país estiverem abertos e todos os primeiros {q1} parceiros tiverem uma venda registrada
 Começar sem pagar|Você pode começar indicando clientes, sem custo de criação. Sua comissão é de {g1}% do valor pago pelo cliente
 Comece grátis como parceiro de indicação
-Não criamos um site separado. Você apresenta esta página, com o seu número, às instituições. Não é preciso virar parceiro construtor.
+Não criamos um site separado. Você apresenta esta página, com o seu número, às organizações. Não é preciso virar parceiro implementador.
 Custo|Nenhum. Site e sistema de vendas não estão incluídos
 Você recebe|Um link com o seu número, um guia de produtos no idioma local e 30 minutos de explicação on-line
-Seu trabalho|Apresentar a oferta às instituições. Orçamento, contrato e pagamento ficam com a sede
+Seu trabalho|Apresentar a oferta às organizações. Orçamento, contrato e pagamento ficam com a sede
 Comissão|{g1}% do valor pago pelo cliente, sem impostos, depois que a sede receber o dinheiro. Nada é pago por recrutar outros parceiros
-Região|Sem região exclusiva. Não promova um setor em uma região atendida por um parceiro construtor
+Região|Sem região exclusiva. Não promova um setor em uma região atendida por um parceiro implementador
 Registrar como parceiro grátis
 Interesse em ser parceiro de indicação grátis
 Você foi indicado pelo parceiro {n}. Se assinar um contrato, esse parceiro recebe uma comissão. O seu preço não muda.

@@ -1,6 +1,6 @@
-App già pronte, adattate al vostro Paese
-Abbiamo diviso {n} app e pagine create in Corea in base al lavoro necessario per adattarle al vostro Paese. Le nuove app vengono classificate e aggiunte ogni settimana.
-Già aperte nella vostra lingua
+App già pronte, adattate al suo Paese
+Abbiamo diviso {n} app e pagine create in Corea in base al lavoro necessario per adattarle al suo Paese. Le nuove app vengono classificate e aggiunte ogni settimana.
+Già aperte nella sua lingua
 Da cambiare solo lingua e valuta
 Da adattare anche regole e dati locali
 Escluse perché legate al sistema coreano

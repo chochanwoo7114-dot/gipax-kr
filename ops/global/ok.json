@@ -1,0 +1,36 @@
+{
+"date": "2026-12-25",
+"ok": [
+"en",
+"ja",
+"zh-Hans",
+"zh-Hant",
+"hi",
+"de",
+"fr",
+"it",
+"es",
+"pt",
+"vi",
+"id",
+"th",
+"ar"
+],
+"hash": {
+"en": "bd8ad71994d00df4",
+"ja": "9c97b4b2a50274c4",
+"zh-Hans": "f30f2573b844bbfc",
+"zh-Hant": "fe8e63262c40dd31",
+"hi": "5e8d0061397feee4",
+"de": "44f05b9724a02412",
+"fr": "7c5e07bb73fa696b",
+"it": "e0bbb068ead48fb0",
+"es": "a1f018f5ceef2dd0",
+"pt": "ec3ac30e4ad6e771",
+"vi": "ef51f0ce52adb2d7",
+"id": "c221de1774ccee27",
+"th": "6e14c9e31ee47c1c",
+"ar": "11f6179094a72526"
+},
+"note": "클로드 OK. 100가지 통과. 현지인 감수는 아님"
+}

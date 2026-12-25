@@ -43,5 +43,5 @@ Gestion confiée|Entretien mensuel|Mise à jour des textes|Saisie de données|Tr
 Mise en relation|Frais de réservation|Frais de commande|Achats groupés|Marché local|Orientation vers des experts|Offres d’emploi|Location de matériel|Livraison|Billets d’événement|Marché d’occasion
 Publicité et alliances|Espaces pour commerces|Parrainage par secteur|Bons partenaires|Projets avec des associations|Opérateurs télécoms|Informations bancaires|Fournitures de bureau|Livres et médias|Applications de marque|Stands communs
 Données et outils|Statistiques sans noms|Rapports sur les soucis locaux|Rapports par métier|Enquêtes|Recueils de formulaires|Licences de calculateurs|Licences API|Écrans modèles|Envoi de messages|Stockage en plus
-Autres pays|Licence par pays|Partenaires constructeurs|Partenaires gratuits|Fourniture sous votre marque|Marchés publics|Pays voisins|Offre pour migrants|Offre pour touristes|Associations coréennes à l’étranger|Applications d’échange
+Autres pays|Licence par pays|Partenaires de déploiement|Partenaires gratuits|Fourniture sous votre marque|Marchés publics|Pays voisins|Offre pour migrants|Offre pour touristes|Associations coréennes à l’étranger|Applications d’échange
 Proposition aux partenaires de vente locaux

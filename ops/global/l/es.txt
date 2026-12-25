@@ -13,9 +13,9 @@ Un sitio web hecho para el sector
 Conexión con teléfono y chat de IA
 Creamos las apps por etapas después del contrato y abrimos solo las que superan 100 controles. Hoy no está todo listo.
 14 sectores
-Elegir aplicaciones sueltas
-Una aplicación de uso diario|Dinero, personal, contratos o existencias, para cualquier organización
-Una aplicación especializada|Hecha para el trabajo de un sector
+Elegir apps sueltas
+Una app de uso diario|Dinero, personal, contratos o existencias, para cualquier organización
+Una app especializada|Hecha para el trabajo de un sector
 Cinco paquetes
 Precio por organización y año, sin impuestos. Son precios previstos. El presupuesto escrito fija el precio final.
 Así cambia el trabajo
@@ -106,20 +106,20 @@ Letra grande y lectura en voz alta
 Solo se avisa a quien lo necesita
 Un cambio actualiza todos los avisos
 Primero se arreglan las quejas más frecuentes
-100 aplicaciones gratis
-300 aplicaciones comunes para cualquier organización
-100 aplicaciones especializadas por sector
-100 aplicaciones locales según las normas y el idioma del país
-100 aplicaciones gratis y pantalla inicial con su nombre
-Inicio más 100 aplicaciones comunes
-Inicio más 300 aplicaciones comunes
-Amplio más 100 aplicaciones especializadas de un sector
-Especial más 100 aplicaciones locales, sitio web propio y conexión con IA. {y2} desde el segundo año
-Inicio más 100 aplicaciones especializadas de este sector
-País|Inicio más 100 aplicaciones locales
+100 apps gratis
+300 apps comunes para cualquier organización
+100 apps especializadas por sector
+100 apps locales según las normas y el idioma del país
+100 apps gratis y pantalla inicial con su nombre
+Inicio más 100 apps comunes
+Inicio más 300 apps comunes
+Amplio más 100 apps especializadas de un sector
+Especial más 100 apps locales, sitio web propio y conexión con IA. {y2} desde el segundo año
+Inicio más 100 apps especializadas de este sector
+País|Inicio más 100 apps locales
 Pruebe antes de decidir
 Un día gratis
-Su organización elige una aplicación y la usa un día sin coste. Tras su solicitud le decimos por correo qué aplicaciones están abiertas y la fecha.
+Su organización elige una app y la usa un día sin coste. Tras su solicitud le decimos por correo qué apps están abiertas y la fecha.
 30 minutos en línea|Vemos la pantalla juntos y explicamos paquetes, precios y pasos. Díganos qué día le viene bien.
 Solicitar
 Un día gratis
@@ -132,16 +132,16 @@ Provincias y estados
 Ciudades
 La parte de la sede central se calcula sobre el precio de lista, no sobre un precio rebajado.
 Diez paquetes
-Zona|Un solo socio constructor por sector en cada zona
+Zona|Un solo socio implementador por sector en cada zona
 Firma desde el socio {q3}|Cuando las apps de este país estén abiertas y los primeros {q1} socios tengan todos una venta registrada
 Empezar sin pagar|Puede empezar recomendando clientes, sin coste de creación. Su comisión es el {g1}% de lo que paga el cliente
 Empiece gratis como socio de recomendación
-No creamos un sitio web aparte. Usted presenta esta página, con su número, a las instituciones. No tiene que hacerse socio constructor.
+No creamos un sitio web aparte. Usted presenta esta página, con su número, a las organizaciones. No tiene que hacerse socio implementador.
 Coste|Ninguno. No incluye sitio web ni sistema de ventas
 Recibe|Un enlace con su número, una guía de productos en el idioma local y 30 minutos de explicación en línea
-Su tarea|Presentar la oferta a las instituciones. La sede central se ocupa del presupuesto, el contrato y el cobro
+Su tarea|Presentar la oferta a las organizaciones. La sede central se ocupa del presupuesto, el contrato y el cobro
 Comisión|El {g1}% de lo que paga el cliente, sin impuestos, después de que la sede central reciba el dinero. No se paga por captar a otros socios
-Zona|Sin zona exclusiva. No promocione un sector en una zona que ya lleva un socio constructor
+Zona|Sin zona exclusiva. No promocione un sector en una zona que ya lleva un socio implementador
 Registrarse como socio gratuito
 Interés en ser socio de recomendación gratuito
 Le recomendó el socio {n}. Si firma un contrato, este socio recibe una comisión. Su precio no cambia.

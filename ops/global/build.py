@@ -21,6 +21,14 @@ def check():
     assert all(len(f)==2 and 0<f[0]<=f[1] for f in W['cof'].values()) and set(W['cof'])<={x[0] for x in C} and 0<W['free']<100-W['share'][0] and 0<W['dn']<100 and 1<=W['mo']<=60
     assert all(0<=x<=100 for x in W['share']) and 0<W['fee'][0]<=W['fee'][1] and 0<W['quota'][0]<W['quota'][1]
 check();krw=lambda n:f'KRW {n:,}'
+# 같은 말이라도 나라마다 다른 표기: 스위스는 ß 를 쓰지 않고, 멕시코와 미국은 중남미 스페인어, 미국과 캐나다는 -ize
+_ES=[('en el móvil','en el celular'),('al móvil','al celular'),('sin coste','sin costo'),('Coste','Costo'),('coste','costo'),('Vídeo','Video'),('vídeo','video'),('siempre comunica','siempre está ocupado'),('Fianza','Depósito'),('Sin fianza','Sin depósito'),('Comunidades de vecinos','Condominios'),('coches de visita','autos de visitas'),('existencias','inventario'),('Guarderías|Llegadas','Guarderías|Entradas'),('5.000','5,000')]
+_CA=[('rganisation','rganization'),('ocalisation','ocalization'),('nrolment','nrollment')]
+_US=_CA+[('olour','olor'),('abour','abor'),('rogramme','rogram'),('nquiry','nquiry'),('Enquir','Inquir'),('enquir','inquir'),('Mould','Mold'),('mould','mold'),('icence','icense'),('Cheque','Check'),('Rubbish','Trash'),('rubbish','trash'),('metres','meters'),('Neighbour','Neighbor'),('Litres','Liters')]
+def regional(c,l,x):
+    if c=='ch' and l=='de':return x.replace('ß','ss').replace('Maßgeblich','Massgeblich')
+    for a,b in (_ES if l=='es' and c in('mx','us') else _US if l=='en' and c=='us' else _CA if l=='en' and c=='ca' else []):x=x.replace(a,b)
+    return x
 def fill(x,c):
     f=dict(f1=krw(fee(c)[0]),f2=krw(fee(c)[1]),f3=krw(dn(c)),f4=krw(fee(c)[1]-dn(c)),g1=W['free'],mo=W['mo'],s1=W['share'][0],s2=W['share'][1],q1=W['quota'][0],q2=W['quota'][1],q3=W['quota'][0]+1,y2=krw(rate(c)['y2']))
     return re.sub(r'\{(f1|f2|f3|f4|g1|mo|s1|s2|q1|q2|q3|y2)\}',lambda m:str(f[m[1]]),x) if isinstance(x,str) else type(x)(fill(y,c) for y in x)
@@ -90,7 +98,7 @@ U=['/global/']
 for c,ko,nm,p,x in C:
     ls=[p]+x+(['en'] if 'en' not in [p]+x else [])+['ko']
     for l in ls:
-        u=url(c,l,p);os.makedirs(R+u,exist_ok=True);open(R+u+'index.html','w').write(page(c,ko,nm,p,l,ls))
+        u=url(c,l,p);os.makedirs(R+u,exist_ok=True);open(R+u+'index.html','w').write(regional(c,l,page(c,ko,nm,p,l,ls)))
         if l==p or l in x:U.append(u)
 li=lambda q:''.join(f'<li><a href="/global/{c}/ko/"><b>{ko}</b><span>{e(nm)}<br>{", ".join(LN[l] for l in [p]+x)}</span></a></li>' for c,ko,nm,p,x in C if (c in NO)==q)
 open(G+'index.html','w').write(head('ko','GIPAX 24개국 | 나라마다 다른 업무 앱과 판매 파트너','관청, 도서관, 대학, 작은 회사의 되풀이 일을 줄이는 앱을 24개국 말로 소개합니다. 나라별 상품과 파트너 모집 요강을 보세요.','/global/')+f'''<body><div class="w top"><a class="b" href="/"><img src="/icon-192.png" alt="" width="32" height="32">GIPAX</a><nav class="lg"><a href="/global/gb/" lang="en">English</a><a href="/branch/">국내 지역 본부장</a></nav></div>

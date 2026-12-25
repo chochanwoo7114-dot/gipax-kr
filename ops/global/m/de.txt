@@ -29,7 +29,7 @@ Suche nach Papier kostet Zeit|Am Bildschirm behalten, bei Bedarf drucken
 Störung melden und warten|Zweimal täglich geprüft und zurückgesetzt
 Für jeden Bereich eine andere Firma|14 Bereiche an einem Ort
 Sorge um persönliche Daten|Die meisten Apps speichern nur auf dem Gerät der Nutzer
-10 Wege, einzunehmen oder zu sparen
+10 Wege, Geld einzunehmen oder zu sparen
 Wir versprechen keine Einnahmen. Nutzen Sie nur, was Recht und eigene Regeln erlauben.
 Alle Raum- und Veranstaltungsgebühren einnehmen|Anmeldungen für bezahlte Kurse|Anzeigenplätze für örtliche Läden|Mitgliederdienst betreiben|Freie Räume und Geräte vermieten|Bestellungen für regionale Waren und Ausflüge|Gemeinsam günstiger einkaufen|Papier, Druck und Porto sparen|Telefonzeit für andere Arbeit nutzen|Bisher verpasste Fördermittel beantragen
 100 Einnahmewege, wenn 5.000 Apps fertig sind
@@ -38,7 +38,7 @@ App-Zugang|Eine App für ein Jahr|Bereichspaket|Monatszugang|Semesterzugang|Zuga
 Für Einrichtungen|App mit Ihrem Namen|Eigene Website|Regionale App|Arbeitsansicht für Ämter|Papierformulare umstellen|Anbindung an Website|Eigene Domain|App-Übersicht|Veranstaltungsseite|Gästeführer
 Branchenpakete|Restaurants|Friseure|Baustellen|Fabriken|Höfe|Unterkünfte|Transport|Onlineshops|Private Schulen|Hausverwaltung
 KI-Dienste|KI-Telefon|KI-Chat|Zusammenfassungen|Protokolle|Dolmetschhilfe|Einfache Sprache|Papiere vom Foto lesen|Anfragen sortieren|Routine automatisieren|Sprachansagen
-Schulung|Online-Kurs|Schulung vor Ort|KI-Vortrag|Digitaler Grundkurs|Lehr- und E-Bücher|Ausbildung von Lehrkräften|Kurs mit Zertifikat|Nachmittagskurs|Branchenschulung|Lernvideo-Abo
+Schulung|Online-Kurs|Schulung vor Ort|KI-Vortrag|Digitaler Grundkurs|Lehrbücher und E-Books|Ausbildung von Lehrkräften|Kurs mit Zertifikat|Nachmittagskurs|Branchenschulung|Lernvideo-Abo
 Betreuung|Monatliche Pflege|Texte ändern|Daten erfassen|Übersetzung und Prüfung|Ansichten prüfen|Barrierefreiheit prüfen|Sicherheit prüfen|Kundenanfragen|Rundbriefe|Statistikberichte
 Vermittlung|Buchungsgebühren|Bestellgebühren|Gemeinschaftskauf|Regionaler Marktplatz|Fachleute vermitteln|Stellenanzeigen|Geräteverleih|Lieferdienste|Eintrittskarten|Gebrauchtmarkt
 Werbung, Partner|Anzeigen örtlicher Läden|Sponsoring je Bereich|Partnergutscheine|Projekte mit Verbänden|Telefonanbieter|Bankinformationen|Büroausstatter|Bücher und Medien|Apps mit Marken|Gemeinsame Messestände

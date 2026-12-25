@@ -1,22 +1,22 @@
-Nous transformons la paperasse en applis simples
+Nous transformons la paperasse en applications simples
 Moins de tâches répétées pour les mairies, bibliothèques, universités et petites entreprises. S’ouvre sur téléphone, sans installation.
 Voir les conditions partenaires
 Demander un devis
 Déjà disponible
-{n} applis du quotidien, gratuites
-Guide de la super-appli en français
+{n} applications du quotidien, gratuites
+Guide de la super-application en français
 Ce que reçoit un secteur
 Un site web conçu pour le secteur
-100 applis locales gratuites
-300 applis existantes adaptées au droit et à la langue du pays
-300 applis spécialisées pour le secteur
+100 applications locales gratuites
+300 applications existantes adaptées au droit et à la langue du pays
+300 applications spécialisées pour le secteur
 Connexion au téléphone et au chat avec IA
-Nous créons les applis par étapes après le contrat et n’ouvrons que celles qui passent 100 contrôles. Tout n’est pas encore prêt.
+Nous créons les applications par étapes après le contrat et n’ouvrons que celles qui passent 100 contrôles. Tout n’est pas encore prêt.
 14 secteurs
 Choisir une application à la fois
 Une application courante|Argent, personnel, contrats ou stock, pour tout organisme
 Une application spécialisée|Conçue pour le travail d’un secteur
-Cinq formules
+Cinq offres
 Prix par organisme et par an, hors taxes. Ce sont des prix prévus. Le devis écrit fixe le prix final.
 Ce qui change dans le travail
 Voici 30 changements que nous visons. Ce ne sont pas des résultats d’organismes réels.
@@ -49,8 +49,8 @@ L’envoi a échoué. Réessayez dans un instant.
 Vérifiez les champs vides et la case de consentement.
 Cette traduction a été faite par une IA et n’a pas encore été relue sur place. Les versions coréenne et anglaise font foi.
 Cette page est créée par une entreprise privée coréenne. Ce n’est pas un site officiel.
-Des applis simples pour votre organisme
-Bonjour, nous sommes GIPAX, à Séoul, en Corée. Nous vous proposons des applis qui réduisent les tâches répétées de votre organisme. Le document joint présente les formules et 30 changements possibles. Si cela vous intéresse, répondez à cet e-mail. Si vous ne souhaitez plus de message, dites-le-nous et nous n’écrirons plus.
+Des applications simples pour votre organisme
+Bonjour, nous sommes GIPAX, à Séoul, en Corée. Nous vous proposons des applications qui réduisent les tâches répétées de votre organisme. Le document joint présente les offres et 30 changements possibles. Si cela vous intéresse, répondez à cet e-mail. Si vous ne souhaitez plus de message, dites-le-nous et nous n’écrirons plus.
 Collectivités locales|Tri des déchets, signalements et formulaires au même endroit
 Bibliothèques|Places, réservations et animations sur un seul écran
 Universités|Guide des nouveaux, emploi du temps et démarches sur téléphone
@@ -65,12 +65,12 @@ Coopératives de crédit|Liste des pièces et rendez-vous au guichet
 Crèches|Arrivées, médicaments et carnet du jour
 Cabinets et cliniques|Quoi apporter et comment venir
 Centres sociaux et handicap|Inscription aux ateliers et textes faciles à lire
-Départ|100 applis gratuites et un écran d’accueil à votre nom
-Base|Départ plus 100 applis existantes
-Large|Départ plus 300 applis existantes
-Spécialisée|Large plus 300 applis spécialisées
+Départ|100 applications gratuites et un écran d’accueil à votre nom
+Base|Départ plus 100 applications existantes
+Large|Départ plus 300 applications existantes
+Spécialisée|Large plus 300 applications spécialisées
 Complète|Spécialisée plus votre site web et l’assistance IA. {y2} dès la deuxième année
-Accueil
+Guichet
 L’écran répond d’abord aux questions courantes
 Les demandes de la nuit sont triées le matin
 On trouve tout de suite le bon service
@@ -106,20 +106,20 @@ Grands caractères et lecture à voix haute
 Seules les personnes concernées sont prévenues
 Une correction met à jour tous les avis
 Les plaintes fréquentes sont traitées d’abord
-100 applis gratuites
-300 applis communes pour tout organisme
-100 applis spécialisées par secteur
-100 applis locales adaptées aux règles et à la langue du pays
-100 applis gratuites et un écran d’accueil à votre nom
-Départ plus 100 applis communes
-Départ plus 300 applis communes
-Large plus 100 applis spécialisées pour un secteur
-Spécialisée plus 100 applis locales, votre site web et l’assistance IA. {y2} dès la deuxième année
-Départ plus 100 applis spécialisées pour ce secteur
-Pays|Départ plus 100 applis locales
+100 applications gratuites
+300 applications communes pour tout organisme
+100 applications spécialisées par secteur
+100 applications locales adaptées aux règles et à la langue du pays
+100 applications gratuites et un écran d’accueil à votre nom
+Départ plus 100 applications communes
+Départ plus 300 applications communes
+Large plus 100 applications spécialisées pour un secteur
+Spécialisée plus 100 applications locales, votre site web et l’assistance IA. {y2} dès la deuxième année
+Départ plus 100 applications spécialisées pour ce secteur
+Pays|Départ plus 100 applications locales
 Essayez avant de décider
 Une journée gratuite
-Votre organisme choisit une appli et l’utilise une journée sans frais. Après votre demande, nous vous indiquons par e-mail les applis disponibles et la date.
+Votre organisme choisit une application et l’utilise une journée sans frais. Après votre demande, nous vous indiquons par e-mail les applications disponibles et la date.
 Présentation en ligne de 30 minutes|Nous regardons l’écran ensemble et expliquons les offres, les prix et les étapes. Indiquez le jour qui vous convient.
 Faire la demande
 Une journée gratuite
@@ -132,16 +132,16 @@ Régions et cantons
 Villes
 La part du siège est calculée sur le prix catalogue, et non sur un prix remisé.
 Dix offres
-Territoire|Un seul partenaire constructeur par secteur dans chaque région
+Territoire|Un seul partenaire de déploiement par secteur dans chaque région
 Signature à partir du {q3}e|Quand les applications du pays sont ouvertes et que les {q1} premiers partenaires ont tous enregistré une vente
 Commencer sans frais|Vous pouvez commencer par recommander, sans frais de création. Votre commission est de {g1} % du montant payé par le client
 Commencer gratuitement comme partenaire de recommandation
-Nous ne créons pas de site à part. Vous présentez cette page, avec votre numéro, aux organismes. Vous n’êtes pas obligé de devenir partenaire constructeur.
+Nous ne créons pas de site à part. Vous présentez cette page, avec votre numéro, aux organismes. Vous n’êtes pas obligé de devenir partenaire de déploiement.
 Coût|Aucun. Le site et le système de vente ne sont pas inclus
 Vous recevez|Un lien de recommandation à votre numéro, un guide des produits dans la langue du pays et 30 minutes de présentation en ligne
 Votre rôle|Présenter l’offre aux organismes. Le siège s’occupe du devis, du contrat et du paiement
 Commission|{g1} % du montant payé par le client, hors taxes, versés après l’encaissement par le siège. Aucun paiement pour le recrutement d’autres partenaires
-Territoire|Pas d’exclusivité. Ne démarchez pas un secteur dans une région confiée à un partenaire constructeur
+Territoire|Pas d’exclusivité. Ne démarchez pas un secteur dans une région confiée à un partenaire de déploiement
 S’inscrire comme partenaire gratuit
 Devenir partenaire de recommandation gratuit
 Vous êtes recommandé par le partenaire {n}. En cas de contrat, ce partenaire reçoit une commission. Votre prix ne change pas.

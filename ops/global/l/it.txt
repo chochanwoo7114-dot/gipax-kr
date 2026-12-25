@@ -65,7 +65,7 @@ Banche cooperative|Elenco documenti e prenotazione allo sportello
 Asili|Arrivi, medicine e note del giorno
 Studi medici e cliniche|Che cosa portare e come arrivare
 Centri sociali e per disabili|Iscrizione ai corsi e testi facili da leggere
-Avvio|100 app gratuite e schermata iniziale con il vostro nome
+Avvio|100 app gratuite e schermata iniziale con il suo nome
 Base|Avvio più 100 app esistenti
 Ampio|Avvio più 300 app esistenti
 Specialistico|Ampio più 300 app specializzate
@@ -132,16 +132,16 @@ Regioni e cantoni
 Città
 La quota della sede centrale si calcola sul prezzo di listino, non sul prezzo scontato.
 Dieci pacchetti
-Zona|Un solo partner costruttore per settore in ogni zona
+Zona|Un solo partner di realizzazione per settore in ogni zona
 Contratto dal partner {q3}|Quando le app per questo Paese sono aperte e tutti i primi {q1} partner hanno registrato una vendita
 Iniziare senza costi|Può iniziare segnalando clienti, senza costi di creazione. La provvigione è il {g1}% di quanto paga il cliente
 Iniziare gratis come partner segnalatore
-Non creiamo un sito a parte. Lei presenta agli enti questa pagina con il Suo numero. Non è necessario diventare partner costruttore.
+Non creiamo un sito a parte. Lei presenta agli enti questa pagina con il suo numero. Non è necessario diventare partner di realizzazione.
 Costo|Nessuno. Sito e sistema di vendita non sono compresi
-Riceve|Un link con il Suo numero, una guida ai prodotti nella lingua locale e 30 minuti di presentazione online
-Il Suo compito|Presentare l’offerta agli enti. Preventivo, contratto e pagamento spettano alla sede centrale
+Riceve|Un link con il suo numero, una guida ai prodotti nella lingua locale e 30 minuti di presentazione online
+Il suo compito|Presentare l’offerta agli enti. Preventivo, contratto e pagamento spettano alla sede centrale
 Provvigione|Il {g1}% di quanto paga il cliente, tasse escluse, dopo l’incasso della sede centrale. Nessun compenso per reclutare altri partner
-Zona|Nessuna esclusiva. Non promuova un settore in una zona affidata a un partner costruttore
+Zona|Nessuna esclusiva. Non promuova un settore in una zona affidata a un partner di realizzazione
 Registrarsi come partner gratuito
 Interesse come partner segnalatore gratuito
-Lei è stato segnalato dal partner {n}. In caso di contratto, questo partner riceve una provvigione. Il Suo prezzo non cambia.
+Lei è stato segnalato dal partner {n}. In caso di contratto, questo partner riceve una provvigione. Il suo prezzo non cambia.

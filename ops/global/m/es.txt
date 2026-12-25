@@ -1,11 +1,11 @@
 30 buenas razones para adoptar GIPAX
 Los precios y el soporte se fijan en presupuesto y contrato. Las apps se abren por etapas tras la firma.
 Precio y contrato|Para empezar|Para su personal|Para sus usuarios|A su medida|Después de firmar
-Sin depósito|Precios visibles de antemano|Plazos de un año|Apps sueltas, una a una|100 apps gratis en cada paquete
+Sin fianza|Precios visibles de antemano|Plazos de un año|Apps sueltas, una a una|100 apps gratis en cada paquete
 Un día de prueba gratis|Decida tras 30 minutos de explicación en línea|Se abre con un enlace, sin instalar|Se añade a su web con un botón|Empiece en un solo departamento
 Menos datos repetidos|Avisa primero de los papeles que faltan|La pantalla hace las cuentas|El personal nuevo sigue los pasos|Menos papel e impresión
 Información fuera de horario|Se lee en el propio idioma|El texto se puede ampliar|Solicitudes preparadas en un teléfono|Se sabe qué llevar
-Con el nombre de su institución|Adaptado a las normas y al idioma local|100 apps de su sector para elegir|Preparado con el nombre de su zona|Teléfono y chat con IA, si lo desea
+Con el nombre de su organización|Adaptado a las normas y al idioma local|100 apps de su sector para elegir|Preparado con el nombre de su zona|Teléfono y chat con IA, si lo desea
 100 comprobaciones antes de abrir|Pantallas revisadas dos veces al día|Si falla, vuelve a la última pantalla correcta|Errores corregidos durante el contrato|Consultas a la sede por teléfono o correo
 20 molestias menos, 20 comodidades más
 La molestia|Cómo se vuelve más fácil
@@ -43,5 +43,5 @@ Gestión encargada|Cuidado mensual|Cambios de texto|Entrada de datos|Traducción
 Intermediación|Tarifa por reserva|Tarifa por pedido|Compra en grupo|Mercado local|Contacto con expertos|Avisos de empleo|Alquiler de equipos|Reparto|Entradas de eventos|Segunda mano
 Publicidad y alianzas|Espacios para comercios|Patrocinio por sector|Cupones de socios|Proyectos con asociaciones|Operadoras de telefonía|Información bancaria|Material de oficina|Libros y medios|Apps con marcas|Ferias compartidas
 Datos y herramientas|Estadísticas sin nombres|Informes de problemas locales|Informes por oficio|Encuestas|Colecciones de formularios|Licencias de calculadoras|Licencias de API|Pantallas modelo|Envío de avisos|Más espacio
-Más países|Licencia por país|Socios constructores|Socios gratuitos|Suministro con su marca|Concursos públicos|Países vecinos|Paquete para migrantes|Paquete para turistas|Asociaciones coreanas en el exterior|Apps de intercambio
+Más países|Licencia por país|Socios implementadores|Socios gratuitos|Suministro con su marca|Concursos públicos|Países vecinos|Paquete para migrantes|Paquete para turistas|Asociaciones coreanas en el exterior|Apps de intercambio
 Propuesta para socios de venta locales

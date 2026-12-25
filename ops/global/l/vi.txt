@@ -10,7 +10,7 @@ Trang web riêng cho lĩnh vực
 100 ứng dụng miễn phí cho địa phương
 300 ứng dụng có sẵn, chỉnh theo luật và ngôn ngữ trong nước
 300 ứng dụng chuyên ngành
-Kết nối điện thoại và trò chuyện AI
+Kết nối điện thoại và chat AI
 Chúng tôi làm ứng dụng theo từng đợt sau khi ký hợp đồng và chỉ mở ứng dụng đạt 100 mục kiểm tra. Hiện chưa sẵn sàng tất cả.
 14 lĩnh vực
 Chọn từng ứng dụng
@@ -132,16 +132,16 @@ Tỉnh và thành phố trực thuộc trung ương
 Khu vực đô thị
 Phần của trụ sở được tính theo giá niêm yết, không theo giá đã giảm.
 Mười gói
-Khu vực|Mỗi khu vực chỉ có một đối tác xây dựng cho mỗi lĩnh vực
+Khu vực|Mỗi khu vực chỉ có một đối tác triển khai cho mỗi lĩnh vực
 Ký từ đối tác thứ {q3}|Sau khi ứng dụng của nước này đã mở và cả {q1} đối tác đầu tiên đều có ghi nhận bán hàng
-Bắt đầu không mất phí|Bạn có thể bắt đầu bằng việc giới thiệu, không mất phí xây dựng. Hoa hồng là {g1}% số tiền khách hàng trả
+Bắt đầu không mất phí|Bạn có thể bắt đầu bằng việc giới thiệu, không mất phí triển khai. Hoa hồng là {g1}% số tiền khách hàng trả
 Bắt đầu miễn phí với vai trò đối tác giới thiệu
-Chúng tôi không làm trang web riêng. Bạn giới thiệu chính trang này, có gắn mã số của bạn, cho các cơ quan. Bạn không bắt buộc phải trở thành đối tác xây dựng.
+Chúng tôi không làm trang web riêng. Bạn giới thiệu chính trang này, có gắn mã số của bạn, cho các đơn vị. Bạn không bắt buộc phải trở thành đối tác triển khai.
 Chi phí|Không có. Không bao gồm trang web và hệ thống bán hàng
-Bạn nhận được|Đường dẫn giới thiệu có mã số của bạn, tài liệu sản phẩm bằng tiếng địa phương và 30 phút giới thiệu trực tuyến
-Việc cần làm|Giới thiệu với các cơ quan. Trụ sở lo báo giá, hợp đồng và thanh toán
+Bạn nhận được|Đường dẫn giới thiệu có mã số của bạn, tài liệu sản phẩm bằng ngôn ngữ trong nước và 30 phút giới thiệu trực tuyến
+Việc cần làm|Giới thiệu với các đơn vị. Trụ sở lo báo giá, hợp đồng và thanh toán
 Hoa hồng|{g1}% số tiền khách hàng trả, chưa gồm thuế, trả sau khi trụ sở nhận được tiền. Không trả tiền cho việc tuyển thêm đối tác
-Khu vực|Không có khu vực độc quyền. Không quảng bá lĩnh vực đã có đối tác xây dựng phụ trách trong khu vực đó
+Khu vực|Không có khu vực độc quyền. Không quảng bá lĩnh vực đã có đối tác triển khai phụ trách trong khu vực đó
 Đăng ký làm đối tác miễn phí
 Quan tâm làm đối tác giới thiệu miễn phí
 Bạn được đối tác {n} giới thiệu. Nếu bạn ký hợp đồng, đối tác này nhận hoa hồng. Giá của bạn không thay đổi.

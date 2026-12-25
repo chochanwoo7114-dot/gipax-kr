@@ -10,7 +10,7 @@ Situs web khusus untuk bidang itu
 100 aplikasi lokal gratis
 300 aplikasi yang sudah ada, disesuaikan dengan hukum dan bahasa setempat
 300 aplikasi khusus untuk bidang itu
-Sambungan ke telepon dan obrolan AI
+Sambungan ke telepon dan chat AI
 Kami membuat aplikasi bertahap setelah kontrak dan hanya membuka yang lulus 100 pemeriksaan. Saat ini belum semuanya siap.
 14 bidang
 Memilih aplikasi satu per satu
@@ -27,7 +27,7 @@ Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama: {f3} saat tanda tanga
 Jumlah|Paling banyak {q2} mitra per negara, menurut urutan tanda tangan kontrak
 Anda menerima|Situs web satu bidang, sistem penjualan, pelatihan, dan perbaikan selama 12 bulan
 Tugas Anda|Memperkenalkan ke lembaga setempat, membantu penawaran dan kontrak, menerima pertanyaan pertama
-Langkah|Daftar minat, terima dokumen sesuai hukum setempat, pelajari, kontrak, pembangunan
+Langkah|Daftar minat, terima dokumen sesuai hukum setempat, pelajari, kontrak, pembuatan
 Saat ini kami hanya menerima pendaftaran minat. Jangan mengirim uang.
 Cara menghitung hasil penjualan, tanggal setoran, dan wilayah Anda ditulis dalam dokumen kontrak. Kami tidak menjanjikan pendapatan. Ini bukan penawaran kontrak.
 Saat ini kami tidak mencari mitra di negara ini. Kami hanya menerima permintaan harga dari lembaga.
@@ -132,16 +132,16 @@ Provinsi
 Kota
 Bagian kantor pusat dihitung dari harga resmi, bukan dari harga diskon.
 Sepuluh paket
-Wilayah|Hanya satu mitra pembangunan per bidang di setiap wilayah
+Wilayah|Hanya satu mitra implementasi per bidang di setiap wilayah
 Kontrak mulai mitra ke-{q3}|Setelah aplikasi untuk negara ini dibuka dan semua dari {q1} mitra pertama mencatat penjualan
-Mulai tanpa biaya|Anda bisa mulai dengan merekomendasikan, tanpa biaya pembangunan. Komisi Anda {g1}% dari jumlah yang dibayar pelanggan
+Mulai tanpa biaya|Anda bisa mulai dengan merekomendasikan, tanpa biaya implementasi. Komisi Anda {g1}% dari jumlah yang dibayar pelanggan
 Mulai gratis sebagai mitra rekomendasi
-Kami tidak membuat situs web terpisah. Anda memperkenalkan halaman ini, dengan nomor Anda, kepada lembaga. Anda tidak harus menjadi mitra pembangunan.
+Kami tidak membuat situs web terpisah. Anda memperkenalkan halaman ini, dengan nomor Anda, kepada lembaga. Anda tidak harus menjadi mitra implementasi.
 Biaya|Tidak ada. Situs web dan sistem penjualan tidak termasuk
-Yang Anda terima|Tautan rekomendasi dengan nomor Anda, panduan produk dalam bahasa setempat, dan penjelasan online 30 menit
+Yang Anda terima|Tautan rekomendasi dengan nomor Anda, panduan produk dalam bahasa setempat, dan penjelasan daring 30 menit
 Tugas Anda|Memperkenalkan kepada lembaga. Penawaran, kontrak, dan pembayaran diurus kantor pusat
 Komisi|{g1}% dari jumlah yang dibayar pelanggan, belum termasuk pajak, dibayar setelah kantor pusat menerima uang. Tidak ada bayaran untuk merekrut mitra lain
-Wilayah|Tanpa wilayah eksklusif. Jangan mempromosikan bidang di wilayah yang sudah dipegang mitra pembangunan
+Wilayah|Tanpa wilayah eksklusif. Jangan mempromosikan bidang di wilayah yang sudah dipegang mitra implementasi
 Daftar sebagai mitra gratis
 Minat menjadi mitra rekomendasi gratis
 Anda direkomendasikan oleh mitra {n}. Jika Anda menandatangani kontrak, mitra ini menerima komisi. Harga Anda tidak berubah.
