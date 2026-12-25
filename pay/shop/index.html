@@ -30,13 +30,13 @@ td.n{text-align:right;white-space:nowrap}.qty button{width:32px;height:32px;bord
 label{display:block;margin:10px 0 4px;font-weight:600;font-size:14.5px}input[type=text],input[type=email],input[type=tel]{width:100%;max-width:420px;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:8px}
 .err{color:#B91C1C;font-size:14px;min-height:20px}.note{font-size:13.5px;color:var(--sub)}
 footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--sub)}
-.view{display:none}.view.on{display:block}
-@media(max-width:600px){nav a{margin-left:10px}th:nth-child(3),td:nth-child(3){display:none}}
+.pi{display:flex;gap:12px;align-items:center;color:var(--ink)}.pi img{width:96px;aspect-ratio:1200/630;object-fit:cover;border-radius:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.big{width:100%;min-height:52px;font-size:17px}button:disabled{opacity:.6;cursor:default}.rf th{width:130px;vertical-align:top}.test{background:#FFF7ED;border:1px solid #FDBA74;border-radius:10px;padding:12px 14px;color:#7C2D12;font-weight:600;margin:0 0 14px}.view{display:none}.view.on{display:block}
+@media(max-width:600px){#v-cart .pi{flex-direction:column;align-items:flex-start;gap:6px}#v-cart .pi img{width:72px}th,td{padding:10px 8px}.two{grid-template-columns:1fr}.rf th{width:84px}header .wrap{flex-wrap:wrap;padding-top:10px;padding-bottom:10px}nav{display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0}#v-cart th:nth-child(3),#v-cart td:nth-child(3){display:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="./">지팍스 스토어</a>
-<nav><a href="./#list">상품</a><a class="cartbtn" href="#cart">장바구니 (<span id="cc">0</span>)</a><a href="../#refund">환불 규정</a><a href="../#terms">이용약관</a></nav></div></header>
+<nav><a href="./#list">상품</a><a href="#login">로그인</a><a class="cartbtn" href="#cart">장바구니 (<span id="cc">0</span>)</a><a href="#refund">환불·교환</a><a href="../#terms">이용약관</a></nav></div></header>
 <main class="wrap">
 <section class="view" id="v-list">
   <h1>상품 고르기</h1>
@@ -49,8 +49,28 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
   <div class="sum">총 결제 금액 <b id="tot">0원</b></div>
   <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" onclick="location.hash='#list'">계속 고르기</button><button class="btn" id="toOrder">주문하기</button></div>
 </section>
+<section class="view" id="v-login">
+  <h1>로그인 · 비회원 구매</h1>
+  <div class="two">
+    <div class="box"><b>비회원 구매</b><p class="note">회원가입 없이 이름과 이메일만 적고 삽니다. 파일은 적어 주신 이메일로 보내 드립니다.</p><button class="btn big" id="guest">비회원 구매</button></div>
+    <div class="box"><b>회원 로그인</b><p class="note">회원 로그인은 준비하고 있습니다. 열리기 전에는 모든 상품을 비회원으로 살 수 있습니다.</p><button class="btn ghost big" disabled>로그인 준비 중</button></div>
+  </div>
+  <p class="note">나이 제한이 있는 상품은 팔지 않습니다.</p>
+</section>
+<section class="view" id="v-refund">
+  <h1>환불 · 교환 · 상품 제공 안내</h1>
+  <table class="rf"><tbody>
+    <tr><th>상품 제공</th><td>실물 배송이 없는 디지털 파일(PDF·워드·엑셀)입니다. 결제한 뒤 주문서에 적은 이메일로 보내 드립니다. 배송비는 없습니다.</td></tr>
+    <tr><th>이용 기간</th><td>받은 파일은 기간 제한 없이 쓸 수 있습니다. 매달 자동으로 결제되는 상품이 아닙니다.</td></tr>
+    <tr><th>환불</th><td>결제한 날부터 7일 안에, 파일을 내려받거나 쓰지 않았다면 전액 돌려 드립니다. 디지털 파일은 내려받거나 쓴 뒤에는 청약철회가 제한됩니다(전자상거래법 제17조 제2항).</td></tr>
+    <tr><th>교환</th><td>파일이 열리지 않거나 내용이 설명과 다르면 새 파일로 바꿔 드리거나 환불합니다.</td></tr>
+    <tr><th>환불 방법</th><td>고객센터에 주문번호를 알려 주시면 확인한 뒤 결제하신 수단으로 취소해 드립니다.</td></tr>
+    <tr><th>고객센터</th><td id="rfcs"></td></tr>
+  </tbody></table>
+</section>
 <section class="view" id="v-order">
   <h1>주문서</h1>
+  <p class="test" id="testnote" hidden>지금은 시험 결제 기간입니다. 돈이 빠져나가지 않고, 상품도 보내 드리지 않습니다.</p>
   <div class="box"><b>주문 상품</b><div id="osum" class="note" style="margin-top:6px"></div><div class="sum" style="margin:8px 0 0">결제 금액 <b id="otot">0원</b></div></div>
   <div class="box">
     <b>주문하시는 분</b>
@@ -59,13 +79,12 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
     <label for="ph">휴대전화</label><input type="tel" id="ph" autocomplete="tel" placeholder="010-0000-0000">
   </div>
   <div class="box">
-    <b>결제 수단</b><p class="note" style="margin:6px 0">신용·체크카드 / 계좌이체 — 다음 단계의 토스페이먼츠 결제창에서 고릅니다.</p>
-    <label style="font-weight:400"><input type="checkbox" id="agree"> <a href="../#terms" target="_blank">이용약관</a>·<a href="../#refund" target="_blank">환불 규정</a>을 확인했고 결제에 동의합니다.</label>
+    <b>결제 수단</b><label style="font-weight:400"><input type="radio" name="m" value="CARD" checked> 신용·체크카드</label><p class="note" style="margin:0">결제하기를 누르면 토스페이먼츠 결제창에서 카드를 고릅니다.</p>
+    <label style="font-weight:400"><input type="checkbox" id="agree"> <a href="../#terms" target="_blank">이용약관</a>·<a href="./#refund" target="_blank">환불 규정</a>을 확인했고 결제에 동의합니다.</label>
   </div>
   <p class="err" id="err"></p>
   <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" onclick="location.hash='#cart'">장바구니로</button><button class="btn" id="payBtn">결제하기</button></div>
-  <p class="note" id="testnote" hidden>지금은 결제창 연결 시험 중입니다. 시험 결제창에서는 실제 돈이 빠져나가지 않습니다.</p>
-</section>
+  </section>
 </main>
 <footer><div class="wrap" id="biz"></div></footer>
 <script src="../products.js?v=1224k"></script>
@@ -74,8 +93,7 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
 (function(){
 var P=window.GIPAX_PAY,S=P.seller;
 var PICK=[['ending','END-NOTE'],['ending','END-ESTATE'],['landlord','LL-KIT'],['precheck','PCK-KIT'],['jeonse','JS-KIT'],['jeonse','JS-AUCTION']];
-var IMG={ending:'/ending/og.png',landlord:'/landlord/og.png',precheck:'/precheck/og.png',jeonse:'/jeonse/og.png'};
-var ITEMS=PICK.map(function(p){var g=P.groups.filter(function(x){return x.id===p[0]})[0];var it=g&&g.items.filter(function(i){return i.id===p[1]})[0];return it?{id:it.id,name:it.name,price:it.price,desc:it.desc,img:IMG[p[0]],brand:g.brand}:null}).filter(Boolean);
+var ITEMS=PICK.map(function(p){var g=P.groups.filter(function(x){return x.id===p[0]})[0];var it=g&&g.items.filter(function(i){return i.id===p[1]})[0];return it?{id:it.id,name:it.name,price:it.price,desc:it.desc,img:'img/'+it.id+'.jpg',brand:g.brand}:null}).filter(Boolean);
 function won(n){return n.toLocaleString('ko-KR')+'원'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var cart={};try{cart=JSON.parse(sessionStorage.getItem('gpx_cart')||'{}')}catch(e){}
@@ -86,16 +104,17 @@ document.getElementById('grid').innerHTML=ITEMS.map(function(i){return '<div cla
 document.getElementById('grid').onclick=function(e){var id=e.target.getAttribute('data-add');if(!id)return;cart[id]=(cart[id]||0)+1;save();location.hash='#cart'};
 document.getElementById('ctb').onclick=function(e){var b=e.target.closest('button[data-q]');if(!b)return;var id=b.getAttribute('data-id');cart[id]=Math.max(0,(cart[id]||0)+(+b.getAttribute('data-q')));if(!cart[id])delete cart[id];save()};
 function draw(){var L=lines();document.getElementById('cc').textContent=L.reduce(function(a,l){return a+l.q},0);
-document.getElementById('ctb').innerHTML=L.length?L.map(function(l){return '<tr><td><b>'+esc(l.it.name)+'</b></td><td class="qty"><button data-q="-1" data-id="'+l.it.id+'" aria-label="빼기">−</button> '+l.q+' <button data-q="1" data-id="'+l.it.id+'" aria-label="더하기">+</button></td><td>'+won(l.it.price)+'</td><td class="n">'+won(l.sum)+'</td></tr>'}).join(''):'<tr><td colspan="4">장바구니가 비어 있습니다. <a href="#list">상품 고르기</a></td></tr>';
+document.getElementById('ctb').innerHTML=L.length?L.map(function(l){return '<tr><td><span class="pi"><img src="'+l.it.img+'" alt=""><b>'+esc(l.it.name)+'</b></span></td><td class="qty"><button data-q="-1" data-id="'+l.it.id+'" aria-label="빼기">−</button> '+l.q+' <button data-q="1" data-id="'+l.it.id+'" aria-label="더하기">+</button></td><td>'+won(l.it.price)+'</td><td class="n">'+won(l.sum)+'</td></tr>'}).join(''):'<tr><td colspan="4">장바구니가 비어 있습니다. <a href="#list">상품 고르기</a></td></tr>';
 document.getElementById('tot').textContent=won(total());document.getElementById('otot').textContent=won(total());
-document.getElementById('osum').innerHTML=L.map(function(l){return esc(l.it.name)+' × '+l.q+' — '+won(l.sum)}).join('<br>')}
-function route(){var h=(location.hash||'#list').slice(1);if(h==='order'&&!total())h='cart';['list','cart','order'].forEach(function(v){document.getElementById('v-'+v).classList.toggle('on',v===h||(h!=='cart'&&h!=='order'&&v==='list'))});window.scrollTo(0,0)}
+document.getElementById('osum').innerHTML=L.map(function(l){return '<span class="pi" style="margin:6px 0"><img src="'+l.it.img+'" alt=""><span><b>'+esc(l.it.name)+'</b><br>'+won(l.it.price)+' × '+l.q+'개 = '+won(l.sum)+'</span></span>'}).join('')}
+function route(){var h=(location.hash||'#list').slice(1);if((h==='order')&&!total())h='cart';if(['cart','order','login','refund'].indexOf(h)<0)h='list';['list','cart','login','order','refund'].forEach(function(v){document.getElementById('v-'+v).classList.toggle('on',v===h)});window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
-document.getElementById('toOrder').onclick=function(){if(total())location.hash='#order'};
-function miss(v,w){return v?esc(v):'('+w+' 등록 예정)'}
-document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+miss(S.mailOrderNo,'신고번호')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="../#refund">환불 규정</a>';
-// 결제창 키: products.js 의 clientKey(test_ck_ 이면 시험 결제창 안내 표시)
-var ck=P.clientKey||'';if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;
+document.getElementById('toOrder').onclick=function(){if(total())location.hash='#login'};
+document.getElementById('guest').onclick=function(){location.hash=total()?'#order':'#list'};
+document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+(S.mailOrderNo?esc(S.mailOrderNo):'진행 중')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="#refund">환불 규정</a>';
+document.getElementById('rfcs').textContent=S.tel+' · '+S.email;
+// 결제창 키: products.js 의 clientKey. 비어 있으면 토스페이먼츠가 공개한 문서용 시험 키(돈이 빠지지 않음)를 쓴다
+var ck=P.clientKey||'test_ck_D5GePWvyJnrK0W0k6q8gLzN97Eoq';if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;
 document.getElementById('payBtn').onclick=async function(){var err=document.getElementById('err');err.textContent='';
 var nm=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim(),ph=document.getElementById('ph').value.replace(/[^0-9]/g,'');
 if(!total()){err.textContent='장바구니가 비어 있습니다.';return}if(!nm){err.textContent='이름을 적어 주세요.';return}
@@ -105,7 +124,7 @@ if(!ck){err.textContent='결제 준비 중입니다. 고객센터(02-783-3114)�
 if(!window.TossPayments){err.textContent='결제창을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return}
 var L=lines(),name=L[0].it.name+(L.length>1?' 외 '+(L.length-1)+'건':'');var orderId='GPX-CART-'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 var base=location.href.replace(/[#?].*$/,'').replace(/shop\/(index\.html)?$/,'');
-try{sessionStorage.setItem('gpx_order',JSON.stringify({orderId:orderId,name:name,price:total(),items:L.map(function(l){return[l.it.id,l.q]})}))}catch(e){}
+try{sessionStorage.setItem('gpx_order',JSON.stringify({orderId:orderId,name:name,price:total(),test:/^test_/.test(ck)?1:0,items:L.map(function(l){return[l.it.id,l.q]})}))}catch(e){}
 try{var pay=TossPayments(ck).payment({customerKey:TossPayments.ANONYMOUS});
 await pay.requestPayment({method:'CARD',amount:{currency:'KRW',value:total()},orderId:orderId,orderName:name,successUrl:base+'success.html',failUrl:base+'fail.html',customerEmail:em,customerName:nm,customerMobilePhone:ph||undefined,card:{useEscrow:false,flowMode:'DEFAULT',useCardPoint:false,useAppCardOnly:false}})}
 catch(x){err.textContent=(x&&x.message)?x.message:'결제를 시작하지 못했습니다.'}};

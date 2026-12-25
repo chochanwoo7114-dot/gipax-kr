@@ -48,6 +48,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   function done(cls, h, msg){ $('st').className = 'st ' + cls; $('h').textContent = h; $('st').textContent = msg; }
   if (!paymentKey || !orderId || !amount) return done('bad', '결제 정보가 없습니다', '결제 센터에서 다시 시도해 주세요.');
   if (o.orderId === orderId && o.price !== amount) return done('bad', '금액이 맞지 않습니다', '결제를 진행하지 않았습니다. 고객센터로 연락해 주세요.');
+  if (o.orderId === orderId && o.test) return done('wait', '시험 결제를 마쳤습니다', '시험 결제라 돈이 빠져나가지 않았고, 상품도 보내 드리지 않습니다.');
   if (!P.confirmUrl) return done('wait', '결제 승인 대기', '결제 승인 서버를 연결하는 중입니다. 승인 전에는 실제로 돈이 빠져나가지 않습니다.');
   try {
     var r = await fetch(P.confirmUrl, { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, GIPM.token() ? { Authorization: 'Bearer ' + GIPM.token() } : {}), body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount, coupon: (o.orderId === orderId && o.coupon) ? o.coupon : undefined }) });
