@@ -5,12 +5,12 @@ Cukup ganti bahasa dan mata uang
 Perlu juga aturan dan angka setempat
 Tidak disertakan karena khusus untuk sistem Korea
 Dukungan pelokalan pilihan
-Ganti bahasa|Kami mengganti bahasa, mata uang, tanggal, dan satuan, lalu memeriksa setiap layar
-Aturan setempat|Kami memasukkan tarif, nama dokumen, dan instansi, lalu mencocokkannya dengan sumber resmi
-Pemeriksaan penutur asli|Penutur asli membaca dan memperbaiki teks
-Aplikasi baru tiap bulan|Kami memilih aplikasi baru yang cocok dan menambahkannya setiap bulan
-Pelatihan staf|Staf Anda belajar daring sambil melihat layar bersama kami
-Harga dihitung menurut jumlah aplikasi dan bahasa. Aplikasi ini dibuka setelah disesuaikan. Hari ini belum semuanya bisa dipakai.
+Ganti bahasa|Kami mengganti bahasa, mata uang, tanggal, dan satuan, lalu memeriksa setiap layar. 10 aplikasi KRW 900,000, 50 aplikasi KRW 2,900,000
+Aturan setempat|Kami memasukkan tarif, nama dokumen, dan instansi, lalu mencocokkannya dengan sumber resmi. 1 aplikasi KRW 290,000, 10 aplikasi KRW 1,900,000
+Pemeriksaan penutur asli|Penutur asli membaca dan memperbaiki teks. Biaya nyata ditambah 20%
+Aplikasi baru tiap bulan|Kami memilih aplikasi baru yang cocok dan menambahkannya setiap bulan. KRW 190,000 per bulan
+Pelatihan staf|Staf Anda belajar daring sambil melihat layar bersama kami. KRW 290,000 untuk 90 menit
+Harga belum termasuk pajak. Jumlah lain dihitung tersendiri. Aplikasi ini dibuka setelah disesuaikan. Hari ini belum semuanya bisa dipakai.
 Lihat aplikasi yang cukup ganti bahasa dan mata uang
 Untuk saat ini nama aplikasi ditulis dalam bahasa Inggris.
 Kehidupan sehari-hari dan toko

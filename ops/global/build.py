@@ -42,10 +42,16 @@ def cnt(c):
     for r in SA:
         if r[4] or r[5]==c:n[lv(c,r)]+=1
     return n
+# 나라마다 먼저 만들 제안 두 가지. idea.txt 한 줄 = 나라|언어|이름|설명|이름|설명
+IDEA={tuple(x[:2]):x[2:] for x in (y.split('|') for y in open(O+'idea.txt',encoding='utf8').read().strip().split('\n'))}
+IH=dict(ko='이 나라에 먼저 만들 제안',en='What we want to build first for this country',ja='この国でまず作りたいもの',vi='Những gì chúng tôi muốn làm trước cho nước này',id='Yang ingin kami buat lebih dulu untuk negara ini',hi='इस देश के लिए हम पहले क्या बनाना चाहते हैं',th='สิ่งที่เราอยากทำก่อนสำหรับประเทศนี้',de='Was wir für dieses Land zuerst bauen möchten',fr='Ce que nous voulons créer d’abord pour ce pays',it='Che cosa vogliamo creare per primo in questo Paese',es='Lo que queremos crear primero para este país',pt='O que queremos criar primeiro para este país',ar='ما نريد بناءه أولًا لهذا البلد')
+IH['zh-Hans']='我们想先为这里制作的应用';IH['zh-Hant']='我們想先為這裡製作的應用程式'
+def idea(c,l):
+    x=[e(y) for y in IDEA[c,l]];return f'<h3 class="ap">{e(IH[l])}</h3><dl class="so">'+''.join(f'<div><dt>{x[i]}</dt><dd>{x[i+1]}</dd></div>' for i in(0,2))+'</dl>'
 def sup(c,l,t):
     m=[e(x) for x in SUP[l]];n=cnt(c);assert len(m)==17
     f=lambda i,k:f'<div><dt>{m[2+i]}</dt><dd>{n[k]:,}</dd></div>'
-    return f'''<section class="k" id="sup"><div class="w"><h2>{m[0]}</h2><p class="lead">{m[1].replace('{n}',f'{sum(n[1:]):,}')}</p><dl class="sv">{f(0,0) if n[0] else ''}{f(1,1)}{f(2,2)}{f(3,3)}</dl><button class="btn l" id="sl" aria-expanded="false" aria-controls="sg">{m[13]}</button><div id="sg" hidden>{'' if l in('en','ko') else f'<p>{m[14]}</p>'}<div id="sx"></div></div><h3 class="ap">{m[6]}</h3><dl class="so">{''.join('<div><dt>%s</dt><dd>%s</dd></div>'%tuple(x.split('|')) for x in m[7:12])}</dl><p class="lead" style="margin-top:16px">{m[12]}</p><button class="btn" data-k="q">{m[16]}</button></div></section>'''
+    return f'''<section class="k" id="sup"><div class="w"><h2>{m[0]}</h2><p class="lead">{m[1].replace('{n}',f'{sum(n[1:]):,}')}</p><dl class="sv">{f(0,0) if n[0] else ''}{f(1,1)}{f(2,2)}{f(3,3)}</dl><button class="btn l" id="sl" aria-expanded="false" aria-controls="sg">{m[13]}</button><div id="sg" hidden>{'' if l in('en','ko') else f'<p>{m[14]}</p>'}<div id="sx"></div></div>{idea(c,l)}<h3 class="ap">{m[6]}</h3><dl class="so">{''.join('<div><dt>%s</dt><dd>%s</dd></div>'%tuple(x.split('|')) for x in m[7:12])}</dl><p class="lead" style="margin-top:16px">{m[12]}</p><button class="btn" data-k="q">{m[16]}</button></div></section>'''
 KEY='h1 sub b1 b2 live la lw set s1 s2 s3 s4 s5 setn sec apt ap1 ap2 pk pkn cs csn nt r1 r2 r2b r3 r4 r5 r6 w1 w2 no close today f fk fk1 fk2 fo fn fe fs ft fc fb ok ng fv fx fo2 ms mb'.split()
 def load(l):
     a=open(f'{O}l/{l}.txt',encoding='utf8').read().strip().split('\n');assert len(a)==147,(l,len(a));n=len(KEY);assert n==53,n

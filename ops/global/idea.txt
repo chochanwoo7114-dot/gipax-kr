@@ -1,0 +1,68 @@
+jp|ko|자치회 당번 바꾸기|청소와 순찰 당번을 서로 바꾸고 못 나오는 날을 미리 알립니다|빈집 살피기 기록|환기, 우편물, 풀 베기를 날짜와 함께 남깁니다
+jp|en|Swap neighbourhood duties|Residents swap cleaning and patrol turns and report absences early|Empty house check log|Record airing, post and garden care with dates
+jp|ja|自治会の当番交代|清掃や見回りの当番を交代し、出られない日を早めに知らせます|空き家の見回り記録|換気、郵便物、草刈りを日付とともに残します
+vn|ko|아파트 공지 확인|정전, 단수, 관리비 공지를 층마다 읽었는지 봅니다|명절 근무표|뗏 앞뒤 교대와 휴일을 한 표로 맞춥니다
+vn|en|Apartment notice check|See which floors have read power, water and fee notices|Tet shift planner|Plan shifts and days off around Tet in one table
+vn|vi|Kiểm tra thông báo chung cư|Xem tầng nào đã đọc thông báo cắt điện, cắt nước và phí quản lý|Lịch trực dịp Tết|Sắp xếp ca làm và ngày nghỉ trước và sau Tết trong một bảng
+id|ko|동네 모임 회비 기록|RT 회비와 쓴 돈을 이웃이 함께 봅니다|라마단 근무 시간표|금식 기간의 시작과 마침 시간을 조정합니다
+id|en|Neighbourhood dues record|Residents see RT dues and spending together|Ramadan work hours|Adjust start and finish times during the fasting month
+id|id|Catatan iuran RT|Warga melihat iuran masuk dan pengeluaran bersama|Jadwal kerja Ramadan|Menyesuaikan jam masuk dan pulang selama bulan puasa
+in|ko|주민회 불만 접수|물, 승강기, 경비 문제를 순서대로 처리합니다|우기 전 건물 점검|옥상, 배수로, 전기함을 비가 오기 전에 봅니다
+in|en|Housing society complaints|Track water, lift and security issues in order|Pre-monsoon building check|Inspect roof, drains and electrical boxes before the rains
+in|hi|सोसाइटी की शिकायतें|पानी, लिफ़्ट और सुरक्षा की समस्याएँ क्रम से निपटाएँ|मानसून से पहले जाँच|बारिश से पहले छत, नालियाँ और बिजली के बॉक्स देखें
+th|ko|시장 자리와 정산|가게 자리와 하루 받은 돈을 함께 적습니다|홍수 준비 점검|모래주머니, 약, 연락처를 비가 오기 전에 봅니다
+th|en|Market stall accounts|Record stall places and daily takings together|Flood readiness check|Check sandbags, medicine and contacts before heavy rain
+th|th|บัญชีแผงตลาด|บันทึกตำแหน่งแผงและเงินที่รับในแต่ละวันไว้ด้วยกัน|ตรวจความพร้อมรับน้ำท่วม|ตรวจกระสอบทราย ยา และเบอร์ติดต่อก่อนฝนหนัก
+sg|ko|네 언어 상점 공지|한 번 쓰면 영어, 중국어, 말레이어, 타밀어 자리가 함께 나옵니다|돌봄 교대 기록|가족과 돌봄 인력이 약과 식사 시간을 함께 봅니다
+sg|en|Four-language shop notice|Write once and lay out English, Chinese, Malay and Tamil together|Care handover log|Family and carers share medicine and meal times
+sg|zh-Hans|四种语言的店铺通知|写一次，英文、中文、马来文和泰米尔文排在一起|照护交接记录|家人和照护人员一起查看用药和用餐时间
+tw|ko|이장 알림 글 틀|이장이 접종, 청소, 행사 소식을 빠르게 보냅니다|태풍 전 점검|창문, 배수구, 비상 물품을 미리 봅니다
+tw|en|Village chief notices|Send clinic, clean-up and event news quickly|Typhoon check|Check windows, drains and emergency items in advance
+tw|zh-Hant|里長通知範本|快速發送接種、清掃和活動消息|颱風前檢查|事先檢查窗戶、排水口和緊急用品
+hk|ko|건물 두 언어 공지|수리와 단수 안내를 중문과 영문으로 함께 냅니다|좁은 집 정리 순서|이사 전에 가구 치수와 버릴 것을 적습니다
+hk|en|Two-language building notice|Issue repair and water notices in Chinese and English together|Small flat moving plan|List furniture sizes and items to discard before moving
+hk|zh-Hant|大廈雙語通告|維修和停水通告同時以中文和英文發出|小單位搬屋計劃|搬屋前記下傢俬尺寸和要棄置的物品
+au|ko|산불 때 집 비우기 계획|떠날 때를 정하고 가져갈 것을 확인합니다|동호회 당번표|경기장 준비와 매점 당번을 나눕니다
+au|en|Bushfire leaving plan|Decide when to leave and check what to take|Club duty roster|Share ground set-up and canteen turns
+gb|ko|마을 회의 안건|교구 의회 안건과 맡은 일을 적습니다|푸드뱅크 당번표|봉사자 시간과 들어온 물품을 봅니다
+gb|en|Parish meeting agenda|Record agenda items and who does what|Food bank rota|See volunteer hours and items received
+de|ko|협회 당번표|협회 회원의 청소와 행사 당번을 나눕니다|관리비 정산 질문표|정산서를 받으면 확인할 질문을 순서대로 봅니다
+de|en|Club duty plan|Share cleaning and event duties among members|Service charge questions|Go through the questions to ask when the statement arrives
+de|de|Dienstplan für Vereine|Putzdienst und Festdienste unter den Mitgliedern aufteilen|Fragen zur Nebenkostenabrechnung|Die Punkte prüfen, wenn die Abrechnung kommt
+fr|ko|공동주택 총회 준비|안건, 위임, 물어볼 것을 정리합니다|마을 축제 봉사표|준비와 정리 시간을 나눕니다
+fr|en|Co-owners’ meeting prep|Organise agenda items, proxies and questions|Village fair rota|Share set-up and clearing hours
+fr|fr|Préparer l’assemblée de copropriété|Rassembler les points à voter, les pouvoirs et les questions|Planning de la fête du village|Répartir les heures d’installation et de rangement
+it|ko|공동주택 회의 기록|결정과 맡은 사람을 남깁니다|동네 축제 자리표|가판 자리와 시간을 나눕니다
+it|en|Condominium meeting record|Keep decisions and who is responsible|Local festival stall plan|Share out stall places and times
+it|it|Verbale di condominio|Conservare le decisioni e chi se ne occupa|Posti alla festa di paese|Distribuire i posti dei banchi e gli orari
+es|ko|이웃 공동체 회의록|결정과 비용을 한 쪽에 적습니다|더위 쉼 시간표|더운 시간에 쉬도록 일을 옮깁니다
+es|en|Residents’ meeting notes|Put decisions and costs on one page|Heat break schedule|Move work so that people rest in the hottest hours
+es|es|Acta de la comunidad de vecinos|Las decisiones y los gastos en una sola página|Horario de descanso por calor|Mover el trabajo para descansar en las horas de más calor
+ch|ko|세 언어 공지|독일어, 프랑스어, 이탈리아어를 한 장에 놓습니다|공동 세탁실 예약|층마다 쓰는 날과 시간을 나눕니다
+ch|en|Three-language notice|Place German, French and Italian on one sheet|Shared laundry booking|Divide days and times by floor
+ch|de|Aushang in drei Sprachen|Deutsch, Französisch und Italienisch auf einem Blatt|Plan für die Waschküche|Tage und Zeiten nach Stockwerk aufteilen
+ch|fr|Avis en trois langues|Allemand, français et italien sur une seule feuille|Planning de la buanderie|Répartir les jours et les heures par étage
+ch|it|Avviso in tre lingue|Tedesco, francese e italiano su un solo foglio|Turni della lavanderia|Dividere giorni e orari per piano
+ca|ko|눈 치우기 순번|집마다 맡는 날과 도움이 필요한 집을 적습니다|영어와 프랑스어 공지|두 언어를 나란히 맞춥니다
+ca|en|Snow clearing turns|List each home’s day and homes that need help|English and French notice|Line up both languages side by side
+ca|fr|Tours de déneigement|Noter le jour de chaque foyer et ceux qui ont besoin d’aide|Avis en anglais et en français|Placer les deux langues côte à côte
+br|ko|1인 사업자 월 장부|들어온 돈과 낼 날을 달마다 봅니다|동네 장터 자리표|가판 자리와 시간을 나눕니다
+br|en|Sole trader monthly book|See income and due dates month by month|Street market stall plan|Share out stall places and times
+br|pt|Caderno mensal de quem trabalha por conta própria|Ver as entradas e os vencimentos mês a mês|Lugares da feira|Dividir os lugares das barracas e os horários
+mx|ko|지진 대피 점검|만날 곳과 비상 가방을 가족과 확인합니다|시장 하루 장부|판 돈과 외상을 그날 적습니다
+mx|en|Earthquake drill check|Agree a meeting place and check the emergency bag with family|Market day book|Record sales and credit on the same day
+mx|es|Revisión para sismos|Acordar el punto de reunión y revisar la mochila de emergencia en familia|Libreta diaria del mercado|Anotar ventas y fiado el mismo día
+ae|ko|현장 여러 말 안전 카드|현장 사람들이 쓰는 말로 안전 문장을 보여 줍니다|한낮 쉬는 시간표|더운 시간의 바깥일을 옮깁니다
+ae|en|Multilingual site safety cards|Show safety lines in the languages workers use|Midday break plan|Move outdoor work away from the hottest hours
+ae|ar|بطاقات سلامة بعدة لغات|عرض جمل السلامة باللغات التي يستخدمها العاملون|جدول استراحة الظهيرة|نقل العمل الخارجي بعيدًا عن أشد الساعات حرًا
+sa|ko|가족 가게 장부|판 돈과 외상을 하루마다 적습니다|라마단 근무표|금식 기간의 일하는 시간을 맞춥니다
+sa|en|Family shop book|Record sales and credit each day|Ramadan shift plan|Arrange working hours during the fasting month
+sa|ar|دفتر متجر العائلة|تسجيل المبيعات والديون كل يوم|جدول العمل في رمضان|ترتيب ساعات العمل خلال شهر الصيام
+za|ko|정전 시간 계획|전기가 끊기는 시간에 맞춰 일을 옮깁니다|계모임 낸 돈 기록|stokvel 회원이 낸 돈과 순서를 함께 봅니다
+za|en|Power cut planner|Move tasks around the hours without electricity|Stokvel payment record|Members see payments and turns together
+us|ko|허리케인 준비표|물, 약, 서류를 미리 챙깁니다|영어와 스페인어 공지|두 언어를 한 장에 놓습니다
+us|en|Hurricane readiness list|Set aside water, medicine and papers early|English and Spanish notice|Place both languages on one sheet
+us|es|Lista para huracanes|Apartar agua, medicinas y documentos con tiempo|Aviso en inglés y español|Poner los dos idiomas en una hoja
+cn|ko|단지 당번표|청소와 안내 당번을 나눕니다|한국 생활 서류 준비|유학 전에 챙길 서류를 순서대로 봅니다
+cn|en|Community duty table|Share cleaning and reception turns|Papers for life in Korea|Go through the papers to prepare before studying abroad
+cn|zh-Hans|小区值班表|分配清洁和接待的值班时间|赴韩生活文件准备|留学前按顺序准备所需文件

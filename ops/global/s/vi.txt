@@ -5,12 +5,12 @@ Chỉ cần đổi ngôn ngữ và tiền tệ
 Cần chỉnh cả quy định và số liệu tại nước bạn
 Không đưa vào vì chỉ dùng cho chế độ của Hàn Quốc
 Hỗ trợ bản địa hóa tùy chọn
-Đổi ngôn ngữ|Chúng tôi đổi ngôn ngữ, tiền tệ, ngày tháng, đơn vị và kiểm tra từng màn hình
-Quy định địa phương|Chúng tôi thêm mức phí, tên giấy tờ và cơ quan phụ trách, đối chiếu với nguồn chính thức
-Người bản ngữ kiểm tra|Người bản ngữ đọc và sửa nội dung
-Ứng dụng mới mỗi tháng|Chúng tôi chọn ứng dụng mới phù hợp và bổ sung mỗi tháng
-Đào tạo nhân viên|Nhân viên học trực tuyến và cùng xem màn hình với chúng tôi
-Giá được báo theo số ứng dụng và số ngôn ngữ. Các ứng dụng này sẽ mở sau khi điều chỉnh xong. Hôm nay chưa dùng được tất cả.
+Đổi ngôn ngữ|Chúng tôi đổi ngôn ngữ, tiền tệ, ngày tháng, đơn vị và kiểm tra từng màn hình. 10 ứng dụng KRW 900,000, 50 ứng dụng KRW 2,900,000
+Quy định địa phương|Chúng tôi thêm mức phí, tên giấy tờ và cơ quan phụ trách, đối chiếu với nguồn chính thức. 1 ứng dụng KRW 290,000, 10 ứng dụng KRW 1,900,000
+Người bản ngữ kiểm tra|Người bản ngữ đọc và sửa nội dung. Chi phí thực tế cộng 20%
+Ứng dụng mới mỗi tháng|Chúng tôi chọn ứng dụng mới phù hợp và bổ sung mỗi tháng. KRW 190,000 mỗi tháng
+Đào tạo nhân viên|Nhân viên học trực tuyến và cùng xem màn hình với chúng tôi. KRW 290,000 cho 90 phút
+Giá chưa gồm thuế. Số lượng khác sẽ được báo giá riêng. Các ứng dụng này sẽ mở sau khi điều chỉnh xong. Hôm nay chưa dùng được tất cả.
 Xem ứng dụng chỉ cần đổi ngôn ngữ và tiền tệ
 Hiện tên ứng dụng được ghi bằng tiếng Anh.
 Đời sống và cửa hàng

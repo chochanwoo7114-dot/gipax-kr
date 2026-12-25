@@ -7,7 +7,7 @@ g={'__file__':H+'/build.py'}
 with contextlib.redirect_stdout(io.StringIO()):exec(compile(open(H+'/build.py').read().split("G=R+'/global/'")[0],'b','exec'),g)
 C,LN,W,NO=g['C'],g['LN'],g['W'],g['NO'];L=[l for l in LN if l!='ko']
 rd=lambda k,l:open(f'{H}/{k}/{l}.txt',encoding='utf8').read()
-RAW={(k,l):rd(k,l) for k in'lms' for l in LN};X={q:t.rstrip('\n').split('\n') for q,t in RAW.items()};ALL={l:'\n'.join(RAW[k,l] for k in'lms') for l in LN}
+RAW={(k,l):rd(k,l) for k in'lms' for l in LN};X={q:t.rstrip('\n').split('\n') for q,t in RAW.items()};IDT=open(H+'/idea.txt',encoding='utf8').read().strip().split('\n');ALL={l:'\n'.join([RAW[k,l] for k in'lms']+['\n'.join(x.split('|')[2:]) for x in IDT if x.split('|')[1]==l]) for l in LN}
 fp={l:hashlib.sha256((ALL[l]+ALL['ko']).encode()).hexdigest()[:16] for l in L}
 CK='''본문 줄 수|메리트 글 줄 수|지원 글 줄 수|본문 칸 수|메리트 글 칸 수|지원 글 칸 수|빈 줄 없음|줄 앞뒤 빈칸 없음|겹친 빈칸·탭 없음|빈 칸 없음
 자리표가 한국어와 같음|모르는 자리표 없음|중괄호 짝|구축비 자리|계약금과 잔금 자리|본사 몫 자리|모집 수 자리|개월 자리|소개 몫 자리|수를 넣은 뒤 남은 자리 없음

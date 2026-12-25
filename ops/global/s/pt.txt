@@ -5,12 +5,12 @@ Só falta trocar idioma e moeda
 Também é preciso adaptar regras e números locais
 Excluídos porque servem só ao sistema coreano
 Adaptação local opcional
-Troca de idioma|Trocamos idioma, moeda, datas e unidades e conferimos cada tela
-Regras locais|Incluímos taxas, nomes de documentos e órgãos, conferidos em fontes oficiais
-Revisão por nativo|Uma pessoa nativa lê e corrige o texto
-Novos apps todo mês|Escolhemos os novos que servem para você e incluímos todo mês
-Treinamento da equipe|Sua equipe aprende on-line vendo a tela conosco
-O preço depende do número de apps e de idiomas. Estes apps abrem depois da adaptação. Hoje nem todos podem ser usados.
+Troca de idioma|Trocamos idioma, moeda, datas e unidades e conferimos cada tela. 10 apps KRW 900,000, 50 apps KRW 2,900,000
+Regras locais|Incluímos taxas, nomes de documentos e órgãos, conferidos em fontes oficiais. 1 app KRW 290,000, 10 apps KRW 1,900,000
+Revisão por nativo|Uma pessoa nativa lê e corrige o texto. Custo real mais 20%
+Novos apps todo mês|Escolhemos os novos que servem para você e incluímos todo mês. KRW 190,000 por mês
+Treinamento da equipe|Sua equipe aprende on-line vendo a tela conosco. KRW 290,000 por 90 minutos
+Os preços não incluem impostos. Outras quantidades têm orçamento próprio. Estes apps abrem depois da adaptação. Hoje nem todos podem ser usados.
 Ver os apps em que só mudam idioma e moeda
 Por enquanto, os nomes aparecem em inglês.
 Dia a dia e lojas

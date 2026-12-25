@@ -5,12 +5,12 @@ Need only language and currency changes
 Need local rules and figures as well
 Left out because they serve Korean systems only
 Optional localisation support
-Language change|We change the language, currency, dates and units, then check every screen
-Local rules|We add local rates, document names and offices, checked against official sources
-Native review|A native speaker reads and corrects the text
-New apps each month|We pick suitable new apps and add them every month
-Staff training|Your staff learn online while looking at the screen with us
-Prices are quoted by the number of apps and languages. These apps open after they are adapted. Not all of them can be used today.
+Language change|We change the language, currency, dates and units, then check every screen. 10 apps KRW 900,000, 50 apps KRW 2,900,000
+Local rules|We add local rates, document names and offices, checked against official sources. 1 app KRW 290,000, 10 apps KRW 1,900,000
+Native review|A native speaker reads and corrects the text. Actual cost plus 20%
+New apps each month|We pick suitable new apps and add them every month. KRW 190,000 per month
+Staff training|Your staff learn online while looking at the screen with us. KRW 290,000 for 90 minutes
+Tax is not included. We quote other quantities. These apps open after they are adapted. Not all of them can be used today.
 See the apps that need only language and currency changes
 App names are shown in English for now.
 Daily life and shops

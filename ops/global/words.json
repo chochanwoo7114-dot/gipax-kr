@@ -1,6 +1,9 @@
 {
 "en": [
-"GIPAX"
+"GIPAX",
+"KRW",
+"Tet",
+"Stokvel"
 ],
 "de": [
 "Anschreibebuch",
@@ -15,10 +18,12 @@
 "KI-Vortrag",
 "Mitgliederinfos",
 "Semesterzugang",
-"Statistikberichte"
+"Statistikberichte",
+"KRW"
 ],
 "fr": [
-"GIPAX"
+"GIPAX",
+"KRW"
 ],
 "it": [
 "App",
@@ -30,7 +35,8 @@
 "e-book",
 "sull’IA",
 "un’IA",
-"un’app"
+"un’app",
+"KRW"
 ],
 "es": [
 "API",
@@ -45,7 +51,8 @@
 "implementador",
 "implementadores",
 "responderle",
-"superapp"
+"superapp",
+"KRW"
 ],
 "pt": [
 "API",
@@ -57,7 +64,8 @@
 "apps",
 "contraturno",
 "e-books",
-"superapp"
+"superapp",
+"KRW"
 ],
 "vi": [
 "API",
@@ -72,7 +80,8 @@
 "tour",
 "tùy",
 "video",
-"xóa"
+"xóa",
+"KRW"
 ],
 "id": [
 "Chat",
@@ -103,7 +112,9 @@
 "server",
 "seusai",
 "tanggalnya",
-"web"
+"web",
+"KRW",
+"RT"
 ],
 "th": [
 "ๆ",
@@ -120,6 +131,7 @@
 "صالونات",
 "فأخبرونا",
 "مجانيون",
-"يحتاجه"
+"يحتاجه",
+"KRW"
 ]
 }
