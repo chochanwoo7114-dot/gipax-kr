@@ -1,14 +1,68 @@
 {
- "at": "2026-12-24 17:49",
- "products": 447,
- "files": 427,
+ "at": "2026-12-25 10:52",
+ "products": 456,
+ "files": 436,
  "online": 20,
  "ok": 447,
- "found": 0,
+ "found": 9,
  "fixed": [],
- "left": [],
+ "left": [
+  {
+   "code": "FW-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 외국인 직원 기한 월 알림권"
+  },
+  {
+   "code": "FW-REPORT",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 외국인 고용 서류·기한 점검 보고서"
+  },
+  {
+   "code": "FW-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 외국인 직원 1년 관리 실행표"
+  },
+  {
+   "code": "SHIFT-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 근무표 월 작성권"
+  },
+  {
+   "code": "SHIFT-REPORT",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 교대 근무 점검 보고서"
+  },
+  {
+   "code": "SHIFT-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 교대제 개편 실행표"
+  },
+  {
+   "code": "EWA-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 급여 미리 받기 월 정산 점검권"
+  },
+  {
+   "code": "EWA-RULE",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 운영 규정·신청서·안내문 서식 묶음"
+  },
+  {
+   "code": "EWA-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 급여 미리 받기 도입 실행표"
+  }
+ ],
  "live": true,
  "days": [
+  {
+   "at": "2026-12-25 10:52",
+   "ok": 447,
+   "products": 456,
+   "found": 9,
+   "fixed": 0,
+   "left": 9
+  },
   {
    "at": "2026-12-24 17:49",
    "ok": 447,
