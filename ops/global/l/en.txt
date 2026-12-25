@@ -116,7 +116,7 @@ Start plus 300 common apps
 Wide plus 100 specialist apps for one sector
 Specialist plus 100 local apps, your own website and AI support links. {y2} from the second year
 Start plus 100 specialist apps for this sector
-Country|Start plus 100 local apps
+Local apps|Start plus 100 local apps
 Try it before you decide
 One free day
 Your organisation picks one app and uses it for a day at no cost. When you ask, we email you the apps open now and the date.
