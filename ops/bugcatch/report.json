@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24 23:28 UTC",
- "items": 1324,
+ "at": "2026-12-25 00:25 UTC",
+ "items": 1325,
  "data": [],
  "homes": [
   {
@@ -27,6 +27,13 @@
   {
    "n": "중소기업 앱",
    "u": "https://www.gipax.kr/sme/",
+   "js": [],
+   "bugs": [],
+   "card": false
+  },
+  {
+   "n": "GIPAX 24개국",
+   "u": "https://www.gipax.kr/global/",
    "js": [],
    "bugs": [],
    "card": false
