@@ -485,3 +485,5 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 - [다음방문](https://www.gipax.kr/visit/): 찾아가서 일하는 사장님의 작업확인서와 다시 연락할 날
 - [복지한칸](https://www.gipax.kr/perks/): 작은 회사 직원이 힘든 날 여는 생활 도구 24칸과 직원 투표
 - [담당자책상](https://www.gipax.kr/desk/): 경리, 총무, 인사, 안전, 구매 담당자의 이번 주 할 일과 보고 글
+- [담당자 알림](https://www.gipax.kr/desk/notice/): 작은 회사 담당자에게 싣는 회사 알림. 지금 세 회사 무료, 100명이 모인 뒤 읽은 분 한 명 2,000원, 한 번 최대 20만 원(부가세 따로)
+- [경력 이음 바로 이야기](https://www.gipax.kr/seniorpro/talk/): 중소기업과 은퇴 전문가가 둘 다 좋다고 하면 연락처를 나누는 자문, 용역 연결. 잇는 값 없음
