@@ -1,6 +1,6 @@
 """다음방문, 복지한칸, 담당자책상 세 홈을 만든다. python3 ops/trio/build.py"""
 import json,os,shutil,re
-R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));H=os.path.dirname(os.path.abspath(__file__));V='4'
+R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));H=os.path.dirname(os.path.abspath(__file__));V='5'
 FOOT='''<footer><div class="w"><p>판매 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477. 운영 국회일보사, 대표 조찬우, 사업자등록번호 868-15-02223. 서울 강남구 강남대로92길 31, 6층 107호. <a href="tel:027833114">02-783-3114</a> <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p><p class="fl"><a href="/">지팍스 첫 화면</a><a href="/buy/">단체 구매 안내</a><a href="/#privacy">개인정보처리방침</a><a href="/#terms">이용약관</a></p></div></footer>'''
 def form(home,opts,ask,ad='',at=''):
     return f'''<form id="fm" data-home="{home}"{at} novalidate><div class="f2"><label>구분<select id="fm-k">{''.join(f'<option>{o}</option>' for o in opts)}</select></label><label>회사나 단체 이름<input id="fm-o" autocomplete="organization" maxlength="60"></label><label>이름<input id="fm-n" autocomplete="name" maxlength="40"></label><label>전화번호 또는 메일<input id="fm-e" maxlength="80"></label></div><label>{ask}<textarea id="fm-x" rows="4" maxlength="1500"></textarea></label><label class="ck"><input type="checkbox" id="fm-c"><span>[필수] 답을 드리기 위해 이름, 연락처, 적은 내용을 받는 데 동의합니다. 접수 시스템은 Google LLC 서비스를 쓰고, 처리가 끝나면 1년 안에 지웁니다. 동의하지 않으면 접수할 수 없습니다.</span></label>{ad}<button class="b" id="fm-b">보내기</button><p id="fm-m" role="status"></p></form>'''
