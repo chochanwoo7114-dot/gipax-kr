@@ -13,19 +13,23 @@ Un site web conçu pour le secteur
 Connexion au téléphone et au chat avec IA
 Nous créons les applis par étapes après le contrat et n’ouvrons que celles qui passent 100 contrôles. Tout n’est pas encore prêt.
 14 secteurs
+Choisir une application à la fois
+Une application courante|Argent, personnel, contrats ou stock, pour tout organisme
+Une application spécialisée|Conçue pour le travail d’un secteur
 Cinq formules
 Prix par organisme et par an, hors taxes. Ce sont des prix prévus. Le devis écrit fixe le prix final.
 Ce qui change dans le travail
 Voici 30 changements que nous visons. Ce ne sont pas des résultats d’organismes réels.
 Conditions des partenaires commerciaux
 Dépôt de garantie|Aucun
-Prix à payer|KRW 100,000,000 pour créer le système et le site web, hors taxes
-Places|Jusqu’à 100 par pays, dans l’ordre de signature des contrats
+Coût, {q1} premiers partenaires|{f1} pour le système et le site, hors taxes. {s1} % du produit des ventes est versé au siège
+Coût, à partir du {q3}e|{f2} pour la même prestation. {s2} % du produit des ventes est versé au siège
+Places|Jusqu’à {q2} par pays, dans l’ordre de signature des contrats
 Vous recevez|Un site pour un secteur, un système de vente, une formation et 12 mois de corrections
 Votre rôle|Informer les organismes, aider aux devis et contrats, recevoir les premières demandes
 Étapes|Déclarer votre intérêt, recevoir les documents conformes au droit local, examiner, signer, créer
 Nous recevons seulement des déclarations d’intérêt pour l’instant. N’envoyez pas d’argent.
-La commission et le territoire figureront dans le contrat. Nous ne promettons aucun revenu. Ceci n’est pas une offre de contrat.
+Le calcul du produit des ventes, les dates de versement et le territoire figurent dans les documents du contrat. Nous ne promettons aucun revenu. Ceci n’est pas une offre de contrat.
 Nous ne recrutons pas de partenaires dans ce pays pour l’instant. Nous recevons seulement les demandes de devis des organismes.
 Fermer
 Ne plus afficher aujourd’hui
@@ -65,7 +69,7 @@ Départ|100 applis gratuites et un écran d’accueil à votre nom
 Base|Départ plus 100 applis existantes
 Large|Départ plus 300 applis existantes
 Spécialisée|Large plus 300 applis spécialisées
-Complète|Spécialisée plus votre site web et l’assistance IA. KRW 12,900,000 dès la deuxième année
+Complète|Spécialisée plus votre site web et l’assistance IA. {y2} dès la deuxième année
 Accueil
 L’écran répond d’abord aux questions courantes
 Les demandes de la nuit sont triées le matin

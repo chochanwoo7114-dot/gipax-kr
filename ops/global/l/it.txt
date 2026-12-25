@@ -13,19 +13,23 @@ Un sito web creato per il settore
 Collegamento a telefono e chat con IA
 Creiamo le app a tappe dopo il contratto e apriamo solo quelle che superano 100 controlli. Oggi non è tutto pronto.
 14 settori
+Scegliere singole app
+Un’app di uso comune|Denaro, personale, contratti o scorte, per ogni ente
+Un’app specialistica|Fatta per il lavoro di un settore
 Cinque pacchetti
 Prezzo per ente e per anno, tasse escluse. Sono prezzi previsti. Il preventivo scritto fissa il prezzo finale.
 Come cambia il lavoro
 Sono 30 cambiamenti a cui puntiamo. Non sono risultati di enti reali.
 Condizioni per i partner di vendita
 Cauzione|Nessuna
-Costo|KRW 100,000,000 per creare il sistema e il sito web, tasse escluse
-Posti|Fino a 100 per Paese, in ordine di firma del contratto
+Costo, primi {q1} partner|{f1} per sistema e sito, tasse escluse. Il {s1}% del ricavato delle vendite va alla sede centrale
+Costo, dal partner {q3}|{f2} per lo stesso lavoro. Il {s2}% del ricavato delle vendite va alla sede centrale
+Posti|Fino a {q2} per Paese, in ordine di firma del contratto
 Lei riceve|Sito di un settore, sistema di vendita, formazione e 12 mesi di correzioni
 Il suo compito|Informare gli enti, aiutare con preventivi e contratti, ricevere le prime richieste
 Passi|Segnalare interesse, ricevere documenti conformi alla legge locale, esaminare, firmare, creare
 Per ora raccogliamo solo manifestazioni di interesse. Non invii denaro.
-Provvigione e zona saranno scritte nel contratto. Non promettiamo guadagni. Questa non è un’offerta di contratto.
+Il calcolo del ricavato, le date di versamento e la zona sono scritti nei documenti del contratto. Non promettiamo guadagni. Questa non è un’offerta di contratto.
 Per ora non cerchiamo partner in questo Paese. Riceviamo solo richieste di preventivo dagli enti.
 Chiudi
 Non mostrare oggi
@@ -65,7 +69,7 @@ Avvio|100 app gratuite e schermata iniziale con il vostro nome
 Base|Avvio più 100 app esistenti
 Ampio|Avvio più 300 app esistenti
 Specialistico|Ampio più 300 app specializzate
-Completo|Specialistico più sito web dedicato e collegamento all’IA. KRW 12,900,000 dal secondo anno
+Completo|Specialistico più sito web dedicato e collegamento all’IA. {y2} dal secondo anno
 Sportello
 Lo schermo risponde prima alle domande comuni
 Le richieste della notte sono ordinate al mattino

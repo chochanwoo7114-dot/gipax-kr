@@ -13,19 +13,23 @@ A website built for the sector
 Links to AI phone and chat support
 We build apps in stages after a contract and open only those that pass 100 checks. Not everything is ready today.
 14 sectors
+Choosing single apps
+One everyday app|Money, staff, contracts or stock, for any organisation
+One specialist app|Made for the work of one sector
 Five packages
 Price per organisation per year, tax not included. These are planned prices. A written quote sets the final price.
 How the work changes
 These are 30 changes we aim for. They are not results from real organisations.
 Local sales partner terms
 Deposit|None
-Fee|KRW 100,000,000 for building the system and website, tax not included
-Places|Up to 100 per country, in the order contracts are signed
+Fee, first {q1} partners|{f1} for building the system and website, tax not included. {s1}% of sales proceeds go to head office
+Fee, from partner {q3}|{f2} for the same work. {s2}% of sales proceeds go to head office
+Places|Up to {q2} per country, in the order contracts are signed
 You get|A website for one sector, a sales system, training and 12 months of fixes
 You do|Tell local organisations, help with quotes and contracts, take first enquiries
 Steps|Register interest, receive documents that meet local law, review, contract, build
 We are only taking expressions of interest now. Please do not send money.
-Commission and territory will be written in the contract documents. We do not promise income. This is not an offer of a contract.
+The contract documents will say how proceeds are calculated, when they are paid and which territory you cover. We do not promise income. This is not an offer of a contract.
 We are not recruiting partners in this country now. We only take quote requests from organisations.
 Close
 Hide for today
@@ -65,7 +69,7 @@ Start|100 free apps and a home screen with your name
 Basic|Start plus 100 existing apps
 Wide|Start plus 300 existing apps
 Specialist|Wide plus 300 specialist apps
-Complete|Specialist plus your own website and AI support links. KRW 12,900,000 from the second year
+Complete|Specialist plus your own website and AI support links. {y2} from the second year
 Front desk
 The screen answers common questions first
 Night enquiries are sorted by morning

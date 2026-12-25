@@ -13,19 +13,23 @@ Um site feito para o setor
 Ligação com telefone e chat de IA
 Criamos os apps por etapas depois do contrato e abrimos só os que passam em 100 verificações. Hoje nem tudo está pronto.
 14 setores
+Escolher aplicativos avulsos
+Um aplicativo do dia a dia|Dinheiro, equipe, contratos ou estoque, para qualquer organização
+Um aplicativo especializado|Feito para o trabalho de um setor
 Cinco pacotes
 Preço por organização e por ano, sem impostos. São preços previstos. O orçamento escrito define o preço final.
 Como o trabalho muda
 São 30 mudanças que buscamos. Não são resultados de organizações reais.
 Condições para parceiros de venda
 Caução|Nenhuma
-Valor a pagar|KRW 100,000,000 para criar o sistema e o site, sem impostos
-Vagas|Até 100 por país, na ordem de assinatura do contrato
+Custo, primeiros {q1} parceiros|{f1} pelo sistema e site, impostos à parte. {s1}% do valor das vendas vai para a sede
+Custo, a partir do parceiro {q3}|{f2} pelo mesmo trabalho. {s2}% do valor das vendas vai para a sede
+Vagas|Até {q2} por país, na ordem de assinatura do contrato
 Você recebe|Site de um setor, sistema de vendas, treinamento e 12 meses de correções
 Sua tarefa|Informar organizações, ajudar com orçamentos e contratos, receber os primeiros contatos
 Etapas|Registrar interesse, receber documentos conforme a lei local, analisar, assinar, criar
 Por enquanto recebemos só registros de interesse. Não envie dinheiro.
-A comissão e a região estarão no contrato. Não prometemos renda. Isto não é uma oferta de contrato.
+Os documentos do contrato dizem como o valor é calculado, quando é pago e qual é a sua região. Não prometemos renda. Isto não é uma oferta de contrato.
 No momento não buscamos parceiros neste país. Recebemos só pedidos de orçamento de organizações.
 Fechar
 Não mostrar hoje
@@ -65,7 +69,7 @@ Início|100 apps grátis e tela inicial com seu nome
 Básico|Início mais 100 apps existentes
 Amplo|Início mais 300 apps existentes
 Especial|Amplo mais 300 apps especializados
-Completo|Especial mais site próprio e ligação com IA. KRW 12,900,000 a partir do segundo ano
+Completo|Especial mais site próprio e ligação com IA. {y2} a partir do segundo ano
 Atendimento
 A tela responde primeiro as dúvidas comuns
 Os contatos da noite estão organizados de manhã

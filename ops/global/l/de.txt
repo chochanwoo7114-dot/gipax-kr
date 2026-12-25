@@ -13,19 +13,23 @@ Eine Website für den Bereich
 Anbindung an KI-Telefon und Chat
 Wir bauen die Apps nach Vertragsschluss schrittweise und öffnen nur, was 100 Prüfungen besteht. Heute ist noch nicht alles fertig.
 14 Bereiche
+Einzelne Apps wählen
+Eine Alltags-App|Geld, Personal, Verträge oder Lager, für jede Einrichtung
+Eine Fach-App|Für die Arbeit eines Bereichs gemacht
 Fünf Pakete
 Jahrespreis je Einrichtung, ohne Steuer. Geplante Preise. Verbindlich ist das schriftliche Angebot.
 So ändert sich die Arbeit
 Das sind 30 Änderungen, die wir anstreben. Es sind keine Ergebnisse echter Einrichtungen.
 Bedingungen für Vertriebspartner
 Kaution|Keine
-Gebühr|KRW 100,000,000 für Aufbau des Systems und der Website, ohne Steuer
-Plätze|Bis zu 100 je Land, in der Reihenfolge der Vertragsabschlüsse
+Kosten, erste {q1} Partner|{f1} für System und Website, ohne Steuer. {s1} % der Verkaufserlöse gehen an die Zentrale
+Kosten, ab Partner {q3}|{f2} für die gleiche Leistung. {s2} % der Verkaufserlöse gehen an die Zentrale
+Plätze|Bis zu {q2} je Land, in der Reihenfolge der Vertragsabschlüsse
 Sie erhalten|Website für einen Bereich, Vertriebssystem, Schulung und 12 Monate Korrekturen
 Ihre Aufgabe|Einrichtungen informieren, bei Angebot und Vertrag helfen, erste Anfragen annehmen
 Ablauf|Interesse melden, Unterlagen nach Landesrecht erhalten, prüfen, Vertrag, Aufbau
 Zurzeit nehmen wir nur Interessenmeldungen an. Bitte senden Sie kein Geld.
-Provision und Gebiet stehen in den Vertragsunterlagen. Wir versprechen keine Einnahmen. Dies ist kein Vertragsangebot.
+Berechnung der Erlöse, Zahlungstermine und Gebiet stehen in den Vertragsunterlagen. Wir versprechen kein Einkommen. Dies ist kein Vertragsangebot.
 In diesem Land suchen wir zurzeit keine Partner. Wir nehmen nur Angebotsanfragen von Einrichtungen an.
 Schließen
 Heute nicht mehr zeigen
@@ -65,7 +69,7 @@ Start|100 kostenlose Apps und Startseite mit Ihrem Namen
 Basis|Start plus 100 bestehende Apps
 Breit|Start plus 300 bestehende Apps
 Fach|Breit plus 300 Fach-Apps
-Komplett|Fach plus eigene Website und KI-Anbindung. KRW 12,900,000 ab dem zweiten Jahr
+Komplett|Fach plus eigene Website und KI-Anbindung. {y2} ab dem zweiten Jahr
 Schalter
 Der Bildschirm beantwortet häufige Fragen zuerst
 Anfragen aus der Nacht sind morgens sortiert

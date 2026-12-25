@@ -13,19 +13,23 @@ Un sitio web hecho para el sector
 Conexión con teléfono y chat de IA
 Creamos las apps por etapas después del contrato y abrimos solo las que superan 100 controles. Hoy no está todo listo.
 14 sectores
+Elegir aplicaciones sueltas
+Una aplicación de uso diario|Dinero, personal, contratos o existencias, para cualquier organización
+Una aplicación especializada|Hecha para el trabajo de un sector
 Cinco paquetes
 Precio por organización y año, sin impuestos. Son precios previstos. El presupuesto escrito fija el precio final.
 Así cambia el trabajo
 Son 30 cambios que buscamos. No son resultados de organizaciones reales.
 Condiciones para socios de venta
 Fianza|Ninguna
-Pago|KRW 100,000,000 por crear el sistema y el sitio web, sin impuestos
-Plazas|Hasta 100 por país, por orden de firma del contrato
+Coste, primeros {q1} socios|{f1} por el sistema y el sitio web, impuestos aparte. El {s1}% del dinero de las ventas va a la sede central
+Coste, desde el socio {q3}|{f2} por el mismo trabajo. El {s2}% del dinero de las ventas va a la sede central
+Plazas|Hasta {q2} por país, por orden de firma del contrato
 Usted recibe|Sitio web de un sector, sistema de ventas, formación y 12 meses de correcciones
 Su tarea|Informar a organizaciones, ayudar con presupuestos y contratos, atender las primeras consultas
 Pasos|Registrar interés, recibir documentos según la ley local, revisar, firmar, crear
 Por ahora solo recibimos registros de interés. No envíe dinero.
-La comisión y la zona constarán en el contrato. No prometemos ingresos. Esto no es una oferta de contrato.
+Los documentos del contrato indican cómo se calcula ese dinero, cuándo se paga y qué zona le corresponde. No prometemos ingresos. Esto no es una oferta de contrato.
 Por ahora no buscamos socios en este país. Solo recibimos solicitudes de presupuesto de organizaciones.
 Cerrar
 No mostrar hoy
@@ -65,7 +69,7 @@ Inicio|100 apps gratis y pantalla inicial con su nombre
 Básico|Inicio más 100 apps existentes
 Amplio|Inicio más 300 apps existentes
 Especial|Amplio más 300 apps especializadas
-Completo|Especial más sitio web propio y conexión con IA. KRW 12,900,000 desde el segundo año
+Completo|Especial más sitio web propio y conexión con IA. {y2} desde el segundo año
 Atención
 La pantalla responde primero lo más común
 Las consultas de la noche están ordenadas por la mañana

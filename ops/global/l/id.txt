@@ -13,19 +13,23 @@ Situs web khusus untuk bidang itu
 Sambungan ke telepon dan obrolan AI
 Kami membuat aplikasi bertahap setelah kontrak dan hanya membuka yang lulus 100 pemeriksaan. Saat ini belum semuanya siap.
 14 bidang
+Memilih aplikasi satu per satu
+Satu aplikasi kerja harian|Uang, pegawai, kontrak, atau stok, untuk lembaga apa pun
+Satu aplikasi khusus|Dibuat untuk pekerjaan satu bidang
 Lima paket
 Harga per lembaga per tahun, belum termasuk pajak. Ini harga rencana. Penawaran tertulis menentukan harga akhir.
 Begini pekerjaan berubah
 Ini 30 perubahan yang kami tuju, bukan hasil dari lembaga nyata.
 Syarat mitra penjualan setempat
 Uang jaminan|Tidak ada
-Biaya|KRW 100,000,000 untuk membangun sistem dan situs web, belum termasuk pajak
-Jumlah|Paling banyak 100 mitra per negara, menurut urutan tanda tangan kontrak
+Biaya, {q1} mitra pertama|{f1} untuk membangun sistem dan situs web, belum termasuk pajak. {s1}% hasil penjualan disetor ke kantor pusat
+Biaya, mulai mitra ke-{q3}|{f2} untuk pekerjaan yang sama. {s2}% hasil penjualan disetor ke kantor pusat
+Jumlah|Paling banyak {q2} mitra per negara, menurut urutan tanda tangan kontrak
 Anda menerima|Situs web satu bidang, sistem penjualan, pelatihan, dan perbaikan selama 12 bulan
 Tugas Anda|Memperkenalkan ke lembaga setempat, membantu penawaran dan kontrak, menerima pertanyaan pertama
 Langkah|Daftar minat, terima dokumen sesuai hukum setempat, pelajari, kontrak, pembangunan
 Saat ini kami hanya menerima pendaftaran minat. Jangan mengirim uang.
-Komisi dan wilayah akan ditulis dalam dokumen kontrak. Kami tidak menjanjikan penghasilan. Ini bukan penawaran kontrak.
+Cara menghitung hasil penjualan, tanggal setoran, dan wilayah Anda ditulis dalam dokumen kontrak. Kami tidak menjanjikan pendapatan. Ini bukan penawaran kontrak.
 Saat ini kami tidak mencari mitra di negara ini. Kami hanya menerima permintaan harga dari lembaga.
 Tutup
 Jangan tampilkan hari ini
@@ -65,7 +69,7 @@ Mulai|100 aplikasi gratis dan layar awal dengan nama lembaga
 Dasar|Paket Mulai ditambah 100 aplikasi yang ada
 Luas|Paket Mulai ditambah 300 aplikasi yang ada
 Khusus|Paket Luas ditambah 300 aplikasi khusus
-Lengkap|Paket Khusus ditambah situs web sendiri dan sambungan AI. KRW 12,900,000 mulai tahun kedua
+Lengkap|Paket Khusus ditambah situs web sendiri dan sambungan AI. {y2} mulai tahun kedua
 Loket
 Layar menjawab dulu pertanyaan umum
 Pertanyaan malam sudah rapi di pagi hari
