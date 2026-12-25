@@ -113,24 +113,24 @@ def page(key, T, B):
     canon = f'https://www.gipax.kr/ask/{key}/'
     title = (f'{en} — Questions & answers' if EN else f'{n} 자주 묻는 질문 — {en}')
     sub = (f'{desc}' if EN else f'{desc} 아래는 사람들이 AI 비서와 검색창에 자주 묻는 질문과 {n}의 답입니다.')
-    foot = ('Run by GIP-QUANTUM (국회일보사), Seoul · +82-2-783-3114 · news@dailypress.co.kr' if EN else
+    foot = ('Run by GIP-QUANTUM (국회일보사), Seoul · <a href="tel:+8227833114">+82-2-783-3114</a> · news@dailypress.co.kr' if EN else
             '운영 지팍스(GIPAX) · GIP-QUANTUM · 상담 02-783-3114 · news@dailypress.co.kr<br>가격이 적힌 상품은 페이지 게시 금액 기준입니다. 투자 권유·수익 보장을 하지 않으며, 지원금·선정 여부는 각 기관이 정합니다. 법률·세무는 일반 정보이며 구체적 사안은 전문가와 상담하세요.')
     return f'''<!DOCTYPE html><html lang="{'en' if EN else 'ko'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{canon}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:url" content="{canon}">
+<link rel="canonical" href="{canon}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="https://www.gipax.kr/og.png">
 <meta name="date" content="{TODAY.isoformat()}"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
 <header><div class="w"><p class="k"><a href="https://www.gipax.kr/ask/">{'GIP family Q&A' if EN else 'GIP 39개 홈 질문 모음'}</a></p><h1>{html.escape(title)}</h1><p class="s">{html.escape(sub)}</p>
 <a class="go" href="{html.escape(url)}">{('Visit ' + html.escape(en)) if EN else html.escape(n) + ' 바로 가기'}</a></div></header>
 <main class="w">{''.join(arts)}</main>
-<footer class="w">{foot}<br>{'Updated' if EN else '갱신'} {TODAY.isoformat()}</footer></body></html>'''
+<footer class="w">{foot}<br>{'Updated' if EN else '갱신'} {TODAY.isoformat()}<br><a href="/#privacy">개인정보처리방침</a> <a href="/#terms">이용약관</a> <a href="/#refund">환불 안내</a></footer><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
 
 def index():
     li = ''.join(f'<li><a href="/ask/{k}/"><b>{html.escape(S[k][0])} · {html.escape(S[k][1])}</b><small>{html.escape(S[k][3])}</small></a></li>' for k in ORDER)
     return f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GIP 39개 홈 자주 묻는 질문 모음</title><meta name="description" content="GIP-QUANTUM 39개 전문 홈이 답하는 질문 모음 — 정책자금·세무·인사·보안·수출·창업·경제 교육.">
-<link rel="canonical" href="https://www.gipax.kr/ask/"><style>{CSS}</style></head><body>
+<link rel="canonical" href="https://www.gipax.kr/ask/"><meta property="og:image" content="https://www.gipax.kr/og.png"><style>{CSS}</style></head><body>
 <header><div class="w"><p class="k">GIP-QUANTUM · 국회일보사</p><h1>GIP 39개 홈 자주 묻는 질문 모음</h1><p class="s">사장님과 가족이 AI 비서와 검색창에 자주 묻는 질문을 홈별로 정리했습니다. 홈을 고르면 질문과 답, 바로 가는 길이 나옵니다.</p></div></header>
-<main class="w"><ul class="idx">{li}</ul></main><footer class="w">상담 02-783-3114 · news@dailypress.co.kr · 갱신 {TODAY.isoformat()}</footer></body></html>'''
+<main class="w"><ul class="idx">{li}</ul></main><footer class="w">상담 02-783-3114 · news@dailypress.co.kr · 갱신 {TODAY.isoformat()}<br><a href="/#privacy">개인정보처리방침</a> <a href="/#terms">이용약관</a> <a href="/#refund">환불 안내</a></footer><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
 
 def main():
     P = products(); bdir = os.path.join(HERE, 'bank'); os.makedirs(bdir, exist_ok=True)

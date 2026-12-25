@@ -1,0 +1,1 @@
+{"name": "중소기업 앱 | 업종과 고민을 고르면 할 일이 나옵니다", "short_name": "중소기업 앱", "description": "돈, 세금, 사람, 납품, 안전까지 작은 회사가 날마다 하는 일을 돕는 앱입니다. 무료 앱 100개와 실무 앱 200개.", "id": "/sme/", "start_url": "/sme/", "scope": "/sme/", "display": "standalone", "lang": "ko", "background_color": "#ffffff", "theme_color": "#0f4f5c", "icons": [{"src": "/sme/icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
