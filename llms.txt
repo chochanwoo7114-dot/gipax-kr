@@ -482,3 +482,6 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 - [AI 비서 연결 계산 도구 10](https://www.gipax.kr/aitools/): MCP https://ai-tools-production-04622f63.up.railway.app/mcp, OpenAPI https://ai-tools-production-04622f63.up.railway.app/openapi.json. Free Korean calculators, no login
 - [본부장 지원실](https://www.gipax.kr/partner/): 보증금 없는 소개 파트너 등록과 도구 20가지
 - [기관별 새 제안 42](https://www.gipax.kr/ideas/): 자치단체, 도서관, 대학, 조합 등 14개 분야
+- [다음방문](https://www.gipax.kr/visit/): 찾아가서 일하는 사장님의 작업확인서와 다시 연락할 날
+- [복지한칸](https://www.gipax.kr/perks/): 작은 회사 직원이 힘든 날 여는 생활 도구 24칸과 직원 투표
+- [담당자책상](https://www.gipax.kr/desk/): 경리, 총무, 인사, 안전, 구매 담당자의 이번 주 할 일과 보고 글

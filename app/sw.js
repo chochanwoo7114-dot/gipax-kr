@@ -1,4 +1,4 @@
-var C='gip-sapp-v40',A=['./','index.html','homes.json?v=20','plans.json?v=15','mark-192.png','manifest.webmanifest','boost.js?v=1'];
+var C='gip-sapp-v41',A=['./','index.html','homes.json?v=21','plans.json?v=15','mark-192.png','manifest.webmanifest','boost.js?v=1'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(A)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.indexOf('/app/')!==0)return;
