@@ -26,5 +26,33 @@
 },
 "dur": 214,
 "v": 1
+},
+{
+"id": "2026-12-26",
+"t": "불 켜진 창 하나",
+"seed": 20261226,
+"key": 8,
+"bpm": 84,
+"mood": "night",
+"by": 0,
+"L": {
+"ko": "불 켜진 창 하나",
+"en": "One Lit Window",
+"ja": "灯りのともる窓ひとつ",
+"zh-Hans": "一扇亮着灯的窗",
+"zh-Hant": "一扇亮著燈的窗",
+"de": "Ein erleuchtetes Fenster",
+"fr": "Une fenêtre éclairée",
+"es": "Una ventana encendida",
+"pt": "Uma janela acesa",
+"it": "Una finestra illuminata",
+"vi": "Một ô cửa sổ sáng đèn",
+"th": "หน้าต่างบานเดียวที่เปิดไฟ",
+"id": "Satu Jendela yang Menyala",
+"hi": "एक रोशन खिड़की",
+"ar": "نافذة واحدة مضاءة"
+},
+"v": 1,
+"dur": 188
 }
 ]
