@@ -119,3 +119,7 @@
 - 나가노하라마치: https://www.ntt.com/business/lp/regional-effort/lgpf.html
 - 후쿠오카시: https://www.city.fukuoka.lg.jp/shicho/koho/shisei/social/line_scenario.html
 - 가격: https://giveandsupport.co.jp/aichatbot/ , https://gomisuke.jp/price/ , https://gomiraku.ai/bunbetsu , https://mobilus.co.jp/press-release/18996 , https://www.litcity.ne.jp/ap-portal/
+
+## 새 홈을 연 뒤
+
+`python3 ops/appinfo.py` 의 LIST 에 새 홈을 넣고 돌리면 앱 정보와 앱 그림이 들어간다. AI 질문 칸은 `<script src="/lib/askai.js?v=1" defer></script>` 한 줄이면 된다.

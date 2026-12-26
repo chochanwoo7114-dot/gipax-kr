@@ -32,3 +32,4 @@ if('speechSynthesis' in window){$('rd').hidden=false;$('rd').onclick=function(){
 $('rf').addEventListener('submit',function(e){e.preventDefault();var x=$('r1').value.trim();if(!x)return $('r1').focus();rec.unshift([TD,x.slice(0,160)]);rec=rec.slice(0,60);$('r1').value='';rl();keep()});$('fm').addEventListener('submit',function(e){e.preventDefault()});
 form();run();rl();var I;addEventListener('beforeinstallprompt',function(e){e.preventDefault();I=e;$('in').hidden=false});$('in').onclick=function(){I&&I.prompt()};
 if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('/city/sw.js').catch(function(){})})();
+(function(){var s=document.createElement('script');s.src='/lib/askai.js?v=1';document.body.appendChild(s)})();
