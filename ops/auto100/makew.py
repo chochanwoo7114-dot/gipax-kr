@@ -63,5 +63,5 @@ for s,hook,sc,url,cap,tags,endt,_ in C:
     off+=dur[i-1]-0.5;o=f'v{i}';fc+=f'[{prev}][{i}:v]xfade=transition=fade:duration=0.5:offset={off}[{o}];';prev=o
   fc+=f'[{prev}]format=yuv420p[vo]'
   total=sum(dur)-0.5*4
-  subprocess.run(['ffmpeg','-y','-loglevel','error',*inp,'-f','lavfi','-t',str(total),'-i','anullsrc=r=44100:cl=stereo','-filter_complex',fc,'-map','[vo]','-map','5:a','-c:v','libx264','-preset','veryfast','-crf','23','-r','30','-c:a','aac','-shortest','-movflags','+faststart',f'{OUT}/{s}.mp4'],check=True)
+  subprocess.run(['ffmpeg','-y','-loglevel','error',*inp,'-f','lavfi','-t',str(total),'-i','anullsrc=r=44100:cl=stereo','-filter_complex',fc,'-map','[vo]','-map','5:a','-c:v','libx264','-preset','veryfast','-crf','18','-r','30','-c:a','aac','-shortest','-movflags','+faststart',f'{OUT}/{s}.mp4'],check=True)
   print(s,total)
