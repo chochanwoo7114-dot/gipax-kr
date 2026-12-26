@@ -32,7 +32,7 @@
 - 공공기관 다풀어(기관별 문의 준비): https://www.gipax.kr/agency/
 - 사회보장 다풀어(복지 제도 찾기): https://www.gipax.kr/welfare/
 - 서식 + 양식 백화점: https://www.gipax.kr/forms/
-- 지팍스 200홈(홈페이지 200곳을 상황별로 찾기): https://www.gipax.kr/200/
+- 지팍스 200홈(생활, 가게, 회사 부서, 협회, 자치단체에 필요한 홈과 상품을 낱말로 찾고 주문 요청하기, 홈 연동표): https://www.gipax.kr/200/
 - 협력사 서식관(협력사에 받을 서류를 한 번에 알리기, 협력사 300곳 1년 9,600,000원 부가세 별도): https://www.gipax.kr/supplier/
 - 임직원 생활 안내관(직원이 겪는 집안일을 순서대로 안내, 임직원 1,000명 1년 7,200,000원 부가세 별도): https://www.gipax.kr/staffguide/
 - 주민 생활 안내관(창구에 둘 큰 글씨 안내장 만들기, 기관 1곳 1년 6,000,000원 부가세 별도): https://www.gipax.kr/townguide/

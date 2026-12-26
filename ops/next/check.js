@@ -23,6 +23,8 @@ console.log(`작은 홈 상품 ${n}개 가격 확인`);
 const LO=JSON.parse(fs.readFileSync(R+'ops/low500/list.json','utf8')),cn=fs.readFileSync(R+'coin/index.html','utf8'),lc={};
 for(const x of LO){lc[x[0]]=(lc[x[0]]||0)+1;const i=H.item(x[1]);if(!i||i.price!==x[0]||!i.low)say(x[1]+' 저가 상품 값 다름');if(!cn.includes(`href="${x[4]}"`))say(x[1]+' /coin/ 에 없음')}
 if(Object.keys(lc).join()!=='1000,2000,3000,4000,5000'||Object.values(lc).some(v=>v!==100))say('저가 상품이 값마다 100개가 아님');
+// 200홈(/200/)에 적힌 값이 결제 센터와 같은지. 다르면 matgimai-com/ops/banner/p200.py 를 다시 돌린다
+for(const x of JSON.parse(fs.readFileSync(R+'200/find.json','utf8')).p)if(x[5].startsWith('/pay/#')&&all.get(x[0])!==x[3])say('200홈 값 다름 '+x[0]);
 // 온라인에도 상담에도 없는 묶음
 const c=[...G.consultTiers.B,...G.consultTiers.C],no=G.groups.filter(g=>!G.online.includes(g.id)&&!G.afterOpen.includes(g.id)&&!c.includes(g.id));
 console.log(`상품 ${Object.keys(P).length}개 확인, 고칠 것 ${bad}개. 판매 길이 정해지지 않은 묶음 ${no.length}개: ${no.map(g=>g.id).join(', ')}`);process.exit(bad?1:0);

@@ -28,7 +28,8 @@ for c in('us','cn','jp','in','id'):
         if not os.path.exists(p) or d=='apps':continue
         t=open(p).read();ti=html.unescape(re.search('<title>(.*?)</title>',t)[1]).split('|')[0].strip();de=html.unescape(re.search('name="description" content="(.*?)"',t)[1]);add(f'/local/{c}/{d+"/" if d else ""}',ti,de,0,'',c,0)
 J=lambda p:json.load(open(O+p))
-for i,n,h,x in js([O+'city/r.js',O+'city/g.js']):add(f'/city/{i}/',n,h,1,x,'app')
+for k in 'rg':
+    for i,n,h,x in js([O+f'city/{k}.js']):add(f'/city/{k}/{i}/',n,h,1,x,'app')
 for i,n,h,x in js([O+'libapp/l.js']):add(f'/libapp/{i}/',n,h,2,x,'app')
 for i,n,h,x in js(sorted(glob.glob(O+'univ/[aptf].js'))):add(f'/univ/{i}/',n,h,3,x,'app')
 for i,n,h,x in js(sorted(glob.glob(O+'sme/[cg][0-9].js'))):add(f'/sme/{i}/',n,h,4,x,'app')
