@@ -1,7 +1,7 @@
 /* 생활 안내(teum)·국민 불편(relief) 작은 홈의 상품 코드·가격·이용권. 결제 센터, 작은 홈, 승인 서버가 이 파일 하나를 같이 씁니다.
    ON 을 true 로 바꾸면 작은 홈에 사기 단추가 나오고 유료 도구가 이용권으로 열립니다. products.js 의 clientKey·confirmUrl 을 넣은 뒤에만 켭니다(ops/next/check.js 가 확인).
    학생 심화 앱(univ): UNIV-P001 낱개 · UNIV-C01 갈래 10개 · UNIV-ALL 100개 6개월
-   중소기업 앱(sme): SME-ALL 공통 실무 앱 200개 1년
+   중소기업 앱(sme): SME-P001 낱개 1년 · SME-ALL 공통 실무 앱 200개 1년
    코드: TEUM-H0123-P03 낱개 · TEUM-H0123-A 이 홈 · TEUM-T013-K147 세 홈(주제 안의 1·4·7번째, 0은 10번째) · TEUM-T013-P 주제 · TEUM-S02-Y 분야 1년 · TEUM-S02-M 분야 한 달
          RLF-H101-P02 낱개 · RLF-H101-P12 한 묶음. 가격은 모두 부가세 포함, 이용 기간은 1년(분야 구독만 한 달) */
 (function (W) {
@@ -13,6 +13,8 @@
   var RP = { w: [0, 10000, 11000, 12000, 13000, 13000, 14000, 15000, 16000, 17000, 19000, 69000], n: [0, 10000, 12000, 15000, 19000, 19000, 19000, 24000, 24000, 29000, 35000, 120000], b: [0, 10000, 19000, 19000, 29000, 29000, 29000, 39000, 39000, 49000, 59000, 190000] };
   var RG = 'cncnncnnnnncncnnncnnnnnnnnnccnnnnnncnncnnccwnnnncncnnnnbccnnbnnbcnnnnnwbncwbcnnnncbcnnnnnbwnbcncnwwnnnbwnbnbbbbwnnbcnbbnbnnnbnnwnnnwnnbnnwwcnnnnbnnbnnnbbbbnnbwcwbnnnncbwnnnbbnnbnwcbbnbwnwnbbwnnbnnnnbnwnnbnbnnnbnnwnnbbnbbnnbnwnnwcbnnnwwccnbnwwnnnbbbwnnnnnnnnncnnbbwnbbnbnnnnwnbncwbnnnnnnnnwnnwbbbwwnbnnnnwnwnnnwnbwnwbwnnnnnnnbnwnnbnwnncwnnwbbcbnnnnnbbwnnnnnwwnwwnwbnnnnbnnnwnnnccbnbcnnnnnbnnnwnnnnnncwnwnnbnnnnwnnnbwwnwnnbnbnnwbnwbwnnwnnbbnwwbbnnnnwnbnnwnwnbnnwbnnnnnnnwnwwbnnnwwbnnbcwnncnnwnbnnbnnnwn'; // 국민 불편 1~500번 홈의 가격 묶음. c 는 위급한 분야라 모두 무료
   var vat = function (n) { return Math.round(n * 1.1); }, p2 = function (n) { return ('0' + n).slice(-2); }, p3 = function (n) { return ('00' + n).slice(-3); }, p4 = function (n) { return ('000' + n).slice(-4); };
+  // 1,000원~5,000원 상품 500개(2026-12-26). 부가세 포함 값. 고르는 기준과 화면 고치기는 ops/low500/apply.py
+  var LT = [5,10,12,13,16,27,73,101,102,105,110,111,112,115,117,118,121,123,124,125,128,132,138,141,142,148,152,154,155,161,162,171,172,180,184,190,191,194,197,325,504,521,523,524,525,527,537,538,547,560,581,583,585,586,601,602,603,604,606,612,623,632,642,643,646,650,654,751,755,757,763,764,774,781,792,798,801,803,809,812,815,816,820,822,851,855,858,863,887,912,916,921,928,931,935,939,955,991,992,995], LR = [17,34,46,50,59,61,70,72,87,92,95,100,101,102,103,106,123,124,125,126,129,130,131,147,150,154,163,166,178,183,196,198,203,215,216,228,232,233,238,243,251,254,255,260,261,265,281,282,287,288,290,291,302,303,305,318,319,325,326,331,333,345,346,353,356,359,362,364,370,372,376,380,390,392,393,394,395,397,398,404,419,428,444,446,447,452,454,456,457,458,462,463,468,476,481,488,492,493,494,496];
   // 코드 → 상품. 팔지 않는 코드면 null
   function item(id) {
     var m, x = null;
@@ -25,19 +27,23 @@
       var h = +m[1]; if (h < 1 || h > 1000 || FREE.indexOf(Math.ceil(h / 10)) >= 0) return null;
       if (m[2] === 'A') x = { k: 'H', h: h, name: '생활 안내 ' + h + '번 홈 패키지', base: 20000 };
       else if (TT[+m[3]]) x = { k: 'P', h: h, p: +m[3], name: '생활 안내 ' + h + '번 홈 · ' + TT[+m[3]][0], base: TT[+m[3]][1] };
+      if (x && x.p === 7 && LT.indexOf(h) >= 0) { x.fix = 2000; x.low = 1; }
     } else if ((m = /^RLF-H(\d{3})-P(\d\d)$/.exec(id))) {
       var g = RP[RG[m[1] - 1]], n = g && +m[2] <= 12 ? g[m[2] - 1] : 0; if (!n) return null;
       x = { k: 'R', r: 1, h: +m[1], p: +m[2], name: '국민 불편 ' + +m[1] + '번 홈 · ' + RT[m[2] - 1], base: n };
+      if (x.p === 2 && LR.indexOf(x.h) >= 0) { x.fix = 4000; x.low = 1; }
     }
     else if ((m = /^UNIV-(P(\d{3})|C(\d\d)|ALL)$/.exec(id))) {
       var UC = ['자기소개서와 서류', '면접', '자격증과 어학', '리포트, 통계, 발표', '대학원과 연구', '공모전과 포트폴리오', '창업과 부업', '교환학생과 해외', '졸업과 첫 직장', '전공 계산 도구'];
       if (m[1] === 'ALL') x = { k: 'U', all: 1, name: '학생 심화 앱 100개 · 6개월', fix: 9900, half: true };
       else if (m[3]) { if (+m[3] < 1 || +m[3] > 10) return null; x = { k: 'U', c: +m[3], name: '학생 심화 앱 · ' + UC[m[3] - 1] + ' 10개', fix: 4900 }; }
-      else { if (+m[2] < 1 || +m[2] > 100) return null; x = { k: 'U', h: +m[2], name: '학생 심화 앱 ' + +m[2] + '번', fix: 1900 }; }
+      else { if (+m[2] < 1 || +m[2] > 100) return null; x = { k: 'U', h: +m[2], name: '학생 심화 앱 ' + +m[2] + '번', fix: 1000, low: 1 }; }
       x.base = Math.round(x.fix / 1.1);
     }
     else if (id === 'SME-ALL') { x = { k: 'M', all: 1, name: '중소기업 앱 · 우리 회사 시작 묶음', fix: 108900 }; x.base = 99000; }
+    else if ((m = /^SME-P(\d{3})$/.exec(id))) { var q = +m[1]; if (q < 1 || q > 200) return null; x = { k: 'M', h: q, name: '중소기업 실무 앱 ' + q + '번', fix: q <= 80 || q > 140 && q <= 160 ? 5000 : 3000, low: 1 }; }
     if (!x) return null;
+    if (x.low) x.base = Math.round(x.fix / 1.1);
     x.id = id; x.price = x.fix || vat(x.base); x.term = x.mon ? '한 달' : x.half ? '6개월' : '1년'; return x;
   }
   function price(id) { var x = item(String(id)); return x ? x.price : 0; }
@@ -50,7 +56,7 @@
   // 이 이용권으로 그 홈의 그 도구를 쓸 수 있는가. p 가 없으면 홈 전체
   function covers(id, r, h, p) {
     var x = item(id); if (!x) return false;
-    if (x.k === 'M' || r === 'm') return x.k === 'M' && r === 'm' && h >= 1 && h <= 200;
+    if (x.k === 'M' || r === 'm') return x.k === 'M' && r === 'm' && h >= 1 && h <= 200 && (!!x.all || x.h === h);
     if (x.k === 'U' || r === 'u') return x.k === 'U' && r === 'u' && (!!x.all || x.c === Math.ceil(h / 10) || x.h === h);
     if (!!x.r !== !!r) return false;
     if (r) return x.h === h && (x.p === 12 || x.p === p);

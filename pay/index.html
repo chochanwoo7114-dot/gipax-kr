@@ -87,7 +87,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
     <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
   </div>
-  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>내려받는 다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. (90일 · 1회 사용. 사람이 맞춰 드리는 상품·상담·대행에는 쓰지 못합니다)</div>
+  <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>내려받는 다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드리고, 10번 중 1번 꼴로 <b>50% 쿠폰</b>이 당첨됩니다. <a href="/coin/">1,000원~5,000원 상품 500가지</a>는 값을 낮춘 대신 이 할인 쿠폰이 붙지 않습니다. (90일 · 1회 사용. 사람이 맞춰 드리는 상품·상담·대행에는 쓰지 못합니다)</div>
   <div id="cpbox" hidden style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:14px 18px;margin:0 0 14px"><b>내 쿠폰</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 저장된 쿠폰)</span><ul id="cpL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <div id="mine" hidden style="background:#F0FDFA;border:1px solid #99F6E4;border-radius:14px;padding:16px 18px;margin:0 0 18px"><b>내가 산 프로그램</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 기록된 결제만 보입니다)</span><ul id="mineL" style="margin:8px 0 0;padding-left:20px"></ul></div>
   <p style="margin:0 0 14px"><a href="shop/" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#1E3A5F;color:#fff;font-weight:700;text-decoration:none">지팍스 스토어에서 장바구니에 담기</a></p>
@@ -158,8 +158,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div class="act"><button type="button" class="cancel" id="oCancel">닫기</button><button type="button" class="pay" id="oPay">결제하기</button></div>
 </form></dialog>
 
-<script src="products.js?v=1224k"></script>
-<script src="gpx-home.js?v=1225b"></script>
+<script src="products.js?v=1226b"></script>
+<script src="gpx-home.js?v=1226b"></script>
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js?v=1224a"></script>
 <script src="gpx-member.js"></script>
@@ -251,6 +251,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     document.getElementById('dPrice').textContent = won(cur.it.price);
     document.getElementById('oErr').textContent = '';
     fillCp();
+    // 1만 원 미만은 건당 수수료가 붙는 가상계좌를 받지 않습니다
+    var va = document.querySelector('input[value=VIRTUAL_ACCOUNT]'), small = cur.it.price < 10000; va.closest('label').hidden = small; if (small && va.checked) document.querySelector('input[value=CARD]').checked = true;
     dlg.showModal(); document.getElementById('oName').focus();
   });
   document.getElementById('oCancel').onclick = function(){ dlg.close(); };

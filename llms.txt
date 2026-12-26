@@ -14,6 +14,7 @@
 - 다국어 영상(24개국 AI 더빙·소셜 송출): https://www.gipax.kr/dub
 - 한류지금 HALLYU NOW(K-콘텐츠): https://www.gipax.kr/kwave/
 - 생활 안내 1,000곳(상속, 내용증명, 보증금, 누수, 배달 일, 모임 총무 등): https://www.gipax.kr/teum/
+- 1,000원~5,000원 상품 500가지(학생, 생활, 사장님, 불편 신고, 부가세 포함): https://www.gipax.kr/coin/
 - 국민 불편 다풀어(분야별 도움받을 곳과 순서): https://www.gipax.kr/relief/
 - 공공기관 다풀어(기관별 문의 준비): https://www.gipax.kr/agency/
 - 사회보장 다풀어(복지 제도 찾기): https://www.gipax.kr/welfare/

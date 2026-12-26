@@ -13,7 +13,7 @@ import { DL } from './dl-list.js'; // 내려받기 파일이 있는 상품 코�
 import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
 const PRICES = {
   ...LIB, // 자료실 상품(LIB-L001 등), 부가세 포함
-  'SUB-CALL-M1': 75900, 'SUB-CALL-M2': 207900, 'SUB-DUTY-M1': 11000, 'SUB-BOOK-S1': 31900, 'SUB-BOOK-S2': 64900, 'SUB-TRIO-M1': 107800, 'PASS-FAMILY-M1': 14900,
+  'SUB-CALL-M1': 75900, 'SUB-CALL-M2': 207900, 'SUB-DUTY-M1': 11000, 'SUB-DUTY-Y1': 99000, 'SUB-BOOK-S1': 31900, 'SUB-BOOK-S2': 64900, 'SUB-TRIO-M1': 107800, 'PASS-FAMILY-M1': 14900,
   'PCK-KIT': 11000, 'PCK-AFTER': 22000, 'PCK-REPORT': 33000, 'VAC-AD': 22000, 'VAC-KIT': 33000, 'VAC-KSC': 33000, 'LL-MONTH': 11000, 'LL-RENEW': 11000, 'LL-KIT': 22000, 'JS-KIT': 11000, 'JS-AFTER': 11000, 'JS-AUCTION': 22000, 'END-ESTATE': 22000,
   'CC-PROMPT': 53900, 'CC-CERT': 108900, 'CC-CIRCLE': 108900, 'CC-GPT': 163900, 'CC-NUM': 209000, 'CC-1ON1': 319000, 'CC-CAMP': 759000, 'CC-TEAM': 1089000,
   'IE-VALUE': 429000, 'IE-CLEAN': 429000, 'IE-SIM': 539000, 'IE-RULE': 539000, 'IE-FAMILY': 759000, 'IE-PLAN': 1089000, 'IE-3RD': 1089000, 'IE-CARE': 1089000, 'IE-HEIR': 1639000,
@@ -208,7 +208,7 @@ export default {
     const data = await r.json().catch(() => ({}));
     if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
     if (cp && env.COUPONS) await env.COUPONS.put(b.coupon.split('.')[1], orderId, { expirationTtl: 60 * 60 * 24 * 120 });
-    const coupon = data.status === 'DONE' ? await issueCoupon(env, m[1], orderId) : null;
+    const coupon = data.status === 'DONE' && !(H.item(m[1]) || {}).low ? await issueCoupon(env, m[1], orderId) : null;
     // 회원이면 무료 서식 쿠폰을 바로 넣어 줌. 여기서 실패해도 결제는 끝난 것이므로 회원 화면에서 다시 받게 함
     let given = 0;
     if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, m[1], price)); } catch (e) {}
