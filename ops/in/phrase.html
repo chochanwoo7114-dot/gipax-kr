@@ -1,0 +1,62 @@
+<div class="w"><h1>말이 안 통할 때<br>이 화면을 보여 주세요</h1><p>인터넷이 없어도 열립니다. 여행 가기 전에 한 번 열어 두세요.</p><div class="row" id="lg" role="group" aria-label="나라 말"></div><div id="sc" aria-live="polite"><p id="bt"></p><small id="ko"></small></div><div class="row"><button class="b" id="sp" type="button">소리로 읽기</button><button class="b o" id="fs" type="button">화면 가득</button><button class="b o" id="cp" type="button">글 복사</button></div><p id="msg" role="status"></p></div>
+<section class="tint"><div class="w"><label for="q">찾기</label><input id="q" type="search" placeholder="예: 화장실, 알레르기, 환불"><div class="row" id="ct" role="group" aria-label="갈래"></div><ul class="li" id="ls"></ul></div></section>
+<section><div class="w"><h2>못 먹는 것 카드</h2><p>고르면 식당에 보여 줄 글이 됩니다.</p><div class="row" id="al" role="group" aria-label="못 먹는 것"></div><h2 style="margin-top:26px">급할 때 전화</h2><ul class="li" id="em"></ul><p>영사콜센터는 24시간 엽니다. 해외에서는 +82-2-3210-0404입니다. 나라 이름이 없는 말은 여러 나라에서 쓰므로 그 나라 긴급 번호를 따로 확인하세요.</p><a class="b" href="tel:+82232100404">영사콜센터 전화</a><p style="margin-top:20px">외국어 글은 현지인 감수를 받지 않았습니다. 병원, 경찰, 알레르기처럼 중요한 일은 통역이나 영사콜센터 통역 서비스로 한 번 더 확인하세요.</p></div></section>
+<!--JS--><style>#sc{background:var(--i);color:#fff;border-radius:14px;padding:24px;min-height:36vh;display:flex;flex-direction:column;justify-content:center;margin:14px 0}#sc p{font-size:clamp(2rem,9vw,4rem);font-weight:700;line-height:1.25;margin:0 0 14px;max-width:none;word-break:normal;overflow-wrap:anywhere}#sc small{font-size:1.05rem;color:#ffd23f}#sc:fullscreen{border-radius:0}.ph{width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit;cursor:pointer;min-height:48px;padding:0}.ph b{display:block}</style><script>
+(function(){'use strict';
+var L=[['en','영어','en-US'],['ja','일본어','ja-JP'],['zh','중국어','zh-CN'],['vi','베트남어','vi-VN']],C=['인사','길·교통','식당','숙소','가게','아플 때','급할 때'];
+var P=`0|안녕하세요|Hello.|こんにちは。|你好。|Xin chào.
+0|고맙습니다|Thank you.|ありがとうございます。|谢谢。|Cảm ơn.
+0|죄송합니다|I'm sorry.|すみません。|对不起。|Xin lỗi.
+0|저는 한국 사람입니다|I'm from Korea.|韓国から来ました。|我是韩国人。|Tôi là người Hàn Quốc.
+0|천천히 말씀해 주세요|Please speak slowly.|ゆっくり話してください。|请说慢一点。|Xin nói chậm lại.
+0|여기에 써 주세요|Please write it down here.|ここに書いてください。|请写在这里。|Xin hãy viết ra đây.
+0|한국말 하는 분 계세요?|Does anyone here speak Korean?|韓国語を話せる方はいますか。|有会说韩语的人吗？|Ở đây có ai nói được tiếng Hàn không?
+1|이 주소로 가 주세요|Please take me to this address.|この住所までお願いします。|请到这个地址。|Xin đưa tôi đến địa chỉ này.
+1|여기에서 내려 주세요|Please let me off here.|ここで降ろしてください。|请在这里停车。|Cho tôi xuống ở đây.
+1|얼마나 걸려요?|How long does it take?|どのくらいかかりますか。|需要多长时间？|Mất bao lâu?
+1|지하철역이 어디예요?|Where is the subway station?|地下鉄の駅はどこですか。|地铁站在哪里？|Ga tàu điện ngầm ở đâu?
+1|버스 정류장이 어디예요?|Where is the bus stop?|バス停はどこですか。|公交车站在哪里？|Trạm xe buýt ở đâu?
+1|길을 잃었어요|I'm lost.|道に迷いました。|我迷路了。|Tôi bị lạc đường.
+1|화장실이 어디예요?|Where is the restroom?|トイレはどこですか。|洗手间在哪里？|Nhà vệ sinh ở đâu?
+1|미터기를 켜 주세요|Please use the meter.|メーターを使ってください。|请打表。|Xin bật đồng hồ tính tiền.
+2|두 명이에요|A table for two, please.|二人です。|两位。|Cho hai người.
+2|메뉴판 주세요|Could I see the menu, please?|メニューをお願いします。|请给我菜单。|Cho tôi xem thực đơn.
+2|이거 하나 주세요|One of these, please.|これを一つください。|请给我一份这个。|Cho tôi một phần này.
+2|맵지 않게 해 주세요|Not spicy, please.|辛くしないでください。|请不要放辣。|Xin đừng làm cay.
+2|고수는 빼 주세요|No cilantro, please.|パクチーを抜いてください。|请不要放香菜。|Xin đừng cho rau mùi.
+2|물 좀 주세요|Could I have some water, please?|お水をください。|请给我水。|Cho tôi xin nước.
+2|계산해 주세요|Check, please.|お会計をお願いします。|买单。|Tính tiền giúp tôi.
+2|포장해 주세요|To go, please.|持ち帰りでお願いします。|请打包。|Cho tôi mang về.
+3|예약했어요|I have a reservation.|予約しています。|我有预订。|Tôi đã đặt phòng.
+3|짐을 맡길 수 있어요?|Can I leave my luggage here?|荷物を預けられますか。|可以寄存行李吗？|Tôi có thể gửi hành lý ở đây không?
+3|와이파이 비밀번호가 뭐예요?|What is the Wi-Fi password?|Wi-Fiのパスワードは何ですか。|Wi-Fi密码是什么？|Mật khẩu Wi-Fi là gì?
+3|따뜻한 물이 안 나와요|There is no hot water.|お湯が出ません。|没有热水。|Không có nước nóng.
+3|에어컨이 안 돼요|The air conditioner doesn't work.|エアコンが動きません。|空调坏了。|Máy lạnh không hoạt động.
+3|방을 바꿔 주세요|Could you change my room, please?|部屋を替えてください。|请给我换个房间。|Xin đổi phòng cho tôi.
+4|얼마예요?|How much is it?|いくらですか。|多少钱？|Bao nhiêu tiền?
+4|카드 되나요?|Can I pay by card?|カードは使えますか。|可以刷卡吗？|Có thanh toán bằng thẻ được không?
+4|깎아 주세요|Could you give me a discount?|安くしてもらえますか。|可以便宜一点吗？|Giảm giá được không?
+4|입어 봐도 돼요?|Can I try this on?|試着してもいいですか。|可以试穿吗？|Tôi mặc thử được không?
+4|환불하고 싶어요|I'd like a refund.|返金してください。|我想退款。|Tôi muốn hoàn tiền.
+4|영수증 주세요|Could I have a receipt, please?|レシートをください。|请给我收据。|Cho tôi xin hóa đơn.
+5|여기가 아파요|It hurts here.|ここが痛いです。|这里疼。|Tôi đau ở đây.
+5|열이 나요|I have a fever.|熱があります。|我发烧了。|Tôi bị sốt.
+5|배가 아파요|I have a stomachache.|お腹が痛いです。|我肚子疼。|Tôi bị đau bụng.
+5|약국이 어디예요?|Where is the pharmacy?|薬局はどこですか。|药店在哪里？|Hiệu thuốc ở đâu?
+5|병원에 데려다주세요|Please take me to a hospital.|病院に連れて行ってください。|请送我去医院。|Xin đưa tôi đến bệnh viện.
+5|지금 먹는 약이에요|This is the medicine I'm taking.|今飲んでいる薬です。|这是我正在吃的药。|Đây là thuốc tôi đang uống.
+5|보험용 진단서를 주세요|I need a medical certificate for insurance.|保険用の診断書をください。|请给我开保险用的诊断书。|Cho tôi xin giấy chứng nhận y tế để làm bảo hiểm.
+6|도와주세요|Please help me!|助けてください！|请帮帮我！|Xin giúp tôi với!
+6|경찰을 불러 주세요|Please call the police.|警察を呼んでください。|请报警。|Xin gọi cảnh sát.
+6|구급차를 불러 주세요|Please call an ambulance.|救急車を呼んでください。|请叫救护车。|Xin gọi xe cấp cứu.
+6|여권을 잃어버렸어요|I lost my passport.|パスポートをなくしました。|我的护照丢了。|Tôi bị mất hộ chiếu.
+6|지갑을 도둑맞았어요|My wallet was stolen.|財布を盗まれました。|我的钱包被偷了。|Tôi bị mất trộm ví.
+6|한국 대사관에 전화해 주세요|Please call the Korean embassy.|韓国大使館に電話してください。|请给韩国大使馆打电话。|Xin gọi cho Đại sứ quán Hàn Quốc.
+6|아이를 잃어버렸어요|I can't find my child.|子どもとはぐれました。|我的孩子走丢了。|Tôi bị lạc mất con.`.split('\n').map(function(l){var a=l.split('|');return{c:+a[0],ko:a[1],en:a[2],ja:a[3],zh:a[4],vi:a[5]}});
+var F=[['땅콩','peanuts','ピーナッツ','花生','đậu phộng'],['견과류','tree nuts','ナッツ類','坚果','các loại hạt'],['새우','shrimp','エビ','虾','tôm'],['게','crab','カニ','螃蟹','cua'],['조개','shellfish (clams, oysters)','貝類','贝类','nghêu, sò, ốc'],['생선','fish','魚','鱼','cá'],['달걀','eggs','卵','鸡蛋','trứng'],['우유','milk','牛乳','牛奶','sữa'],['밀','wheat','小麦','小麦','lúa mì'],['메밀','buckwheat','そば','荞麦','kiều mạch'],['콩','soybeans','大豆','大豆','đậu nành'],['돼지고기','pork','豚肉','猪肉','thịt heo'],['소고기','beef','牛肉','牛肉','thịt bò']],E=[['일본','경찰 110, 구급·화재 119'],['중국','경찰 110, 구급 120, 화재 119'],['베트남','경찰 113, 구급 115, 화재 114'],['미국','경찰·구급·화재 911'],['영국','경찰·구급·화재 999'],['유럽연합','경찰·구급·화재 112']];
+var K='gip-in-phrase',S=LS.get(K,{}),lg,ct=0,cur=P[4],my=[];if(!S||typeof S!='object')S={};lg=L.filter(function(l){return l[0]==S.l})[0]||L[0];my=Array.isArray(S.m)?S.m.filter(function(i){return F[i]}):[];window.PH={P:P,F:F,al:alc};
+function alc(k){var n=['en','ja','zh','vi'].indexOf(k)+1,a=my.map(function(i){return F[i][n]});return k=='en'?'I have an allergy. I cannot eat: '+a.join(', ')+'. Does this dish contain any of these?':k=='ja'?'アレルギーがあります。次のものは食べられません：'+a.join('、')+'。この料理に入っていますか。':k=='zh'?'我有过敏。我不能吃：'+a.join('、')+'。这道菜里有这些吗？':'Tôi bị dị ứng. Tôi không ăn được: '+a.join(', ')+'. Món này có những thứ đó không?'}
+function show(p,go){cur=p;$('bt').textContent=p.f?alc(lg[0]):p[lg[0]];$('bt').lang=lg[2];$('bt').style.fontSize=$('bt').textContent.length>70?'clamp(1.4rem,5.5vw,2.4rem)':'';$('ko').textContent=p.f?'알레르기가 있습니다. 못 먹는 것: '+my.map(function(i){return F[i][0]}).join(', ')+'. 이 음식에 들어 있나요?':p.ko;if(go)$('sc').scrollIntoView({behavior:'smooth',block:'center'})}
+function keep(){LS.set(K,{l:lg[0],m:my})}function tg(box,items,on,f){box.textContent='';items.forEach(function(t,i){var b=btn(t,on(i)?'':'o',function(){f(i)});b.setAttribute('aria-pressed',on(i));box.append(b)})}
+function draw(){tg($('lg'),L.map(function(l){return l[1]}),function(i){return L[i]==lg},function(i){lg=L[i];keep();draw();show(cur)});tg($('ct'),C,function(i){return i==ct&&!$('q').value.trim()},function(i){ct=i;$('q').value='';draw()});tg($('al'),F.map(function(f){return f[0]}),function(i){return my.indexOf(i)>=0},function(i){var j=my.indexOf(i);j<0?my.push(i):my.splice(j,1);keep();draw();my.length?show({f:1}):show(P[4])});if(my.length)$('al').append(btn('카드 크게 보기','y',function(){show({f:1},true)}));var q=$('q').value.replace(/\s/g,''),A=P.filter(function(p){return q?p.ko.replace(/\s/g,'').indexOf(q)>=0:p.c==ct}),u=$('ls');u.textContent='';A.forEach(function(p){var l=el('li'),b=el('button','ph');b.type='button';var t=el('span','',p[lg[0]]);t.lang=lg[2];b.append(el('b','',p.ko),t);b.onclick=function(){show(p,true)};l.append(b);u.append(l)});if(!A.length)u.append(el('li','','그 말이 없습니다. 짧은 낱말로 찾아 보세요.'))}
+$('q').oninput=draw;$('sp').onclick=function(){if(!window.speechSynthesis)return msg('이 기기는 소리로 읽지 못합니다.');var v=speechSynthesis.getVoices();if(v.length&&!v.some(function(x){return x.lang.replace('_','-').slice(0,2)==lg[0]}))msg(lg[1]+' 소리가 이 기기에 없을 수 있습니다. 화면을 보여 주세요.');var u=new SpeechSynthesisUtterance($('bt').textContent);u.lang=lg[2];u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)};$('cp').onclick=function(){copy($('bt').textContent)};$('fs').onclick=function(){var s=$('sc');if(s.requestFullscreen)s.requestFullscreen().catch(function(){});else msg('이 기기에서는 화면 가득 보기가 안 됩니다.')};$('sc').onclick=function(){if(document.fullscreenElement)document.exitFullscreen()};E.forEach(function(e){var l=el('li');l.append(el('b','',e[0]+' '),e[1]);$('em').append(l)});draw();show(cur)})()</script>
