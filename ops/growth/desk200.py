@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""안내 데스크 200칸(baroapp-kr/shared/gip-desk200.js) 만들기 + 공용 부품이 없는 홈에 스크립트 한 줄 넣기. 명단: 200/index.html. 다시 돌려도 결과가 같다."""
+import json, os, re
+O = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(os.path.dirname(O)); B = os.path.join(os.path.dirname(G), 'baroapp-kr/shared')
+t = open(G + '/200/index.html', encoding='utf-8').read(); dec = json.JSONDecoder(); H = dec.raw_decode(t[t.index('H=[[') + 2:])[0]; X = dec.raw_decode(t[t.index('X=[[') + 2:])[0]
+order = {h: i for i, h in enumerate(a for x in X for a in x[1:])}; ids = sorted(range(1, 201), key=lambda i: (H[i - 1][4], order[i])); assert len(set(ids)) == 200
+C = ['#0F2A6B', '#8a3b00', '#5B3A8E', '#1b5e72', '#a01c46', '#145ea8', '#1d6a3c', '#3d4450', '#7a5a00', '#0d6660', '#b0213a', '#4d5a14']
+J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')); L = [[H[i - 1][0], H[i - 1][3].replace('https://www.gipax.kr/', '/'), H[i - 1][4], i] for i in ids]
+open(B + '/gip-desk200.js', 'w', encoding='utf-8').write(open(O + '/desk200.js.tpl', encoding='utf-8').read().replace('__L__', J(L)).replace('__C__', J(C)))
+TAG = '<script src="https://baroapp.kr/shared/gip-desk200.js?v=1" defer></script>'; put = []
+for h in H:
+    if 'www.gipax.kr/' not in h[3]: continue
+    p = h[3].split('www.gipax.kr')[1].split('#')[0]; f = next(x for x in (G + p + 'index.html', G + p + '/index.html', G + p + '.html', G + p) if os.path.isfile(x)); s = open(f, encoding='utf-8', newline='').read()
+    if 'gip-shared.js' in s: continue
+    put.append(os.path.relpath(f, G))
+    if 'gip-desk200.js' not in s: i = s.lower().rindex('</body>'); open(f, 'w', encoding='utf-8', newline='').write(s[:i] + TAG + s[i:])
+R = G + '/ops/autoup/rules.json'; r = [x for x in json.load(open(R, encoding='utf-8')) if x['id'] != 'R003']
+r.append({'id': 'R003', 'name': '안내 데스크 200칸이 빠진 홈에 부품', 're': r'\A(?![\s\S]*(?:gip-shared\.js|gip-desk200\.js))([\s\S]*)</body>', 'to': '\\1' + TAG + '</body>', 'web': put, 'src': [], 'by': '대표 지시 2026-12-27 08:44 모든 홈 200 하단에 삽입', 'on': '2026-12-27'})
+open(R, 'w', encoding='utf-8').write(json.dumps(r, ensure_ascii=False, indent=1)); print(len(put), '곳에 부품')

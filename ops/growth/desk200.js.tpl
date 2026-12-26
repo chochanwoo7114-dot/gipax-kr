@@ -1,0 +1,46 @@
+/* GIP 패밀리 소비자 안내 데스크 200곳 (가로 10 × 세로 20) — 2026-12-27 대표 지시.
+   만드는 곳: gipax-kr/ops/growth/desk200.py (명단: gipax.kr/200). 공용 데스크(#gip-desk)가 있으면 배너 줄만 바꾸고, 없는 홈에는 데스크를 새로 놓는다. */
+(function () {
+  var D = document; if (window.__gipDesk200 || window.top !== window.self) return; window.__gipDesk200 = 1;
+  var L = __L__, C = __C__, HAS = !!D.querySelector('script[src*="gip-shared.js"]');
+  // 2026-12-21 대표 지시: 결제사 심사 기간에는 삶의 신호 바로가기를 숨긴다(gip-shared.js 의 HIDE_LS 와 함께 false 로). 그동안 그 칸은 문의 전화로 채운다
+  var HIDE_LS = true; if (HIDE_LS && !/\/lifesignal(\/|$)/.test(location.pathname)) L = L.filter(function (x) { return x[1] !== '/lifesignal/'; }).concat([['문의 전화\n02-783-3114', 'tel:027833114', 0, 0]]);
+  function E(s) { return String(s).replace(/[&<>"]/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  function U(u) { return u.charAt(0) === '/' ? 'https://www.gipax.kr' + u : u; }
+  function N(u) { try { u = decodeURIComponent(u); } catch (e) {} return u.replace(/^https?:\/\/(www\.)?/, '').replace(/#.*$/, '').replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/(\?|$)/, '$1'); }
+  var here = N(location.href), bare = here.replace(/\?.*$/, '').replace(/\/$/, '');
+  function css() {
+    if (D.getElementById('gip-d2-css')) return; var s = D.createElement('style'); s.id = 'gip-d2-css';
+    s.textContent = '#gip-desk .d2{list-style:none!important;margin:0!important;padding:0!important;display:grid!important;grid-template-columns:repeat(10,minmax(0,1fr))!important;gap:5px!important;max-width:none!important;width:100%!important;border:0!important;background:none!important}' +
+      '#gip-desk .d2 li{list-style:none!important;margin:0!important;padding:0!important;border:0!important;min-width:0;display:block!important;background:none!important}#gip-desk .d2 li::before,#gip-desk .d2 li::after{content:none!important}' +
+      '#gip-desk .d2 a{display:flex!important;align-items:center;gap:5px;width:100%;height:100%;min-height:46px;margin:0!important;padding:4px 5px!important;border:0!important;border-radius:7px!important;background:var(--k)!important;color:#fff!important;font:700 12.5px/1.18 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif!important;letter-spacing:-.03em!important;text-align:left!important;text-decoration:none!important;word-break:keep-all;overflow-wrap:anywhere;box-shadow:none!important}' +
+      '#gip-desk .d2 a:hover{filter:brightness(1.22)}#gip-desk .d2 a:focus-visible{outline:3px solid #F59E0B!important;outline-offset:1px}#gip-desk .d2 a[aria-current]{box-shadow:0 0 0 3px #F5B700!important}' +
+      '#gip-desk .d2 i{flex:none;width:24px;height:24px;border-radius:6px;background:#fff no-repeat;background-size:360px 360px}#gip-desk .d2.im i{background-image:url(https://www.gipax.kr/200/marks.webp)}#gip-desk .d2 span{flex:1;min-width:0;color:#fff!important;font:inherit!important}#gip-desk .d2 a[href^="tel:"] span{white-space:pre}' +
+      '@media(max-width:900px){#gip-desk .d2{grid-template-columns:repeat(5,minmax(0,1fr))!important}}' +
+      '@media(max-width:560px){#gip-desk .d2{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important}#gip-desk .d2 a{justify-content:center;text-align:center!important;min-height:44px;padding:3px!important}#gip-desk .d2 i{display:none}}' +
+      '#gip-desk.d2s{all:initial;display:block;box-sizing:border-box;max-width:1240px;width:100%;margin:48px auto 24px;padding:0 12px;font:400 16px/1.6 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;color:#0F172A}#gip-desk.d2s *{box-sizing:border-box}' +
+      '#gip-desk.d2s .in{border:1px solid #CBD5E1;border-radius:16px;background:#fff;padding:20px clamp(10px,2vw,22px) 0;overflow:hidden}#gip-desk.d2s h2{margin:0;padding:0;border:0;background:none;color:#0F2A4A;font:900 clamp(21px,2.4vw,27px)/1.3 inherit;font-family:inherit;letter-spacing:-.02em;text-align:left}#gip-desk.d2s p{margin:4px 0 14px;padding:0;max-width:none;color:#334155;font-size:16px;text-align:left}' +
+      '#gip-desk.d2s .mr{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}#gip-desk.d2s .mr a{flex:1 1 240px;display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 14px;border:2px solid #0F2A4A;border-radius:10px;background:#fff;color:#0F2A4A;font-size:17px;font-weight:800;text-decoration:none;text-align:center}#gip-desk.d2s .mr a+a{background:#0F2A4A;color:#fff}' +
+      '#gip-desk.d2s .ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:4px 10px;margin:0 calc(-1*clamp(10px,2vw,22px));padding:14px clamp(10px,2vw,22px) 16px;background:#0B2140;color:#E2E8F0;font-size:15px}#gip-desk.d2s .ct a{display:block;color:#fff;font-weight:800;text-decoration:none;min-height:30px;white-space:nowrap}#gip-desk.d2s .ct a[href^=mailto]{font-size:13.5px;letter-spacing:-.02em}#gip-desk.d2s .ct a:hover{text-decoration:underline}@media print{#gip-desk{display:none!important}}';
+    (D.head || D.documentElement).appendChild(s);
+  }
+  function grid() {
+    var u = D.createElement('ul'); u.className = 'd2'; u.setAttribute('role', 'list'); u.setAttribute('aria-label', 'GIP 패밀리 홈 200곳');
+    u.innerHTML = L.map(function (x) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li><a href="' + E(U(x[1])) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : '<i style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span>' + E(x[0]) + '</span></a></li>'; }).join('');
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); u.classList.add('im'); } }, { rootMargin: '500px' }); setTimeout(function () { io.observe(u); }, 0); } else u.classList.add('im');
+    return u;
+  }
+  function swap() {
+    var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
+    css(); g.parentNode.replaceChild(grid(), g); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
+  }
+  function own() {
+    if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
+    d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></div>' +
+      '<div class="ct">' + [['대표전화', '02-783-3114'], ['대표전화', '02-783-5114'], ['상품개발실', '02-782-7114'], ['제휴와 협력 문의', '02-783-7373'], ['소비자 불만 신고', '02-783-2999'], ['해외 협력 문의', '02-783-3353']].map(function (c) { return '<div>' + c[0] + '<a href="tel:' + c[1].replace(/-/g, '') + '">' + c[1] + '</a></div>'; }).join('') + '<div>이메일<a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></div></div></div>';
+    d.querySelector('.in').insertBefore(grid(), d.querySelector('.mr'));
+    var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);
+  }
+  function go() { if (!HAS) return own(); var n = 0; (function t() { if (!swap() && ++n < 40) setTimeout(t, 500); })(); }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', go); else go();
+})();
