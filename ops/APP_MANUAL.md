@@ -95,7 +95,17 @@
 - 끝까지 간 비율: 글 복사, 달력 넣기, 보내기
 - 의견 가운데 되풀이되는 불편
 
-## 10. 출처
+## 10. 앱 장터 상위 1,000개와 맞춰 본 결과 (2026년 12월 26일)
+
+- 자료: 아이지에이웍스 모바일인덱스 2026년 1~11월 사용자 순위 1,000위(안드로이드와 아이폰 추정치)
+- 은행, 카드, 브랜드, 게임, 영상처럼 그 회사만 만들 수 있는 앱은 만들지 않는다. 기능만 배운다
+- 1차로 연 앱 10개: 문자 가계부, QR 먼저 보기, 서류 스캔, 글자로 대화, 글자 돋보기, 쿠폰 지갑, 아기 하루, 그날 달력, 차 수첩, 걷다 뛰다
+- 기록을 남기는 앱은 `in/kit.js` 의 백업, 불러오기, 지우기를 쓴다. 건강 기록 앱(그날 달력)에는 방문 통계를 넣지 않는다
+- 알람, 전화 차단, 화면 잠금, 백신은 웹 앱으로 할 수 없다. 만들지 않는다
+
+## 11. 출처
+
+- 사용자 순위: https://www.igaworks.com/blog/2026-korea-mobile-app-top1000
 
 - 앱인토스: https://toss.im/apps-in-toss/blog/mini-app-exposure-faq , https://toss.im/newsroom/apps-in-toss-10000
 - 기타미시: https://www.soumu.go.jp/denshijiti/digital_transformation_portal/case/pdf/r07_dx3_13.pdf
