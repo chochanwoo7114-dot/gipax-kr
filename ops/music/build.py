@@ -20,3 +20,4 @@ $('p').onclick=()=>{if(!A.src)src();A.paused?A.play().catch(()=>{}):A.pause()};A
 j=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 for a,b in(('@D',D),('@J',j(ld)),('@O',''.join(f'<option value="{k}">{v[0]}</option>' for k,v in UI.items())),('@U',j(UI)),('@N',j(N)),('@S',j(pub))):h=h.replace(a,b)
 open(O+'/index.html','w',encoding='utf8').write(h);print(len(L),'곡')
+import subprocess;subprocess.run(['python3',__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))),'marks12','apply.py')])  # 대표가 정한 마크와 색

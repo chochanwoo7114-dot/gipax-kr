@@ -90,3 +90,4 @@ Q=head('기관 구매 안내: 견적, 결재 서류, 시범 운영 | 지팍스',
 open(R+'/buy/index.html','w',encoding='utf8').write(Q)
 s=open(R+'/sitemap.xml',encoding='utf8').read()
 if 'gipax.kr/buy/</loc>' not in s:open(R+'/sitemap.xml','w',encoding='utf8').write(s.replace('</urlset>','  <url><loc>https://www.gipax.kr/buy/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>'))
+import subprocess;subprocess.run(['python3',__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))),'marks12','apply.py')])  # 대표가 정한 마크와 색

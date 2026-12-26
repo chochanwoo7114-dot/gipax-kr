@@ -122,3 +122,4 @@ open(G+'sales/index.html','w').write(head('en','GIPAX partner sales report','Con
 <footer><div class="w"><p>GIPAX (지팍스), CEO 조광진, 882-01-04477. <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p></div></footer><script src="/global/sales.js?v=2" defer></script></body></html>''')
 s=open(R+'/sitemap.xml').read();s=re.sub(r'<url><loc>https://www\.gipax\.kr/global/[^<]*</loc></url>','',s);s=s.replace('</urlset>',''.join(f'<url><loc>https://www.gipax.kr{u}</loc></url>' for u in U)+'</urlset>');open(R+'/sitemap.xml','w').write(s)
 print('화면',sum(1 for _,_,fs in os.walk(G) for f in fs if f=='index.html'),'색인',len(U))
+import subprocess;subprocess.run(['python3',__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))),'marks12','apply.py')])  # 대표가 정한 마크와 색

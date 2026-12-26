@@ -98,4 +98,5 @@ S=[[r['n'],r['h'],r['u'] if ok(r) else 0,r['t'],int(P(r))] for r in rows]+[[a[3]
 json.dump(dict(h=[name[k] for k in name],r=S),open(O+'list.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump(dict(at=today,open=N,total=len(rows),halls=cnt,bad=[b[0] for b in bad]),open(B+'/status.json','w'),ensure_ascii=False)
 print('열린 홈',N,'/',len(rows),'대표',len(rep),'검색',len(S),'끊긴 주소',len(bad))
+import subprocess;subprocess.run(['python3',__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))),'marks12','apply.py')])  # 대표가 정한 마크와 색
 sys.exit(1 if bad else 0)
