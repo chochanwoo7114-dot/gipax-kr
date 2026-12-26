@@ -1,0 +1,30 @@
+# 새 홈 14곳: python3 ops/home14/build.py
+import sys,os,json,html
+sys.path.insert(0,'ops/home14');from data import H
+e=html.escape;won=lambda n:f'{n:,}원'
+CSS=open('ops/home14/s.css').read();JS=open('ops/home14/k.js').read()
+def field(f):
+    k,t,l,v=f
+    if t=='checks':
+        return f'<fieldset><legend>{e(l)}</legend>'+''.join(f'<label class="c"><input type="checkbox" data-k="{k}" value="{e(x.split("|")[0])}"{" checked" if x.endswith("|1") else ""}>{e(x.split("|")[0])}</label>' for x in v.split(','))+'</fieldset>' if ',' in v else ''
+    if t=='select': return f'<label>{e(l)}<select data-k="{k}">'+''.join(f'<option>{e(x)}</option>' for x in v.split('|'))+'</select></label>'
+    a='data-d="'+v+'"' if t=='date' and v[0] in '+-' else f'value="{e(v)}"'
+    return f'<label>{e(l)}<input type="{t}" data-k="{k}" {a}{" min=0 inputmode=numeric" if t=="number" else " maxlength=200" if t in("text","url") else ""}></label>'
+for i,h in enumerate(H):
+    s=h['s'];U=f'https://www.gipax.kr/{s}/';ink,tint,acc=h['c'];big=h['p']>=5e6;yr=h['y']
+    assert len({x[0] for x in h['f']})==len(h['f'])
+    t=f"{h['n']}: {h['d']} | 지팍스";de=h['q'][:150]
+    ld=json.dumps({'@context':'https://schema.org','@type':'Service','name':h['n'],'alternateName':h['e'],'description':de,'url':U,'provider':{'@type':'Organization','name':'지팍스(GIPAX)','url':'https://www.gipax.kr/'},'areaServed':'KR','offers':{'@type':'Offer','price':h['p'],'priceCurrency':'KRW','description':h['u']+(', 1년' if yr else '')+', 부가세 별도'}},ensure_ascii=False)
+    tool=f'<div class="tool" id="tool"><form onsubmit="return false" aria-label="적는 칸">{"".join(map(field,h["f"]))}</form><div class="out"><article id="pp" aria-live="polite"></article><div class="r"><button class="b" type="button" id="pr">인쇄하기</button><button class="b o" type="button" id="cp">글 복사하기</button><span id="ck" role="status"></span></div><p class="sm">{e(h.get("no","처음에는 보기로 적은 이름이 들어 있습니다. 지우고 쓰세요."))} 적은 내용은 이 기기 밖으로 나가지 않습니다.</p></div></div>'
+    head=f'<div class="w head"><h1>{e(h["h"])}</h1><p>{e(h["q"])}</p></div>'
+    vat=round(h['p']*1.1);a=round(vat*.3)
+    pay=(f'계약할 때 {won(a)}, {"여섯 달 뒤" if yr else "첫 글 모두와 진척 보고서를 받은 뒤"} {won(a)}, {"1년이 끝나고" if yr else "모두 받아 확인한 뒤"} {won(vat-2*a)}을 냅니다. 공공기관은 기관의 대금 절차에 따릅니다.' if big else '화면을 열어 드리고 확인하신 뒤 한 번에 냅니다. 공공기관은 기관의 대금 절차에 따릅니다.')
+    rows=''.join(f'<li><span>{e(x)}</span><a href="{l}">{e(b)}</a></li>' for x,b,l in h['g'])
+    body=f'''{head}{tool}<div class="w"><section id="in"><h2>묶음에 들어 있는 것</h2><p>아래 화면은 지금 무료로 열어 볼 수 있습니다. 써 보고 정하세요.</p><ul class="g">{rows}</ul><p class="own"><b>계약하시면 더 드리는 것</b> {e(h["own"])}.</p></section>
+<section id="price" class="pr"><div><h2>값</h2><p class="won">{won(h["p"])}</p><p>{e(h["u"])}{", 1년" if yr else ""} 기준이고 부가세 별도입니다. 부가세를 더하면 {won(vat)}입니다. {"수가 다르면 견적서로 정합니다." if yr else "녹음하는 분이 늘거나 쪽이 늘면 견적서로 정합니다."}</p><p>{pay}</p></div><div><h2>들어 있지 않은 것</h2><ul class="no">{"".join(f"<li>{e(x)}</li>" for x in h["x"])}</ul></div></section>
+<section><h2>담당자가 먼저 묻는 것</h2><div class="qa">{"".join(f"<div><h3>{e(q)}</h3><p>{e(z)}</p></div>" for q,z in h["a"])}</div></section>
+<section id="ask"><h2>견적과 화면 시안 부탁하기</h2><p>아래 글을 복사하거나 메일로 보내 주세요. 전화는 02-783-3114입니다.</p><div class="q"><div><label>기관이나 회사 이름<input id="qo" maxlength="40" autocomplete="organization"></label><label>쓸 곳이나 사람 수<input id="qn" maxlength="40" placeholder="예: {e(h["u"].split(",")[0])}"></label><label>원하는 것<select id="qw"><option>견적서와 화면 시안</option><option>전화로 먼저 설명 듣기</option><option>결재에 올릴 제안서</option></select></label></div><div><label>보낼 글<textarea id="qa" readonly></textarea></label><div class="r"><button class="b" type="button" id="qc">글 복사하기</button><a class="b o" id="qm" href="mailto:news@dailypress.co.kr">메일로 보내기</a><span id="qk" role="status"></span></div></div></div></section></div>'''
+    near=[H[(i+k)%len(H)] for k in(1,2,3)]
+    pg=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(t)}</title><meta name="description" content="{e(de)}"><link rel="canonical" href="{U}"><meta property="og:type" content="website"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(de)}"><meta property="og:url" content="{U}"><meta property="og:image" content="{U}og.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="{ink}"><link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><script type="application/ld+json">{ld}</script><style>:root{{--k:{ink};--t:{tint};--a:{acc}}}{CSS}</style></head><body class="l{h["l"]}"><header class="w top"><a href="./"><img src="mark.svg" alt="" width="40" height="40"><span>{e(h["n"])}<i lang="en">{e(h["e"])}</i></span></a><nav aria-label="메뉴"><a href="#in">들어 있는 것</a><a href="#price">값</a><a href="#ask">견적</a></nav></header><main>{body}</main><footer><div class="w"><p>{"".join(f'<a href="/{x["s"]}/">{e(x["n"])}</a>' for x in near)}<a href="/200/">지팍스 200홈</a><a href="/biz/">기관 공급 묶음</a></p><p>판매·운영 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477. 서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩). <a href="tel:0227833114">02-783-3114</a><a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p><p>안내와 서식은 참고용이며 법률, 세무, 노무, 의료 자문이 아닙니다. 기준일 2026년 12월 27일.</p><p><a href="/">지팍스</a><a href="/#privacy">개인정보처리방침</a><a href="/#terms">이용약관</a></p></div></footer><script>var NAME={json.dumps(h["n"],ensure_ascii=False)},PRICE={json.dumps(won(vat)+(" (1년, " if yr else " (")+h["u"]+" 기준, 부가세 포함)",ensure_ascii=False)};{JS.replace("/*MAKE*/",h["j"])}</script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
+    os.makedirs(s,exist_ok=True);open(s+'/index.html','w').write(pg);open(s+'/mark.svg','w').write(h['m'])
+print(len(H))
