@@ -17,6 +17,7 @@
 - 회사 AI 키트(12개 부서의 AI 지시문과 확인표): https://www.gipax.kr/aikit/
 - 지원서 300장 읽기(이름을 가리고 읽을 순서 정하기, 불합격은 사람이 결정): https://www.gipax.kr/aikit/hire/
 - 마침표 DONE CLASS(회사·자치단체·협회용 AI 실무 영상 강의 168강, 스탠다드·골드·퍼펙트 세 등급): https://www.gipax.kr/doneclass/
+- 마침표 교육 패키지(자치단체·단체·협회·기업용 강의와 서식, 독립 교육 홈페이지): https://www.gipax.kr/doneclass/package/
 - 마침표 강사 조건과 과목 10가지: https://www.gipax.kr/doneclass/teacher/
 - 조합 AI 실무 과정(협동조합·협회·기관용 12시간, 견적과 이사회 안건 글): https://www.gipax.kr/ceoclass/group/
 - 우리 조합 소식지 만들기(원문과 겹침 확인, 무료): https://www.gipax.kr/brief/
