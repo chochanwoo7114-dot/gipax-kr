@@ -22,7 +22,7 @@ NX={'loan':[('/baddon/','받을돈 지킴이','갚는 날을 놓치지 않게 �
 'proxy':[('/hellawyer/','헬로법','대신 맡길 때 알아야 할 법을 봅니다'),('/library/','GIP 자료실','다른 양식도 무료로 받습니다')],
 'settle':[('/hellawyer/','헬로법','합의 전에 알아야 할 법을 봅니다'),('/library/','GIP 자료실','다른 양식도 무료로 받습니다')],
 'usedsale':[('/usedmachine/','중고 설비·유휴 장비','중고 설비를 사고팔 때 값을 따져 봅니다'),('/hellawyer/','헬로법','거래가 틀어졌을 때 할 일을 봅니다')]}
-AL=open(R+'all/index.html').read()
+AL=open(R+'ops/h5000/all_src.txt').read()
 def mk(u):
     import os
     if u=='/homes/': return '/homes/icon.svg'
