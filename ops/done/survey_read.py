@@ -1,11 +1,13 @@
 # 설문 결과 읽기. 접수표를 CSV로 내려받은 뒤: python3 ops/done/survey_read.py 접수표.csv
-import csv,sys,math
+import csv,sys,math,json
 def wil(k,n,z=1.96):
     if not n:return(0,0)
     p=k/n;d=1+z*z/n;c=p+z*z/2/n;m=z*math.sqrt(p*(1-p)/n+z*z/4/n/n);return((c-m)/d,(c+m)/d)
 def load(f):
     o=[]
-    for r in csv.DictReader(open(f,encoding='utf-8-sig')):
+    if f.endswith('.csv'):R=list(csv.DictReader(open(f,encoding='utf-8-sig')))
+    else:v=json.load(open(f))['values'];R=[dict(zip(v[0],x+['']*9)) for x in v[1:]]
+    for r in R:
         if '마침표 설문' not in r['제목'].split(']')[0]:continue
         d=dict(l.split(': ',1) for l in r['내용'].split('\n') if ': ' in l)
         if d.get('온 길')!='시험' and '첫 선택' in d:o.append(d)
