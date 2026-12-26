@@ -18,6 +18,7 @@
 - 지원서 300장 읽기(이름을 가리고 읽을 순서 정하기, 불합격은 사람이 결정): https://www.gipax.kr/aikit/hire/
 - 조합 AI 실무 과정(협동조합·협회·기관용 12시간, 견적과 이사회 안건 글): https://www.gipax.kr/ceoclass/group/
 - 우리 조합 소식지 만들기(원문과 겹침 확인, 무료): https://www.gipax.kr/brief/
+- 장르 작업실(K-드라마·K-만화·K-웹툰 여덟 장르 첫 화, 장면 지시문, 자동 편집기): https://www.gipax.kr/story/genre/
 - 이 상품에 걸어도 될까(새 상품 들여올 물량 상한 계산, 근거 점검): https://www.gipax.kr/onegoods/
 - 1,000원~5,000원 상품 500가지(학생, 생활, 사장님, 불편 신고, 부가세 포함): https://www.gipax.kr/coin/
 - 국민 불편 다풀어(분야별 도움받을 곳과 순서): https://www.gipax.kr/relief/
