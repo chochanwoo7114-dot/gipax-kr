@@ -42,6 +42,12 @@
     }
     else if (id === 'SME-ALL') { x = { k: 'M', all: 1, name: '중소기업 앱 · 우리 회사 시작 묶음', fix: 108900 }; x.base = 99000; }
     else if ((m = /^SME-P(\d{3})$/.exec(id))) { var q = +m[1]; if (q < 1 || q > 200) return null; x = { k: 'M', h: q, name: '중소기업 실무 앱 ' + q + '번', fix: q <= 80 || q > 140 && q <= 160 ? 5000 : 3000, low: 1 }; }
+    else if ((m = /^KIT-(D(\d\d)|HIRE-([YM])|ALL-([YM]))$/.exec(id))) { // 회사 AI 키트(aikit): 부서 12 · 지원서 읽기 13
+      var KD = ['회계·경리', '인사·채용', '총무', '영업', '마케팅', '고객 상담', '구매', '생산·품질', '안전', '계약·법무', '경영·기획', '전산·보안'];
+      if (m[2]) { if (+m[2] < 1 || +m[2] > 12) return null; x = { k: 'G', h: +m[2], name: '회사 AI 키트 · ' + KD[m[2] - 1], base: 30000 }; }
+      else if (m[3]) x = { k: 'G', h: 13, name: '회사 AI 키트 · 지원서 읽기', base: m[3] === 'Y' ? 99000 : 19000, mon: m[3] === 'M' };
+      else x = { k: 'G', all: 1, name: '회사 AI 키트 · 12개 부서와 지원서 읽기', base: m[4] === 'Y' ? 290000 : 29000, mon: m[4] === 'M' };
+    }
     if (!x) return null;
     if (x.low) x.base = Math.round(x.fix / 1.1);
     x.id = id; x.price = x.fix || vat(x.base); x.term = x.mon ? '한 달' : x.half ? '6개월' : '1년'; return x;
@@ -56,6 +62,7 @@
   // 이 이용권으로 그 홈의 그 도구를 쓸 수 있는가. p 가 없으면 홈 전체
   function covers(id, r, h, p) {
     var x = item(id); if (!x) return false;
+    if (x.k === 'G' || r === 'k') return x.k === 'G' && r === 'k' && h >= 1 && h <= 13 && (!!x.all || x.h === h);
     if (x.k === 'M' || r === 'm') return x.k === 'M' && r === 'm' && h >= 1 && h <= 200 && (!!x.all || x.h === h);
     if (x.k === 'U' || r === 'u') return x.k === 'U' && r === 'u' && (!!x.all || x.c === Math.ceil(h / 10) || x.h === h);
     if (!!x.r !== !!r) return false;
