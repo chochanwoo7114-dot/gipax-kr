@@ -23,8 +23,8 @@ badid={b[0] for b in bad}
 if ch: json.dump(rows,open(B+'/rows.json','w'),ensure_ascii=False,separators=(',',':'))
 for b in bad: print('파일 없음, 준비 중으로 돌림',b)
 ok=lambda r:bool(r.get('u')) and r['id'] not in badid
-P=lambda r:r['id'][-3:].lstrip('0');rep=re.findall(r'<li><a href="([^"]+)"[^>]*?(?:title="([^"]*)")?[^>]*><img src="([^"]+)"[^>]*><span>(.*?)</span><i lang="en">(.*?)</i>',open(G+'all/index.html').read())
-sec=re.findall(r'<h2>(.*?) <small>.*?</h2>(.*?)</section>',open(G+'all/index.html').read(),re.S)
+P=lambda r:r['id'][-3:].lstrip('0');rep=re.findall(r'<li><a href="([^"]+)"[^>]*?(?:title="([^"]*)")?[^>]*><img src="([^"]+)"[^>]*><span>(.*?)</span><i lang="en">(.*?)</i>',open(G+'ops/h5000/all_src.txt').read())
+sec=re.findall(r'<h2>(.*?) <small>.*?</h2>(.*?)</section>',open(G+'ops/h5000/all_src.txt').read(),re.S)
 N=sum(map(ok,rows));F=lambda n:f'{n:,}';cnt={h['no']:sum(ok(r) for r in rows if r['h']==h['no']) for h in halls};name={h['no']:h['n'] for h in halls}
 CSS=open(B+'/style.css').read();os.makedirs(O,exist_ok=True)
 if not os.path.exists(O+'style.css') or open(O+'style.css').read()!=CSS: open(O+'style.css','w').write(CSS)
