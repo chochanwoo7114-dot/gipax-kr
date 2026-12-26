@@ -32,6 +32,21 @@
 - 공공기관 다풀어(기관별 문의 준비): https://www.gipax.kr/agency/
 - 사회보장 다풀어(복지 제도 찾기): https://www.gipax.kr/welfare/
 - 서식 + 양식 백화점: https://www.gipax.kr/forms/
+- 지팍스 200홈(홈페이지 200곳을 상황별로 찾기): https://www.gipax.kr/200/
+- 협력사 서식관(협력사에 받을 서류를 한 번에 알리기, 협력사 300곳 1년 9,600,000원 부가세 별도): https://www.gipax.kr/supplier/
+- 임직원 생활 안내관(직원이 겪는 집안일을 순서대로 안내, 임직원 1,000명 1년 7,200,000원 부가세 별도): https://www.gipax.kr/staffguide/
+- 주민 생활 안내관(창구에 둘 큰 글씨 안내장 만들기, 기관 1곳 1년 6,000,000원 부가세 별도): https://www.gipax.kr/townguide/
+- 협력사 안전 서류 묶음(작업 종류별 시작 전 점검표 만들기, 협력사 100곳 1년 6,000,000원 부가세 별도): https://www.gipax.kr/safepack/
+- 창립 기념책(창립한 해로 짜 보는 연표와 차례, 100쪽 한 권, 녹음하는 분 5명 19,800,000원 부가세 별도): https://www.gipax.kr/historybook/
+- 하도급 서류 묶음(대금 줄 마지막 날과 늦은 이자 계산, 협력사 100곳 1년 4,800,000원 부가세 별도): https://www.gipax.kr/subpack/
+- 부모님 돌봄 안내관(부모님 상태로 정하는 이번 주 할 일, 임직원 1,000명 1년 4,800,000원 부가세 별도): https://www.gipax.kr/parentcare/
+- 소상공인 지원 찾기관(가게 형편으로 어디부터 볼지 찾기, 기관 1곳 1년 4,800,000원 부가세 별도): https://www.gipax.kr/shopaid/
+- 외국인 주민 안내관(등록과 이사 신고 마감일을 쉬운 말로, 기관 1곳 1년 4,800,000원 부가세 별도): https://www.gipax.kr/newcomer/
+- 어르신과 가족 안내관(생일로 보는 연금과 검진 챙길 때, 기관 1곳 1년 4,800,000원 부가세 별도): https://www.gipax.kr/elderguide/
+- 전세와 상가 계약 점검관(상가 재계약 말할 때와 5% 상한 확인, 기관 1곳 1년 3,600,000원 부가세 별도): https://www.gipax.kr/leasecheck/
+- 회원사 서식관(회원사에 서식 쓰는 법 알리는 글 만들기, 회원사 300곳 1년 3,600,000원 부가세 별도): https://www.gipax.kr/memberforms/
+- 회원사 직원 서류관(직원 수로 보는 꼭 갖출 서류, 회원사 300곳 1년 3,000,000원 부가세 별도): https://www.gipax.kr/memberhr/
+- 회원사 지원 사업 찾기관(공고 하나를 알림 글 세 통으로 바꾸기, 회원사 300곳 1년 3,000,000원 부가세 별도): https://www.gipax.kr/memberaid/
 - 기업·기관 공급 묶음(수익사업부): https://www.gipax.kr/biz/
 
 ## 생활 질문에 바로 맞는 화면
