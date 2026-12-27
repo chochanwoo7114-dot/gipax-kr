@@ -3,7 +3,7 @@ python3 ops/appinfo.py            앱 정보가 없는 LIST 의 홈을 모두 �
 import json,os,re,subprocess,html
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
-LIST='''irroom agm fdd wagesplit napum 200 bill yakjeong vendorqa aikit aikit/ad aikit/admin aikit/buy aikit/care aikit/hire aikit/it aikit/law aikit/make aikit/money aikit/people aikit/plan aikit/safe aikit/sales brief ceoclass/group ceoclass/practice claimask clinicnote coin doneclass doneclass/package doneclass/teacher ease elderguide historybook jip/notice leasecheck memberaid memberforms memberhr monthly newcomer oneday onegoods parentcare pastquote safepack say shopaid staffguide story/genre subpack supplier townguide'''.split()
+LIST='''memberproof irroom agm fdd wagesplit napum 200 bill yakjeong vendorqa aikit aikit/ad aikit/admin aikit/buy aikit/care aikit/hire aikit/it aikit/law aikit/make aikit/money aikit/people aikit/plan aikit/safe aikit/sales brief ceoclass/group ceoclass/practice claimask clinicnote coin doneclass doneclass/package doneclass/teacher ease elderguide historybook jip/notice leasecheck memberaid memberforms memberhr monthly newcomer oneday onegoods parentcare pastquote safepack say shopaid staffguide story/genre subpack supplier townguide'''.split()
 SHORT={'coin':'천 원 상품','doneclass':'DONE CLASS'}
 def short(h,n):
     if h in SHORT:return SHORT[h]
