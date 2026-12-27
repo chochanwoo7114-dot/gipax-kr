@@ -55,7 +55,8 @@
   // 다른 부품이 머리띠와 찾기 창 사이에 끼어들면 한 번씩 제자리로(글을 쓰는 중에는 옮기지 않는다)
   if(H)[900,2600].forEach(function(t){setTimeout(function(){if(H.isConnected&&H.nextElementSibling!==host&&!R.activeElement&&scrollY<200)H.after(host)},t)});
   // 2026-12-28 대표 지시: 찾기 창 위에 있던 한눈 메뉴의 '찾기' 단추를 없애고, 그 줄은 찾기 창 아래로 내린다
-  function hub(){var h=D.getElementById('gip-hub');if(!h)return false;[].forEach.call(h.querySelectorAll('.hb > button'),function(b){if(/찾기$/.test(b.textContent.trim()))b.style.setProperty('display','none','important')});if(host.nextElementSibling!==h&&scrollY<200)host.after(h);return host.nextElementSibling===h}
-  var hn=0;(function f(){hub();if(++hn<9)setTimeout(f,600)})();
+  var hs=el('style','','html body #gip-hub .hb>button[data-k="find"]{display:none!important}');D.head.append(hs);
+  function hub(){var h=D.getElementById('gip-hub');if(!h)return false;if(host.nextElementSibling!==h&&scrollY<200)host.after(h);return host.nextElementSibling===h}
+  var hn=0;(function f(){hub();if(++hn<16)setTimeout(f,600)})();
   paint();
 })();
