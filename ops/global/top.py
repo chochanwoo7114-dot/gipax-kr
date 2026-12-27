@@ -48,3 +48,11 @@ def nations(P):
 def tile(u):i,n,d=H[u];return f'<li><a href="{u}">{mk(i)}<span><b>{e(n)}</b>{e(d)}</span></a></li>'
 def apps():
     import re;s=open(R+'/ops/in_build.py',encoding='utf8').read();A=eval(s[s.index('A=[')+2:s.index('\nGR=')],{});return ''.join(f'<li><a href="/in/{a[0]}/"><img class="ai" src="/in/{a[0]}/icon.svg?v=2" alt="" width="52" height="52" loading="lazy"><span><b>{e(a[1])}</b>{e(a[2])}</span></a></li>' for a in A),len(A)
+
+def cross():
+    """200홈의 십자 연결표를 그대로 가져온다(2026-12-27 대표 지시). 칸을 누르면 위, 아래, 왼쪽, 오른쪽 홈과 상품이 열린다. 이름과 상품은 누를 때 받는다"""
+    t=open(R+'/200/index.html',encoding='utf8').read();d=json.JSONDecoder();h=d.raw_decode(t[t.index('H=[[')+2:])[0];x=d.raw_decode(t[t.index('X=[[')+2:])[0]
+    ids=[i for r in x for i in r[1:]];assert len(h)==200 and sorted(ids)==list(range(1,201)),'200홈 연결표가 맞지 않습니다'
+    i=t.index('id="bd">')+8;b=t[i:t.index('</section></div></div>',i)+10];assert b.count('data-i=')==200
+    json.dump(dict(h=[[r[0],r[2],r[3].replace('https://www.gipax.kr/','/'),r[9]] for r in h],x=x),open(R+'/global/cross.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    return '<section class="k" id="link"><div class="w"><h2>홈 200곳 십자 연결표</h2><p class="lead">칸을 누르면 그 홈과 함께 쓰는 위, 아래, 왼쪽, 오른쪽 홈이 십자로 열리고 상품과 값도 나옵니다.</p><p class="xw">옆으로 밀면 다음 십자가 나옵니다.</p><label class="xf" for="xq">홈 이름으로 찾기<input id="xq" type="search" list="xl" autocomplete="off" placeholder="예: 남는장사"></label><datalist id="xl">'+''.join(f'<option value="{e(r[0])}">' for r in h)+'</datalist><p id="xs" role="status" class="asx"></p><div class="bw"><div id="bd">'+b.replace('https://www.gipax.kr/','/')+'</div></div></div></section><dialog id="xd" class="xd" aria-labelledby="xn"><button type="button" class="btn l" id="xc">닫기</button><div class="xg"><div id="xr"></div><div><p id="xt"></p><h2 id="xn" tabindex="-1"></h2><p id="xe"></p><p><a class="btn" id="xu">이 홈 열기</a></p><h3 id="xh"></h3><ul id="xp"></ul></div></div></dialog>'
