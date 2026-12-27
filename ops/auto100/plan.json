@@ -88,8 +88,10 @@
    "how": "지원자 질문·면접 일정",
    "money": "공고당·월 구독",
    "home": "경력 이음",
-   "status": "todo",
-   "slug": "hire-bot"
+   "status": "live",
+   "slug": "hire-bot",
+   "url": "https://www.gipax.kr/hire-bot/",
+   "live_date": "2026-12-28"
   },
   {
    "no": 10,
@@ -98,8 +100,10 @@
    "how": "납품 업체 견적 자동 비교",
    "money": "절감액 수수료·구독",
    "home": "조달 홈",
-   "status": "todo",
-   "slug": "quote-compare"
+   "status": "live",
+   "slug": "quote-compare",
+   "url": "https://www.gipax.kr/quote-compare/",
+   "live_date": "2026-12-28"
   },
   {
    "no": 11,
@@ -3537,11 +3541,13 @@
    "how": "자료: 다운로드 문서 AI자동차흥정_구매대행_홈10_1222.md 3장",
    "money": "예정가(문서 참조)",
    "home": "헬로법",
-   "status": "todo",
+   "status": "live",
    "slug": "car10",
    "type": "car",
    "link_home": "헬로법",
-   "priority": 1
+   "priority": 1,
+   "url": "https://www.gipax.kr/car10/",
+   "live_date": "2026-12-28"
   },
   {
    "no": 401,
