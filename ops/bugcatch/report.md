@@ -91,7 +91,6 @@
 
 ## 경력 책방 — https://www.gipax.kr/creator
 
-- [고침] 화면이 옆으로 밀림 5곳 — <div> 책 목차 진단경력 한 장 → 목차 초안49,000원원고 10쪽 교정맞춤법·문장 다듬기59,000원표지 시안  / <label> 책 목차 진단경력 한 장 → 목차 초안49,000원 / <label> 원고 10쪽 교정맞춤법·문장 다듬기59,000원
 - [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
 
 ## K-메디투어 — https://www.gipax.kr/meditour
