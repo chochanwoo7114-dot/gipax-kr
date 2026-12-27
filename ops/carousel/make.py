@@ -2,7 +2,7 @@
 """캐러셀 엔진 (2026-12-28 대표 지시): data/날짜.json 의 글을 카드 10장(1080x1350 JPG)으로 그리고, 검사를 통과한 것만 송출함(ops/sns/outbox.json)에 넣는다.
 쓰는 법: python3 ops/carousel/make.py            오늘부터 뒤의 자료를 모두 그리고 송출함에 넣음
         python3 ops/carousel/make.py --check    그리지 않고 글만 검사
-글 하나: {"slot":1|2|3,"key":"영문","tpl":"a"|"b","title":"표지","sub":"표지 아래 한 줄","cards":[["제목","설명"]x8],"end":["마무리 제목","마무리 설명"],"url":"https://…","tags":"#…","src":["근거 주소나 우리 홈 주소"]}
+글 하나: {"slot":1|2|3,"key":"영문","tpl":"a"|"b","title":"표지","sub":"표지 아래 한 줄","cards":[["제목","설명"]x8],"end":["마무리 제목","마무리 설명"],"url":"https://…","tags":"#…","src":["근거 주소나 우리 홈 주소"],"id":"T001 주제 번호","lead":"글 셋째 줄에 넣을 한 문장(60자 안, 날마다 다르게)"}
 틀 a 군청 판(실무), 틀 b 점검표(생활·돈 공부). 틀을 바꾸려면 CSS 만 고친다."""
 import json,os,re,sys,glob,html,datetime
 O=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(O));e=html.escape
@@ -11,7 +11,7 @@ AT={1:'07:00',2:'12:20',3:'19:00'};END='더 자세한 기사는 thedailymoney.co
 BAN=re.compile(r'최초|최고(?!장)|유일|1위|보장(?!하지|보험|제도|급여)|무조건|벤치마킹|무료 미끼|공식 파트너|목표가|마감 임박|100\s?%|매수|매도|추천 ?종목|대박|급등|수익률 ?\d|[→—]|\.\.\.|…')
 def cap(x):
     b='\n'.join('· '+t for t,_ in x['cards'][:3])
-    return f"{x['title']}\n{b}\n카드 10장으로 정리했습니다. 저장해 두고 하나씩 확인하세요.\n{x['url']}\n※ 일반 정보 · 광고(GIP 자사 안내)\n{END}\n{x['tags']}"
+    return f"{x['title']}\n{b}\n{x.get('lead') or '카드 10장으로 정리했습니다. 저장해 두고 하나씩 확인하세요.'}\n{x['url']}\n※ 일반 정보 · 광고(GIP 자사 안내)\n{END}\n{x['tags']}"
 def load():
     D={}
     for f in sorted(glob.glob(O+'/data/20*.json')):D[os.path.basename(f)[:10]]=json.load(open(f,encoding='utf8'))
@@ -22,6 +22,7 @@ def check(D):
     for d,L in D.items():
         a=lambda w,x=None:P.append((d,(x or {}).get('slot','-'),w))
         if sorted(x.get('slot') for x in L)!=[1,2,3]:a('하루 세 편(1, 2, 3)이 아님')
+        if d>='2026-12-31' and sum('8가지' in x.get('title','') for x in L)>1:a('"8가지" 표지는 하루 한 편까지')
         for x in L:
             for k in('key','tpl','title','sub','cards','end','url','tags','src'):
                 if not x.get(k):a('빈 칸: '+k,x)
