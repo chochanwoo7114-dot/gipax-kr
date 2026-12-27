@@ -1,0 +1,35 @@
+name: 국내 홈 200 검증 100
+# 매일 새벽 3시 17분(KST): 국내 홈 200곳의 기능, 찾기 창, 상품 10가지, 장바구니, 결제를 100가지로 검사. OK 사인은 아침에 Claude 가 결과를 읽고 함. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: home200
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1}
+      - name: 다른 홈 받기
+        run: |
+          for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr stockdojo; do
+            git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"
+          done
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: 검사
+        working-directory: gipax-kr
+        run: python3 ops/home200/check.py --live
+      - name: 결과 저장
+        if: always()
+        working-directory: gipax-kr
+        run: |
+          git config user.name "gip-audit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ops/home200/today ops/cart100/today pay/cart-ok.js
+          git diff --cached --quiet || git commit -q -m "국내 홈 검증 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

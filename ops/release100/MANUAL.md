@@ -13,3 +13,11 @@
 2. 하나라도 틀리면 `pay/cart-ok.js` 가 false 가 되어 여러 상품 결제가 잠긴다. 주문 요청은 계속 된다.
 3. 아침에 Claude 가 result.json 의 pass, fail, at 을 읽는다. 100/100 이고 이상한 것이 없으면 `python3 ops/cart100/check.py --sign` 으로 OK 사인을 하고 `ops/cart100/today/sign.json`, `pay/cart-ok.js` 를 올린다. 이미 사인돼 있으면 다시 하지 않는다. 틀린 것이 있으면 고친 뒤 다시 돌린다. 기준은 고치지 않는다.
 4. 아침 보고 첫 줄 뒤에 "GIPAX 24 검증 N/100, OK 사인 했음/안 했음" 을 한 줄로 더한다.
+
+## 국내 홈 200곳 매일 검증 100 (2026-12-28 대표 지시)
+
+1. 새벽 3:17 `.github/workflows/home200.yml` 이 `ops/home200/check.py --live` 로 홈마다 38가지(200곳을 컴퓨터와 휴대폰 폭으로 모두 엶), 상품 자료, 찾기 창, 장바구니, 결제, 승인 서버, 실제 주소까지 100가지를 본다. 결과는 `ops/home200/today/result.json`.
+2. 아침에 Claude 가 pass, fail, at 을 읽는다. 100/100 이고 이상한 것이 없으면 `python3 ops/home200/check.py --sign` 으로 OK 사인을 하고 `ops/home200/today/sign.json` 을 올린다. 하루에 한 번 한다.
+3. 틀린 것은 어느 홈인지 fail 에 적혀 있다. 뜻이 분명한 것(끊긴 주소, 넘침, 오류)은 고치고 workflow 를 다시 돌린다. 기준은 고치지 않는다.
+4. 아침 보고에 "국내 홈 200 검증 N/100, OK 사인 했음/안 했음" 을 한 줄로 더한다.
+5. 홈이나 상품, 앱 목록이 바뀌면 `python3 ops/growth/find200.py && python3 ops/growth/desk200.py` 를 돌리고 baroapp-kr 의 shared 도 올린다.

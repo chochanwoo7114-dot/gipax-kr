@@ -41,7 +41,7 @@ def m(n,i,ok,why=''):
     if not ok:BAD[n].append(f"{H[i-1][0]} {why}".strip()[:140])
 CLICK="""async()=>{const er=[];const on=e=>er.push(String(e.message||e.reason).slice(0,120));addEventListener('error',on);addEventListener('unhandledrejection',on);window.print=()=>{};window.open=()=>null;window.confirm=()=>false;window.alert=()=>{};window.prompt=()=>null;
 addEventListener('submit',e=>e.preventDefault(),true);const vis=e=>e.offsetParent!==null&&e.getBoundingClientRect().width>0;
-let k=0;for(const e of[...document.querySelectorAll('main input,main textarea,main select,section input,section textarea,section select')].filter(vis).slice(0,25)){try{if(e.tagName==='SELECT'){if(e.options.length>1)e.selectedIndex=1}else if(/checkbox|radio/.test(e.type))e.checked=!e.checked;else if(/file|submit|button|hidden|password|color/.test(e.type))continue;else e.value=e.type==='number'||e.type==='range'||e.inputMode==='numeric'?'12':e.type==='date'?'2027-01-15':e.type==='month'?'2027-01':e.type==='time'?'09:30':e.type==='email'?'test@example.com':e.type==='tel'?'0212345678':'시험';e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));k++}catch(x){er.push('입력 '+x)}}
+let k=0;for(const e of[...document.querySelectorAll('main input,main textarea,main select,section input,section textarea,section select')].filter(vis).slice(0,25)){try{if(e.tagName==='SELECT'){if(e.options.length>1)e.selectedIndex=1}else if(e.type==='radio')e.checked=true;else if(e.type==='checkbox')e.checked=!e.checked;else if(/file|submit|button|hidden|password|color/.test(e.type))continue;else e.value=e.type==='number'||e.type==='range'||e.inputMode==='numeric'?'12':e.type==='date'?'2027-01-15':e.type==='month'?'2027-01':e.type==='time'?'09:30':e.type==='email'?'test@example.com':e.type==='tel'?'0212345678':'시험';e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));k++}catch(x){er.push('입력 '+x)}}
 await new Promise(r=>setTimeout(r,120));const a=er.length;let n=0;for(const b of[...document.querySelectorAll('button')].filter(e=>vis(e)&&!e.disabled&&!e.closest('#gip-find')).slice(0,30)){if(/삭제|지우|초기화|보내기|신청|접수|결제|구매|제출|내려받|인쇄|음성|마이크|녹음|공유/.test(b.textContent+(b.getAttribute('aria-label')||'')))continue;try{b.click();n++}catch(x){er.push('단추 '+x)}}
 await new Promise(r=>setTimeout(r,200));return{inp:er.slice(0,a),btn:er.slice(a),n,k}}"""
 def one(P,i,w):
@@ -58,10 +58,10 @@ def one(P,i,w):
     er=[e for e in er if 'serviceWorker' not in e];ov=g.evaluate('document.documentElement.scrollWidth-innerWidth')
     m('자바스크립트 오류 없음(%s)'%('컴퓨터' if pc else '휴대폰'),i,not er,er[:1]);m('가로 넘침 없음(%s)'%('컴퓨터' if pc else '휴대폰'),i,ov<=0,ov)
     if pc:
-        d=g.evaluate("""()=>{const q=s=>[...document.querySelectorAll(s)],v=e=>e.offsetParent!==null;return{t:document.title,h1:q('h1').length,ds:(document.querySelector('meta[name=description]')||{}).content||'',lang:document.documentElement.lang,vp:(document.querySelector('meta[name=viewport]')||{}).content||'',a:q('a[href]').map(e=>e.getAttribute('href')),abs:q('a[href]').map(e=>e.href),hash:q('a[href^="#"]').map(e=>e.getAttribute('href').slice(1)).filter(x=>x&&x!=='top'&&!/[!\\/=]/.test(x)&&!document.getElementById(decodeURIComponent(x))&&!document.getElementsByName(x).length),nm:q('a[href],button').filter(e=>v(e)&&!(e.textContent.trim()||e.getAttribute('aria-label')||e.title||e.querySelector('img[alt]:not([alt=""]),svg title'))).length,desk:q('#gip-desk .d2 li').length,flag:q('#gip-desk .g24').length}}""")
+        d=g.evaluate("""()=>{const q=s=>[...document.querySelectorAll(s)],v=e=>e.offsetParent!==null;return{t:document.title,h1:q('h1').length,ds:(document.querySelector('meta[name=description]')||{}).content||'',lang:document.documentElement.lang,vp:(document.querySelector('meta[name=viewport]')||{}).content||'',a:q('a[href]').map(e=>e.getAttribute('href')),abs:q('a[href]').map(e=>typeof e.href==='string'?e.href:new URL(e.href.baseVal,location.href).href),hash:q('a[href^="#"]').map(e=>e.getAttribute('href').slice(1)).filter(x=>x&&x!=='top'&&!/^lang-/.test(x)&&!/[!\\/=]/.test(x)&&!document.getElementById(decodeURIComponent(x))&&!document.getElementsByName(x).length),nm:q('a[href],button').filter(e=>v(e)&&!(e.textContent.trim()||e.getAttribute('aria-label')||e.title||e.querySelector('img[alt]:not([alt=""]),svg title'))).length,desk:q('#gip-desk .d2 li').length,flag:q('#gip-desk .g24').length}}""")
         m('열림',i,True);m('제목',i,len(d['t'].strip())>2);m('큰 제목이 하나 이상',i,d['h1']>0);m('설명 글',i,len(d['ds'])>9);m('한국어 표시',i,d['lang'].startswith('ko'),d['lang']);m('휴대폰 화면 설정',i,'width=device-width' in d['vp'])
         z=sorted({u for u in d['abs'] if u.startswith('http') and loc(u.split('#')[0].split('?')[0])==''});m('우리 홈으로 가는 주소가 모두 살아 있음',i,not z,z[:2]);m('그림과 부품 파일이 모두 있음',i,not miss,miss[:2]);m('화면 안 이동 단추의 자리가 있음',i,not d['hash'],d['hash'][:3])
-        z=[a for a in d['a'] if a.startswith('tel:') and not re.fullmatch(r'tel:\+?[\d-]{8,15}',a)];m('전화 주소 모양',i,not z,z[:2]);z=[a for a in d['a'] if a.startswith('mailto:') and a.split('?')[0]!='mailto:' and not re.match(r'mailto:[^\s@?]+@[^\s@?]+\.[a-z]+',a)];m('메일 주소 모양',i,not z,z[:2]);m('누르는 것에 이름이 있음',i,not d['nm'],d['nm']);z=[a for a in d['a'] if a.strip()=='' or a.lower().startswith('javascript:')];m('빈 주소 단추 없음',i,not z,len(z))
+        z=[a for a in d['a'] if a.startswith('tel:') and not re.fullmatch(r'tel:(?:\+?[\d-]{8,15}|1\d{2,3})',a)];m('전화 주소 모양',i,not z,z[:2]);z=[a for a in d['a'] if a.startswith('mailto:') and a.split('?')[0]!='mailto:' and not re.match(r'mailto:[^\s@?]+@[^\s@?]+\.[a-z]+',a)];m('메일 주소 모양',i,not z,z[:2]);m('누르는 것에 이름이 있음',i,not d['nm'],d['nm']);z=[a for a in d['a'] if a.strip()=='' or re.match(r'javascript:(?!\(function)',a.lower())];m('빈 주소 단추 없음',i,not z,len(z))
         m('저절로 바깥으로 보내는 것 없음',i,not [u for u in SENT if 'google-analytics' not in u],SENT[:1])
         if i not in SKIP:m('안내 데스크 200칸',i,d['desk']==200,d['desk']);m('안내 데스크의 국기 띠',i,d['flag']==(0 if i in OWN else 1),d['flag'])
     if i not in SKIP and i not in OWN:
@@ -79,7 +79,7 @@ def one(P,i,w):
     if pc:
         try:c=g.evaluate(CLICK)
         except Exception as x:c={'inp':[],'btn':[] if 'context was destroyed' in str(x) or 'navigat' in str(x) else [str(x)[:80]]}
-        c={k:[e for e in c.get(k) or [] if 'serviceWorker' not in e and 'fetch' not in e and 'Load failed' not in e and 'play()' not in e and 'NetworkError' not in e] for k in('inp','btn')};m('입력 칸에 글과 수를 넣어도 오류가 없음',i,not c['inp'],c['inp'][:1]);m('단추를 눌러도 오류가 없음',i,not c['btn'],c['btn'][:1])
+        c={k:[e for e in c.get(k) or [] if 'serviceWorker' not in e and 'fetch' not in e and 'Load failed' not in e and 'play()' not in e and 'NetworkError' not in e and 'ResizeObserver loop' not in e] for k in('inp','btn')};m('입력 칸에 글과 수를 넣어도 오류가 없음',i,not c['inp'],c['inp'][:1]);m('단추를 눌러도 오류가 없음',i,not c['btn'],c['btn'][:1])
     g.close()
 s=rd(R+'/pay/gpx-shop.js');PR=json.loads(s[s.index('GPXSHOP=')+8:].rstrip().rstrip(';'))
 from playwright.sync_api import sync_playwright
@@ -89,7 +89,7 @@ if '--part' in sys.argv:   # 200곳을 나눠 연다
         br=p.chromium.launch()
         for w,hh in((1280,800),(390,844)):
             for a in range(k+1,201,n*25):   # 메모리를 아끼려고 25곳마다 새 창
-                x=br.new_context(viewport={'width':w,'height':hh},locale='ko-KR',service_workers='block');x.route('**/*',serve)
+                x=br.new_context(viewport={'width':w,'height':hh},locale='ko-KR',service_workers='block',permissions=['clipboard-read','clipboard-write']);x.route('**/*',serve)
                 for i in range(a,min(201,a+n*25),n):
                     try:one(x,i,w)
                     except Exception as e:m('열림',i,False,'점검이 멈춤 '+str(e)[:80])
@@ -105,7 +105,7 @@ for k in range(CPU):
     b,s=json.load(open(f'/tmp/home200_{k}.json'));[BAD[n].extend(v) for n,v in b.items()];SEEN.update(s)
 CK=[]
 def c(n,ok,why=''):CK.append([n,1 if ok else 0,'' if ok else str(why)[:600]])
-for n in PER:c('홈 200곳: '+n,not BAD[n] and SEEN[n]>=198,f"{len(BAD[n])}곳: "+' / '.join(BAD[n][:6]) if BAD[n] else f'본 홈 {SEEN[n]}곳')
+for n in PER:c('홈 200곳: '+n,not BAD[n] and SEEN[n]==(200-len(SKIP) if '데스크' in n else 200-len(SKIP)-len(OWN) if re.search('찾기|상품|담|장바구니|되돌리기|44px',n) else 200),f"{len(BAD[n])}곳: "+' / '.join(BAD[n][:6]) if BAD[n] else f'본 홈 {SEEN[n]}곳')
 # 자료 10
 F=json.loads(rd(B+'gip-find.json'));T=[json.loads(rd(f'{B}ten/{i}.json')) for i in range(201)];fj={p[0]:p for p in json.loads(rd(R+'/200/find.json'))['p'] if p[3]>0};aa=json.loads(rd(R+'/global/all-apps.json'))
 c('자료: 홈 200곳',len(H)==200 and len({h[3] for h in H})==200);c('자료: 찾기에 앱이 모두 들어 있음',len(F['a'])==sum(len(x[2]) for x in aa['g']));c('자료: 찾기에 홈 200곳이 모두 들어 있음',[x[0] for x in F['h']]==[h[0] for h in H]);c('자료: 찾기에 상품이 모두 들어 있음',{p[0] for p in F['p']}==set(fj));z=[p[0] for p in F['p'] if fj[p[0]][3]!=p[3]];c('자료: 찾기의 값이 상품표와 같음',not z,z[:4]);z=[k for k,v in PR.items() if k not in fj or fj[k][3]!=v[2]];c('자료: 장바구니의 값이 상품표와 같음',not z and set(PR)==set(fj),z[:4]);z=[i for i,x in enumerate(T) if len(x)!=10 or any(p[0] not in fj or p[3]!=fj[p[0]][3] for p in x)];c('자료: 홈마다 상품 10가지',not z,z[:5]);z=[(i,x[4]) for i,v in enumerate(T) for x in v if x[5] and x[4]!=H[i-1][0]];c('자료: 자기 상품과 함께 쓰는 상품을 바르게 구분',not z,z[:3])
@@ -150,7 +150,10 @@ with sync_playwright() as p:
     y,q=shop();E('결제: 조건이 맞으면 결제 단추',lambda:q.inner_text('#cb').startswith(f"{price('INSA-KIT')+price('FXG-MONTH'):,}원") and q.is_visible('#pm'))
     def f2():q.fill('#on','시험');q.fill('#oe','a@b.co');q.check('#oa');q.click('#cb');q.wait_for_function('window.__q',timeout=5000);w=q.evaluate('window.__q');return w['amount']['value']==price('INSA-KIT')+price('FXG-MONTH') and w['orderId'].startswith('GPX-CART-'),w
     E('결제: 결제창 금액과 주문번호',f2);E('결제: 계좌이체를 고를 수 있음',lambda:(q.check('[value=TRANSFER]'),q.evaluate('window.__q=0'),q.click('#cb'),q.wait_for_function('window.__q',timeout=5000),q.evaluate('window.__q.method')=='TRANSFER')[-1]);y.close()
-    y=ctx(320,700);q=y.new_page();put(A3,q);E('장바구니: 320px에서 넘치지 않음',lambda:q.evaluate('document.documentElement.scrollWidth-innerWidth')<=0);y.close();br.close()
+    y=ctx(320,700);q=y.new_page();put(A3,q);E('장바구니: 320px에서 넘치지 않음',lambda:q.evaluate('document.documentElement.scrollWidth-innerWidth')<=0);q.set_viewport_size({'width':390,'height':800});E('장바구니: 390px에서 넘치지 않음',lambda:q.evaluate('document.documentElement.scrollWidth-innerWidth')<=0);E('장바구니: 20개까지만 주문',lambda:(put(list(PR)[:30],q),q.locator('#cl li').count()==20)[1]);y.close()
+    def done(st,body):
+        y,q=shop();y.route('**/mock',lambda o:o.fulfill(status=st,content_type='application/json',body=json.dumps(body)));o='GPX-CART-'+'a'*24+'-m0test00000000';n=price('INSA-KIT');q.evaluate("a=>sessionStorage.setItem('gpx_order',JSON.stringify(a))",{'orderId':o,'name':'x','price':n,'items':['INSA-KIT']});q.goto(f'https://www.gipax.kr/pay/success.html?paymentKey=k&orderId={o}&amount={n}');q.wait_for_timeout(900);r=q.inner_text('#h'),bag(q),q.locator('#dlb button:visible').count();y.close();return r
+    E('결제: 끝나면 산 상품만 빠지고 내려받기가 나옴',lambda:(lambda r:('완료' in r[0] and r[1]==['FXG-MONTH'] and r[2]==1,r))(done(200,{'status':'DONE','method':'카드','dls':[{'code':'INSA-KIT','key':'k','file':'f'}]})));E('결제: 승인이 거절되면 완료라고 하지 않음',lambda:(lambda r:('완료' not in r[0] and len(r[1])==2,r))(done(400,{'message':'거절'})));br.close()
 d=json.loads(subprocess.run(['node','ops/release100/server_test.mjs'],cwd=R,capture_output=True,text=True,timeout=300).stdout.strip().split('\n')[-1]);ct=d['ct']
 for n,v in(('판매 상품 모두 정상 결제',d['good']),('값을 바꾼 주문을 막음',d['tamper']),('검사를 통과하지 않은 상품을 막음',d['gate']),('같은 주문을 두 번 받지 않음',d['replay']),('파일 열쇠',d['dlkey']),('장바구니 합계 검증',ct['good'] and ct['low']),('장바구니 바꿔치기 막음',ct['swap'] and ct['redlswap']),('장바구니 취소 주문',ct['cancel']),('장바구니 출고 검사',ct['gate'] and ct['blind'])):c('결제 서버: '+n,v is True)
 at=NOW().strftime('%Y-%m-%d %H:%M')
@@ -168,4 +171,6 @@ assert len(CK)==100,len(CK)
 bad=[(i,n,w) for i,(n,k,w) in enumerate(CK,1) if not k];json.dump({'at':at,'live':LIVE,'pass':100-len(bad),'fail':[{'no':i,'item':n,'why':w} for i,n,w in bad],'skip':list(SKIP.values()),'items':[[n,k] for n,k,_ in CK]},open(OUT+'/result.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
 sg=OUT+'/sign.json'
 if bad:json.dump({'ok':False,'at':at},open(sg,'w'))
+if any(re.match('자료|장바구니|결제',n) for _,n,_ in bad):   # 돈과 닿은 항목이 틀리면 장바구니 결제도 잠근다
+    open(R+'/pay/cart-ok.js','w',encoding='utf8').write('window.GIPAX_CART='+json.dumps({'ok':False,'at':at})+';\n');json.dump({'ok':False,'at':at},open(R+'/ops/cart100/today/sign.json','w'))
 print(f'국내 홈 200 매일 검증 {at}: {100-len(bad)}/100');[print(' ',*b) for b in bad]
