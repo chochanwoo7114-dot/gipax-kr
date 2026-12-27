@@ -1,6 +1,6 @@
 // GIPAX 24 위쪽 찾기, 공통 상품, 나라별 상품, 담기 (2026-12-28 대표 지시). 상품과 값은 /pay/gpx-global.js 한 곳에서 온다
 (()=>{const $=i=>document.getElementById(i),G=window.GPXGLOBAL,K='gpx-g-bag',won=n=>n.toLocaleString('ko-KR')+'원';if(!G)return;
-const read=()=>{try{const a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a.filter(x=>G.item(x)).slice(0,20):[]}catch(e){return mem}};let mem=[];
+const read=()=>{try{const a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a.filter(x=>typeof x==='string'&&/^[A-Z0-9-]{3,40}$/.test(x)).slice(0,20):[]}catch(e){return mem}};let mem=[];
 const save=a=>{mem=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}paint()};
 const paint=()=>{const a=read();document.querySelectorAll('[data-bagn]').forEach(b=>b.textContent=a.length);document.querySelectorAll('[data-add]').forEach(b=>{const on=a.includes(b.dataset.add),s=b.querySelector('.ad');if(s){s.textContent=on?'담음':'담기';b.classList.toggle('on',on)}})};
 let tt;const toast=(t,undo)=>{const b=$('gt');$('gm').textContent=t;$('gu').hidden=!undo;$('gu').onclick=()=>{undo&&undo();b.hidden=true};b.hidden=false;clearTimeout(tt);tt=setTimeout(()=>b.hidden=true,7000)};

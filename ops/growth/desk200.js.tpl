@@ -57,6 +57,12 @@
     d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(grid(), d.querySelector('.mr'));
     var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);
   }
+  // 2026-12-28 대표 지시: 국내 홈 첫 화면 위쪽에 앱 찾기 창, 상품 10가지, 담기 (gip-find.js)
+  function find() {
+    if (/^gipax\.kr\/global/.test(bare) || D.getElementById('gip-find-js')) return; var m = L.filter(function (x) { var h = N(U(x[1])); return x[3] && (h.indexOf('?') > 0 ? h === here : h === bare); })[0];
+    if (!m && bare !== 'gipax.kr') return; var s = D.createElement('script'); s.id = 'gip-find-js'; s.setAttribute('data-i', m ? m[3] : 0); s.src = 'https://baroapp.kr/shared/gip-find.js?v=__FV__'; D.head.appendChild(s);
+  }
+  find();
   function go() { if (!HAS) return own(); var n = 0; (function t() { if (!swap() && ++n < 40) setTimeout(t, 500); })(); }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', go); else go();
 })();
