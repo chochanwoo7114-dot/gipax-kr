@@ -16,6 +16,7 @@
       '#gip-desk .d2 a{display:flex!important;align-items:center;gap:5px;width:100%;height:100%;min-height:46px;margin:0!important;padding:4px 5px!important;border:0!important;border-radius:7px!important;background:var(--k)!important;color:#0B2140!important;font:700 12.5px/1.18 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif!important;letter-spacing:-.03em!important;text-align:left!important;text-decoration:none!important;word-break:keep-all;overflow-wrap:anywhere;box-shadow:none!important}' +
       '#gip-desk .d2 a:hover{filter:brightness(.93)}#gip-desk .d2 a:focus-visible{outline:3px solid #0F2A6B!important;outline-offset:1px}#gip-desk .d2 a[aria-current]{box-shadow:0 0 0 3px #0F2A6B!important}' +
       '#gip-desk .d2 i{flex:none;width:24px;height:24px;border-radius:6px;background:#fff no-repeat;background-size:360px 360px}#gip-desk .d2.im i{background-image:url(https://www.gipax.kr/200/marks.webp)}#gip-desk .d2 span{flex:1;min-width:0;color:#0B2140!important;font:inherit!important}#gip-desk .d2 a[href^="tel:"] span{white-space:pre}' +
+      '#gip-desk a.g24{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 10px!important;padding:12px 14px!important;background:#0A3B73!important;color:#fff!important;border:0!important;border-radius:7px!important;text-decoration:none!important;font:700 16px/1.3 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif!important}#gip-desk .g24 b{color:#fff!important;font-size:19px!important;font-weight:900!important}#gip-desk .g24 span{color:#fff!important}#gip-desk .g24 img{flex:1 1 300px;width:100%;min-width:0;max-width:704px;height:auto;margin:0!important;border:0!important;border-radius:0!important}#gip-desk .g24:hover{filter:brightness(1.12)}#gip-desk .g24:focus-visible{outline:3px solid #F2B632!important;outline-offset:2px}' +
       '@media(max-width:900px){#gip-desk .d2{grid-template-columns:repeat(5,minmax(0,1fr))!important}}' +
       '@media(max-width:560px){#gip-desk .d2{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important}#gip-desk .d2 a{justify-content:center;text-align:center!important;min-height:44px;padding:3px!important}#gip-desk .d2 i{display:none}}' +
       '#gip-desk.d2s{all:initial;display:block;box-sizing:border-box;max-width:1240px;width:100%;margin:48px auto 24px;padding:0 12px;font:400 16px/1.6 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;color:#0F172A}#gip-desk.d2s *{box-sizing:border-box}' +
@@ -30,15 +31,20 @@
     if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); u.classList.add('im'); } }, { rootMargin: '500px' }); setTimeout(function () { io.observe(u); }, 0); } else u.classList.add('im');
     return u;
   }
+  // 2026-12-27 대표 지시: 모든 홈에서 24개국 홈으로 가는 국기 띠
+  function g24() {
+    if (/^gipax\.kr\/global/.test(bare)) return D.createDocumentFragment(); var a = D.createElement('a'); a.className = 'g24'; a.href = 'https://www.gipax.kr/global/'; a.setAttribute('aria-label', 'GIPAX 24, 24개국 말로 열리는 홈');
+    a.innerHTML = '<b>GIPAX 24</b><span>24개국 말로 열리는 홈</span><img src="https://www.gipax.kr/global/flags.webp" alt="" width="2880" height="90" loading="lazy">'; return a;
+  }
   function swap() {
     var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
-    css(); g.parentNode.replaceChild(grid(), g); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
+    css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(g24(), u); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
   }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
     d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></div>' +
       '<div class="ct">' + [['대표전화', '02-783-3114'], ['대표전화', '02-783-5114'], ['상품개발실', '02-782-7114'], ['제휴와 협력 문의', '02-783-7373'], ['소비자 불만 신고', '02-783-2999'], ['해외 협력 문의', '02-783-3353']].map(function (c) { return '<div>' + c[0] + '<a href="tel:' + c[1].replace(/-/g, '') + '">' + c[1] + '</a></div>'; }).join('') + '<div>이메일<a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></div></div></div>';
-    d.querySelector('.in').insertBefore(grid(), d.querySelector('.mr'));
+    d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(grid(), d.querySelector('.mr'));
     var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);
   }
   function go() { if (!HAS) return own(); var n = 0; (function t() { if (!swap() && ++n < 40) setTimeout(t, 500); })(); }
