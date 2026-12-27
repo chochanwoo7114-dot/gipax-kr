@@ -19,7 +19,7 @@ window.GIPAX_PAY = {
   // 온라인 카드 결제(PG 심사 대상)는 A군만 — 서식·디지털 콘텐츠·SW·교육·제작 서비스 (2026-12-19)
   // B군(컨설팅·대행·중개)·C군(법률·세무·투자 정보·충전권·후원)은 상담 신청 후 안내
   online: ['bugcatch','bugzero','firstsub','superapp','landplan','auction','npl','landpension','brand100','challenge','rejob','lease','debt','precheck','vacancy','landlord','jeonse','binjip','govai','rulekeep','carecenter','taxpro','cdoutcome','dfamily','workcare','carer','baeum','donghaeng','safehome','seniorpro','senior','ansim','ending','digital','remarry','ceoclass','margin','insa','jodal','safety','guard','review','webstudio','news','agentbuild','content','aitx','dub','bizauto','solo','policy','creator'],
-  consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess','cash','refi','bizcredit','rbf','inv','spend','fxg','energyh','logisticsh','subcuth','unitcosth','usedmachineh','hireh','foreignh','shifth','ewah'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
+  consultTiers: { B: ['stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess','cash','refi','bizcredit','rbf','inv','spend','fxg','energyh','logisticsh','subcuth','unitcosth','usedmachineh','hireh','foreignh','shifth','ewah','trainshorth','equityh','voiceh'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'] },
   // 40%·50% 할인 쿠폰을 쓸 수 있는 상품: 내려받는 파일과 서식 이용권만. 사람이 맞춰 주는 일·상담·대행·월 점검에는 쓰지 못합니다(2026-12-24 대표 결정)
   // 승인 서버(worker/confirm.js)의 COUPON_OK 와 같아야 하며 ops/next/check.js 가 맞춰 봅니다. 자료실(LIB-) 상품은 승인 서버의 couponOk 규칙을 따릅니다
   couponOk: ['CC-PROMPT','LAW-LIFE','LAW-CERT','LAW-SET','LAW-SPECIAL','LAW-DISPUTE','LAW-VIP','LAW-GLOBAL','LAW-PASS-7D','LAW-PASS-1Y','LAW-SUB','LAW-PASS-1YG','LAW-SUB-G','BZ-OFFICE','SPD-RULE','BAE-KIT','BAE-ORG','DF-GUIDE','DF-ORG','CARE-GUIDE','DONG-NOTE','SEN-GUIDE','END-NOTE','END-ESTATE','END-ORG','DIG-GUIDE','DIG-CLASS','PCK-KIT','PCK-AFTER','VAC-AD','VAC-KIT','VAC-KSC','LL-RENEW','LL-KIT','JS-KIT','JS-AFTER','JS-AUCTION','PLAN-TRACK','PLAN-LAND','AUC-SEARCH','AUC-BID','AUC-RIGHTS','AUC-APT','AUC-VILLA','AUC-SHOP','AUC-LAND','AUC-FACTORY','AUC-EVICT','NPL-MAP','LP-KIT','LP-DOCS','BR-NAME','BR-PROMISE','BR-STORY','BR-SYMBOL','BR-HERO','BR-PRICE','BR-VOICE','BR-FANS','BR-BOOK','CH-KIT','CH-IR','RJ-KIT','RJ-SIDE','LS-KIT','LS-LETTER','DEBT-KIT','BJ-START','BJ-CALC','BJ-GRANT','BJ-JP','BJ-LEASE','BJ-STAY','BJ-OWNER','BJ-COMPARE','GOV-EDU','GOV-MINWON','REM-AGREE','TXP-KIT','RK-KIT','EMP-KIT','CTR-EVAL','CTR-HIRE','CTR-INTEG','CTR-CCTV','WC-RULE','INSA-KIT','INSA-PAYBOOK','INSA-ONBOARD','INSA-OFFBOARD','INSA-MW2027','INSA-FOREIGN','INSA-PRO','INSA-SUB','BAD-DOCS','BAD-XLS','BAD-ORDER','BAD-PREVENT','BAD-INSURE','BAD-BADDEBT','BAD-PRO','BAD-SUB','JODAL-DOCS','JODAL-START','JODAL-CERT','SAFE-RISK','SAFE-SYSTEM','SAFE-MANUAL','SAFE-EDU','SAFE-TBM','SAFE-SUB','SAFE-PPE','SAFE-CHECK','SAFE-YEAR','SAFE-MONTH','GRD-PW','GRD-PHISH','SOLO-KIT','PF-KIT'],
@@ -417,6 +417,30 @@ window.GIPAX_PAY = {
         { id: 'EWA-MONTH', name: '급여 미리 받기 월 정산 점검권', price: 11000, desc: '매달 먼저 지급한 내역과 급여 자료를 보내 주시면 한도·정산 금액과 임금명세서 기재가 맞는지 점검해 메일로 보내 드립니다.(10,000원 + 부가세)' },
         { id: 'EWA-RULE', name: '운영 규정·신청서·안내문 서식 묶음', price: 33000, desc: '회사 규칙에 맞춘 운영 규정, 신청서, 직원 안내문, 정산 대장(엑셀)을 DOCX 파일(한글과 워드에서 모두 열림)로 만들어 드립니다.(30,000원 + 부가세)' },
         { id: 'EWA-PLAN', name: '급여 미리 받기 도입 실행표', price: 54890, desc: '직원 의견 듣기, 한도 정하기, 자금 준비, 첫 달 시범 운영, 정산 점검까지 날짜별 도입 실행표와 직원 설명 문안을 만들어 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'trainshorth', brand: '교육 쇼츠 도우미 TRAIN SHORTS · 교육 쇼츠 도우미', home: 'https://www.gipax.kr/trainshort/',
+      note: '직무 교육 영상의 대본과 촬영 계획을 만드는 자료·문서 상품입니다. 영상 촬영·편집 대행과 법정 교육 기관 업무는 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 결제 금액은 부가세 포함입니다. 월 상품은 자동으로 다시 결제되지 않습니다.',
+      items: [
+        { id: 'TS-MONTH', name: '교육 쇼츠 월 대본권', price: 11000, desc: '매달 가르칠 작업 4개를 보내 주시면 장면별 촬영표·자막 문장·확인 퀴즈를 만들어 메일로 보내 드립니다.(10,000원 + 부가세)' },
+        { id: 'TS-SCRIPT', name: '직무 교육 영상 대본 10편 묶음', price: 33000, desc: '작업 설명이나 매뉴얼을 보내 주시면 1분 영상 대본·촬영표 10편과 교육 기록표(엑셀)를 DOCX·엑셀 파일로 만들어 드립니다.(30,000원 + 부가세)' },
+        { id: 'TS-PLAN', name: '사내 교육 영상 도입 실행표', price: 54890, desc: '가르칠 작업 고르기, 촬영 순서, 직원 공유 방법, 신입 첫 2주 시청 순서, 이해 확인 방법까지 날짜별 실행표로 만들어 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'equityh', brand: '성과 나눔 설계 SHARE PLAN · 성과 나눔 설계', home: 'https://www.gipax.kr/equity/',
+      note: '직원 성과급과 보상 제도를 설계하는 자료·문서 상품입니다. 투자 권유·주식 중개와 법률·세무·노무 대리는 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 결제 금액은 부가세 포함입니다. 월 상품은 자동으로 다시 결제되지 않습니다.',
+      items: [
+        { id: 'EQ-MONTH', name: '성과급 월 점검권', price: 11000, desc: '매달 손익 숫자를 보내 주시면 같은 기준으로 올해 성과급 예상 총액과 직원별 예상액, 준비할 돈을 다시 계산해 메일로 보내 드립니다.(10,000원 + 부가세)' },
+        { id: 'EQ-RULE', name: '성과급 규정·평가표·안내문 서식 묶음', price: 33000, desc: '회사 규칙에 맞춘 성과급 규정, 평가표, 직원 안내문, 지급 대장(엑셀)을 DOCX 파일(한글과 워드에서 모두 열림)로 만들어 드립니다.(30,000원 + 부가세)' },
+        { id: 'EQ-PLAN', name: '보상 제도 도입 실행표', price: 54890, desc: '성과급·나눠 주는 성과급·지분 나눔 방식을 비교하고, 지표 정하기, 직원 설명, 첫 지급까지 날짜별 실행표로 만들어 드립니다.(49,900원 + 부가세)' }
+      ] },
+    { id: 'voiceh', brand: '소통 창구 도움 VOICE BOX · 소통 창구 도움', home: 'https://www.gipax.kr/voice/',
+      note: '직원 소통 창구를 만들고 운영하는 자료·문서 상품입니다. 노무 대리와 분쟁 대리, 교섭 대행은 포함되지 않습니다.',
+      deliver: '결제 후 입력하신 이메일로 이용 안내와 파일을 보내 드립니다. 맞춤 자료는 보내 주신 내용을 받은 뒤 5영업일 안에 드립니다. 결제 금액은 부가세 포함입니다. 월 상품은 자동으로 다시 결제되지 않습니다.',
+      items: [
+        { id: 'VOICE-MONTH', name: '건의 정리 월 보고권', price: 11000, desc: '매달 건의 대장을 보내 주시면 분류별 건수, 되풀이되는 불만, 답변이 늦은 건을 정리하고 답변 문안 초안을 메일로 보내 드립니다.(10,000원 + 부가세)' },
+        { id: 'VOICE-KIT', name: '노사협의회·고충처리 서식 묶음', price: 33000, desc: '노사협의회 규정, 근로자위원 선출 공고, 정기회의 회의록, 고충 접수·처리 대장을 DOCX 파일(한글과 워드에서 모두 열림)과 엑셀로 만들어 드립니다.(30,000원 + 부가세)' },
+        { id: 'VOICE-PLAN', name: '소통 창구 도입 실행표', price: 54890, desc: '건의함 열기, 1:1 면담 주기, 노사협의회 준비, 답변 공지, 분기 점검까지 날짜별 실행표와 직원 안내 문안을 만들어 드립니다.(49,900원 + 부가세)' }
       ] },
     { id: 'seniorpro', brand: '경력 이음 SENIOR PRO · 전문직 시니어 연결', home: 'https://www.gipax.kr/seniorpro/',
       note: '전문직 시니어와 중소기업의 자문·용역 연결을 돕는 문서 작성 상품입니다. 고용 계약 알선(직업소개), 세무·법률 대리는 포함되지 않습니다.',
