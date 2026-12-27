@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 07:20 UTC",
+ "at": "2026-12-27 01:07 UTC",
  "items": 1328,
  "data": [],
  "homes": [
@@ -855,21 +855,21 @@
    "u": "https://www.gipax.kr/visit/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "복지한칸",
    "u": "https://www.gipax.kr/perks/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "담당자책상",
    "u": "https://www.gipax.kr/desk/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   }
  ]
 }
