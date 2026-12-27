@@ -190,7 +190,7 @@ textarea.out{min-height:240px;font-size:15px;line-height:1.6}
   function row(r){var tr=D.createElement('tr');tr.innerHTML='<td data-l="건의 내용"><input class="tx" aria-label="건의 내용" value="'+esc(r[0])+'"></td><td data-l="받은 날"><input class="dt" type="date" aria-label="받은 날" value="'+esc(r[1])+'"></td><td data-l="분류"><select class="ct" aria-label="분류">'+CATS.map(function(c){return '<option'+(c===r[2]?' selected':'')+'>'+c+'</option>'}).join('')+'</select></td><td data-l="상태"><select class="sts" aria-label="상태">'+STS.map(function(c){return '<option'+(c===r[3]?' selected':'')+'>'+c+'</option>'}).join('')+'</select></td><td data-l="답변 기한" class="due"></td><td class="dc"><button class="del" type="button" aria-label="삭제">×</button></td>';$('rows').appendChild(tr)}
   function rowsData(){return [].map.call($('rows').querySelectorAll('tr'),function(tr){return [tr.querySelector('.tx').value,tr.querySelector('.dt').value,tr.querySelector('.ct').value,tr.querySelector('.sts').value]})}
   function render(){
-    var co=$('co').value.trim()||'회사',n=num($('n').value),dd=Math.max(1,num($('dd').value)||10);
+    var co=$('co').value.trim()||'회사',n=num($('n').value),dd=Math.min(365,Math.max(1,num($('dd').value)||10));
     var on=[].map.call($('chk').querySelectorAll('input'),function(x){return x.checked}),need30=n>=30;
     var ask=Q.map(function(q,i){return i}).filter(function(i){return need30||(i!==7&&i!==8)}),sc=ask.filter(function(i){return on[i]}).length,pct=Math.round(sc/ask.length*100);
     $('verdict').textContent=pct>=80?'소통 창구가 잘 갖춰져 있습니다':pct>=50?'창구는 있지만 빈 곳이 있습니다':'불만이 쌓여도 알기 어려운 상태입니다';
