@@ -1,3 +1,4 @@
+document.querySelectorAll("[data-until]").forEach(x=>{if(new Date>new Date(x.dataset.until+"T23:59:59+04:00"))x.hidden=true});
 (()=>{const $=i=>document.getElementById(i),D=JSON.parse($('d').textContent),g=$('dg'),K='gip-dubai',day=()=>new Date().toDateString();
 $('g').onchange=()=>{const u=$('tp');u.textContent='';D.G[$('g').value].forEach(x=>{const l=document.createElement('li');l.textContent=x;u.append(l)})};
 $('cl').onclick=()=>g.close();$('td').onclick=()=>{try{localStorage.setItem(K,day())}catch(e){}g.close()};g.addEventListener('click',x=>{if(x.target===g)g.close()});
