@@ -1,7 +1,7 @@
 # 버그 퇴치 프로그램 점검 결과
 
-- 자료 1328개 항목: 오류 0건
-- 화면 124곳 × PC·휴대폰: 급한 문제가 있는 홈 0곳
+- 자료 1331개 항목: 오류 0건
+- 화면 127곳 × PC·휴대폰: 급한 문제가 있는 홈 0곳
 - 상품 목록에 버그 퇴치 프로그램이 안 보이는 홈: 사장님 하루, 대학 앱, 중소기업 앱, GIPAX 24개국
 
 
@@ -91,6 +91,7 @@
 
 ## 경력 책방 — https://www.gipax.kr/creator
 
+- [고침] 화면이 옆으로 밀림 5곳 — <div> 책 목차 진단경력 한 장 → 목차 초안49,000원원고 10쪽 교정맞춤법·문장 다듬기59,000원표지 시안  / <label> 책 목차 진단경력 한 장 → 목차 초안49,000원 / <label> 원고 10쪽 교정맞춤법·문장 다듬기59,000원
 - [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
 
 ## K-메디투어 — https://www.gipax.kr/meditour
@@ -498,5 +499,17 @@
 - [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
 
 ## 담당자책상 — https://www.gipax.kr/desk/
+
+- [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
+
+## 계약·인도 체크 — https://www.gipax.kr/car10/
+
+- [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
+
+## 채용 1차 응대 봇 — https://www.gipax.kr/hire-bot/
+
+- [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
+
+## 구매·견적 비교 에이전트 — https://www.gipax.kr/quote-compare/
 
 - [다듬기] 읽기 어려운 작은 글씨(11픽셀 미만) 2곳 — <span> SUBCONTRACT / <span> SUBCONTRACT PACK
