@@ -1,0 +1,207 @@
+@jp|ko|en|ja
+F|개인 가게 전자 보관 세트|영수증과 청구서의 파일 이름, 둘 곳, 달마다 볼 표를 정합니다|E-record set for small shops|File names, folders and a monthly check sheet for receipts and invoices|個人店の電子保存セット|領収書と請求書のファイル名、置き場所、月ごとの確認表をそろえます
+N|외국인 직원용 쉬운 일본어 안내|일, 쉬는 날, 안전 안내를 쉬운 일본어와 세 나라 말로 만듭니다|Easy Japanese notices for foreign staff|Work, days off and safety in easy Japanese plus three languages|外国人スタッフ向けやさしい日本語の掲示|仕事、休み、安全の掲示をやさしい日本語と三つの言葉で作ります
+G|민박 문 열기 전 점검표|신고, 쓰레기, 소음, 손님 확인을 차례로 봅니다|Checklist before opening a guest stay|Go through registration, rubbish, noise and guest checks in order|民泊を始める前の確認表|届け出、ごみ、騒音、本人確認を順に確かめます
+F|돌봄 시설 인수인계 기록|교대 전달, 가족 연락, 아찔했던 일을 같은 틀로 남깁니다|Handover records for care homes|Shift notes, family contact and near misses in one format|介護事業所の申し送り記録|申し送り、家族への連絡、ヒヤリハットを同じ形で残します
+T|작은 회사 AI 첫날 교육|메일, 회의록, 견적을 90분 동안 직접 해 봅니다|First-day AI training for small firms|Practise emails, meeting notes and quotes in 90 minutes|小さな会社のAI初日研修|メール、議事録、見積もりを90分で練習します
+V|여관 이용 안내 영상|목욕, 식사, 대피 안내를 1분 영상으로 만듭니다|Guest guide video for inns|Baths, meals and evacuation in a one-minute video|旅館の使い方動画|お風呂、食事、避難の案内を一分の動画にします
+N|재해 때 가게 앞 안내 세트|휴업, 대피, 물과 전기 안내를 바로 붙일 수 있습니다|Shopfront notices for disasters|Closure, evacuation, water and power notices ready to post|災害時の店頭案内セット|休業、避難、水や電気の案内をすぐに貼れます
+G|가게 물려주기 노트|거래처, 열쇠, 계약, 낼 돈을 다음 사람에게 넘깁니다|Shop succession notebook|Pass on suppliers, keys, contracts and bills to the next owner|お店の引き継ぎノート|取引先、鍵、契約、支払いを次の人に渡します
+@vn|ko|en|vi
+F|전자 세금계산서 준비 세트|발행 전 확인할 것과 고칠 때 쓸 글을 정리합니다|E-invoice preparation set|Checks before issuing and wording for corrections|Bộ chuẩn bị hóa đơn điện tử|Danh sách kiểm tra trước khi xuất và mẫu câu khi cần sửa
+F|한국 회사 납품 서류|견적, 납품, 검수 글을 베트남어와 한국어로 나란히 씁니다|Papers for supplying Korean firms|Quotes, delivery and inspection forms in Vietnamese and Korean|Hồ sơ giao hàng cho công ty Hàn Quốc|Báo giá, giao hàng và nghiệm thu bằng tiếng Việt và tiếng Hàn
+N|공장 안전 안내 세트|기계, 보호구, 화재 안내를 베트남어와 한국어로 만듭니다|Factory safety notices|Machines, protective gear and fire notices in Vietnamese and Korean|Bộ thông báo an toàn nhà máy|Máy móc, đồ bảo hộ và phòng cháy bằng tiếng Việt và tiếng Hàn
+G|오토바이 배달 가게 점검표|주문, 포장, 비 오는 날, 사고 연락을 차례로 봅니다|Motorbike delivery checklist|Orders, packing, rainy days and accident contacts in order|Danh sách kiểm tra cho quán giao hàng xe máy|Đơn hàng, đóng gói, ngày mưa và liên hệ khi có tai nạn
+T|온라인 판매 글쓰기 교육|상품 소개와 손님 답장을 90분 동안 연습합니다|Writing for online sales|Practise product texts and replies in 90 minutes|Khóa học viết bán hàng trực tuyến|Thực hành viết giới thiệu và trả lời khách trong 90 phút
+V|수출 상품 소개 영상|상품 하나를 베트남어와 영어 1분 영상으로 만듭니다|Export product video|One product in a one-minute video, Vietnamese and English|Video giới thiệu hàng xuất khẩu|Một sản phẩm trong video một phút, tiếng Việt và tiếng Anh
+F|커피와 식품 가게 재고 장부|들어온 날, 유통기한, 버린 양을 한 표에 적습니다|Stock book for coffee and food shops|Arrival dates, expiry and waste in one sheet|Sổ kho cho quán cà phê và thực phẩm|Ngày nhập, hạn dùng và hàng bỏ trong một bảng
+G|한국 취업 준비 노트|서류, 면접 말, 떠나기 전 할 일을 적습니다|Notebook for working in Korea|Papers, interview phrases and tasks before leaving|Sổ tay chuẩn bị làm việc tại Hàn Quốc|Giấy tờ, câu phỏng vấn và việc cần làm trước khi đi
+@id|ko|en|id
+F|작은 가게 세무 자료 정리 세트|판 돈과 쓴 돈을 달마다 모아 세무사에게 넘깁니다|Tax record set for small shops|Collect monthly sales and costs for your tax adviser|Paket catatan pajak untuk usaha kecil|Kumpulkan penjualan dan biaya bulanan untuk konsultan pajak
+F|할랄 준비 자료 묶음|재료, 공급처, 만드는 순서를 심사 전에 정리합니다|Halal preparation file|Organise ingredients, suppliers and steps before review|Berkas persiapan halal|Rapikan bahan, pemasok, dan proses sebelum pemeriksaan
+N|한국 공장 안전 안내|기계와 보호구 안내를 인도네시아어와 한국어로 만듭니다|Safety notices for Korean-run factories|Machine and gear notices in Indonesian and Korean|Pengumuman keselamatan pabrik Korea|Mesin dan alat pelindung dalam bahasa Indonesia dan Korea
+G|와룽 하루 점검표|물건, 거스름돈, 외상, 문 닫기를 차례로 봅니다|Daily checklist for a warung|Stock, change, credit and closing in order|Daftar periksa harian warung|Barang, uang kembalian, utang, dan tutup toko secara berurutan
+T|온라인 가게 답장 교육|문의, 환불, 늦은 배송 답장을 90분 동안 연습합니다|Replies for online shops|Practise answers on questions, refunds and late delivery in 90 minutes|Pelatihan membalas pelanggan toko online|Latihan menjawab pertanyaan, pengembalian dana, dan kiriman terlambat selama 90 menit
+V|마을 관광 소개 영상|마을 한 곳을 인도네시아어와 영어 1분 영상으로 만듭니다|Village tourism video|One village in a one-minute video, Indonesian and English|Video wisata desa|Satu desa dalam video satu menit, bahasa Indonesia dan Inggris
+N|홍수와 지진 가게 안내|휴업, 대피, 연락처 안내를 바로 붙입니다|Shop notices for floods and quakes|Closure, evacuation and contact notices ready to post|Pengumuman toko saat banjir dan gempa|Info tutup, evakuasi, dan kontak yang siap ditempel
+G|아리산 준비표|모임 돈, 순서, 물건을 미리 나눕니다|Arisan planning sheet|Share out money, turns and supplies in advance|Lembar persiapan arisan|Bagi uang, giliran, dan perlengkapan lebih awal
+@in|ko|en|hi
+F|GST 자료 정리 세트|계산서와 산 물건을 달마다 맞춰 회계사에게 넘깁니다|GST record set|Match invoices and purchases each month for your accountant|GST रिकॉर्ड सेट|हर महीने बिल और ख़रीद मिलाकर अपने अकाउंटेंट को दें
+F|작은 공장 납품 서류|견적, 납품서, 검사표를 영어와 힌디어로 씁니다|Supply papers for small factories|Quotes, delivery notes and inspection sheets in English and Hindi|छोटी फ़ैक्टरी के सप्लाई काग़ज़|कोटेशन, डिलीवरी नोट और जाँच शीट अंग्रेज़ी और हिंदी में
+N|여러 말 가게 안내|영업 시간, 환불, 결제 안내를 영어, 힌디어와 지역 말 하나로 만듭니다|Shop notices in three languages|Hours, returns and payment in English, Hindi and one regional language|तीन भाषाओं में दुकान की सूचनाएँ|समय, वापसी और भुगतान की सूचना अंग्रेज़ी, हिंदी और एक क्षेत्रीय भाषा में
+G|결혼 준비 진행표|예산, 손님, 업체, 날짜를 한 표로 봅니다|Wedding planning sheet|Budget, guests, vendors and dates in one sheet|शादी की तैयारी शीट|बजट, मेहमान, वेंडर और तारीख़ें एक ही शीट में
+T|직원 AI 업무 교육|메일, 표, 보고서를 90분 동안 직접 해 봅니다|AI at work training|Practise emails, tables and reports in 90 minutes|काम में AI का प्रशिक्षण|90 मिनट में ईमेल, टेबल और रिपोर्ट का अभ्यास
+V|수공예품 소개 영상|만드는 모습을 영어와 힌디어 1분 영상으로 만듭니다|Handicraft video|Show how it is made in one minute, English and Hindi|हस्तशिल्प का वीडियो|बनाने का तरीक़ा एक मिनट में, अंग्रेज़ी और हिंदी में
+F|학원 출석과 수업료 장부|출석, 낸 돈, 밀린 돈을 한 표에 적습니다|Coaching class register|Attendance, fees paid and fees due in one sheet|कोचिंग क्लास रजिस्टर|हाज़िरी, जमा फ़ीस और बक़ाया एक शीट में
+G|한국 유학 준비 노트|서류, 방, 돈, 첫 주 할 일을 적습니다|Notebook for studying in Korea|Papers, housing, money and first-week tasks|कोरिया में पढ़ाई की तैयारी|काग़ज़, रहने की जगह, पैसे और पहले हफ़्ते के काम
+@th|ko|en|th
+F|길거리 음식 가게 장부|재료비, 판 돈, 남은 양을 하루마다 적습니다|Street food stall book|Ingredient costs, sales and leftovers for each day|สมุดบัญชีร้านอาหารริมทาง|บันทึกค่าวัตถุดิบ ยอดขาย และของเหลือในแต่ละวัน
+N|호텔 다섯 나라 말 안내|객실, 수영장, 조식 안내를 다섯 말로 만듭니다|Hotel notices in five languages|Room, pool and breakfast notices in five languages|ป้ายโรงแรมห้าภาษา|ป้ายห้องพัก สระว่ายน้ำ และอาหารเช้าในห้าภาษา
+F|마사지 가게 예약과 동의서|몸 상태 묻기, 예약, 주의할 점을 태국어와 영어로 씁니다|Massage shop booking and consent forms|Health questions, booking and cautions in Thai and English|แบบจองและใบยินยอมร้านนวด|คำถามสุขภาพ การจอง และข้อควรระวัง ภาษาไทยและอังกฤษ
+G|투어 회사 출발 전 점검표|손님 수, 차, 배, 날씨, 보험을 차례로 봅니다|Tour departure checklist|Guests, vehicle, boat, weather and insurance in order|รายการตรวจก่อนออกทัวร์|จำนวนลูกค้า รถ เรือ อากาศ และประกันตามลำดับ
+T|SNS 판매 글 교육|사진 고르기와 글쓰기를 90분 동안 연습합니다|Selling on social media|Practise choosing photos and writing posts in 90 minutes|อบรมเขียนโพสต์ขายของ|ฝึกเลือกรูปและเขียนโพสต์ใน 90 นาที
+V|리조트 이용 영상|체크인부터 안전까지 태국어와 영어 1분 영상으로 만듭니다|Resort guide video|Check-in to safety in one minute, Thai and English|วิดีโอแนะนำรีสอร์ต|ตั้งแต่เช็กอินถึงความปลอดภัยในหนึ่งนาที ไทยและอังกฤษ
+N|이주 노동자 안전 안내|건설과 공장 안전을 태국어, 미얀마어, 영어로 만듭니다|Safety notices for migrant workers|Building and factory safety in Thai, Burmese and English|ป้ายความปลอดภัยสำหรับแรงงานข้ามชาติ|ความปลอดภัยงานก่อสร้างและโรงงาน ภาษาไทย พม่า และอังกฤษ
+G|송끄란 영업 준비표|휴무, 물품, 직원 교대를 미리 정합니다|Songkran opening plan|Set closing days, supplies and staff turns in advance|แผนเปิดร้านช่วงสงกรานต์|กำหนดวันหยุด ของที่ต้องใช้ และเวรพนักงานล่วงหน้า
+@sg|ko|en|zh-Hans
+F|전자 인보이스 준비 세트|거래처 자료, 보내기 전 확인, 고칠 때 쓸 글을 정리합니다|E-invoicing preparation set|Customer data, checks before sending and wording for corrections|电子发票准备套装|整理客户资料、发送前检查和更正用语
+F|가사 도우미 집안일 약속표|쉬는 날, 할 일, 비상 연락을 함께 정합니다|Household agreement for helpers|Agree rest days, duties and emergency contacts together|家庭帮佣约定表|一起商定休息日、工作内容和紧急联系人
+N|호커 가게 네 언어 메뉴|메뉴, 알레르기, 결제 안내를 네 말로 만듭니다|Hawker menu in four languages|Menu, allergy and payment notes in four languages|小贩摊位四语菜单|用四种语言制作菜单、过敏提示和付款说明
+G|한국 진출 첫 60일 준비표|회사, 계좌, 사람, 거래처 일을 차례로 봅니다|First 60 days in Korea|Company, bank, hiring and partner tasks in order|进入韩国前60天准备表|按顺序查看公司、银行、招聘和合作伙伴事项
+T|사무실 AI 안전 교육|올려도 되는 자료와 안 되는 자료를 90분 동안 나눠 봅니다|Safe AI use at the office|Sort what may and may not be uploaded in 90 minutes|办公室 AI 安全培训|用90分钟分清哪些资料可以上传
+V|콘도 생활 안내 영상|택배, 시설, 쓰레기를 영어와 중국어 1분 영상으로 만듭니다|Condo living video|Parcels, facilities and rubbish in one minute, English and Chinese|公寓生活指南视频|一分钟讲清快递、设施和垃圾，英文和中文
+F|개인정보 문의 답변 묶음|열람, 고침, 삭제 요청에 답할 글을 준비합니다|Personal data reply pack|Ready answers for access, correction and deletion requests|个人资料答复包|准备好查阅、更正和删除请求的回复
+N|현장 노동자 안전 카드|높은 곳, 더위, 기계 안전을 영어, 중국어, 벵골어, 타밀어로 만듭니다|Safety cards for site workers|Heights, heat and machines in English, Chinese, Bengali and Tamil|工地工人安全卡|用英文、中文、孟加拉文和泰米尔文说明高处、高温和机器安全
+@tw|ko|en|zh-Hant
+F|야시장 가게 장부|자릿세, 재료비, 판 돈을 하루마다 적습니다|Night market stall book|Pitch fees, ingredients and sales for each day|夜市攤位帳本|每天記錄攤位費、材料費和營業額
+N|민박 네 나라 말 안내|들어오기, 쓰레기, 조용한 시간을 네 말로 만듭니다|Guesthouse notices in four languages|Check-in, rubbish and quiet hours in four languages|民宿四語告示|用四種語言說明入住、垃圾和安靜時間
+F|한국 거래 서류|견적, 주문, 검수 글을 번체 중국어와 한국어로 씁니다|Papers for trade with Korea|Quotes, orders and inspection forms in Chinese and Korean|對韓貿易文件|用繁體中文和韓文製作報價、訂單和驗收單
+G|지진 가족 준비표|만날 곳, 가스, 약, 연락처를 함께 정합니다|Family earthquake plan|Agree a meeting place, gas shut-off, medicine and contacts|地震家庭準備表|一起決定集合點、瓦斯、藥品和聯絡人
+T|작은 회사 AI 글쓰기 교육|상품 글과 고객 답장을 90분 동안 연습합니다|AI writing for small firms|Practise product texts and customer replies in 90 minutes|小公司 AI 寫作課|用90分鐘練習商品文案和客戶回覆
+V|찻집과 농장 소개 영상|차 만드는 모습을 중국어와 영어 1분 영상으로 만듭니다|Tea house and farm video|How the tea is made in one minute, Chinese and English|茶館和茶園介紹影片|一分鐘介紹製茶過程，中文和英文
+N|외국인 돌봄이 집안 안내|식사, 약, 응급 연락을 중국어와 인도네시아어로 만듭니다|Home notes for foreign carers|Meals, medicine and emergency contacts in Chinese and Indonesian|外籍看護居家說明|用中文和印尼文說明三餐、用藥和緊急聯絡
+G|설 연휴 가게 준비표|휴무, 선물, 배송 마감을 미리 정합니다|Lunar New Year shop plan|Set closing days, gifts and delivery cut-offs in advance|農曆年店家準備表|提前決定休假、禮盒和出貨截止日
+@hk|ko|en|zh-Hant
+F|작은 회사 급여 기록 세트|일한 시간, 휴일, 연금 납부 자료를 달마다 모읍니다|Payroll records for small firms|Collect hours, leave and pension contribution records each month|小公司薪酬紀錄套裝|每月整理工時、假期和強積金供款紀錄
+F|한국 거래 서류|견적, 주문, 검수 글을 영어와 한국어로 씁니다|Papers for trade with Korea|Quotes, orders and inspection forms in English and Korean|對韓貿易文件|用英文和韓文製作報價、訂單和驗收單
+N|식당 두 언어 메뉴와 알레르기|메뉴와 못 먹는 것 안내를 중문과 영문으로 만듭니다|Bilingual menu and allergy notes|Menu and dietary notes in Chinese and English|餐廳雙語菜單和過敏提示|用中文和英文製作菜單和飲食提示
+G|태풍 때 근무 약속표|출근, 귀가, 재택, 연락 순서를 미리 정합니다|Typhoon work plan|Agree in advance on coming in, going home, remote work and contacts|颱風上班安排表|預先訂明上班、回家、在家工作和聯絡次序
+T|두 언어 업무 글 교육|메일과 공지를 90분 동안 AI로 고쳐 봅니다|Bilingual business writing|Improve emails and notices with AI in 90 minutes|雙語商務寫作課|用90分鐘以 AI 改好電郵和通告
+V|작은 가게 소개 영상|가게 이야기를 중문과 영문 1분 영상으로 만듭니다|Small shop story video|Your shop in one minute, Chinese and English|小店故事影片|一分鐘介紹小店，中文和英文
+F|건물 수리 견적 비교표|업체마다 범위, 값, 보증을 나란히 놓습니다|Building repair quote comparison|Put scope, price and warranty side by side|大廈維修報價比較表|把工程範圍、價錢和保養並排比較
+G|부모님 병원 동행 노트|증상, 약, 의사 말, 다음 날짜를 적습니다|Clinic visit notes for parents|Symptoms, medicine, advice and the next date|陪父母覆診筆記|記下徵狀、藥物、醫生吩咐和下次日期
+@au|ko|en
+F|급여와 연금 기록 세트|일한 시간, 급여, 연금 납부 자료를 모읍니다|Pay and super record set|Keep hours, pay and super contribution records together
+F|건설 현장 시작 전 기록|날씨, 위험, 장비, 서명을 하루마다 남깁니다|Site pre-start records|Weather, hazards, equipment and sign-off for each day
+N|워킹홀리데이 직원 안내|일, 숙소, 안전을 영어, 한국어, 일본어, 중국어로 만듭니다|Notices for working holiday staff|Work, housing and safety in English, Korean, Japanese and Chinese
+G|농장 더위 작업 점검표|물, 그늘, 쉬는 때, 증상을 차례로 봅니다|Farm heat checklist|Water, shade, breaks and symptoms in order
+T|기술자 견적 글 교육|현장 메모를 견적과 청구 글로 바꾸는 90분 수업입니다|Quoting for tradies|Turn site notes into quotes and invoices in 90 minutes
+V|농장 체험 소개 영상|체험과 안전을 영어 1분 영상과 자막 두 말로 만듭니다|Farm stay video|The stay and its safety rules in one minute, with subtitles in two languages
+F|임대 집 상태 기록|들어올 때와 나갈 때 사진과 흠을 같은 틀로 남깁니다|Rental condition records|Photos and marks at move-in and move-out in one format
+G|외딴 지역 이동 점검표|연료, 물, 통신, 돌아올 시간을 적습니다|Remote travel checklist|Fuel, water, signal and return time
+@gb|ko|en
+F|1인 사업자 디지털 장부 세트|들어온 돈과 쓴 돈을 분기마다 정리합니다|Digital records for sole traders|Keep income and costs in order every quarter
+F|셋집 관리 기록|수리 요청, 점검 날짜, 답한 날을 남깁니다|Landlord repair log|Record repair requests, checks and reply dates
+N|펍과 카페 알레르기 안내|메뉴마다 재료와 묻는 법을 붙입니다|Allergen notices for pubs and cafes|Ingredients by dish and how to ask
+G|행사장 안전 준비표|입구, 인원, 대피, 연락을 차례로 봅니다|Venue safety checklist|Entrances, numbers, evacuation and contacts in order
+T|자선 단체 AI 글 교육|소식지와 지원금 신청 초안을 90분 동안 써 봅니다|AI writing for charities|Draft newsletters and grant bids in 90 minutes
+V|숙소 아침 식사 소개 영상|방과 동네를 1분 영상으로 만듭니다|Bed and breakfast video|Your rooms and village in one minute
+F|돌봄 방문 기록|방문 시간, 식사, 약, 달라진 점을 남깁니다|Home care visit record|Visit times, meals, medicine and changes
+G|한국 상품 들여오기 준비표|품목, 서류, 표시, 반품을 차례로 봅니다|Importing from Korea checklist|Product, papers, labelling and returns in order
+@de|ko|en|de
+F|전자 계산서 받기 준비 세트|받는 주소, 확인, 보관 순서를 정합니다|Receiving e-invoices set|Set the inbox, checks and storage steps|Startpaket E-Rechnung empfangen|Postfach, Prüfung und Ablage festlegen
+F|협회 회원과 회비 장부|가입, 회비, 기부 영수 자료를 한곳에 모읍니다|Club members and fees book|Memberships, fees and donation records together|Mitglieder- und Beitragsbuch für Vereine|Eintritte, Beiträge und Spendenbelege an einem Ort
+N|현장 여러 말 안전 안내|독일어, 폴란드어, 루마니아어, 튀르키예어로 만듭니다|Site safety in four languages|German, Polish, Romanian and Turkish|Sicherheitshinweise in vier Sprachen|Deutsch, Polnisch, Rumänisch und Türkisch
+G|기술자 하루 보고서|일한 시간, 자재, 고객 서명을 한 쪽에 적습니다|Daily report for trades|Hours, materials and customer signature on one page|Tagesbericht für Handwerker|Stunden, Material und Unterschrift auf einer Seite
+T|사무실 AI 사용 교육|올릴 자료와 확인할 것을 90분 동안 배웁니다|AI use at the office|What to upload and what to check, in 90 minutes|KI im Büro richtig nutzen|Was darf hinein, was muss geprüft werden, in 90 Minuten
+V|작은 공장 소개 영상|제품과 일하는 모습을 독일어와 영어 1분 영상으로 만듭니다|Small factory video|Products and people in one minute, German and English|Firmenvideo für kleine Betriebe|Produkte und Menschen in einer Minute, Deutsch und Englisch
+F|개인정보 요청 답변 묶음|열람과 삭제 요청에 답할 글과 기록표를 준비합니다|Data request reply pack|Answers and a log for access and deletion requests|Antwortpaket für Datenschutzanfragen|Vorlagen und Protokoll für Auskunft und Löschung
+G|셋집 들고 나는 기록|방마다 상태, 열쇠, 계량기 숫자를 적습니다|Flat handover record|Condition by room, keys and meter readings|Übergabeprotokoll für Mietwohnungen|Zustand je Raum, Schlüssel und Zählerstände
+@fr|ko|en|fr
+F|전자 계산서 준비 세트|거래처 자료, 받는 길, 확인 순서를 정합니다|E-invoicing preparation set|Set customer data, channels and checks|Kit de préparation à la facture électronique|Données clients, circuit de réception et contrôles
+F|협회 총회 서류|초대, 위임, 회의록, 회계 보고 틀입니다|Association meeting papers|Invitation, proxy, minutes and accounts report|Dossier d’assemblée générale d’association|Convocation, procuration, procès-verbal et rapport financier
+N|빵집과 식당 알레르기 안내|재료와 못 먹는 것을 프랑스어와 영어로 만듭니다|Allergen notices for bakeries and restaurants|Ingredients and dietary notes in French and English|Affichage allergènes pour boulangeries et restaurants|Ingrédients et précautions en français et en anglais
+G|계절 노동자 맞이 점검표|계약, 숙소, 더위, 연락처를 차례로 봅니다|Seasonal worker welcome checklist|Contract, housing, heat and contacts in order|Liste d’accueil des saisonniers|Contrat, logement, chaleur et contacts dans l’ordre
+T|시청 직원 쉬운 글 교육|안내문을 쉬운 말로 고치는 90분 수업입니다|Plain writing for town halls|Rewrite notices in plain words in 90 minutes|Atelier de langage clair pour mairies|Réécrire des avis en mots simples en 90 minutes
+V|포도밭과 농가 소개 영상|만드는 사람과 맛을 프랑스어와 영어 1분 영상으로 만듭니다|Vineyard and farm video|The people and the taste in one minute, French and English|Vidéo pour vignobles et fermes|Les gens et le goût en une minute, français et anglais
+F|단기 임대 손님 안내 묶음|열쇠, 쓰레기, 소음, 응급 연락을 두 말로 씁니다|Holiday let guest pack|Keys, rubbish, noise and emergencies in two languages|Livret d’accueil pour location saisonnière|Clés, déchets, bruit et urgences en deux langues
+G|한국 거래처 만나기 노트|인사, 명함, 회의, 뒤 연락을 적습니다|Meeting Korean partners|Greetings, cards, meetings and follow-up|Carnet pour rencontrer des partenaires coréens|Salutations, cartes, réunions et suivi
+@it|ko|en|it
+F|전자 계산서 확인 세트|보내기 전 볼 것과 거절됐을 때 할 일을 정리합니다|E-invoice check set|Checks before sending and steps after a rejection|Kit di controllo per la fattura elettronica|Verifiche prima dell’invio e passi in caso di scarto
+F|농가 민박 손님 기록|예약, 식사, 도착 시간, 부탁을 한 표에 적습니다|Farm stay guest book|Bookings, meals, arrival times and requests in one sheet|Registro ospiti per agriturismi|Prenotazioni, pasti, arrivi e richieste in un foglio
+N|박물관과 성당 관람 안내|옷차림, 사진, 길 안내를 네 말로 만듭니다|Visitor notices for museums and churches|Dress, photos and directions in four languages|Avvisi per musei e chiese|Abbigliamento, foto e percorso in quattro lingue
+G|식당 위생 하루 점검표|온도, 청소, 버린 음식을 적습니다|Daily kitchen hygiene sheet|Temperatures, cleaning and discarded food|Scheda igiene quotidiana per ristoranti|Temperature, pulizie e alimenti scartati
+T|공방 온라인 판매 교육|사진, 소개 글, 해외 답장을 90분 동안 연습합니다|Online selling for workshops|Practise photos, texts and replies abroad in 90 minutes|Vendere online per artigiani|Foto, testi e risposte all’estero in 90 minuti
+V|장인 공방 소개 영상|손으로 만드는 모습을 이탈리아어와 영어 1분 영상으로 만듭니다|Artisan workshop video|Work by hand in one minute, Italian and English|Video per botteghe artigiane|Il lavoro a mano in un minuto, italiano e inglese
+F|가족 돌봄이 근무 약속표|시간, 할 일, 쉬는 날, 약을 함께 정합니다|Family carer agreement|Agree hours, duties, rest days and medicine|Accordo di lavoro per badanti|Orari, compiti, riposi e farmaci concordati insieme
+G|한국 전시회 나가기 준비표|부스, 견본, 통역, 뒤 연락을 차례로 봅니다|Korean trade fair checklist|Booth, samples, interpreter and follow-up in order|Lista per le fiere in Corea|Stand, campioni, interprete e contatti successivi
+@es|ko|en|es
+F|계산서 프로그램 바꾸기 준비 세트|지금 쓰는 것, 거래처 자료, 바꿀 순서를 정합니다|Invoicing software change set|Current tools, customer data and the order of steps|Kit para cambiar de programa de facturación|Herramientas actuales, datos de clientes y orden de los pasos
+F|직원 근무 시간 기록|시작, 쉬는 시간, 끝을 하루마다 남깁니다|Working time record|Start, breaks and finish for each day|Registro de jornada|Entrada, descansos y salida de cada día
+N|관광 식당 다섯 나라 말 메뉴|메뉴, 알레르기, 자리 안내를 다섯 말로 만듭니다|Tourist menu in five languages|Menu, allergens and seating in five languages|Carta turística en cinco idiomas|Carta, alérgenos y mesas en cinco idiomas
+G|한여름 바깥일 점검표|시간, 물, 그늘, 증상을 차례로 봅니다|Outdoor summer work checklist|Hours, water, shade and symptoms in order|Lista para trabajar al aire libre en verano|Horario, agua, sombra y síntomas por orden
+T|작은 호텔 후기 답장 교육|좋은 후기와 나쁜 후기에 답하는 90분 수업입니다|Review replies for small hotels|Answer good and bad reviews in 90 minutes|Responder reseñas en hoteles pequeños|Contestar reseñas buenas y malas en 90 minutos
+V|올리브 농장과 와인 소개 영상|만드는 과정을 스페인어와 영어 1분 영상으로 만듭니다|Olive farm and winery video|How it is made in one minute, Spanish and English|Vídeo para almazaras y bodegas|El proceso en un minuto, español e inglés
+F|관광 숙소 손님 안내 묶음|열쇠, 소음, 쓰레기, 응급 연락을 두 말로 씁니다|Holiday flat guest pack|Keys, noise, rubbish and emergencies in two languages|Guía para huéspedes de pisos turísticos|Llaves, ruido, basura y urgencias en dos idiomas
+G|동네 축제 준비표|허가, 소리, 청소, 봉사자를 차례로 봅니다|Local fiesta checklist|Permits, sound, cleaning and volunteers in order|Lista para fiestas de barrio|Permisos, sonido, limpieza y voluntarios por orden
+@ch|ko|en|de|fr|it
+F|QR 청구서 확인 세트|보내기 전 볼 것과 못 받은 돈을 정리합니다|QR-bill check set|Checks before sending and a list of unpaid bills|Kontrollpaket für QR-Rechnungen|Prüfung vor dem Versand und Liste offener Rechnungen|Kit de contrôle pour QR-factures|Contrôles avant envoi et liste des impayés|Kit di controllo per QR-fatture|Verifiche prima dell’invio ed elenco degli insoluti
+F|국경 넘어 일하는 직원 기록|일한 곳, 집에서 일한 날, 서류를 모읍니다|Cross-border staff records|Workplace, home-working days and papers together|Unterlagen für Grenzgänger|Arbeitsort, Homeoffice-Tage und Papiere an einem Ort|Dossier pour frontaliers|Lieu de travail, jours de télétravail et documents réunis|Registro per frontalieri|Luogo di lavoro, giorni da casa e documenti insieme
+N|산장과 스키장 네 언어 안내|날씨, 길, 응급 연락을 네 말로 만듭니다|Mountain notices in four languages|Weather, routes and emergencies in four languages|Berghinweise in vier Sprachen|Wetter, Wege und Notfälle in vier Sprachen|Avis de montagne en quatre langues|Météo, itinéraires et urgences en quatre langues|Avvisi di montagna in quattro lingue|Meteo, percorsi ed emergenze in quattro lingue
+G|이사 나가기 청소 점검표|방마다 볼 곳과 열쇠를 적습니다|Move-out cleaning checklist|What to check in each room, and keys|Checkliste Wohnungsabgabe|Prüfpunkte je Raum und Schlüssel|Liste pour rendre un appartement|Points à voir par pièce et clés|Lista per la riconsegna dell’appartamento|Cosa controllare in ogni stanza e chiavi
+T|여러 언어 회의록 교육|한 회의를 세 말로 정리하는 90분 수업입니다|Multilingual minutes training|One meeting in three languages, in 90 minutes|Protokolle in mehreren Sprachen|Eine Sitzung in drei Sprachen, in 90 Minuten|Comptes rendus multilingues|Une séance en trois langues, en 90 minutes|Verbali in più lingue|Una riunione in tre lingue, in 90 minuti
+V|정밀 부품 회사 소개 영상|제품과 공정을 두 말 1분 영상으로 만듭니다|Precision maker video|Products and process in one minute, two languages|Video für Präzisionsbetriebe|Produkte und Ablauf in einer Minute, zwei Sprachen|Vidéo pour entreprises de précision|Produits et procédés en une minute, deux langues|Video per aziende di precisione|Prodotti e processi in un minuto, due lingue
+F|치즈와 식품 생산 기록|만든 날, 온도, 숙성을 한 표에 적습니다|Cheese and food production log|Dates, temperatures and ageing in one sheet|Produktionsbuch für Käse und Lebensmittel|Datum, Temperatur und Reifung in einer Tabelle|Registre de production fromages et aliments|Dates, températures et affinage dans un tableau|Registro di produzione per formaggi e alimenti|Date, temperature e stagionatura in una tabella
+G|주민 투표 자료 쉬운 정리표|안건, 쟁점, 날짜를 한 쪽에 중립으로 적습니다|Plain sheet for local votes|Topic, points and date on one neutral page|Einfaches Blatt für Abstimmungen|Thema, Punkte und Datum neutral auf einer Seite|Fiche simple pour les votations|Sujet, points et date sur une page neutre|Scheda semplice per le votazioni|Tema, punti e data su una pagina neutrale
+@ca|ko|en|fr
+F|두 언어 상점 서류|영수, 환불, 안내 글을 영어와 프랑스어로 씁니다|Bilingual shop papers|Receipts, returns and notices in English and French|Documents de magasin bilingues|Reçus, retours et avis en anglais et en français
+F|눈 치우기 업체 작업 기록|온 시간, 눈 양, 뿌린 소금, 사진을 남깁니다|Snow removal job log|Arrival time, snowfall, salt used and photos|Registre de déneigement|Heure d’arrivée, neige, sel épandu et photos
+N|새 이민자 첫 주 안내|학교, 병원, 교통을 네 말로 만듭니다|First-week guide for newcomers|School, clinic and transport in four languages|Guide de la première semaine pour nouveaux arrivants|École, santé et transport en quatre langues
+G|추운 날 바깥일 점검표|옷, 쉬는 때, 증상, 차량을 차례로 봅니다|Cold weather work checklist|Clothing, breaks, symptoms and vehicles in order|Liste pour travailler au froid|Vêtements, pauses, symptômes et véhicules dans l’ordre
+T|두 언어 고객 답장 교육|영어와 프랑스어 답장을 90분 동안 연습합니다|Bilingual customer replies|Practise replies in English and French in 90 minutes|Réponses clients bilingues|S’exercer en anglais et en français en 90 minutes
+V|메이플 농장 소개 영상|만드는 과정을 영어와 프랑스어 1분 영상으로 만듭니다|Maple farm video|How it is made in one minute, English and French|Vidéo pour érablières|La fabrication en une minute, anglais et français
+F|콘도 이사회 서류|회의 안건, 회의록, 수리 비교표입니다|Condo board papers|Agenda, minutes and repair comparison|Dossier pour conseils de copropriété|Ordre du jour, procès-verbal et comparaison des travaux
+G|산불 연기 날 운영표|창문, 공기청정기, 휴업, 연락을 정합니다|Wildfire smoke day plan|Windows, air cleaners, closing and contacts|Plan pour les jours de fumée|Fenêtres, purificateurs, fermeture et contacts
+@br|ko|en|pt
+F|전자 계산서 자료 정리 세트|계산서와 산 물건을 달마다 맞춰 회계사에게 넘깁니다|E-invoice record set|Match invoices and purchases each month for your accountant|Kit de organização de notas fiscais|Confira notas e compras todo mês para o contador
+F|미용실 예약과 재료 장부|예약, 쓴 재료, 받은 돈을 한 표에 적습니다|Salon booking and supplies book|Bookings, supplies used and payments in one sheet|Agenda e estoque para salão de beleza|Horários, produtos usados e pagamentos em uma planilha
+N|해변 숙소 세 언어 안내|열쇠, 안전, 쓰레기를 세 말로 만듭니다|Beach stay notices in three languages|Keys, safety and rubbish in three languages|Avisos para pousadas em três idiomas|Chaves, segurança e lixo em três idiomas
+G|이동 음식 가게 점검표|허가, 물, 온도, 자리를 차례로 봅니다|Food truck checklist|Permit, water, temperature and pitch in order|Lista para food truck|Licença, água, temperatura e ponto em ordem
+T|메신저 판매 답장 교육|문의부터 결제 안내까지 90분 동안 연습합니다|Selling by chat|Practise from first question to payment in 90 minutes|Vender por mensagem|Pratique da primeira pergunta ao pagamento em 90 minutos
+V|커피 농장 소개 영상|농장과 맛을 포르투갈어와 영어 1분 영상으로 만듭니다|Coffee farm video|The farm and the taste in one minute, Portuguese and English|Vídeo para fazendas de café|A fazenda e o sabor em um minuto, português e inglês
+F|한국 거래 서류|견적, 주문, 검수 글을 포르투갈어와 한국어로 씁니다|Papers for trade with Korea|Quotes, orders and inspection in Portuguese and Korean|Documentos para negócios com a Coreia|Orçamento, pedido e conferência em português e coreano
+G|카니발 때 가게 운영표|휴무, 물품, 사람, 안전을 미리 정합니다|Carnival shop plan|Set closing days, supplies, staff and safety in advance|Plano da loja para o Carnaval|Defina folgas, estoque, equipe e segurança com antecedência
+@mx|ko|en|es
+F|전자 계산서 자료 정리 세트|손님 자료와 취소 까닭을 틀에 맞춰 적습니다|E-invoice record set|Customer data and cancellation reasons in one format|Kit para ordenar facturas electrónicas|Datos de clientes y motivos de cancelación en un formato
+F|한국 공장 납품 서류|견적, 납품, 검사표를 스페인어와 한국어로 씁니다|Papers for supplying Korean plants|Quotes, delivery and inspection in Spanish and Korean|Documentos para surtir a plantas coreanas|Cotización, entrega e inspección en español y coreano
+N|공장 안전 안내 세트|기계, 보호구, 대피를 스페인어와 한국어로 만듭니다|Factory safety notices|Machines, protective gear and evacuation in Spanish and Korean|Avisos de seguridad para plantas|Máquinas, equipo y evacuación en español y coreano
+G|타코 가게 하루 점검표|재료, 온도, 거스름돈, 닫기를 차례로 봅니다|Taco stand daily checklist|Ingredients, temperature, change and closing in order|Lista diaria para taquerías|Ingredientes, temperatura, cambio y cierre por orden
+T|메신저 주문 받기 교육|주문, 값, 배달 답장을 90분 동안 연습합니다|Taking orders by chat|Practise orders, prices and delivery replies in 90 minutes|Tomar pedidos por mensaje|Practique pedidos, precios y entregas en 90 minutos
+V|공예 마을 소개 영상|만드는 사람을 스페인어와 영어 1분 영상으로 만듭니다|Craft village video|The makers in one minute, Spanish and English|Video de pueblos artesanos|Los artesanos en un minuto, español e inglés
+F|작은 호텔 손님 안내 묶음|열쇠, 물, 교통, 응급 연락을 두 말로 씁니다|Small hotel guest pack|Keys, water, transport and emergencies in two languages|Guía para huéspedes de hoteles pequeños|Llaves, agua, transporte y emergencias en dos idiomas
+G|망자의 날 장사 준비표|꽃, 빵, 주문 마감, 사람을 미리 정합니다|Day of the Dead shop plan|Set flowers, bread, order cut-offs and staff in advance|Plan de ventas para Día de Muertos|Defina flores, pan, cierre de pedidos y personal
+@ae|ko|en|ar
+F|전자 인보이스 준비 세트|거래처 자료, 확인, 보관 순서를 정합니다|E-invoicing preparation set|Set customer data, checks and storage steps|مجموعة الاستعداد للفوترة الإلكترونية|تجهيز بيانات العملاء وخطوات المراجعة والحفظ
+F|새 회사 두 언어 서식|견적, 계약, 영수 틀을 아랍어와 영어로 씁니다|Bilingual forms for new companies|Quote, contract and receipt forms in Arabic and English|نماذج باللغتين للشركات الجديدة|عرض سعر وعقد وإيصال بالعربية والإنجليزية
+N|현장 직원 여섯 언어 안내|더위, 높은 곳, 숙소를 여섯 말로 만듭니다|Worker notices in six languages|Heat, heights and housing in six languages|إرشادات للعمال بست لغات|الحر والارتفاعات والسكن بست لغات
+G|라마단 매장 운영표|영업 시간, 교대, 안내 글을 미리 정합니다|Ramadan shop plan|Set hours, shifts and notices in advance|خطة المتجر في رمضان|تحديد الساعات والورديات والإعلانات مسبقًا
+T|직원 AI 업무 교육|메일과 보고서를 두 말로 90분 동안 연습합니다|AI at work training|Practise emails and reports in two languages in 90 minutes|تدريب على الذكاء الاصطناعي في العمل|تدرّب على الرسائل والتقارير بلغتين خلال 90 دقيقة
+V|부동산 매물 소개 영상|집 한 곳을 아랍어와 영어 1분 영상으로 만듭니다|Property video|One home in one minute, Arabic and English|فيديو لعرض عقار|منزل واحد في دقيقة، بالعربية والإنجليزية
+F|병원 접수 두 언어 서식|증상 묻기, 동의, 예약 안내를 씁니다|Bilingual clinic reception forms|Symptom questions, consent and booking notes|نماذج استقبال العيادات باللغتين|أسئلة الأعراض والموافقة وتعليمات الموعد
+G|한국 상품 들여오기 준비표|품목, 표시, 창고, 반품을 차례로 봅니다|Importing from Korea checklist|Product, labels, storage and returns in order|قائمة استيراد المنتجات الكورية|المنتج والملصقات والتخزين والإرجاع بالترتيب
+@sa|ko|en|ar
+F|전자 계산서 확인 세트|보내기 전 볼 것과 고칠 때 할 일을 정리합니다|E-invoice check set|Checks before sending and steps for corrections|مجموعة مراجعة الفاتورة الإلكترونية|ما يُراجع قبل الإرسال وخطوات التصحيح
+F|직원 채용과 첫 주 서식|면접, 약속, 첫 주 할 일을 두 말로 씁니다|Hiring and first-week forms|Interview, agreement and first-week tasks in two languages|نماذج التوظيف والأسبوع الأول|المقابلة والاتفاق ومهام الأسبوع الأول بلغتين
+N|순례객 숙소 안내|식사, 이동, 건강 안내를 다섯 말로 만듭니다|Notices for pilgrim lodging|Meals, transport and health in five languages|إرشادات سكن الحجاج والمعتمرين|الوجبات والتنقل والصحة بخمس لغات
+G|카페 문 열기 준비표|자리, 메뉴, 사람, 첫 달을 차례로 봅니다|Cafe opening checklist|Location, menu, staff and first month in order|قائمة افتتاح مقهى|الموقع والقائمة والموظفون والشهر الأول بالترتيب
+T|여성 창업 온라인 판매 교육|상품 글과 손님 답장을 90분 동안 연습합니다|Online selling for women founders|Practise product texts and replies in 90 minutes|البيع عبر الإنترنت لرائدات الأعمال|تدرّبي على وصف المنتج والرد على العملاء خلال 90 دقيقة
+V|대추야자와 식품 소개 영상|상품을 아랍어와 영어 1분 영상으로 만듭니다|Dates and food video|Your product in one minute, Arabic and English|فيديو للتمور والأغذية|منتجكم في دقيقة، بالعربية والإنجليزية
+N|현장 더위 안전 안내|물, 그늘, 증상을 네 말로 만듭니다|Heat safety notices|Water, shade and symptoms in four languages|إرشادات السلامة من الحر|الماء والظل والأعراض بأربع لغات
+G|한국 회사와 회의 노트|인사, 자료, 결정, 뒤 연락을 적습니다|Meeting notes for Korean partners|Greetings, papers, decisions and follow-up|دفتر الاجتماع مع الشركات الكورية|التحية والمستندات والقرارات والمتابعة
+@za|ko|en
+F|작은 가게 장부|판 돈, 외상, 재고를 하루마다 적습니다|Spaza shop book|Sales, credit and stock for each day
+F|개인정보 요청 답변 묶음|열람과 삭제 요청에 답할 글과 기록표입니다|Personal data reply pack|Answers and a log for access and deletion requests
+N|여러 언어 가게 안내|영어, 줄루어, 코사어, 아프리칸스어로 만듭니다|Shop notices in four languages|English, Zulu, Xhosa and Afrikaans
+G|택시 협회 차량 점검표|타이어, 등, 운전 시간, 사고 연락을 봅니다|Minibus taxi vehicle checklist|Tyres, lights, driving hours and accident contacts
+T|청년 첫 일자리 글 교육|이력서와 지원 글을 90분 동안 써 봅니다|First job writing class|Write a CV and application in 90 minutes
+V|사파리 숙소 소개 영상|방과 안전 약속을 1분 영상으로 만듭니다|Safari lodge video|Rooms and safety rules in one minute
+F|어린이집 등하원 기록|온 시간, 데려간 사람, 식사를 적습니다|Creche daily register|Arrival, who collected and meals
+G|물 아끼는 날 운영표|저장, 쓰는 순서, 손님 안내를 정합니다|Water saving day plan|Storage, order of use and customer notice
+@us|ko|en|es
+F|개인 일꾼 지급 자료 정리 세트|받은 사람 정보와 지급 기록을 한 해 동안 모읍니다|Contractor payment record set|Keep payee details and payments through the year|Kit de registros de pagos a contratistas|Guarde datos y pagos de todo el año
+F|식당 팁과 근무 기록|근무, 팁, 나눈 금액을 교대마다 적습니다|Restaurant tip and shift log|Hours, tips and shares for each shift|Registro de propinas y turnos|Horas, propinas y reparto de cada turno
+N|두 언어 현장 안전 안내|높은 곳, 더위, 장비를 영어와 스페인어로 만듭니다|Bilingual job site notices|Heights, heat and equipment in English and Spanish|Avisos bilingües para obras|Alturas, calor y equipo en inglés y español
+G|푸드 트럭 하루 점검표|허가, 가스, 온도, 자리를 차례로 봅니다|Food truck daily checklist|Permit, gas, temperature and location in order|Lista diaria para food truck|Permiso, gas, temperatura y lugar por orden
+T|한인 가게 영어 답장 교육|문의와 나쁜 후기에 답하는 90분 수업입니다|Customer replies for immigrant-owned shops|Answer questions and bad reviews in 90 minutes|Respuestas a clientes para negocios de inmigrantes|Conteste preguntas y malas reseñas en 90 minutos
+V|한국 상품 판매 영상|상품 하나를 영어와 스페인어 1분 영상으로 만듭니다|Korean product video|One product in one minute, English and Spanish|Video de producto coreano|Un producto en un minuto, inglés y español
+F|교회와 봉사 단체 서류|봉사표, 기부 감사 글, 회의록 틀입니다|Church and volunteer group papers|Volunteer roster, donation thank-you and minutes|Documentos para iglesias y voluntarios|Turnos, agradecimiento por donaciones y actas
+G|셋집 들어가고 나가는 기록|방마다 사진, 흠, 보증금 연락을 적습니다|Rental move-in and move-out record|Photos, marks and deposit messages by room|Registro de entrada y salida de alquiler|Fotos, daños y mensajes del depósito por cuarto
+@cn|ko|en|zh-Hans
+F|한국 거래 서류|견적, 주문, 검수 글을 중국어와 한국어로 씁니다|Papers for trade with Korea|Quotes, orders and inspection in Chinese and Korean|对韩贸易文件|用中文和韩文制作报价、订单和验收单
+F|방문 펫 돌봄 기록|도착, 밥, 물, 문단속을 보호자에게 보낼 틀입니다|Pet home visit record|Arrival, food, water and door checks to send to the owner|上门宠物照护记录|记录到达、喂食、换水和锁门，方便发给主人
+N|한국 손님 맞이 가게 안내|메뉴, 결제, 길을 중국어와 한국어로 만듭니다|Shop notices for Korean visitors|Menu, payment and directions in Chinese and Korean|接待韩国客人的店内告示|用中文和韩文说明菜单、付款和路线
+G|동행 촬영 약속표|시간, 장수, 값, 취소를 찍기 전에 정합니다|Photo companion agreement sheet|Settle time, number of shots, price and cancellation first|陪拍约定表|拍摄前先定好时间、张数、价格和取消规则
+T|한국어 상품 글 교육|한국 온라인 가게에 올릴 글을 90분 동안 씁니다|Korean product writing|Write texts for Korean online shops in 90 minutes|韩语商品文案课|用90分钟写好韩国网店文案
+V|공장과 상품 한국어 소개 영상|상품 하나를 한국어와 중국어 1분 영상으로 만듭니다|Factory and product video in Korean|One product in one minute, Korean and Chinese|工厂和产品韩语介绍视频|一分钟介绍一款产品，韩文和中文
+F|맞춤 수공예 주문서|치수, 사진, 예약금, 순번, 받을 날을 적습니다|Custom craft order form|Size, photos, deposit, queue number and due date|手工定制订单表|填写尺寸、照片、定金、排队号和交货日
+G|1인 회사 첫 달 준비표|일, 돈, 자료, 도움받을 곳을 차례로 봅니다|First month for a one-person company|Work, money, files and where to get help in order|一人公司首月准备表|按顺序查看业务、资金、资料和求助渠道

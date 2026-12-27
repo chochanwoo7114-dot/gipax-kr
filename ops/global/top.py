@@ -40,7 +40,11 @@ def homes():
 SELL=[('기관과 회사',['/city/','/libapp/','/univ/','/sme/','/biz/','/calldesk/','/sitecheck/','/newsroom/']),('서식과 문서',['/forms/','/library/','/coin/','/pdfxl/','/contract/','/subpack/','/safepack/','/memberforms/']),('교육과 책',['/doneclass/','/academy/','/solutioncheck/','/onelifebook.html','/historybook/','/campus/']),('해외와 콘텐츠',['/kbeauty','/meditour','/dub','/unicorn/d2c/','/export/','/avatar/','/proshorts/']),('이용권',['/sub/','https://chochanwoo7114-dot.github.io/gip-reserve/?p=ALL-ACCESS','/aikit/','/ten/'])]
 SHOW=['/boss/','https://bojo24.co.kr/','https://policyfund.co.kr/','/welfare/','/cashflow/','/margin/','/baddon/','/tax/','/insa/','/safety/','/payslip/','/annual/','/bugcatch/','/agency/','/relief/','/senior/','/ansim/','/binjip/','/kwave/','/local/','https://matgimai.com/','https://baroapp.kr/','https://intelcore.kr/','https://newsengineai.com/']
 H=homes()
-def menu():return '<details class="mn"><summary>파는 상품</summary><div class="mp"><div class="w">'+''.join(f'<div><h3>{g}</h3><ul>'+''.join(f'<li><a href="{u}">{e(H[u][1])}</a></li>' for u in v)+'</ul></div>' for g,v in SELL)+'</div></div></details>'
+def dm(t,h,c=''):return f'<details class="mn {c}" name="mn"><summary>{e(t)}</summary><div class="mp">{h}</div></details>'
+def menu():return ''.join(dm(g,'<ul>'+''.join(f'<li><a href="{u}">{e(H[u][1])}</a></li>' for u in v)+'</ul>') for g,v in SELL)
+def nations(P):
+    """나라별 상품 메뉴: 국기를 고르면 그 나라 상품 10가지. P = {나라: (이름, [(이름, 값, 주소)])}"""
+    return dm('나라별 상품','<div class="w"><div class="nf" role="group" aria-label="나라 고르기">'+''.join(f'<button data-n="{c}" aria-pressed="{"true" if c=="kr" else "false"}">{fl(c)}{e(P[c][0])}</button>' for c in O)+'</div>'+''.join(f'<ol data-l="{c}"{"" if c=="kr" else " hidden"}>'+''.join(f'<li><a href="{u}"><span>{e(n)}</span><b>{v:,}원</b></a></li>' for n,v,u in P[c][1])+'</ol>' for c in O)+'</div>','wide')
 def tile(u):i,n,d=H[u];return f'<li><a href="{u}">{mk(i)}<span><b>{e(n)}</b>{e(d)}</span></a></li>'
 def apps():
-    import re;s=open(R+'/ops/in_build.py',encoding='utf8').read();A=eval(s[s.index('A=[')+2:s.index('\nGR=')],{});return ''.join(f'<li><a href="/in/{a[0]}/"><i class="ai" style="background:{a[3]}">{a[4]}</i><span><b>{e(a[1])}</b>{e(a[2])}</span></a></li>' for a in A),len(A)
+    import re;s=open(R+'/ops/in_build.py',encoding='utf8').read();A=eval(s[s.index('A=[')+2:s.index('\nGR=')],{});return ''.join(f'<li><a href="/in/{a[0]}/"><img class="ai" src="/in/{a[0]}/icon.svg?v=2" alt="" width="52" height="52" loading="lazy"><span><b>{e(a[1])}</b>{e(a[2])}</span></a></li>' for a in A),len(A)
