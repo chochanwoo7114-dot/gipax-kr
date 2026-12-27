@@ -1,0 +1,22 @@
+const Q=[['ALL','올해 회사가 가장 힘을 쏟은 일은 무엇이고 결과는 어땠나요?','사업 한 줄 설명, 분기별 숫자'],['UP','매출이 늘어난 까닭이 한 번뿐인 일인가요, 계속될 일인가요?','제품별·거래처별 매출'],['DOWN','매출이 줄어든 까닭과 되돌릴 계획은 무엇인가요?','줄어든 항목, 이미 한 조치, 확인할 날짜'],['LOSS','언제 흑자로 돌아설 수 있나요? 현금은 얼마나 버티나요?','현금 잔액, 매달 나가는 돈'],['PDOWN','매출보다 이익이 더 나빠졌다면 어떤 비용이 늘었나요?','원가, 인건비, 연구비 변화'],['cb','전환사채가 주식으로 바뀌면 주식 수가 얼마나 늘어나나요?','남은 물량, 전환 값, 갚을 날짜'],['own','최대주주가 바뀌었거나 바뀔 일이 있나요?','공시한 내용과 날짜'],['law','소송 결과에 따라 회사 돈이 얼마나 나갈 수 있나요?','공시한 금액, 회계에 반영한 금액'],['new','새 사업은 돈을 언제부터 버나요? 그만둘 기준은 있나요?','투자한 돈, 다음 단계 날짜'],['one','가장 큰 거래처가 떠나면 매출이 얼마나 줄어드나요?','상위 거래처 비중, 계약 기간'],['div','배당이나 자사주 계획이 있나요?','지난 3년 배당, 이사회 결정 사항'],['ALL','경쟁사와 견줘 우리만 할 수 있는 것은 무엇인가요?','특허, 고객 수, 값 비교'],['ALL','주주는 앞으로 회사 소식을 어디서 볼 수 있나요?','IR 담당 연락처, 다음 발표 날짜'],['ALL','오늘 말한 내용 가운데 아직 공시하지 않은 숫자가 있나요?','공시한 숫자만 쓴다는 확인표']];
+const P=['회사 한 줄 소개','무엇을 누구에게 파나','올해 숫자 네 개','왜 늘거나 줄었나','제품과 거래처 비중','시장과 경쟁','내년에 할 일 세 가지','돈을 쓸 곳','위험과 대비','다음 발표 날짜와 연락처'];
+const T=[[-35,'발표할 사람과 날짜 정하기'],[-30,'공시와 재무 자료 모으기'],[-24,'발표 자료 첫 판 만들기'],[-18,'예상 질문에 답 쓰기'],[-14,'공시할 내용 확인, 안내 공시 준비'],[-10,'법무와 회계 담당이 숫자 맞춰 보기'],[-5,'소리 내어 연습하기'],[0,'IR 여는 날'],[1,'자료와 질문 답을 누리집에 올리기'],[7,'받은 질문 정리하고 다음 날짜 정하기']];
+const K='gip-irroom',C=['cb','own','law','new','one','div'],S=load(K,null);
+const st=()=>({n:$('n').value.trim(),d:$('d').value,s0:$('s0').value,s1:$('s1').value,p0:$('p0').value,p1:$('p1').value,y:$('y').value,c:C.filter(k=>$('c-'+k).checked)});
+let L=[],QQ=[];
+const neg=s=>/^\s*-/.test(s)?-num(s):num(s);
+const draw=()=>{const x=st(),d=pd(x.d);keep(K,x);const a=num(x.s0),b=num(x.s1),p=neg(x.p0),q=neg(x.p1);
+const tag={ALL:1,UP:a&&b>a,DOWN:a&&b<a,LOSS:x.p1.trim()!==''&&q<0,PDOWN:x.p0.trim()!==''&&x.p1.trim()!==''&&q<p};QQ=Q.filter(z=>tag[z[0]]||x.c.includes(z[0]));
+$('sum').innerHTML=a?`<b>매출 ${n0(b)}억 원</b> 지난해보다 ${b==a?'그대로':(Math.abs((b-a)/a*100).toFixed(1)+'% '+(b>a?'늘었습니다':'줄었습니다'))}. ${x.p1.trim()===''?'':q<0?`영업손실 ${n0(-q)}억 원입니다.`:`영업이익은 ${n0(q)}억 원입니다.`}`:'매출을 넣으면 숫자 요약이 나옵니다.';
+$('rule').textContent=x.y=='1'?'상장한 지 2년이 안 됐다면 지금도 해마다 한 번 이상 IR을 열어야 합니다.':'지금은 의무가 아닙니다. 거래소가 상장해 있는 동안 해마다 한 번 이상 열게 하는 방안을 추진하고 있습니다.';
+L=d?T.map(([k,t])=>[ad(d,k),t]):[];$('tl').innerHTML=d?L.map(([w,t],i)=>`<li class="${T[i][0]?'':'day'}${gap(now(),w)<0?' past':''}"><b>${w.getMonth()+1}월 ${w.getDate()}일</b><span>${t}</span></li>`).join(''):'<li><span>IR 날짜를 넣어 주세요.</span></li>';
+$('dd').textContent=d?ko(d)+', '+left(d):'날짜를 넣어 주세요';
+$('warn').textContent=d&&gap(now(),d)>=0&&gap(now(),d)<35?'준비 시간이 35일보다 짧습니다. 지난 일부터 한꺼번에 시작하세요.':d&&gap(now(),d)<0?'이미 지난 날짜입니다.':'';
+$('qs').innerHTML=QQ.map(z=>`<li><b>${z[1]}</b><span>보여 줄 것: ${z[2]}</span></li>`).join('');$('qn').textContent=QQ.length+'가지'};
+const text=()=>{const x=st();return`${x.n||'우리 회사'} IR 예상 질문\n\n`+QQ.map((z,i)=>`${i+1}. ${z[1]}\n   보여 줄 것: ${z[2]}\n   답: `).join('\n\n')};
+$('pg').innerHTML=P.map((t,i)=>`<li><i>${i+1}</i>${t}</li>`).join('');
+if(S){for(const k of['n','d','s0','s1','p0','p1','y'])if(S[k]!=null)$(k).value=S[k];for(const k of C)$('c-'+k).checked=(S.c||[]).includes(k)}else{$('d').value=is(ad(now(),45))}
+$('tool').addEventListener('input',draw);$('tool').addEventListener('submit',x=>x.preventDefault());
+$('b1').onclick=()=>copy(text(),'m1');$('b2').onclick=()=>L.length?ics(L.map(([d,t])=>[d,'IR 준비: '+t]),'IR준비일정.ics'):msg('m1','IR 날짜를 먼저 넣어 주세요.');
+$('b3').onclick=()=>{const x=st();word(`<h1>${e(x.n||'우리 회사')} IR 준비표</h1><h2>일정</h2><table>${L.map(([d,t])=>`<tr><td>${ko(d)}</td><td>${t}</td><td></td></tr>`).join('')}</table><h2>발표 자료 차례</h2><ol>${P.map(t=>`<li>${t}</li>`).join('')}</ol><h2>예상 질문</h2>${QQ.map((z,i)=>`<p><b>${i+1}. ${z[1]}</b><br>보여 줄 것: ${z[2]}<br>답:</p>`).join('')}`,'IR준비표.doc');msg('m1','워드 파일로 내려받았습니다.')};
+$('b4').onclick=()=>{const x=st();put(`IR 날짜: ${x.d||'아직 정하지 않음'}\n상장: ${$('y').selectedOptions[0].text}\n예상 질문 ${QQ.length}가지를 확인했습니다.\n도움받고 싶은 것: `)};draw();
