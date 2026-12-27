@@ -54,5 +54,33 @@
 },
 "v": 1,
 "dur": 188
+},
+{
+"id": "2026-12-27",
+"t": "첫차를 기다리는 정류장",
+"seed": 20261227,
+"key": 2,
+"bpm": 84,
+"mood": "dawn",
+"by": 0,
+"L": {
+"ko": "첫차를 기다리는 정류장",
+"en": "The Stop Before the First Bus",
+"ja": "始発を待つ停留所",
+"zh-Hans": "等待头班车的车站",
+"zh-Hant": "等待頭班車的車站",
+"de": "Haltestelle vor dem ersten Bus",
+"fr": "L’arrêt avant le premier bus",
+"es": "La parada antes del primer autobús",
+"pt": "A parada antes do primeiro ônibus",
+"it": "La fermata prima del primo autobus",
+"vi": "Trạm chờ chuyến xe đầu tiên",
+"th": "ป้ายรอรถเมล์เที่ยวแรก",
+"id": "Halte Menanti Bus Pertama",
+"hi": "पहली बस के इंतज़ार में स्टॉप",
+"ar": "محطة في انتظار الحافلة الأولى"
+},
+"v": 1,
+"dur": 190
 }
 ]
