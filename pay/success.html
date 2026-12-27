@@ -85,7 +85,10 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
         if (!j.pass) $('psa').textContent = '이용권 확인하러 가기';
         $('psb').hidden = false;
       }
-      if (o.items && o.orderId === orderId) {   // 장바구니: 산 상품을 빼고, 파일 상품마다 내려받기 단추를 둔다
+      if (o.items && o.orderId === orderId) {
+        try { localStorage.setItem('gpx-paid', JSON.stringify({ o: orderId, t: amount, at: Date.now() })); } catch (x) {}   // 처음 홈의 장바구니 칸에 '결제 완료'로 보인다
+        if (/^(\/global\/|https:\/\/)/.test(o.back || '')) { var ba = document.querySelector('a.btn[href="./"]'); ba.href = o.back.charAt(0) === '/' || /^https:\/\/www\.gipax\.kr\//.test(o.back) ? o.back : o.back.split('#')[0] + '#gpx-paid=' + orderId + '.' + amount; if (o.w) ba.textContent = o.w[2]; }
+        if (o.w && o.lang !== 'ko') { $('h').textContent = o.w[0]; $('st').textContent = o.w[0] + '. ' + o.w[1] + ': ' + orderId; }   // 장바구니: 산 상품을 빼고, 파일 상품마다 내려받기 단추를 둔다
         try { localStorage.setItem('gpx-g-bag', JSON.stringify(JSON.parse(localStorage.getItem('gpx-g-bag') || '[]').filter(function(x){ return o.items.indexOf(x) < 0; }))); } catch (x) {}
         (j.dls || []).forEach(function(d){
           var it = window.GPXGLOBAL && GPXGLOBAL.item(d.code), rec = { code: d.code, key: d.key, file: d.file, name: it ? it.name : d.code, orderId: orderId + ' ' + d.code, at: new Date().toISOString().slice(0, 10) }, b = $('dlbtn').cloneNode(false);

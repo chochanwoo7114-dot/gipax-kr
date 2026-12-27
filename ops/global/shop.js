@@ -1,10 +1,10 @@
 // GIPAX 24 위쪽 찾기, 공통 상품, 나라별 상품, 담기 (2026-12-28 대표 지시). 상품과 값은 /pay/gpx-global.js 한 곳에서 온다
 (()=>{const $=i=>document.getElementById(i),G=window.GPXGLOBAL,K='gpx-g-bag',won=n=>n.toLocaleString('ko-KR')+'원';if(!G)return;
 const read=()=>{try{const a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a.filter(x=>typeof x==='string'&&/^[A-Z0-9-]{3,40}$/.test(x)).slice(0,20):[]}catch(e){return mem}};let mem=[];
-const save=a=>{mem=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}paint()};
-const paint=()=>{const a=read();document.querySelectorAll('[data-bagn]').forEach(b=>b.textContent=a.length);document.querySelectorAll('[data-add]').forEach(b=>{const on=a.includes(b.dataset.add),s=b.querySelector('.ad');if(s){s.textContent=on?'담음':'담기';b.classList.toggle('on',on)}})};
+const save=a=>{mem=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}dispatchEvent(new Event('gpxbag'))};
+const paint=()=>{const a=read();document.querySelectorAll('[data-bagn]').forEach(b=>b.textContent=a.length);document.querySelectorAll('button[data-add],a[data-add]').forEach(b=>{const on=a.includes(b.dataset.add),s=b.querySelector('.ad');if(s){s.textContent=on?'담음':'담기';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}})};
 let tt;const toast=(t,undo)=>{const b=$('gt');$('gm').textContent=t;$('gu').hidden=!undo;$('gu').onclick=()=>{undo&&undo();b.hidden=true};b.hidden=false;clearTimeout(tt);tt=setTimeout(()=>b.hidden=true,7000)};
-const add=id=>{const x=G.item(id),a=read();if(!x)return;if(a.includes(id))return toast(x.name+', 이미 담겨 있습니다.');if(a.length>=20)return toast('장바구니에는 20개까지 담을 수 있습니다.');save([...a,id]);toast(x.name+', 담았습니다.',()=>save(read().filter(y=>y!==id)))};
+const add=id=>{const x=G.item(id),a=read();if(!x)return;if(a.includes(id)){save(a.filter(y=>y!==id));return toast(x.name+', 뺐습니다.')}if(a.length>=20)return toast('장바구니에는 20개까지 담을 수 있습니다.');save([...a,id]);toast(x.name+', 담았습니다.',()=>save(read().filter(y=>y!==id)))};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const row=x=>{const l=el('li'),b=el('button','pr'),s=el('span','pt'),p=el('span','pp2');b.type='button';b.dataset.add=x.id;s.append(el('b','',x.name),el('span','',x.desc));p.append(el('strong','nw',won(x.price)),el('span','ad','담기'));b.append(s,p);l.append(b);return l};
 // 나라 고르기
@@ -12,7 +12,7 @@ const show=(c,go)=>{const n=G.nations().find(x=>x[0]===c);if(!n)return;$('nl').r
 document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));document.querySelectorAll('.fb a').forEach((a,i)=>a.getAttribute('data-f')===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));paint();if(go){$('nat').scrollIntoView();$('nh').focus({preventScroll:true})}};
 document.querySelectorAll('.fb a').forEach(a=>{const m=/^\/global\/([a-z]{2})\/$/.exec(a.getAttribute('href'));a.dataset.f=m?m[1]:'kr'});
 document.querySelectorAll('.mp ol[data-l]').forEach(o=>G.nation(o.dataset.l).forEach((x,i)=>{const a=o.children[i]&&o.children[i].firstChild;if(a){a.dataset.add=x.id;a.title='장바구니에 담기'}}));
-document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(a){e.preventDefault();return add(a.dataset.add)}const c=e.target.closest('[data-c]');if(c)return show(c.dataset.c);const f=e.target.closest('.fb a[data-f]');if(f&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();show(f.dataset.f,1)}});
+document.addEventListener('click',e=>{const a=e.target.closest('button[data-add],a[data-add]');if(a){e.preventDefault();return add(a.dataset.add)}const c=e.target.closest('[data-c]');if(c)return show(c.dataset.c);const f=e.target.closest('.fb a[data-f]');if(f&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();show(f.dataset.f,1)}});
 // 찾기: 앱, 상품, 홈
 const Q=$('sq'),R=$('sr'),S=$('ss'),norm=s=>s.toLowerCase().replace(/\s/g,'');let D,W,V=0;
 const load=()=>W||(W=Promise.all([['/global/all-apps.json?v='+R.dataset.v],['/global/cross.json'],['/200/find.json']].map(([u])=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,h,p])=>{D={a:[],p:[],h:[]};a.g.forEach(([k,c,L])=>L.forEach(x=>D.a.push({n:x[0],d:x[1],u:x[2],z:norm(x[0]+x[1]+k)})));
@@ -23,4 +23,4 @@ const grp=(t,r,n,more)=>{const d=el('div','sg');d.append(el('h3','',t+' '+r.leng
 const find=async()=>{const v=++V,t=Q.value.trim().slice(0,60),w=t.toLowerCase().split(/\s+/).filter(Boolean);if(!w.length){R.hidden=true;R.replaceChildren();S.textContent='';return}S.textContent='찾는 중입니다.';try{await load()}catch(e){if(v===V)S.textContent='목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 찾아 주세요.';return}if(v!==V)return;
 const a=pick(D.a,w),p=pick(D.p,w),h=pick(D.h,w),n=a.length+p.length+h.length;R.replaceChildren();if(a.length)R.append(grp('앱',a,8,()=>{const q=$('aq');q.value=t;q.dispatchEvent(new Event('input'));$('apps').scrollIntoView()}));if(p.length)R.append(grp('상품',p,6));if(h.length)R.append(grp('홈',h,6));R.hidden=!n;S.textContent=n?'‘'+t+'’ 찾은 결과 '+n.toLocaleString()+'개':'‘'+t+'’에 맞는 것이 없습니다. 더 짧은 말로 찾아 보세요.';paint()};
 let st;Q.oninput=()=>{clearTimeout(st);st=setTimeout(find,200)};$('sf').onsubmit=e=>{e.preventDefault();clearTimeout(st);find()};Q.onfocus=()=>load().catch(()=>{});
-addEventListener('storage',e=>e.key===K&&paint());addEventListener('pageshow',paint);show('kr');const q=new URLSearchParams(location.search).get('q');if(q){Q.value=q.slice(0,60);find()}})();
+addEventListener('storage',e=>e.key===K&&paint());addEventListener('pageshow',paint);addEventListener('gpxbag',paint);show('kr');const q=new URLSearchParams(location.search).get('q');if(q){Q.value=q.slice(0,60);find()}})();
