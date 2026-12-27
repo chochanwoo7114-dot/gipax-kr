@@ -110,9 +110,9 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
         <li>디지털 상품은 내려받거나 사용한 뒤에는 청약철회가 제한됩니다(전자상거래법 제17조 제2항). 구매 전 각 홈페이지의 미리보기로 내용을 확인해 주세요.</li>
         <li>파일이 열리지 않거나 내용이 설명과 다르면 새 파일로 교체하거나 환불합니다.</li>
         <li>이용권은 사용하지 않은 경우 7일 안에 전액 환불합니다.</li>
-        <li>1년 이용권과 패키지는 결제한 날부터 1년 동안 씁니다. 산 날부터 15일 안에 그만두면 쓴 기간과 받은 자료의 값을 빼고 돌려 드립니다. <b>15일이 지나면 마음이 바뀌어 하는 환불은 해 드리지 않습니다.</b> 다만 상품에 문제가 있거나 법에서 정한 중도 해지에 해당하면 쓴 기간과 받은 자료의 값을 빼고 돌려 드립니다.</li>
+        <li>1년 이용권과 패키지는 결제한 날부터 1년 동안 씁니다. 산 날부터 7일 안에 그만두면 쓴 기간과 받은 자료의 값을 빼고 돌려 드립니다. <b>7일이 지나면 마음이 바뀌어 하는 환불은 해 드리지 않습니다.</b> 다만 상품에 문제가 있거나 법에서 정한 중도 해지에 해당하면 쓴 기간과 받은 자료의 값을 빼고 돌려 드립니다.</li>
         <li>월 구독은 한 달씩 결제합니다. 자동으로 다시 결제되지 않으며, 다음 달 결제를 하지 않으면 끝납니다. 그만두어도 받은 자료는 계속 쓰실 수 있습니다.</li>
-        <li>환불 요청: 전화 또는 이메일(아래 고객센터). 확인 후 결제 수단으로 취소해 드립니다.</li>
+        <li>환불 요청: 이메일 <a href="mailto:chochanwoo7114@gmail.com">chochanwoo7114@gmail.com</a> 한 곳에서 받습니다. 확인 후 결제 수단으로 취소해 드립니다.</li>
       </ul>
     </div>
   </div>
@@ -158,7 +158,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div class="act"><button type="button" class="cancel" id="oCancel">닫기</button><button type="button" class="pay" id="oPay">결제하기</button></div>
 </form></dialog>
 
-<script src="products.js?v=1226b"></script>
+<script src="products.js?v=1227r"></script>
+<script>document.write('<script src="release.js?t='+Math.floor(Date.now()/6e5)+'"><\/script>')</script>
 <script src="gpx-home.js?v=1226c"></script>
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js?v=1224a"></script>
@@ -170,6 +171,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   var won = function(n){ return n.toLocaleString('ko-KR') + '원'; };
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   var ready = !!(P.clientKey && window.TossPayments);
+  var OK = window.GIPAX_OK || {}, sold = function(id){ return ready && [].concat(OK.ok || [], OK.trial || []).indexOf(id) >= 0; };   // 출고 검사를 통과한 상품만 판매
   var byId = {};
   var html = '';
   var ON = P.online ? P.online.concat(P.clientKey ? P.afterOpen || [] : []) : null, hidden = {};
@@ -180,7 +182,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     g.items.forEach(function(it){
       byId[it.id] = { it: it, g: g };
       html += '<div class="card" id="' + it.id + '"><b>' + esc(it.name) + '</b><span class="d">' + esc(it.desc) + '</span><span class="p">' + won(it.price) + (GIPM.coupons(it.price) ? ' <small style="font-size:13.5px;color:#B91C1C">무료 쿠폰 ' + GIPM.coupons(it.price) + '장</small>' : '') + '</span>' +
-        '<button type="button" data-id="' + it.id + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div>';
+        '<button type="button" data-id="' + it.id + '"' + (sold(it.id) ? '' : ' disabled') + '>' + (sold(it.id) ? '구매하기' : '판매 준비 중') + '</button></div>';
     });
     html += '</div></section>';
   });
@@ -191,7 +193,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     delete hidden[hk];
     var hg0 = { id: 'home', brand: hx.k === 'G' ? '회사 AI 키트' : hx.k === 'M' ? '중소기업 앱 · 공통 실무 앱' : hx.k === 'U' ? '대학 앱 · 학생 심화 앱' : hx.r ? '국민 불편 다풀어' : 'AI로 배우는 생활 안내', deliver: '결제가 끝나면 이 기기에서 바로 열립니다. 결제 완료 화면의 이용권 코드를 다른 기기에 넣으면 그 기기에서도 씁니다. ' + hx.term + ' 동안 쓰고, 자동으로 다시 결제되지 않습니다. 결제 금액은 부가세 포함입니다.' };
     byId[hk] = { it: { id: hk, name: hx.name, price: hx.price }, g: hg0 };
-    html = '<section class="grp"><div class="grp-h"><h2>' + esc(hg0.brand) + '</h2></div><p class="grp-note">준비와 순서를 돕는 도구입니다. 법률·노무·세무 대리나 진단·치료를 하지 않습니다. ' + hg0.deliver + '</p><div class="grid"><div class="card" id="' + hk + '"><b>' + esc(hx.name) + '</b><span class="d">' + hx.term + ' 동안 씁니다 · 공급가 ' + won(hx.base) + ' + 부가세</span><span class="p">' + won(hx.price) + '</span><button type="button" data-id="' + hk + '"' + (ready ? '' : ' disabled') + '>' + (ready ? '구매하기' : '결제 준비 중') + '</button></div></div></section>' + html;
+    html = '<section class="grp"><div class="grp-h"><h2>' + esc(hg0.brand) + '</h2></div><p class="grp-note">준비와 순서를 돕는 도구입니다. 법률·노무·세무 대리나 진단·치료를 하지 않습니다. ' + hg0.deliver + '</p><div class="grid"><div class="card" id="' + hk + '"><b>' + esc(hx.name) + '</b><span class="d">' + hx.term + ' 동안 씁니다 · 공급가 ' + won(hx.base) + ' + 부가세</span><span class="p">' + won(hx.price) + '</span><button type="button" data-id="' + hk + '"' + (sold(hk) ? '' : ' disabled') + '>' + (sold(hk) ? '구매하기' : '판매 준비 중') + '</button></div></div></section>' + html;
   }
   document.getElementById('groups').innerHTML = html;
   if (hk && hidden[hk]) { var hg = hidden[hk], nb = document.createElement('div'); nb.className = 'consult'; nb.innerHTML = '<b>' + esc(hg.brand) + '</b> 상품은 상담 후 맞춤 견적으로 안내해 드립니다.<br>전화 <a href="tel:027833114">02-783-3114</a> · <a href="' + hg.home + '">상품 소개 페이지에서 상담 신청</a>'; document.getElementById('groups').insertBefore(nb, document.getElementById('groups').firstChild); nb.scrollIntoView({block:'center'}); }
@@ -264,7 +266,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     if (!name) { err.textContent = '이름을 적어 주세요.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = '이메일 주소를 확인해 주세요.'; return; }
     if (!document.getElementById('oAgree').checked) { err.textContent = '약관·환불 규정에 동의해 주세요.'; return; }
-    if (!ready) { err.textContent = '결제 준비 중입니다. 고객센터로 문의해 주세요.'; return; }
+    if (!sold(cur.it.id)) { err.textContent = '판매 준비 중입니다. 고객센터로 문의해 주세요.'; return; }
     var method = document.querySelector('input[name=m]:checked').value;
     var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
     var pay = useCp ? GPXCOUPON.price(cur.it.price, useCp.rate) : cur.it.price;

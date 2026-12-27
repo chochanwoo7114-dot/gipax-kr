@@ -64,7 +64,7 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
     <tr><th>이용 기간</th><td>받은 파일은 기간 제한 없이 쓸 수 있습니다. 매달 자동으로 결제되는 상품이 아닙니다.</td></tr>
     <tr><th>환불</th><td>결제한 날부터 7일 안에, 파일을 내려받거나 쓰지 않았다면 전액 돌려 드립니다. 디지털 파일은 내려받거나 쓴 뒤에는 청약철회가 제한됩니다(전자상거래법 제17조 제2항).</td></tr>
     <tr><th>교환</th><td>파일이 열리지 않거나 내용이 설명과 다르면 새 파일로 바꿔 드리거나 환불합니다.</td></tr>
-    <tr><th>환불 방법</th><td>고객센터에 주문번호를 알려 주시면 확인한 뒤 결제하신 수단으로 취소해 드립니다.</td></tr>
+    <tr><th>환불 방법</th><td>이메일 <a href="mailto:chochanwoo7114@gmail.com">chochanwoo7114@gmail.com</a>으로 주문번호를 보내 주시면 확인한 뒤 결제하신 수단으로 취소해 드립니다.</td></tr>
     <tr><th>고객센터</th><td id="rfcs"></td></tr>
   </tbody></table>
 </section>
@@ -87,7 +87,8 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
   </section>
 </main>
 <footer><div class="wrap" id="biz"></div></footer>
-<script src="../products.js?v=1226a"></script>
+<script src="../products.js?v=1227r"></script>
+<script>document.write('<script src="../release.js?t='+Math.floor(Date.now()/6e5)+'"><\/script>')</script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
 (function(){
@@ -122,7 +123,10 @@ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='이메일 주소를 
 if(!document.getElementById('agree').checked){err.textContent='이용약관·환불 규정 동의가 필요합니다.';return}
 if(!ck){err.textContent='결제 준비 중입니다. 고객센터(02-783-3114)로 문의해 주세요.';return}
 if(!window.TossPayments){err.textContent='결제창을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요.';return}
-var L=lines(),name=L[0].it.name+(L.length>1?' 외 '+(L.length-1)+'건':'');var orderId='GPX-CART-'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+var L=lines(),name=L[0].it.name+(L.length>1?' 외 '+(L.length-1)+'건':''),real=!/^test_/.test(ck),OK=window.GIPAX_OK||{};
+if(real&&(L.length>1||L[0].q>1)){err.textContent='디지털 상품이라 한 번에 한 가지씩 결제합니다. 장바구니에 한 가지, 한 개만 남겨 주세요.';return}
+if(real&&[].concat(OK.ok||[],OK.trial||[]).indexOf(L[0].it.id)<0){err.textContent='판매 준비 중인 상품입니다. 고객센터(02-783-3114)로 문의해 주세요.';return}
+var orderId='GPX-'+(real?L[0].it.id:'CART')+'-'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 var base=location.href.replace(/[#?].*$/,'').replace(/shop\/(index\.html)?$/,'');
 try{sessionStorage.setItem('gpx_order',JSON.stringify({orderId:orderId,name:name,price:total(),test:/^test_/.test(ck)?1:0,items:L.map(function(l){return[l.it.id,l.q]})}))}catch(e){}
 try{var pay=TossPayments(ck).payment({customerKey:TossPayments.ANONYMOUS});

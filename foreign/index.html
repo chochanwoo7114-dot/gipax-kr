@@ -204,7 +204,7 @@ footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
   function rows(){return [].map.call(D.querySelectorAll('#rows tr'),function(tr){var q=function(c){return tr.querySelector(c)};
     return [q('.nm').value,q('.vs').value,q('.en').value,q('.st').value,q('.ex').value,q('.ho').value==='1'?1:0,INS.map(function(n,i){return q('.i'+i).checked?1:0})]})}
   function calc(){
-    var today=pd($('today').value)||new Date(),soon=num($('soon').value)||30,prep=num($('prep').value)||3,R=rows(),T=[];
+    var today=pd($('today').value)||new Date(),soon=Math.min(730,Math.max(1,Math.round(num($('soon').value))||30)),prep=Math.min(24,Math.max(1,Math.round(num($('prep').value))||3)),R=rows(),T=[];
     today.setHours(0,0,0,0);
     function push(who,what,due,done,tip){if(!due)return;var left=Math.round((due-today)/DAY);var st=done?'done':left<0?'over':left<=soon?'soon':'ok';T.push({who:who,what:what,due:due,left:left,st:st,tip:tip||''})}
     R.forEach(function(r){

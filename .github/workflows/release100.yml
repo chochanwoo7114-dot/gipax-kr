@@ -1,0 +1,48 @@
+name: 상품 출고 검사 100
+# 매일 새벽 2시 7분(KST): 판매 상품 전부를 100가지로 검사하고, 걸린 상품은 바로 판매를 멈춤. 새로 파는 OK 사인은 아침 6시에 Claude 가 결과를 읽고 함. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '7 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release100
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1}
+      - name: 상품이 연결된 다른 홈 받기
+        run: |
+          for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr stockdojo; do
+            git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"
+          done
+      - run: pip install -q cryptography playwright && python3 -m playwright install --with-deps chromium >/dev/null
+      - name: 검사
+        working-directory: gipax-kr
+        env:
+          DL_MASTER: ${{ secrets.DL_MASTER }}
+        run: |
+          python3 ops/release100/check.py --live --out /tmp/r > /tmp/log.txt 2>&1 || true
+          test -s /tmp/r/result.json || { tail -30 /tmp/log.txt; exit 1; }
+          cat /tmp/r/result.md
+          mkdir -p ops/release100/today && cp /tmp/r/result.json /tmp/r/result.md ops/release100/today/
+          cp pay/release.json /tmp/before.json
+          python3 ops/release100/sign.py hold ops/release100/today | tee /tmp/hold.txt
+          python3 - <<'P'
+          import json
+          a, b = json.load(open('/tmp/before.json')), json.load(open('pay/release.json'))
+          if a['ok'] == b['ok']: open('/tmp/same', 'w')
+          P
+          test -f /tmp/same && git checkout -q pay/release.json pay/release.js || true
+      - name: 결과 저장
+        working-directory: gipax-kr
+        run: |
+          git config user.name "gip-audit-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add ops/release100/today pay/release.json pay/release.js
+          git diff --cached --quiet || git commit -q -m "출고 검사 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

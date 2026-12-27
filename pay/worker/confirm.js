@@ -125,6 +125,10 @@ function json(body, status, origin) {
 // ── 작은 홈 이용권 ── 코드·가격·기한 규칙은 pay/gpx-home.js 한 곳에 있음
 const H = globalThis.GPXHOME;
 const priceOf = (id) => (Object.hasOwn(PRICES, id) ? PRICES[id] : H.price(id));
+// 출고 검사 100가지를 통과해 OK 사인을 받은 상품만 승인합니다. 목록은 pay/release.json(ops/release100/sign.py 가 씁니다). 목록을 읽지 못하면 승인하지 않습니다
+async function released(id) {
+  try { const r = await fetch('https://www.gipax.kr/pay/release.json', { cf: { cacheTtl: 60, cacheEverything: true } }), d = r.ok ? await r.json() : {}; return [].concat(d.ok || [], d.trial || []).includes(id); } catch (e) { return false; }
+}
 const passOf = (product, at) => { const u = H.until(product, at); return u ? { product, until: u } : null; };
 // 토스에 다시 물어 결제가 끝난 주문인지 확인
 async function ask(env, paymentKey) {
@@ -200,6 +204,7 @@ export default {
       return json({ ok: true, dl: await dlKey(env, m[1]) }, 200, origin);
     }
 
+    if (!(await released(m[1]))) return json({ message: '아직 판매를 시작하지 않은 상품입니다. 결제되지 않았습니다.' }, 409, origin);
     const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
       method: 'POST',
       headers: { 'Authorization': auth, 'Content-Type': 'application/json' },
