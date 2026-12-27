@@ -6,3 +6,10 @@
 4. 실패와 '확인 못 함'이 모두 0 인 상품이 있을 때만 `python3 ops/release100/sign.py ok ops/release100/today` 를 쓰고 `pay/release.json`, `pay/release.js` 를 올린다. 검사 기준을 느슨하게 해서 통과시키지 않는다.
 5. 실제 카드 시험은 대표가 한다. `sign.py trial 상품코드` 로 하나만 열고, 끝나면 `sign.py trial off`. 승인, 파일 받기, 취소를 모두 확인한 뒤 `paytest.json` 에 {"ok":true,"d":"날짜"} 를 적는다.
 6. 상품을 더하거나 고치면 `pay/products.js`, `pay/worker/confirm.js`, `pay/dl/` 를 함께 고치고 1번 검사를 다시 돌린다.
+
+## GIPAX 24 홈, 장바구니, 결제 매일 검증 100 (2026-12-28 대표 지시)
+
+1. 같은 새벽 작업이 `ops/cart100/check.py --live` 로 상품 20, 승인 서버 21, 홈 28, 장바구니와 결제 26, 화면 5가지를 본다. 결과는 `ops/cart100/today/result.json`.
+2. 하나라도 틀리면 `pay/cart-ok.js` 가 false 가 되어 여러 상품 결제가 잠긴다. 주문 요청은 계속 된다.
+3. 아침에 Claude 가 result.json 의 pass, fail, at 을 읽는다. 100/100 이고 이상한 것이 없으면 `python3 ops/cart100/check.py --sign` 으로 OK 사인을 하고 `ops/cart100/today/sign.json`, `pay/cart-ok.js` 를 올린다. 이미 사인돼 있으면 다시 하지 않는다. 틀린 것이 있으면 고친 뒤 다시 돌린다. 기준은 고치지 않는다.
+4. 아침 보고 첫 줄 뒤에 "GIPAX 24 검증 N/100, OK 사인 했음/안 했음" 을 한 줄로 더한다.

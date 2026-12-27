@@ -3,7 +3,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 const R = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), T = fs.mkdtempSync(path.join(os.tmpdir(), 'gpxsrv-'));
 fs.mkdirSync(T + '/pay/worker', { recursive: true }); fs.writeFileSync(T + '/package.json', '{"type":"module"}');
 for (const f of fs.readdirSync(R + '/pay/worker')) if (f.endsWith('.js')) fs.writeFileSync(T + '/pay/worker/' + f, fs.readFileSync(R + '/pay/worker/' + f, 'utf8').replace(/import FORMS from ['"][^'"]+['"][^;]*;/, 'const FORMS = {};'));
-fs.copyFileSync(R + '/pay/gpx-home.js', T + '/pay/gpx-home.js');
+for (const f of ['gpx-home.js', 'gpx-global.js']) fs.copyFileSync(R + '/pay/' + f, T + '/pay/' + f);
 const S = (await import(pathToFileURL(T + '/pay/worker/confirm.js'))).default, { DL } = await import(pathToFileURL(T + '/pay/worker/dl-list.js'));
 let bank = {}, calls = 0;   // 가짜 결제사
 let gate = null;   // OK 사인 목록. null 이면 읽지 못한 상태
@@ -25,5 +25,25 @@ const again = await go('/', { paymentKey: 'rk', orderId: o0, amount: P[c0] }), o
 bank[o0].status = 'CANCELED'; const can = await go('/dl', { paymentKey: 'rk', orderId: o0, amount: P[c0] }), nokey = await go('/', { paymentKey: 'q', orderId: id(c0, 1e6 + 2), amount: P[c0] }, O, {});
 gate = { ok: [codes[1]] }; const k1 = calls, held = await go('/', { paymentKey: 'h1', orderId: id(codes[0], 1e6 + 3), amount: P[codes[0]] }), pass = await go('/', { paymentKey: 'h2', orderId: id(codes[1], 1e6 + 4), amount: P[codes[1]] });
 gate = null; const k2 = calls, blind = await go('/', { paymentKey: 'h3', orderId: id(codes[1], 1e6 + 5), amount: P[codes[1]] }), gateOk = held[0] === 409 && pass[0] === 200 && k2 === k1 + 1 && blind[0] === 409 && calls === k2;
+// 장바구니: 여러 상품을 한 번에
+const { createHash } = await import('node:crypto'), GG = globalThis.GPXGLOBAL, priced = (c) => P[c] || GG.price(c), cid = (L, k) => `GPX-CART-${createHash('sha256').update([...L].sort().join(',')).digest('hex').slice(0, 24)}-m0cart${String(k).padStart(8, '0')}`, sum = (L) => L.reduce((a, c) => a + priced(c), 0);
+const A = [codes.find((c) => DL.has(c)), 'GC-01', 'G-JP-03'], cost = sum(A), ct = {}; gate = { ok: A };
+const same = codes.find((c) => c !== A[0] && DL.has(c) && P[c] === P[A[0]]), k3 = calls;
+ct.low = (await go('/', { paymentKey: 'c0', orderId: cid(A, 1), amount: cost - 10, items: A }))[0] === 400 && calls === k3;
+ct.swap = !same || (await go('/', { paymentKey: 'c0', orderId: cid(A, 1), amount: cost, items: [same, A[1], A[2]] }))[0] === 400;
+ct.noitems = (await go('/', { paymentKey: 'c0', orderId: cid(A, 1), amount: cost }))[0] === 400;
+ct.dup = (await go('/', { paymentKey: 'c0', orderId: cid(['GC-01', 'GC-01'], 2), amount: priced('GC-01') * 2, items: ['GC-01', 'GC-01'] }))[0] === 400;
+ct.unknown = (await go('/', { paymentKey: 'c0', orderId: cid(['GC-99'], 3), amount: 1000, items: ['GC-99'] }))[0] === 400;
+ct.many = (await go('/', { paymentKey: 'c0', orderId: cid(codes.slice(0, 21), 4), amount: sum(codes.slice(0, 21)), items: codes.slice(0, 21) }))[0] === 400;
+ct.coupon = (await go('/', { paymentKey: 'c0', orderId: cid(A, 1), amount: Math.round(cost * .6), items: A, coupon: 'x.y' }))[0] === 400;
+const y = await go('/', { paymentKey: 'c1', orderId: cid(A, 5), amount: cost, items: [...A].reverse() }); ct.good = y[0] === 200 && y[1].totalAmount === cost && y[1].status === 'DONE';
+ct.keys = !!y[1].dls && y[1].dls.length === 1 && y[1].dls[0].code === A[0] && !!y[1].dls[0].key;
+ct.replay = (await go('/', { paymentKey: 'c1', orderId: cid(A, 5), amount: cost, items: A }))[0] === 400;
+ct.redl = (await go('/dl', { paymentKey: 'c1', orderId: cid(A, 5), amount: cost, items: A }))[1].dls?.length === 1;
+ct.redlswap = !same || (await go('/dl', { paymentKey: 'c1', orderId: cid(A, 5), amount: cost, items: [same, A[1], A[2]] }))[0] === 400;
+bank[cid(A, 5)].status = 'CANCELED'; ct.cancel = (await go('/dl', { paymentKey: 'c1', orderId: cid(A, 5), amount: cost, items: A }))[0] === 409;
+gate = { ok: A.slice(0, 2) }; const k4 = calls; ct.gate = (await go('/', { paymentKey: 'c2', orderId: cid(A, 6), amount: cost, items: A }))[0] === 409 && calls === k4;
+gate = null; ct.blind = (await go('/', { paymentKey: 'c3', orderId: cid(A, 7), amount: cost, items: A }))[0] === 409;
+ct.origin = (await go('/', { paymentKey: 'c4', orderId: cid(A, 8), amount: cost, items: A }, 'https://evil.example'))[0] === 403;
 fs.rmSync(T, { recursive: true });
-console.log(JSON.stringify({ products: codes.length, good: good === codes.length, tamper: tam === codes.length && other[0] === 403, gate: gateOk, replay: again[0] === 400 && !again[1].dl, dlkey: re[0] === 200 && !!re[1].dl.key && fake[0] === 404 && can[0] === 409 && nokey[0] === 503 && !miss.some(x => /열쇠/.test(x)), dl, miss: miss.slice(0, 8) }));
+console.log(JSON.stringify({ products: codes.length, good: good === codes.length, tamper: tam === codes.length && other[0] === 403, gate: gateOk, replay: again[0] === 400 && !again[1].dl, dlkey: re[0] === 200 && !!re[1].dl.key && fake[0] === 404 && can[0] === 409 && nokey[0] === 503 && !miss.some(x => /열쇠/.test(x)), dl, cart: Object.values(ct).every(Boolean), ct, miss: miss.slice(0, 8) }));

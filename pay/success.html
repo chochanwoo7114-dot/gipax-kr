@@ -36,6 +36,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
 <script src="gpx-coupon.js?v=1224a"></script>
 <script src="gpx-member.js"></script>
 <script src="gpx-home.js?v=1226c"></script>
+<script src="gpx-global.js"></script>
 <script>
 (async function(){
   var q = new URLSearchParams(location.search), P = window.GIPAX_PAY;
@@ -51,7 +52,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   if (o.orderId === orderId && o.test) return done('wait', '시험 결제를 마쳤습니다', '시험 결제라 돈이 빠져나가지 않았고, 상품도 보내 드리지 않습니다.');
   if (!P.confirmUrl) return done('wait', '결제 승인 대기', '결제 승인 서버를 연결하는 중입니다. 승인 전에는 실제로 돈이 빠져나가지 않습니다.');
   try {
-    var r = await fetch(P.confirmUrl, { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, GIPM.token() ? { Authorization: 'Bearer ' + GIPM.token() } : {}), body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount, coupon: (o.orderId === orderId && o.coupon) ? o.coupon : undefined }) });
+    var r = await fetch(P.confirmUrl, { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, GIPM.token() ? { Authorization: 'Bearer ' + GIPM.token() } : {}), body: JSON.stringify({ paymentKey: paymentKey, orderId: orderId, amount: amount, coupon: (o.orderId === orderId && o.coupon) ? o.coupon : undefined, items: (o.orderId === orderId && o.items) ? o.items : undefined }) });
     var j = await r.json().catch(function(){ return {}; });
     if (r.ok) {
       done('ok', '결제가 완료되었습니다', j.method === '가상계좌' ? '안내된 가상계좌로 입금하시면 결제가 완료됩니다.' : '감사합니다. 결제가 정상적으로 완료되었습니다.');
@@ -83,6 +84,14 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
         $('psa').href = !j.pass ? '/pay/pass/' : hm ? hm[1] : pd.r ? '/relief/h-' + pd.h + '/' : pd.h ? '/teum/' + pd.h + '/' : '/teum/';
         if (!j.pass) $('psa').textContent = '이용권 확인하러 가기';
         $('psb').hidden = false;
+      }
+      if (o.items && o.orderId === orderId) {   // 장바구니: 산 상품을 빼고, 파일 상품마다 내려받기 단추를 둔다
+        try { localStorage.setItem('gpx-g-bag', JSON.stringify(JSON.parse(localStorage.getItem('gpx-g-bag') || '[]').filter(function(x){ return o.items.indexOf(x) < 0; }))); } catch (x) {}
+        (j.dls || []).forEach(function(d){
+          var it = window.GPXGLOBAL && GPXGLOBAL.item(d.code), rec = { code: d.code, key: d.key, file: d.file, name: it ? it.name : d.code, orderId: orderId + ' ' + d.code, at: new Date().toISOString().slice(0, 10) }, b = $('dlbtn').cloneNode(false);
+          GPXDL.keep(rec); b.removeAttribute('id'); b.hidden = false; b.style.margin = '4px 6px 4px 0'; b.textContent = rec.name + ' 내려받기';
+          b.onclick = function(){ $('dlm').textContent = '준비 중…'; GPXDL.get(rec).then(function(){ $('dlm').textContent = '내려받기를 시작했습니다.'; }, function(){ $('dlm').textContent = '내려받지 못했습니다. 고객센터로 연락해 주세요.'; }); };
+          $('dlb').insertBefore(b, $('dlm')); $('dlc').textContent += ($('dlc').textContent ? ', ' : '') + d.code; $('dlb').hidden = false; $('dlbtn').hidden = true; });
       }
       if (j.dl && j.dl.key) {
         var rec = { code: j.dl.code, key: j.dl.key, file: j.dl.file, name: o.name || j.dl.code, orderId: orderId, at: new Date().toISOString().slice(0, 10) };

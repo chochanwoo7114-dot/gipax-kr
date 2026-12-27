@@ -7,6 +7,7 @@
       환경 변수(Secret) COUPON_SECRET 에 서명용 아무 긴 문자열, KV 바인딩 COUPONS(무료)를 연결하면 쿠폰 1회 사용을 막습니다.
    경로: POST / (결제 승인) · POST /pass (작은 홈 이용권 확인: paymentKey·orderId) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
 import '../gpx-home.js';
+import '../gpx-global.js'; // 24개국 상품표(코드와 값)
 import { auth as signIn, member, grant, revoke, who } from './member.js';
 import { SCOPES, LIB } from './catalog.js';
 import { DL } from './dl-list.js'; // 내려받기 파일이 있는 상품 코드
@@ -124,11 +125,24 @@ function json(body, status, origin) {
 
 // ── 작은 홈 이용권 ── 코드·가격·기한 규칙은 pay/gpx-home.js 한 곳에 있음
 const H = globalThis.GPXHOME;
-const priceOf = (id) => (Object.hasOwn(PRICES, id) ? PRICES[id] : H.price(id));
+const GG = globalThis.GPXGLOBAL;
+const priceOf = (id) => (Object.hasOwn(PRICES, id) ? PRICES[id] : H.price(id) || GG.price(id));
 // 출고 검사 100가지를 통과해 OK 사인을 받은 상품만 승인합니다. 목록은 pay/release.json(ops/release100/sign.py 가 씁니다). 목록을 읽지 못하면 승인하지 않습니다
-async function released(id) {
-  try { const r = await fetch('https://www.gipax.kr/pay/release.json', { cf: { cacheTtl: 60, cacheEverything: true } }), d = r.ok ? await r.json() : {}; return [].concat(d.ok || [], d.trial || []).includes(id); } catch (e) { return false; }
+async function released(...ids) {
+  try { const r = await fetch('https://www.gipax.kr/pay/release.json', { cf: { cacheTtl: 60, cacheEverything: true } }), d = r.ok ? await r.json() : {}; const L = [].concat(d.ok || [], d.trial || []); return ids.every((x) => L.includes(x)); } catch (e) { return false; }
 }
+// ── 장바구니(2026-12-28) ── 주문번호 GPX-CART-<상품 목록 지문 24자>-<시간+난수>. 지문은 정렬한 상품 코드의 SHA-256 앞부분이라, 결제한 뒤 목록을 바꿔치기할 수 없습니다.
+//    이용권으로 여는 작은 홈 상품과 쿠폰은 장바구니에 넣지 않습니다
+const CART = /^GPX-CART-([0-9a-f]{24})-([a-z0-9]{10,})$/;
+async function cartOf(orderId, items) {
+  const m = CART.exec(orderId || '');
+  if (!m || !Array.isArray(items) || !items.length || items.length > 20 || !items.every((x) => typeof x === 'string' && /^[A-Z0-9-]{3,40}$/.test(x)) || new Set(items).size !== items.length) return null;
+  const ids = [...items].sort(), h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ids.join(','))));
+  if (Array.from(h, (x) => x.toString(16).padStart(2, '0')).join('').slice(0, 24) !== m[1]) return null;
+  if (ids.some((x) => H.item(x) || !priceOf(x))) return null;
+  return { ids, price: ids.reduce((a, x) => a + priceOf(x), 0) };
+}
+const dlKeys = async (env, ids) => (await Promise.all(ids.map((x) => dlKey(env, x)))).filter(Boolean);
 const passOf = (product, at) => { const u = H.until(product, at); return u ? { product, until: u } : null; };
 // 토스에 다시 물어 결제가 끝난 주문인지 확인
 async function ask(env, paymentKey) {
@@ -136,12 +150,12 @@ async function ask(env, paymentKey) {
   return q.ok ? q.json() : null;
 }
 async function paid(env, o) {
-  const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(o.orderId || '');
-  if (!m || !priceOf(m[1]) || typeof o.paymentKey !== 'string' || !env.TOSS_SECRET_KEY) return { error: '주문을 찾지 못했습니다.' };
+  const c = await cartOf(o.orderId, o.items), m = c ? [0, 'CART'] : /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(o.orderId || ''), won = c ? c.price : m && priceOf(m[1]);
+  if (!m || !won || typeof o.paymentKey !== 'string' || !env.TOSS_SECRET_KEY) return { error: '주문을 찾지 못했습니다.' };
   const d = await ask(env, o.paymentKey);
   if (!d || d.orderId !== o.orderId) return { error: '주문을 찾지 못했습니다.' };
   if (d.status !== 'DONE') return { error: '결제가 끝나면 쿠폰을 드립니다.', status: d.status };
-  return { orderId: o.orderId, product: m[1], price: priceOf(m[1]), at: d.approvedAt };
+  return { orderId: o.orderId, product: m[1], price: won, at: d.approvedAt };
 }
 // 토스 웹훅: 결제가 모두 취소되면 쓰지 않은 쿠폰을 거둠. 내용은 믿지 않고 토스에 다시 물음
 async function hook(request, env) {
@@ -182,7 +196,8 @@ export default {
 
     // 주문번호 형식: GPX-<상품ID>-<시간+난수>
     const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(orderId);
-    const price = m ? priceOf(m[1]) : undefined;
+    const cart = await cartOf(orderId, b.items);
+    const price = cart ? cart.price : m ? priceOf(m[1]) : undefined;
     let cp = null;
     if (b.coupon) {
       if (!m || !couponOk(m[1])) return json({ message: '할인 쿠폰은 내려받는 상품에만 쓸 수 있습니다.' }, 400, origin);
@@ -201,10 +216,10 @@ export default {
       const d = await q.json().catch(() => ({}));
       if (!q.ok || d.orderId !== orderId || d.totalAmount !== amount) return json({ message: '결제 내역을 찾지 못했습니다.' }, 404, origin);
       if (d.status !== 'DONE') return json({ message: '입금(결제)이 끝나면 내려받을 수 있습니다.', status: d.status }, 409, origin);
-      return json({ ok: true, dl: await dlKey(env, m[1]) }, 200, origin);
+      return json(cart ? { ok: true, dls: await dlKeys(env, cart.ids) } : { ok: true, dl: await dlKey(env, m[1]) }, 200, origin);
     }
 
-    if (!(await released(m[1]))) return json({ message: '아직 판매를 시작하지 않은 상품입니다. 결제되지 않았습니다.' }, 409, origin);
+    if (!(await released(...(cart ? cart.ids : [m[1]])))) return json({ message: '아직 판매를 시작하지 않은 상품입니다. 결제되지 않았습니다.' }, 409, origin);
     const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
       method: 'POST',
       headers: { 'Authorization': auth, 'Content-Type': 'application/json' },
@@ -213,11 +228,12 @@ export default {
     const data = await r.json().catch(() => ({}));
     if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
     if (cp && env.COUPONS) await env.COUPONS.put(b.coupon.split('.')[1], orderId, { expirationTtl: 60 * 60 * 24 * 120 });
-    const coupon = data.status === 'DONE' && !(H.item(m[1]) || {}).low ? await issueCoupon(env, m[1], orderId) : null;
+    const coupon = data.status === 'DONE' && (cart || !(H.item(m[1]) || {}).low) ? await issueCoupon(env, cart ? 'CART' : m[1], orderId) : null;
     // 회원이면 무료 서식 쿠폰을 바로 넣어 줌. 여기서 실패해도 결제는 끝난 것이므로 회원 화면에서 다시 받게 함
     let given = 0;
-    if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, m[1], price)); } catch (e) {}
+    if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, cart ? 'CART' : m[1], price)); } catch (e) {}
     return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
-      dl: data.status === 'DONE' ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
+      ...(cart ? { dls: data.status === 'DONE' ? await dlKeys(env, cart.ids) : [] } : {}),
+      dl: data.status === 'DONE' && !cart ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' && !cart ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
   }
 };
