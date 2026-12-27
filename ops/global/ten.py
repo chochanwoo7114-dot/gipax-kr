@@ -33,6 +33,14 @@ def items(c,l,idea,app):
     if c=='kr':
         F={x[0]:x for x in json.load(open(R+'200/find.json'))['p']};return [('',F[k][1],F[k][2].split(': ')[0],F[k][3],F[k][5]) for k in J['kr']]
     a=D[c][l]+[('W',idea[i],idea[i+1]) for i in(0,2)];return [(k,n,d,price(c,k,app),'') for k,n,d in a]
+# 견본 미리 보기(2026-12-27 대표 지시). 그림은 global/pv/
+PV={('jp',3):['jp1','jp2'],('vn',2):['vn1','vn2'],('ae',4):['ae1','ae2']};PL={'ko':'견본 미리 보기','en':'Sample preview','ja':'見本を見る','vi':'Xem trước mẫu','ar':'معاينة النموذج'}
+def prev(c,l,i,n):
+    v=PV.get((c,i))
+    if not v:return ''
+    from PIL import Image
+    t=PL[l];z=lambda x:Image.open(f'{R}global/pv/{x}.webp').size
+    return f'<div class="pv"><small>{e(t)}</small>'+''.join(f'<a href="/global/pv/{x}.webp?v=1" target="_blank" rel="noopener" aria-label="{e(n)}, {e(t)} {k}"><img src="/global/pv/{x}.webp?v=1" width="{z(x)[0]}" height="{z(x)[1]}" alt="" loading="lazy"></a>' for k,x in enumerate(v,1))+'</div>'
 krw=lambda n:f'KRW {n:,}'
 def section(c,l,cn,idea,app):
-    s=S[l];K='FGNTVW';return f'<section class="k" id="ten"><div class="w"><h2>{e(s[0].replace("{c}",NM.get((c,l),cn)))}</h2><p class="lead">{e(s[1])}</p><ol class="tn">'+''.join(f'<li id="t{i}"><div><small>{e(s[2+K.index(k)])}</small><b>{e(n)}</b><p>{e(d)}</p></div><div class="tp"><strong class="nw" dir="ltr">{krw(p)}</strong><button class="btn l" data-pr="{e(n)}, {krw(p)}">{e(s[8])}</button></div></li>' for i,(k,n,d,p,_) in enumerate(items(c,l,idea,app),1))+'</ol></div></section>'
+    s=S[l];K='FGNTVW';return f'<section class="k" id="ten"><div class="w"><h2>{e(s[0].replace("{c}",NM.get((c,l),cn)))}</h2><p class="lead">{e(s[1])}</p><ol class="tn">'+''.join(f'<li id="t{i}"><div><small>{e(s[2+K.index(k)])}</small><b>{e(n)}</b><p>{e(d)}</p>{prev(c,l,i,n)}</div><div class="tp"><strong class="nw" dir="ltr">{krw(p)}</strong><button class="btn l" data-pr="{e(n)}, {krw(p)}">{e(s[8])}</button></div></li>' for i,(k,n,d,p,_) in enumerate(items(c,l,idea,app),1))+'</ol></div></section>'
