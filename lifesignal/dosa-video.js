@@ -12,7 +12,19 @@
   /* 2026-12-19: 숏폼처럼 이어 보기 + 본 영상 표시(이 기기만, localStorage try/catch) */
   var SEEN = 'ls_dv_seen';
   function seen() { try { return JSON.parse(localStorage.getItem(SEEN) || '[]') || []; } catch (e) { return []; } }
-  function markSeen(i) { try { var a = seen(); if (a.indexOf(i) < 0) { a.push(i); localStorage.setItem(SEEN, JSON.stringify(a.slice(-30))); } } catch (e) {} }
+  function markSeen(i) { try { var a = seen(); if (a.indexOf(i) < 0) { a.push(i); localStorage.setItem(SEEN, JSON.stringify(a.slice(-30))); } } catch (e) {} wkMark(i); }
+  /* 2026-12-28: 주 단위 기억 — 매주 새 인사로 바뀌는 이번 주 도사 영상을 이번 주에 봤는지 따로 기억(대화를 이어 기억하는 상담 원리 적용, 이 기기만) */
+  var WK = 'ls_dv_wk';
+  function wkNo() { var t = new Date(Date.now() + 9 * 36e5); return Math.floor(Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate() - ((t.getUTCDay() + 6) % 7)) / (7 * 864e5)); }
+  function wkSeen() { try { var o = JSON.parse(localStorage.getItem(WK) || '{}') || {}; return o.w === wkNo() && o.s ? o.s : []; } catch (e) { return []; } }
+  function wkMark(i) { try { var a = wkSeen(); if (a.indexOf(i) < 0) a.push(i); localStorage.setItem(WK, JSON.stringify({ w: wkNo(), s: a.slice(-30) })); } catch (e) {} wkTags(); }
+  function wkTags() {
+    var a = wkSeen();
+    [].forEach.call(D.querySelectorAll('#rpWeek .dv-new'), function (t) {
+      var on = a.indexOf(+t.getAttribute('data-dv')) >= 0, x = on ? '✓ 이번 주 인사 봤어요 · 다시 보기' : '이번 주 새 인사 · 소리로 보기 ▶';
+      if (t.textContent !== x) { t.textContent = x; t.classList.toggle('on', on); }
+    });
+  }
   function seenMark() {
     var a = seen();
     [].forEach.call(D.querySelectorAll('#mGrid .dv-btn'), function (b) {
@@ -46,8 +58,10 @@
       if (i < 0) return;
       var v = D.createElement('video'); v.src = src(i); v.poster = poster(i); v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('aria-label', name + ' 소개 영상');
       v.className = 'dv-wk'; a.insertBefore(v, a.firstChild);
+      var g = D.createElement('span'); g.className = 'dv-new'; g.setAttribute('role', 'button'); g.tabIndex = 0; g.setAttribute('data-dv', i); v.parentNode.insertBefore(g, v.nextSibling);
       try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
     });
+    wkTags();
   }
   D.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-dv]');
@@ -55,9 +69,13 @@
     var q = e.target.closest && e.target.closest('[data-dv-ask]');
     if (q) { var i = q.getAttribute('data-dv-ask'), c = D.querySelector('#mGrid [data-mi="' + i + '"]'); D.getElementById('modal').classList.remove('on'); if (c) c.click(); }
   }, true);
+  D.addEventListener('keydown', function (e) {
+    var t = e.target; if ((e.key === 'Enter' || e.key === ' ') && t && t.classList && t.classList.contains('dv-new')) { e.preventDefault(); e.stopPropagation(); openVideo(+t.getAttribute('data-dv')); }
+  }, true);
   var css = D.createElement('style'); css.id = 'dv-css';
   css.textContent = '.dv-btn{display:block;width:100%;margin-top:8px;min-height:40px;border-radius:999px;border:1.5px solid #e9b949;background:#3d0b12;color:#ffe08a;font-weight:800;cursor:pointer}.dv-btn:hover{background:#7a1621}' +
-    '.dv-wk{display:block;width:100%;aspect-ratio:9/16;max-height:320px;object-fit:cover;border-radius:12px;margin-bottom:8px;background:#3d0b12}';
+    '.dv-wk{display:block;width:100%;aspect-ratio:9/16;max-height:320px;object-fit:cover;border-radius:12px;margin-bottom:8px;background:#3d0b12}' +
+    '.dv-new{display:block;margin:-2px 0 8px;padding:6px 10px;border-radius:999px;background:#7a1621;color:#ffe08a;font-size:13px;font-weight:800;text-align:center;cursor:pointer}.dv-new.on{background:transparent;color:inherit;border:1px solid #e9b949;font-weight:600}';
   D.head.appendChild(css);
   function go() {
     addButtons(); weekVideos();
