@@ -82,5 +82,33 @@
 },
 "v": 1,
 "dur": 190
+},
+{
+"id": "2026-12-28",
+"t": "처마 끝 물방울",
+"seed": 20261228,
+"key": 5,
+"bpm": 83,
+"mood": "rain",
+"by": 0,
+"L": {
+"ko": "처마 끝 물방울",
+"en": "Drops at the Edge of the Eaves",
+"ja": "軒先のしずく",
+"zh-Hans": "屋檐边的水滴",
+"zh-Hant": "屋簷邊的水滴",
+"de": "Tropfen am Dachrand",
+"fr": "Gouttes au bord du toit",
+"es": "Gotas al borde del alero",
+"pt": "Gotas na beira do telhado",
+"it": "Gocce sul bordo della gronda",
+"vi": "Giọt nước nơi mái hiên",
+"th": "หยดน้ำที่ชายคา",
+"id": "Tetes Air di Ujung Atap",
+"hi": "छज्जे के किनारे की बूँदें",
+"ar": "قطرات على حافة السقف"
+},
+"v": 1,
+"dur": 192
 }
 ]
