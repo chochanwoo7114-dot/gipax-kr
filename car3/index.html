@@ -45,22 +45,25 @@ td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);c
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
 .link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
 footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
-.note{font-size:13px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
 @media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
 </style>
+<meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="logo" href="https://www.gipax.kr/car3/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car3/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>견적서 해부기<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
 <nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
 </div></header>
-<main>
+<main id="gip-main">
 <div class="hero"><div class="w">
 <span class="tag">신차 전용 · 결제 오픈 예정</span>
 <h1>신차 견적서,<br>서명 전에 한 줄씩 뜯어 보기</h1>
 <p>할인 금액이 커 보여도 용품·코팅·보증 상품이 붙으면 실제 내는 돈은 달라집니다. 견적서 항목을 옮겨 적으면 최종 총액과 물어볼 항목을 바로 보여 드립니다.</p>
 <a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
-</div></div>
+</div></div><div id="gip-find"></div>
 
 <section id="how"><div class="w">
 <h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
@@ -72,7 +75,7 @@ footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{c
 <h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
 <div class="grid">
 <div class="tool"><h3>① 견적서 1장 무료 점검</h3><p class="note">받은 신차 견적서의 금액을 항목별로 옮겨 적으세요. 빼도 되는지 물어볼 항목을 표시합니다.</p>
-<div class="row"><div><label for="base">차량 기본가(원)</label><input id="base" type="number" min="0" step="10000" value="48500000"></div><div><label for="opt">선택 옵션(원)</label><input id="opt" type="number" min="0" step="10000" value="3200000"></div><div><label for="dc">할인(빼는 금액)(원)</label><input id="dc" type="number" min="0" step="10000" value="1500000"></div><div><label for="tk">탁송료(원)</label><input id="tk" type="number" min="0" step="10000" value="250000"></div><div><label for="acc">용품 패키지(매트·블랙박스 등)(원)</label><input id="acc" type="number" min="0" step="10000" value="890000"></div><div><label for="coat">코팅·썬팅(원)</label><input id="coat" type="number" min="0" step="10000" value="1100000"></div><div><label for="war">연장 보증·소모품 패키지(원)</label><input id="war" type="number" min="0" step="10000" value="700000"></div><div><label for="reg">등록 대행 수수료(원)</label><input id="reg" type="number" min="0" step="10000" value="300000"></div><div><label for="etc">기타 항목(원)</label><input id="etc" type="number" min="0" step="10000" value="0"></div></div>
+<div class="row"><div><label for="base">차량 기본가(원)</label><input inputmode="decimal" id="base" type="number" min="0" step="10000" value="48500000"></div><div><label for="opt">선택 옵션(원)</label><input inputmode="decimal" id="opt" type="number" min="0" step="10000" value="3200000"></div><div><label for="dc">할인(빼는 금액)(원)</label><input inputmode="decimal" id="dc" type="number" min="0" step="10000" value="1500000"></div><div><label for="tk">탁송료(원)</label><input inputmode="decimal" id="tk" type="number" min="0" step="10000" value="250000"></div><div><label for="acc">용품 패키지(매트·블랙박스 등)(원)</label><input inputmode="decimal" id="acc" type="number" min="0" step="10000" value="890000"></div><div><label for="coat">코팅·썬팅(원)</label><input inputmode="decimal" id="coat" type="number" min="0" step="10000" value="1100000"></div><div><label for="war">연장 보증·소모품 패키지(원)</label><input inputmode="decimal" id="war" type="number" min="0" step="10000" value="700000"></div><div><label for="reg">등록 대행 수수료(원)</label><input inputmode="decimal" id="reg" type="number" min="0" step="10000" value="300000"></div><div><label for="etc">기타 항목(원)</label><input inputmode="decimal" id="etc" type="number" min="0" step="10000" value="0"></div></div>
 <div class="out" id="o1" aria-live="polite"></div>
 <p class="note">항목 표시는 확인할 거리를 알려 주는 참고용입니다. 법률 자문이 아니며, 실제 의무 비용 여부는 판매사에 확인하세요.</p></div>
 <div class="tool"><h3>② 계약 전 물어볼 질문</h3><p class="note">답을 받은 질문에 표시하세요.</p>

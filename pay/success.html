@@ -17,6 +17,19 @@ dt{color:#475569}dd{margin:0;font-weight:600}
 .wait{background:#FFF7ED;color:#9A3412}.ok{background:#ECFDF5;color:#065F46}.bad{background:#FEF2F2;color:#991B1B}
 a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#1E3A5F;color:#fff;text-decoration:none;font-weight:700;margin-top:16px}
 </style>
+<meta name="description" content="상품 코드 파일 묶음(문서·엑셀·따라 하기 프로그램)을 내려받을 수 있습니다. 이 브라우저에서는 결제 센터의 「내가 산 프로그램」에서 다시 받을 수 있습니다.">
+<meta property="og:title" content="결제 확인 — 지팍스 결제 센터">
+<meta property="og:description" content="상품 코드 파일 묶음(문서·엑셀·따라 하기 프로그램)을 내려받을 수 있습니다. 이 브라우저에서는 결제 센터의 「내가 산 프로그램」에서 다시 받을 수 있습니다.">
+<meta property="og:image" content="https://www.gipax.kr/og.png">
+<meta property="og:url" content="https://www.gipax.kr/pay/success.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="ko_KR">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="https://www.gipax.kr/icon-192.png">
+<link rel="icon" href="https://www.gipax.kr/icon-192.png">
+<meta name="theme-color" content="#0b1f3a">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
 <body>
 <div class="c"><div class="box">
@@ -28,7 +41,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
   <div id="cpb" hidden style="margin:14px 0;padding:16px;border:2px dashed #B91C1C;background:#FFF8E7;border-radius:12px"><b id="cpt" style="font-size:18px;color:#B91C1C"></b><p style="margin:6px 0;font-size:14.5px">다음에 <b>내려받는 다른 상품</b>을 살 때 1번 쓸 수 있습니다. 이 브라우저에 저장했고, 그림 파일로도 내려받을 수 있습니다.</p><button type="button" id="cpd" style="min-height:44px;padding:0 18px;border:0;border-radius:8px;background:#B91C1C;color:#fff;font-weight:700;font-size:15px;cursor:pointer">쿠폰 내려받기</button> <button type="button" id="cpc" style="min-height:44px;padding:0 14px;border:1px solid #CBD5E1;border-radius:8px;background:#fff;font-size:14px;cursor:pointer">코드 복사</button></div>
   <div id="psb" hidden style="margin:14px 0;padding:16px;border:2px solid #0E8A7E;border-radius:12px"><b id="pst" style="font-size:18px"></b><p id="psp" style="margin:6px 0 10px;font-size:14.5px"></p><p style="margin:0 0 10px;font-size:14.5px">다른 기기에서는 아래 이용권 코드를 넣으세요. 코드는 남에게 보여 주지 마세요.</p><textarea id="psc" readonly rows="3" aria-label="이용권 코드" style="width:100%;font:13px monospace;border:1px solid #CBD5E1;border-radius:8px;padding:8px;box-sizing:border-box"></textarea><p style="margin:10px 0 0"><a class="btn" id="psa" style="margin:0" href="/teum/">이용하러 가기</a></p></div>
   <div id="fcb" hidden style="margin:14px 0;padding:16px;border:2px solid #1E3A5F;border-radius:12px"><b id="fct" style="font-size:18px"></b><p id="fcp" style="margin:6px 0 10px;font-size:14.5px"></p><a class="btn" style="margin:0" href="/member/">무료 쿠폰 보기</a></div>
-  <p style="font-size:13.5px;color:#475569">문의: 지팍스 고객센터 02-783-3114 · kjcho6024@hanmail.net</p>
+  <p style="font-size:14px;color:#475569">문의: 지팍스 고객센터 02-783-3114 · kjcho6024@hanmail.net</p>
   <a class="btn" href="./">결제 센터로 돌아가기</a>
 </div></div>
 <script src="products.js?v=1228n"></script>

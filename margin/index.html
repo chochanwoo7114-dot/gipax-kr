@@ -102,7 +102,7 @@ section.blk:nth-of-type(even){background:var(--sheet)}
 .steps{counter-reset:s;list-style:none;margin:0;padding:0}
 .steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule-l)}
 .steps li:before{content:counter(s);width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:900 17px "Noto Serif KR",serif}
-.note{font-size:13.5px;color:var(--sub);margin-top:14px}
+.note{font-size:14px;color:var(--sub);margin-top:14px}
 .offer{margin-top:24px;border:2px solid var(--ink);border-radius:4px;background:var(--sheet)}
 .offer div{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--rule-l)}
 .offer div:last-child{border-bottom:0}
@@ -164,7 +164,10 @@ footer.ft{border-top:2px solid var(--ink);background:var(--sheet);padding:28px 0
 footer.ft b{color:var(--ink)}
 @media print{header.top,nav,.cta,form.reg{display:none}}
 </style>
-<link rel="manifest" href="/margin/app.webmanifest"></head>
+<link rel="manifest" href="/margin/app.webmanifest"><meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
+</head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
 <style id="gip-hook39-style">#gip-hook39{position:relative;z-index:5;background:#0b1f3a;color:#fff;font-family:"Noto Sans KR",system-ui,sans-serif;border-bottom:2px solid #f3d98b}#gip-hook39 .hk{max-width:1120px;margin:0 auto;padding:9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:center}#gip-hook39 b{font-size:14px;font-weight:800;line-height:1.4}#gip-hook39 a{font-size:12.5px;font-weight:800;color:#0b1f3a;background:#f3d98b;border-radius:999px;padding:5px 12px;text-decoration:none;white-space:nowrap}@media(max-width:600px){#gip-hook39 .hk{padding:8px 64px 8px 12px;justify-content:flex-start}#gip-hook39 b{font-size:13px}}</style><div id="gip-hook39" role="note"><div class="hk"><b>12월 3일부터 전기료·가스비도 납품단가에 반영할 수 있습니다</b><a href="#link">내 단가 계산 →</a></div></div>
@@ -204,7 +207,7 @@ footer.ft b{color:var(--ink)}
     <div class="seal" id="seal" aria-hidden="true">남는<br>장사<i>근거 확인</i></div>
     <p class="ft">조정액 = 단가 × (원재료 비중 × 변동률 + 전기·가스비 비중 × 변동률) × 반영 비율. 실제 조정 방식과 기준은 거래 상대와 맺는 약정으로 정합니다.</p>
   </div>
-</div></section>
+</div></section><div id="gip-find"></div>
 
 <section class="blk" id="link"><div class="w">
   <h2>단가 지키기 — 오른 원가를 납품대금에</h2>

@@ -45,22 +45,25 @@ td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);c
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
 .link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
 footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
-.note{font-size:13px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
 @media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
 </style>
+<meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="logo" href="https://www.gipax.kr/car1/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car1/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>AI 신차 흥정<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
 <nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
 </div></header>
-<main>
+<main id="gip-main">
 <div class="hero"><div class="w">
 <span class="tag">신차 전용 · 결제 오픈 예정</span>
 <h1>신차 값, 여러 딜러에게<br>같은 조건으로 묻고 총액으로 비교</h1>
 <p>AI가 대표님 번호를 드러내지 않고 딜러 5곳 이상에 같은 조건으로 견적을 요청해, 탁송·용품까지 넣은 최종 총액 비교표로 정리합니다. 신차만 다룹니다.</p>
 <a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
-</div></div>
+</div></div><div id="gip-find"></div>
 
 <section id="how"><div class="w">
 <h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
@@ -73,20 +76,20 @@ footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{c
 <div class="grid">
 <div class="tool"><h3>① 견적 비교표 만들기</h3><p class="note">딜러마다 받은 견적을 넣으면 '최종 총액'(차 값−할인+탁송+용품·부가 상품) 기준으로 줄을 세웁니다. 할인 크기보다 총액을 보세요.</p>
 <div class="dl"><b>딜러 A</b><div class="row">
-<div><label for="b1">차량가(옵션 포함, 원)</label><input id="b1" type="number" min="0" step="10000" value="52000000"></div>
-<div><label for="d1">할인 합계(원)</label><input id="d1" type="number" min="0" step="10000" value="1500000"></div>
-<div><label for="t1">탁송료(원)</label><input id="t1" type="number" min="0" step="10000" value="200000"></div>
-<div><label for="a1">용품·부가 상품(원)</label><input id="a1" type="number" min="0" step="10000" value="900000"></div>
+<div><label for="b1">차량가(옵션 포함, 원)</label><input inputmode="decimal" id="b1" type="number" min="0" step="10000" value="52000000"></div>
+<div><label for="d1">할인 합계(원)</label><input inputmode="decimal" id="d1" type="number" min="0" step="10000" value="1500000"></div>
+<div><label for="t1">탁송료(원)</label><input inputmode="decimal" id="t1" type="number" min="0" step="10000" value="200000"></div>
+<div><label for="a1">용품·부가 상품(원)</label><input inputmode="decimal" id="a1" type="number" min="0" step="10000" value="900000"></div>
 </div></div><div class="dl"><b>딜러 B</b><div class="row">
-<div><label for="b2">차량가(옵션 포함, 원)</label><input id="b2" type="number" min="0" step="10000" value="52000000"></div>
-<div><label for="d2">할인 합계(원)</label><input id="d2" type="number" min="0" step="10000" value="2200000"></div>
-<div><label for="t2">탁송료(원)</label><input id="t2" type="number" min="0" step="10000" value="300000"></div>
-<div><label for="a2">용품·부가 상품(원)</label><input id="a2" type="number" min="0" step="10000" value="1600000"></div>
+<div><label for="b2">차량가(옵션 포함, 원)</label><input inputmode="decimal" id="b2" type="number" min="0" step="10000" value="52000000"></div>
+<div><label for="d2">할인 합계(원)</label><input inputmode="decimal" id="d2" type="number" min="0" step="10000" value="2200000"></div>
+<div><label for="t2">탁송료(원)</label><input inputmode="decimal" id="t2" type="number" min="0" step="10000" value="300000"></div>
+<div><label for="a2">용품·부가 상품(원)</label><input inputmode="decimal" id="a2" type="number" min="0" step="10000" value="1600000"></div>
 </div></div><div class="dl"><b>딜러 C</b><div class="row">
-<div><label for="b3">차량가(옵션 포함, 원)</label><input id="b3" type="number" min="0" step="10000" value="52000000"></div>
-<div><label for="d3">할인 합계(원)</label><input id="d3" type="number" min="0" step="10000" value="1800000"></div>
-<div><label for="t3">탁송료(원)</label><input id="t3" type="number" min="0" step="10000" value="0"></div>
-<div><label for="a3">용품·부가 상품(원)</label><input id="a3" type="number" min="0" step="10000" value="400000"></div>
+<div><label for="b3">차량가(옵션 포함, 원)</label><input inputmode="decimal" id="b3" type="number" min="0" step="10000" value="52000000"></div>
+<div><label for="d3">할인 합계(원)</label><input inputmode="decimal" id="d3" type="number" min="0" step="10000" value="1800000"></div>
+<div><label for="t3">탁송료(원)</label><input inputmode="decimal" id="t3" type="number" min="0" step="10000" value="0"></div>
+<div><label for="a3">용품·부가 상품(원)</label><input inputmode="decimal" id="a3" type="number" min="0" step="10000" value="400000"></div>
 </div></div>
 <div class="out" id="o1" aria-live="polite"></div></div>
 <div class="tool"><h3>② 딜러에게 보낼 견적 요청문</h3><p class="note">전화번호를 주지 않고 문자·메일로 같은 조건을 여러 곳에 보내면 비교가 쉬워집니다.</p>

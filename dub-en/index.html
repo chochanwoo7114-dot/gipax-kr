@@ -31,7 +31,7 @@ nav{display:flex;gap:18px;margin-left:auto}nav a{color:#CBD5E1;text-decoration:n
 .btn.ghost{background:transparent;color:#fff;border:2px solid #334155}
 .hero{background:radial-gradient(ellipse at 80% 0%,rgba(29,78,216,.55),transparent 55%),var(--navy);color:#fff;padding:72px 0 64px}
 .hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.eyebrow{font-size:13px;font-weight:800;letter-spacing:.12em;color:#38BDF8;text-transform:uppercase}
+.eyebrow{font-size:14px;font-weight:800;letter-spacing:.12em;color:#38BDF8;text-transform:uppercase}
 h1{font-size:clamp(36px,5.6vw,60px);line-height:1.08;margin:10px 0 16px;letter-spacing:-.02em}
 h1 em{font-style:normal;color:#38BDF8}
 .hero p.lead{font-size:18px;color:#CBD5E1;max-width:560px;margin:0 0 24px}
@@ -42,7 +42,7 @@ h1 em{font-style:normal;color:#38BDF8}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:14px;background:#0b1220}
 .chips button{background:#111c33;color:#CBD5E1;border:1px solid #23314f;border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:40px;font-size:14px}
 .chips button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
-.note{font-size:12.5px;color:#94A3B8;padding:0 14px 12px;margin:0}
+.note{font-size:14px;color:#94A3B8;padding:0 14px 12px;margin:0}
 section{padding:72px 0}
 .k{font-size:13px;font-weight:800;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
 h2{font-size:clamp(26px,3.6vw,38px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.01em}
@@ -73,8 +73,12 @@ footer{background:var(--navy);color:#94A3B8;padding:36px 0;font-size:14px}footer
 @media (max-width:860px){.hero .w,.calc,.vs{grid-template-columns:1fr}.g3,.g4{grid-template-columns:1fr 1fr}nav{display:none}form .row{grid-template-columns:1fr}}
 @media (max-width:520px){.g3,.g4{grid-template-columns:1fr}}
 </style>
+<meta property="og:url" content="https://www.gipax.kr/dub-en/">
+<meta property="og:locale" content="en_US">
+<link rel="manifest" href="/manifest.webmanifest">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a id="gip-top1" href="https://www.gipax.kr/" style="display:block;box-sizing:border-box;width:100%;padding:10px 16px;background:#0b1f3a;color:#fff;font:500 15px/1.5 'Noto Sans KR',system-ui,sans-serif;text-align:center;text-decoration:none;word-break:keep-all;position:relative;z-index:1;margin:0 !important">중소기업 지원부터 일상생활에 필요한 <b style="color:#ffd23f">서식 + 양식 + 비법 + 민원 해결책</b>, GIPAX에 모두 모았다</a>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="w">
 <a class="brand" href="#top"><img src="logo.svg" alt="GIPAX DUB logo" width="36" height="36"><span>GIPAX DUB<small>Multilingual video</small></span></a>
@@ -134,7 +138,7 @@ footer{background:var(--navy);color:#94A3B8;padding:36px 0;font-size:14px}footer
 <span class="k">Instant quote</span><h2>See your price in seconds</h2>
 <div class="calc">
 <div>
-<label class="f">Video length (minutes)<input type="number" id="q-min" value="10" min="1" max="600"></label>
+<label class="f">Video length (minutes)<input inputmode="decimal" type="number" id="q-min" value="10" min="1" max="600"></label>
 <label class="f">Number of languages<select id="q-lang"><option value="1">1</option><option value="3" selected>3</option><option value="5">5</option><option value="10">10</option></select></label>
 <label class="f">Native review<select id="q-rev"><option value="1" selected>Included</option></select></label>
 <p class="small">Pre-launch example pricing: US$29 per minute per language, native review included. Bundle discounts: 3 languages 10%, 5 languages 15%, 10 languages 20%. Taxes may apply. We do not promise views or revenue.</p>

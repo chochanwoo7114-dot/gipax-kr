@@ -72,8 +72,12 @@ footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
 
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
-<link rel="manifest" href="/refi/app.webmanifest"><meta name="theme-color" content="#111111"></head>
-<body>
+<link rel="manifest" href="/refi/app.webmanifest"><meta name="theme-color" content="#111111"><meta property="og:locale" content="ko_KR">
+<link rel="apple-touch-icon" href="https://www.gipax.kr/icon-192.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
+</head>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="mark.png" alt="금리 갈아타기 도움 마크" width="40" height="40"><span><b>금리 갈아타기 도움</b><small>REFI CHECK</small></span></a>
   <nav aria-label="주 메뉴"><a href="#tool">무료 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
@@ -85,9 +89,9 @@ footer.ft .w{padding:22px 16px;font-size:14px;color:var(--sub)}
   <p>남은 원금과 지금 금리, 상담받은 새 금리, 중도상환수수료를 넣으면 그대로 두기 · 지금 갈아타기 · 수수료 면제 뒤 갈아타기의 총 부담을 비교합니다. 새 금리가 몇 % 아래여야 이익인지도 알려 드립니다.</p>
   <a class="btn" href="#tool">무료로 갈아타기 계산하기 →</a><a class="btn ghost" href="#shop">매달 다시 계산 받기</a>
   <p class="note" style="color:#CBD5E1;margin-top:14px">입력한 숫자는 서버로 보내지 않고 이 브라우저 안에서만 계산·저장됩니다.</p>
-</div></div>
+</div></div><div id="gip-find"></div>
 
-<main>
+<main id="gip-main">
 <section class="s" id="tool"><div class="w">
   <h2>무료 대출 갈아타기 계산기</h2>
   <p class="lead">예시 숫자가 들어 있습니다. 사장님 회사 숫자로 바꾸면 결과가 바로 바뀝니다.</p>

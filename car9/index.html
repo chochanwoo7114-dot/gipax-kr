@@ -45,22 +45,25 @@ td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);c
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
 .link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
 footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
-.note{font-size:13px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
 @media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
 </style>
+<meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="logo" href="https://www.gipax.kr/car9/" style="display:inline-flex;align-items:center;gap:10px"><img src="/car9/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>사업자·법인 차량 도우미<small>GIP 신차 구매 지원 · 구매자 편</small></span></a>
 <nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
 </div></header>
-<main>
+<main id="gip-main">
 <div class="hero"><div class="w">
 <span class="tag">신차 전용 · 사업자·법인</span>
 <h1>회사 차 살 때,<br>비용처리 한도부터 확인</h1>
 <p>업무용 승용차는 감가상각 한도와 운행기록부 여부에 따라 비용으로 인정되는 금액이 달라집니다. 숫자를 넣어 미리 가늠하고, 여러 대를 살 때는 같은 조건의 견적 요청서로 비교하세요.</p>
 <a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
-</div></div>
+</div></div><div id="gip-find"></div>
 
 <section id="how"><div class="w">
 <h2>이렇게 돕습니다</h2><p class="sub">구매자에게서 정액 이용료만 받고, 딜러로부터 받는 돈은 없습니다.</p>
@@ -71,7 +74,7 @@ footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{c
 <section id="free"><div class="w">
 <h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
 <div class="grid">
-<div class="tool"><h3>① 업무용 승용차 비용처리 체크</h3><p class="note">한 대 기준으로 1년 비용을 넣으면 일반적인 한도에 비춰 비용으로 인정될 수 있는 금액을 가늠합니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="p">차 취득가(원)</label><input id="p" type="number" min="0" step="10000" value="60000000"></div><div><label for="oth">연 유지비(유류·보험·수리·자동차세 등, 원)</label><input id="oth" type="number" min="0" step="10000" value="7000000"></div><div><label for="biz">업무 사용 비율(%)</label><input id="biz" type="number" min="0" step="1" value="90"></div><div><label for="log">운행기록부</label><select id="log"><option value="1">작성한다</option><option value="0">작성하지 않는다</option></select></div></div><div class="ck"><label><input type="checkbox" id="ins" checked>임직원 전용 자동차보험 등 보험 요건을 갖췄다</label></div><div class="out" id="o1" aria-live="polite"></div><p class="note">업무용 승용차는 일반적으로 5년 정액법 감가상각, 감가상각비 연 800만 원 한도(넘는 금액은 다음 해로 이월), 운행기록부를 쓰지 않으면 관련 비용 연 1,500만 원까지 인정됩니다. 경차·9인승 이상 승합 등은 제외될 수 있습니다. 실제 신고는 세무사와 확인하세요.</p></div><div class="tool"><h3>② 여러 대 일괄 견적 요청서 만들기</h3><p class="note">빈칸을 채우면 딜러에게 보낼 견적 요청서가 만들어집니다. 아래 값은 예시입니다.</p><label for="co">회사 이름(선택)</label><input id="co" type="text" value="(회사명)"><div class="row"><div><label for="md">차종·트림</label><input id="md" type="text" value="중형 세단 기본 트림"></div><div><label for="qty">대수</label><input id="qty" type="number" min="0" step="1" value="3"></div><div><label for="when">희망 출고 시기</label><input id="when" type="text" value="3개월 이내"></div><div><label for="way">구매 방식</label><select id="way"><option>일시불</option><option>할부</option><option>리스</option><option>렌트</option></select></div></div><div class="out" id="o2" aria-live="polite"></div></div>
+<div class="tool"><h3>① 업무용 승용차 비용처리 체크</h3><p class="note">한 대 기준으로 1년 비용을 넣으면 일반적인 한도에 비춰 비용으로 인정될 수 있는 금액을 가늠합니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="p">차 취득가(원)</label><input inputmode="decimal" id="p" type="number" min="0" step="10000" value="60000000"></div><div><label for="oth">연 유지비(유류·보험·수리·자동차세 등, 원)</label><input inputmode="decimal" id="oth" type="number" min="0" step="10000" value="7000000"></div><div><label for="biz">업무 사용 비율(%)</label><input inputmode="decimal" id="biz" type="number" min="0" step="1" value="90"></div><div><label for="log">운행기록부</label><select id="log"><option value="1">작성한다</option><option value="0">작성하지 않는다</option></select></div></div><div class="ck"><label><input type="checkbox" id="ins" checked>임직원 전용 자동차보험 등 보험 요건을 갖췄다</label></div><div class="out" id="o1" aria-live="polite"></div><p class="note">업무용 승용차는 일반적으로 5년 정액법 감가상각, 감가상각비 연 800만 원 한도(넘는 금액은 다음 해로 이월), 운행기록부를 쓰지 않으면 관련 비용 연 1,500만 원까지 인정됩니다. 경차·9인승 이상 승합 등은 제외될 수 있습니다. 실제 신고는 세무사와 확인하세요.</p></div><div class="tool"><h3>② 여러 대 일괄 견적 요청서 만들기</h3><p class="note">빈칸을 채우면 딜러에게 보낼 견적 요청서가 만들어집니다. 아래 값은 예시입니다.</p><label for="co">회사 이름(선택)</label><input id="co" type="text" value="(회사명)"><div class="row"><div><label for="md">차종·트림</label><input id="md" type="text" value="중형 세단 기본 트림"></div><div><label for="qty">대수</label><input inputmode="decimal" id="qty" type="number" min="0" step="1" value="3"></div><div><label for="when">희망 출고 시기</label><input id="when" type="text" value="3개월 이내"></div><div><label for="way">구매 방식</label><select id="way"><option>일시불</option><option>할부</option><option>리스</option><option>렌트</option></select></div></div><div class="out" id="o2" aria-live="polite"></div></div>
 </div></div></section>
 
 <section id="price"><div class="w">

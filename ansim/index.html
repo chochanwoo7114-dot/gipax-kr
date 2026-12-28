@@ -74,8 +74,11 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 @media print{header.top,.hero,#how,#shop,#faq,footer.ft,.add,#gip-qm,#gcd-bottom,#gip-go{display:none!important}.side{position:static}body{background:#fff}}
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
-<link rel="manifest" href="/ansim/app.webmanifest"><meta name="theme-color" content="#111111"></head>
-<body>
+<link rel="manifest" href="/ansim/app.webmanifest"><meta name="theme-color" content="#111111"><meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
+</head>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="/ansim/mark.svg?v=2" alt="부모님 안심 마크" width="44" height="44"><span><b>부모님 안심</b><small>PARENT CARE</small></span></a>
   <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#combo">서비스 조합 계산기</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
@@ -86,8 +89,8 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <p>식사, 외출, 집 안전, 돈, 마음, 그리고 병원 예약부터 진료 뒤까지. 45문항으로 부모님 상태를 살피고, 자녀가 못 가는 진료 날의 준비도 함께 정리합니다.</p>
   <a class="btn" href="#tool">무료 안부 체크리스트 시작 →</a><a class="btn ghost" href="#shop">매주 안부 전화 구독 보기</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
-</div></div>
-<main>
+</div></div><div id="gip-find"></div>
+<main id="gip-main">
 <section class="s" id="tool"><div class="w">
   <h2>무료 부모님 안부·진료 준비 체크리스트</h2>
   <p class="lead">최근 한 달을 떠올리며 &quot;예 / 아니오 / 모름&quot;을 고르세요. &quot;아니오&quot;와 &quot;모름&quot;이 많은 영역이 먼저 챙길 곳입니다.</p>
@@ -98,10 +101,10 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 <div class="grid2"><div class="card">
 <div class="cbx"><label>장기요양 등급<select id="cbG"><option value="1">1등급</option><option value="2">2등급</option><option value="3" selected>3등급</option><option value="4">4등급</option><option value="5">5등급</option><option value="c">인지지원등급</option></select></label>
 <label>본인부담<select id="cbR"><option value="0.15">일반 15%</option><option value="0.09">40% 감경 9%</option><option value="0.06">60% 감경 6%</option><option value="0">의료급여 수급자 면제</option></select></label></div>
-<div class="cbx"><label>방문요양 한 번 시간<select id="cbVt"><option value="60">60분</option><option value="120">120분</option><option value="180" selected>180분</option><option value="240">240분</option></select></label><label>한 달 횟수<input id="cbVn" type="number" min="0" max="62" value="20"></label></div>
-<div class="cbx"><label>방문목욕 방식<select id="cbBt"><option value="in">차량 안 목욕</option><option value="home" selected>차량 이용 · 집 안 목욕</option><option value="nocar">차량 미이용</option></select></label><label>한 달 횟수<input id="cbBn" type="number" min="0" max="31" value="0"></label></div>
-<div class="cbx"><label>방문간호 한 번 시간<select id="cbNt"><option value="15">15~30분</option><option value="30" selected>30~60분</option><option value="60">60분 이상</option></select></label><label>한 달 횟수<input id="cbNn" type="number" min="0" max="31" value="0"></label></div>
-<div class="cbx"><label>주야간보호 하루 시간<select id="cbDt"><option value="0">3~6시간</option><option value="1">6~8시간</option><option value="2" selected>8~10시간</option><option value="3">10~13시간</option></select></label><label>한 달 일수<input id="cbDn" type="number" min="0" max="31" value="0"></label></div>
+<div class="cbx"><label>방문요양 한 번 시간<select id="cbVt"><option value="60">60분</option><option value="120">120분</option><option value="180" selected>180분</option><option value="240">240분</option></select></label><label>한 달 횟수<input inputmode="decimal" id="cbVn" type="number" min="0" max="62" value="20"></label></div>
+<div class="cbx"><label>방문목욕 방식<select id="cbBt"><option value="in">차량 안 목욕</option><option value="home" selected>차량 이용 · 집 안 목욕</option><option value="nocar">차량 미이용</option></select></label><label>한 달 횟수<input inputmode="decimal" id="cbBn" type="number" min="0" max="31" value="0"></label></div>
+<div class="cbx"><label>방문간호 한 번 시간<select id="cbNt"><option value="15">15~30분</option><option value="30" selected>30~60분</option><option value="60">60분 이상</option></select></label><label>한 달 횟수<input inputmode="decimal" id="cbNn" type="number" min="0" max="31" value="0"></label></div>
+<div class="cbx"><label>주야간보호 하루 시간<select id="cbDt"><option value="0">3~6시간</option><option value="1">6~8시간</option><option value="2" selected>8~10시간</option><option value="3">10~13시간</option></select></label><label>한 달 일수<input inputmode="decimal" id="cbDn" type="number" min="0" max="31" value="0"></label></div>
 <div class="ab" style="margin-top:10px"><button type="button" class="btn" style="border:0" id="cbEx1">예시: 혼자 사시는 3등급</button> <button type="button" class="btn" style="border:0" id="cbEx2">예시: 낮에 집이 비는 2등급</button></div>
 </div><div class="card side" aria-live="polite"><p class="verdict" id="cbV"></p><div id="cbBar" class="cbbar"><i></i></div><div id="cbOut"></div><div class="next" id="cbTip"></div>
 <div class="ab" style="margin-top:10px"><button type="button" class="btn" style="border:0" id="cbPr">인쇄·PDF 저장</button></div></div></div>

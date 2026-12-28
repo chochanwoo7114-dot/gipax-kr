@@ -25,3 +25,9 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 
 ## 앱을 만들거나 고칠 때
 반드시 gipax-kr/ops/APP_MANUAL.md 를 먼저 읽고 따릅니다. 개수가 아니라 쓰는 사람에게 꼭 필요한 앱이 목적입니다.
+
+## 세계 수준 품질 100, 수익 100 (2026-12-28 대표 지시: 모든 홈, 앱, 상품과 앞으로 만들 것 모두)
+홈이나 앱을 만들거나 고친 뒤, 또는 만드는 프로그램을 다시 돌린 뒤에는 반드시
+1. `python3 gipax-kr/ops/top100/apply.py` (빠진 것 채우기)
+2. `python3 gipax-kr/ops/top100/q100.py --web --only 내가_만든_주소` (100가지로 재기)
+를 돌리고, 틀린 항목을 고친 뒤 올린다. 기준은 `ops/top100/items.json`, 상품은 `ops/top100/REVENUE.md` 를 따른다. 기준을 느슨하게 해서 통과시키지 않는다.

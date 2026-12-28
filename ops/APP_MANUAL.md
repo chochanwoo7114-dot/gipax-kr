@@ -150,3 +150,9 @@ AI 이삭이(농촌진흥청)에서 배울 점과 우리 앱에 적용할 것:
 ## 새 홈을 연 뒤
 
 `python3 ops/appinfo.py` 의 LIST 에 새 홈을 넣고 돌리면 앱 정보와 앱 그림이 들어간다. AI 질문 칸은 `<script src="/lib/askai.js?v=1" defer></script>` 한 줄이면 된다.
+
+## 12. 세계 수준 품질 100, 수익 100 (2026-12-28 대표 지시: 모든 홈, 앱, 상품과 앞으로 만들 것 모두)
+홈이나 앱을 만들거나 고친 뒤, 또는 만드는 프로그램을 다시 돌린 뒤에는 반드시
+1. `python3 gipax-kr/ops/top100/apply.py` (빠진 것 채우기)
+2. `python3 gipax-kr/ops/top100/q100.py --web --only 내가_만든_주소` (100가지로 재기)
+를 돌리고, 틀린 항목을 고친 뒤 올린다. 기준은 `ops/top100/items.json`, 상품은 `ops/top100/REVENUE.md` 를 따른다. 기준을 느슨하게 해서 통과시키지 않는다.

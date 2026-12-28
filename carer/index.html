@@ -74,8 +74,11 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
 @media print{header.top,.hero,#how,#shop,#faq,footer.ft,.add,#gip-qm,#gcd-bottom,#gip-go{display:none!important}.side{position:static}body{background:#fff}}
 </style>
 <script src="https://baroapp.kr/shared/gip-shared.js?v=30" defer></script>
-<link rel="manifest" href="/carer/app.webmanifest"><meta name="theme-color" content="#111111"></head>
-<body>
+<link rel="manifest" href="/carer/app.webmanifest"><meta name="theme-color" content="#111111"><meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
+</head>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
   <a class="brand" href="./"><img src="/carer/mark.svg?v=2" alt="돌봄 가족 지원 마크" width="44" height="44"><span><b>돌봄 가족 지원</b><small>CARE FAMILY</small></span></a>
   <nav aria-label="주 메뉴"><a href="#tool">무료 상품</a><a href="#how">쓰는 법</a><a href="#shop">상품</a><a href="#faq">자주 묻는 질문</a></nav>
@@ -86,8 +89,8 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <p>돌보는 사람이 먼저 지치면 돌봄도 멈춥니다. 내 몸과 마음, 가족 분담부터 치매 가족이 몰라서 못 받는 지원까지 한 번에 점검합니다.</p>
   <a class="btn" href="#tool">무료 돌봄 지침 점검 →</a><a class="btn ghost" href="#call">안부 전화 사전 신청</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
-</div></div>
-<main>
+</div></div><div id="gip-find"></div>
+<main id="gip-main">
 <section class="s" id="tool"><div class="w">
   <h2>무료 돌봄 가족 점검·치매 가족 지원 찾기</h2>
   <p class="lead">지난 2주를 떠올리며 &quot;예 / 아니오 / 모름&quot;을 고르세요. &quot;아니오·모름&quot;이 많은 영역이 먼저 챙길 곳입니다. 결과는 이 브라우저에만 남습니다.</p>

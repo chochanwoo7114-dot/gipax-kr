@@ -41,22 +41,25 @@ table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;ove
 td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);color:#fff}
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
 footer{background:#0b1f38;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
-.note{font-size:13px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
 @media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}th:nth-child(3),td:nth-child(3){display:none}}
 </style>
+<meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="logo" href="https://www.gipax.kr/sub/" style="display:inline-flex;align-items:center;gap:10px"><img src="/sub/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>GIP 첫 월 이용권<small>지팍스 · 사장님 반복 업무 3종</small></span></a>
 <nav aria-label="이 페이지 메뉴"><a href="#three">3종 소개</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
 </div></header>
-<main>
+<main id="gip-main">
 <div class="hero"><div class="w">
 <span class="tag">2027년 1월 결제 오픈</span>
 <h1>매달 반복되는 세 가지,<br>이제 맡기세요</h1>
 <p>못 받은 전화, 깜빡한 법정 의무, 밀린 영수증. 사장님이 매달 되풀이하는 일을 1개월 이용권으로 덜어 드립니다. 자동 재결제는 없습니다.</p>
 <a class="btn p" href="#free">무료로 먼저 해 보기</a><a class="btn o" href="#price">요금 보기</a>
-</div></div>
+</div></div><div id="gip-find"></div>
 
 <section id="three"><div class="w">
 <h2>3종 이용권</h2><p class="sub">각 상품은 이미 운영 중인 GIP 홈에서 자세히 보실 수 있습니다.</p>
@@ -70,10 +73,10 @@ footer{background:#0b1f38;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{c
 <h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 숫자는 이 기기에서만 계산되고 어디에도 보내지 않습니다.</p>
 <div class="grid">
 <div class="tool"><h3>① 못 받은 전화, 한 달에 얼마일까</h3>
-<label for="mc">하루 못 받는 전화(건)</label><input id="mc" type="number" min="0" value="5">
-<label for="rt">그중 주문·예약이 될 전화 비율(%)</label><input id="rt" type="number" min="0" max="100" value="30">
-<label for="av">한 건 평균 매출(원)</label><input id="av" type="number" min="0" value="20000">
-<label for="dy">한 달 영업일(일)</label><input id="dy" type="number" min="0" max="31" value="25">
+<label for="mc">하루 못 받는 전화(건)</label><input inputmode="decimal" id="mc" type="number" min="0" value="5">
+<label for="rt">그중 주문·예약이 될 전화 비율(%)</label><input inputmode="decimal" id="rt" type="number" min="0" max="100" value="30">
+<label for="av">한 건 평균 매출(원)</label><input inputmode="decimal" id="av" type="number" min="0" value="20000">
+<label for="dy">한 달 영업일(일)</label><input inputmode="decimal" id="dy" type="number" min="0" max="31" value="25">
 <div class="out" id="o1" aria-live="polite"></div>
 <p class="note">대표님이 넣은 숫자로만 계산한 추정입니다. 실제 매출 회복을 약속하지 않습니다.</p></div>
 <div class="tool"><h3>② 우리 회사에 맞는 조합</h3>

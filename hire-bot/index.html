@@ -45,16 +45,19 @@ td a.btn{min-height:38px;padding:6px 12px;font-size:14px;background:var(--ink);c
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:800;cursor:pointer}
 .link{background:#fff;border-left:6px solid var(--ac);border-radius:12px;padding:18px 20px}
 footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{color:#fff}
-.note{font-size:13px;color:var(--mut)}
+.note{font-size:14px;color:var(--mut)}
 @media(max-width:640px){header nav{display:none}.btn.o{margin:8px 0 0}.row{grid-template-columns:1fr}}
 </style>
+<meta property="og:locale" content="ko_KR">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:374px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:442px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
-<body>
+<body><a class="gip-skip" href="#gip-main">본문 바로가기</a>
 <header class="top"><div class="w">
 <a class="logo" href="https://www.gipax.kr/hire-bot/" style="display:inline-flex;align-items:center;gap:10px"><img src="/hire-bot/mark.svg?v=1" alt="" width="46" height="46" style="flex:none;width:46px;height:46px;"><span>채용 1차 응대 봇<small>GIP AI 업무 자동화 · 작은 회사 채용</small></span></a>
 <nav aria-label="이 페이지 메뉴"><a href="#how">하는 일</a><a href="#free">무료 상품</a><a href="#price">요금</a><a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></nav>
 </div></header>
-<main>
+<main id="gip-main">
 <div class="hero"><div class="w">
 <span class="tag">AI 업무 자동화 · 채용</span>
 <h1>지원자 문의 답장,<br>같은 말 반복은 이제 그만</h1>
@@ -71,7 +74,7 @@ footer{background:#0d1629;color:#cfd6e2;padding:28px 0;font-size:14px}footer a{c
 <section id="free"><div class="w">
 <h2>무료 상품 2가지</h2><p class="sub">가입 없이 바로 써 보세요. 입력한 내용은 이 기기에서만 계산되고 어디에도 보내지 않습니다. 처음 보이는 숫자는 예시 값입니다.</p>
 <div class="grid">
-<div class="tool"><h3>① 지원자 문의 자동 답변</h3><p class="note">회사 정보를 넣고 지원자 질문을 고르면 보낼 답변이 만들어집니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="co">회사 이름</label><input id="co" type="text" value="(회사명)"></div><div><label for="job">모집 직무</label><input id="job" type="text" value="매장 관리"></div><div><label for="hr">근무 시간</label><input id="hr" type="text" value="평일 09:00~18:00"></div><div><label for="pay">월 급여(만 원)</label><input id="pay" type="number" min="0" step="10" value="260"></div><div><label for="loc">근무지</label><input id="loc" type="text" value="서울 영등포구"></div><div><label for="iv">면접 가능 일시</label><input id="iv" type="text" value="다음 주 화·목 오후 2~5시"></div></div><label for="qq">지원자 질문</label><select id="qq"><option value="0">근무 시간이 어떻게 되나요?</option><option value="1">급여는 얼마인가요?</option><option value="2">근무지가 어디인가요?</option><option value="3">면접은 언제 보나요?</option><option value="4">서류 결과는 언제 알 수 있나요?</option></select><div class="out" id="o1" aria-live="polite"></div></div><div class="tool"><h3>② 면접 질문 점검</h3><p class="note">준비한 질문을 한 줄에 하나씩 적으면 직무와 관계없는 개인 정보를 묻는 질문을 표시합니다. 아래는 예시입니다.</p><label for="qs">면접 질문</label><textarea id="qs" rows="6">이전 직장에서 맡았던 일을 말씀해 주세요.
+<div class="tool"><h3>① 지원자 문의 자동 답변</h3><p class="note">회사 정보를 넣고 지원자 질문을 고르면 보낼 답변이 만들어집니다. 아래 값은 예시입니다.</p><div class="row"><div><label for="co">회사 이름</label><input id="co" type="text" value="(회사명)"></div><div><label for="job">모집 직무</label><input id="job" type="text" value="매장 관리"></div><div><label for="hr">근무 시간</label><input id="hr" type="text" value="평일 09:00~18:00"></div><div><label for="pay">월 급여(만 원)</label><input inputmode="decimal" id="pay" type="number" min="0" step="10" value="260"></div><div><label for="loc">근무지</label><input id="loc" type="text" value="서울 영등포구"></div><div><label for="iv">면접 가능 일시</label><input id="iv" type="text" value="다음 주 화·목 오후 2~5시"></div></div><label for="qq">지원자 질문</label><select id="qq"><option value="0">근무 시간이 어떻게 되나요?</option><option value="1">급여는 얼마인가요?</option><option value="2">근무지가 어디인가요?</option><option value="3">면접은 언제 보나요?</option><option value="4">서류 결과는 언제 알 수 있나요?</option></select><div class="out" id="o1" aria-live="polite"></div></div><div class="tool"><h3>② 면접 질문 점검</h3><p class="note">준비한 질문을 한 줄에 하나씩 적으면 직무와 관계없는 개인 정보를 묻는 질문을 표시합니다. 아래는 예시입니다.</p><label for="qs">면접 질문</label><textarea id="qs" rows="6">이전 직장에서 맡았던 일을 말씀해 주세요.
 결혼은 하셨나요?
 고향이 어디세요?
 고객 불만을 해결한 경험이 있나요?</textarea><div class="out" id="o2" aria-live="polite"></div></div>

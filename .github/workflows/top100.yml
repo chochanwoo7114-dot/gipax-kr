@@ -1,0 +1,58 @@
+name: 세계 수준 품질 100
+# 매일 새벽 1시 7분(KST): 모든 홈, 앱, 24개국 화면에 빠진 것을 채우고(apply.py), 한 장씩 모두 열어 100가지로 잰다. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '7 16 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: top100
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1}
+      - name: 다른 홈 받기
+        run: for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr; do git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"; done
+      - name: 새로 생긴 화면에 빠진 것 채우기
+        working-directory: gipax-kr
+        run: |
+          python3 ops/top100/apply.py
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A -- . ':!ops'; git diff --cached --quiet || git commit -q -m "품질 100: 새 화면 채우기 $(TZ=Asia/Seoul date '+%F')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*8)); done
+  open:
+    needs: fill
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1, ref: main}
+      - run: for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr stockdojo; do git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"; done
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+      - working-directory: gipax-kr
+        run: python3 ops/top100/q100.py --web --part ${{ matrix.n }}/10
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'part${{ matrix.n }}', path: 'gipax-kr/ops/top100/today/part*.json'}
+  sum:
+    needs: open
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1, ref: main}
+      - uses: actions/download-artifact@v4
+        with: {path: parts, merge-multiple: true}
+      - run: |
+          python3 ops/top100/merge.py parts && rm -rf parts
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add ops/top100/today; git diff --cached --quiet || git commit -q -m "품질 100 결과 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1
