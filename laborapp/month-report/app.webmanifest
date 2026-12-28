@@ -1,0 +1,1 @@
+{"name": "자문사 월간 보고", "short_name": "자문사 월간 보고", "start_url": "/laborapp/month-report/", "scope": "/laborapp/month-report/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#2b2f4a", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

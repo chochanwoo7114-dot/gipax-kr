@@ -1,0 +1,1 @@
+{"name": "증거 목록 만들기", "short_name": "증거 목록 만들기", "start_url": "/laborapp/evidence-list/", "scope": "/laborapp/evidence-list/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#2b2f4a", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

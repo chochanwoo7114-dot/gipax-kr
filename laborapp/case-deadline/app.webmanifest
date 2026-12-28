@@ -1,0 +1,1 @@
+{"name": "사건 기한 계산", "short_name": "사건 기한 계산", "start_url": "/laborapp/case-deadline/", "scope": "/laborapp/case-deadline/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#2b2f4a", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

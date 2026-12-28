@@ -1,0 +1,1 @@
+{"name": "찾아가는 무료 지원 기록", "short_name": "찾아가는 무료 지원 기", "start_url": "/laborapp/free-visit/", "scope": "/laborapp/free-visit/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#2b2f4a", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

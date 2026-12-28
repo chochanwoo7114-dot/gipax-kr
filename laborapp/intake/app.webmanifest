@@ -1,0 +1,1 @@
+{"name": "첫 상담 정리", "short_name": "첫 상담 정리", "start_url": "/laborapp/intake/", "scope": "/laborapp/intake/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#2b2f4a", "lang": "ko", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}

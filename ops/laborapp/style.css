@@ -1,0 +1,4 @@
+/* 노무사 앱: 서류철 색인표. 공통 배치는 /city/style.css */
+body.la{--g:#2b2f4a;--k:#2b2f4a;--y:#ffc36b;--i:#1d2033;--t:#f2f2f8;--l:#bcbfd2;--r:#b0403a}
+.la .sign{border-radius:0;outline:0;border-top:14px solid #e2725b}.la .ap i{width:56px;height:56px;border-radius:0 12px 0 0;background:#e2725b;color:#2a0d07;font-size:1.05rem}.la .ap a{grid-template-columns:56px minmax(0,1fr)}.la #res{border-radius:0}.la #res[data-m=late]{background:var(--y)}.la .bt,.la .ln{border-radius:3px}.la .br img{width:38px;height:38px}
+.la .cap{display:grid;gap:0 40px}.la .cap div{border-top:2px solid var(--k);padding:14px 0 20px}@media(min-width:760px){.la .cap{grid-template-columns:1fr 1fr}}.la .cap b{display:block;font-size:1.15rem}
