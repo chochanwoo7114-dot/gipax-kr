@@ -63,7 +63,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:
 .nxs{display:flex;flex-wrap:wrap;gap:10px}.nx{background:#fff;border:2px solid var(--c2);border-radius:999px;padding:9px 16px;font-weight:800;text-decoration:none}
 .qz .sit{font-size:21px;font-weight:700;background:var(--c3);border-radius:14px;padding:18px;margin:10px 0 14px}
 .qz .ab{display:flex;gap:12px;flex-wrap:wrap}.qz .ab button{font:inherit;font-size:20px;font-weight:900;border:0;border-radius:14px;padding:14px 30px;cursor:pointer;color:#fff}
-.qz .sc{background:var(--red)}.qz .okb{background:var(--ok)}.qz .nx2{background:var(--c1)}
+.qz .sc{background:var(--red)}.qz .okb{background:var(--ok)}.qz .nx2{background:var(--c1)}.nx2{min-height:40px!important}
 .qz .res{margin-top:14px;padding:14px 16px;border-radius:12px;font-size:18px}.qz .res.good{background:#DCFCE7}.qz .res.bad{background:#FEE2E2}
 .qz .pg{font-weight:800;color:var(--sub)}
 .st{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line);font-size:18px;cursor:pointer}.st input{width:26px;height:26px;accent-color:var(--c1)}
@@ -193,7 +193,7 @@ function ac(){var rows=$('acRows').value.split('\n').map(split).filter(function(
  rows.forEach(function(c){var f=num(c[2])||0;h+='<tr><td style="padding:6px;border-bottom:1px solid #eee">'+esc(c[0])+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:center">'+esc(c[1]||'')+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right">'+won(f)+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right">'+won(et)+'</td><td style="padding:6px;border-bottom:1px solid #eee;text-align:right"><b>'+won(f+et)+'</b></td></tr>'});
  h+='</table>'+(etc.length?'<p class="note" style="margin-top:8px">기타경비 내역: '+etc.map(function(c){return esc(c[0])+' '+won(num(c[1]))}).join(' · ')+'</p>':'')+'<p class="note" style="margin-top:6px">위 금액 외에 다른 비용을 받지 않습니다.</p></div>';
  $('acOut').innerHTML=h;try{track('academysheet')}catch(e){}}
-$('acGo').onclick=ac;$('acPrint').onclick=function(){if(!$('acSheet'))ac();var w=window.open('','_blank');if(!w){window.print();return}w.document.write('<html><head><meta charset="utf-8"><title>교습비 게시표</title></head><body style="font-family:sans-serif;padding:24px">'+$('acSheet').outerHTML+'</body></html>');w.document.close();w.focus();w.print()};
+$('acGo').onclick=ac;$('acPrint').onclick=function(){if(!$('acSheet'))ac();var w=window.open('','_blank');if(!w){window.print();return}w.document.title='교습비 게시표';w.document.body.style.cssText='font-family:sans-serif;padding:24px';w.document.body.innerHTML=$('acSheet').outerHTML;w.focus();w.print()};
 /* 보조금 정산 */
 var GD='일자,비목,거래처,금액,증빙,결제수단,대상자\n2027-03-02,운영비,문구상사,120000,세금계산서,전용카드,\n2027-03-02,운영비,문구상사,120000,세금계산서,전용카드,\n2027-03-06,운영비,식당A,85000,영수증,현금,\n2027-03-10,인건비,,1500000,급여대장,계좌이체,K\n2027-03-25,인건비,,1500000,급여대장,계좌이체,K\n2027-03-12,홍보비,인쇄소,300000,,전용카드,\n2027-03-13,운영비,전자상가,450000,세금계산서,전용카드,\n2027-03-13,운영비,전자상가,480000,세금계산서,전용카드,';
 function gs(){var t=table($('gsText').value,['일자','비목','금액']);if(t.err){$('gsSum').textContent=t.err;$('gsOut').innerHTML='';return}
