@@ -87,7 +87,7 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
   </section>
 </main>
 <footer><div class="wrap" id="biz"></div></footer>
-<script src="../products.js?v=1227r"></script>
+<script src="../products.js?v=1228n"></script>
 <script>document.write('<script src="../release.js?t='+Math.floor(Date.now()/6e5)+'"><\/script>')</script>
 <script src="https://js.tosspayments.com/v2/standard"></script>
 <script>
@@ -112,7 +112,7 @@ function route(){var h=(location.hash||'#list').slice(1);if((h==='order')&&!tota
 window.addEventListener('hashchange',route);
 document.getElementById('toOrder').onclick=function(){if(total())location.hash='#login'};
 document.getElementById('guest').onclick=function(){location.hash=total()?'#order':'#list'};
-document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고 '+(S.mailOrderNo?esc(S.mailOrderNo):'진행 중')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="#refund">환불 규정</a>';
+document.getElementById('biz').innerHTML='<b>'+esc(S.name)+'</b> · 대표 '+esc(S.ceo)+' · 사업자등록번호 '+esc(S.bizNo)+'<br>사업장 주소 '+esc(S.address)+' · 통신판매업 신고번호 '+(S.mailOrderNo?esc(S.mailOrderNo):'진행 중')+'<br>고객센터 '+esc(S.tel)+' · '+esc(S.email)+' · <a href="../#terms">이용약관</a> · <a href="#refund">환불 규정</a>';
 document.getElementById('rfcs').textContent=S.tel+' · '+S.email;
 // 결제창 키: products.js 의 clientKey(실제) 또는 testKey(토스 심사용 시험)
 var ck=P.clientKey||P.testKey||'';if(!ck){var pb=document.getElementById('payBtn');pb.disabled=true;pb.textContent='결제 준비 중'}if(/^test_/.test(ck))document.getElementById('testnote').hidden=false;

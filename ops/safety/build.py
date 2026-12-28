@@ -253,7 +253,7 @@ H=f'''<!doctype html>
 </div></section>
 </main>
 <footer class="ft"><div class="w">
-<b>안전도움</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고 준비 중<br>
+<b>안전도움</b> · GIP(Global Invest Partner) 패밀리 · 운영 지팍스(GIPAX) · 대표 조광진 · 사업자등록번호 882-01-04477 · 통신판매업 신고번호 제2026-서울강남-07366호<br>
 상담 02-783-3114 · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><br>
 안전도움은 안전관리전문기관이나 법률사무소가 아닙니다. 화면의 진단과 서식은 일반 안내용이며, 실제 법 적용과 의무 이행은 고용노동부·안전보건공단 기준과 전문가 확인이 필요합니다.
 </div></footer>
