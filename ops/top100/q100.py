@@ -198,6 +198,6 @@ def main():
         else:print('%3d %-22s 잰 화면 없음'%(n,nm[:22]))
     tot=sum(x['seen'] for x in ST.values());ok=sum(x['ok'] for x in ST.values());full=sum(1 for x in ST.values() if x['seen'] and x['ok']==x['seen'])
     print('화면 %d장, 잰 것 %d번 가운데 통과 %d번(%.2f%%), 모든 화면이 통과한 항목 %d/%d'%(len(rows),tot,ok,100*ok/max(tot,1),full,sum(1 for x in ST.values() if x['seen'])))
-    json.dump(dict(at=datetime.datetime.now(KST).strftime('%Y-%m-%d %H:%M'),pages=len(rows),web=web,part='/'.join(part),pass_items=full,seen=tot,ok=ok,items=list(ST.values())),open(HERE+'/today/'+('result.json' if part[1]=='1' else f'part{part[0]}.json'),'w',encoding='utf8'),ensure_ascii=False,indent=0)
+    json.dump(dict(at=datetime.datetime.now(KST).strftime('%Y-%m-%d %H:%M'),pages=len(rows),web=web,part='/'.join(part),pass_items=full,seen=tot,ok=ok,items=list(ST.values())),open(HERE+'/today/'+('only.json' if '--only' in sys.argv else 'result.json' if part[1]=='1' else f'part{part[0]}.json'),'w',encoding='utf8'),ensure_ascii=False,indent=0)
     json.dump({u:{str(k):w.get(k,'') for k,v in o.items() if not v} for u,o,w,_ in rows},open('/tmp/q100_rows%s.json'%part[0],'w'),ensure_ascii=False)
 if __name__=='__main__':sys.path.insert(0,HERE);main()
