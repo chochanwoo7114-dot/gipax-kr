@@ -23,6 +23,7 @@ def page(path,t,d,body,js=''):
 <main id="main">{body}</main>
 <footer><div class="w"><p>물음길은 일반 안내입니다. 변호사나 세무사가 아니며, 사건을 대신하거나 특정 사무실을 추천하지 않습니다. 기한 옆에 근거 법 조문을 적었습니다. 법은 바뀔 수 있고 예외가 있으니 내 사정에 맞는지는 전문가에게 확인하세요.</p><p><a href="https://www.law.go.kr/" target="_blank" rel="noopener">국가법령정보센터</a><a href="https://www.easylaw.go.kr/" target="_blank" rel="noopener">찾기쉬운 생활법령</a><a href="/hellawyer/">내용증명, 고소장 서식</a><a href="/tax/">세무도움</a></p><p>운영 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477. 통신판매업 신고번호 제2026-서울강남-07366호.</p><p><a href="tel:027833114">02-783-3114</a><a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><a href="/#privacy">개인정보처리방침</a><a href="/#terms">이용약관</a><a href="/homes/">GIP 슈퍼 홈</a></p></div></footer>
 <script src="/mureum/a.js?v=1" defer></script>{js}<script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
+    if not path:s=s.replace('<script src="https://baroapp.kr/shared/gip-bug.js','<script src="/lib/askai.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js',1)
     open(f'{O}/{path}index.html','w',encoding='utf8').write(s)
 # 같이 사는 사람이 볼 수 있는 일은 확인 표시를 기기에 남기지 않는다
 def SV(c,x):return '' if c['i'] in('violence','sexual','stalk','divorce') else f' data-chk="{c["i"]}{x}"'

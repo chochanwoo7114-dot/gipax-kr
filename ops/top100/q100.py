@@ -34,12 +34,12 @@ def loc(u,base=None):
         root=REPO[n]
     b=root+a
     return next((q for q in((b if b.endswith('/') else b+'/')+'index.html',b,b+'.html') if os.path.isfile(q)),'')
-def pages():
+def pages():   # bugcatch-offline.html 은 상품에 넣어 드리는 내려받기 파일이라 홈으로 재지 않고 사이트맵에도 넣지 않는다
     for r,root in REPO.items():
         for d,ds,fs in os.walk(root):
             ds[:]=sorted(x for x in ds if x not in SKIPDIR and not x.startswith('.'))
             for f in sorted(fs):
-                if not f.endswith('.html') or re.match(r'(google|naver)[0-9a-f]+\.html|404\.html|renew',f):continue
+                if not f.endswith('.html') or re.match(r'(google|naver)[0-9a-f]+\.html|404\.html|renew|bugcatch-offline\.html',f):continue
                 q=d+'/'+f;s=open(q,encoding='utf8',errors='replace').read()
                 if 'http-equiv="refresh"' in s or '<title' not in s[:20000]:continue
                 yield r,q,s
