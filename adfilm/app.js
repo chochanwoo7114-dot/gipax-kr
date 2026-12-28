@@ -50,5 +50,5 @@ const M=[['먼저 물어 오신 분께',`안녕하세요, ${V('o1')}입니다. �
 $('ms').replaceChildren(...M.map(([a,b])=>{const w=document.createElement('div'),p=el('p',b),c=el('button','복사');p.className='ms';c.type='button';c.className='b o';c.style.marginBottom='22px';c.onclick=()=>copy(b,c);const h=el('h4',a);h.style.margin='0 0 6px';w.append(h,p,c);return w}))}
 async function copy(t,b){const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='복사했습니다'}catch(_){b.textContent='글을 끌어서 복사해 주세요'}setTimeout(()=>b.textContent=o,1800)}
 for(let i=1;i<10;i++)$('o'+i).addEventListener('input',doc);$('dcp').onclick=()=>copy($('dc').innerText,$('dcp'));$('dpr').onclick=()=>{document.body.classList.add('pr');print()};addEventListener('afterprint',()=>document.body.classList.remove('pr'));
-langs();put();size();mark();doc();t0=performance.now();loop();document.fonts&&document.fonts.load('900 60px "Black Han Sans"','가').then(dirty).catch(()=>{});
+langs();put();size();mark();doc();t0=performance.now();loop();document.fonts&&document.fonts.addEventListener('loadingdone',dirty);document.fonts&&document.fonts.load('400 60px "Black Han Sans"','가').then(dirty).catch(()=>{});
 })();
