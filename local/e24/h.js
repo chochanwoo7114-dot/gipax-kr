@@ -1,0 +1,3 @@
+(function(){var D=document,def=Z.langs[0][0],K='gip-local-apps-'+Z.c,l=(location.search.match(/[?&]l=(\w+)/)||[])[1];try{l=l||localStorage.getItem(K)}catch(e){}if(!X24[l])l=def;
+function s(x){D.documentElement.lang=Z.hl[x];D.documentElement.dir=x=='ar'?'rtl':'ltr';D.querySelectorAll('[data-t]').forEach(function(e){e.textContent=X24[x][e.dataset.t]});D.querySelectorAll('.lg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==x)});D.querySelectorAll('.al a').forEach(function(a){a.href=a.pathname+(x!=def?'?l='+x:'')});try{localStorage.setItem(K,x)}catch(e){}}
+D.querySelectorAll('.lg button').forEach(function(b){b.onclick=function(){s(b.dataset.l)}});s(l)})();

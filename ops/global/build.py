@@ -10,7 +10,7 @@ C=[('jp','일본','日本','ja',[]),('vn','베트남','Việt Nam','vi',[]),('id
 LN={'ko':'한국어','en':'English','ja':'日本語','zh-Hans':'简体中文','zh-Hant':'繁體中文','hi':'हिन्दी','de':'Deutsch','fr':'Français','it':'Italiano','es':'Español','pt':'Português','vi':'Tiếng Việt','id':'Bahasa Indonesia','th':'ไทย','ar':'العربية'}
 FT={'ja':'Noto+Sans+JP','zh-Hans':'Noto+Sans+SC','zh-Hant':'Noto+Sans+TC','ko':'Noto+Sans+KR','hi':'Noto+Sans+Devanagari','th':'Noto+Sans+Thai','ar':'Noto+Sans+Arabic'}
 WD={'en':'/en/','zh-Hans':'/zh/','ko':'/app/','zh-Hant':'/world/zh-hant/'}
-KP=['창구','서류','예약과 일정','돈','안전','알림과 언어'];LOC={'us','cn','jp','in','id'}
+KP=['창구','서류','예약과 일정','돈','안전','알림과 언어'];LOC=set('us cn jp in id vn th sg tw hk au gb de fr it es ch ca br mx ae sa za'.split())
 W=json.load(open(O+'price.json'))
 def rate(c):
     """나라 c 의 값. co[c] = {k:기준값의 몇 %, pk:[5개], y2, app:[2개]} 가운데 있는 것만 바꾼다"""
