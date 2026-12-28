@@ -9,11 +9,14 @@ for f,g in(('g','세계 100대'),('k','한국 100대'),('u','유니콘 100대'))
     for i,l in enumerate(open(H+f'/{f}.txt',encoding='utf8').read().strip().split('\n'),1):
         a,b,c,d,e=l.split('|');assert e in M,l;O.append(dict(n=len(O)+1,group=g,rank=i,name=a,lead=b,strength=c,apply=d,area=e))
 assert len(O)==300
+# 300 뒤에 더하는 사례: 기사와 공개 자료로 확인한 회사만 c.txt 에 적는다
+for i,l in enumerate(open(H+'/c.txt',encoding='utf8').read().strip().split('\n'),1):
+    a,b,c,d,e=l.split('|');assert e in M,l;O.append(dict(n=len(O)+1,group='더한 사례',rank=i,name=a,lead=b,strength=c,apply=d,area=e))
 if '--pick' in sys.argv:
     k=sys.argv[sys.argv.index('--pick')+1]
     for x in O:
         if x['area'] in k:print(x['name'],'|',x['strength'],'→',x['apply'])
     sys.exit()
 json.dump(O,open(H+'/strengths.json','w',encoding='utf8'),ensure_ascii=False,indent=0);c=collections.Counter(x['area'] for x in O)
-T=['# 강점 300','','새 홈, 앱, 상품을 만들 때 갈래마다 하나 이상을 고르고 어떻게 넣었는지 한 줄로 적는다.','','| 갈래 | 강점 수 | 우리 시스템에 있는 것 | 지금 |','|---|---|---|---|']+[f'| {v[0]} ({k}) | {c[k]} | {v[1]} | {v[2]} |' for k,v in M.items()]+['','| 번호 | 묶음 | 회사 | 이끈 사람 | 강점 | 우리에게 적용 | 갈래 |','|---|---|---|---|---|---|---|']+[f"| {x['n']} | {x['group']} {x['rank']} | {x['name']} | {x['lead']} | {x['strength']} | {x['apply']} | {M[x['area']][0]} |" for x in O]
+T=['# 강점 300','','새 홈, 앱, 상품을 만들 때 갈래마다 하나 이상을 고르고 어떻게 넣었는지 한 줄로 적는다.','','따라 하지 않는 것: 외로움이나 불안을 이용해 결제하게 하는 설계, 연애 상대인 척하는 챗봇, 쓴 돈을 숨기는 충전. AI가 답하는 화면은 AI라고 먼저 알린다.','','| 갈래 | 강점 수 | 우리 시스템에 있는 것 | 지금 |','|---|---|---|---|']+[f'| {v[0]} ({k}) | {c[k]} | {v[1]} | {v[2]} |' for k,v in M.items()]+['','| 번호 | 묶음 | 회사 | 이끈 사람 | 강점 | 우리에게 적용 | 갈래 |','|---|---|---|---|---|---|---|']+[f"| {x['n']} | {x['group']} {x['rank']} | {x['name']} | {x['lead']} | {x['strength']} | {x['apply']} | {M[x['area']][0]} |" for x in O]
 open(H+'/STRENGTHS.md','w',encoding='utf8').write('\n'.join(T)+'\n');json.dump(M,open(H+'/areas.json','w',encoding='utf8'),ensure_ascii=False);print(c)
