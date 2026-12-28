@@ -12,6 +12,9 @@ assert len(O)==300
 # 300 뒤에 더하는 사례: 기사와 공개 자료로 확인한 회사만 c.txt 에 적는다
 for i,l in enumerate(open(H+'/c.txt',encoding='utf8').read().strip().split('\n'),1):
     a,b,c,d,e=l.split('|');assert e in M,l;O.append(dict(n=len(O)+1,group='더한 사례',rank=i,name=a,lead=b,strength=c,apply=d,area=e))
+# 우리 구조와 닮은 기업 40곳의 강점 160(2026-12-29). 원본은 ops/sector/peers.txt
+for i,l in enumerate(open(H+'/p.txt',encoding='utf8').read().strip().split('\n'),1):
+    a,b,c,d,e=l.split('|');assert e in M,l;O.append(dict(n=len(O)+1,group='닮은 기업',rank=i,name=a,lead=b,strength=c,apply=d,area=e))
 if '--pick' in sys.argv:
     k=sys.argv[sys.argv.index('--pick')+1]
     for x in O:

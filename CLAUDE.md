@@ -32,3 +32,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 2. `python3 gipax-kr/ops/top100/q100.py --web --only 내가_만든_주소` (100가지로 재기)
 를 돌리고, 틀린 항목을 고친 뒤 올린다. 기준은 `ops/top100/items.json`, 상품은 `ops/top100/REVENUE.md` 를 따른다. 기준을 느슨하게 해서 통과시키지 않는다.
 새 홈, 앱, 상품을 기획할 때는 강점 300(`gipax-kr/ops/s300/STRENGTHS.md`)의 열두 갈래에서 하나씩 골라 넣는다: `python3 gipax-kr/ops/s300/build.py --pick S`
+
+## 상품과 홍보는 섹터로 (2026-12-29 대표 지시)
+새 상품은 `ops/ladder/RULES.md` 여덟 가지를 채운 뒤 만들고 `python3 ops/ladder/build.py` 를 돌린다. 새 홈은 먼저 `ops/sector/SECTORS.md` 에서 어느 대표 홈 안에 넣을지 정한다. 홍보 글은 `python3 ops/sector/build.py --today` 가 알려 주는 섹터의 대표 홈 하나로 모은다. 닮은 기업 40곳의 강점 160은 `ops/sector/PEERS.md`.
