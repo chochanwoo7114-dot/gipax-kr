@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 O=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../city')
 with sync_playwright() as p:
     b=p.chromium.launch();a=b.new_page()
-    for f in sorted(glob.glob(O+'/[rg]/*/icon.svg')):
+    for f in sorted(glob.glob(O+'/[rgn]/*/icon.svg')):
         s=open(f).read()
         for z in(192,512):
             a.set_viewport_size(dict(width=z,height=z));a.set_content(f'<style>body{{margin:0}}svg{{display:block;width:{z}px;height:{z}px}}</style>'+s);a.screenshot(path=f'{os.path.dirname(f)}/icon-{z}.png')

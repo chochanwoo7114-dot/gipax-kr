@@ -63,19 +63,22 @@ def buy(c=None):
 <h3 class="hd">더 넣고 싶다면</h3><table class="st"><tbody><tr><th scope="row">말하는 홈페이지 키트</th><td>기본에 우리 지역 전용 보이스 봇과 단독 도메인 연결을 더합니다</td><td class="n"><b>14,000,000원</b><br>부가세 별도</td></tr><tr><th scope="row">모두 담은 홈페이지 키트</th><td>말하는 키트에 우리 지역 앱 2개, 1년 관리, 직원 교육을 더합니다</td><td class="n"><b>18,000,000원</b><br>부가세 별도</td></tr></tbody></table><div class="bs"><a class="ln" href="/city/kit/">키트와 옵션 값 모두 보기</a><a class="ln" href="/city/kit/#menu">누리집에 메뉴 붙이기</a><a class="ln" href="/libapp/">도서관 앱 100</a></div>
 <h3 class="hd">서식과 앱을 1년 쓰는 묶음</h3><table class="st"><thead><tr><th>묶음</th><th>들어가는 것</th><th class="n">1년 이용료 (부가세 별도)</th></tr></thead><tbody>{''.join(f'<tr><th scope="row">{a}</th><td>생활 서식과 안내 {a.split()[-1]} + 주민 앱 100개(무료) + 부서 앱 {b//2}개{" + 우리 지역 맞춤 앱 10개" if b==200 else ""}</td><td class="n"><b>{F(p)}원</b></td></tr>' for a,p,b in PK)}</tbody></table>'''
 import collections
-PICK={};cnt=collections.Counter()
+PICK={c['i']:pick(c) for c in C};cnt=collections.Counter()
+exec(open(H+'/pick100.py').read())
+exec(open(H+'/sec100.py').read())
 for c in C:
-    P_=PICK[c['i']]=pick(c);cnt.update(i for i,_ in P_);u=f'/city/{c["i"]}/';U.append(u);n=nm(c)
-    fact=[f'인구 {F(c["pop"])}명 (2025년 10월)' if c['pop'] else '',f'면적 {F(c["km"])}㎢' if c['km'] else '','인구감소지역' if c['dec'] else '','바다를 낀 곳' if c['sea'] else ''];fact=', '.join(x for x in fact if x)
+    P_=PICK[c['i']];cnt.update(i for i,_ in P_);u=f'/city/{c["i"]}/';U.append(u);n=nm(c)
+    fact=[f'인구 {F(AGE[str(c["i"])][0])}명 (2026년 11월)',f'면적 {F(c["km"])}㎢' if c['km'] else '','인구감소지역' if c['dec'] else '','바다를 낀 곳' if c['sea'] else ''];fact=', '.join(x for x in fact if x)
     why=''.join(f'<li class="{A[i]["s"]}">{ic(A[i]["g"])}<div><a href="/city/{A[i]["s"]}/{i}/{E(q(c,i))}">{E(A[i]["n"])}</a><p>{E(y)}</p></div></li>' for i,y in P_)
     near=[x for x in C if x['p']==c['p'] and x is not c][:40]
     put(f'{c["i"]}/index.html',head(f'{fl(c)} 주민 앱과 서식 | 우리 동네 앱',f'{n}에 먼저 필요한 앱 10개, 민원 글과 서식을 무료로 씁니다. 민간 안내입니다.',u)+f'''<body>{NAV}<main><div class="w"><div class="sign"><h1>{E(n)}에 먼저 필요한<br>앱 열 가지</h1><p>{E(fact or c['p']+' 전체를 위한 화면입니다.')}</p></div><p class="nt">{E(n)} 공식 누리집이 아닙니다. 지팍스(GIPAX)가 만든 민간 안내입니다.</p>
 <section><h2>우리 지역 맞춤 앱 10</h2><p>인구, 면적, 바다, 인구감소지역 여부로 골랐습니다. 열면 받는 곳에 "{E(c['to'])}"이 들어갑니다. 초록은 주민용, 파랑은 부서용입니다.</p><ul class="why">{why}</ul></section></div>
+{sec100(c)}
 <section class="tint" id="minwon"><div class="w"><h2>민원 종합 서비스</h2><p>어디에 말할지 찾고, 글을 쓰고, 답변 날짜를 세고, 거부되면 이의까지 이어집니다.</p><ul class="ap">{''.join(li(A[i],f'?c={c["i"]}') for i in MW)}</ul></div></section>
-<section><div class="w"><h2>주민 전용 서식과 양식</h2><p>빈칸을 채우면 글이 완성됩니다. 가입하지 않고 무료로 씁니다.</p><ul class="chips">{''.join(f'<li><a href="/forms/write/{i}/">{E(x)}</a></li>' for i,x in WR)}</ul><p style="margin-top:18px"><a href="/forms/">양식 백화점 610종</a> &nbsp; <a href="/library/">GIP 자료실</a> &nbsp; <a href="/teum/">생활 안내 1,000가지</a></p><h3 class="hd">더 많은 앱</h3><ul class="chips"><li><a href="/city/r/">주민 앱 100개</a></li><li><a href="/city/g/">부서 앱 100개</a></li></ul></div></section>
+<section><div class="w"><h2>주민 전용 서식과 양식</h2><p>빈칸을 채우면 글이 완성됩니다. 가입하지 않고 무료로 씁니다.</p><ul class="chips">{''.join(f'<li><a href="/forms/write/{i}/">{E(x)}</a></li>' for i,x in WR)}</ul><p style="margin-top:18px"><a href="/forms/">양식 백화점 610종</a> &nbsp; <a href="/library/">GIP 자료실</a> &nbsp; <a href="/teum/">생활 안내 1,000가지</a></p><h3 class="hd">더 많은 앱</h3><ul class="chips"><li><a href="/city/r/">주민 앱 100개</a></li><li><a href="/city/g/">부서 앱 100개</a></li><li><a href="/city/n/">새 앱 12개</a></li></ul></div></section>
 <section class="tint" id="buy"><div class="w">{buy(c)}</div></section>
 <section><div class="w"><h2>{E(c['p'])}의 다른 곳</h2><ul class="chips">{''.join(f'<li><a href="/city/{x["i"]}/">{E(nm(x))}</a></li>' for x in near) or '<li><a href="/city/#local">다른 지역 고르기</a></li>'}</ul></div></section></main>{FOOT}<script>try{{localStorage.setItem('gip-city','{c["i"]}')}}catch(e){{}}</script>{BOT}</body></html>''')
-json.dump({c['i']:dict(c,pick=PICK[c['i']]) for c in C},open(H+'/picks.json','w'),ensure_ascii=False)
+json.dump({c['i']:dict(c,pick=PICK[c['i']],p100=dict(l=P100[c['i']]['l'],f=P100[c['i']]['f'],own=P100[c['i']]['own'],up=P100[c['i']]['up'],g=[[y,[x[0] for x in l]] for y,l in groups(c)[1].items()],com=[x[0] for x in groups(c)[2]])) for c in C},open(H+'/picks.json','w'),ensure_ascii=False)
 reg=collections.OrderedDict()
 for c in C: reg.setdefault(c['p'],[]).append(c)
 U.append('/city/')
