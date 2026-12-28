@@ -2,7 +2,7 @@
  "ver": "2026.12.24",
  "items": {
   "STOCK-TENK": {
-   "name": "재고 무료 등록 상세판",
+   "name": "안 팔린 재고 처분 순서 맞춤 점검표",
    "group": "stock",
    "bytes": 15366,
    "sha256": "f3115e187d03a151dfdbf24fc40706ef5e57d9861dc0f3809a85ffa3fbea7070"
@@ -68,7 +68,7 @@
    "sha256": "5069b53b81c4093e50e2f06a41cda611a5b83bec6ab4cce358371458ffdeee1c"
   },
   "TOGETHER-TENK": {
-   "name": "공동구매 효과 미리보기 상세판",
+   "name": "함께 사면 줄어드는 돈 맞춤 계산서",
    "group": "together",
    "bytes": 15533,
    "sha256": "ea4ff25a721e053ed668c1b70f2ce2afcc78667b7c0203c69d0f1f5c58397d3e"
@@ -134,7 +134,7 @@
    "sha256": "52968b0c61b07bcc982f0a308a3660fc9541e32c85a83b9b540256fdd3941e00"
   },
   "HALFDAY-TENK": {
-   "name": "필요 분야 무료 상담 상세판",
+   "name": "먼저 필요한 전문가 분야 맞춤 점검표",
    "group": "halfday",
    "bytes": 15404,
    "sha256": "76b0f1bd0beafa4a49bc0368e0c803549844cdc80675bac0eeb341c91745c751"
@@ -200,7 +200,7 @@
    "sha256": "50daa0c0347fed125f41dfe012c38ae8440f291f62006f1a236195e2b41a43ff"
   },
   "EXPORT-TENK": {
-   "name": "정부 수출 지원 길잡이 상세판",
+   "name": "받을 수 있는 수출 지원 맞춤 안내서",
    "group": "export",
    "bytes": 15379,
    "sha256": "64c373b2c663fa11b849af697e4b70de5ae677b0f46e11f29bd3a6b9300ed5a1"
@@ -266,7 +266,7 @@
    "sha256": "9110deb88bafe72421fca825055aa9baa0884f7a16d63a3aaa0f41743ccfa91a"
   },
   "REVIEW-TENK": {
-   "name": "리뷰 이벤트 법 기준 점검 상세판",
+   "name": "리뷰 이벤트 법 기준 맞춤 점검표",
    "group": "review",
    "bytes": 15387,
    "sha256": "292685fd449300036552ae315d15b37beb451c848aa87ff07329473147736c1b"
@@ -332,7 +332,7 @@
    "sha256": "c3d84eb61c0caca9c37b8082583adfa72623b06495ba7da8ce0f22ad085eb42e"
   },
   "FIRSTSUB-TENK": {
-   "name": "우리 회사 의무 달력 진단 상세판",
+   "name": "우리 회사 의무 달력 맞춤 정리본",
    "group": "firstsub",
    "bytes": 15484,
    "sha256": "d34a0fc54eb5111305a16f6e2685fce6f97ace2ce47df1984bed7e6915a95a34"
@@ -380,7 +380,7 @@
    "sha256": "417ebcaca35a5f5086079b6ad0ebc3f9781531ae218606251dab4d101d818a97"
   },
   "IEUM-TENK": {
-   "name": "승계 꿀팁 20 · 절세 10 · 사례별 100가지 안내 상세판",
+   "name": "회사 물려주기 첫 준비 맞춤 점검표",
    "group": "ieum",
    "bytes": 15527,
    "sha256": "062ee3e4ad9368af45311a4c0b2886c2d0e80a85b6c3eb23398751c1cce7674f"
@@ -446,7 +446,7 @@
    "sha256": "c43340dbc628856cc380e65568a9a2a97c35063f1ef029f912f9899ead348c49"
   },
   "CEOCLASS-TENK": {
-   "name": "수업 목록 둘러보기 상세판",
+   "name": "나에게 맞는 수업 순서 맞춤 안내서",
    "group": "ceoclass",
    "bytes": 15328,
    "sha256": "11b53b713a20ac3f23d645dae1c4f4dc656bc95d42dd6ad9bbaf6d813d9852ee"
@@ -512,7 +512,7 @@
    "sha256": "2eb6da2e982e0e1732fba4a5ab83fea147b25fcf51b7512a2df39e43644ad227"
   },
   "MARGIN-TENK": {
-   "name": "남는장사 1만 원 맞춤 점검표",
+   "name": "남는 값 다시 셈하기 맞춤 점검표",
    "group": "margin",
    "bytes": 15108,
    "sha256": "3b9e747820889d5ac51e45fc13ff0eb76b08c674e021bd04c4244b96e3435528"
@@ -530,7 +530,7 @@
    "sha256": "6ee125b9d06458b79932ee871e65c6555f7e3ddbec7c94abb89f1f8c969f4402"
   },
   "CEO-TENK": {
-   "name": "CEO 고민 해결 센터 1만 원 맞춤 점검표",
+   "name": "대표 고민 우선순위 맞춤 점검표",
    "group": "ceo",
    "bytes": 15225,
    "sha256": "8e134278f67a063efbfac360b34a919f77b83312dd19176c298623e2a7cd8519"
@@ -554,7 +554,7 @@
    "sha256": "73212c129b368f1588e039593df5b4ee41fc1c9f9693e6561c32341a732114cb"
   },
   "LAW-TENK": {
-   "name": "헬로법 Hello Law 1만 원 맞춤 점검표",
+   "name": "필요한 법률 서식 고르기 맞춤 점검표",
    "group": "law",
    "bytes": 15000,
    "sha256": "fce6aaf2f62c3811a334d10f37d3edb9593955d114a8c2915cbd95d903762bfa"
@@ -644,7 +644,7 @@
    "sha256": "0840b418756014cb4a223b16bddec7cc75e43f37ec1dcab776582f65ad52661f"
   },
   "CASH-TENK": {
-   "name": "13주 자금표 CASH13 1만 원 맞춤 점검표",
+   "name": "우리 회사 돈 마르는 주 맞춤 점검표",
    "group": "cash",
    "bytes": 14928,
    "sha256": "016392e3bbb93c8f3b818139fb14d42d3972723a1f286843fbc27833c2f82850"
@@ -668,7 +668,7 @@
    "sha256": "f4516f1d8d7f40d604bde7a21e4c68fa27376dc37cd0257a8df50530efea36bb"
   },
   "REFI-TENK": {
-   "name": "금리 갈아타기 도움 REFI CHECK 1만 원 맞춤 점검표",
+   "name": "대출 갈아타기 손익 맞춤 점검표",
    "group": "refi",
    "bytes": 15035,
    "sha256": "09c38bf97721b69682b13a3dee7afa5f86b6ac0f6f60242696f8c4f222593be9"
@@ -692,7 +692,7 @@
    "sha256": "a14f1f629563b13caf2cd52168515573199f665267914215a8126b1631f95805"
   },
   "BIZCREDIT-TENK": {
-   "name": "사업자 신용 키우기 CREDIT UP 1만 원 맞춤 점검표",
+   "name": "신용 점수 깎는 습관 맞춤 점검표",
    "group": "bizcredit",
    "bytes": 15065,
    "sha256": "320090e7bbd45ba0c454b28fb0666747f7c5e7ed6e3c60ac7584b1819acc85cc"
@@ -716,7 +716,7 @@
    "sha256": "665a32a05d3281a65f648d703bea6d78e2760342647ede09e38f7707fd871274"
   },
   "RBF-TENK": {
-   "name": "매출 연동 자금 REVENUE LINK 1만 원 맞춤 점검표",
+   "name": "매출로 갚는 자금 비용 맞춤 점검표",
    "group": "rbf",
    "bytes": 15099,
    "sha256": "43071dbe9226e5a3aaef489c883228a78039fcac468ad9c9d15be35d51066e98"
@@ -740,7 +740,7 @@
    "sha256": "ad529b7b4ab7434dda3709a333a3b69ddb1aaaf178dd0ec6af16d673c86c3de4"
   },
   "BAEUM-TENK": {
-   "name": "시니어 배움터 SENIOR CLASS 1만 원 맞춤 점검표",
+   "name": "나에게 맞는 배움 순서 맞춤 안내서",
    "group": "baeum",
    "bytes": 15002,
    "sha256": "5dd823027357850c563406fdd0ec264c19b6efcc554ce2e7582643ea3a944f6e"
@@ -764,7 +764,7 @@
    "sha256": "056415c81e8f117178cc04215fbf55f5e0daa4a1839e503fd302b0e6a1d79621"
   },
   "CDOUTCOME-TENK": {
-   "name": "AI 전화상담원 GIP CALL DESK 1만 원 맞춤 점검표",
+   "name": "놓친 전화 줄이기 맞춤 점검표",
    "group": "cdoutcome",
    "bytes": 15203,
    "sha256": "264991cfcd06b1fe14d07c361ff9db6498f50b206c09494d0f1c3a905ac97523"
@@ -788,7 +788,7 @@
    "sha256": "5a781604d295c498324d5645b1c91005d7c43a3f647a2efee95bbc05c73afe92"
   },
   "DFAMILY-TENK": {
-   "name": "돌봄 가족 지원 1만 원 맞춤 점검표",
+   "name": "치매 가족 신청 순서 맞춤 점검표",
    "group": "dfamily",
    "bytes": 15077,
    "sha256": "3cdd87b515006ee79448f2ff25ac0ba8584117c4a36e23efc5c23121cfc9a3ed"
@@ -812,7 +812,7 @@
    "sha256": "ab21d7d86b27cfc1b9278638f2483cf0ddf1cf99d6eb2a21b1d2ec2d527f0d0d"
   },
   "CARER-TENK": {
-   "name": "돌봄 가족 지원 CARE FAMILY 1만 원 맞춤 점검표",
+   "name": "받을 수 있는 돌봄 제도 맞춤 점검표",
    "group": "carer",
    "bytes": 14939,
    "sha256": "b8647922d85f3c513a8f69e47468f6b479d504bccf5960fcc8f0e67b748808c1"
@@ -836,7 +836,7 @@
    "sha256": "cbf78a5e77275e434126275febdb14ef0e37e3d67bdea0659f8ab57b0645214c"
   },
   "DONGHAENG-TENK": {
-   "name": "부모님 안심 1만 원 맞춤 점검표",
+   "name": "병원에서 물을 말 맞춤 점검표",
    "group": "donghaeng",
    "bytes": 14951,
    "sha256": "bc5529f5ad314cb61ce3ed8420264ff96446c167878d9c727b3fe1256d03b6cf"
@@ -854,7 +854,7 @@
    "sha256": "ef64a090e9a5ca67332408cef03bf628298923a44e35d44b2b4aa522436c1680"
   },
   "SAFEHOME-TENK": {
-   "name": "집 고쳐 살기 SAFE HOME 1만 원 맞춤 점검표",
+   "name": "부모님 집 넘어질 곳 맞춤 점검표",
    "group": "safehome",
    "bytes": 14949,
    "sha256": "519cfa4af953c4f1c83405c63d41ca7c96e2822b1eb4263619d7b99cbdd3781a"
@@ -872,7 +872,7 @@
    "sha256": "04079e15c3ee7950a55480afb749a9d757d33037ef7c5fc0b1c1d4daa78ed4bd"
   },
   "INV-TENK": {
-   "name": "대금 흐름 관리 PAY FLOW 1만 원 맞춤 점검표",
+   "name": "거래처별 돈 받는 조건 맞춤 점검표",
    "group": "inv",
    "bytes": 15029,
    "sha256": "48d85210485e18c00c3c93513d193c888f1db81cfaf0c73c4d59223550b92ed1"
@@ -896,7 +896,7 @@
    "sha256": "c84d21c55daef14c383ab208d0e51b71f8b52cd1fb0d1f70dec44e9d8a62a2bb"
   },
   "SPEND-TENK": {
-   "name": "법인카드 1만 원 맞춤 점검표",
+   "name": "법인카드 쓰는 규칙 맞춤 점검표",
    "group": "spend",
    "bytes": 14942,
    "sha256": "b0ba378dc194d1581af409d735a9810abcc25b267fdb6eebbc2edce5c04d0d60"
@@ -920,7 +920,7 @@
    "sha256": "bbc4bbf6c75e5e0a61977ef9ac5424407ad5d0766ca2090ce0efeaed061eff85"
   },
   "FXG-TENK": {
-   "name": "환율 위험 관리 FX GUARD 1만 원 맞춤 점검표",
+   "name": "버틸 수 있는 환율 맞춤 점검표",
    "group": "fxg",
    "bytes": 15104,
    "sha256": "0f96751cf90f4f87cd1a290116a8a31f80413e8fbf70062b58a1e691f2fa04e1"
@@ -1052,7 +1052,7 @@
    "sha256": "ed0da51b0dbb4254110c129b2cb3ff97aec0b069a0ab537e0405725ec8eb2966"
   },
   "SENIORPRO-TENK": {
-   "name": "경력 이음 SENIOR PRO 1만 원 맞춤 점검표",
+   "name": "내 경력으로 할 수 있는 자문 맞춤 점검표",
    "group": "seniorpro",
    "bytes": 15118,
    "sha256": "6eb4ef34d90467d4d0b22738a55f7ec2806feafbd569e9df19c79045d688692a"
@@ -1070,7 +1070,7 @@
    "sha256": "b46b90ac669e6a804d332ab8360e3d464247e9d4e47dd07890d2ba1f25336252"
   },
   "SENIOR-TENK": {
-   "name": "시니어 이음 SENIOR LINK 1만 원 맞춤 점검표",
+   "name": "요양과 재활 길 고르기 맞춤 점검표",
    "group": "senior",
    "bytes": 15208,
    "sha256": "b587fbfd0d346d10005dbd21b527bf0940e92df0541fa4d4adddb97c164f5a00"
@@ -1094,7 +1094,7 @@
    "sha256": "9feb96c534cd8953741e4c0327382fcab1a667654a62bbe7c33cb0c425f5acf9"
   },
   "ANSIM-TENK": {
-   "name": "부모님 안심 PARENT CARE 1만 원 맞춤 점검표",
+   "name": "멀리 사는 부모님 안부 맞춤 점검표",
    "group": "ansim",
    "bytes": 15018,
    "sha256": "ec4cc73a3b9de9dbdfb681663b77f6a58df3aadd2b8f42e43cc11acbb22045bf"
@@ -1112,7 +1112,7 @@
    "sha256": "be55ca60a05a75fb154547ea7fc1c27b31de853916759900d8a2e58504191462"
   },
   "ENDING-TENK": {
-   "name": "마무리 준비 창구 LIFE NOTE 1만 원 맞춤 점검표",
+   "name": "가족에게 남길 것 맞춤 점검표",
    "group": "ending",
    "bytes": 15130,
    "sha256": "fcb31c8373c1637a40b75d75c4fbc50726a9d2cd2e569d5fc2aa348ab9fbc341"
@@ -1142,7 +1142,7 @@
    "sha256": "45db8d6f587494fe9bdb17652bb1e77c754da31c2187ff150c3d3c78ff7cbfd8"
   },
   "DIGITAL-TENK": {
-   "name": "시니어 배움터 1만 원 맞춤 점검표",
+   "name": "스마트폰 사기 막기 맞춤 점검표",
    "group": "digital",
    "bytes": 15011,
    "sha256": "c0b6365a03a4cc284d65badd87beccf0d6ad30b22a3f09cecec7a7ee5f7aaadf"
@@ -1166,7 +1166,7 @@
    "sha256": "da794305384eff2b409361d21ba336bdfdaaaeb408810badf4bc1c5ab57f5571"
   },
   "PRECHECK-TENK": {
-   "name": "입주 점검 1만 원 맞춤 점검표",
+   "name": "새 집 하자 찾기 맞춤 점검표",
    "group": "precheck",
    "bytes": 15091,
    "sha256": "fdae5bad01ddc3970852ebe166ee4114c69056a2332fa135624ba5ddca912fab"
@@ -1190,7 +1190,7 @@
    "sha256": "2a0c4940b5163cee126188df3d3194c7629c57b5dc594b5424c92a307ed93c11"
   },
   "VACANCY-TENK": {
-   "name": "상가 공실 1만 원 맞춤 점검표",
+   "name": "빈 상가 채우기 맞춤 점검표",
    "group": "vacancy",
    "bytes": 15099,
    "sha256": "89644a98188d5c8f582c04af9a2efca089943454fd2c770bcc60f0dac36c3249"
@@ -1214,7 +1214,7 @@
    "sha256": "b06e69171e75f723080a089a7624ab60afe2671f65f51111bbef4c5f7ab72467"
   },
   "LANDLORD-TENK": {
-   "name": "임대인 장부 1만 원 맞춤 점검표",
+   "name": "임대 계약 날짜와 돈 맞춤 점검표",
    "group": "landlord",
    "bytes": 15027,
    "sha256": "43e3695028c6abdb9b72b571cfdef752786deb97ce9430d4d5190a5f5cf071f7"
@@ -1238,7 +1238,7 @@
    "sha256": "8eaab312ba7e56a4a8dfbf1baff4d69b02c488868fec705806eb905732ac54b7"
   },
   "JEONSE-TENK": {
-   "name": "전세 안심 1만 원 맞춤 점검표",
+   "name": "전세 계약 전 위험 맞춤 점검표",
    "group": "jeonse",
    "bytes": 15056,
    "sha256": "b520a37143f87a5e8ff0b4d0abfd103386ab9a512e40ba5de9798d86b2a37c1f"
@@ -1262,7 +1262,7 @@
    "sha256": "e08dffa06afd5f74f133053b76a4c699c9f4dc67c3b800348397a3b74f305b3a"
   },
   "SUPERAPP-TENK": {
-   "name": "GIP 슈퍼앱 1만 원 맞춤 점검표",
+   "name": "우리에게 필요한 서비스 고르기 맞춤 점검표",
    "group": "superapp",
    "bytes": 14966,
    "sha256": "de55b08d357248b41ec0bf61d959e4f22c0e10bf84938cbe219b0c9c1b254e6c"
@@ -1280,7 +1280,7 @@
    "sha256": "fc85507f80835415d9c435dba3703dcc686cd680c0de16f27f345ff582c57965"
   },
   "LANDPLAN-TENK": {
-   "name": "땅 개발 소식 확인소 1만 원 맞춤 점검표",
+   "name": "땅 개발 소문 확인 맞춤 점검표",
    "group": "landplan",
    "bytes": 14987,
    "sha256": "29408191b36370f2a067f7fa472dcd48ad0adefa8b0d38a047d81d60fe40a0a1"
@@ -1304,7 +1304,7 @@
    "sha256": "cd63fff4dffb66b36aa13040b08aca3e19dc8936543b13ce9c6e95653a9dfd88"
   },
   "AUCTION-TENK": {
-   "name": "경공매 최저가 내비 1만 원 맞춤 점검표",
+   "name": "경매 입찰 전 맞춤 점검표",
    "group": "auction",
    "bytes": 15255,
    "sha256": "864a5063c3cbcac141ceb0f22a969ed06b4025fb839c60734ce170867fdcf8da"
@@ -1370,7 +1370,7 @@
    "sha256": "809f9d032338c4cc63748f9823d0cec87d87219125e9f48575077fb3d5670235"
   },
   "NPL-TENK": {
-   "name": "부실채권 바로 알기 1만 원 맞춤 점검표",
+   "name": "부실채권 위험 확인 맞춤 점검표",
    "group": "npl",
    "bytes": 14952,
    "sha256": "1a7e2c7cd084a35249b5106eba5f7b04d92d3c0f925a78dcc34eab45542da3a0"
@@ -1382,7 +1382,7 @@
    "sha256": "e40b09c377eb9128c01d936ff9c111faadffae2d571dc554c16ea1afe03ddc1a"
   },
   "LANDPENSION-TENK": {
-   "name": "잠든 땅 연금 1만 원 맞춤 점검표",
+   "name": "쉬는 땅 활용 길 맞춤 점검표",
    "group": "landpension",
    "bytes": 15036,
    "sha256": "2022c214c244125ff627c404c74e9da734ece5cf1629cb7834b7a65822d5a917"
@@ -1406,7 +1406,7 @@
    "sha256": "55ffdff0f52a21ada9809b04f6d0b7c242895c1fd0d05c8691b088a7306ad230"
   },
   "BRAND100-TENK": {
-   "name": "100년 브랜드 공방 1만 원 맞춤 점검표",
+   "name": "우리 이름과 약속 맞춤 점검표",
    "group": "brand100",
    "bytes": 15176,
    "sha256": "ecdae3064f3f9c35c37f295aee00467b554934045e49517481892efa63f1a709"
@@ -1472,7 +1472,7 @@
    "sha256": "0325bab527d9711bc6c48f4ee4affea1d2b5e3845f2da62970137ae234baf9d0"
   },
   "CHALLENGE-TENK": {
-   "name": "창업 도전실 1만 원 맞춤 점검표",
+   "name": "창업 대회 신청서 맞춤 점검표",
    "group": "challenge",
    "bytes": 15034,
    "sha256": "a8b72e4ec1638496b109034c910d4b780416432a21614fc86922b8c526547c32"
@@ -1496,7 +1496,7 @@
    "sha256": "1967c9decbff4cf24ea36a3c35a5ae9ef2db6e6158bc8f8e3d3fc9ac10c39977"
   },
   "REJOB-TENK": {
-   "name": "다시 일터 1만 원 맞춤 점검표",
+   "name": "다시 일자리 찾는 순서 맞춤 점검표",
    "group": "rejob",
    "bytes": 14968,
    "sha256": "ce591937948378525145deff645cecb2109b2992a12abe5cd83fbeb8cf7cae9d"
@@ -1520,7 +1520,7 @@
    "sha256": "cabdb758b0d31c00eaf30659c906fe706840f2804ce434b2ffb2edbeee3bfd0d"
   },
   "LEASE-TENK": {
-   "name": "상가 공실 해소 1만 원 맞춤 점검표",
+   "name": "상가 재계약 조건 맞춤 점검표",
    "group": "lease",
    "bytes": 15010,
    "sha256": "67d23d316bbfa8ad799c2c35596558d63c49fc3d92c7a27694e372f18f0546d8"
@@ -1544,7 +1544,7 @@
    "sha256": "df4bed74fe8918625a0a9ab4b7bbbee6962d107fa95466586a55ba898fe945a0"
   },
   "DEBT-TENK": {
-   "name": "보조24 빚 길잡이 1만 원 맞춤 점검표",
+   "name": "채무조정 제도 고르기 맞춤 점검표",
    "group": "debt",
    "bytes": 15086,
    "sha256": "0a55a1fa2601659df6cbe07506ed0fdc492249a2f066689de54cb3f09c75016e"
@@ -1562,7 +1562,7 @@
    "sha256": "756b19661a80b64ed7003a44f28bf4fa6ffb9584ec342fd56ddfc0f75ac346cf"
   },
   "BINJIP-TENK": {
-   "name": "빈집 이음 EMPTY HOUSE LINK 1만 원 맞춤 점검표",
+   "name": "빈집 팔기와 고치기 맞춤 점검표",
    "group": "binjip",
    "bytes": 15351,
    "sha256": "09cd830afc9680f453e606209be42144d82ad80b564277b9e47f9b2a1fe98cd4"
@@ -1628,7 +1628,7 @@
    "sha256": "632ff3eee09fb7e32fc8e55272da6c6f3b955e5cbe3bdf9d40fc1cefb7ac3a1a"
   },
   "GOVAI-TENK": {
-   "name": "공공 AI 이음 PUBLIC AI LINK 1만 원 맞춤 점검표",
+   "name": "우리 기관 AI 도입 맞춤 점검표",
    "group": "govai",
    "bytes": 15309,
    "sha256": "e3fb79e43546cc5a454a39f7f6103f14b372c4a051b201c66e3745e454d6e5aa"
@@ -1694,7 +1694,7 @@
    "sha256": "5248157dc681c871b72d4d68997fe9a772635aad0bb36d90d92a28ab08b61e88"
   },
   "REMARRY-TENK": {
-   "name": "시니어 친구 찾기 1만 원 맞춤 점검표",
+   "name": "재혼 전 정할 약속 맞춤 점검표",
    "group": "remarry",
    "bytes": 14935,
    "sha256": "22f7b17ce6c138c78eae79515cdf25247751246380c47ae9060a62f6ceb6a0ea"
@@ -1712,7 +1712,7 @@
    "sha256": "cd5855c9b79a6b809d5a02818538c378f2508e8ce5eed9ada8943f92da37746f"
   },
   "TAXPRO-TENK": {
-   "name": "세무도움 1만 원 맞춤 점검표",
+   "name": "세무사 사무소 자료 받기 맞춤 점검표",
    "group": "taxpro",
    "bytes": 15068,
    "sha256": "22bf11809273b770affd76321d2292660c8d7937b63ff65e9b901589800d7f6a"
@@ -1748,7 +1748,7 @@
    "sha256": "40e8538c42b0d1bd1fff0c2bfe038d0fb6f15d1f52b2badecf5e7ef81d6af3ab"
   },
   "TAX-TENK": {
-   "name": "세무도움 TAXAUTO 1만 원 맞춤 점검표",
+   "name": "세금 신고 전 빠진 자료 맞춤 점검표",
    "group": "tax",
    "bytes": 14804,
    "sha256": "34aa0a17af6dc89a25cbf9f480d9872a60137ee6d3ff6b28e92bdcf0a4249f09"
@@ -1766,7 +1766,7 @@
    "sha256": "4866268d701dd14312893c9535e02b62e951fd089b634834bd3efe422a2c4d2c"
   },
   "MTG-TENK": {
-   "name": "맡김AI 1만 원 맞춤 점검표",
+   "name": "AI 비서에게 맡길 일 맞춤 점검표",
    "group": "mtg",
    "bytes": 14657,
    "sha256": "4cd82b6998e38e482116ac133e8d02ca8bbe5ca56c4de8aab25baadf2119044b"
@@ -1790,7 +1790,7 @@
    "sha256": "e38087cf78d8b8ef34d1ad0b8467e7b2aa508dd2d0f48d14c6e2055904763a15"
   },
   "RULEKEEP-TENK": {
-   "name": "기준지킴 RULE KEEPER 1만 원 맞춤 점검표",
+   "name": "지원금 정산 전 맞춤 점검표",
    "group": "rulekeep",
    "bytes": 15260,
    "sha256": "bed271074da128d356064ed9a17478241ce915731c291d3a0a79d49d1859d894"
@@ -1838,7 +1838,7 @@
    "sha256": "0102683e7f2fd5889d4f232023f112658bf28ef9132ca8a49533b28ffc33dd22"
   },
   "CARECENTER-TENK": {
-   "name": "돌봄센터 도우미 CARE CENTER AI 1만 원 맞춤 점검표",
+   "name": "돌봄센터 서류 줄이기 맞춤 점검표",
    "group": "carecenter",
    "bytes": 15249,
    "sha256": "ab82929f2b432ab539c4253c1055b5ef5004fc0b95e8727995d9fef209d74d2e"
@@ -1880,7 +1880,7 @@
    "sha256": "a3c47174197e4c1c24fdd78984155afbcd0360a824bc1b0f1a67c1695196dbc8"
   },
   "WORKCARE-TENK": {
-   "name": "일하며 돌봄 WORK & CARE 1만 원 맞춤 점검표",
+   "name": "돌봄 직원 근무 조정 맞춤 점검표",
    "group": "workcare",
    "bytes": 15116,
    "sha256": "656f49dfacb362ef5323b0a73dabb7e91b3ed811734027340e18dbe3a699642e"
@@ -1904,7 +1904,7 @@
    "sha256": "0da09d702c784fde31e687aa41a08d295fb12a77de78a0511d3fc4cbc5f8aedd"
   },
   "INSA-TENK": {
-   "name": "인사도움 HR PAY AUTO 1만 원 맞춤 점검표",
+   "name": "근로계약과 급여 빠진 곳 맞춤 점검표",
    "group": "insa",
    "bytes": 15252,
    "sha256": "a8a4df40d85f83208e5847b23d43eb8bebd6c8ced402190b6d9c18eb69f884c0"
@@ -1976,7 +1976,7 @@
    "sha256": "a9dfe8f32bf614a88e542a56415fb1f7d270516a4235ed18675b88eb4035d8e4"
   },
   "BADDON-TENK": {
-   "name": "받을돈 지킴이 RECEIVABLES AUTO 1만 원 맞춤 점검표",
+   "name": "못 받은 돈 받는 순서 맞춤 점검표",
    "group": "baddon",
    "bytes": 15335,
    "sha256": "5d5bf03d52dd9b0f1dc4c930f3ba8a81c3d75b637a3b9e9cb7071455fefea2f6"
@@ -2048,7 +2048,7 @@
    "sha256": "8f131482544578b38996553aacc1e0052e2fee9d3d1b91c4915042ac2a178f7e"
   },
   "JODAL-TENK": {
-   "name": "조달도움 PROCUREMENT AUTO 1만 원 맞춤 점검표",
+   "name": "공공 입찰 준비 서류 맞춤 점검표",
    "group": "jodal",
    "bytes": 15267,
    "sha256": "06b860256bb89e8056dbc0d3ec65750128763b2b60589f2176b35d5ab2351c1b"
@@ -2120,7 +2120,7 @@
    "sha256": "9778d7495f1850754bfd2be7a459551085c7f25f805f48c690246ab6a939e203"
   },
   "SAFETY-TENK": {
-   "name": "안전도움 SAFETY 1만 원 맞춤 점검표",
+   "name": "사업장 안전 서류 맞춤 점검표",
    "group": "safety",
    "bytes": 15360,
    "sha256": "bef3864bcc66a08856b678ba07b79944b7457970f75b4f0180e6b49a52e6a66e"
@@ -2198,7 +2198,7 @@
    "sha256": "06468e45090932356d068f18176c65bca532fcb03afb3ad152390937e64ffbf4"
   },
   "GUARD-TENK": {
-   "name": "GIP 보안관 GUARD 1만 원 맞춤 점검표",
+   "name": "회사 보안 약한 곳 맞춤 점검표",
    "group": "guard",
    "bytes": 15457,
    "sha256": "2d472089c35ceb8fdd969804c46ddc86a54c589bf6a3b7d93322a260b1597907"
@@ -2306,7 +2306,7 @@
    "sha256": "a81d335ad9d409c411d330936f123b6f9d011c26b13ecbe52882502692de6322"
   },
   "BUNDLE-TENK": {
-   "name": "작은 회사 올인원 이용권 — 6개 홈 1년 묶음 1만 원 맞춤 점검표",
+   "name": "우리 회사에 맞는 이용권 맞춤 점검표",
    "group": "bundle",
    "bytes": 15072,
    "sha256": "8da130aafc8a59bd9bf28871979318be293994e1fe96cb876b2b0b2a0d2c5b7b"
@@ -2348,7 +2348,7 @@
    "sha256": "e9f6c7ea7558cc8d478f21a1899d8ff8da5f53cc51029e7da1c8552a0c49a757"
   },
   "WEBSTUDIO-TENK": {
-   "name": "AI 웹스튜디오 1만 원 맞춤 점검표",
+   "name": "우리 홈페이지 고칠 곳 맞춤 점검표",
    "group": "webstudio",
    "bytes": 15009,
    "sha256": "64598f31a09caaf685d655eba753cb83b2a8f514e240700ca217afcffc2a6351"
@@ -2372,7 +2372,7 @@
    "sha256": "c26a2c6c2494821831cf2e1694cbbb5323d57102b836f5960ca489c5e66bde6d"
   },
   "NEWS-TENK": {
-   "name": "뉴스 엔진 NEWS ENGINE 1만 원 맞춤 점검표",
+   "name": "기사로 알릴 소식 찾기 맞춤 점검표",
    "group": "news",
    "bytes": 15117,
    "sha256": "2b534f4ea3ddf7a3401a6cdc36206c1172e49f4e9c26260bec39f78fa1103da9"
@@ -2396,7 +2396,7 @@
    "sha256": "092547de2cabcd138cabbe41f3750101ae51a56e06d0d39859dd67ae3b660e10"
   },
   "AGENTBUILD-TENK": {
-   "name": "밤낮상담원 AGENT BUILD 1만 원 맞춤 점검표",
+   "name": "AI 상담원에게 맡길 질문 맞춤 점검표",
    "group": "agentbuild",
    "bytes": 15006,
    "sha256": "d850354ef64d033a2c92c440b84ad8c30f4fffe2f1294149019f853ddffaaf8f"
@@ -2414,7 +2414,7 @@
    "sha256": "cab438bb9df91b8fd5618af4aa4e1f7c13a59afa0de1e4e033a33ee665024a21"
   },
   "ALLACCESS-TENK": {
-   "name": "통합 구독 ALL-ACCESS 1만 원 맞춤 점검표",
+   "name": "내게 맞는 칼럼과 책 맞춤 안내서",
    "group": "allaccess",
    "bytes": 14975,
    "sha256": "f0f213633455f4f582c633e634c8632a6fb0f0f5df816c70db76b9d8be356b82"
@@ -2432,7 +2432,7 @@
    "sha256": "623b4a08df1df2958cc92e6b132c24c77f7d6c7391f5ed0338ed259951d3bb85"
   },
   "CONTENT-TENK": {
-   "name": "콘텐츠방앗간 CONTENT FACTORY 1만 원 맞춤 점검표",
+   "name": "한 달 글감 찾기 맞춤 점검표",
    "group": "content",
    "bytes": 15002,
    "sha256": "990885f1137f0cf103e5bbba6df346120dca43ebcb8e7588ebec65ca3ef6e081"
@@ -2450,7 +2450,7 @@
    "sha256": "6a2aa788bb85f3fa1dbdec8a0b3a2ad82b83c136ef3f26cdef54c64ec30817ca"
   },
   "AITX-TENK": {
-   "name": "일터새단장 GIP-AITX 1만 원 맞춤 점검표",
+   "name": "AI로 먼저 바꿀 일 맞춤 점검표",
    "group": "aitx",
    "bytes": 15049,
    "sha256": "a9514e8f84e77feec0beec78ea0aee3d8299d05115267f7b03b5570cc193e115"
@@ -2462,7 +2462,7 @@
    "sha256": "c222a72f82176ad4e486b692988c9876f809e89908c1300f511ee90abf306986"
   },
   "DUB-TENK": {
-   "name": "다국어 영상 GIPAX DUB 1만 원 맞춤 점검표",
+   "name": "영상 번역할 언어 고르기 맞춤 점검표",
    "group": "dub",
    "bytes": 14900,
    "sha256": "f363f1286f5bb11c7d30cba9a4fcaec3cdeb8301ee53076259f5b8ef779acaa9"
@@ -2480,7 +2480,7 @@
    "sha256": "f2459b209084aaf29512f78ed7245a887138dbdd6773a9883d54dde7b2984c95"
   },
   "KBEAUTY-TENK": {
-   "name": "뷰티수출관 K-BEAUTY EXPORT 1만 원 맞춤 점검표",
+   "name": "화장품 수출 서류 맞춤 점검표",
    "group": "kbeauty",
    "bytes": 15033,
    "sha256": "4b0684bf4e31a9eeb36a58de9bb53ae0301d8c24fec840e554a1862bf71896a9"
@@ -2492,7 +2492,7 @@
    "sha256": "9dc451ee3847d49f34eba88cd03481fada00808a1a9f7bb1322ba5cd0c0563aa"
   },
   "BIZAUTO-TENK": {
-   "name": "일손덜기 BIZAUTO 1만 원 맞춤 점검표",
+   "name": "줄일 수 있는 되풀이 일 맞춤 점검표",
    "group": "bizauto",
    "bytes": 15009,
    "sha256": "614f690e6021af79636467ff22ebde51a8ad4a290734d1ab92bf2c2af28cddcd"
@@ -2504,7 +2504,7 @@
    "sha256": "eecb9cd206dfd315940604115366f3c61c0a4d2c36812723e9424153abb4a075"
   },
   "SOLO-TENK": {
-   "name": "나홀로사장 SOLO AI 1만 원 맞춤 점검표",
+   "name": "혼자 창업 첫 달 할 일 맞춤 점검표",
    "group": "solo",
    "bytes": 14887,
    "sha256": "b3015de64df3e881c78400d19b277861601c11d1ebc22ee219a784ca3522af90"
@@ -2516,7 +2516,7 @@
    "sha256": "646bde87df745e4436882dc7ca70a5fd0405352f6bf0ec1d5485c08c882a3810"
   },
   "QLENS-TENK": {
-   "name": "큐렌즈 Q-LENS 1만 원 맞춤 점검표",
+   "name": "정량 분석 공부 순서 맞춤 점검표",
    "group": "qlens",
    "bytes": 15005,
    "sha256": "0d6509e6470de1cf9c28b1ac4e2bcc01ae0cd173d0389dd9d19ffbc6bd30ec2f"
@@ -2528,7 +2528,7 @@
    "sha256": "00123a5be45c71efb98c59d1900675696f2e30e032a72961d95f1f479edbc7d6"
   },
   "MEDITOUR-TENK": {
-   "name": "K-메디투어 1만 원 맞춤 점검표",
+   "name": "외국인 환자 응대 맞춤 점검표",
    "group": "meditour",
    "bytes": 15078,
    "sha256": "d2e557b308ad254c6b1ee0dcad98b5bcee8730e4461568d27d1c766cc5ac1231"
@@ -2540,7 +2540,7 @@
    "sha256": "162da766b13d9f9562f88617385f311e861c85a325b53d81b943bc6cc584b6eb"
   },
   "POLICY-TENK": {
-   "name": "정책자금 POLICY FUND 1만 원 맞춤 점검표",
+   "name": "신청할 정책자금 고르기 맞춤 점검표",
    "group": "policy",
    "bytes": 14931,
    "sha256": "2045f4775094430720af338d1079c86df387aaba03e155b06c59583530850371"
@@ -2552,7 +2552,7 @@
    "sha256": "c881b6fcc484e845c9ed3d00c5728b1097fef2877cca505f75a1024f86ede90e"
   },
   "CREATOR-TENK": {
-   "name": "경력 책방 CREATOR SCHOOL 1만 원 맞춤 점검표",
+   "name": "내 이야기 책 꼭지 맞춤 점검표",
    "group": "creator",
    "bytes": 14925,
    "sha256": "0fed623c1d22e2e8285822b75cf0a632325a7834bd0ad243cc3c60b6b3611fde"
@@ -2562,6 +2562,246 @@
    "group": "creator",
    "bytes": 14571,
    "sha256": "2981a3ef0d06a099ec9a633ba727e36ae2e0aa87424514665fcd5930e71c4516"
+  },
+  "PF-Y1": {
+   "name": "정책자금 1년 챙김장",
+   "group": "policy",
+   "bytes": 42879,
+   "sha256": "4582ebd8e546afc07881e56e87949f4348d80b01e8c9d63242c55b1bc44ae8d9"
+  },
+  "TG-Y1": {
+   "name": "함께 사기 1년 챙김장",
+   "group": "together",
+   "bytes": 41697,
+   "sha256": "96e010b1bfb597229fc41fad065f47cbfa394fc33aacffc7916df40da2926b29"
+  },
+  "BUG-Y1": {
+   "name": "우리 홈페이지 1년 점검장",
+   "group": "bugcatch",
+   "bytes": 42671,
+   "sha256": "f435fa1f1fdf436b536db3f6f7ab35e1a1473202f4b12a61ef2b836ca0626234"
+  },
+  "BZ-Y1": {
+   "name": "사무실 컴퓨터 1년 챙김장",
+   "group": "bugzero",
+   "bytes": 41610,
+   "sha256": "78704bb7774e713b486e2b4f3f32eb16ccdddb26aaf857df4da9cb8bb11f39cd"
+  },
+  "BIZ-Y1": {
+   "name": "일손 줄이기 1년 챙김장",
+   "group": "bizauto",
+   "bytes": 42149,
+   "sha256": "5eb84c4f03e7c947ba4c3db958bb00a6a52ee1ee44c667125506041d9741ee0d"
+  },
+  "AITX-Y1": {
+   "name": "우리 회사 AI 쓰기 1년 챙김장",
+   "group": "aitx",
+   "bytes": 42308,
+   "sha256": "d2c2637174a0a0ce6b6e5b14cd5c1384165d1b0b3ba0a5dd40586f3d9291eda1"
+  },
+  "NEWS-Y1": {
+   "name": "우리 회사 소식 1년 달력",
+   "group": "news",
+   "bytes": 40334,
+   "sha256": "e3d07e096aa26afc6898cef043ab4c713fe4267004df5fdecc888ee7fa8ee68a"
+  },
+  "CF-Y1": {
+   "name": "블로그와 짧은 영상 1년 글감장",
+   "group": "content",
+   "bytes": 40878,
+   "sha256": "95bb9179561b38becdea941f62cdeb4db75e46a71d70e1c101cca55e70699afa"
+  },
+  "BR-Y1": {
+   "name": "우리 이름 지키기 1년 챙김장",
+   "group": "brand100",
+   "bytes": 41340,
+   "sha256": "07a3aaca97e4a21cab9da4cfa1c5c7070aba8385f6a2b0751d5b861d59ad528c"
+  },
+  "EX-Y1": {
+   "name": "첫 수출 1년 챙김장",
+   "group": "export",
+   "bytes": 41395,
+   "sha256": "f505519582e18868c91e0cb4b71b1d61e851a9ac067b2fc20210fbfe553c890c"
+  },
+  "KB-Y1": {
+   "name": "화장품 수출 1년 챙김장",
+   "group": "kbeauty",
+   "bytes": 40074,
+   "sha256": "c273a4d7e5ff73749ae4edbd735d9327c1f582ec84951de71b02cda29dca9980"
+  },
+  "DUB-Y1": {
+   "name": "해외 채널 1년 운영장",
+   "group": "dub",
+   "bytes": 41469,
+   "sha256": "6a1c7301f717d62197ea720c751af2b9eaf935755963159d2cdaeb5133fdbcba"
+  },
+  "SA-Y1": {
+   "name": "새 상품 시험 1년 기록장",
+   "group": "superapp",
+   "bytes": 38854,
+   "sha256": "141eea4c90e65780bd2be00d95cfbd6236163958f3b80c217394bd3577d08a66"
+  },
+  "BIG-Y1": {
+   "name": "우리 집과 가게 큰날 1년 달력",
+   "group": "bigday",
+   "bytes": 40574,
+   "sha256": "1bde8bc3c25ac718db582c3fda14239a95447d639c040f92b185baa757a53cfc"
+  },
+  "SOLO-Y1": {
+   "name": "혼자 사장 첫해 챙김장",
+   "group": "solo",
+   "bytes": 39790,
+   "sha256": "b6971b1c36fd205789c5d0fc1ef6e01b05afbfb2725784304ea44ff79eb6ae7d"
+  },
+  "CH-Y1": {
+   "name": "창업 대회 1년 도전장",
+   "group": "challenge",
+   "bytes": 40671,
+   "sha256": "f0cf3395a48a6c562c3ec861091c847432e993c9e7b419e86c03b45a3040f219"
+  },
+  "RJ-Y1": {
+   "name": "다시 일자리 찾기 1년 챙김장",
+   "group": "rejob",
+   "bytes": 41500,
+   "sha256": "eeaa1673ca4eb10126b46ff6f0d0ccc51fd1499392a42d19165f92d731c84188"
+  },
+  "EXP-Y1": {
+   "name": "경력 자문 1년 챙김장",
+   "group": "seniorpro",
+   "bytes": 41033,
+   "sha256": "9f7556389768478fb7e12bb45e8300e77e94a3637920a48a3847ca4b576222ff"
+  },
+  "CR-Y1": {
+   "name": "내 책 쓰기 1년 원고장",
+   "group": "creator",
+   "bytes": 39778,
+   "sha256": "777c2466b9aa9b97133134e61addf5b4ba202e1bb2a8ec9316f57592eb06211d"
+  },
+  "HD-Y1": {
+   "name": "사장님 결정 1년 기록장",
+   "group": "halfday",
+   "bytes": 39249,
+   "sha256": "0b20c361c3846a7ceddcf2b47fe55e11e66ae91b314d6013869dc19947db4d13"
+  },
+  "IE-Y1": {
+   "name": "회사 물려주기 첫해 챙김장",
+   "group": "ieum",
+   "bytes": 40241,
+   "sha256": "535f42c01193c8225f5e1be38a51ec49b7c348d9a90a69f3b7412c047d066915"
+  },
+  "JS-Y1": {
+   "name": "우리 집 전세 만기 챙김장",
+   "group": "jeonse",
+   "bytes": 43416,
+   "sha256": "72c36165110edcfab544d01e0e3b8b4d6dbe7168c8c60aed1cd0cab102f73919"
+  },
+  "PCK-Y1": {
+   "name": "새 집 하자 1년 기록장",
+   "group": "precheck",
+   "bytes": 38557,
+   "sha256": "c306b0512b6fa3c0ca531ee7e88e37e5ab808c8c1989b0df0425093c62fb8afe"
+  },
+  "VAC-Y1": {
+   "name": "빈 상가 1년 채움장",
+   "group": "vacancy",
+   "bytes": 41156,
+   "sha256": "a6dae7287b03c76599b1d729c4850b4b7c8b9d7fa11bbe27d88dfb2f4b2e3ad9"
+  },
+  "LS-Y1": {
+   "name": "우리 가게 재계약 챙김장",
+   "group": "lease",
+   "bytes": 40746,
+   "sha256": "38f2f3dff779f7feb6ee5d19c3cc3dd18ae1acb90651558689f74289e3c4920e"
+  },
+  "HOME-Y1": {
+   "name": "부모님 집 안전 1년 챙김장",
+   "group": "safehome",
+   "bytes": 41585,
+   "sha256": "8756c7d6a5feac0838aec542da7973d486b23632a130395004b5b4fb6b02a8c0"
+  },
+  "PLAN-Y1": {
+   "name": "우리 땅 개발 소식 1년 확인장",
+   "group": "landplan",
+   "bytes": 41767,
+   "sha256": "254b84c1502a5c48c1bf86f1708cb3b391d9f0916a1c158bc28a3e931e447f8b"
+  },
+  "LP-Y1": {
+   "name": "잠든 땅 1년 챙김장",
+   "group": "landpension",
+   "bytes": 40649,
+   "sha256": "4e28a55fae4f421fe4c86f9d225530b6d2c718ede68352fb5ffe9bd7dd6281e9"
+  },
+  "AUC-Y1": {
+   "name": "경매 공부 1년 연습장",
+   "group": "auction",
+   "bytes": 41310,
+   "sha256": "7c41732ad87f22acc52b066680ae18a8ee862c1126632ca5a6d2ae15d228656b"
+  },
+  "NPL-Y1": {
+   "name": "부실채권 공부 1년 연습장",
+   "group": "npl",
+   "bytes": 41681,
+   "sha256": "dd1dd8f54fb4be644b5c3481756230d515e6ca0ec7076d9d3c881bd2489ab939"
+  },
+  "DF-Y1": {
+   "name": "치매 가족 1년 챙김장",
+   "group": "dfamily",
+   "bytes": 41621,
+   "sha256": "304c56e6aa438053dbcbdd89ec20c6fed1dee3947d39fd7bee116dc18ea5a34d"
+  },
+  "ANSIM-Y1": {
+   "name": "멀리 계신 부모님 1년 안부장",
+   "group": "ansim",
+   "bytes": 41240,
+   "sha256": "1863e137f139afea046b046b56b5ab35e8bd2e3b3f3d0309866cae511071e4fc"
+  },
+  "DONG-Y1": {
+   "name": "부모님 병원 1년 노트",
+   "group": "donghaeng",
+   "bytes": 40849,
+   "sha256": "2dce7dfc2ec51f3c8fe9525534f6730b623dace6524e737169c449126c808114"
+  },
+  "SEN-Y1": {
+   "name": "부모님 돌봄 길 1년 챙김장",
+   "group": "senior",
+   "bytes": 39627,
+   "sha256": "fdfd4976452b0cfc89951931c97df5d2391dbda10b3d319ea1db4703bd894421"
+  },
+  "END-Y1": {
+   "name": "마무리 노트 1년 채움장",
+   "group": "ending",
+   "bytes": 40621,
+   "sha256": "2ce54e735aec6b182a4f6e400d5b14d3d29050ca0295c74b09bf896e392d1214"
+  },
+  "REM-Y1": {
+   "name": "새 가족 첫해 약속장",
+   "group": "remarry",
+   "bytes": 41742,
+   "sha256": "a631e21c3eb886977460bca28a32d056cb7837caff0df9d8d35d61cc1d5654d6"
+  },
+  "SK-Y1": {
+   "name": "재고 1년 정리장",
+   "group": "stock",
+   "bytes": 39288,
+   "sha256": "818a263ab72746af0fefbb13bf8321d4b7726bda636d44c8fccdd43e1e81305e"
+  },
+  "AB-Y1": {
+   "name": "상담 답변 1년 다듬기장",
+   "group": "agentbuild",
+   "bytes": 40649,
+   "sha256": "e718a65b465c19b91abbdef52af04a734393d63e8e04fe0e7b042adc75f9aa17"
+  },
+  "WEB-Y1": {
+   "name": "홈페이지 글 1년 고침장",
+   "group": "webstudio",
+   "bytes": 41332,
+   "sha256": "96823e6b977b18a737da88476d5990f29603f8da2dd582d1c05a69a55bc43440"
+  },
+  "MED-Y1": {
+   "name": "외국인 환자 문의 1년 응대장",
+   "group": "meditour",
+   "bytes": 41126,
+   "sha256": "b57b167a558def6fc2a74e3e59862f8187618c5bcc62947e923f3e7d9331f1ec"
   }
  }
 }

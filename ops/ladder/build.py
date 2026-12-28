@@ -10,6 +10,7 @@ def step(g,x):
     i,n,d,p=x['id'],x['name'],x['desc'],x['price'];t=n+' '+d
     if i.endswith('-TENK'):return 1
     if i in FIXED:return FIXED[i]
+    if i.endswith('-Y1'):return 4   # 1년 챙김장(2026-12-29)
     if i.startswith('BIG-'):return 2 if p<300000 else 5
     if re.search(r'구독|월 이용권|이용권|월 회원|년 회원|월 관리|월 점검권|월 알림권|월 작성권|월 대본권|월 보고권|월 정산|수강권|충전|1개월|12개월|\b1년\b|연간|유지보수|패밀리 패스|월 명세서|월 자문',n) and not re.search(r'키트|보고서|점검표|계획표|실행표',n):return 5 if p>=500000 and not re.search('이용권',n) else 4
     if g in('law',) :return 2

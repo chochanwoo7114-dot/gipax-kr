@@ -35,3 +35,12 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 
 ## 상품과 홍보는 섹터로 (2026-12-29 대표 지시)
 새 상품은 `ops/ladder/RULES.md` 여덟 가지를 채운 뒤 만들고 `python3 ops/ladder/build.py` 를 돌린다. 새 홈은 먼저 `ops/sector/SECTORS.md` 에서 어느 대표 홈 안에 넣을지 정한다. 홍보 글은 `python3 ops/sector/build.py --today` 가 알려 주는 섹터의 대표 홈 하나로 모은다. 닮은 기업 40곳의 강점 160은 `ops/sector/PEERS.md`.
+
+## 대표 결정 여섯 가지 (2026-12-29 승인)
+1. 겹치는 홈은 대표 홈 앞에 모은다. 주소는 없애지 않는다. 화면을 다시 만든 뒤 `python3 ops/sector/merge.py`.
+2. 새 홈은 당분간 만들지 않고 여덟 대표 홈을 채운다. 대표가 새 홈을 따로 지시하면 그 지시를 따른다.
+3. 1만 원과 10만 원 이상 사이에 3만~5만 원 상품을 둔다. 묶음마다 계속 쓰는 상품이 하나 있다(코드 -Y1).
+4. 1만 원 상품 이름에는 받는 것을 적는다. "1만 원 맞춤 점검표"라고 쓰지 않는다.
+5. 기관과 회사를 먼저 힘쓴다.
+6. 세무사 사무소와는 소개비 없이 함께 쓰는 방식부터 한다. 대가를 받는 소개는 하지 않는다.
+값이나 상품을 바꾸면 `python3 ops/ladder/build.py && python3 ops/ladder/price.py`. 모든 상품은 종류와 값을 적는다. "상담 후 견적"이라고만 쓰지 않는다. -Y1 상품 원고는 공개 저장소에 두지 않는다.
