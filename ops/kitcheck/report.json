@@ -1,10 +1,10 @@
 {
- "at": "2026-12-28 00:21",
- "products": 457,
- "files": 437,
+ "at": "2026-12-28 10:44",
+ "products": 466,
+ "files": 446,
  "online": 20,
  "ok": 447,
- "found": 10,
+ "found": 19,
  "fixed": [],
  "left": [
   {
@@ -56,10 +56,63 @@
    "code": "EWA-PLAN",
    "kind": "nofile",
    "text": "상품은 파는데 파일이 없음: 급여 미리 받기 도입 실행표"
+  },
+  {
+   "code": "TS-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 교육 쇼츠 월 대본권"
+  },
+  {
+   "code": "TS-SCRIPT",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 직무 교육 영상 대본 10편 묶음"
+  },
+  {
+   "code": "TS-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 사내 교육 영상 도입 실행표"
+  },
+  {
+   "code": "EQ-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 성과급 월 점검권"
+  },
+  {
+   "code": "EQ-RULE",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 성과급 규정·평가표·안내문 서식 묶음"
+  },
+  {
+   "code": "EQ-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 보상 제도 도입 실행표"
+  },
+  {
+   "code": "VOICE-MONTH",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 건의 정리 월 보고권"
+  },
+  {
+   "code": "VOICE-KIT",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 노사협의회·고충처리 서식 묶음"
+  },
+  {
+   "code": "VOICE-PLAN",
+   "kind": "nofile",
+   "text": "상품은 파는데 파일이 없음: 소통 창구 도입 실행표"
   }
  ],
- "live": false,
+ "live": true,
  "days": [
+  {
+   "at": "2026-12-28 10:44",
+   "ok": 447,
+   "products": 466,
+   "found": 19,
+   "fixed": 0,
+   "left": 19
+  },
   {
    "at": "2026-12-28 00:21",
    "ok": 447,
