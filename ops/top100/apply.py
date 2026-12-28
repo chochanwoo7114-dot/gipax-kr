@@ -152,6 +152,11 @@ def main():
         # 버그 지킴이와 필수 안내(개인정보처리방침, 환불)가 없는 화면
         if not frame and r!='stockdojo' and not re.search(r'gip-bug\.js|guard-core|gip-shared',s) and (not csp or 'baroapp.kr' in csp) and not re.search(r'/(tower|pay)/',pth):
             k=s.lower().rfind('</body>');s=s[:k]+'<script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="nopop" defer></script>\n'+s[k:] if k>0 else s
+        if not frame and inl and r in HOST and r!='stockdojo':   # 개인정보 안내로 가는 길이 화면과 스크립트 어디에도 없는 화면
+            js=''.join(q100.RD(q) for q in (loc(urljoin(u,x.split('?')[0])) for x in re.findall(r'<script[^>]*\ssrc="([^"]+)"',s)) if q)
+            if not re.search(r'개인정보 ?처리방침|privacy',s+js,re.I):
+                k=s.lower().rfind('</body>')
+                if k>0:s=s[:k]+'<p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">'+('개인정보처리방침' if lang.startswith('ko') else 'Privacy policy')+'</a></p>\n'+s[k:]
         # 그림
         def im(k):
             t=k[0];src=re.search(r'\ssrc="([^"]+)"',t)

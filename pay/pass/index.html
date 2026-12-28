@@ -43,4 +43,5 @@
   var t = H.today(), W = H.list().filter(function(x){ return !x.until || (x.until >= t && Date.now() - (x.at || 0) > 864e5); });
   if (U && W.length) { $('s').textContent = '확인하고 있습니다.'; W.reduce(function(p, x){ return p.then(function(m){ return ask(x).then(function(){ return m; }, function(e){ return e.message; }); }); }, Promise.resolve('')).then(function(m){ $('s').textContent = m || '확인했습니다.'; draw(); }); }
 })();
-</script></body></html>
+</script><p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">개인정보처리방침</a></p>
+</body></html>
