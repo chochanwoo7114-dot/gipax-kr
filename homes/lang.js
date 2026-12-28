@@ -7,7 +7,7 @@ if(!T||!tn)return;
 function flag(c){A('.fb a[data-c]').forEach(function(a){if(a.dataset.c===c)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
 function text(e,t){e.textContent=t;e.classList.add('notranslate');e.setAttribute('translate','no');e.lang=L}
 function set(c){return(J=J||fetch('/homes/tr.json?v=1').then(function(r){if(!r.ok)throw 0;return r.json()})).then(function(d){U=d.u[L];if(!U)return;H.classList.add('fx');
-A('[data-t]').forEach(function(e){var k=e.dataset.t;text(e,k==='br'?'GIP SUPER HOME':k[0]==='c'?U[13+ +k.slice(1)]:U[+k].replace('{n}',e.dataset.n||''))});if(q)q.placeholder=U[3];
+A('[data-t]').forEach(function(e){var k=e.dataset.t;text(e,k==='br'?'GIP SUPER HOME':k[0]==='c'?U[13+ +k.slice(1)]:U[+k].replace('{n}',e.dataset.n||'').replace(/(\d)([,.\u00a0 ])(?=\d{3})/g,'$1\u2060$2\u2060'))});if(q)q.placeholder=U[3];
 A('.rp li').forEach(function(l){var m=l.querySelector('em');if(!m.dataset.k)m.dataset.k=m.textContent;if(L==='en')text(m,d.e[l.dataset.i-1])});
 var f=D.querySelector('.fb a[data-c="'+c+'"]');text(tn,U[8]);if(L==='ar')tn.dir='rtl';else tn.removeAttribute('dir');[['/global/'+c+'/',U[9].replace('{c}',f.title)],['#ko',U[10]]].forEach(function(x){var a=D.createElement('a');a.href=x[0];a.textContent=x[1];if(x[0]==='#ko')a.onclick=function(e){e.preventDefault();ko()};tn.append(a)});
 var m=D.getElementById('main');if(L==='ar')m.dir='rtl';else m.removeAttribute('dir')}).catch(function(){J=null})}
