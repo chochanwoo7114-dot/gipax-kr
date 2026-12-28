@@ -24,6 +24,7 @@ def groups():
     for k,n in F.items():R.append((n,[('https://baroapp.kr'+x['path'],x['name'],x['tagline']) for x in b if x['cat']==k and os.path.isfile(B+x['path']+'index.html')]))
     P=lambda us:[(u,*page(u)) for u in us]
     R.append(('회사와 가게',P([f'/{x}/' for x in CO if os.path.isfile(f'{G}/{x}/index.html')])))
+    R[-1][1].extend(P(dirs('/bigday/')))
     q=J('ops/sme/apps.json');R.append(('회사 실무',[(f"/sme/{x['id']}/",x['n'],x['h']) for x in q['common']]));R.append(('공장',[(f"/sme/{x['id']}/",x['n'],x['h']) for v in q['ind'].values() for x in v]))
     R.append(('회사 AI',P([u for u in dirs('/aikit/') if u.split('/')[2] not in('lib','make','buy')])))
     R.append(('우리 동네',P(dirs('/city/r/'))));R.append(('관공서 업무',P(dirs('/city/g/'))))
