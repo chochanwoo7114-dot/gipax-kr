@@ -1,0 +1,3 @@
+(()=>{const fb=document.querySelector('.fb'),st=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
+const mk=()=>{const T=window.GIPTR,l=T?T.cur():'ko',a=[...fb.querySelectorAll('button')],c=st('gipax-flag'),b=a.find(x=>x.dataset.c===c&&x.dataset.gtl===l)||a.find(x=>x.dataset.gtl===l);a.forEach(x=>x===b?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'))};
+fb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!window.GIPTR)return;st('gipax-flag',b.dataset.c);window.GIPTR.go(b.dataset.gtl);mk()});mk();})();
