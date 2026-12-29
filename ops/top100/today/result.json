@@ -1,18 +1,18 @@
 {
-"at": "2026-12-28 18:58",
-"pages": 5755,
+"at": "2026-12-29 09:47",
+"pages": 5816,
 "web": true,
 "part": "10/10",
 "pass_items": 34,
-"seen": 468619,
-"ok": 464765,
+"seen": 473966,
+"ok": 470332,
 "items": [
 {
 "n": 1,
 "g": "첫인상과 찾기",
 "name": "제목 5~80자",
-"seen": 5755,
-"ok": 5751,
+"seen": 5816,
+"ok": 5812,
 "bad": [
 "https://www.gipax.kr/en/kbeauty.html K-Beauty Export — Korean beauty brands, export-ready for Amazon and Walmart | GIP",
 "https://www.gipax.kr/global/ch/fr/ GIPAX Schweiz, Suisse, Svizzera | Nous transformons la paperasse en applications simples",
@@ -24,8 +24,8 @@
 "n": 2,
 "g": "첫인상과 찾기",
 "name": "제목이 다른 화면과 겹치지 않음",
-"seen": 4730,
-"ok": 4728,
+"seen": 4791,
+"ok": 4789,
 "bad": [
 "https://www.gipax.kr/reserve.html GIP 통합 사전 예약 센터 — 책·구독·AI 비서·중소기업 서비스 | 국회일보사",
 "https://chochanwoo7114-dot.github.io/gip-reserve/ GIP 통합 사전 예약 센터 — 책·구독·AI 비서·중소기업 서비스 | 국회일보사"
@@ -35,8 +35,8 @@
 "n": 3,
 "g": "첫인상과 찾기",
 "name": "설명 30~220자",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5815,
 "bad": [
 "https://baroapp.kr/media/banners25/"
 ]
@@ -45,16 +45,16 @@
 "n": 4,
 "g": "첫인상과 찾기",
 "name": "설명이 다른 화면과 겹치지 않음",
-"seen": 4730,
-"ok": 4730,
+"seen": 4791,
+"ok": 4791,
 "bad": []
 },
 {
 "n": 5,
 "g": "첫인상과 찾기",
 "name": "큰 제목은 하나",
-"seen": 5744,
-"ok": 5732,
+"seen": 5806,
+"ok": 5794,
 "bad": [
 "https://www.gipax.kr/academy/class/ 2",
 "https://www.gipax.kr/app/blank.html",
@@ -74,13 +74,13 @@
 "n": 6,
 "g": "첫인상과 찾기",
 "name": "큰 제목이 실제로 보임",
-"seen": 5755,
-"ok": 5749,
+"seen": 5816,
+"ok": 5810,
 "bad": [
-"https://www.gipax.kr/app/blank.html 안 보임",
 "https://baroapp.kr/l/ 안 보임",
-"https://www.gipax.kr/growth/home200.html 안 보임",
+"https://www.gipax.kr/app/blank.html 안 보임",
 "https://intelcore.kr/giants100/studio/ 안 보임",
+"https://www.gipax.kr/growth/home200.html 안 보임",
 "https://www.gipax.kr/growth/link.html 안 보임",
 "https://www.gipax.kr/growth/road.html 안 보임"
 ]
@@ -89,8 +89,8 @@
 "n": 7,
 "g": "첫인상과 찾기",
 "name": "언어 표시가 맞음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
 "https://www.gipax.kr/lifesignal/",
 "https://intelcore.kr/solo/"
@@ -100,8 +100,8 @@
 "n": 8,
 "g": "첫인상과 찾기",
 "name": "휴대폰 화면 설정",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5815,
 "bad": [
 "https://www.gipax.kr/app/blank.html"
 ]
@@ -110,8 +110,8 @@
 "n": 9,
 "g": "첫인상과 찾기",
 "name": "손가락으로 크게 볼 수 있음",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5815,
 "bad": [
 "https://www.gipax.kr/vibegame.html"
 ]
@@ -120,8 +120,8 @@
 "n": 10,
 "g": "첫인상과 찾기",
 "name": "대표 주소가 자기 주소",
-"seen": 5115,
-"ok": 5114,
+"seen": 5176,
+"ok": 5175,
 "bad": [
 "https://chochanwoo7114-dot.github.io/stockdojo/ https://stockdojo.kr/"
 ]
@@ -130,9 +130,10 @@
 "n": 11,
 "g": "공유와 검색 자료",
 "name": "공유 제목",
-"seen": 4114,
-"ok": 4113,
+"seen": 4175,
+"ok": 4173,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -140,9 +141,10 @@
 "n": 12,
 "g": "공유와 검색 자료",
 "name": "공유 설명 20자 이상",
-"seen": 4114,
-"ok": 4113,
+"seen": 4175,
+"ok": 4173,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -150,9 +152,10 @@
 "n": 13,
 "g": "공유와 검색 자료",
 "name": "공유 그림이 실제로 있음",
-"seen": 4114,
-"ok": 4113,
+"seen": 4175,
+"ok": 4173,
 "bad": [
+"https://baroapp.kr/growth24/ 없음",
 "https://baroapp.kr/media/banners25/ 없음"
 ]
 },
@@ -160,9 +163,10 @@
 "n": 14,
 "g": "공유와 검색 자료",
 "name": "공유 주소가 자기 주소",
-"seen": 4114,
-"ok": 4112,
+"seen": 4175,
+"ok": 4172,
 "bad": [
+"https://baroapp.kr/growth24/ 없음",
 "https://baroapp.kr/media/banners25/ 없음",
 "https://chochanwoo7114-dot.github.io/stockdojo/ https://stockdojo.kr/"
 ]
@@ -171,9 +175,10 @@
 "n": 15,
 "g": "공유와 검색 자료",
 "name": "공유 카드 모양",
-"seen": 4114,
-"ok": 4113,
+"seen": 4175,
+"ok": 4173,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -181,27 +186,27 @@
 "n": 16,
 "g": "공유와 검색 자료",
 "name": "검색용 구조 자료",
-"seen": 3799,
-"ok": 3797,
+"seen": 3860,
+"ok": 3858,
 "bad": [
 "https://www.gipax.kr/bugzero/check.html",
-"https://www.gipax.kr/pay/bugcatch-offline.html"
+"https://baroapp.kr/growth24/"
 ]
 },
 {
 "n": 17,
 "g": "공유와 검색 자료",
 "name": "구조 자료 문법",
-"seen": 4902,
-"ok": 4902,
+"seen": 4963,
+"ok": 4963,
 "bad": []
 },
 {
 "n": 18,
 "g": "공유와 검색 자료",
 "name": "사이트맵에 있음",
-"seen": 3414,
-"ok": 3413,
+"seen": 3475,
+"ok": 3474,
 "bad": [
 "https://chochanwoo7114-dot.github.io/stockdojo/"
 ]
@@ -210,9 +215,10 @@
 "n": 19,
 "g": "공유와 검색 자료",
 "name": "작은 마크",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5814,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -220,9 +226,10 @@
 "n": 20,
 "g": "공유와 검색 자료",
 "name": "공유 언어 표시",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5814,
 "bad": [
+"https://baroapp.kr/growth24/ og:locale",
 "https://baroapp.kr/media/banners25/ og:locale"
 ]
 },
@@ -230,8 +237,8 @@
 "n": 21,
 "g": "길 찾기",
 "name": "본문 자리 표시",
-"seen": 5755,
-"ok": 5742,
+"seen": 5816,
+"ok": 5803,
 "bad": [
 "https://www.gipax.kr/onelifebook.html",
 "https://www.gipax.kr/app/blank.html",
@@ -251,8 +258,8 @@
 "n": 22,
 "g": "길 찾기",
 "name": "본문 바로가기",
-"seen": 4114,
-"ok": 4102,
+"seen": 4175,
+"ok": 4162,
 "bad": [
 "https://www.gipax.kr/onelifebook.html",
 "https://www.gipax.kr/app/blank.html",
@@ -264,16 +271,16 @@
 "https://www.gipax.kr/x/",
 "https://baroapp.kr/brand/",
 "https://baroapp.kr/deals/coupang/",
-"https://baroapp.kr/media/banners25/",
-"https://globalinvestpartner.com/hangjeong/"
+"https://baroapp.kr/growth24/",
+"https://baroapp.kr/media/banners25/"
 ]
 },
 {
 "n": 23,
 "g": "길 찾기",
 "name": "제목 순서",
-"seen": 5755,
-"ok": 5734,
+"seen": 5816,
+"ok": 5795,
 "bad": [
 "https://www.gipax.kr/bill/for/association/ 133333333333",
 "https://www.gipax.kr/bill/for/company/ 1333333333333333333333",
@@ -293,81 +300,81 @@
 "n": 24,
 "g": "길 찾기",
 "name": "끊긴 이동 주소 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 25,
 "g": "길 찾기",
 "name": "끊긴 그림, 스크립트, 모양 파일 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 26,
 "g": "길 찾기",
 "name": "돌아갈 길",
-"seen": 4102,
-"ok": 4102,
+"seen": 4163,
+"ok": 4163,
 "bad": []
 },
 {
 "n": 27,
 "g": "길 찾기",
 "name": "바깥 이동은 안전하게",
-"seen": 3089,
-"ok": 3089,
+"seen": 3136,
+"ok": 3136,
 "bad": []
 },
 {
 "n": 28,
 "g": "길 찾기",
 "name": "화면 안 이동이 닿음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
-"https://www.gipax.kr/pay/ law / mtg",
-"https://www.gipax.kr/pay/shop/ login / cart / refund"
+"https://www.gipax.kr/pay/shop/ login / cart / refund",
+"https://www.gipax.kr/pay/ law / mtg"
 ]
 },
 {
 "n": 29,
 "g": "길 찾기",
 "name": "키보드로 옮긴 자리가 보임",
-"seen": 5753,
-"ok": 5753,
+"seen": 5815,
+"ok": 5815,
 "bad": []
 },
 {
 "n": 30,
 "g": "길 찾기",
 "name": "빈 화면이 아님",
-"seen": 5755,
-"ok": 5750,
+"seen": 5816,
+"ok": 5811,
 "bad": [
-"https://www.gipax.kr/in/phrase/ 열지 못함 Page.set_viewport_size: Protocol error (Browser.setWindowBou",
-"https://www.gipax.kr/in/talk/ 열지 못함 Page.set_viewport_size: Protocol error (Browser.setWindowBou",
 "https://baroapp.kr/apps/prompter/ 열지 못함 Page.set_viewport_size: Protocol error (Browser.setWindowBou",
-"https://baroapp.kr/apps/graceloan/ 열지 못함 Page.evaluate: Target crashed",
-"https://baroapp.kr/music/studio/ 열지 못함 Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigatin"
+"https://baroapp.kr/music/studio/ 열지 못함 Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigatin",
+"https://www.gipax.kr/in/talk/ 열지 못함 Page.set_viewport_size: Protocol error (Browser.setWindowBou",
+"https://www.gipax.kr/in/phrase/ 열지 못함 Page.set_viewport_size: Protocol error (Browser.setWindowBou",
+"https://baroapp.kr/apps/graceloan/ 열지 못함 Page.evaluate: Target crashed"
 ]
 },
 {
 "n": 31,
 "g": "그림과 속도",
 "name": "그림 설명",
-"seen": 2773,
-"ok": 2773,
+"seen": 2818,
+"ok": 2818,
 "bad": []
 },
 {
 "n": 32,
 "g": "그림과 속도",
 "name": "그림 크기를 미리 정함",
-"seen": 2773,
-"ok": 2771,
+"seen": 2818,
+"ok": 2816,
 "bad": [
 "https://www.gipax.kr/in/coupon/ 크기 없는 그림",
 "https://baroapp.kr/media/banners25/ 크기 없는 그림"
@@ -377,8 +384,8 @@
 "n": 33,
 "g": "그림과 속도",
 "name": "아래쪽 그림은 나중에 받음",
-"seen": 42,
-"ok": 41,
+"seen": 43,
+"ok": 42,
 "bad": [
 "https://www.gipax.kr/kwave/ 7"
 ]
@@ -387,8 +394,8 @@
 "n": 34,
 "g": "그림과 속도",
 "name": "그림 한 장 400KB 이하",
-"seen": 2773,
-"ok": 2772,
+"seen": 2818,
+"ok": 2817,
 "bad": [
 "https://baroapp.kr/media/banners25/ ['00_GIP_패밀리_25곳_전체.png 2509KB']"
 ]
@@ -405,8 +412,8 @@
 "n": 36,
 "g": "그림과 속도",
 "name": "첫 화면을 막는 스크립트 없음",
-"seen": 5755,
-"ok": 5749,
+"seen": 5816,
+"ok": 5810,
 "bad": [
 "https://www.gipax.kr/calldesk/ ['i18n.js?v=2', 'features.js?v=2']",
 "https://baroapp.kr/drama/ ['/shared/gip-saveas.js?v=1']",
@@ -420,16 +427,16 @@
 "n": 37,
 "g": "그림과 속도",
 "name": "화면 파일 350KB 이하",
-"seen": 5755,
-"ok": 5732,
+"seen": 5816,
+"ok": 5793,
 "bad": [
-"https://www.gipax.kr/agentbuild.html 556KB",
+"https://www.gipax.kr/agentbuild.html 558KB",
 "https://www.gipax.kr/agentops-legacy.html 531KB",
-"https://www.gipax.kr/content.html 580KB",
+"https://www.gipax.kr/content.html 582KB",
 "https://www.gipax.kr/creator.html 566KB",
 "https://www.gipax.kr/crew-legacy.html 539KB",
 "https://www.gipax.kr/d2c-legacy.html 538KB",
-"https://www.gipax.kr/ 1188KB",
+"https://www.gipax.kr/ 1196KB",
 "https://www.gipax.kr/lens-legacy.html 531KB",
 "https://www.gipax.kr/niche-legacy.html 529KB",
 "https://www.gipax.kr/saas-legacy.html 528KB",
@@ -441,17 +448,18 @@
 "n": 38,
 "g": "그림과 속도",
 "name": "글꼴을 기다리지 않음",
-"seen": 4966,
-"ok": 4966,
+"seen": 5027,
+"ok": 5027,
 "bad": []
 },
 {
 "n": 39,
 "g": "그림과 속도",
 "name": "초점 모양이 있음",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5814,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -459,25 +467,26 @@
 "n": 40,
 "g": "그림과 속도",
 "name": "움직임 줄이기를 지킴",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 41,
 "g": "앱처럼 쓰기와 입력",
 "name": "인쇄 모양",
-"seen": 2254,
-"ok": 2254,
+"seen": 2268,
+"ok": 2268,
 "bad": []
 },
 {
 "n": 42,
 "g": "앱처럼 쓰기와 입력",
 "name": "주소 띠 색",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5814,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -485,9 +494,10 @@
 "n": 43,
 "g": "앱처럼 쓰기와 입력",
 "name": "홈 화면에 담기",
-"seen": 4114,
-"ok": 4111,
+"seen": 4175,
+"ok": 4171,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/",
 "https://chochanwoo7114-dot.github.io/gip-reserve/",
 "https://chochanwoo7114-dot.github.io/stockdojo/"
@@ -497,9 +507,10 @@
 "n": 44,
 "g": "앱처럼 쓰기와 입력",
 "name": "아이폰 마크",
-"seen": 4114,
-"ok": 4113,
+"seen": 4175,
+"ok": 4173,
 "bad": [
+"https://baroapp.kr/growth24/",
 "https://baroapp.kr/media/banners25/"
 ]
 },
@@ -507,8 +518,8 @@
 "n": 45,
 "g": "앱처럼 쓰기와 입력",
 "name": "글자 깨짐 방지",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
 "https://www.gipax.kr/lifesignal/",
 "https://intelcore.kr/solo/"
@@ -518,9 +529,10 @@
 "n": 46,
 "g": "앱처럼 쓰기와 입력",
 "name": "보던 주소를 바깥에 흘리지 않음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5813,
 "bad": [
+"https://baroapp.kr/growth24/ referrer 정책",
 "https://baroapp.kr/media/banners25/ referrer 정책",
 "https://chochanwoo7114-dot.github.io/stockdojo/ referrer 정책"
 ]
@@ -529,8 +541,8 @@
 "n": 47,
 "g": "앱처럼 쓰기와 입력",
 "name": "숫자 칸에는 숫자 자판",
-"seen": 121,
-"ok": 120,
+"seen": 130,
+"ok": 129,
 "bad": [
 "https://chochanwoo7114-dot.github.io/stockdojo/"
 ]
@@ -539,48 +551,48 @@
 "n": 48,
 "g": "앱처럼 쓰기와 입력",
 "name": "연락처 칸 자동 채움",
-"seen": 93,
-"ok": 93,
+"seen": 94,
+"ok": 94,
 "bad": []
 },
 {
 "n": 49,
 "g": "앱처럼 쓰기와 입력",
 "name": "주민번호와 카드번호를 묻지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 50,
 "g": "앱처럼 쓰기와 입력",
 "name": "연락처를 받으면 쓰임을 알림",
-"seen": 93,
-"ok": 93,
+"seen": 94,
+"ok": 94,
 "bad": []
 },
 {
 "n": 51,
 "g": "작동",
 "name": "휴대폰에서 오류 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 52,
 "g": "작동",
 "name": "컴퓨터에서 오류 없음",
-"seen": 5750,
-"ok": 5750,
+"seen": 5811,
+"ok": 5811,
 "bad": []
 },
 {
 "n": 53,
 "g": "작동",
 "name": "이상한 글자 없음",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5815,
 "bad": [
 "https://www.gipax.kr/bugcatch/ undefined원"
 ]
@@ -589,36 +601,37 @@
 "n": 54,
 "g": "작동",
 "name": "빈칸, 0, 큰 수를 넣어도 멀쩡함",
-"seen": 2373,
-"ok": 2373,
+"seen": 2411,
+"ok": 2411,
 "bad": []
 },
 {
 "n": 55,
 "g": "작동",
 "name": "가로 넘침 없음 320",
-"seen": 5755,
-"ok": 5744,
+"seen": 5816,
+"ok": 5804,
 "bad": [
-"https://www.gipax.kr/lens-legacy.html 370 li.px-2 『AGI 다루는 스킬이 돈|div 『AGI 다루는 스킬이 돈",
 "https://globalinvestpartner.com/ai/ 653 a https://chocha",
+"https://baroapp.kr/apps/excelfx/ 322",
+"https://www.gipax.kr/agentops-legacy.html 359 li.px-2 『엑셀 대신 AI』데이터 |b 『엑셀 대신 AI』",
 "https://baroapp.kr/pets/ 347 section#gip-ceo 중소기업 대표 전용 · 1|section#gip-bdy GIP AI 비서실 · 무",
-"https://www.gipax.kr/rulekeep/ 342 input#vcFile |input#rdFile",
 "https://www.gipax.kr/crew-legacy.html 359 li.px-2 『중소기업 AI 재무 혁신|div 『중소기업 AI 재무 혁신",
 "https://www.gipax.kr/saas-legacy.html 326 li ↻월 구독",
-"https://www.gipax.kr/en/meditour.html 335 label Name|input",
-"https://www.gipax.kr/forms/ 356 button 6|button B1",
+"https://www.gipax.kr/d2c-legacy.html 359 li.px-2 『N잡과 AI 부업』AI로|div 『N잡과 AI 부업』AI로",
+"https://www.gipax.kr/vibe-legacy.html 344 li.px-2 『N잡과 AI 부업』AI로|div 『N잡과 AI 부업』AI로",
 "https://chochanwoo7114-dot.github.io/stockdojo/ 324 nav 리서치 팀연습장상품이용 원|a 이용 원칙",
+"https://www.gipax.kr/en/meditour.html 335 label Name|input",
 "https://baroapp.kr/en/ 323 label Name|input",
-"https://baroapp.kr/apps/excelfx/ 322"
+"https://www.gipax.kr/forms/ 356 button 6|button B1"
 ]
 },
 {
 "n": 56,
 "g": "작동",
 "name": "가로 넘침 없음 390",
-"seen": 5755,
-"ok": 5754,
+"seen": 5816,
+"ok": 5815,
 "bad": [
 "https://globalinvestpartner.com/ai/ 653 a https://chocha"
 ]
@@ -627,8 +640,8 @@
 "n": 57,
 "g": "작동",
 "name": "가로 넘침 없음 1280",
-"seen": 5750,
-"ok": 5749,
+"seen": 5811,
+"ok": 5810,
 "bad": [
 "https://globalinvestpartner.com/ai/ 1283 a https://chocha"
 ]
@@ -637,61 +650,61 @@
 "n": 58,
 "g": "작동",
 "name": "못 찾는 파일 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 59,
 "g": "작동",
 "name": "단추마다 이름",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 60,
 "g": "작동",
 "name": "입력 칸마다 이름",
-"seen": 4526,
-"ok": 4512,
+"seen": 4569,
+"ok": 4555,
 "bad": [
-"https://baroapp.kr/apps/contract/ textarea#doc 근 로 계 약 서\n\n바로상",
 "https://baroapp.kr/apps/srtshift/ textarea 1\n00:00:02,500",
 "https://baroapp.kr/music/video/ select#slen2 쇼츠 15초쇼츠 30초쇼츠 / textarea#p-img  / textarea#p-story",
+"https://baroapp.kr/apps/menucost/ input  / input  / input",
+"https://baroapp.kr/music/studio/ textarea#json",
+"https://baroapp.kr/apps/contract/ textarea#doc 근 로 계 약 서\n\n바로상",
 "https://baroapp.kr/apps/csvtable/ textarea | 품목 | 수량 | 단가",
 "https://baroapp.kr/apps/linebreak/ textarea#res 오늘 문을 연 바로상점 ☕",
 "https://baroapp.kr/apps/payslip/ textarea#doc 임 금 명 세 서\n바로상점",
 "https://www.gipax.kr/x/ textarea 韩国小老板都在用的免费工具｜ / textarea 最近发现韩国国会日报社做的一",
 "https://baroapp.kr/apps/link/ input#url",
 "https://baroapp.kr/apps/pdftext/ textarea#res 2027년 사업 계획 요약",
-"https://baroapp.kr/apps/weekly/ textarea#doc 주간 업무 보고 (2026",
-"https://baroapp.kr/apps/dedupe/ textarea#res kim@baro.kr\nle",
-"https://baroapp.kr/apps/lorem/ textarea#tx 오늘 소개할 내용은 누구나"
+"https://baroapp.kr/apps/weekly/ textarea#doc 주간 업무 보고 (2026"
 ]
 },
 {
 "n": 61,
 "g": "안전과 정직",
 "name": "안전한 주소만",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 62,
 "g": "안전과 정직",
 "name": "열쇠가 드러나지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 63,
 "g": "안전과 정직",
 "name": "위험한 코드 없음",
-"seen": 5755,
-"ok": 5734,
+"seen": 5816,
+"ok": 5797,
 "bad": [
 "https://www.gipax.kr/dub.html",
 "https://www.gipax.kr/baddon/",
@@ -699,28 +712,28 @@
 "https://www.gipax.kr/carecenter/",
 "https://www.gipax.kr/global/cart/",
 "https://www.gipax.kr/insa/",
-"https://www.gipax.kr/pay/bugcatch-offline.html",
 "https://www.gipax.kr/pay/",
 "https://www.gipax.kr/pay/shop/",
-"https://www.gipax.kr/rulekeep/",
 "https://baroapp.kr/apps/bizcard/",
-"https://baroapp.kr/apps/certemp/"
+"https://baroapp.kr/apps/certemp/",
+"https://baroapp.kr/apps/gongmun/",
+"https://baroapp.kr/apps/invoice/"
 ]
 },
 {
 "n": 64,
 "g": "안전과 정직",
 "name": "허락한 곳의 스크립트만",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 65,
 "g": "안전과 정직",
 "name": "보장과 1위 같은 말 없음",
-"seen": 5755,
-"ok": 5744,
+"seen": 5816,
+"ok": 5805,
 "bad": [
 "https://www.gipax.kr/agency/semas-2/ ['과 인증서를 달라고 한다 무조건 승인된다고 한다 계약서를 안 주고']",
 "https://www.gipax.kr/agency/semas-2/p1/ ['과 인증서를 달라고 한다 무조건 승인된다고 한다 계약서를 안 주고']",
@@ -739,8 +752,8 @@
 "n": 66,
 "g": "안전과 정직",
 "name": "내부 메모가 없음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
 "https://www.gipax.kr/kbeauty.html ['표기 기준']",
 "https://globalinvestpartner.com/ ['표기 기준', '표기 기준']"
@@ -750,28 +763,27 @@
 "n": 67,
 "g": "안전과 정직",
 "name": "거짓 재촉이 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 68,
 "g": "안전과 정직",
 "name": "파는 화면에 고객센터 번호",
-"seen": 275,
-"ok": 275,
+"seen": 287,
+"ok": 287,
 "bad": []
 },
 {
 "n": 69,
 "g": "안전과 정직",
 "name": "파는 화면에 사업자 정보",
-"seen": 275,
-"ok": 271,
+"seen": 287,
+"ok": 284,
 "bad": [
 "https://www.gipax.kr/bugcatch/",
 "https://www.gipax.kr/bugzero/",
-"https://www.gipax.kr/friends/",
 "https://bojo24.co.kr/debt/"
 ]
 },
@@ -779,47 +791,37 @@
 "n": 70,
 "g": "안전과 정직",
 "name": "개인정보처리방침",
-"seen": 4114,
-"ok": 3916,
+"seen": 4175,
+"ok": 4172,
 "bad": [
-"https://www.gipax.kr/onelifebook.html",
-"https://www.gipax.kr/academy/",
-"https://www.gipax.kr/adshorts/",
-"https://www.gipax.kr/avatar/",
-"https://www.gipax.kr/baddon/",
-"https://www.gipax.kr/bugcatch/",
-"https://www.gipax.kr/bugzero/",
-"https://www.gipax.kr/calldesk/",
-"https://www.gipax.kr/calldesk/hospital/",
-"https://www.gipax.kr/calldesk/realestate/",
-"https://www.gipax.kr/calldesk/restaurant/",
-"https://www.gipax.kr/calldesk/shop/"
+"https://baroapp.kr/growth24/",
+"https://baroapp.kr/media/banners25/",
+"https://chochanwoo7114-dot.github.io/stockdojo/"
 ]
 },
 {
 "n": 71,
 "g": "믿음과 읽기",
 "name": "환불 안내",
-"seen": 275,
-"ok": 275,
+"seen": 287,
+"ok": 287,
 "bad": []
 },
 {
 "n": 72,
 "g": "믿음과 읽기",
 "name": "부가세 표시",
-"seen": 123,
-"ok": 123,
+"seen": 135,
+"ok": 135,
 "bad": []
 },
 {
 "n": 73,
 "g": "믿음과 읽기",
 "name": "버그 신고 자리",
-"seen": 4114,
-"ok": 4099,
+"seen": 4175,
+"ok": 4161,
 "bad": [
-"https://www.gipax.kr/pay/bugcatch-offline.html",
 "https://www.gipax.kr/pay/fail.html",
 "https://www.gipax.kr/pay/",
 "https://www.gipax.kr/pay/pass/",
@@ -830,15 +832,16 @@
 "https://www.gipax.kr/tower/3/",
 "https://www.gipax.kr/tower/4/",
 "https://www.gipax.kr/tower/5/",
-"https://www.gipax.kr/tower/biz/"
+"https://www.gipax.kr/tower/biz/",
+"https://www.gipax.kr/tower/link/"
 ]
 },
 {
 "n": 74,
 "g": "믿음과 읽기",
 "name": "법과 돈 이야기에는 기준을 적음",
-"seen": 351,
-"ok": 348,
+"seen": 383,
+"ok": 380,
 "bad": [
 "https://www.gipax.kr/ask/",
 "https://www.gipax.kr/install/",
@@ -849,63 +852,63 @@
 "n": 75,
 "g": "믿음과 읽기",
 "name": "글자가 또렷함",
-"seen": 5755,
-"ok": 5529,
+"seen": 5816,
+"ok": 5591,
 "bad": [
-"https://www.gipax.kr/calldesk/promo/ b 01 2.84 / b 02 2.84 / b 03 2.84",
-"https://baroapp.kr/apps/aspect/ b 콘텐츠방앗간 2.94",
-"https://baroapp.kr/apps/giftax/ b 용돈학교 2.15",
-"https://baroapp.kr/apps/kidsquiz/ b 용돈학교 2.15",
-"https://baroapp.kr/apps/moneytype/ b 용돈학교 2.15",
-"https://baroapp.kr/apps/revolving/ b 용돈학교 2.15",
-"https://baroapp.kr/calc/saving/100man-20y/ b 용돈학교 2.15",
-"https://baroapp.kr/calc/saving/50man-30y/ b 용돈학교 2.15",
-"https://baroapp.kr/music/youtube-pro/ b 콘텐츠방앗간 2.94",
-"https://intelcore.kr/books/101/ span.gb GIP BOOKS 4.14",
-"https://intelcore.kr/books/126/ span.gb GIP BOOKS 4.33 / span.gb GIP BOOKS 3.99",
-"https://intelcore.kr/books/208/ span.gb GIP BOOKS 4.14 / span.gb GIP BOOKS 4.33"
+"https://baroapp.kr/apps/bookpl/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/conti/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/depositsplit/ b 용돈학교 2.15",
+"https://baroapp.kr/apps/exifclean/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/headline/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/kidsledger/ b 용돈학교 2.15",
+"https://baroapp.kr/apps/prompter/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/readplan/ b 콘텐츠방앗간 2.94 / b 용돈학교 2.15",
+"https://baroapp.kr/apps/serp/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/srtshift/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/apps/utm/ b 콘텐츠방앗간 2.94",
+"https://baroapp.kr/calc/saving/100man-10y/ b 용돈학교 2.15"
 ]
 },
 {
 "n": 76,
 "g": "믿음과 읽기",
 "name": "누르는 곳 24픽셀 이상",
-"seen": 4847,
-"ok": 4843,
+"seen": 4894,
+"ok": 4890,
 "bad": [
-"https://www.gipax.kr/kwave/ button 🔊 23x26 / button 🌐 23x26 / button 🔊 23x26",
+"https://baroapp.kr/music/studio/ summary 가사 (직접 고치면 사람  278x23 / summary 가사 (직접 고치면 사람  278x23 / summary 가사 (직접 고치면 사람  278x23",
 "https://www.gipax.kr/lifesignal/ button  12x12 / button  12x12 / button  12x12",
 "https://baroapp.kr/apps/colorconv/ button CFD3DA 23x44 / button 9FA7B5 23x44 / button 6F7B91 23x44",
-"https://baroapp.kr/music/studio/ summary 가사 (직접 고치면 사람  278x23 / summary 가사 (직접 고치면 사람  278x23 / summary 가사 (직접 고치면 사람  278x23"
+"https://www.gipax.kr/kwave/ button 🔊 23x26 / button 🌐 23x26 / button 🔊 23x26"
 ]
 },
 {
 "n": 77,
 "g": "믿음과 읽기",
 "name": "큰 단추 40픽셀 이상",
-"seen": 4672,
-"ok": 4629,
+"seen": 4715,
+"ok": 4679,
 "bad": [
-"https://www.gipax.kr/agentbuild.html button.gcart-p 490,000원 162x28 / button.gcart-p 월 99,000원 182x28 / button.gcart-p 990,000원 162x28",
 "https://www.gipax.kr/meditour.html button Opening hours? 124x35 / button How do I get t 145x35 / button What should I  153x35",
-"https://bizauto.co.kr/ button.gcart-p 54,900원 105x28 / button.gcart-p 64,900원 105x28",
-"https://www.gipax.kr/academy/class/ button.sl-p ◀ 40x36 / button.sl-x ▶ 40x36",
+"https://www.gipax.kr/hellawyer/ button 전체 58x36 / button 집·임대차 91x36 / button 일·임금 77x36",
+"https://www.gipax.kr/review/ button.on ★ 34x34 / button.on ★ 34x34 / button ★ 34x34",
 "https://www.gipax.kr/welfare/ button.lk 이직확인서 발급 요청서 182x37 / button.lk 피보험자격 확인청구 준비서 216x37 / button.lk 이직 사유 소명서 131x37",
 "https://baroapp.kr/ button.ge-tab 기본 확장형 90x32 / button.ge-tab 비즈니스 완결형 114x32 / button.ge-tab 기술·실행 강조형 119x32",
 "https://baroapp.kr/music/video/ button 스튜디오 곡 99x34 / button.on 내 음원 파일 102x34 / button#stop.btn ■ 멈춤 76x38",
-"https://www.gipax.kr/app/ a.btn 오늘 1분 시작하기 142x37 / a.btn 첫 월 이용권 보기 137x37",
-"https://www.gipax.kr/review/ button.on ★ 34x34 / button.on ★ 34x34 / button ★ 34x34",
-"https://baroapp.kr/pets/ button − 28x28 / button + 28x28 / button − 28x28",
-"https://www.gipax.kr/jodal/ button 예 42x32 / button 아니오 71x32 / button 예 42x32",
-"https://www.gipax.kr/rulekeep/ button.nx2 바우처 제공기관 111x32 / button.nx2 어린이집 68x32 / button.nx2 지역아동센터 94x32"
+"https://www.gipax.kr/academy/class/ button.sl-p ◀ 40x36 / button.sl-x ▶ 40x36",
+"https://www.gipax.kr/insa/ button 지움 44x36 / button 지움 44x36 / button 지움 44x36",
+"https://baroapp.kr/music/studio/ button#jsonOut.btn JSON만 받기 116x38 / button#share.btn 친구에게 알리기 133x38 / button.btn 만들기 70x36",
+"https://www.gipax.kr/hellawyer/store/ button 출시 알림 신청 304x39 / button 출시 알림 신청 302x39 / button 출시 알림 신청 304x39",
+"https://bizauto.co.kr/ button.ge-tab 기본 확장형 90x32 / button.ge-tab 비즈니스 완결형 113x32 / button.ge-tab 기술·실행 강조형 118x32",
+"https://www.gipax.kr/content.html button.gcart-p 월 690,000원 198x28 / button.gcart-p 월 1,290,000원 221x28 / button.gcart-p 월 2,190,000원 221x28"
 ]
 },
 {
 "n": 78,
 "g": "믿음과 읽기",
 "name": "휴대폰 입력 글자 16픽셀",
-"seen": 4526,
-"ok": 4525,
+"seen": 4569,
+"ok": 4568,
 "bad": [
 "https://chochanwoo7114-dot.github.io/stockdojo/ input#stop  14px / input#qty  14px"
 ]
@@ -914,167 +917,169 @@
 "n": 79,
 "g": "믿음과 읽기",
 "name": "본문 글자 14픽셀 이상",
-"seen": 5755,
-"ok": 5552,
+"seen": 5816,
+"ok": 5617,
 "bad": [
 "https://www.gipax.kr/agentbuild.html p.a-ft 앱 없이 시작: 전화 02 13.0",
 "https://www.gipax.kr/meditour.html p.bx-n 메신저 계정 개설·운영은  12.5 / p.mb-nt 기본 월 19만 원(2개  12.5 / p.cy-nt 각 단계의 효과(재구매율· 12.5",
-"https://www.gipax.kr/forms/write/incident/ p.cr 무료 서식 gipax.kr 12.0",
-"https://www.gipax.kr/forms/write/quote/ p.cr 무료 서식 gipax.kr 12.0",
+"https://www.gipax.kr/forms/write/cert/ p.cr 무료 서식 gipax.kr 12.0",
+"https://www.gipax.kr/forms/write/nda/ p.cr 무료 서식 gipax.kr 12.0",
 "https://www.gipax.kr/tax/shop/ p.dv 가입 즉시 웹에서 이용,  12.5",
-"https://intelcore.kr/books/101/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/126/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/208/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/232/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/312/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/348/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
-"https://intelcore.kr/books/424/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0"
+"https://intelcore.kr/books/1/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/122/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/202/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/231/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/311/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/346/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0",
+"https://intelcore.kr/books/421/ p 상호 지팍스(GIPAX)  13.0 / p 모든 내용은 정보 제공·교 13.0"
 ]
 },
 {
 "n": 80,
 "g": "믿음과 읽기",
 "name": "줄 간격 1.4 이상",
-"seen": 5755,
-"ok": 5640,
+"seen": 5816,
+"ok": 5701,
 "bad": [
 "https://www.gipax.kr/agentbuild.html p.c-eye AGENT BUILD ·  1.30",
-"https://www.gipax.kr/local/id/mudik/ p#oh Mobil lebih he 1.16",
-"https://www.gipax.kr/local/sa/appliance-cost/ p#oh نحو ‏40.50 ر.س 1.16",
-"https://www.gipax.kr/local/vn/appliance-cost/ p#oh Khoảng 562.500 1.16",
-"https://www.gipax.kr/local/ae/appliance-cost/ p#oh نحو ‏85.50 د.إ 1.16",
-"https://www.gipax.kr/local/br/appliance-cost/ p#oh Cerca de R$ 21 1.16",
-"https://www.gipax.kr/local/id/ p#oh Kelebihan biay 1.16",
-"https://www.gipax.kr/local/id/motor-listrik/ p#oh Hemat Rp 271.5 1.16",
-"https://www.gipax.kr/local/sa/unpaid-wages/ p#oh اطلب ‏2,000 ر. 1.16",
-"https://www.gipax.kr/local/sg/unpaid-wages/ p#oh Ask for $1,120 1.16",
-"https://www.gipax.kr/local/th/unpaid-wages/ p#oh ทวง ฿4,800 เป็ 1.16",
-"https://www.gipax.kr/local/vn/unpaid-wages/ p#oh Yêu cầu 4.000. 1.16"
+"https://www.gipax.kr/local/ae/room-split/ p#oh الغرفة الكبيرة 1.16",
+"https://www.gipax.kr/local/br/commute-cost/ p#oh Mais barato: C 1.16",
+"https://www.gipax.kr/local/ch/room-split/ p#oh Grosses Zimmer 1.16",
+"https://www.gipax.kr/local/es/commute-cost/ p#oh Lo más barato: 1.16",
+"https://www.gipax.kr/local/es/room-split/ p#oh Habitación gra 1.16",
+"https://www.gipax.kr/local/fr/commute-cost/ p#oh Le moins cher  1.16",
+"https://www.gipax.kr/local/fr/room-split/ p#oh Grande chambre 1.16",
+"https://www.gipax.kr/local/id/deposit-kos/ p#oh Harus kembali  1.16",
+"https://www.gipax.kr/local/it/commute-cost/ p#oh Il più economi 1.16",
+"https://www.gipax.kr/local/mx/card-payoff/ p#oh Este pago no c 1.16",
+"https://www.gipax.kr/local/mx/repair-request/ p#oh Pídalo por esc 1.16"
 ]
 },
 {
 "n": 81,
 "g": "속도와 첫 화면",
 "name": "화면이 밀리지 않음",
-"seen": 5755,
-"ok": 3925,
+"seen": 5816,
+"ok": 4010,
 "bad": [
 "https://www.gipax.kr/agentbuild.html 0.26 0.25 BODY. 0>24 / 0.01 BUTTON.csd-fab 745>680",
-"https://www.gipax.kr/agency/keco/ 0.65 0.65 SECTION.b 262>322,FOOTER.b 725>0,P. 204>264",
-"https://www.gipax.kr/agency/nhis/ 0.65 0.65 SECTION.b 262>322,FOOTER.b 725>0,P. 204>264",
-"https://www.gipax.kr/city/g/abuse-log/ 0.15 0.15 DIV. 546>0",
-"https://www.gipax.kr/city/g/bus-cost/ 0.11 0.11 DIV. 506>0",
-"https://www.gipax.kr/city/g/handover/ 0.21 0.21 DIV. 506>0",
-"https://www.gipax.kr/city/g/leave-days/ 0.11 0.11 DIV. 506>768",
-"https://www.gipax.kr/city/g/one-page/ 0.23 0.23 DIV. 546>0",
-"https://www.gipax.kr/city/g/pump-check/ 0.17 0.17 DIV. 506>0",
-"https://www.gipax.kr/city/g/snow-salt/ 0.17 0.17 DIV. 506>0",
-"https://www.gipax.kr/city/r/care-grade/ 0.12 0.12 DIV. 546>0",
-"https://www.gipax.kr/city/r/emergency-aid/ 0.16 0.16 DIV. 506>0"
+"https://www.gipax.kr/agency/gongyoung/ 0.14 0.14 FOOTER.b 725>0",
+"https://www.gipax.kr/agency/kosha/ 0.14 0.14 FOOTER.b 725>0",
+"https://www.gipax.kr/city/g/biz-card/ 0.21 0.21 DIV. 506>0",
+"https://www.gipax.kr/city/g/dump-plan/ 0.20 0.20 DIV. 506>0",
+"https://www.gipax.kr/city/g/kpi-rate/ 0.11 0.11 DIV. 506>0",
+"https://www.gipax.kr/city/g/sample-size/ 0.11 0.11 DIV. 506>0",
+"https://www.gipax.kr/city/g/work-safe/ 0.20 0.20 DIV. 506>0",
+"https://www.gipax.kr/city/n/grandcare-log/ 0.11 0.11 DIV. 506>818",
+"https://www.gipax.kr/city/r/banner-report/ 0.14 0.14 DIV. 546>0",
+"https://www.gipax.kr/city/r/call-bus/ 0.20 0.20 DIV. 546>0",
+"https://www.gipax.kr/city/r/delivery-net/ 0.17 0.17 DIV. 506>0"
 ]
 },
 {
 "n": 82,
 "g": "속도와 첫 화면",
 "name": "1.5초 안에 뜸",
-"seen": 5755,
-"ok": 5749,
+"seen": 5816,
+"ok": 5811,
 "bad": [
-"https://www.gipax.kr/agentbuild.html 1.9초",
-"https://bizauto.co.kr/ 1.7초",
-"https://baroapp.kr/pets/ 2.1초",
-"https://www.gipax.kr/creator.html 1.9초",
-"https://www.gipax.kr/ 3.4초",
-"https://intelcore.kr/solo/ 2.4초"
+"https://www.gipax.kr/lens-legacy.html 1.5초",
+"https://intelcore.kr/solo/ 2.7초",
+"https://www.gipax.kr/content.html 1.8초",
+"https://baroapp.kr/pets/ 2.3초",
+"https://www.gipax.kr/ 4.0초"
 ]
 },
 {
 "n": 83,
 "g": "속도와 첫 화면",
 "name": "화면 부품 3,000개 이하",
-"seen": 5755,
-"ok": 5721,
+"seen": 5816,
+"ok": 5782,
 "bad": [
-"https://www.gipax.kr/agentbuild.html 6329",
-"https://bizauto.co.kr/ 6866",
-"https://www.gipax.kr/lens-legacy.html 5887",
-"https://www.gipax.kr/welfare/ 3463",
+"https://www.gipax.kr/agentbuild.html 6271",
+"https://www.gipax.kr/welfare/ 3467",
 "https://baroapp.kr/ 3068",
 "https://matgimai.com/ 4680",
-"https://www.gipax.kr/agentops-legacy.html 6063",
-"https://www.gipax.kr/niche-legacy.html 5872",
-"https://baroapp.kr/pets/ 3507",
-"https://www.gipax.kr/content.html 6369",
-"https://www.gipax.kr/homes/link/ 3332",
-"https://www.gipax.kr/creator.html 6492"
+"https://www.gipax.kr/lens-legacy.html 5887",
+"https://intelcore.kr/solo/ 8873",
+"https://www.gipax.kr/agentops-legacy.html 5752",
+"https://www.gipax.kr/niche-legacy.html 5561",
+"https://www.gipax.kr/hellawyer/store/ 5415",
+"https://www.gipax.kr/lifesignal/ 7857",
+"https://bizauto.co.kr/ 6620",
+"https://www.gipax.kr/content.html 6469"
 ]
 },
 {
 "n": 84,
 "g": "속도와 첫 화면",
 "name": "우리 파일 합계 2MB 이하",
-"seen": 5755,
-"ok": 5746,
+"seen": 5816,
+"ok": 5804,
 "bad": [
-"https://baroapp.kr/cardnews/ 6000KB",
+"https://intelcore.kr/solo/ 2374KB",
+"https://www.gipax.kr/lifesignal/ 5203KB",
+"https://www.gipax.kr/content.html 2022KB",
+"https://www.gipax.kr/app/ 1974KB",
+"https://baroapp.kr/cardnews/ 5992KB",
 "https://baroapp.kr/media/banners25/ 4946KB",
-"https://baroapp.kr/pets/ 48989KB",
-"https://bizauto.co.kr/pdf-excel.html 2816KB",
-"https://www.gipax.kr/kwave/ 3745KB",
+"https://baroapp.kr/pets/ 49019KB",
+"https://bizauto.co.kr/pdf-excel.html 2877KB",
 "https://www.gipax.kr/pdfxl/ 2439KB",
-"https://www.gipax.kr/lifesignal/ 5861KB",
-"https://www.gipax.kr/ 4269KB",
-"https://intelcore.kr/solo/ 2207KB"
+"https://www.gipax.kr/ 4046KB",
+"https://intelcore.kr/ 1988KB",
+"https://www.gipax.kr/kwave/ 3807KB"
 ]
 },
 {
 "n": 85,
 "g": "속도와 첫 화면",
 "name": "첫 화면에 할 일이 있음",
-"seen": 5755,
-"ok": 5705,
+"seen": 5816,
+"ok": 5765,
 "bad": [
 "https://www.gipax.kr/adfilm/ 첫 화면에 없음",
-"https://www.gipax.kr/ask/bojo24/ 첫 화면에 없음",
-"https://www.gipax.kr/ask/hellolaw/ 첫 화면에 없음",
-"https://www.gipax.kr/ask/matgim/ 첫 화면에 없음",
-"https://www.gipax.kr/ask/together/ 첫 화면에 없음",
-"https://www.gipax.kr/monthly/ 첫 화면에 없음",
 "https://www.gipax.kr/ask/bizauto/ 첫 화면에 없음",
 "https://www.gipax.kr/ask/halfday/ 첫 화면에 없음",
 "https://www.gipax.kr/ask/margin/ 첫 화면에 없음",
 "https://www.gipax.kr/ask/tax/ 첫 화면에 없음",
-"https://www.gipax.kr/in/collage/ 첫 화면에 없음",
-"https://www.gipax.kr/oneday/ 첫 화면에 없음"
+"https://www.gipax.kr/story/play/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/baroapp/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/guard/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/lifesignal/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/stock/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/bojo24/ 첫 화면에 없음",
+"https://www.gipax.kr/ask/hellolaw/ 첫 화면에 없음"
 ]
 },
 {
 "n": 86,
 "g": "속도와 첫 화면",
 "name": "큰 제목이 첫 화면에 있음",
-"seen": 5755,
-"ok": 5674,
+"seen": 5816,
+"ok": 5737,
 "bad": [
 "https://www.gipax.kr/agentbuild.html 1364",
-"https://www.gipax.kr/app/blank.html -1",
-"https://www.gipax.kr/global/ae/en/ 885",
-"https://www.gipax.kr/global/de/en/ 885",
-"https://www.gipax.kr/global/it/en/ 885",
-"https://www.gipax.kr/global/sa/ko/ 853",
-"https://www.gipax.kr/global/tw/ko/ 853",
+"https://www.gipax.kr/global/br/ko/ 853",
+"https://www.gipax.kr/global/fr/en/ 885",
+"https://www.gipax.kr/global/in/ 885",
+"https://www.gipax.kr/global/mx/en/ 885",
+"https://www.gipax.kr/global/th/en/ 885",
+"https://www.gipax.kr/global/vn/ko/ 853",
+"https://baroapp.kr/ 1380",
+"https://baroapp.kr/l/ -1",
 "https://www.gipax.kr/lens-legacy.html 1510",
-"https://www.gipax.kr/global/ca/ko/ 853",
-"https://www.gipax.kr/global/de/ 917",
-"https://www.gipax.kr/global/gb/ko/ 853",
-"https://www.gipax.kr/global/it/ 917"
+"https://www.gipax.kr/global/br/en/ 885",
+"https://www.gipax.kr/global/ch/ko/ 870"
 ]
 },
 {
 "n": 87,
 "g": "속도와 첫 화면",
 "name": "단추를 눌러도 오류 없음",
-"seen": 4434,
-"ok": 4432,
+"seen": 4458,
+"ok": 4456,
 "bad": [
 "https://www.gipax.kr/in/made/ Uncaught TypeError: Cannot read properties of undefined (reading 'y') / Uncaught TypeError: Cannot read properties of undefined (reading 'y')",
 "https://www.gipax.kr/in/shoot/ Uncaught TypeError: Cannot read properties of undefined (reading '0') / Uncaught TypeError: Cannot read properties of undefined (reading '0')"
@@ -1084,72 +1089,72 @@
 "n": 88,
 "g": "속도와 첫 화면",
 "name": "같은 이름표가 두 번 없음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
-"https://baroapp.kr/apps/pressrelease/ next",
-"https://www.gipax.kr/earn/ rl"
+"https://www.gipax.kr/earn/ rl",
+"https://baroapp.kr/apps/pressrelease/ next"
 ]
 },
 {
 "n": 89,
 "g": "속도와 첫 화면",
 "name": "열자마자 창이 뜨지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 90,
 "g": "속도와 첫 화면",
 "name": "열기만 해서는 보내지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 91,
 "g": "끝까지 챙기기",
 "name": "동의 없는 쿠키 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 92,
 "g": "끝까지 챙기기",
 "name": "기기에 연락처를 몰래 남기지 않음",
-"seen": 5755,
-"ok": 5706,
+"seen": 5816,
+"ok": 5767,
 "bad": [
-"https://www.gipax.kr/city/g/handover/ gip-city-handover",
-"https://www.gipax.kr/city/r/emergency-aid/ gip-city-emergency-aid",
-"https://www.gipax.kr/city/r/minwon-letter/ gip-city-minwon-letter",
-"https://www.gipax.kr/city/r/refuse-appeal/ gip-city-refuse-appeal",
-"https://www.gipax.kr/city/r/school-note/ gip-city-school-note",
-"https://www.gipax.kr/univ/up-refund-rule/ gip-city-up-refund-rule",
+"https://www.gipax.kr/city/r/banner-report/ gip-city-banner-report",
+"https://www.gipax.kr/city/r/call-bus/ gip-city-call-bus",
+"https://www.gipax.kr/city/r/landlord-fix/ gip-city-landlord-fix",
+"https://www.gipax.kr/city/r/meal-ask/ gip-city-meal-ask",
+"https://www.gipax.kr/univ/up-cover-mail/ gip-city-up-cover-mail",
+"https://www.gipax.kr/city/r/group-petition/ gip-city-group-petition",
+"https://www.gipax.kr/city/r/market-post/ gip-city-market-post",
+"https://www.gipax.kr/city/r/smell-log/ gip-city-smell-log",
 "https://www.gipax.kr/city/r/dump-report/ gip-city-dump-report",
 "https://www.gipax.kr/city/r/late-care/ gip-city-late-care",
 "https://www.gipax.kr/city/r/parking-ask/ gip-city-parking-ask",
-"https://www.gipax.kr/city/r/school-accident/ gip-city-school-accident",
-"https://www.gipax.kr/libapp/book-home/ gip-city-book-home",
-"https://www.gipax.kr/libapp/world-books/ gip-city-world-books"
+"https://www.gipax.kr/city/r/school-accident/ gip-city-school-accident"
 ]
 },
 {
 "n": 93,
 "g": "끝까지 챙기기",
 "name": "다시 열어도 오류 없음",
-"seen": 5750,
-"ok": 5750,
+"seen": 5811,
+"ok": 5811,
 "bad": []
 },
 {
 "n": 94,
 "g": "끝까지 챙기기",
 "name": "스크립트가 꺼져도 제목이 보임",
-"seen": 5755,
-"ok": 5751,
+"seen": 5816,
+"ok": 5812,
 "bad": [
 "https://www.gipax.kr/app/blank.html",
 "https://www.gipax.kr/growth/home200.html",
@@ -1161,8 +1166,8 @@
 "n": 95,
 "g": "끝까지 챙기기",
 "name": "글자를 1.25배로 키워도 넘치지 않음",
-"seen": 5755,
-"ok": 5753,
+"seen": 5816,
+"ok": 5814,
 "bad": [
 "https://globalinvestpartner.com/ai/ 653 a https://chocha",
 "https://baroapp.kr/apps/excelfx/ 397"
@@ -1172,64 +1177,64 @@
 "n": 96,
 "g": "끝까지 챙기기",
 "name": "인쇄해도 본문이 나옴",
-"seen": 5755,
-"ok": 4992,
+"seen": 5816,
+"ok": 5053,
 "bad": [
 "https://www.gipax.kr/adfilm/ 0",
-"https://www.gipax.kr/boss/privacy.html 0",
-"https://www.gipax.kr/city/103/ 0",
-"https://www.gipax.kr/city/112/ 0",
-"https://www.gipax.kr/city/121/ 0",
-"https://www.gipax.kr/city/130/ 0",
-"https://www.gipax.kr/city/14/ 0",
-"https://www.gipax.kr/city/149/ 0",
-"https://www.gipax.kr/city/158/ 0",
-"https://www.gipax.kr/city/167/ 0",
-"https://www.gipax.kr/city/176/ 0",
-"https://www.gipax.kr/city/185/ 0"
+"https://www.gipax.kr/city/101/ 0",
+"https://www.gipax.kr/city/110/ 0",
+"https://www.gipax.kr/city/12/ 0",
+"https://www.gipax.kr/city/129/ 0",
+"https://www.gipax.kr/city/138/ 0",
+"https://www.gipax.kr/city/147/ 0",
+"https://www.gipax.kr/city/156/ 0",
+"https://www.gipax.kr/city/165/ 0",
+"https://www.gipax.kr/city/174/ 0",
+"https://www.gipax.kr/city/183/ 0",
+"https://www.gipax.kr/city/192/ 0"
 ]
 },
 {
 "n": 97,
 "g": "끝까지 챙기기",
 "name": "붙박이 칸이 화면을 가리지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 98,
 "g": "끝까지 챙기기",
 "name": "깨진 그림 없음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 99,
 "g": "끝까지 챙기기",
 "name": "키보드 순서를 바꾸지 않음",
-"seen": 5755,
-"ok": 5755,
+"seen": 5816,
+"ok": 5816,
 "bad": []
 },
 {
 "n": 100,
 "g": "끝까지 챙기기",
 "name": "끝에 물어볼 곳이 있음",
-"seen": 5755,
-"ok": 5745,
+"seen": 5816,
+"ok": 5806,
 "bad": [
-"https://www.gipax.kr/tower/biz/ 없음",
 "https://www.gipax.kr/tower/5/ 없음",
-"https://www.gipax.kr/growth/home200.html 없음",
+"https://www.gipax.kr/tower/4/ 없음",
+"https://www.gipax.kr/tower/biz/ 없음",
 "https://www.gipax.kr/tower/link/ 없음",
 "https://baroapp.kr/media/banners25/ 없음",
+"https://www.gipax.kr/growth/home200.html 없음",
 "https://www.gipax.kr/tower/ 없음",
 "https://www.gipax.kr/tower/1/ 없음",
 "https://www.gipax.kr/tower/2/ 없음",
-"https://www.gipax.kr/tower/3/ 없음",
-"https://www.gipax.kr/tower/4/ 없음"
+"https://www.gipax.kr/tower/3/ 없음"
 ]
 }
 ]
