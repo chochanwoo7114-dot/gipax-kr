@@ -1,1 +1,1 @@
-window.GIPAX_CART={"ok": false, "at": "2026-12-29 07:35"};
+window.GIPAX_CART={"ok": true, "at": "2026-12-29 10:13"};
