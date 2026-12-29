@@ -1,16 +1,14 @@
-/* 금융감독원 금융상품한눈에에서 그때그때 불러온다. 받은 금리는 이 화면이 열려 있는 동안만 쓰고 어디에도 저장하지 않는다.
-   안 되면 rate.json(조회한 날짜가 적힌 자료)을 그대로 쓴다. 사업자대출(b)과 신협은 분류가 달라 불러오지 않는다. */
-window.RL=(function(){'use strict';var U='https://rate-live-production.up.railway.app/r?',LV={},T={},F={},GN={B:'은행',S:'저축은행',I:'보험',C:'카드와 캐피탈',U:'신협'};
-var A=[['케이비','kb'],['디비','db'],['엔에이치','nh'],['아이엠','im'],['비엔케이','bnk'],['제이비','jb'],['비씨','bc'],['오케이','ok'],['에이비엘','abl'],['화재해상보험','화재'],['해상화재보험','해상'],['생명보험','생명']],X={'한국스탠다드차타드은행':'sc제일은행','중소기업은행':'ibk기업은행','농협은행':'nh농협은행','수협은행':'sh수협은행'};
-function bare(s){return String(s).replace(/주식회사|\(주\)|㈜/g,'').trim()}
-function nz(s){s=bare(s).replace(/\s/g,'').toLowerCase();A.forEach(function(a){s=s.replace(a[0],a[1])});return X[s]||s}
-function row(k,i,x){var n=x[2];if(k=='d')return[i,n,x[3],x[4],x[5]||'제한없음'];if(k=='s')return[i,n,x[3],x[4],String(x[6]).replace('적립식',''),x[5]||'제한없음'];if(k=='c')return[i,x[5]||n,x[3].join('/'),x[4]];return[i,n,x[3],x[4],x[5]]}
-function one(D,id){if(T[id]&&Date.now()-T[id]<6e5)return Promise.resolve(false);if(F[id])return F[id];var k=id[0],g=id[1],c=window.AbortController?new AbortController():null,tm=setTimeout(function(){c&&c.abort()},25000);
-return F[id]=fetch(U+'k='+k+'&g='+g,c?{signal:c.signal}:{}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var old=(D.p[id]||[]).length;if(!j.r||!j.r.length||j.r.length<old*.6)throw 0;var m={};D.co.forEach(function(c,i){if(c[1]==g)m[nz(c[0])]=i});
-D.p[id]=j.r.map(function(x){var n=nz(x[1]);if(m[n]==null){m[n]=D.co.length;D.co.push([bare(x[1]).replace('생명보험','생명'),g,'',''])}return row(k,m[n],x)});LV[id]=j.at;return true}).catch(function(){return false}).then(function(v){clearTimeout(tm);T[id]=Date.now();delete F[id];return v})}
-function day(s){return String(s).slice(0,10).replace(/-/g,'.')}
-return{ids:function(k,gs){return'dshjc'.indexOf(k)<0?[]:gs.filter(function(g){return g!='U'&&!(g=='I'&&(k=='d'||k=='s'))&&!(g=='C'&&k!='c')}).map(function(g){return k+g})},
-load:function(D,ids,done){Promise.all(ids.map(function(i){return one(D,i)})).then(function(v){if(v.some(Boolean))done()})},
-has:function(i){return!!LV[i]},
-/* 언제 금리인지 한 줄로 */
-when:function(D,k,gs){var a=[],b=[],t='';gs.forEach(function(g){var v=LV[k+g];if(v){a.push(GN[g]);if(!t||v<t)t=v}else if(g=='U'||(D.p[k+g]||[]).length)b.push(GN[g])});var o=Math.floor((Date.now()-new Date(D.at+'T00:00+09:00'))/864e5),l=day(D.at)+'에 조회한 금리입니다'+(o>10?'('+o+'일 전)':'')+'.';if(!a.length)return b.length?l:'';var h=day(t)+' '+t.slice(11)+'에 금융감독원에서 바로 불러온 금리입니다.';return b.length?a.join(', ')+': '+h+' '+b.join(', ')+': '+l:h}}})();
+/* 금융감독원 금융상품한눈에를 그때그때 부른다. 받은 금리는 화면을 닫으면 사라지고 어디에도 저장하지 않는다. */
+(function(){'use strict';var U='https://rate-live-production.up.railway.app/r',D={co:[],p:{},at:''},ix={},job={},full={};
+/* 공시에 적힌 긴 이름을 손님이 아는 이름으로 */
+var ALIAS={'한국스탠다드차타드은행':'SC제일은행','농협은행':'NH농협은행','중소기업은행':'IBK기업은행','한국산업은행':'KDB산업은행','국민은행':'KB국민은행','수협은행':'Sh수협은행'},SHORT=[['엔에이치','NH'],['비엔케이','BNK'],['에이치비','HB'],['아이비케이','IBK'],['에이비엘','ABL'],['제이비','JB'],['케이비','KB'],['엠지캐','MG캐'],['아이엠','iM'],['디비캐','DB캐'],['오케이','OK'],['비씨카','BC카'],['비엠더블유','BMW ']];
+function nm(s){s=String(s||'').replace(/\s*(주식회사|\(주\)|㈜)\s*/g,'').trim();s=s.replace(/생명보험$/,'생명').replace(/손해보험$/,'손해보험').replace(/화재해상보험$/,'화재').replace(/해상화재보험$/,'해상');SHORT.forEach(function(x){if(s.indexOf(x[0])==0)s=s.replace(x[0],x[1])});return ALIAS[s]||s}
+function add(c,n,g){if(ix[c]==null){ix[c]=D.co.length;D.co.push([nm(n),g,'','',c])}return ix[c]}
+function get(k,g,f,t){return fetch(U+'?k='+k+'&g='+g+(f?'&f='+f:''),{cache:'no-store'}).then(function(r){return r.json().catch(function(){return{e:'net'}})},function(){return{e:'net'}}).then(function(j){if(j.e){if(j.e=='net'&&!t)return new Promise(function(y){setTimeout(y,2500)}).then(function(){return get(k,g,f,1)});var x=new Error(j.e);x.code=j.e;throw x}D.at=j.at;return j.r})}
+function row(k,g,x){var i=add(x[0],x[1],g),n=x[2];return k=='d'?[i,n,x[3],x[4],x[5]]:k=='s'?[i,n,x[3],x[4],x[6],x[5]]:k=='c'?[i,x[5]&&x[5]!='일반신용대출'&&n.indexOf(x[5])<0?n+' ('+x[5]+')':n,x[3].join('/'),x[4]]:k=='b'?[i,n,x[3],String(x[4]).replace(/대출/g,'').replace(/,\s*/g,', ')||'종류 확인',x[5]||'제한없음']:[i,n,x[3],x[4],x[5]]}
+/* need('d','BS') 한 업권 전체. 이미 부른 것은 다시 부르지 않는다. 한 곳만 안 되면 나머지는 보여 준다 */
+function need(k,gs){var bad=0,err;return Promise.all(gs.split('').map(function(g){var i=k+g;if(!job[i])job[i]=get(k,g).then(function(r){if(k=='co')r.forEach(function(x){if(/중앙회$/.test(x[1]))return;var c=D.co[add(x[0],x[1],g)];c[2]=/^https?:\/\//.test(x[2])?x[2]:x[2]?'http://'+x[2]:'';c[3]=x[3]});else{D.p[i]=r.map(function(x){return row(k,g,x)});full[i]=1}});return job[i].catch(function(e){delete job[i];bad++;err=e})})).then(function(){if(bad==gs.length)throw err;return bad})}
+/* 기관 한 곳의 모든 상품 */
+function one(c,g){var S={B:'dshjcb',S:'dshjcb',I:'hjcb',C:'cb'}[g],o={},bad=0,err;return Promise.all(S.split('').map(function(k){if(full[k+g]){o[k]=D.p[k+g].filter(function(x){return D.co[x[0]][4]==c});return}return get(k,g,c).then(function(r){o[k]=r.filter(function(x){return x[0]==c}).map(function(x){return row(k,g,x)})},function(e){bad++;err=e;o[k]=[]})})).then(function(){if(bad==S.length)throw err;o.bad=bad;return o})}
+function why(e){return e&&e.code=='020'?'오늘 불러올 수 있는 횟수를 모두 썼습니다. 내일 다시 열리며, 지금은 금융감독원 화면에서 볼 수 있습니다.':'지금 금융감독원 자료를 불러오지 못했습니다. 잠시 뒤 새로 고치거나 금융감독원 화면에서 보세요.'}
+window.GRL={D:D,ix:ix,need:need,one:one,why:why,fresh:function(){job={};full={};D.p={}},src:'https://finlife.fss.or.kr/'}})();

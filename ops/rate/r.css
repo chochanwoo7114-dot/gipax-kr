@@ -15,3 +15,4 @@
 @media(max-width:640px){.st{grid-template-columns:1fr}.ct2 label{width:100%}.ct2>div{width:100%}.ct2 button{flex:1 1 auto;padding:10px}.led strong{font-size:31px}.ro .r{font-size:25px}#nl{max-height:560px}#cb tbody th{min-width:150px}}
 @media(max-width:400px){header nav a{padding:10px 7px}}
 .ci{padding:0 0 clamp(44px,6vw,80px)}.ci .w{grid-template-columns:minmax(0,340px) 1fr}@media(max-width:800px){.ci .w{grid-template-columns:1fr}.ci img{max-width:250px}}
+@media(max-width:370px){header .w{flex-wrap:wrap}header nav{flex:1 1 100%;min-width:0;flex-wrap:wrap;gap:0 4px}}

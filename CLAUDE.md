@@ -46,6 +46,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 값이나 상품을 바꾸면 `python3 ops/ladder/build.py && python3 ops/ladder/price.py`. 모든 상품은 종류와 값을 적는다. "상담 후 견적"이라고만 쓰지 않는다. -Y1 상품 원고는 공개 저장소에 두지 않는다.
 
 ## 500개 홈 (2026-12-29)
-전체 목록은 /500/ (`ops/h500`). 새 홈을 열면 `ops/h500/open.json` 에 이름과 주소를 더하고 `python3 ops/h500/build.py && python3 ops/h500/link.py` 를 돌린다. 로고는 `500/ci.svg, h.svg, mark.svg` 이고 `ops/h500/ci.py` 로만 뽑는다. 금리 자료(`rate/rate.json`)는 공시 화면을 읽은 날짜(at)를 함께 바꾼다. 외부 사이트를 자동으로 긁어 오는 작업은 만들지 않는다.
+전체 목록은 /500/ (`ops/h500`). 새 홈을 열면 `ops/h500/open.json` 에 이름과 주소를 더하고 `python3 ops/h500/build.py && python3 ops/h500/link.py` 를 돌린다. 로고는 `500/ci.svg, h.svg, mark.svg` 이고 `ops/h500/ci.py` 로만 뽑는다. 예금과 대출 금리는 `rate/live.js` 가 중계 서버(`ops/rate/fn.ts`, Railway rate-live)를 거쳐 금융감독원에서 그때그때 부르고, 저장소에 금리 숫자를 두지 않는다. 인증키는 Railway 비밀 변수 FINLIFE_KEY 에만 있다. 하루 10,000번 한도이므로 고른 종류만 부른다. 외부 사이트를 자동으로 긁어 오는 작업은 만들지 않는다.
 
 금리 자료 주의: 금융감독원 오픈API 약관 제9조는 받은 정보를 복제, 저장, 전송하지 못하게 하고 실시간 연동과 출처 표시만 허락한다. 저작권 정책도 영리 이용은 사전 협의를 요구한다(2026-12-29 확인). 다른 홈페이지에 넣어 쓰는 창(위젯)은 만들지 않는다.
