@@ -1,4 +1,4 @@
-/* 슈퍼 홈: 국기로 말 바꾸기, 대표 홈 200곳 갈래 고르기. 상호와 큰 제목은 tr.json 의 글을 쓰고 나머지는 GIPTR(gip-tr.js) 자동 번역이 맡는다 */
+/* 슈퍼 앱: 국기로 말 바꾸기, 대표 홈 200곳 갈래 고르기. 상호와 큰 제목은 tr.json 의 글을 쓰고 나머지는 GIPTR(gip-tr.js) 자동 번역이 맡는다 */
 (function(){var D=document,A=function(s,r){return[].slice.call((r||D).querySelectorAll(s))},T=window.GIPTR,H=D.documentElement,q=D.getElementById('q'),R=D.getElementById('r'),tn=D.getElementById('tn'),U=null,L='ko';
 function mem(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 var gb=A('.gb button');function pick(g){gb.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.g===g)});A('.rg').forEach(function(s){s.hidden=g!=='-1'&&s.dataset.g!==g})}

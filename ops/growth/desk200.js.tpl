@@ -81,7 +81,7 @@
   }
   // 2026-12-29 대표 지시: 상품 칸마다 상품 그림 (gip-art.js, 만드는 곳 ops/pimg)
   function art() { if (window.GIPART || D.getElementById('gip-art-js') || !D.querySelector('a[href*="/pay/"][href*="#"],[data-id],[data-add],[data-code],[data-buy],table')) return; var s = D.createElement('script'); s.id = 'gip-art-js'; s.src = 'https://baroapp.kr/shared/gip-art.js?v=__AV__'; D.head.appendChild(s); }
-  // 2026-12-28 대표 지시: 슈퍼 홈에서 고른 나라 말이 다른 홈에서도 이어진다 (gip-tr.js)
+  // 2026-12-28 대표 지시: 슈퍼 앱에서 고른 나라 말이 다른 홈에서도 이어진다 (gip-tr.js)
   function tr() {
     if (HAS || window.GIPTR || D.getElementById('gip-tr-js') || !/^ko/.test(D.documentElement.lang || 'ko') || !(/(?:^|; )googtrans=\/ko\/(?!ko)/.test(D.cookie) || /[?&]gtl=/.test(location.search))) return;
     var s = D.createElement('script'); s.id = 'gip-tr-js'; s.src = 'https://baroapp.kr/shared/gip-tr.js?v=1'; D.head.appendChild(s);

@@ -46,7 +46,7 @@ for s,(ko,en) in NM.items():
             elif s=='biz': t=t.replace('<b>GIP 패키지 사업부</b>',f'<b style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</b>')
             elif s=='brief': t=t.replace('<a href="/brief/">우리 조합 소식지</a>',f'<a href="/brief/" style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</a>')
             elif s in('salim','jip'): t=t.replace(f'<a href="/{s}/"><b>',f'<a href="/{s}/">{img}<b>',1)
-            elif s=='local': t=t.replace('<header><div class="w"><a href="/homes/">GIP 슈퍼 홈</a>',f'<header><div class="w" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 20px"><a href="/local/" style="gap:10px">{img}{ko}</a><a href="/homes/">GIP 슈퍼 홈</a>')
+            elif s=='local': t=t.replace('<header><div class="w"><a href="/homes/">GIP-슈퍼 앱</a>',f'<header><div class="w" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 20px"><a href="/local/" style="gap:10px">{img}{ko}</a><a href="/homes/">GIP-슈퍼 앱</a>')
             elif s=='music': t=t.replace('<a href="/music/">지팍스 AI 음원</a>',f'<a href="/music/" style="display:inline-flex;align-items:center;gap:10px">{img}지팍스 AI 음원</a>')
             elif s=='branch': t=t.replace('<div class="w top"><a href="/"><strong>GIPAX</strong></a><span>',f'<div class="w top"><a href="/branch/" style="gap:10px;font-weight:700;text-decoration:none">{img}{ko}</a><span><a href="/" style="margin-right:16px">지팍스</a>')
             if img not in t: print('머리에 마크를 못 넣음',f)

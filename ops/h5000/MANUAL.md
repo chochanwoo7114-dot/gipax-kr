@@ -1,4 +1,4 @@
-# GIP 슈퍼 홈 (gipax.kr/homes) 매뉴얼
+# GIP-슈퍼 앱 (gipax.kr/homes) 매뉴얼
 - 5,000칸 = 50개 관 × 100곳. 명단은 rows.json, 관 이름과 이어지는 길은 halls.json.
 - 새 홈을 열 때: 페이지를 올리고 open.json 에 {"H12-001":"/주소/"} 를 더한 뒤 `python3 ops/h5000/build.py`.
 - 관 하나를 통째로 만들 때: c11.txt·themes11.txt 처럼 내용을 쓰고 hall12.py 를 본떠 만든다.
