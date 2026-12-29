@@ -14,8 +14,24 @@ near={}
 for x in X:
     for i in x[1:]:near.setdefault(i,[]).extend(j for j in x[1:] if j!=i)
 KR=[p for k in json.loads(rd(G+'/ops/global/ten.json'))['kr'] for p in P if p[0]==k]
+# 값 정책(2026-12-30, ops/pricing/RULES.md): 첫 상품은 1만 원 맞춤 점검표, 열 가지는 싼 것부터 큰 것까지 고루. 기관 상품 앞에는 24만~99만 원 다리를 놓는다
+BR={148:'06 09 10',149:'06 09 10',150:'06 09 10',151:'09 20 06',152:'09 20 06',42:'09 20 06',184:'20 17 18',186:'20 17 18',187:'20 17 18',41:'07 20 17',163:'20 17 18',183:'06 08 20',185:'08 20 18',200:'20 17 18',126:'06 09 20',145:'20 17 18'};PD={p[0]:p for p in P}
+def mine(i):
+    v=own.get(i,[]);e=[PD[c] for c in {185:['ANSIM-TENK']}.get(i,[])] or [p for p in v if re.search('맞춤 (점검표|안내서|계산서|정리본)$',p[1]) and p[3]<=11000][:1]
+    if len(v)<=10:a=sorted(v,key=lambda p:p[3])
+    else:
+        c=[p for p in v if p[0] in CARD];c=c if len(c)>=10 else v;g={}
+        for p in sorted(c,key=lambda p:p[3]):
+            if p not in e:g.setdefault(p[3],[]).append(p)
+        L=[x[k] for k in range(max(map(len,g.values()))) for x in g.values() if k<len(x)] if len(g)<9 else [x[0] for x in g.values()];n=10-len(e)
+        if len(g)>=9:L=[L[round(k*(len(L)-1)/(n-1))] for k in range(n)] if len(L)>=n else L+[x[1] for x in g.values() if len(x)>1][:n-len(L)]
+        a=sorted(L[:n],key=lambda p:p[3])
+        for k in range(len(e+a)-2):   # 10배 넘게 벌어진 자리에 그 사이 값의 상품이 있으면 바꿔 넣는다
+            b=e+a;m=[p for p in v if b[k][3]<p[3]<b[k+1][3] and p not in b]
+            if b[k+1][3]>10*b[k][3] and m:x=min(m,key=lambda p:abs(p[3]-(b[k][3]*b[k+1][3])**.5));b[k+2 if k+2<len(b)-1 else k+1]=x;b.sort(key=lambda p:p[3]);a=[p for p in b if p not in e]
+    a=e+[p for p in a if p not in e];return (a+[PD['BIZ-'+k] for k in BR.get(i,'').split() if 'BIZ-'+k not in {p[0] for p in a}])[:10]
 def ten(i):
-    a=list(own.get(i,[]))[:10];z=[fill.get(j,[]) for j in near.get(i,[])]+[fill.get(j,[]) for j in range(1,201) if i and j!=i and H[j-1][4]==H[i-1][4]]+[KR]
+    a=mine(i);z=[fill.get(j,[]) for j in near.get(i,[])]+[fill.get(j,[]) for j in range(1,201) if i and j!=i and H[j-1][4]==H[i-1][4]]+[KR]
     seen={p[0] for p in a};names={p[1] for p in a};k=0
     while len(a)<10 and k<12:   # 함께 쓰는 홈에서 하나씩 돌아가며 채운다
         for v in z:

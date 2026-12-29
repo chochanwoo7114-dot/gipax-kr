@@ -56,5 +56,5 @@ wr(R+'/holding/index.html',f'''<!doctype html><html lang="ko"><head><meta charse
 wr(R+'/holding/s.css',rd(d+'/s.css'));wr(R+'/holding/a.js',rd(d+'/a.js'))
 S=R+'/sitemap.xml';s=rd(S)
 if W+'holding/' not in s:wr(S,s.replace('</urlset>',f'<url><loc>{W}holding/</loc><lastmod>2026-12-30</lastmod></url>\n</urlset>'))
-if len(sys.argv)>1:wr(sys.argv[1],J({'h':H,'s':SC,'b':B,'t':b['themes'],'g':ap['g'],'a':[[a[0],a[2],a[3]] for a in AP],'d':DM}))
+if len(sys.argv)>1:wr(os.path.abspath(sys.argv[1]),J({'h':H,'s':SC,'b':B,'t':b['themes'],'g':ap['g'],'a':[[a[0],a[2],a[3]] for a in AP],'d':DM}))
 print('홈',len(H),'열림',no,'앱',len(AP),'책',len(B),'예약',rb,'연결 주소',len(DM),'예약 이름',len(RB))

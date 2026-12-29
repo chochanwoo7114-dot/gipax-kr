@@ -42,8 +42,13 @@ def run(rows,k,n,loc):
     with sync_playwright() as pw:
         b=pw.chromium.launch()
         for j,(u,O,W,_) in enumerate(todo):
-            try:one(b,u,O,W,loc,C)
-            except Exception as e:O[30]=False;W[30]='열지 못함 '+str(e)[:60]
+            for k2 in range(3):   # 브라우저가 멈춘 것이면 새로 켜서 다시 잰다. 세 번 모두 못 열면 틀린 것으로 적는다
+                try:one(b,u,O,W,loc,C);O.pop(30) if W.pop(30,'').startswith('열지 못함') and 30 in O and not O[30] else 0;break
+                except Exception as e:
+                    O[30]=False;W[30]='열지 못함 '+str(e)[:60]
+                    try:b.close()
+                    except Exception:pass
+                    b=pw.chromium.launch()
             if j%100==99:print(j+1,len(todo),round(time.time()-t0),file=sys.stderr,flush=True)
         b.close()
 SHIFT="(window.__sh||[]).sort((a,b)=>b[0]-a[0]).slice(0,2).map(x=>x[0].toFixed(2)+' '+x[1]).join(' / ')"

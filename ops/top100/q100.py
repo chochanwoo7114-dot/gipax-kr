@@ -193,7 +193,7 @@ def main():
         import web100;web100.run(PICK(rows,int(next((sys.argv[i+1] for i,a in enumerate(sys.argv) if a=='--pick'),0))),int(part[0]),int(part[1]),loc)
     os.makedirs(HERE+'/today',exist_ok=True);G=collections.OrderedDict();ST={}
     for n,g,nm,how,k in ITEMS:
-        v=[(u,o[n],w.get(n,'')) for u,o,w,_ in rows if n in o];bad=[(u,y) for u,x,y in v if not x];ST[n]=dict(n=n,g=g,name=nm,seen=len(v),ok=len(v)-len(bad),bad=[f'{u} {y}'.strip() for u,y in bad[:12]])
+        v=[(u,o[n],w.get(n,'')) for u,o,w,_ in rows if n in o];bad=[(u,y) for u,x,y in v if not x];ST[n]=dict(n=n,g=g,name=nm,seen=len(v),ok=len(v)-len(bad),bad=[f'{u} {y}'.strip() for u,y in bad])
         if v:print('%3d %-22s %5d/%5d %5.1f%%  %s'%(n,nm[:22],len(v)-len(bad),len(v),100*(len(v)-len(bad))/len(v),(bad[0][0].split('/',3)[-1]+' '+bad[0][1])[:90] if bad else ''))
         else:print('%3d %-22s 잰 화면 없음'%(n,nm[:22]))
     tot=sum(x['seen'] for x in ST.values());ok=sum(x['ok'] for x in ST.values());full=sum(1 for x in ST.values() if x['seen'] and x['ok']==x['seen'])

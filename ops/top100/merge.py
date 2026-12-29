@@ -9,7 +9,7 @@ for i,x in enumerate(o['items']):
     if IT[x['n']][4]=='w':
         for p in P[1:]:
             y=p['items'][i];x['seen']+=y['seen'];x['ok']+=y['ok'];x['bad']+=y['bad']
-        x['bad']=x['bad'][:12]
+        x['bad']=x['bad'][:3000]
     out.append(x)
 o.update(items=out,part=f'{len(P)}/{n}',seen=sum(x['seen'] for x in out),ok=sum(x['ok'] for x in out),pass_items=sum(1 for x in out if x['seen'] and x['seen']==x['ok']))
 H=os.path.dirname(os.path.abspath(__file__))+'/today';json.dump(o,open(H+'/result.json','w',encoding='utf8'),ensure_ascii=False,indent=0)
