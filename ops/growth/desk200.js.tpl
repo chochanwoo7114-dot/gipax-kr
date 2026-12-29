@@ -17,6 +17,7 @@
       '#gip-desk .d2 a:hover{filter:brightness(.93)}#gip-desk .d2 a:focus-visible{outline:3px solid #0F2A6B!important;outline-offset:1px}#gip-desk .d2 a[aria-current]{box-shadow:0 0 0 3px #0F2A6B!important}' +
       '#gip-desk .d2 i{flex:none;width:24px;height:24px;border-radius:6px;background:#fff no-repeat;background-size:360px 360px}#gip-desk .d2.im i{background-image:url(https://www.gipax.kr/200/marks.webp)}#gip-desk .d2 span{flex:none;width:100%;min-width:0;text-align:center!important;color:#0B2140!important;font:inherit!important;letter-spacing:-.02em!important}#gip-desk .d2 a[href^="tel:"] span{white-space:pre}#gip-desk .d2.c4 a[href^="tel:"] span{letter-spacing:-.07em!important}' +
       '#gip-desk a.g24{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 10px!important;padding:12px 14px!important;background:#0A3B73!important;color:#fff!important;border:0!important;border-radius:7px!important;text-decoration:none!important;font:700 16px/1.3 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif!important}#gip-desk .g24 b{color:#fff!important;font-size:19px!important;font-weight:900!important}#gip-desk .g24 span{color:#fff!important}#gip-desk .g24 em{display:grid!important;grid-template-columns:repeat(24,minmax(0,1fr));gap:12px 14px;flex:1 1 100%;min-width:0;margin:4px 0 0!important;padding:0!important;font-style:normal!important}#gip-desk .g24 i{display:block!important;width:100%!important;aspect-ratio:4/3;margin:0!important;border-radius:2px!important;background:url(https://www.gipax.kr/global/flags.webp) calc(var(--i)*100%/23) 0/2400% 100% no-repeat!important}@media(max-width:900px){#gip-desk .g24 em{grid-template-columns:repeat(12,minmax(0,1fr))}}@media(max-width:640px){#gip-desk .g24 em{grid-template-columns:repeat(8,minmax(0,1fr));gap:12px 12px}}#gip-desk .g24:hover{filter:brightness(1.12)}#gip-desk .g24:focus-visible{outline:3px solid #F2B632!important;outline-offset:2px}' +
+      '#gip-desk .d2:not(.all) li.h{display:none!important}#gip-desk button.d2m{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:56px;margin:8px 0 4px;padding:10px 14px;border:2px solid #0F2A6B;border-radius:7px;background:#fff;color:#0F2A6B;font:800 18px/1.3 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;text-align:center;cursor:pointer}#gip-desk button.d2m::after{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}#gip-desk button.d2m[aria-expanded=true]::after{transform:translateY(3px) rotate(-135deg)}#gip-desk button.d2m:hover{background:#0F2A6B;color:#fff}#gip-desk button.d2m:focus-visible{outline:3px solid #F2B632;outline-offset:2px}' +
       '#gip-desk .d2.n{gap:3px!important}#gip-desk .d2.n a{padding:7px 1px!important}#gip-desk .d2.c4{grid-template-columns:repeat(4,minmax(0,1fr))!important}' +
       '@media(max-width:560px){#gip-desk .d2{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important}#gip-desk .d2 a{justify-content:center;text-align:center!important;min-height:66px;padding:5px 2px!important;font-size:12px!important;letter-spacing:-.03em!important}}' +
       '#gip-desk.d2s{all:initial;display:block;box-sizing:border-box;max-width:1240px;width:100%;margin:48px auto 24px;padding:0 12px;font:400 16px/1.6 "Pretendard Variable",Pretendard,"Noto Sans KR","Noto Sans CJK KR",system-ui,sans-serif;color:#0F172A}#gip-desk.d2s *{box-sizing:border-box}' +
@@ -27,14 +28,27 @@
   }
   // 휴대폰 네 칸에서는 글자를 12px 아래로 줄이지 않는다. 칸보다 긴 낱말만 뜻이 나뉘는 자리에서 두 줄로 나눈다
   var BR = { SUBCONTRACT: 3, NEWSENGINE: 4, STYLISTPAY: 7, STOCKDOJO: 5, KIDSMONEY: 4, INTELCORE: 5, MAILORDER: 4, LOGISTICS: 5, CHALLENGE: 4, SEVERANCE: 5, WITHDRAW: 4, GRANTDUE: 5, DOCVAULT: 3, PRECHECK: 3, LANDLORD: 4, NEWSROOM: 4, NEWCOMER: 3, MEDITOUR: 4 };
+  // 2026-12-29 대표 지시: 50곳만 먼저 보이고 나머지 150곳은 펼쳐 본다. 섹터 대표 홈을 먼저 넣고 열두 분야에서 앞 순서대로 고루 채운다. 지금 보는 홈은 늘 보인다
+  function first() {
+    var P = {}, n = 0, add = function (i) { if (i >= 0 && !P[i] && n < 50) { P[i] = 1; n++; } }, at = function (f) { for (var i = 0; i < L.length; i++) if (f(L[i])) return i; return -1; };
+    add(at(function (x) { var h = N(U(x[1])); return h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; }));
+    ['/cashflow/', '/insa/', 'https://bizauto.co.kr/', 'https://bizauto.co.kr/#webmall', '/forms/', 'https://bojo24.co.kr/', 'https://policyfund.co.kr/', '/city/', '/baddon/'].forEach(function (u) { add(at(function (x) { return x[1] === u; })); });
+    for (var k = 0; n < 50 && k < 60; k++) for (var c = 0; c < C.length; c++) { var j = 0; for (var i = 0; i < L.length; i++) if (L[i][2] === c && !/^tel:/.test(L[i][1]) && j++ === k) add(i); }
+    return P;
+  }
+  function more(u) {
+    var b = D.createElement('button'), m = u.querySelectorAll('li.h').length; b.type = 'button'; b.className = 'd2m'; b.setAttribute('aria-expanded', 'false'); b.textContent = '나머지 홈 ' + m + '개 펼쳐보기';
+    b.onclick = function () { var o = u.classList.toggle('all'); b.setAttribute('aria-expanded', o); b.textContent = o ? '50개만 보기' : '나머지 홈 ' + m + '개 펼쳐보기'; if (!o) u.parentNode.scrollIntoView({ block: 'start' }); }; return b;
+  }
   function grid() {
+    var P = first();
     var u = D.createElement('ul'); u.className = 'd2'; u.setAttribute('role', 'list'); u.setAttribute('aria-label', 'GIP 패밀리 홈 200곳');
-    u.innerHTML = L.map(function (x) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li><a href="' + E(U(x[1])) + '" title="' + E(x[0]) + '" aria-label="' + E(x[4].replace('\n', ' ') + ', ' + x[0]) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : '<i style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span class="notranslate" translate="no" lang="en">' + E(x[4].replace(/[A-Z]+/g, function (w) { var k = BR[w]; return k ? w.slice(0, k) + '\u00AD' + w.slice(k) : w; })) + '</span></a></li>'; }).join('');
+    u.innerHTML = L.map(function (x, n) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li' + (P[n] ? '' : ' class="h"') + '><a href="' + E(U(x[1])) + '" title="' + E(x[0]) + '" aria-label="' + E(x[4].replace('\n', ' ') + ', ' + x[0]) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : '<i style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span class="notranslate" translate="no" lang="en">' + E(x[4].replace(/[A-Z]+/g, function (w) { var k = BR[w]; return k ? w.slice(0, k) + '\u00AD' + w.slice(k) : w; })) + '</span></a></li>'; }).join('');
     // 10칸을 지키고, 가장 긴 낱말이 칸에 들어가도록 이름마다 글자 크기를 정한다 (2026-12-27 대표 지시)
     var W = 0, cx = D.createElement('canvas').getContext('2d');
     function fit() {
       if (!W) return; var c = W < 640 ? 'c4' : W < 800 ? 'n' : '', k = c === 'c4' ? 4 : 10; u.classList.remove('c4', 'n'); if (c) u.classList.add(c);
-      var S = [].slice.call(u.querySelectorAll('span')), q = S[0].getBoundingClientRect().width - 1; cx.font = '800 100px ' + getComputedStyle(S[0]).fontFamily;
+      var S = [].slice.call(u.querySelectorAll('span')), q = (S.filter(function (e) { return e.offsetWidth; })[0] || S[0]).getBoundingClientRect().width - 1; cx.font = '800 100px ' + getComputedStyle(S[0]).fontFamily;
       var z = S.map(function (e) { var t = /^tel:/.test(e.parentNode.getAttribute('href')) ? e.textContent.split('\n') : e.textContent.replace(/\u00AD/g, '').split(/[\s-]+/); if (k === 4) return 12; return Math.min(13, Math.floor(q * 1000 / Math.max.apply(0, t.map(function (x) { return cx.measureText(x).width; }))) / 10); });
       S.forEach(function (e, i) { e.style.setProperty('font-size', z[i] + 'px', 'important'); });
     }
@@ -50,13 +64,13 @@
   }
   function swap() {
     var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
-    css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(g24(), u); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
+    css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(g24(), u); u.parentNode.insertBefore(more(u), u.nextSibling); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
   }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
     d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></div>' +
       '<div class="ct">' + [['대표전화', '02-783-3114'], ['대표전화', '02-783-5114'], ['상품개발실', '02-782-7114'], ['제휴와 협력 문의', '02-783-7373'], ['소비자 불만 신고', '02-783-2999'], ['해외 협력 문의', '02-783-3353']].map(function (c) { return '<div>' + c[0] + '<a href="tel:' + c[1].replace(/-/g, '') + '">' + c[1] + '</a></div>'; }).join('') + '<div>이메일<a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></div></div></div>';
-    d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(grid(), d.querySelector('.mr'));
+    d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); var u = grid(); d.querySelector('.in').insertBefore(u, d.querySelector('.mr')); d.querySelector('.in').insertBefore(more(u), d.querySelector('.mr'));
     var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);
   }
   // 2026-12-28 대표 지시: 국내 홈 첫 화면 위쪽에 앱 찾기 창, 상품 10가지, 담기 (gip-find.js)
