@@ -1,5 +1,5 @@
 /* 로고 옆 하얀 띠: 정부와 자치단체 민원 불편 24가지가 하나씩 올라온다 */
-.gxr{display:flex;align-items:stretch;flex:1 1 360px;min-width:0;max-width:640px;background:#fff!important;color:#0c1f41;border-left:6px solid #00a490;box-sizing:border-box;margin:0!important;text-align:left}
+.gxr{display:flex;align-items:stretch;flex:1 1 330px;min-width:0;max-width:640px;background:#fff!important;color:#0c1f41;border-left:6px solid #00a490;box-sizing:border-box;margin:0!important;text-align:left}
 .gxr ul{flex:1;min-width:0;display:grid;list-style:none;margin:0!important;padding:0!important;overflow:hidden}
 .gxr li{grid-area:1/1;display:grid;margin:0!important;padding:0!important;visibility:hidden;opacity:0;transform:translateY(60%);transition:transform .45s ease,opacity .35s ease,visibility 0s .45s}
 .gxr li.on{visibility:visible;opacity:1;transform:none;transition:transform .45s ease,opacity .35s ease}

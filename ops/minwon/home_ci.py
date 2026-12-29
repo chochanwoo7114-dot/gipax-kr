@@ -22,6 +22,6 @@ for f in('index.html','renew.html'):
     # 로고 옆 하얀 띠(정부, 자치단체 민원 24가지)
     ROLL=open(os.path.dirname(os.path.abspath(__file__))+'/roll.html',encoding='utf8').read()
     s=re.sub(r'<!--gipax-roll-->.*?<!--/gipax-roll-->','',s,flags=re.S)
-    s,d=re.subn(r'(<p class="dom-badge".*?</p>)',lambda m:m[1]+'<!--gipax-roll-->'+ROLL+'<!--/gipax-roll-->',s,count=1,flags=re.S);assert d==1
-    s=s.replace('</head>','<!--gipax-roll--><link rel="stylesheet" href="/minwon/roll.css?v=1"><script src="/minwon/roll.js?v=1" defer></script><!--/gipax-roll--></head>',1)
+    s,d=re.subn(r'(class="gipax-ci"[^>]*></button></div>)',lambda m:m[1]+'<!--gipax-roll-->'+ROLL+'<!--/gipax-roll-->',s,count=1,flags=re.S);assert d==1
+    s=s.replace('</head>','<!--gipax-roll--><link rel="stylesheet" href="/minwon/roll.css?v=2"><script src="/minwon/roll.js?v=2" defer></script><!--/gipax-roll--></head>',1)
     assert a==b==c==1,(f,a,b,c);assert 'aitx-ci' not in s,f;open(p,'w',encoding='utf8').write(s)

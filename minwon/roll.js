@@ -1,5 +1,5 @@
-// 하얀 띠 굴리기. 4초마다 다음 사례. 손을 올리거나 멈춤을 누르면 선다
-document.querySelectorAll('.gxr').forEach(r=>{const L=[...r.querySelectorAll('li')],b=r.querySelector('button');let i=0,hold=0,stop=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// 하얀 띠 굴리기. 4초마다 다음 사례. 움직임을 줄인 기기에서는 밀지 않고 글만 바꾼다(roll.css). 손을 올리거나 멈춤을 누르면 선다
+document.querySelectorAll('.gxr').forEach(r=>{const L=[...r.querySelectorAll('li')],b=r.querySelector('button');let i=0,hold=0,stop=false;
 const lab=()=>{b.setAttribute('aria-pressed',stop);b.setAttribute('aria-label',stop?'사례 다시 넘기기':'사례 멈추기')};
 const go=()=>{const o=L[i];i=(i+1)%L.length;L.forEach(l=>l.classList.remove('off'));o.classList.remove('on');o.classList.add('off');L[i].classList.remove('off');L[i].classList.add('on')};
 b.hidden=false;b.onclick=()=>{stop=!stop;lab();if(!stop)go()};lab();
