@@ -1,4 +1,5 @@
-/* 보내기 단추: 이 화면의 주소와 권하는 말만 보낸다. 적은 내용은 넣지 않는다 */
+/* 보내기와 휴대폰 첫 화면에 두기 단추.
+   보내기 단추: 이 화면의 주소와 권하는 말만 보낸다. 적은 내용은 넣지 않는다 */
 (function(){
 var s=document.currentScript,t=(s&&s.dataset.t)||document.title,l=(s&&s.dataset.l)||'보낼 사람에게 보내기';
 function put(){
@@ -11,5 +12,19 @@ function put(){
     try{await navigator.clipboard.writeText(t+' '+u);say('보낼 말과 주소를 복사했습니다. 대화방에 붙여 넣으세요.')}catch(e){say('이 주소를 보내세요: '+u)}
   };
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',put);else put();
+/* 휴대폰 첫 화면에 두기: 휴대폰에서 둘 수 있을 때만 보인다. 이미 둔 사람에게는 보이지 않는다 */
+var ask=null,ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)&&/Safari/.test(ua)&&!/CriOS|FxiOS|KAKAOTALK|NAVER|Instagram|FBAN|FBAV/.test(ua),phone=/Android|iPhone|iPad|iPod/.test(ua),on=navigator.standalone||(window.matchMedia&&matchMedia('(display-mode:standalone)').matches);
+function pin(){
+  var b=document.querySelector('.paper .bt'),m=document.getElementById('msg'),o=document.getElementById('pin');
+  if(!b||!phone||on||!(ask||ios))return;
+  if(!o){o=document.createElement('button');o.type='button';o.className='ln';o.id='pin';o.textContent='휴대폰 첫 화면에 두기';b.append(o)}
+  o.onclick=function(){
+    if(ask){ask.prompt();ask=null;o.remove();return}
+    var t='아래쪽 공유 단추를 누르고 홈 화면에 추가를 고르세요.';if(m)m.textContent=t;o.textContent=t;
+  };
+}
+addEventListener('beforeinstallprompt',function(e){if(!phone)return;e.preventDefault();ask=e;pin()});
+addEventListener('appinstalled',function(){var o=document.getElementById('pin');if(o)o.remove()});
+function go(){put();pin()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();

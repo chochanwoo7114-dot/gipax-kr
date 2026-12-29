@@ -116,7 +116,7 @@ details p{margin:8px 0 0;color:#3B4A43}
 .os li:before{content:counter(o);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--green);font-weight:900;margin-bottom:8px}
 .os li b{display:block;font-size:16px}.os li span{font-size:13.5px;color:#DCEBE3}
 .os li.v{background:#fff;color:var(--ink)}.os li.v span{color:var(--mute)}.os li.v:before{background:var(--stamp);color:#fff}
-.os .n{font-size:12.5px;color:#C9DCD2;margin:14px 0 0}
+.os .n{font-size:14px;color:#C9DCD2;margin:14px 0 0}
 .ben{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .ben li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:3px}
 .ben i{font:600 12px "IBM Plex Mono",monospace;color:var(--green2);font-style:normal}.ben b{font-size:15.5px}.ben span{font-size:13.5px;color:var(--mute);line-height:1.55}
@@ -217,7 +217,7 @@ footer.ft{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;
 </div></section>
 
 <section class="s" id="tools"><div class="w">
-<div class="sh"><span class="eyebrow">FREE TOOLS · 가입 없이</span><h2>지금 바로 써 보는 무료 도구 3가지</h2><p>입력한 내용은 이 브라우저 안에서만 처리되고 서버로 보내지 않습니다.</p></div>
+<div class="sh"><span class="eyebrow">FREE TOOLS · 가입 없이</span><h2>지금 바로 써 보는 무료 도구 4가지</h2><p>입력한 내용은 이 브라우저 안에서만 처리되고 서버로 보내지 않습니다.</p></div>
 <div class="tools">
 <div class="tool" id="t-cal"><h3>① 세무 달력 자동 만들기</h3><p class="d">사업자 유형을 고르면 앞으로 12개월의 주요 신고·납부 일정을 만들고 내 달력 파일(.ics)로 내려받습니다.</p>
 <label for="cal-type">사업자 유형</label><select id="cal-type"><option value="gen">개인 일반과세자</option><option value="simple">개인 간이과세자</option><option value="free">개인 면세사업자</option><option value="corp">법인(12월 결산)</option></select>
@@ -238,6 +238,13 @@ footer.ft{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13.5px;
 <label for="pl-hr">세무 잡무에 쓰는 시간(한 달, 시간)</label><input id="pl-hr" type="number" min="0" value="12" inputmode="numeric">
 <label for="pl-wage">그 시간의 시급(원)</label><input id="pl-wage" type="number" min="0" value="25000" inputmode="numeric">
 <button class="btn" type="button" id="pl-go">계산하기</button><div class="out" id="pl-out" aria-live="polite">버튼을 누르면 결과가 나옵니다.</div></div>
+<div class="tool" id="t-vat"><h3>④ 부가세 신고 전 받은 돈 나눠 적기</h3><p class="d">받은 돈을 증빙별로 나눠 적고 장부 합계와 맞춰 봅니다. 빠지거나 두 번 적은 돈이 있는지 찾는 칸이며 세액은 계산하지 않습니다.</p>
+<label for="va-card">카드로 받은 돈(원)</label><input id="va-card" inputmode="numeric" placeholder="예: 12,000,000">
+<label for="va-cash">현금영수증을 끊은 돈(원)</label><input id="va-cash" inputmode="numeric" placeholder="예: 1,500,000">
+<label for="va-bill">세금계산서를 끊은 돈(원)</label><input id="va-bill" inputmode="numeric" placeholder="예: 5,500,000">
+<label for="va-etc">증빙 없이 받은 돈(계좌이체, 현금)</label><input id="va-etc" inputmode="numeric" placeholder="없으면 비워 두세요">
+<label for="va-book">장부나 포스에 찍힌 합계(원)</label><input id="va-book" inputmode="numeric" placeholder="견줄 숫자">
+<button class="btn" type="button" id="va-go">맞춰 보기</button><div class="out" id="va-out" aria-live="polite">같은 기간, 부가세를 넣은 금액으로 적어 주세요.</div></div>
 </div>
 <p class="note">세무 달력은 일반적인 법정 기한을 기준으로 하며, 주말에 걸린 기한은 다음 월요일로 자동으로 옮겨 표시합니다(공휴일은 따로 확인). 개별 사정(결산월·특례·연장)에 따라 다를 수 있으니 국세청 홈택스 공지와 세무사 확인을 함께 하세요.</p>
 </div></section>
@@ -425,6 +432,12 @@ $('pl-go').addEventListener('click',function(){
  document.querySelectorAll('.pl').forEach(function(a){a.classList.toggle('hit',+a.getAttribute('data-lo')===p.lo)});
  $('pl-out').innerHTML='<p><b>맞는 요금제: '+esc(p.n)+'</b> (직원 '+esc(p.s)+') — '+(p.pr?'월 '+p.pr.toLocaleString('ko-KR')+'원(부가세 별도)':'상담 견적')+'</p><p>입력하신 숫자 기준, 지금 세무 잡무에 드는 비용은 한 달 <b>'+cost.toLocaleString('ko-KR')+'원</b>입니다.'+(p.pr?' 자동화로 줄일 수 있는 시간은 업무마다 다르니, 무료 상담에서 실제 업무를 함께 점검해 드립니다.':'')+'</p><p class="note">이 계산은 대표님이 입력한 숫자만 씁니다. 절감액을 약속하지 않습니다.</p>';
  $('price').scrollIntoView({behavior:'smooth',block:'start'});
+});
+// 부가세 신고 전 받은 돈 나눠 적기(세액은 계산하지 않음)
+$('va-go').addEventListener('click',function(){
+ var g=function(i){return Math.max(0,Math.round(+$(i).value.replace(/[^\d.]/g,'')||0))},w=function(n){return n.toLocaleString('ko-KR')+'원'},a=g('va-card'),b=g('va-cash'),c=g('va-bill'),d=g('va-etc'),k=g('va-book'),t=a+b+c+d,x=k-t;
+ if(!t){$('va-out').innerHTML='<p>받은 돈을 한 칸이라도 적어 주세요.</p>';return}
+ $('va-out').innerHTML='<table><tr><td>카드</td><td class="mono" style="text-align:right">'+w(a)+'</td></tr><tr><td>현금영수증</td><td class="mono" style="text-align:right">'+w(b)+'</td></tr><tr><td>세금계산서</td><td class="mono" style="text-align:right">'+w(c)+'</td></tr><tr><td>증빙 없이 받은 돈</td><td class="mono" style="text-align:right">'+w(d)+'</td></tr><tr><td><b>모두 더하면</b></td><td class="mono" style="text-align:right"><b>'+w(t)+'</b></td></tr></table>'+(k?(x?'<p class="warn">장부보다 '+w(Math.abs(x))+(x>0?' 적습니다. 빠진 카드사나 이체가 있는지 보세요.':' 많습니다. 카드로 받고 세금계산서도 끊은 돈을 두 번 적었는지 보세요.')+'</p>':'<p><b>장부 합계와 같습니다.</b></p>'):'')+(d?'<p>증빙 없이 받은 돈도 신고할 매출에 들어갑니다.</p>':'')+'<p class="note">금액을 맞춰 보는 표입니다. 신고 금액은 홈택스 자료로 다시 확인하고, 헷갈리면 국세상담 126이나 세무사에게 물어보세요.</p>';
 });
 // 상담
 document.querySelectorAll('[data-plan]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-plan'),s=$('a-plan');for(var i=0;i<s.options.length;i++)if(s.options[i].text===v)s.selectedIndex=i})});
