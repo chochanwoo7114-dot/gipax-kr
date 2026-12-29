@@ -110,5 +110,33 @@
 },
 "v": 1,
 "dur": 192
+},
+{
+"id": "2026-12-29",
+"t": "해 질 녘 강둑길",
+"seed": 20261229,
+"key": 8,
+"bpm": 69,
+"mood": "walk",
+"by": 0,
+"L": {
+"ko": "해 질 녘 강둑길",
+"en": "The River Path at Sundown",
+"ja": "夕暮れの川べりの道",
+"zh-Hans": "黄昏的河堤小路",
+"zh-Hant": "黃昏的河堤小路",
+"de": "Der Uferweg bei Sonnenuntergang",
+"fr": "Le chemin de la berge au couchant",
+"es": "El camino del río al atardecer",
+"pt": "O caminho do rio ao entardecer",
+"it": "Il sentiero sul fiume al tramonto",
+"vi": "Đường ven sông lúc hoàng hôn",
+"th": "ทางเดินริมแม่น้ำยามเย็น",
+"id": "Jalan Tepi Sungai Saat Senja",
+"hi": "सूर्यास्त के समय नदी किनारे की राह",
+"ar": "درب النهر عند الغروب"
+},
+"v": 1,
+"dur": 228
 }
 ]
