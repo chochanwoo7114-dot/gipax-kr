@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {path: gipax-kr, fetch-depth: 1, ref: main}
       - run: for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr; do git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"; done
-      - run: pip install -q playwright cryptography && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+      - run: pip install -q playwright cryptography beautifulsoup4 openpyxl && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
       - name: 점검하고 고치기
         working-directory: gipax-kr
         env:

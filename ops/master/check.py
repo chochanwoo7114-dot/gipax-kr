@@ -5,6 +5,7 @@
  --fix  : 틀린 것이 있으면 정해진 고치기(FIX)를 돌리고 다시 잰다. 두 번까지. 값, 규정, 사업자 정보, 열쇠는 건드리지 않는다.
  --quick: 실제 주소를 모두 열지 않고 대표 주소만 연다(이 컴퓨터에서 시험할 때).
 다른 점검(품질 100, 출고 100, 결제 100, 장바구니 100, 국내 홈 100, 정상 가동 100)의 결과가 낡았으면 통과로 세지 않는다. 기준을 느슨하게 해서 통과시키지 않는다."""
+import urllib.parse
 import collections,concurrent.futures as cf,datetime,json,os,re,socket,ssl,subprocess,sys,time,urllib.request,urllib.error
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(H));os.chdir(R);UP=os.path.dirname(R);sys.path.insert(0,R+'/ops/top100')
 KST=datetime.timezone(datetime.timedelta(hours=9));now=lambda:datetime.datetime.now(KST).replace(tzinfo=None);T='%Y-%m-%d %H:%M';OUT=H+'/today';QUICK='--quick' in sys.argv;OWN='chochanwoo7114-dot'
@@ -20,7 +21,7 @@ def get(u,m='GET',n=3,full=False):
     e='';t=time.time()
     for k in range(n):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u,method=m,headers={'User-Agent':'Mozilla/5.0 (gip-master)'}),timeout=25) as r:return r.status,(r.read() if m=='GET' else b''),time.time()-t,r.url
+            with urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(u,safe=':/?&=#%+,;@~!'),method=m,headers={'User-Agent':'Mozilla/5.0 (gip-master)'}),timeout=25) as r:return r.status,(r.read() if m=='GET' else b''),time.time()-t,r.url
         except urllib.error.HTTPError as x:
             e=x.code
             if e in(404,410):break
