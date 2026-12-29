@@ -62,3 +62,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 
 ## 쇼츠 주문 처리 (2026-12-29 대표 지시)
 쇼츠와 30초, 60초 광고 주문은 `ops/adfilm/ORDER_MANUAL.md` 를 따른다. 챗GPT가 만들고, 클로드가 검사표로 확인하고, 대표께 보여 드린 뒤 손님께 보낸다.
+
+## AD FILM 광고 영상 홈 (2026-12-29 대표 지시)
+adfilm 두 화면의 로고, 국기 번역 줄, 십자 연결표, 고객 안내, CI 소개는 `ops/adfilm/parts.py` 한 곳에서 고친다. 순서: `python3 ops/adfilm/ci.py`(로고를 고쳤을 때만) → `parts.py` → `page.py` → `top100/apply.py --only adfilm`. 쇼츠 견본 30편의 문구는 `ops/adfilm/hits30.txt`, 구조와 장면 길이는 `adfilm/shorts/hits.js`, 장면 사진은 `adfilm/shorts/demo/번호a(문제) b(풀린 뒤).webp`. 무료로 받는 것은 기기마다 1편이고 나머지는 미리 보기만 한다. 홍보는 작은 가게, 쿠팡과 스마트스토어 판매자, 중소기업을 앞세운다. 쿠팡과 제휴했다고 쓰지 않는다. 대량 메일과 문자는 보내지 않는다.

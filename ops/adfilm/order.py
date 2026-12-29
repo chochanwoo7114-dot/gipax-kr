@@ -14,7 +14,7 @@ with sync_playwright() as p:
     for k,x in enumerate(I):
         m=n//len(I)+(k<n%len(I));g.goto(f'http://127.0.0.1:{S.server_port}/adfilm/shorts/');g.wait_for_function('window.SHM&&document.fonts.status==="loaded"');ph=os.path.join(os.path.dirname(os.path.abspath(src)),x['photo'])
         g.set_input_files('#ph',ph);g.wait_for_timeout(900)
-        g.evaluate("""([x,s,n,st])=>{document.getElementById('ct').value=x.cat;SHM.set({nm:x.name,p1:x.pts[0]||'',p2:x.pts[1]||'',p3:x.pts[2]||'',pc:x.price||'',ca:x.cta||'',bd:x.brand||'',sd:s});document.getElementById('sk').value=st??-1;document.querySelector('[name=n][value="'+(n<=10&&n!==1?(n===3?10:n):n)+'"]').checked=true;SHM.build()}""",[x,o['start'],n,o.get('structure',-1)])
+        g.evaluate("""([x,s,n,st])=>{document.getElementById('ct').value=x.cat;SHM.set({nm:x.name,p1:x.pts[0]||'',p2:x.pts[1]||'',p3:x.pts[2]||'',pc:x.price||'',ca:x.cta||'',bdn:x.brand||'',sd:s});document.getElementById('sk').value=st??-1;document.querySelector('[name=n][value="'+(n<=10&&n!==1?(n===3?10:n):n)+'"]').checked=true;SHM.build()}""",[x,o['start'],n,o.get('structure',-1)])
         if days is None:days=g.evaluate("SHM.plan().map(p=>{const d=p.d;return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})")
         for i in range(m):
             t=g.evaluate("i=>{const p=SHM.plan()[i];return[p.type,p.title,p.text]}",i);d=days[day];day+=1;f=f"{day:02d}_{d}.mp4";rows.append([day,d,f,*t,'','',''])
