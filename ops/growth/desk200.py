@@ -3,10 +3,11 @@
 import json, os, re
 O = os.path.dirname(os.path.abspath(__file__)); G = os.path.dirname(os.path.dirname(O)); B = os.path.join(os.path.dirname(G), 'baroapp-kr/shared')
 t = open(G + '/200/index.html', encoding='utf-8').read(); dec = json.JSONDecoder(); H = dec.raw_decode(t[t.index('H=[[') + 2:])[0]; X = dec.raw_decode(t[t.index('X=[[') + 2:])[0]
+DS = {int(a): b for a, b in (l.split('|') for l in open(O + '/desc200.txt', encoding='utf-8').read().split('\n') if l)}; assert sorted(DS) == list(range(1, 201)) and max(len(b.replace(' ', '')) for b in DS.values()) <= 8  # 2026-12-29 대표 지시: 배너마다 브랜드 밑 한 줄 설명(여덟 자까지)
 order = {h: i for i, h in enumerate(a for x in X for a in x[1:])}; ids = sorted(range(1, 201), key=lambda i: (H[i - 1][4], order[i])); assert len(set(ids)) == 200
 # 2026-12-27 대표 지시: 흰 바탕 위에 하늘, 연한 오렌지, 연한 하늘, 연한 붉은, 연한 군청, 오렌지 여섯 색을 분야 순서대로 두 번 돌린다
 C = ['#8FD3F8', '#FFE3C2', '#DCF1FD', '#FFCFCB', '#C3CFF2', '#FFB866'] * 2
-J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')); L = [[H[i - 1][0], H[i - 1][3].replace('https://www.gipax.kr/', '/'), H[i - 1][4], i, H[i - 1][1]] for i in ids]; assert all(x[4] and x[4].isascii() for x in L) and len({x[4] for x in L}) == 200  # 2026-12-27 대표 지시: 배너 이름은 모두 영어 브랜드 이름
+J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')); L = [[H[i - 1][0], H[i - 1][3].replace('https://www.gipax.kr/', '/'), H[i - 1][4], i, H[i - 1][1], DS[i]] for i in ids]; assert all(x[4] and x[4].isascii() for x in L) and len({x[4] for x in L}) == 200  # 2026-12-27 대표 지시: 배너 이름은 모두 영어 브랜드 이름
 open(B + '/gip-desk200.js', 'w', encoding='utf-8').write(open(O + '/desk200.js.tpl', encoding='utf-8').read().replace('__L__', J(L)).replace('__C__', J(C)).replace('__AV__', __import__('hashlib').sha256(open(B + '/gip-art.js', 'rb').read()).hexdigest()[:8]).replace('__FV__', __import__('hashlib').sha256(open(B + '/gip-find.js', 'rb').read()).hexdigest()[:8]))
 TAG = '<script src="https://baroapp.kr/shared/gip-desk200.js?v=1" defer></script>'; put = []
 for h in H:

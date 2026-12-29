@@ -56,3 +56,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 ## 상품 그림, 쇼츠, 챗봇 (2026-12-29)
 상품 그림은 `ops/pimg/gip-art.js` 한 곳에서 이름과 설명으로 그린다(지팍스 스토어 그림과 같은 모양). 스토어 `/pay/shop/` 의 그림은 토스 심사 화면이라 그대로 둔다. 상품이나 값을 고친 뒤 순서: `ops/ladder/build.py`, `ops/ladder/price.py`, `ops/growth/find200.py`, `ops/growth/desk200.py`, `node ops/adfilm/allads.mjs`, `ops/pimg/tag.py`, 마지막으로 `ops/pimg/audit.py` 가 0건이어야 한다. 새 상품은 `200/find.json` 에도 홈 번호와 함께 넣는다.
 쇼츠 화면은 `ops/adfilm/page.py`, 챗봇 화면은 `ops/chatbot/page.py` 로 만들고 `top100/apply.py` 를 돌린다. 주문받은 쇼츠는 `ops/adfilm/order.py`, 챗봇은 `ops/chatbot/make.mjs` 로 만든다. 손님 자료와 결과물은 저장소에 두지 않는다. 잘 된 광고는 구조만 따라 하고 문장, 화면, 음악은 베끼지 않는다.
+
+## 안내 데스크 한 줄 설명 (2026-12-29 대표 지시)
+배너 200칸은 영어 브랜드 이름 밑에 한 줄 설명(띄어쓰기를 빼고 여덟 자까지)을 둔다. 고치는 곳은 `ops/growth/desc200.txt` 하나이고, 고친 뒤 `python3 ops/growth/desk200.py` 를 돌린다. 새 홈을 넣으면 설명도 함께 넣는다.
