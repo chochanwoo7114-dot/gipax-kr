@@ -2,7 +2,7 @@
 이유의 숫자는 2026-12-28 에 원문을 확인한 것만 쓴다. 값은 200/find.json 과 ops/global/price.json 에서 읽어 저절로 맞는다. 상품을 바꾸려면 PK 만 고친다"""
 import json,os,html
 O=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(O));e=html.escape
-WHY=[('유엔 전자정부 평가 세계 1위','2026년 평가에서 194개국 가운데 1위에 올랐습니다. 12년 만에 되찾은 자리입니다.','유엔 전자정부 조사 2026','https://www.un.org/sustainabledevelopment/blog/2026/11/e-government-survey-2026-press-release/'),
+WHY=[('유엔 전자정부 평가 194개국 가운데 1위','2026년 평가에서 194개국 가운데 1위에 올랐습니다. 12년 만에 되찾은 자리입니다.','유엔 전자정부 조사 2026','https://www.un.org/sustainabledevelopment/blog/2026/11/e-government-survey-2026-press-release/'),
 ('OECD 디지털정부 평가 1위','2025년 평가 점수가 0.95점입니다. 회원국 평균은 0.70점입니다.','OECD 디지털정부 지수 2025','https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/korea_b1d86283-en.html'),
 ('공공 데이터를 넓게 여는 나라','OECD 데이터 개방 평가 0.95점으로, 회원국 평균 0.53점을 크게 웃돕니다.','OECD 데이터 개방 지수 2025','https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/korea_b1d86283-en.html'),
 ('세계 혁신지수 4위, 아시아 1위','세계지식재산기구가 139개 나라와 지역을 견준 2026년 결과입니다.','WIPO 세계 혁신지수 2026','https://www.wipo.int/pressroom/en/articles/2026/article_0014.html'),

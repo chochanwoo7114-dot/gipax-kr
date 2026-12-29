@@ -119,9 +119,8 @@ def page(key, T, B):
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{canon}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="https://www.gipax.kr/og.png">
 <meta name="date" content="{TODAY.isoformat()}"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script><style>{CSS}</style></head><body>
-<header><div class="w"><p class="k"><a href="https://www.gipax.kr/ask/">{'GIP family Q&A' if EN else 'GIP 39개 홈 질문 모음'}</a></p><h1>{html.escape(title)}</h1><p class="s">{html.escape(sub)}</p>
-<a class="go" href="{html.escape(url)}">{('Visit ' + html.escape(en)) if EN else html.escape(n) + ' 바로 가기'}</a></div></header>
-<main class="w">{''.join(arts)}</main>
+<header><div class="w"><p class="k"><a href="https://www.gipax.kr/ask/">{'GIP family Q&A' if EN else 'GIP 39개 홈 질문 모음'}</a></p><h1>{html.escape(title)}</h1><p class="s">{html.escape(sub)}</p></div></header>
+<main class="w"><p class="gp"><a class="go" href="{html.escape(url)}">{('Visit ' + html.escape(en)) if EN else html.escape(n) + ' 바로 가기'}</a></p>{''.join(arts)}</main>
 <footer class="w">{foot}<br>{'Updated' if EN else '갱신'} {TODAY.isoformat()}<br><a href="/#privacy">개인정보처리방침</a> <a href="/#terms">이용약관</a> <a href="/#refund">환불 안내</a></footer><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
 
 def index():

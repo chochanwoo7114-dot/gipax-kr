@@ -159,7 +159,7 @@ input,select,textarea{max-width:100%;min-width:0}main label>input,main label>sel
 </style>
 <link rel="manifest" href="/jodal/app.webmanifest"><meta property="og:locale" content="ko_KR">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:632px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:563px}}@keyframes gip-in{from,to{visibility:hidden}}@media screen{:where(main .mp>*+*,main .m>*+*,main #fm~*,main .tool>*+*,main .tool~*,main #m~*,main#m>section,main~footer){animation:gip-in .45s}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
+<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.gip-skip{position:absolute;left:8px;top:-90px;z-index:9999;padding:12px 18px;background:#fff;color:#0b1f3a;font:700 16px/1.4 system-ui,sans-serif;border-radius:0 0 8px 8px}.gip-skip:focus{top:0}:where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:632px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:563px}}@keyframes gip-in{from,to{visibility:hidden}}@media screen{:where(main .mp>*+*,main .m>*+*,main #fm~*,main .tool>*+*,main .tool~*,main #m~*,main#m>section,main~footer){animation:gip-in .45s}}body :is(.gip-disc,p.q,p.lw,p.g,p.d,.sd-note,.sv-nt,.mb-nt,.cy-nt,.bx-n,p.small,.a-ft,p.cc){font-size:14px}.gip-vh{position:absolute!important;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}@media(max-width:600px){main :is(.gcart-p,.ge-tab,.lk,.btn,.sl-p,.sl-x,.ob-c){min-height:40px}}@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
@@ -202,7 +202,7 @@ input,select,textarea{max-width:100%;min-width:0}main label>input,main label>sel
 <button role="tab" aria-selected="false" aria-controls="z9">AI 공고 요약</button>
 <button role="tab" aria-selected="false" aria-controls="z10">다음 할 일 연결</button>
 </div>
-<div class="pz" role="tabpanel" id="z1"><div class="calc"><div class="stack"><label class="f">공고문 내용 붙여 넣기(나라장터 공고 원문을 복사)<textarea id="an-in" rows="10" placeholder="공고문 전체를 복사해 붙여 넣으세요."></textarea></label><div class="acts"><button class="btn" type="button" id="an-go">공고문 읽기</button><button class="btn line" type="button" id="an-fill">계산기·서류가방에 채우기</button></div></div><div class="out" aria-live="polite"><table class="cl" id="an-o"><tr><td class="fine">붙여 넣고 「공고문 읽기」를 누르세요. 공고문은 이 화면에서만 읽고 저장하지 않습니다.</td></tr></table></div></div></div>
+<div class="pz" role="tabpanel" id="z1"><div class="calc"><div class="stack"><label class="f">공고문 내용 붙여 넣기(나라장터 공고 원문을 복사)<textarea aria-label="공고문 전체를 복사해 붙여 넣으세요." id="an-in" rows="10" placeholder="공고문 전체를 복사해 붙여 넣으세요."></textarea></label><div class="acts"><button class="btn" type="button" id="an-go">공고문 읽기</button><button class="btn line" type="button" id="an-fill">계산기·서류가방에 채우기</button></div></div><div class="out" aria-live="polite"><table class="cl" id="an-o"><tr><td class="fine">붙여 넣고 「공고문 읽기」를 누르세요. 공고문은 이 화면에서만 읽고 저장하지 않습니다.</td></tr></table></div></div></div>
 <div class="pz" role="tabpanel" id="z2" hidden><div class="calc"><div class="stack">
 <label class="f">회사 이름<input id="pr-co"></label>
 <label class="f">본사 소재지(시·도)<select id="pr-rg"><option value="">고르세요</option><option>서울</option><option>부산</option><option>대구</option><option>인천</option><option>광주</option><option>대전</option><option>울산</option><option>세종</option><option>경기</option><option>강원</option><option>충북</option><option>충남</option><option>전북</option><option>전남</option><option>경북</option><option>경남</option><option>제주</option></select></label>
@@ -356,10 +356,11 @@ input,select,textarea{max-width:100%;min-width:0}main label>input,main label>sel
 <div class="stack">
 <label class="f">회사명<input id="w-co" placeholder="예) 한빛디자인"></label>
 <label class="f">공고명<input id="w-bid" placeholder="예) ○○시 관광 홍보물 제작 용역"></label>
-<label class="f">비슷한 일을 한 실적(줄마다 하나)<textarea id="w-rec" rows="3" placeholder="예) 2025 △△군 축제 홍보물 제작"></textarea></label>
-<label class="f">우리만의 강점<textarea id="w-str" rows="3" placeholder="예) 기획부터 인쇄까지 직접, 3일 안 시안"></textarea></label>
+<label class="f">비슷한 일을 한 실적(줄마다 하나)<textarea aria-label="예) 2025 △△군 축제 홍보물 제작" id="w-rec" rows="3" placeholder="예) 2025 △△군 축제 홍보물 제작"></textarea></label>
+<label class="f">우리만의 강점<textarea aria-label="예) 기획부터 인쇄까지 직접, 3일 안 시안" id="w-str" rows="3" placeholder="예) 기획부터 인쇄까지 직접, 3일 안 시안"></textarea></label>
 <label class="f">투입 인력 수<input id="w-ppl" inputmode="numeric" value="3"></label>
-<label class="f">과업지시서 요구사항(줄마다 하나)<textarea id="w-req" rows="4" placeholder="예) 시안 3종 제출&#10;착수 후 7일 안 중간 보고"></textarea></label>
+<label class="f">과업지시서 요구사항(줄마다 하나)<textarea aria-label="예) 시안 3종 제출
+착수 후 7일 안 중간 보고" id="w-req" rows="4" placeholder="예) 시안 3종 제출&#10;착수 후 7일 안 중간 보고"></textarea></label>
 </div>
 <div><div class="paper" id="w-out"></div><div class="acts"><button class="btn" type="button" id="w-copy">초안 복사</button><button class="btn line" type="button" id="w-ai">AI에 다듬기 요청문 복사</button></div>
 <h3 style="margin-top:22px">요구사항 대응표</h3><div class="tblw"><table class="gz2"><thead><tr><th>번호</th><th>요구사항</th><th>우리의 대응</th><th>제안서 위치</th></tr></thead><tbody id="w-req-t"></tbody></table></div>
@@ -419,7 +420,7 @@ input,select,textarea{max-width:100%;min-width:0}main label>input,main label>sel
 <label class="f">연락처<input id="a-tel" required autocomplete="tel" inputmode="tel"></label>
 <label class="f">업종<select id="a-kind"><option>물품(제조·유통)</option><option>용역(서비스·IT·디자인)</option><option>공사</option><option>아직 모름</option></select></label>
 <label class="f">입찰 경험<select id="a-exp"><option>처음</option><option>몇 번 해 봄</option><option>낙찰 경험 있음</option></select></label>
-<label class="f full">궁금한 점<textarea id="a-msg" rows="4"></textarea></label>
+<label class="f full">궁금한 점<textarea aria-label="내용" id="a-msg" rows="4"></textarea></label>
 <label class="chk full"><input type="checkbox" id="a-ok" required> 상담을 위해 이름·연락처를 받는 데 동의합니다(상담 후 3개월 뒤 삭제).</label>
 <div class="full"><button class="btn" type="submit">상담 신청 보내기</button></div>
 </form>

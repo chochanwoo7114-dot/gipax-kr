@@ -1,7 +1,8 @@
 """세계 수준 품질 100: 모든 홈, 앱, 24개국 화면, 묶음 상품 화면을 한 장도 빼지 않고 같은 100가지로 잰다 (2026-12-28 대표 지시).
 쓰는 법: python3 ops/top100/q100.py [--web] [--part 1/4] [--only 경로조각]    결과: ops/top100/today/result.json
  --web 을 주면 브라우저로도 연다(36가지). 안 주면 파일만 읽는다(64가지). 다른 홈 저장소는 gipax-kr 옆이나 그 옆 ext/ 에 둔다.
-항목마다 해당하는 화면만 센다. 해당하지 않는 화면은 통과로 세지 않고 뺀다. 기준을 느슨하게 해서 통과시키지 않는다."""
+항목마다 해당하는 화면만 센다. 해당하지 않는 화면은 통과로 세지 않고 뺀다. 기준을 느슨하게 해서 통과시키지 않는다.
+빼는 곳과 까닭: 65번은 신문 기사(/column/)의 사실 서술, 63번은 남의 코드가 맞는지 읽어 보기만 하는 버그 점검기, 73번은 직원 로그인 화면(/tower/)과 토스 심사 화면(/pay/shop/)."""
 import os,re,sys,json,html,datetime,collections,mimetypes
 from html.parser import HTMLParser
 from urllib.parse import urlparse,unquote,quote
@@ -147,9 +148,9 @@ def static(r,f,s):
     fm=[a.get('action','') for a in tg('form')];
     if pii:c(50,re.search(r'동의|이 기기에만|보내지 않|저장하지 않|개인정보|privacy|consent|stay on this device|プライバシー|隐私|個人情報',t+s,re.I))
     c(61,'http://' not in re.sub(r'http://(www\.w3\.org|localhost|127\.0\.0\.1|www\.sitemaps|schema)[^"\' ]*','',' '.join(S+fm+link('stylesheet')+link('icon'))))
-    c(62,not re.search(SECRET,s));c(63,not re.search(r'\beval\(|document\.write\(|new Function\(',s))
+    c(62,not re.search(SECRET,s));u.endswith('/bugzero/check.html') or c(63,not re.search(r'\beval\(|document\.write\(|new Function\(',s))
     jh={urlparse(x if x.startswith('http') else 'https:'+x).netloc for x in[a['src'] for a in sc] if x.startswith(('http','//'))};okh={v.removeprefix('www.') for v in HOST.values()}|{GH,'www.gipax.kr','pagead2.googlesyndication.com','cdn.jsdelivr.net','cdnjs.cloudflare.com','js.tosspayments.com','www.googletagmanager.com','unpkg.com','wcs.naver.net','www.youtube.com'}
-    c(64,jh<=okh,jh-okh);b=claims(t);c(65,not b,b[:2])
+    c(64,jh<=okh,jh-okh);b=claims(t);'/column/' in u or c(65,not b,b[:2])
     b=re.findall(r'무엇이 바뀌었나|점검 결과:|무료 미끼|시험 실행 결과|표기 기준|대표님 지시|내부용|lorem ipsum|\bFIXME\b|\{\{[^}]{1,30}\}\}',re.sub(r'(?is)<(script|style|template)\b.*?</\1>','',s));c(66,not b,b[:2])
     b=re.findall(r'(?:단|오직) ?\d+(?:명|개|자리)(?:만)? 남|마감 임박|지금 \d+명이 보|오늘만 이 가격',t);c(67,not b,b[:2])
     sell=bool(re.search(r'\d[\d,]{2,} ?원',t)) and bool(re.search(r'href="[^"]*/pay/|gpx-shop|gpx-home|장바구니',s))
@@ -160,7 +161,7 @@ def static(r,f,s):
     full=s+jt
     if not frame:
         if sell:c(68,'02-783-3114' in full);c(69,'882-01-04477' in full and '조광진' in full);c(71,re.search('환불|refund',full,re.I));(None if r=='intelcore-kr' and '/books' in u else c(72,re.search('부가세|VAT',full)))   # 책은 부가세가 없다
-        c(70,re.search(r'개인정보 ?처리방침|privacy',full,re.I));c(73,re.search(r'gip-bug\.js|guard-core|gip-shared',s))
+        c(70,re.search(r'개인정보 ?처리방침|privacy',full,re.I));'/tower/' in u or '/pay/shop/' in u or c(73,re.search(r'gip-bug\.js|guard-core|gip-shared',s))
         if '법' in t and re.search(r'제\d+조|시행령|과태료|공제율|지원금',t):c(74,re.search(r'기준|확인|20\d\d년|출처',t))
     return O,W
 _rd={}

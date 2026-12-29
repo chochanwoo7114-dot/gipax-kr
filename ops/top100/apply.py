@@ -18,6 +18,7 @@ CSS=('<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]
 ':where(img[data-gd]){width:auto;height:auto}:where(input[type=number],input[type=tel],input[type=text],input[type=email],input[type=search],input[type=date],input:not([type]),select,textarea){font-size:16px}'
 '@media screen{:where(main){min-height:70vh}#gip-find:not([data-at]){display:block;height:632px}main:has(#fm:empty) :is(#fm~*,#res,#tw,section,.bs),main:has(#tool:empty)~*{visibility:hidden}}@media screen and (max-width:760px){#gip-find:not([data-at]){height:563px}}'
 '@keyframes gip-in{from,to{visibility:hidden}}@media screen{:where(main .mp>*+*,main .m>*+*,main #fm~*,main .tool>*+*,main .tool~*,main #m~*,main#m>section,main~footer){animation:gip-in .45s}}'
+'body :is(.gip-disc,p.q,p.lw,p.g,p.d,.sd-note,.sv-nt,.mb-nt,.cy-nt,.bx-n,p.small,.a-ft,p.cc){font-size:14px}.gip-vh{position:absolute!important;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}@media(max-width:600px){main :is(.gcart-p,.ge-tab,.lk,.btn,.sl-p,.sl-x,.ob-c){min-height:40px}}'
 '@media(max-width:600px){input:not([type=checkbox],[type=radio],[type=range],[type=color]),select,textarea{font-size:16px!important}:where(main) :is(select,.gcart-p,.ge-tab,.chip,.del,.star){min-height:40px}}'
 '@media(prefers-reduced-motion:reduce){*,::before,::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}'
 '@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>')
@@ -53,6 +54,31 @@ def bigger(css):
         b=re.sub(r'(font-size:\s*)(\d+(?:\.\d+)?)px',lambda m:m[1]+('14px' if 10<=float(m[2])<14 else m[2]+'px'),b);b=re.sub(r'(font:[^;}]*?)(\d+(?:\.\d+)?)px',lambda m:m[1]+('14px' if 10<=float(m[2])<14 else m[2]+'px'),b,count=1)
         return sel+'{'+b+'}'
     return re.sub(r'([^{}@;\'"]+)\{([^{}]*)\}',rule,css)
+def heads(s):
+    """제목 단계가 건너뛰면(h1 다음 h3) 읽어 주는 프로그램만 듣는 제목을 사이에 넣는다. 보이는 모양은 그대로다"""
+    s=re.sub(r'<h[2-5] class="gip-vh">[^<]*</h[2-5]>','',s);o='';i=0;last=0;P2=re.split(r'(?is)(<(?:script|style|template|textarea)\b.*?</(?:script|style|template|textarea)>|<!--.*?-->)',s);L=[];t1=''
+    for k,x in enumerate(P2):
+        if k%2:o+=x;continue
+        def f(m):
+            nonlocal last,t1
+            n=int(m[1])
+            if n==1 and not t1:
+                e=x.find('</h1>',m.end());t1=clean(x[m.end():e])[:40] if e>0 else ''
+            a=''
+            if last and n-last>1:a=''.join(f'<h{j} class="gip-vh">{E(t1 or "자세히")} {"안내" if j==2 else "자세히"}</h{j}>' for j in range(last+1,n))
+            last=n;return a+m[0]
+        o+=re.sub(r'(?i)<h([1-6])\b[^>]*>(?=[\s\S])',f,x)
+    return o
+def labels(s):
+    """이름 없는 글 칸에 이름을 붙인다"""
+    L=set(re.findall(r'<label[^>]*\bfor="?([\w-]+)',s))
+    def f(m):
+        a=m[0];i=re.search(r'\bid="?([\w-]+)',a)
+        if 'aria-label' in a or 'title=' in a or (i and i[1] in L) or s.rfind('<label',0,m.start())>s.rfind('</label>',0,m.start()):return a
+        h=re.search(r'placeholder="([^"]{2,40})"',a);n=h[1] if h else ('결과 글' if 'readonly' in a or (i and re.match('res|doc|out',i[1])) else '내용')
+        return a.replace('<textarea','<textarea aria-label="'+E(html.unescape(n))+'"',1)
+    P2=re.split(r'(?is)(<script\b.*?</script>)',s)
+    return ''.join(x if k%2 else re.sub(r'<textarea\b[^>]*>',f,x) for k,x in enumerate(P2)) if len(P2)<400 else s
 def clean(x):return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',x))).strip()
 def paras(s):
     b=re.sub(r'(?is)<(script|style|noscript|template|nav|header|footer|form)\b.*?</\1>','',s[s.find('<body'):]);b=re.sub(r'(?is)<a [^>]*id="gip-top1".*?</a>','',b)
@@ -203,6 +229,8 @@ def main():
                 j=END(s,m9.start())
                 if j>0 and re.sub(r'\s','',clean(s[m9.start():j]))[:14]==re.sub(r'\s','',a['ptext'])[:14]:i=j;break
             if i>0:s=s[:i]+'<div id="gip-find"></div>'+s[i:];HOLD[0]+=1
+        s=heads(s)
+        if inl and not frame:s=labels(s)
         k=s.lower().find('</head>');s=s[:k]+'\n'.join(add)+('\n' if add else '')+s[k:]
         if s!=s0:open(f,'w',encoding='utf8').write(s);n+=1
         if not noidx and (not can or unquote(can).rstrip('/').replace('://gipax','://www.gipax')==unquote(u).rstrip('/')) and not frame:sm[r].append(u)

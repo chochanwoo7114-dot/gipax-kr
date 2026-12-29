@@ -29,7 +29,7 @@ O.cookie=document.cookie.slice(0,60);O.ls=Object.keys(localStorage).filter(k=>/0
 let cov=0;q('body *').filter(e=>getComputedStyle(e).position==='fixed'&&vis(e)&&getComputedStyle(e).pointerEvents!=='none').forEach(e=>{const r=e.getBoundingClientRect();if(e.parentElement.closest('[style*=fixed]'))return;cov+=Math.max(0,Math.min(r.right,innerWidth)-Math.max(r.left,0))*Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0))});O.cov=cov/(innerWidth*innerHeight);
 O.img=q('img').filter(i=>i.complete&&!i.naturalWidth&&i.getAttribute('src')&&!/^https?:\/\/(?!([\w.]*gipax|baroapp|intelcore|matgimai|bizauto|bojo24))/.test(i.src)).slice(0,2).map(i=>i.src.slice(-40));
 O.help=!!q('a[href^="tel:"],a[href^="mailto:"],[data-gip-bug],#gip-desk,#gip-bug,[id^=gip-bug]').length||/02-783|문의|고객센터|신고|contact|support/i.test(txt);return O}"""
-ACT=r"""async()=>{const er=[];addEventListener('error',e=>er.push(String(e.message).slice(0,90)));addEventListener('unhandledrejection',e=>er.push(String(e.reason).slice(0,90)));window.print=()=>{};window.open=()=>null;window.confirm=()=>false;window.alert=()=>{};window.prompt=()=>null;HTMLAnchorElement.prototype.click=function(){};
+ACT=r"""async()=>{const er=[];addEventListener('error',e=>er.push(String(e.message).slice(0,90)));addEventListener('unhandledrejection',e=>er.push(String(e.reason).slice(0,90)));window.print=()=>{};Element.prototype.requestFullscreen=async()=>{};window.open=()=>null;window.confirm=()=>false;window.alert=()=>{};window.prompt=()=>null;HTMLAnchorElement.prototype.click=function(){};
 addEventListener('submit',e=>e.preventDefault(),true);addEventListener('click',e=>{if(e.target.closest&&e.target.closest('a[href]'))e.preventDefault()},true);const vis=e=>e.offsetParent!==null&&e.getBoundingClientRect().width>0,q=s=>[...document.querySelectorAll(s)];
 q('main select').slice(0,8).forEach(s=>{if(s.options.length>1){s.selectedIndex=s.options.length-1;s.dispatchEvent(new Event('change',{bubbles:true}))}});
 const ni=q('main input[type=number],main input[inputmode]').filter(vis).slice(0,10);for(const v of['','0','99999999'])ni.forEach(i=>{i.value=v;i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}))});
@@ -56,7 +56,7 @@ def one(b,u,O,W,loc,C):
     def c(i,ok,why=''):
         O[i]=bool(ok)
         if not ok:W[i]=(why if isinstance(why,str) else ' / '.join(map(str,why)) if isinstance(why,(list,tuple)) else str(why))[:170]
-    cx=b.new_context(viewport={'width':390,'height':844},service_workers='block',locale='ko-KR');cx.add_init_script(INIT);cx.grant_permissions(['clipboard-read','clipboard-write']);sent=[];miss=[];size=[0];dlg=[]
+    cx=b.new_context(viewport={'width':390,'height':844},service_workers='block',locale='ko-KR');cx.add_init_script(INIT);cx.grant_permissions(['clipboard-read','clipboard-write']);got=set();sent=[];miss=[];size=[0];dlg=[]
     def serve(o):
         r=o.request;x=r.url
         if x.startswith(('data:','blob:')):return o.fallback()
@@ -67,7 +67,8 @@ def one(b,u,O,W,loc,C):
         if f not in C:
             if len(C)>4000:C.clear()
             C[f]=open(f,'rb').read()
-        size[0]+=len(C[f]);o.fulfill(status=200,body=C[f],content_type=(mimetypes.guess_type(f)[0] or 'text/html')+('; charset=utf-8' if f.endswith(('.html','.js','.json','.css','.svg')) else ''),headers={'Access-Control-Allow-Origin':'*'})
+        if x.split('#')[0] not in got:got.add(x.split('#')[0]);size[0]+=len(C[f])   # 같은 주소는 브라우저가 한 번만 받는다
+        o.fulfill(status=200,body=C[f],content_type=(mimetypes.guess_type(f)[0] or 'text/html')+('; charset=utf-8' if f.endswith(('.html','.js','.json','.css','.svg')) else ''),headers={'Access-Control-Allow-Origin':'*'})
     cx.route('**/*',serve);g=cx.new_page();er=[];g.on('pageerror',lambda e:'Service worker is disabled because the context is sandboxed' in str(e) or er.append(str(e)[:110]));g.on('dialog',lambda d:(dlg.append(d.message[:40]),d.dismiss()))
     try:
         t=time.time();g.goto(u,wait_until='load',timeout=25000);el=time.time()-t;g.wait_for_timeout(450)
