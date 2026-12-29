@@ -73,3 +73,6 @@ footer{background:var(--ink);color:#fff;padding-block:28px;font-size:15px}footer
 
 /* GIPAX 24와 나라별 홈: 결제 상자는 상품 10가지 바로 아래 (2026-12-29 대표 지시) */
 #nat+.gb,#ten+.gb{background:#fff;border-block:3px solid var(--ink)}#nat+.gb .w,#ten+.gb .w{max-width:1140px;padding-block:26px}#nat+.gb h2,#ten+.gb h2{font-size:clamp(24px,3vw,30px)}
+
+.un{border-left:6px solid #ffd23f;padding:2px 0 2px 16px;margin:0 0 22px}.un b{display:block;font-size:clamp(20px,2.4vw,26px);font-weight:900;line-height:1.3}.un p{margin:4px 0 0!important;font-size:18px!important}.un a{font-weight:700;white-space:nowrap;display:inline-block;padding:8px 0}
+.un a{color:inherit}
