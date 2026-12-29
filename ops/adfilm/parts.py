@@ -8,7 +8,7 @@ DL=re.search(r'<datalist id="xl">.*?</datalist>',G,re.S)[0];XD=G[G.find('<dialog
 LINK=f'''<!--af-link--><section class="lkx" id="link" aria-labelledby="hl"><div class="w"><h2 id="hl">GIPAX 200개 홈에서 여러분의 불편을 도와드립니다</h2><p>칸을 누르면 그 홈과 함께 쓰는 위, 아래, 왼쪽, 오른쪽 홈이 십자로 열리고 상품과 값도 나옵니다.</p><label class="xq" for="xq">홈 이름으로 찾기<input id="xq" type="search" list="xl" autocomplete="off" placeholder="예: 보조24"></label><datalist id="xl"></datalist><p id="xs" role="status"></p>{BD}</div></section>{XD}<!--/af-link-->'''
 LOGO='<a class="lg" href="/adfilm/"><img src="/adfilm/ci/logo.svg" width="237" height="64" alt="AD FILM 광고 영상 100"></a>'
 SCR='<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=3" defer></script><script src="/global/cross.js?v=1" defer></script><script>document.getElementById("xq").addEventListener("focus",()=>{const l=document.getElementById("xl");if(!l.firstChild)document.querySelectorAll("#bd b").forEach(b=>l.append(new Option("",b.textContent)))},{once:true})</script>'
-CSS='<link rel="stylesheet" href="/adfilm/link.css?v=1">'
+CSS='<link rel="stylesheet" href="/adfilm/link.css?v=2">'
 COL=[('#211826','#0b1e31'),('#5b2148','#0f2f4c'),('#ece6ec','#e9eff4'),('#ffb35c','#ff8a5c'),('#7b7083','#6a7887'),('#d9d0da','#cfd8e0'),('#f8f5f8','#f3f6f9'),('#3b2b42','#1c3a57'),('#d1005a','#c8370a')]
 def color(s):
     for a,b in COL:s=s.replace(a,b)
@@ -31,7 +31,7 @@ def css():
         while d:d+={'{':1,'}':-1}.get(s[e],0);e+=1
         meds.append((s[k:a],s[a+1:e-1]));j=e
     o+=part(base)
-    o+='.fb .fl{gap:0;flex:none}.lg img{width:196px;height:auto}.lkx h2{margin-bottom:8px}.lkx .xq{max-width:520px;margin:18px 0 24px}#xd{border:0;color:#0f2f4c}#xd::backdrop{background:rgba(11,30,49,.72)}#xd .btn{font:700 17px/1.3 "Noto Sans KR",sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:#0f2f4c;color:#fff;border:2px solid #0f2f4c;text-decoration:none;cursor:pointer}#xd .btn.l{background:#fff;color:#0f2f4c}#xd>.btn{display:flex;margin-left:auto}#bd h3{font-family:"Noto Sans KR",sans-serif}#bd b{line-height:1.25}\n'
+    o+='.fb .fl{gap:0;flex:none}.lg img{width:196px;height:auto}.lkx h2{margin-bottom:8px}.lkx .xq{max-width:520px;margin:18px 0 24px}#xd{border:0;color:#0f2f4c}#xd::backdrop{background:rgba(11,30,49,.72)}#xd .btn{font:700 17px/1.3 "Noto Sans KR",sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;background:#0f2f4c;color:#fff;border:2px solid #0f2f4c;text-decoration:none;cursor:pointer}#xd .btn.l{background:#fff;color:#0f2f4c}#xd>.btn{display:flex;margin-left:auto}#bd h3{font-family:"Noto Sans KR",sans-serif;background:var(--k);font-size:14px!important;letter-spacing:-.06em}#bd b{line-height:1.25}\n'
     for h,b in meds:
         r=part(b)
         if r and 'print' not in h:o+=h+'{'+r+'}\n'
