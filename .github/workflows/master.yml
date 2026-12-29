@@ -1,0 +1,33 @@
+name: 전체 시스템 종합 점검 100
+# 05:23(KST)에 한 번, 아침 6시 30분 Claude 점검이 낡은 결과를 보면 한 번 더 켠다. 홈, 앱, 상품, 결제, 자동 작업, 보안을 100가지로 보고, 틀리면 정해진 고치기를 돌리고 다시 잰다. OK 사인은 Claude 가 한다. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: master
+jobs:
+  all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1, ref: main}
+      - run: for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr; do git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"; done
+      - run: pip install -q playwright cryptography && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+      - name: 점검하고 고치기
+        working-directory: gipax-kr
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 ops/master/check.py --fix
+      - name: 결과 저장
+        if: always()
+        working-directory: gipax-kr
+        run: |
+          python3 ../matgimai-com/gip_guard.py site . | tail -1 | grep -q '오류 0건' || git checkout -q -- . ':!ops/master/today'
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A -- . ':!ops/top100/today'; git diff --cached --quiet || git commit -q -m "종합 점검 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

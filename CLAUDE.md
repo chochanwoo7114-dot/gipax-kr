@@ -78,3 +78,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 안내 데스크 순서 (2026-12-30 대표 지시)
 위에서부터 지팍스 종합 지주, 200개 홈 십자 연동표, 24개국 칸, 배너 50칸(가로 10칸), 나머지 150개 펼쳐보기 순서다. 십자 연동표는 `python3 ops/growth/cross200.py`, 그다음 `ops/growth/desk200.py`. 데스크는 화면의 다른 모양 규칙에 흔들리지 않게 넓이 전체를 쓴다.
+
+## 결제 시험과 종합 점검 (2026-12-30 대표 지시)
+상품이나 결제 화면을 고치면 `python3 ops/paycheck/run.py` 가 틀림 0이어야 올린다(1분). 묶음은 `ops/bigday/build.py` 가 `pay/worker/bundle.js` 를 쓰고, 손님 자료로 만드는 상품은 `ops/made/made.json` 에 받을 자료, 만드는 차례, 드리는 것을 적는다. 새 상품 코드는 `pay/worker/confirm.js` 값 목록에도 넣는다. 매일 아침 종합 점검은 `ops/master/MANUAL.md`.
