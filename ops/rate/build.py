@@ -2,7 +2,7 @@
 """이자체크(/rate/). 예금과 대출 금리는 화면(live.js)이 중계 서버(ops/rate/fn.ts, Railway rate-live)를 거쳐 금융감독원에서 그때그때 부르고 저장하지 않는다. rate.json 에는 명단과 증권(금융투자협회)만 있다.
 쓰는 법: python3 ops/rate/build.py  그다음 ops/top100/apply.py --only rate, q100.py --web --only rate"""
 import os,re,html,json
-R=os.path.abspath(os.path.dirname(__file__)+'/../..');O=R+'/rate';H='https://www.gipax.kr/rate/';E=html.escape;V='5'
+R=os.path.abspath(os.path.dirname(__file__)+'/../..');O=R+'/rate';H='https://www.gipax.kr/rate/';E=html.escape;V='6'
 rd=lambda p:open(p,encoding='utf8').read()
 J=json.load(open(O+'/rate.json'));g_=rd(R+'/global/index.html');mw=rd(R+'/minwon/index.html')
 fb=re.search(r'<nav class="fb.*?</nav>',mw,re.S)[0]
