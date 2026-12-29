@@ -1,0 +1,24 @@
+# 지팍스 주소|이름|하는 일|실제로 열리는 곳|따로 있는 도메인(없으면 비움)|갈래 h 홈 / m 매체
+bojo24|보조24|지원금과 보조금 무료 조회|https://bojo24.co.kr/|bojo24.co.kr|h
+debt|빚 길잡이|공공 채무조정 제도 안내|https://bojo24.co.kr/debt/|bojo24.co.kr|h
+policyfund|정책자금|정책자금과 융자 길잡이|https://policyfund.co.kr/|policyfund.co.kr|h
+bizauto|일손덜기|중소기업 업무 자동화|https://bizauto.co.kr/|bizauto.co.kr|h
+webstudio|AI 웹스튜디오|홈페이지와 광고 제작|https://bizauto.co.kr/#webmall|bizauto.co.kr|h
+matgimai|맡김|일정과 서류를 맡기는 AI 비서|https://matgimai.com/|matgimai.com|h
+baroapp|바로앱|설치 없이 쓰는 앱|https://baroapp.kr/|baroapp.kr|h
+gipguard|GIP 보안관|중소기업 보안|https://gipguard.kr/|gipguard.kr|h
+newsengine|뉴스엔진|보도자료와 언론 홍보|https://newsengineai.com/|newsengineai.com|h
+ceo100|중소기업 지원 포털|사장님 고민으로 지원 찾기|https://ceo100portal.kr/|ceo100portal.kr|h
+intelcore|인텔코어|경제 소식과 칼럼|https://intelcore.kr/|intelcore.kr|h
+qlens|큐렌즈|증권 분석 교육|https://intelcore.kr/qlens|intelcore.kr|h
+solo|나홀로사장|1인 기업 운영|https://intelcore.kr/solo/|intelcore.kr|h
+kidsmoney|용돈학교|어린이 금융 교육|https://kidsmoneyai.com/|kidsmoneyai.com|h
+stockdojo|주식도장|가상 자금으로 익히는 주식 공부|https://stockdojo.kr/|stockdojo.kr|h
+fingame|핀게임|게임으로 배우는 금융|https://www.fingame.kr/|fingame.kr|h
+gip|GIP 지주|GIP 패밀리 안내|https://globalinvestpartner.com/|globalinvestpartner.com|h
+mybook|마이이북스토어|전자책 서점|https://chochanwoo7114-dot.github.io/gip-reserve/?p=마이이북스토어||h
+allaccess|통합 구독|칼럼, 브리핑, 책 한 번에|https://chochanwoo7114-dot.github.io/gip-reserve/?p=ALL-ACCESS||h
+superapp|GIP-슈퍼 앱|앱을 한 집에 모은 곳|https://www.gipax.kr/homes/|gipsuperhome.com|h
+hellolaw|헬로법|생활 법률 서식|https://www.gipax.kr/hellawyer/|hellolaw.kr|h
+dailymoney|데일리머니|금융과 증권 신문|https://www.thedailymoney.com/|thedailymoney.com|m
+etoday|경제투데이|종합 경제 신문|https://www.e-today.kr/|e-today.kr|m

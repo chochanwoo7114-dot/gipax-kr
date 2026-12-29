@@ -63,15 +63,20 @@
     if (/^gipax\.kr\/global/.test(bare)) return D.createDocumentFragment(); var a = D.createElement('a'); a.className = 'g24'; a.href = 'https://www.gipax.kr/global/'; a.setAttribute('aria-label', 'GIPAX 24, 24개국 말로 열리는 홈');
     a.innerHTML = '<b>GIPAX 24</b><span>24개국 말로 열리는 홈</span><em aria-hidden="true">' + '000000000000000000000000'.split('').map(function (x, k) { return '<i style="--i:' + k + '"></i>'; }).join('') + '</em>'; return a;
   }
+  // 2026-12-30 대표 지시: 도메인이 따로 있는 홈도 지팍스 종합 지주(gipax.kr/holding/)로 이어진다. 명단은 gipax-kr/ops/holding/domains.txt
+  function hold() {
+    if (/^gipax\.kr\/holding/.test(bare)) return D.createDocumentFragment(); var a = D.createElement('a'); a.className = 'g24 gho'; a.href = 'https://www.gipax.kr/holding/';
+    a.innerHTML = '<b>지팍스 종합 지주</b><span>gipax.kr 하나로 홈, 앱, 책을 모두 찾습니다</span>'; return a;
+  }
   function swap() {
     var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
-    css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(g24(), u); u.parentNode.insertBefore(more(u), u.nextSibling); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
+    css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(hold(), u); u.parentNode.insertBefore(g24(), u); u.parentNode.insertBefore(more(u), u.nextSibling); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
   }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
     d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></div>' +
       '<div class="ct">' + [['대표전화', '02-783-3114'], ['대표전화', '02-783-5114'], ['상품개발실', '02-782-7114'], ['제휴와 협력 문의', '02-783-7373'], ['소비자 불만 신고', '02-783-2999'], ['해외 협력 문의', '02-783-3353']].map(function (c) { return '<div>' + c[0] + '<a href="tel:' + c[1].replace(/-/g, '') + '">' + c[1] + '</a></div>'; }).join('') + '<div>이메일<a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></div></div></div>';
-    d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); var u = grid(); d.querySelector('.in').insertBefore(u, d.querySelector('.mr')); d.querySelector('.in').insertBefore(more(u), d.querySelector('.mr'));
+    d.querySelector('.in').insertBefore(hold(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); var u = grid(); d.querySelector('.in').insertBefore(u, d.querySelector('.mr')); d.querySelector('.in').insertBefore(more(u), d.querySelector('.mr'));
     var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);
   }
   // 2026-12-28 대표 지시: 국내 홈 첫 화면 위쪽에 앱 찾기 창, 상품 10가지, 담기 (gip-find.js)
