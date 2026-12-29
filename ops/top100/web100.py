@@ -68,7 +68,7 @@ def one(b,u,O,W,loc,C):
             if len(C)>4000:C.clear()
             C[f]=open(f,'rb').read()
         size[0]+=len(C[f]);o.fulfill(status=200,body=C[f],content_type=(mimetypes.guess_type(f)[0] or 'text/html')+('; charset=utf-8' if f.endswith(('.html','.js','.json','.css','.svg')) else ''),headers={'Access-Control-Allow-Origin':'*'})
-    cx.route('**/*',serve);g=cx.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:110]));g.on('dialog',lambda d:(dlg.append(d.message[:40]),d.dismiss()))
+    cx.route('**/*',serve);g=cx.new_page();er=[];g.on('pageerror',lambda e:'Service worker is disabled because the context is sandboxed' in str(e) or er.append(str(e)[:110]));g.on('dialog',lambda d:(dlg.append(d.message[:40]),d.dismiss()))
     try:
         t=time.time();g.goto(u,wait_until='load',timeout=25000);el=time.time()-t;g.wait_for_timeout(450)
         X=g.evaluate(JS,390);e0=list(er);c(51,not e0,e0[:2]);c(82,el<=1.5,'%.1f초'%el);c(84,size[0]<=2e6,'%dKB'%(size[0]//1024));c(58,not miss,[x.split('/',3)[-1] for x in miss[:2]]);c(89,not dlg,dlg);c(90,not sent,sent[:2])

@@ -12,5 +12,5 @@ footer{margin-top:90px;background:var(--k);color:#fff;padding:28px 0 60px;font-s
 .l3 .tool{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.l3 .tool .out{order:-1}.l3 .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 56px;align-items:end}.l3 .head p{margin:0}
 .l2 .head{padding-block:56px 48px}
 @media(max-width:860px){.tool,.l3 .tool,.l3 .head,.pr,.qa,.q{grid-template-columns:minmax(0,1fr)}.l3 .tool .out{order:0}.l2 .head{padding-block:26px 30px}.tool{padding-block:28px}section{padding-top:66px}}
-@media print{body *{visibility:hidden}#pp,#pp *{visibility:visible}#pp{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;padding:0}main>*:not(.tool),header,footer,.tool form,.r,.sm{display:none!important}#pp .a a::after{content:" www.gipax.kr" attr(href);font-weight:400;font-size:12px}#pp .a a[href^=http]::after{content:" " attr(href)}}
+@media print{body:where(:has(#pp:not(:empty))) *{visibility:hidden}#pp,#pp *{visibility:visible}#pp{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none;padding:0}main>*:not(.tool),header,footer,.tool form,.r,.sm{display:none!important}#pp .a a::after{content:" www.gipax.kr" attr(href);font-weight:400;font-size:12px}#pp .a a[href^=http]::after{content:" " attr(href)}}
 #pp td:first-child{white-space:nowrap}

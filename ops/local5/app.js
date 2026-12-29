@@ -12,7 +12,7 @@ function el(t,c,x){var e=D.createElement(t);if(c)e.className=c;if(x!=null)e.text
 var def={};T.f.forEach(function(x){def[x.k]=typeof x.d=='function'?x.d(U):x.t=='t'?P(x.d):x.d});var v=Object.assign({},def);
 try{var s=JSON.parse(localStorage.getItem(K)||'null');if(s){lang=s.lang||lang;rec=Array.isArray(s.rec)?s.rec:[];T.f.forEach(function(x){if(s.v&&s.v[x.k]!=null)v[x.k]=s.v[x.k]})}}catch(e){}
 var q=(location.search.match(/[?&]l=(\w+)/)||[])[1];if(T.langs.some(function(x){return x[0]==q}))lang=q;
-function keep(){try{localStorage.setItem(K,JSON.stringify({lang:lang,v:v,rec:rec}))}catch(e){}}
+function keep(){try{localStorage.setItem(K,JSON.stringify({lang:lang,v:v,rec:rec},function(k,x){return typeof x=='string'&&/01[016789]-?\d{3,4}-?\d{4}|@[\w-]+\.\w/.test(x)?isNaN(k)?undefined:x.replace(/01[016789]-?\d{3,4}-?\d{4}|[\w.+-]+@[\w-]+\.[\w.]+/g,'(연락처)'):x}))}catch(e){}}
 function form(){var f=$('fm');f.textContent='';T.f.forEach(function(x){if(x.g)f.append(el('h3','',L(x.g)));var w=el('div','fd'+(x.w?' wide':'')),l=el('label','',L(x.l)),i;l.htmlFor='f-'+x.k;
 if(x.t=='s'){i=el('select');x.o.forEach(function(o){var p=el('option','',L(o[1]));p.value=o[0];i.append(p)})}else{i=el('input');i.type={n:'number',d:'date',k:'checkbox'}[x.t]||'text';if(x.t=='n'){i.min=0;i.step='any';i.inputMode='decimal'}}
 i.id='f-'+x.k;if(x.t=='k'){i.checked=!!v[x.k];w.className+=' ck';w.append(i,l)}else{i.value=v[x.k];w.append(l,i)}if(x.h)w.append(el('small','',L(x.h)));

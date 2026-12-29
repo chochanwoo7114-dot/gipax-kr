@@ -5,7 +5,7 @@ var def={};F.forEach(function(x){def[x.k]=first(x);var q=Q.get('v.'+x.k);if(q!=n
 function el(t,c,x){var e=D0.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}function set(k,x){try{localStorage.setItem(k,x)}catch(e){}}
 var s=null;try{s=JSON.parse(get(K)||'null')}catch(e){}if(s){rec=Array.isArray(s.rec)?s.rec:[];if(!location.search.match(/v\./))F.forEach(function(x){if(s.v&&s.v[x.k]!=null)v[x.k]=s.v[x.k]})}
-if('co' in v&&v.co==def.co&&get('gip-co'))v.co=get('gip-co');function keep(){if('co' in v&&v.co&&v.co!=def.co)set('gip-co',String(v.co).slice(0,40));set(K,JSON.stringify({v:v,rec:rec}))}
+if('co' in v&&v.co==def.co&&get('gip-co'))v.co=get('gip-co');function keep(){if('co' in v&&v.co&&v.co!=def.co)set('gip-co',String(v.co).slice(0,40));set(K,JSON.stringify({v:v,rec:rec},function(k,x){return typeof x=='string'&&/01[016789]-?\d{3,4}-?\d{4}|@[\w-]+\.\w/.test(x)?isNaN(k)?undefined:x.replace(/01[016789]-?\d{3,4}-?\d{4}|[\w.+-]+@[\w-]+\.[\w.]+/g,'(연락처)'):x}))}
 function city(n){var c=CITIES[n];Object.keys(CT).forEach(function(k){delete CT[k]});if(c){CT.n=c[1]||c[0];CT.to=c[2];CT.i=n}$('cn').textContent=c?CT.n:'아직 고르지 않았습니다';var h=$('ch');h.href=c?'/sme/g/'+n+'/':'/sme/g/';h.textContent=c?CT.n+' 화면 보기':'업종 열 가지에서 고르기'}
 var cid=Q.get('c')||get('gip-sme');
 Object.keys(CITIES).reduce(function(p,n){var c=CITIES[n],o=el('option','',c[1]||c[0]);o.value=n;if(!p[c[0]]){p[c[0]]=el('optgroup');p[c[0]].label=c[0];$('cs').append(p[c[0]])}p[c[0]].append(o);return p},{});

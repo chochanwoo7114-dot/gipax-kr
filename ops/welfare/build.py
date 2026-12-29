@@ -58,7 +58,7 @@ input,select,textarea{font:inherit;color:inherit;border:1.5px solid #9DB3AD;bord
 footer{margin-top:52px;background:var(--ink);color:#CFDEDA;font-size:14.5px}footer .w{padding:26px 18px}footer a{color:#fff}[hidden]{display:none!important}
 @media(max-width:900px){.tks{grid-template-columns:repeat(2,minmax(0,1fr))}.mk,.calc,.two{grid-template-columns:1fr}.pp{position:static}.fls{columns:2}header nav{display:none}}
 @media(max-width:560px){.board{padding:16px 14px}.tk{min-height:0;padding:11px 12px}.tk span{font-size:15.5px}.res li{grid-template-columns:1fr;gap:3px}.rl,.cmp{grid-template-columns:1fr}.fls{columns:1}dl>div{grid-template-columns:1fr;gap:2px}#doc{padding:22px 18px}}
-@media print{body *{visibility:hidden}#doc,#doc *{visibility:visible}#doc{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none}}'''
+@media print{body:where(:has(#doc:not(:empty))) *{visibility:hidden}#doc,#doc *{visibility:visible}#doc{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none}}'''
 JS=r'''(function(){'use strict';var D=document,$=function(i){return D.getElementById(i)},F=__F__,ST=__S__,WH=__W__;
 function A(s,r){return [].slice.call((r||D).querySelectorAll(s))}
 function el(t,c,x){var n=D.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}

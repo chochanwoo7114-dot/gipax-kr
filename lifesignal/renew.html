@@ -3728,7 +3728,7 @@ function scan(){['drDone','dmDone','f100Done','tjDone','p1Done'].forEach(functio
 function go(){scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 <style id="mail-fix-css">.mf-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.mf-msg{font-size:13.5px;line-height:1.5;margin:8px 0 0;color:#5a1420;background:#fff6df;border:1px solid #e9b949;border-radius:10px;padding:8px 10px}.mf-msg:empty{display:none}
-@media print{body *{visibility:hidden!important}#sheet,#sheet *{visibility:visible!important}#sheet{position:absolute!important;left:0;top:0;width:100%;max-height:none!important;overflow:visible!important}#sheet .btn,#sheet .mf-row,#sheet .mf-msg,#sheet button{display:none!important}}</style>
+@media print{body:where(:has(#sheet:not(:empty))) *{visibility:hidden!important}#sheet,#sheet *{visibility:visible!important}#sheet{position:absolute!important;left:0;top:0;width:100%;max-height:none!important;overflow:visible!important}#sheet .btn,#sheet .mf-row,#sheet .mf-msg,#sheet button{display:none!important}}</style>
 <script id="mail-fix">/* 리포트 '내 이메일로 보내기' 안정화: 긴 mailto 링크가 휴대폰에서 검색창으로 새는 문제 차단 */
 (function(){
 function fullText(a){var box=a.closest('#sheet,.modal,section,form,div')||document;var pre=(a.closest('#sheet')||box).querySelector('pre');var h=(a.closest('#sheet')||box).querySelector('h2');var t=pre?pre.innerText:'';if(h&&t.indexOf(h.innerText)<0)t=h.innerText+'\n\n'+t;return t.trim();}
