@@ -59,3 +59,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 
 ## 안내 데스크 한 줄 설명 (2026-12-29 대표 지시)
 배너 200칸은 영어 브랜드 이름 밑에 한 줄 설명(띄어쓰기를 빼고 여덟 자까지)을 둔다. 고치는 곳은 `ops/growth/desc200.txt` 하나이고, 고친 뒤 `python3 ops/growth/desk200.py` 를 돌린다. 새 홈을 넣으면 설명도 함께 넣는다.
+
+## 쇼츠 주문 처리 (2026-12-29 대표 지시)
+쇼츠와 30초, 60초 광고 주문은 `ops/adfilm/ORDER_MANUAL.md` 를 따른다. 챗GPT가 만들고, 클로드가 검사표로 확인하고, 대표께 보여 드린 뒤 손님께 보낸다.
