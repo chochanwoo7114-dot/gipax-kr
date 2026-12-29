@@ -44,3 +44,6 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 5. 기관과 회사를 먼저 힘쓴다.
 6. 세무사 사무소와는 소개비 없이 함께 쓰는 방식부터 한다. 대가를 받는 소개는 하지 않는다.
 값이나 상품을 바꾸면 `python3 ops/ladder/build.py && python3 ops/ladder/price.py`. 모든 상품은 종류와 값을 적는다. "상담 후 견적"이라고만 쓰지 않는다. -Y1 상품 원고는 공개 저장소에 두지 않는다.
+
+## 500개 홈 (2026-12-29)
+전체 목록은 /500/ (`ops/h500`). 새 홈을 열면 `ops/h500/open.json` 에 이름과 주소를 더하고 `python3 ops/h500/build.py && python3 ops/h500/link.py` 를 돌린다. 로고는 `500/ci.svg, h.svg, mark.svg` 이고 `ops/h500/ci.py` 로만 뽑는다. 금리 자료(`rate/rate.json`)는 공시 화면을 읽은 날짜(at)를 함께 바꾼다. 외부 사이트를 자동으로 긁어 오는 작업은 만들지 않는다.
