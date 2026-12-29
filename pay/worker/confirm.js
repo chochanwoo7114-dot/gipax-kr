@@ -12,6 +12,7 @@ import { auth as signIn, member, grant, revoke, who } from './member.js';
 import { SCOPES, LIB } from './catalog.js';
 import { readCut, hold, spent, release, upBody } from './coupon.js'; // 낸 값 빼주기·첫 구매·단체 쿠폰(2026-12-29)
 import { DL } from './dl-list.js'; // 내려받기 파일이 있는 상품 코드
+import { BUNDLE } from './bundle.js'; // 묶음 상품 안에 든 상품(2026-12-30)
 import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
 const PRICES = {
   ...LIB, // 자료실 상품(LIB-L001 등), 부가세 포함
@@ -80,6 +81,7 @@ const PRICES = {
   // 월 구독: 1년 가격의 10분의 1 (2026-12-23)
   'INSA-SUB': 10890, 'BAD-SUB': 10890, 'JODAL-SUB': 31900, 'SAFE-MONTH': 10890, 'SAFE-PRO-SUB': 16390, 'GRD-SUB': 53900, 'LAW-SUB': 12900, 'LAW-SUB-G': 19900, 'ALL-SUB3': 17900, 'ALL-SUB5': 34900, 'ALL-SUBPRO': 54900,
   // 홈마다 1만 원 상품 1개 (2026-12-22)
+  'STOCK-TENK': 10000, 'TOGETHER-TENK': 10000, 'HALFDAY-TENK': 10000, 'EXPORT-TENK': 10000, 'IEUM-TENK': 10000, 'CEO-TENK': 10000, 'LAW-TENK': 10000, 'CASH-TENK': 10000, 'REFI-TENK': 10000, 'BIZCREDIT-TENK': 10000, 'RBF-TENK': 10000, 'INV-TENK': 10000, 'SPEND-TENK': 10000, 'FXG-TENK': 10000, 'TAX-TENK': 10000, 'MTG-TENK': 10000, 'BADDON-TENK': 10000, 'BALLOON-TENK': 10000, 'BUNDLE-TENK': 10000, 'ALLACCESS-TENK': 10000, 'KBEAUTY-TENK': 10000, 'QLENS-TENK': 10000, 'MEDITOUR-TENK': 10000, // 2026-12-30 결제 시험에서 찾은 빠진 23개
   'FIRSTSUB-TENK': 10000, 'SUPERAPP-TENK': 10000, 'LANDPLAN-TENK': 10000, 'AUCTION-TENK': 10000, 'NPL-TENK': 10000, 'LANDPENSION-TENK': 10000, 'BRAND100-TENK': 10000, 'CHALLENGE-TENK': 10000, 'REJOB-TENK': 10000, 'LEASE-TENK': 10000, 'DEBT-TENK': 10000, 'PRECHECK-TENK': 10000, 'VACANCY-TENK': 10000, 'LANDLORD-TENK': 10000, 'JEONSE-TENK': 10000, 'BINJIP-TENK': 10000, 'GOVAI-TENK': 10000, 'RULEKEEP-TENK': 10000, 'CARECENTER-TENK': 10000, 'TAXPRO-TENK': 10000, 'CDOUTCOME-TENK': 10000, 'DFAMILY-TENK': 10000, 'WORKCARE-TENK': 10000, 'CARER-TENK': 10000, 'BAEUM-TENK': 10000, 'DONGHAENG-TENK': 10000, 'SAFEHOME-TENK': 10000, 'SENIORPRO-TENK': 10000, 'SENIOR-TENK': 10000, 'ANSIM-TENK': 10000, 'ENDING-TENK': 10000, 'DIGITAL-TENK': 10000, 'REMARRY-TENK': 10000, 'CEOCLASS-TENK': 10000, 'MARGIN-TENK': 10000, 'INSA-TENK': 10000, 'JODAL-TENK': 10000, 'SAFETY-TENK': 10000, 'GUARD-TENK': 10000, 'REVIEW-TENK': 10000, 'WEBSTUDIO-TENK': 10000, 'NEWS-TENK': 10000, 'AGENTBUILD-TENK': 10000, 'CONTENT-TENK': 10000, 'AITX-TENK': 10000, 'DUB-TENK': 10000, 'BIZAUTO-TENK': 10000, 'SOLO-TENK': 10000, 'POLICY-TENK': 10000, 'CREATOR-TENK': 10000,
   'PF-Y1': 33000,
   'TG-Y1': 33000,
@@ -192,7 +194,9 @@ async function cartOf(orderId, items) {
   if (ids.some((x) => H.item(x) || !priceOf(x))) return null;
   return { ids, price: ids.reduce((a, x) => a + priceOf(x), 0) };
 }
-const dlKeys = async (env, ids) => (await Promise.all(ids.map((x) => dlKey(env, x)))).filter(Boolean);
+const inside = (ids) => [...new Set(ids.flatMap((x) => (Object.hasOwn(BUNDLE, x) ? BUNDLE[x] : [x])))]; // 묶음은 안에 든 상품으로 풀고, 겹치는 파일은 한 번만
+const dlKeys = async (env, ids) => (await Promise.all(inside(ids).map((x) => dlKey(env, x)))).filter(Boolean);
+const isKit = (id) => Object.hasOwn(BUNDLE, id);
 const passOf = (product, at) => { const u = H.until(product, at); return u ? { product, until: u } : null; };
 // 토스에 다시 물어 결제가 끝난 주문인지 확인
 async function ask(env, paymentKey) {
@@ -279,7 +283,7 @@ export default {
       const d = await q.json().catch(() => ({}));
       if (!q.ok || d.orderId !== orderId || d.totalAmount !== amount) return json({ message: '결제 내역을 찾지 못했습니다.' }, 404, origin);
       if (d.status !== 'DONE') return json({ message: '입금(결제)이 끝나면 내려받을 수 있습니다.', status: d.status }, 409, origin);
-      return json(cart ? { ok: true, dls: await dlKeys(env, cart.ids) } : { ok: true, dl: await dlKey(env, m[1]), up: await issueUp(env, m[1], d) }, 200, origin);
+      return json(cart ? { ok: true, dls: await dlKeys(env, cart.ids) } : isKit(m[1]) ? { ok: true, dls: await dlKeys(env, [m[1]]), up: await issueUp(env, m[1], d) } : { ok: true, dl: await dlKey(env, m[1]), up: await issueUp(env, m[1], d) }, 200, origin);
     }
 
     if (!(await released(...(cart ? cart.ids : [m[1]])))) return json({ message: '아직 판매를 시작하지 않은 상품입니다. 결제되지 않았습니다.' }, 409, origin);
@@ -301,7 +305,7 @@ export default {
     let given = 0;
     if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, cart ? 'CART' : m[1], price)); } catch (e) {}
     return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
-      ...(cart ? { dls: data.status === 'DONE' ? await dlKeys(env, cart.ids) : [] } : {}),
+      ...(cart || isKit(m[1]) ? { dls: data.status === 'DONE' ? await dlKeys(env, cart ? cart.ids : [m[1]]) : [] } : {}),
       dl: data.status === 'DONE' && !cart ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' && !cart ? passOf(m[1], data.approvedAt) : null, coupon, up: cart ? null : await issueUp(env, m[1], { ...data, paymentKey }) }, 200, origin);
   }
 };

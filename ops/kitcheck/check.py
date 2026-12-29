@@ -20,6 +20,7 @@ def products():
 def prices():
     s = open('pay/worker/confirm.js', encoding='utf-8').read(); s = s[s.index('PRICES = {'):]; s = s[:s.index('\n};')]
     return {a: int(b) for a, b in re.findall(r"'([A-Z0-9-]+)':\s*(\d+)", s)}
+MADEJ = json.load(open('ops/made/made.json', encoding='utf-8')); BUN = json.loads(re.search(r'BUNDLE = (\{.*?\});', open('pay/worker/bundle.js', encoding='utf-8').read(), re.S)[1])
 ONLINE = lambda c: c.startswith('TEUM-')   # 결제하면 화면에서 바로 열리는 이용권(파일 없음)
 def page(u):
     m = re.match(r'https?://(?:www\.)?gipax\.kr(/[^?#]*)', u)
@@ -35,7 +36,11 @@ def scan(P):
         if (sp or i['on']) and sp != i['price']: add(c, 'price', f"보이는 값 {i['price']:,}원과 결제 서버 값 {sp:,}원이 다름")
         if not i.get('name') or not i.get('desc'): add(c, 'text', '이름이나 설명이 비어 있음')
         if not page(i['home']): add(c, 'home', f"담당 홈 페이지가 없음: {i['home']}")
-        if ONLINE(c): continue
+        if ONLINE(c) or c in MADEJ: continue   # 손님 자료를 받아 만드는 상품은 ops/made/made.json
+        if c in BUN:   # 묶음은 안에 든 상품의 파일로 본다
+            for z in BUN[c]:
+                if z not in M and z not in MADEJ: add(c, 'nofile', f'묶음 안 상품 {z}의 파일이 없음')
+            continue
         v = M.get(c)
         if not v: add(c, 'nofile', f"상품은 파는데 파일이 없음: {i['name']}"); continue
         b = rd(D + c + '.gpk')
@@ -100,7 +105,7 @@ def main():
     P = products(); E, M = scan(P); first = len(E); done = []
     if a.fix and E: done = repair(P, E); E, M = scan(P)
     if a.live and M: E += live(M) if not done else []   # 방금 고친 날은 배포가 끝난 다음 날 비교
-    files = len([c for c in P if not ONLINE(c)]); bad = len({e['code'] for e in E if e['code'] in P})
+    files = len([c for c in P if not ONLINE(c) and c not in MADEJ and c not in BUN]); bad = len({e['code'] for e in E if e['code'] in P})
     r = dict(at=datetime.datetime.now(KST).strftime('%Y-%m-%d %H:%M'), products=len(P), files=files, online=len(P) - files, ok=len(P) - bad, found=first, fixed=done, left=E, live=bool(a.live and not done))
     old_ = json.loads(rd('ops/kitcheck/report.json') or b'{}'); r['days'] = ([dict(at=r['at'], ok=r['ok'], products=r['products'], found=first, fixed=len(done), left=len(E))] + old_.get('days', []))[:60]
     md = [f"# 상품 점검 결과 {r['at']}", '', f"- 상품 {r['products']}개 가운데 정상 {r['ok']}개 ({r['ok'] / max(1, r['products']) * 100:.1f}%)", f"- 내려받는 상품 {files}개, 화면에서 바로 여는 이용권 {r['online']}개", f"- 처음 찾은 문제 {first}건, 스스로 고친 것 {len(done)}건, 남은 것 {len(E)}건", f"- 실제 사이트 비교: {'함' if r['live'] else '이번에는 하지 않음'}"]

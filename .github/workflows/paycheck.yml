@@ -1,0 +1,40 @@
+name: 결제 시스템 100 — 하루 세 번
+# 05:11, 13:11, 20:11(KST). 모든 상품을 진짜 화면에서 사고, 승인하고, 받는 데까지 시험한다. 틀리면 한 번 더 재고, 그래도 틀리면 판매를 멈춘다. 다시 여는 것은 Claude 가 고치고 확인한 뒤에 한다. 돈은 움직이지 않는다. 무료(GitHub Actions, 공개 저장소)
+on:
+  schedule:
+    - cron: '11 20 * * *'
+    - cron: '11 4 * * *'
+    - cron: '11 11 * * *'
+  push:
+    branches: [main]
+    paths: ['pay/products.js', 'pay/index.html', 'pay/success.html', 'pay/fail.html', 'pay/shop/**', 'pay/gpx-*.js', 'pay/worker/**', 'ops/paycheck/run.py', 'ops/made/made.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paycheck
+  cancel-in-progress: false
+jobs:
+  pay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1, ref: main}
+      - run: git clone -q --depth 1 https://github.com/chochanwoo7114-dot/baroapp-kr
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+      - name: 배포가 끝나기를 기다림
+        if: github.event_name == 'push'
+        run: sleep 240
+      - name: 시험
+        working-directory: gipax-kr
+        run: |
+          python3 ops/paycheck/run.py --live || { sleep 90; git pull -q --rebase || true; python3 ops/paycheck/run.py --live; } || python3 ops/paycheck/pause.py
+      - name: 결과 저장
+        if: always()
+        working-directory: gipax-kr
+        run: |
+          cat ops/paycheck/today/result.md
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add ops/paycheck/today pay/release.json pay/release.js; git diff --cached --quiet || git commit -q -m "결제 시험 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

@@ -4,6 +4,7 @@ const R = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), T = 
 fs.mkdirSync(T + '/pay/worker', { recursive: true }); fs.writeFileSync(T + '/package.json', '{"type":"module"}');
 for (const f of fs.readdirSync(R + '/pay/worker')) if (f.endsWith('.js')) fs.writeFileSync(T + '/pay/worker/' + f, fs.readFileSync(R + '/pay/worker/' + f, 'utf8').replace(/import FORMS from ['"][^'"]+['"][^;]*;/, 'const FORMS = {};'));
 for (const f of ['gpx-home.js', 'gpx-global.js', 'coupon-rule.js']) fs.copyFileSync(R + '/pay/' + f, T + '/pay/' + f);
+const { BUNDLE } = await import(pathToFileURL(T + '/pay/worker/bundle.js'));
 const S = (await import(pathToFileURL(T + '/pay/worker/confirm.js'))).default, { DL } = await import(pathToFileURL(T + '/pay/worker/dl-list.js'));
 let bank = {}, calls = 0;   // 가짜 결제사
 let gate = null;   // OK 사인 목록. null 이면 읽지 못한 상태
@@ -19,6 +20,7 @@ const id = (c, n) => `GPX-${c}-m0test${String(n).padStart(8, '0')}`; let n = 0, 
 for (const c of codes) { const o = id(c, ++n), k0 = calls;
   const lo = await go('/', { paymentKey: 'k' + n, orderId: o, amount: P[c] - 10 }); if (lo[0] === 400 && calls === k0) tam++; else miss.push(c + ' 값을 낮춘 주문이 막히지 않음');
   const ok = await go('/', { paymentKey: 'k' + n, orderId: o, amount: P[c] }); if (ok[0] === 200 && ok[1].status === 'DONE') good++; else miss.push(c + ' 정상 결제가 안 됨');
+  if (BUNDLE[c]) { const w = BUNDLE[c].filter((x) => DL.has(x)), g = (ok[1].dls || []).filter((x) => x.key).map((x) => x.code), q = await go('/dl', { paymentKey: 'k' + n, orderId: o, amount: P[c] }); if (w.length && w.every((x) => g.includes(x)) && (q[1].dls || []).length === g.length) dl++; else miss.push(c + ' 묶음 안 파일의 열쇠를 다 받지 못함'); }
   if (DL.has(c)) { if (ok[1].dl && ok[1].dl.key && ok[1].dl.code === c) dl++; else miss.push(c + ' 열쇠를 받지 못함'); } }
 const c0 = codes.find(c => DL.has(c)), o0 = id(c0, 1e6); await go('/', { paymentKey: 'rk', orderId: o0, amount: P[c0] });
 const again = await go('/', { paymentKey: 'rk', orderId: o0, amount: P[c0] }), other = await go('/', { paymentKey: 'z', orderId: id(c0, 1e6 + 1), amount: P[c0] }, 'https://evil.example'), re = await go('/dl', { paymentKey: 'rk', orderId: o0, amount: P[c0] }), fake = await go('/dl', { paymentKey: 'none', orderId: o0, amount: P[c0] });

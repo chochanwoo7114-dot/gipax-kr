@@ -49,6 +49,7 @@ def claims(t, pats):
 BAN = r'수익(을|이|률을)? ?보장|원금 ?(을 )?보장|선정(을)? ?보장|합격(을)? ?보장|승인(을)? ?보장|100 ?% ?(보장|환급|선정|합격|승인|해결)|무조건 (수익|선정|합격|환급|승인)|업계 ?1위|국내 ?1위|(세계|국내|업계) ?최초|최저가 ?보장'
 SECRET = r'(live|test)_g?sk_[A-Za-z0-9]{6,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{30,}|ghp_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{24,}|-----BEGIN [A-Z ]*PRIVATE KEY'
 
+MADEJ = json.load(open('ops/made/made.json', encoding='utf-8')); BUN = json.loads(re.search(r'BUNDLE = (\{.*?\});', rd('pay/worker/bundle.js'), re.S)[1])
 def load():
     o = subprocess.run(['node', '-e', "global.window={};require('./pay/products.js');require('./pay/gpx-home.js');const H=window.GPXHOME||globalThis.GPXHOME,G=window.GIPAX_PAY;G._h=Object.fromEntries(G.groups.flatMap(g=>g.items).map(i=>[i.id,H.price(i.id)]));console.log(JSON.stringify(G))"], capture_output=True, text=True)
     if o.returncode: sys.exit('상품표를 읽지 못했습니다: ' + o.stderr[-300:])
@@ -76,7 +77,7 @@ def common(G):
     C[89] = 'env.TOSS_SECRET_KEY' in w and 'env.DL_MASTER' in w
     C[90] = all('noindex' in x for x in (ok, bad))
     C[91] = not any(f.endswith(('.zip', '.docx', '.xlsx', '.pptx', '.hwp', '.hwpx')) for _, _, fs in os.walk('pay') for f in fs)
-    C[92] = not (G.get('clientKey', '').startswith('test_') or G.get('testKey')) if G.get('clientKey') else (not G.get('testKey'))
+    C[92] = (None if G.get('testKey') else True) if not G.get('clientKey') else not (G['clientKey'].startswith('test_') or G.get('testKey'))   # 토스 심사 동안 시험 열쇠가 있는 것은 '기다림'. 진짜 열쇠와 섞이면 실패. 어느 쪽이든 사인은 하지 않는다
     C[98] = os.path.isfile('.github/workflows/kitcheck.yml')
     C[99] = True if (G.get('clientKey') and G.get('confirmUrl')) else None
     C[100] = True if os.path.isfile('ops/release100/paytest.json') and json.load(open('ops/release100/paytest.json')).get('ok') else None
@@ -235,7 +236,20 @@ def main():
             X[96] = REG(g, nt + ' ' + ht);
             if r and r not in sm: sm[r] = ' '.join(rd(os.path.join(r, x)) for x in os.listdir(r) if x.startswith('sitemap') and x.endswith('.xml'))
             X[97] = (u.rstrip('/') in sm.get(r, '')) or (u.replace('www.', '').rstrip('/') in sm.get(r, '')) if r else False
-            if c.startswith('TEUM-'):   # 결제하면 화면에서 바로 열리는 이용권: 파일 없음
+            if c in MADEJ:   # 손님 자료를 받아 만드는 상품: 미리 만든 파일 대신 받을 자료, 만드는 차례, 드리는 것이 적혀 있고 만드는 도구가 있는지 본다
+                q = MADEJ[c]; good = all(len(q.get(k, '')) > 3 for k in ('ask', 'do', 'give')) and os.path.isfile(q['by'])
+                for k in range(29, 40): X[k] = good
+                if not good: Y[29] = '만드는 차례가 없음'
+            elif c in BUN:   # 묶음: 안에 든 상품이 모두 파일이 있거나 만드는 차례가 있어야 한다
+                for k in range(29, 40): X[k] = True
+                for z in BUN[c]:
+                    if z in MADEJ: continue
+                    e = M.get(z); p = f'pay/dl/{z}.gpk'; b = open(p, 'rb').read() if os.path.isfile(p) else None; ok = bool(e and b and len(b) == e['bytes'] and hashlib.sha256(b).hexdigest() == e['sha256'])
+                    if not ok or z not in DL: X[29] = X[30] = X[31] = False; Y[29] = f'묶음 안 {z} 파일이 맞지 않음'
+                    if b and mk: K, w = openkit(z, b, mk); [X.__setitem__(k, X[k] and v) for k, v in K.items()]; Y.update(w)
+                    elif not mk:
+                        for k in range(33, 40): X[k] = None if X[k] else X[k]
+            elif c.startswith('TEUM-'):   # 결제하면 화면에서 바로 열리는 이용권: 파일 없음
                 for k in (29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39): X[k] = True
             else:
                 e = M.get(c); p = f'pay/dl/{c}.gpk'; b = open(p, 'rb').read() if os.path.isfile(p) else None; X[29] = bool(e) and b is not None

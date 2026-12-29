@@ -48,6 +48,7 @@ grp="    { id: 'bigday', brand: '큰날 · 날짜로 준비하는 한 벌', home
 s=rd('pay/products.js');s=re.sub(r"    \{ id: 'bigday'.*?\n      \]\},\n",'',s,flags=re.S);a="    { id: 'webstudio'";assert s.count(a)==1;s=s.replace(a,grp+a)
 if "'bigday'" not in s[s.index('consultTiers'):s.index('\n',s.index('consultTiers'))]:s=s.replace("consultTiers: { B: [","consultTiers: { B: ['bigday',",1)
 open('pay/products.js','w',encoding='utf8').write(s)
+BUN={p[0]:p[5] for p in P};BUN['SUB-DUTY-Y1']=['SUB-DUTY-M1'];wr('pay/worker/bundle.js','// 묶음 상품 안에 든 상품(ops/bigday/build.py 가 씁니다). 결제가 끝나면 안에 든 파일의 열쇠를 모두 드립니다\nexport const BUNDLE = '+json.dumps(BUN)+';\n')
 s=rd('pay/worker/confirm.js');s=re.sub(r"  'BIG-HIRE-1'[^\n]*\n",'',s);a="  'WEB-SITE': 1089000";assert s.count(a)==1;s=s.replace(a,'  '+', '.join(f"'{p[0]}': {p[2]}" for p in P)+', // 큰날 묶음\n'+a);open('pay/worker/confirm.js','w',encoding='utf8').write(s)
 f=json.loads(rd('200/find.json'));f['p']=[p for p in f['p'] if not p[0].startswith('BIG-')]+[[c,n,f"{w}께: "+', '.join(M[x][0].replace('·',', ') for x in cs),v,h['near'],'/pay/#'+c] for c,n,v,s,w,cs,h in P];f['a']=[x for x in f['a'] if not x[2].startswith('/bigday/')]+[[h['n']+': '+h['h1'],h['d'],f"/bigday/{h['s']}/"] for h in H];wr('200/find.json',json.dumps(f,ensure_ascii=False,separators=(',',':')))
 s=rd('sitemap.xml')

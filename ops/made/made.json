@@ -1,0 +1,224 @@
+{
+ "FW-MONTH": {
+  "ask": "직원별 입국일, 체류 만료일, 보험 가입일(이름 대신 직원 번호)",
+  "do": "받은 날짜로 30일 안에 닿는 기한을 뽑고 기한마다 준비 서류와 물어볼 기관을 적는다",
+  "give": "매달 초 기한 목록 메일(엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "FW-REPORT": {
+  "ask": "직원별 체류, 보험, 신고 현황",
+  "do": "빠진 것, 준비할 서류, 문의할 기관을 직원마다 한 줄로 적는다",
+  "give": "점검 보고서(PDF, 엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "FW-PLAN": {
+  "ask": "입국 예정일과 숙소, 보험 상황",
+  "do": "입국 전, 첫 달, 매달, 연장 준비로 나눠 날짜를 넣는다",
+  "give": "1년 실행표와 서식 목록(엑셀, DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "SHIFT-MONTH": {
+  "ask": "직원 번호, 교대 방식, 다음 달 휴가와 요청일",
+  "do": "무료 근무표 도구로 짜고 주 52시간, 휴무, 야간 몰림을 다시 센다",
+  "give": "한 달 근무표(엑셀, PDF)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "SHIFT-REPORT": {
+  "ask": "최근 석 달 근무표",
+  "do": "주 근무 시간, 야간과 휴일, 휴게, 몰린 직원을 센다",
+  "give": "점검 보고서(PDF, 엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "SHIFT-PLAN": {
+  "ask": "지금 교대 방식, 인원, 운영 시간",
+  "do": "2교대, 3교대, 4조 2교대의 필요 인원을 견준다",
+  "give": "개편 실행표와 직원 안내 글(엑셀, DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EWA-MONTH": {
+  "ask": "먼저 준 금액과 급여 자료(직원 번호로)",
+  "do": "한도, 정산 금액, 임금명세서에 적힌 것을 맞춰 본다",
+  "give": "점검 결과 메일(엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EWA-RULE": {
+  "ask": "회사 급여일, 한도, 신청 방법",
+  "do": "규정, 신청서, 안내문, 정산 대장을 회사 규칙으로 채운다",
+  "give": "DOCX 3개와 엑셀 1개",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EWA-PLAN": {
+  "ask": "직원 수, 급여일, 쓸 수 있는 돈",
+  "do": "의견 듣기부터 첫 달 점검까지 날짜를 넣는다",
+  "give": "도입 실행표와 설명 글(엑셀, DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "TS-MONTH": {
+  "ask": "이번 달 가르칠 작업 4개",
+  "do": "작업마다 장면, 자막, 확인 문제를 쓴다",
+  "give": "대본 4편(DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "TS-SCRIPT": {
+  "ask": "작업 설명이나 매뉴얼",
+  "do": "1분 대본과 촬영표 10편, 교육 기록표를 만든다",
+  "give": "DOCX와 엑셀",
+  "by": "ops/made/ORDERS.md"
+ },
+ "TS-PLAN": {
+  "ask": "가르칠 작업 목록과 신입 인원",
+  "do": "촬영 순서와 첫 2주 보는 순서를 정한다",
+  "give": "도입 실행표(엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EQ-MONTH": {
+  "ask": "이번 달 손익 숫자와 정한 기준",
+  "do": "같은 기준으로 예상 총액과 직원별 금액을 다시 셈한다",
+  "give": "셈한 표 메일(엑셀)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EQ-RULE": {
+  "ask": "회사 지표와 나누는 기준",
+  "do": "규정, 평가표, 안내문, 지급 대장을 채운다",
+  "give": "DOCX 3개와 엑셀 1개",
+  "by": "ops/made/ORDERS.md"
+ },
+ "EQ-PLAN": {
+  "ask": "직원 수, 지난해 손익, 바라는 방식",
+  "do": "세 방식을 견주고 첫 지급까지 날짜를 넣는다",
+  "give": "도입 실행표(엑셀, DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "VOICE-MONTH": {
+  "ask": "이번 달 건의 대장(이름 뺀 것)",
+  "do": "갈래별 건수, 되풀이, 늦은 답을 세고 답 초안을 쓴다",
+  "give": "월 보고 메일(DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "VOICE-KIT": {
+  "ask": "직원 수와 노사협의회가 있는지",
+  "do": "규정, 선출 공고, 회의록, 처리 대장을 채운다",
+  "give": "DOCX 3개와 엑셀 1개",
+  "by": "ops/made/ORDERS.md"
+ },
+ "VOICE-PLAN": {
+  "ask": "지금 쓰는 창구와 직원 수",
+  "do": "건의함, 면담, 회의, 답 공지, 분기 점검에 날짜를 넣는다",
+  "give": "도입 실행표와 안내 글(엑셀, DOCX)",
+  "by": "ops/made/ORDERS.md"
+ },
+ "SHT-1": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-3": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-V": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M10": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M20": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M30": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M10-30S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M20-30S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M30-30S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M10-60S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M20-60S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "SHT-M30-60S": {
+  "ask": "제품 사진 1장, 이름, 자랑 세 가지, 값, 주소",
+  "do": "ops/adfilm/ORDER_MANUAL.md 차례대로 만들고 검사한다",
+  "give": "영상(MP4)과 올릴 글",
+  "by": "ops/adfilm/ORDER_MANUAL.md"
+ },
+ "FQB-DIY": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "챗봇 파일과 단 화면",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-SHOP": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "챗봇 파일과 단 화면",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-SHOP-M": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "고친 답과 월 기록",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-HOSP": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "챗봇 파일과 단 화면",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-HOSP-M": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "고친 답과 월 기록",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-ORG": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "챗봇 파일과 단 화면",
+  "by": "ops/chatbot/make.mjs"
+ },
+ "FQB-ORG-M": {
+  "ask": "자주 받는 질문과 답, 영업 시간, 연락처, 달 홈페이지 주소",
+  "do": "ops/chatbot/make.mjs 로 챗봇을 만들고 질문마다 답을 확인한다",
+  "give": "고친 답과 월 기록",
+  "by": "ops/chatbot/make.mjs"
+ }
+}

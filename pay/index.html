@@ -235,8 +235,13 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
       var w = W[+b.dataset.wt]; if (!P.confirmUrl) return;
       fetch(P.confirmUrl.replace(/\/$/, '') + '/dl', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(w) }).then(function(r){ return r.json(); }).then(function(j){
         if (j.up && j.up.code) { GPXCOUPON.keep({ code: j.up.code, k: 'up', w: j.up.won, rate: 0, exp: j.up.exp, from: j.up.from }); drawCoupons(); }
-        if (j.ok && !j.dl && !j.dls) { try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} b.closest('li').textContent = (w.name || w.orderId) + ' · 입금을 확인했습니다. 적어 주신 이메일로 안내해 드립니다.'; }
-        else if (j.dl) { var rec = { code: j.dl.code, key: j.dl.key, file: j.dl.file, name: w.name || j.dl.code, orderId: w.orderId, at: new Date().toISOString().slice(0, 10) }; GPXDL.keep(rec); GPXDL.get(rec); try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} }
+        if (j.ok && !j.dl && !(j.dls || []).length) { try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} b.closest('li').textContent = (w.name || w.orderId) + ' · 입금을 확인했습니다. 적어 주신 이메일로 안내해 드립니다.'; }
+        else if (j.ok && !j.dl) {   // 장바구니와 묶음 상품: 안에 든 파일을 모두 담아 두고 하나씩 받는다
+          var NM = {}; P.groups.forEach(function(g){ g.items.forEach(function(y){ NM[y.id] = y.name; }); });
+          j.dls.forEach(function(d){ GPXDL.keep({ code: d.code, key: d.key, file: d.file, name: NM[d.code] || d.code, orderId: w.orderId + ' ' + d.code, at: new Date().toISOString().slice(0, 10) }); });
+          try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} location.reload();
+        }
+        else if (j.dl) { var rec = { code: j.dl.code, key: j.dl.key, file: j.dl.file, name: w.name || j.dl.code, orderId: w.orderId, at: new Date().toISOString().slice(0, 10) }; GPXDL.keep(rec); GPXDL.get(rec).catch(function(){ alert('내려받지 못했습니다. 이 화면을 다시 열고 "다시 내려받기"를 눌러 주세요. 고객센터 02-783-3114'); }); try { localStorage.setItem('gpx_wait_v1', JSON.stringify(W.filter(function(y){ return y.orderId !== w.orderId; }))); } catch (e) {} }
         else alert(j.message || '아직 입금이 확인되지 않았습니다.');
       }, function(){ alert('연결이 끊겼습니다. 잠시 후 다시 시도해 주세요.'); });
     });
@@ -276,7 +281,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     askCp(v).then(function(x){ try { localStorage.setItem(ORGK, v); } catch (e) {} fillCp(v); m.textContent = x.name + '을 등록했습니다.'; }, function(e){ m.textContent = e.message; });
   };
 
-  var dlg = document.getElementById('dlg'), cur = null;
+  var dlg = document.getElementById('dlg'), cur = null, busy = false;
   document.getElementById('groups').addEventListener('click', function(e){
     var b = e.target.closest('button[data-id]'); if (!b || b.disabled) return;
     cur = byId[b.getAttribute('data-id')];
@@ -298,6 +303,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     if (!name) { err.textContent = '이름을 적어 주세요.'; return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = '이메일 주소를 확인해 주세요.'; return; }
     if (!document.getElementById('oAgree').checked) { err.textContent = '약관·환불 규정에 동의해 주세요.'; return; }
+    if (busy) return;   // 두 번 눌러도 주문은 하나
     if (!sold(cur.it.id)) { err.textContent = '판매 준비 중입니다. 고객센터로 문의해 주세요.'; return; }
     var method = document.querySelector('input[name=m]:checked').value;
     var orderId = 'GPX-' + cur.it.id + '-' + Date.now().toString(36) + rand();
@@ -311,9 +317,10 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     if (method === 'TRANSFER') req.transfer = { cashReceipt: { type: '소득공제' }, useEscrow: false };
     if (method === 'VIRTUAL_ACCOUNT') req.virtualAccount = { cashReceipt: { type: '소득공제' }, useEscrow: false, validHours: 24 };
     try {
+      busy = true;
       var payment = TossPayments(P.clientKey).payment({ customerKey: TossPayments.ANONYMOUS });
       await payment.requestPayment(req);
-    } catch (x) { err.textContent = (x && x.message) ? x.message : '결제를 시작하지 못했습니다.'; }
+    } catch (x) { err.textContent = (x && x.message) ? x.message : '결제를 시작하지 못했습니다.'; } finally { busy = false; }
   };
 })();
 </script>

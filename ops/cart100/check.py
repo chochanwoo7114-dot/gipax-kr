@@ -29,7 +29,7 @@ def a_():
     c('나라 24곳과 이름',sorted(n)==sorted(O) and len({v['ko'] for v in n.values()})==24,list(n));c(A[1],len(G['c'])==10,len(G['c']));z=[k for k,v in n.items() if len(v['l'])!=10];c(A[2],not z,z);c(A[3],len(ALLP)==250,len(ALLP))
     ids=[x['id'] for x in ALLP];c(A[4],len(set(ids))==len(ids),[i for i in ids if ids.count(i)>1][:4]);z=[x['id'] for x in ALLP if not x['name'].strip()];c(A[5],not z,z);z=[x['id'] for x in ALLP if type(x['price']) is not int or x['price']<=0];c(A[6],not z,z)
     z=[x['id'] for x in ALLP if x['base'] and x['price']*10!=x['base']*11];c(A[7],not z,z);c(A[8],[x['base'] for x in G['c']]==base,[x['base'] for x in G['c']]);z=[k for k,v in n.items() if len({x['name'] for x in v['l']})!=10];c('상품 이름이 겹치지 않음',not z and len({x['name'] for x in G['c']})==10,z)
-    fj={x[5]:x[3] for x in json.loads(rd('200/find.json'))['p']};z=[(x['id'],x['price']) for x in n['kr']['l'] if (G['p'].get(x['id']) if x['id'] in G['p'] else fj.get(x.get('url')))!=x['price']];c(A[10],not z,z);c(A[11],not any(G['bad']),G['bad']);z=[x['id'] for v in n.values() for x in v['l'] if x['again']!=x['price']];c(A[12],not z,z)
+    fj={(x[5],x[1]):x[3] for x in json.loads(rd('200/find.json'))['p']};z=[(x['id'],x['price']) for x in n['kr']['l'] if (G['p'].get(x['id']) if x['id'] in G['p'] else fj.get((x.get('url'),x['name'])))!=x['price']];c(A[10],not z,z);c(A[11],not any(G['bad']),G['bad']);z=[x['id'] for v in n.values() for x in v['l'] if x['again']!=x['price']];c(A[12],not z,z)
     t=rd('ops/global/gpx-global.js.tpl').split('__D__');s=rd('pay/gpx-global.js');c(A[13],s.startswith(t[0]) and s.endswith(t[1]))
     k=rd('global/cart/index.html');c(A[14],all(q in k for q in('지팍스','조광진','882-01-04477')));c(A[15],'id="refund"' in rd('pay/index.html') and '/pay/#refund' in k)
     pub=''.join(rd(f) for f in('pay/products.js','pay/gpx-global.js','pay/release.js','global/index.html','global/cart/index.html','global/shop.js','global/cart.js','pay/success.html'));z=re.findall(r'(?:live|test)_(?:sk|gsk)_\w+|BEGIN [A-Z ]*PRIVATE|TOSS_SECRET_KEY\s*=|DL_MASTER\s*=',pub);c(A[16],not z,'열쇠로 보이는 글 %d곳'%len(z))
@@ -113,12 +113,12 @@ def e_():
     c(E_[20],w['orderId'].split('-')[2]==hashlib.sha256(b'INSA-KIT,SAFE-TBM').hexdigest()[:24],w['orderId']);put(q,['INSA-KIT','SAFE-TBM','GC-02']);q.goto(f"{U}/pay/success.html?paymentKey=pk&orderId={w['orderId']}&amount={T}");q.wait_for_timeout(1200);n=q.locator('#dlb button:visible').count();c(E_[21],n==2 and '완료' in q.inner_text('#h') and y.body and y.body[0].get('items')==['INSA-KIT','SAFE-TBM'],(n,q.inner_text('#h'),y.body));c(E_[22],bag(q)==['GC-02'],bag(q));y.close()
     y,q=shop(conf=(400,{'message':'거절'}));q.evaluate("a=>sessionStorage.setItem('gpx_order',JSON.stringify(a))",{'orderId':w['orderId'],'name':'x','price':T,'items':['INSA-KIT','SAFE-TBM']});q.goto(f"{U}/pay/success.html?paymentKey=pk&orderId={w['orderId']}&amount={T}");q.wait_for_timeout(900);c(E_[23],'완료' not in q.inner_text('#h') and '승인되지' in q.inner_text('#h') and len(bag(q))==2,q.inner_text('#h'));y.close()
 
-N_=['나라 홈마다 국기 바로 아래에 장바구니 칸','나라 홈에서 체크하면 담기고 합계가 맞음','결제하기를 누르면 그 나라 말로 결제 화면이 열림','결제 완료가 나라 홈에 표시됨','나라 홈이 320px에서 넘치지 않고 오류가 없음']
+N_=['나라 홈마다 상품 10가지 바로 아래에 장바구니 칸','나라 홈에서 체크하면 담기고 합계가 맞음','결제하기를 누르면 그 나라 말로 결제 화면이 열림','결제 완료가 나라 홈에 표시됨','나라 홈이 320px에서 넘치지 않고 오류가 없음']
 def n_():
     b=BR;x=ctx(b,320,800);p=x.new_page();p.on('pageerror',lambda e:x.err.append(str(e)[:160]));z=[[],[],[],[],[]];pr={g['id']:g['price'] for g in ALLP};I=json.loads(rd('global/cart-i18n.json'))
     for k,u in I['u'].items():
         c0,l=k.split('-',1);p.goto(U+u);p.wait_for_timeout(120);p.evaluate("localStorage.removeItem('gpx-paid');document.querySelectorAll('dialog[open]').forEach(d=>d.close())")
-        if not p.evaluate("document.querySelector('.fb').nextElementSibling.id==='gb'&&document.querySelectorAll('#ten input[data-add]').length===10&&document.querySelectorAll('#pk input[data-add]').length===10&&document.querySelectorAll('.gs li').length===4"):z[0].append(k)
+        if not p.evaluate("(()=>{const g=document.getElementById('gb'),t=document.getElementById('ten');return !!g&&!!t&&(t===g.previousElementSibling||g.previousElementSibling.contains(t))})()&&document.querySelectorAll('#ten input[data-add]').length===10&&document.querySelectorAll('#pk input[data-add]').length===10&&document.querySelectorAll('.gs li').length===4"):z[0].append(k)
         A=[f'G-{c0.upper()}-02','GC-01'];p.evaluate("a=>a.forEach(i=>document.querySelector(`input[data-add=\"${i}\"]`).click())",A)
         if bag(p)!=A or won(p.inner_text('#gt2'))!=sum(pr[i] for i in A):z[1].append((k,bag(p),p.inner_text('#gt2')))
         if over(p)>0:z[4].append((k,over(p)))
