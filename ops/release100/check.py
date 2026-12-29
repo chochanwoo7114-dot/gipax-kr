@@ -86,7 +86,11 @@ def common(G):
 def server(G):
     f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'server_test.mjs')
     o = subprocess.run(['node', f], capture_output=True, text=True)
-    try: return json.loads(o.stdout.strip().splitlines()[-1])
+    try:
+        c = subprocess.run(['node', '--no-warnings', os.path.join(os.path.dirname(f), 'coupon_test.mjs')], capture_output=True, text=True)
+        k = json.loads(c.stdout.strip().splitlines()[-1])
+        if not (k.get('ok') or k.get('skip')): return {'error': '쿠폰 시험 실패: ' + ', '.join(k.get('bad', []))}
+        return json.loads(o.stdout.strip().splitlines()[-1])
     except Exception: return {'error': (o.stderr or o.stdout)[-300:]}
 
 # ───────── 홈 ─────────

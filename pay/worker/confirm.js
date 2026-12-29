@@ -10,6 +10,7 @@ import '../gpx-home.js';
 import '../gpx-global.js'; // 24개국 상품표(코드와 값)
 import { auth as signIn, member, grant, revoke, who } from './member.js';
 import { SCOPES, LIB } from './catalog.js';
+import { readCut, hold, spent, release, upBody } from './coupon.js'; // 낸 값 빼주기·첫 구매·단체 쿠폰(2026-12-29)
 import { DL } from './dl-list.js'; // 내려받기 파일이 있는 상품 코드
 import FORMS from './forms.json'; // 무료 서식 본문. 공개 저장소에 올리지 않습니다
 const PRICES = {
@@ -147,8 +148,14 @@ async function issueCoupon(env, product, orderId) {
   const body = b64u(new TextEncoder().encode(JSON.stringify({ r: rate, p: product, e: exp, o: orderId.slice(-12) })));
   return { code: body + '.' + (await sign(env, body)), rate, exp, from: product };
 }
+// 낸 값 빼주기 쿠폰: 결제가 끝난 1만 원 안팎 맞춤 상품에 줌
+async function issueUp(env, product, d) {
+  const b = env.COUPON_SECRET && env.DB ? upBody(product, priceOf(product), couponOk(product), d) : null; if (!b) return null;
+  const body = b64u(new TextEncoder().encode(JSON.stringify(b)));
+  return { code: body + '.' + (await sign(env, body)), won: b.w, exp: b.e, from: product };
+}
 async function readCoupon(env, code) {
-  if (!env.COUPON_SECRET || typeof code !== 'string' || code.length > 300) return null;
+  if (!env.COUPON_SECRET || typeof code !== 'string' || code.length > 700) return null;
   const [body, sig] = code.split('.');
   if (!body || !sig || (await sign(env, body)) !== sig) return null;
   try { const c = JSON.parse(new TextDecoder().decode(unb64u(body))); return c; } catch (e) { return null; }
@@ -202,7 +209,7 @@ async function paid(env, o) {
 async function hook(request, env) {
   try {
     const d = (await request.json()).data || {};
-    if (env.DB && env.TOSS_SECRET_KEY && typeof d.paymentKey === 'string') { const x = await ask(env, d.paymentKey); if (x && x.status === 'CANCELED') await revoke(env, x.orderId); }
+    if (env.DB && env.TOSS_SECRET_KEY && typeof d.paymentKey === 'string') { const x = await ask(env, d.paymentKey); if (x && x.status === 'CANCELED') { await revoke(env, x.orderId); await release(env, x.orderId); } }
   } catch (e) { return new Response('retry', { status: 500 }); }
   return new Response('ok');
 }
@@ -231,6 +238,15 @@ export default {
       const p = passOf(o.product, o.at);
       return p ? json({ ok: true, pass: p }, 200, origin) : json({ message: '이용권을 찾지 못했습니다.' }, 404, origin);
     }
+    if (path === '/cp') {
+      // 결제하기 전에 쿠폰을 쓸 수 있는지와 금액을 알려 줌. 쿠폰을 쓰지는 않음
+      const p = typeof b.id === 'string' ? priceOf(b.id) : 0, code = typeof b.code === 'string' ? b.code.trim() : '';
+      if (!p || !code) return json({ message: '쿠폰 코드를 확인해 주세요.' }, 400, origin);
+      const x = await readCut({ env, request, code, id: b.id, price: p, file: couponOk(b.id), orderId: '', read: readCoupon, ask });
+      if (!x || x.message) return json({ message: x ? x.message : '쿠폰 코드를 확인해 주세요.' }, 400, origin);
+      if (x.use.kind !== 'org' && await spent(env, x.use, '')) return json({ message: '이미 사용한 쿠폰입니다.' }, 400, origin);
+      return json({ ok: true, kind: x.use.kind, cut: x.cut, pay: p - x.cut, name: x.name || '', exp: x.exp || '' }, 200, origin);
+    }
     if (path !== '/' && path !== '/dl') return json({ message: '없는 주소입니다.' }, 404, origin);
     const { paymentKey, orderId, amount } = b;
     if (typeof paymentKey !== 'string' || typeof orderId !== 'string' || !Number.isInteger(amount)) return json({ message: '결제 정보가 부족합니다.' }, 400, origin);
@@ -239,15 +255,19 @@ export default {
     const m = /^GPX-([A-Z0-9-]+)-([a-z0-9]{10,})$/.exec(orderId);
     const cart = await cartOf(orderId, b.items);
     const price = cart ? cart.price : m ? priceOf(m[1]) : undefined;
-    let cp = null;
-    if (b.coupon) {
+    let cp = null, cut = null;
+    if (b.coupon && m && !cart && price) {
+      cut = await readCut({ env, request, code: String(b.coupon), id: m[1], price, file: couponOk(m[1]), orderId, read: readCoupon, ask, re: path === '/dl' });
+      if (cut && cut.message) return json({ message: cut.message }, 400, origin);
+    }
+    if (b.coupon && !cut) {
       if (!m || !couponOk(m[1])) return json({ message: '할인 쿠폰은 내려받는 상품에만 쓸 수 있습니다.' }, 400, origin);
       cp = await readCoupon(env, b.coupon);
       const today = new Date().toISOString().slice(0, 10);
       if (!cp || cp.e < today || cp.p === (m && m[1]) || ![40, 50].includes(cp.r)) return json({ message: '쿠폰을 쓸 수 없습니다. (기간 만료·같은 상품·잘못된 쿠폰)' }, 400, origin);
       if (path !== '/dl' && env.COUPONS && await env.COUPONS.get(b.coupon.split('.')[1])) return json({ message: '이미 사용한 쿠폰입니다.' }, 400, origin);
     }
-    if (!price || (cp ? couponPrice(price, cp.r) : price) !== amount) return json({ message: '결제 금액이 상품 가격과 다릅니다.' }, 400, origin);
+    if (!price || (cut ? price - cut.cut : cp ? couponPrice(price, cp.r) : price) !== amount) return json({ message: '결제 금액이 상품 가격과 다릅니다.' }, 400, origin);
     if (!env.TOSS_SECRET_KEY) return json({ message: '승인 서버 설정이 끝나지 않았습니다.' }, 503, origin);
     const auth = 'Basic ' + btoa(env.TOSS_SECRET_KEY + ':');
 
@@ -257,16 +277,21 @@ export default {
       const d = await q.json().catch(() => ({}));
       if (!q.ok || d.orderId !== orderId || d.totalAmount !== amount) return json({ message: '결제 내역을 찾지 못했습니다.' }, 404, origin);
       if (d.status !== 'DONE') return json({ message: '입금(결제)이 끝나면 내려받을 수 있습니다.', status: d.status }, 409, origin);
-      return json(cart ? { ok: true, dls: await dlKeys(env, cart.ids) } : { ok: true, dl: await dlKey(env, m[1]) }, 200, origin);
+      return json(cart ? { ok: true, dls: await dlKeys(env, cart.ids) } : { ok: true, dl: await dlKey(env, m[1]), up: await issueUp(env, m[1], d) }, 200, origin);
     }
 
     if (!(await released(...(cart ? cart.ids : [m[1]])))) return json({ message: '아직 판매를 시작하지 않은 상품입니다. 결제되지 않았습니다.' }, 409, origin);
+    // 쿠폰을 먼저 잡아 두고 승인함. 승인이 실패하면 풀어 줌
+    const use = cut ? cut.use : cp && env.DB ? { id: 'pct:' + b.coupon.split('.')[1], kind: 'pct', name: '' } : null;
+    const held = use ? await hold(env, use, { orderId, product: m[1], amount, cut: price - amount }) : 'none';
+    if (!held) return json({ message: '이미 사용한 쿠폰입니다.' }, 400, origin);
     const r = await fetch('https://api.tosspayments.com/v1/payments/confirm', {
       method: 'POST',
       headers: { 'Authorization': auth, 'Content-Type': 'application/json' },
       body: JSON.stringify({ paymentKey, orderId, amount })
     });
     const data = await r.json().catch(() => ({}));
+    if (!r.ok && held === 'new' && data.code !== 'ALREADY_PROCESSED_PAYMENT') await release(env, orderId);
     if (!r.ok) return json({ message: data.message || '결제 승인에 실패했습니다.', code: data.code }, r.status, origin);
     if (cp && env.COUPONS) await env.COUPONS.put(b.coupon.split('.')[1], orderId, { expirationTtl: 60 * 60 * 24 * 120 });
     const coupon = data.status === 'DONE' && (cart || !(H.item(m[1]) || {}).low) ? await issueCoupon(env, cart ? 'CART' : m[1], orderId) : null;
@@ -275,6 +300,6 @@ export default {
     if (data.status === 'DONE') try { const uh = await who(request, env); if (uh) given = Math.max(0, await grant(env, uh, orderId, cart ? 'CART' : m[1], price)); } catch (e) {}
     return json({ ok: true, given, orderId: data.orderId, method: data.method, status: data.status, totalAmount: data.totalAmount,
       ...(cart ? { dls: data.status === 'DONE' ? await dlKeys(env, cart.ids) : [] } : {}),
-      dl: data.status === 'DONE' && !cart ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' && !cart ? passOf(m[1], data.approvedAt) : null, coupon }, 200, origin);
+      dl: data.status === 'DONE' && !cart ? await dlKey(env, m[1]) : null, pass: data.status === 'DONE' && !cart ? passOf(m[1], data.approvedAt) : null, coupon, up: cart ? null : await issueUp(env, m[1], { ...data, paymentKey }) }, 200, origin);
   }
 };

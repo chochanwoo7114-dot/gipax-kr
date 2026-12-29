@@ -3,7 +3,7 @@ import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'
 const R = path.join(path.dirname(fileURLToPath(import.meta.url)), '../..'), T = fs.mkdtempSync(path.join(os.tmpdir(), 'gpxsrv-'));
 fs.mkdirSync(T + '/pay/worker', { recursive: true }); fs.writeFileSync(T + '/package.json', '{"type":"module"}');
 for (const f of fs.readdirSync(R + '/pay/worker')) if (f.endsWith('.js')) fs.writeFileSync(T + '/pay/worker/' + f, fs.readFileSync(R + '/pay/worker/' + f, 'utf8').replace(/import FORMS from ['"][^'"]+['"][^;]*;/, 'const FORMS = {};'));
-for (const f of ['gpx-home.js', 'gpx-global.js']) fs.copyFileSync(R + '/pay/' + f, T + '/pay/' + f);
+for (const f of ['gpx-home.js', 'gpx-global.js', 'coupon-rule.js']) fs.copyFileSync(R + '/pay/' + f, T + '/pay/' + f);
 const S = (await import(pathToFileURL(T + '/pay/worker/confirm.js'))).default, { DL } = await import(pathToFileURL(T + '/pay/worker/dl-list.js'));
 let bank = {}, calls = 0;   // 가짜 결제사
 let gate = null;   // OK 사인 목록. null 이면 읽지 못한 상태
