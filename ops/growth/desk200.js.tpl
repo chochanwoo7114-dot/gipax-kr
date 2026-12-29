@@ -39,13 +39,16 @@
     return P;
   }
   function more(u) {
-    var b = D.createElement('button'), m = u.querySelectorAll('li.h').length; b.type = 'button'; b.className = 'd2m'; b.setAttribute('aria-expanded', 'false'); b.textContent = '나머지 홈 ' + m + '개 펼쳐보기';
-    b.onclick = function () { var o = u.classList.toggle('all'); b.setAttribute('aria-expanded', o); b.textContent = o ? '50개만 보기' : '나머지 홈 ' + m + '개 펼쳐보기'; if (!o) u.parentNode.scrollIntoView({ block: 'start' }); }; return b;
+    var b = D.createElement('button'), m = L.length - u.children.length; b.type = 'button'; b.className = 'd2m'; b.setAttribute('aria-expanded', 'false'); b.textContent = '나머지 홈 ' + m + '개 펼쳐보기';
+    b.onclick = function () { if (u.gipAll) { u.gipAll(); u.gipAll = null; } var o = u.classList.toggle('all'); b.setAttribute('aria-expanded', o); b.textContent = o ? '50개만 보기' : '나머지 홈 ' + m + '개 펼쳐보기'; if (!o) u.parentNode.scrollIntoView({ block: 'start' }); }; return b;
   }
   function grid() {
     var P = first();
     var u = D.createElement('ul'); u.className = 'd2'; u.setAttribute('role', 'list'); u.setAttribute('aria-label', 'GIP 패밀리 홈 200곳');
-    u.innerHTML = L.map(function (x, n) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li' + (P[n] ? '' : ' class="h"') + '><a href="' + E(U(x[1])) + '" title="' + E(x[0]) + '" aria-label="' + E(x[4].replace('\n', ' ') + ', ' + x[0] + ', ' + x[5]) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : '<i style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span class="notranslate" translate="no" lang="en">' + E(x[4].replace(/[A-Z]+/g, function (w) { var k = BR[w]; return k ? w.slice(0, k) + '\u00AD' + w.slice(k) : w; })) + '</span><small>' + E(x[5]) + '</small></a></li>'; }).join('');
+    // 2026-12-30: 숨은 150칸은 펼칠 때 만든다. 처음 여는 화면이 그만큼 가볍다
+    function li(x, n) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li' + (P[n] ? '' : ' class="h"') + '><a href="' + E(U(x[1])) + '" title="' + E(x[0]) + '" aria-label="' + E(x[4].replace('\n', ' ') + ', ' + x[0] + ', ' + x[5]) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : '<i style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span class="notranslate" translate="no" lang="en">' + E(x[4].replace(/[A-Z]+/g, function (w) { var k = BR[w]; return k ? w.slice(0, k) + '\u00AD' + w.slice(k) : w; })) + '</span><small>' + E(x[5]) + '</small></a></li>'; }
+    u.innerHTML = L.map(function (x, n) { return P[n] ? li(x, n) : ''; }).join('');
+    u.gipAll = function () { u.innerHTML = L.map(li).join(''); fit(); };
     // 10칸을 지키고, 가장 긴 낱말이 칸에 들어가도록 이름마다 글자 크기를 정한다 (2026-12-27 대표 지시)
     var W = 0, cx = D.createElement('canvas').getContext('2d');
     function fit() {
