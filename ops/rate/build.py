@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """이자체크(/rate/). 숫자는 rate/rate.json(금융감독원, 금융투자협회 공시 화면에서 읽은 것). 이 프로그램은 밖에 접속하지 않는다.
+화면은 live.js 가 rate-live(Railway, 인증키는 그쪽 비밀 변수 FINLIFE_KEY)에서 금리를 그때그때 불러온다. 받은 금리를 rate.json 에 저장하지 않는다(오픈API 약관 제9조).
 쓰는 법: python3 ops/rate/build.py  그다음 ops/top100/apply.py --only rate, q100.py --web --only rate"""
 import os,re,html,json
-R=os.path.abspath(os.path.dirname(__file__)+'/../..');O=R+'/rate';H='https://www.gipax.kr/rate/';E=html.escape;V='2'
+R=os.path.abspath(os.path.dirname(__file__)+'/../..');O=R+'/rate';H='https://www.gipax.kr/rate/';E=html.escape;V='3'
 rd=lambda p:open(p,encoding='utf8').read()
 J=json.load(open(O+'/rate.json'));P=J['p'];g_=rd(R+'/global/index.html');mw=rd(R+'/minwon/index.html')
 fb=re.search(r'<nav class="fb.*?</nav>',mw,re.S)[0]
@@ -39,7 +40,7 @@ for k,t in FAM:
     n,x=IX[k];fam+=f'<a href="{x[2]}"><i style="--x:{n%15};--y:{n//15}"></i><b>{E(k)}</b><span>{t}</span></a>'
 for k,t,h in(('고정비와 보험료 점검','다달이 새는 돈 찾기','/subcut/'),('부실채권 바로 알기','빚이 팔렸다는 연락을 받았을 때','/npl/')):fam+=f'<a href="{h}"><img src="/gipax-mark.svg" alt="" width="48" height="48" loading="lazy"><b>{k}</b><span>{t}</span></a>'
 bt=lambda v,t,on=0:f'<button type="button" data-v="{v}" aria-pressed="{"true" if on else "false"}">{t}</button>'
-FQ=[('금리가 가장 높은 곳에 맡기면 되나요?','조건 없는 기본금리로 먼저 견주세요. 최고금리는 급여 이체나 카드 사용 같은 조건을 모두 채워야 하고, 한 달 10만 원처럼 적은 돈에만 주는 상품이 많습니다.'),('어디까지 보호받나요?','은행, 저축은행, 보험의 예금은 예금보험공사가 한 회사에 원금과 이자를 더해 1억 원까지 보호합니다. 신협, 새마을금고, 축협은 각 중앙회 기금이 조합마다 1억 원까지 보호합니다. 증권사 발행어음, CMA(종금형 빼고), 펀드와 조합 출자금은 보호되지 않습니다.'),('화면의 대출 금리를 그대로 받나요?','아닙니다. 지난달에 실제로 빌린 사람들의 평균이거나 공시된 범위입니다. 소득, 담보, 신용점수와 심사에 따라 달라집니다.'),('광고비를 받고 순서를 바꾸나요?','아닙니다. 공시된 숫자 순서로만 놓습니다. 지팍스는 금융상품을 팔거나 중개하지 않고, 누르면 그 회사 공식 화면으로 갑니다.'),('자료는 언제 것인가요?','2026년 12월 29일에 금융감독원 금융상품한눈에와 금융투자협회 전자공시에서 읽은 숫자입니다. 그 뒤로 바뀌었을 수 있으니 가입하기 전에 회사에서 다시 확인하세요.')]
+FQ=[('금리가 가장 높은 곳에 맡기면 되나요?','조건 없는 기본금리로 먼저 견주세요. 최고금리는 급여 이체나 카드 사용 같은 조건을 모두 채워야 하고, 한 달 10만 원처럼 적은 돈에만 주는 상품이 많습니다.'),('어디까지 보호받나요?','은행, 저축은행, 보험의 예금은 예금보험공사가 한 회사에 원금과 이자를 더해 1억 원까지 보호합니다. 신협, 새마을금고, 축협은 각 중앙회 기금이 조합마다 1억 원까지 보호합니다. 증권사 발행어음, CMA(종금형 빼고), 펀드와 조합 출자금은 보호되지 않습니다.'),('화면의 대출 금리를 그대로 받나요?','아닙니다. 지난달에 실제로 빌린 사람들의 평균이거나 공시된 범위입니다. 소득, 담보, 신용점수와 심사에 따라 달라집니다.'),('광고비를 받고 순서를 바꾸나요?','아닙니다. 공시된 숫자 순서로만 놓습니다. 지팍스는 금융상품을 팔거나 중개하지 않고, 누르면 그 회사 공식 화면으로 갑니다.'),('자료는 언제 것인가요?','은행, 저축은행, 보험, 카드와 캐피탈의 예금, 적금, 담보대출, 전세대출, 신용대출은 화면을 열 때 금융감독원 금융상품한눈에에서 바로 불러옵니다. 회사가 공시를 고쳐야 바뀌므로 창구 금리와 다를 수 있습니다. 개인사업자대출, 신협, 증권은 2026년 12월 29일에 공시 화면에서 읽은 숫자입니다. 연결이 안 되면 모두 그 날짜 자료를 보여 주고, 표 위에 언제 금리인지 적습니다.')]
 T='이자체크 IJACHECK | 예금 이자 높은 곳, 대출 금리 낮은 곳 찾기';D=f'은행, 증권, 보험, 카드, 투신, 저축은행, 새마을금고, 신협, 축협 {sum((len(J["co"]),len(J["sec"]),len(J["mg"]),len(J["cu"]),len(J["nh"]),len(AMC),24)):,}곳을 한 화면에. 공시된 예금과 대출 금리를 이자 높은 순, 낮은 순으로 견줍니다.'
 body=f'''{fb}
 <header><div class="w"><a class="lg notranslate" translate="no" href="/rate/"><img src="/rate/h.svg" alt="이자체크 IJACHECK" width="236" height="77"></a><nav aria-label="주요 메뉴"><a href="#save">맡기기</a><a href="#loan">빌리기</a><a href="#inst">기관 찾기</a><a href="/rate/board/">전광판</a><a href="#link">200홈</a></nav></div></header>
@@ -63,9 +64,9 @@ body=f'''{fb}
 ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in FQ]},ensure_ascii=False)
 page=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{T}</title><meta name="description" content="{D}"><link rel="canonical" href="{H}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:image" content="{H}og.png"><meta property="og:url" content="{H}"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1b2f73"><link rel="icon" type="image/svg+xml" href="/rate/mark.svg"><link rel="apple-touch-icon" href="/rate/ci-180.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap"><link rel="stylesheet" href="/minwon/s.css?v=7"><link rel="stylesheet" href="/rate/r.css?v={V}"><script type="application/ld+json">{ld}</script></head><body data-v="{J['at'].replace('-','')}{V}"><a class="sk" href="#main">본문 바로가기</a>
 {body}
-<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=1" defer></script><script src="/rate/app.js?v={V}" defer></script><script src="/global/cross.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
+<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=1" defer></script><script src="/rate/live.js?v={V}" defer></script><script src="/rate/app.js?v={V}" defer></script><script src="/global/cross.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
 open(O+'/index.html','w',encoding='utf8').write(page)
-d=os.path.dirname(os.path.abspath(__file__));js=rd(d+'/app.js');open(O+'/app.js','w',encoding='utf8').write(js.replace("var cur='bank';","var cur='bank',MORE="+json.dumps(MORE,ensure_ascii=False)+",AMC="+json.dumps(AMC,ensure_ascii=False)+";"));open(O+'/r.css','w',encoding='utf8').write(rd(d+'/r.css'))
+d=os.path.dirname(os.path.abspath(__file__));js=rd(d+'/app.js');open(O+'/app.js','w',encoding='utf8').write(js.replace("var cur='bank';","var cur='bank',MORE="+json.dumps(MORE,ensure_ascii=False)+",AMC="+json.dumps(AMC,ensure_ascii=False)+";"));open(O+'/r.css','w',encoding='utf8').write(rd(d+'/r.css'));open(O+'/live.js','w',encoding='utf8').write(rd(d+'/live.js'))
 S=R+'/sitemap.xml';s=rd(S)
 if H not in s:open(S,'w',encoding='utf8').write(s.replace('</urlset>',f'<url><loc>{H}</loc><lastmod>2026-12-29</lastmod></url>\n</urlset>'))
 print(len(page),LED,D)
