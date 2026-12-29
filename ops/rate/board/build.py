@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """금리 전광판 RATEBOARD(/rate/board/). 자료는 이자체크와 같은 rate/rate.json. 쓰는 법: python3 ops/rate/board/build.py"""
 import os,re,html,json
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../../..');O=R+'/rate/board';H='https://www.gipax.kr/rate/board/';V='2';rd=lambda p:open(p,encoding='utf8').read()
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../../..');O=R+'/rate/board';H='https://www.gipax.kr/rate/board/';V='3';rd=lambda p:open(p,encoding='utf8').read()
 J=json.load(open(R+'/rate/rate.json'));r=rd(R+'/rate/index.html');cut=lambda a,b:r[r.index(a):r.index(b,r.index(a))+len(b)]
 fb=re.search(r'<nav class="fb.*?</nav>',r,re.S)[0];k=cut('<section class="k" id="link"','</section></div></div></div></section>');xd=cut('<dialog id="xd"','</dialog>');assert k.count('data-i=')==200
-T='금리 전광판 RATEBOARD | 어디가 얼마인지 한 화면에';D='은행, 저축은행, 신협, 보험, 카드의 예금과 대출 금리를 전광판처럼 큰 글씨로 펼칩니다. 업권마다의 차이를 보고, 사무실 화면에 띄우거나 홈페이지에 넣어 쓰세요.'
+T='금리 전광판 RATEBOARD | 어디가 얼마인지 한 화면에';D='은행, 저축은행, 신협, 보험, 카드의 예금과 대출 금리를 전광판처럼 큰 글씨로 펼칩니다. 업권마다의 차이를 보고, 큰 화면으로도 띄워 보세요.'
 M=[('d','정기예금'),('s','적금'),('h','주택담보'),('j','전세자금'),('c','신용대출'),('b','사업자대출')];tabs=''.join(f'<button type="button" role="tab" id="t-{a}" data-k="{a}" aria-controls="pn" aria-selected="{"true" if a=="d" else "false"}">{b}</button>' for a,b in M)
-em=html.escape('<iframe src="https://www.gipax.kr/rate/board/?w=1" title="금리 전광판" width="100%" height="700" style="border:0" loading="lazy"></iframe>')
 FQ=[('실시간 금리인가요?',f'아닙니다. {J["at"].replace("-",".")}에 금융감독원 공시 화면에서 읽은 숫자이고, 전광판 아래에 그 날짜가 늘 보입니다. 가입하기 전에 그 회사에서 다시 확인하세요.'),('돈을 받고 위로 올려 주나요?','아닙니다. 공시된 숫자 순서로만 놓고, 기관마다 가장 좋은 상품 하나씩만 보여 줍니다. 자격이 정해진 상품도 들어 있습니다.'),('이자체크와 무엇이 다른가요?','이자체크는 내 돈과 신용점수를 넣어 찾는 곳이고, 금리 전광판은 시장 전체를 한 화면에 펼쳐 보는 곳입니다. 자료는 같습니다.')]
 ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":a,"acceptedAnswer":{"@type":"Answer","text":b}} for a,b in FQ]},ensure_ascii=False)
 body=f'''{fb}
@@ -17,7 +16,6 @@ body=f'''{fb}
 <p class="nt"><span class="w">지팍스(GIPAX)는 금융회사가 아니며 상품을 팔거나 중개하지 않습니다. 가입과 대출은 각 회사에서 직접 하세요.</span></p>
 <section class="s6" id="gap" aria-labelledby="gt"><div class="w"><h2 id="gt">업권마다 이만큼 다릅니다</h2><p>띠의 왼쪽 끝이 가장 낮은 금리, 오른쪽 끝이 가장 높은 금리이고 짙은 줄이 평균입니다. 위 전광판에서 종류를 바꾸면 함께 바뀝니다.</p><ul class="rg0" id="rg"></ul></div></section>
 <section class="s6 p" id="next" aria-labelledby="hn"><div class="w"><h2 id="hn">숫자를 봤다면, 다음 할 일</h2><div class="nx3"><div><h3>만기 날짜 잊지 않기</h3><p>만기가 지나면 이자가 크게 줄 수 있습니다. 달력에 넣으면 일주일 전에 알려 줍니다.</p><p style="height:14px"></p><label for="jd">가입한 날<input id="jd" type="date"></label><label for="jm">맡긴 기간<select id="jm"><option value="3">3개월</option><option value="6">6개월</option><option value="12" selected>12개월</option><option value="24">24개월</option><option value="36">36개월</option></select></label><p class="o0" id="jo" role="status">가입한 날을 넣으세요</p><p class="ac"><button type="button" class="b" id="jc" hidden>휴대폰 달력에 넣기</button></p></div><div><h3>이어서 하기</h3><a class="mo" href="/rate/#save">내 돈에 붙는 이자 셈하기</a><a class="mo" href="/refi/">대출 갈아타면 남는 돈 보기</a><a class="mo" href="/bizcredit/">신용점수 올리는 90일 순서</a><a class="mo" href="https://bojo24.co.kr/">나라 지원금부터 확인하기</a></div></div></div></section>
-<section class="s6" id="use" aria-labelledby="hu"><div class="w"><h2 id="hu">내 홈페이지에 전광판 달기</h2><p>아래 글을 복사해 붙이면 다섯 줄짜리 전광판이 들어갑니다. 무료이고, 자료를 바꾸면 그쪽 화면도 함께 바뀝니다. 상담 창구나 사무실 화면에는 위의 '큰 화면으로 띄우기'를 쓰세요.</p><label for="em" style="margin-top:16px">붙일 글<textarea id="em" readonly>{em}</textarea></label><p class="ac" style="margin-top:12px"><button type="button" class="b" id="ec">붙일 글 복사하기</button></p><p id="es" role="status"></p></div></section>
 <section class="ci" aria-labelledby="hm"><div class="w"><img src="/rate/board/ci.svg" alt="금리 전광판 RATEBOARD 로고" width="692" height="612" loading="lazy"><div><h2 id="hm">거리에 걸린 전광판처럼</h2><dl><dt>전광판 틀</dt><dd>누구나 지나가다 볼 수 있는 공용 화면입니다.</dd><dt>%와 올라가는 화살표</dt><dd>바뀌는 금리와 더 나은 조건을 붙잡는 움직임입니다.</dd><dt>양옆의 점과 줄</dt><dd>여러 금융기관의 숫자를 한 줄씩 나란히 놓은 비교표입니다.</dd><dt>남색과 민트</dt><dd>남색은 기준이 되는 믿음, 민트는 눈에 띄어야 할 신호입니다.</dd><dt>우리가 지키는 것</dt><dd>핵심 숫자를 먼저 보이고, 광고 없이 같은 잣대로 놓고, 다음 할 일로 잇습니다.</dd></dl></div></div></section>
 <section class="fq" aria-labelledby="hq"><div class="w"><h2 id="hq">자주 묻는 것</h2>{"".join(f"<details><summary>{a}</summary><p>{b}</p></details>" for a,b in FQ)}</div></section>
 {k}</main>{xd}
