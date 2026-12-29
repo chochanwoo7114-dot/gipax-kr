@@ -1,0 +1,13 @@
+/* 로고 옆 하얀 띠: 정부와 자치단체 민원 불편 24가지가 하나씩 올라온다 */
+.gxr{display:flex;align-items:stretch;flex:1 1 360px;min-width:0;max-width:640px;background:#fff!important;color:#0c1f41;border-left:6px solid #00a490;box-sizing:border-box;margin:0!important;text-align:left}
+.gxr ul{flex:1;min-width:0;display:grid;list-style:none;margin:0!important;padding:0!important;overflow:hidden}
+.gxr li{grid-area:1/1;display:grid;margin:0!important;padding:0!important;visibility:hidden;opacity:0;transform:translateY(60%);transition:transform .45s ease,opacity .35s ease,visibility 0s .45s}
+.gxr li.on{visibility:visible;opacity:1;transform:none;transition:transform .45s ease,opacity .35s ease}
+.gxr li.off{transform:translateY(-60%)}
+.gxr a{display:flex!important;flex-wrap:wrap;align-items:center;align-content:center;gap:0 12px;min-height:56px;padding:7px 14px!important;color:#0c1f41!important;background:none!important;text-decoration:none!important;font:600 18px/1.4 "IBM Plex Sans KR","Noto Sans KR",sans-serif!important;letter-spacing:-.02em;word-break:keep-all;border:0!important}
+.gxr a b{color:#007a6c;font-size:16px;font-weight:700;white-space:nowrap}.gxr a:hover span{text-decoration:underline;text-underline-offset:5px}
+.gxr a:focus-visible,.gxr button:focus-visible{outline:3px solid #007a6c!important;outline-offset:-3px}
+.gxr button{flex:none;width:46px;min-height:46px;border:0;border-left:1px solid #a6c9cb;background:#fff;color:#0c1f41;cursor:pointer;padding:0;display:grid;place-items:center;border-radius:0}.gxr button:hover{background:#e6f4f3}
+.gxr button i{display:block;width:12px;height:14px;border:solid #0c1f41;border-width:0 4px;box-sizing:border-box}.gxr button[aria-pressed=true] i{width:0;height:0;border:8px solid transparent;border-left:13px solid #0c1f41;border-right:0}
+@media(max-width:760px){.gxr{flex:1 0 100%;max-width:none;width:100%}.gxr a{font-size:17px!important}.gxr a b{flex-basis:100%;font-size:15px;line-height:1.35}}
+@media(prefers-reduced-motion:reduce){.gxr li{transition:none!important;transform:none!important}}

@@ -7,7 +7,7 @@ fb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!windo
 // 겪은 일로 찾기
 $('q').addEventListener('input',e=>{const v=e.target.value.trim().split(/\s+/).map(Z).filter(Boolean);let n=0;C.forEach(c=>{const k=Z(c.dataset.k),s=v.every(x=>k.includes(x));c.hidden=!s;n+=s});document.querySelectorAll('.ct').forEach(s=>s.hidden=!s.querySelector('.c:not([hidden])'));$('qn').textContent=!v.length?'':n?n+'가지를 찾았습니다. 아래로 내려가 보세요.':'맞는 것이 없습니다. 낱말을 줄이거나 국민콜 110에 물어보세요.'});
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=C.find(c=>!c.hidden);if(c){c.open=true;c.scrollIntoView({block:'center'});c.querySelector('summary').focus({preventScroll:true})}}});
-const op=()=>{const c=/^#c\d+$/.test(location.hash)&&$(location.hash.slice(1));if(c){c.open=true;c.scrollIntoView({block:'center'})}};addEventListener('hashchange',op);op();
+const op=()=>{const c=/^#c\d+$/.test(location.hash)&&$(location.hash.slice(1));if(c){c.closest('.ct').hidden=false;c.hidden=false;c.open=true;c.scrollIntoView({block:'center'})}};addEventListener('hashchange',op);op();
 // 창구 골라 보기
 const T=[...document.querySelectorAll('.tb0 button')],pk=g=>{T.forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));document.querySelectorAll('.ct').forEach(s=>s.hidden=!!g&&s.id!==g)};
 T.forEach(b=>b.onclick=()=>{if($('q').value){$('q').value='';$('q').dispatchEvent(new Event('input'))}pk(b.dataset.g)});
