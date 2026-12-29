@@ -1,13 +1,38 @@
 {
-"at": "2026-12-30 07:03",
-"live": false,
-"sec": 58,
+"at": "2026-12-30 07:14",
+"live": true,
+"sec": 113,
 "products": 575,
 "n": 100,
-"ok": 90,
-"fail": 0,
-"wait": 10,
-"opened": [],
+"ok": 97,
+"fail": 1,
+"wait": 2,
+"opened": [
+"CC-1ON1",
+"CC-CAMP",
+"CC-TEAM",
+"MARGIN-TENK",
+"MG-LINK",
+"MG-WATCH",
+"BUG-TENK",
+"BUG-Y1",
+"BZ-OFFICE",
+"BZ-Y1",
+"BAEUM-TENK",
+"BAE-MONTH",
+"BAE-KIT",
+"BAE-ORG",
+"CDOUTCOME-TENK",
+"CDR-BASE",
+"CDR-100",
+"CDR-SETUP",
+"DFAMILY-TENK",
+"DF-GUIDE",
+"DF-PLAN",
+"DF-ORG",
+"DF-Y1",
+"CARER-TENK"
+],
 "items": [
 {
 "n": 1,
@@ -573,8 +598,8 @@
 "n": 81,
 "g": "안내와 약속",
 "name": "24개국 장바구니 검증 100이 통과",
-"ok": true,
-"why": ""
+"ok": false,
+"why": "틀림 [{'no': 91, 'item': '나라 홈마다 국기 바로 아래에 장바구니 칸', 'why': \"(['jp-ja', 'jp-en', 'jp-ko'], [])\"}], 1시간 전"
 },
 {
 "n": 82,
@@ -643,57 +668,57 @@
 "n": 91,
 "g": "실제 주소와 토스 결제창",
 "name": "결제 센터가 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 92,
 "g": "실제 주소와 토스 결제창",
 "name": "스토어가 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 93,
 "g": "실제 주소와 토스 결제창",
 "name": "완료 화면이 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 94,
 "g": "실제 주소와 토스 결제창",
 "name": "실제 상품표가 저장소와 같음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 95,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 프로그램이 받아짐",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 96,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창이 상품마다 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 97,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 금액이 상품 값과 같음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 98,
 "g": "실제 주소와 토스 결제창",
 "name": "시험 결제창이라고 적혀 있음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 99,
