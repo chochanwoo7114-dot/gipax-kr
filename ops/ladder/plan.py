@@ -38,6 +38,7 @@ duty|bugcatch|홈페이지가 고장 난 걸 손님이 먼저 알아요|화면�
 duty|bugzero|컴퓨터가 느리고 자꾸 멈춰요|사무실 PC의 문제를 찾아 정리합니다
 hand|cdoutcome|바쁠 때 전화를 못 받아 손님을 놓쳐요|묻는 말에 AI가 먼저 답하고 내용을 남깁니다
 hand|agentbuild|밤에 온 문의에 답할 사람이 없어요|우리 업종에 맞춘 상담원을 만들어 드립니다
+hand|faqbot|배송 언제 와요, 주차 되나요, 같은 질문에 하루가 다 가요|확인해 둔 답을 홈페이지 챗봇이 바로 보여 줍니다
 hand|bizauto|같은 일을 날마다 손으로 하고 있어요|되풀이하는 일 하나를 자동으로 바꿉니다
 hand|aitx|AI를 쓰라는데 어디에 써야 할지 모르겠어요|우리 일을 살펴 먼저 바꿀 곳을 짚습니다
 hand|mtg|글 쓰고 정리하는 데 시간이 다 가요|할 일을 말하면 AI가 초안을 만듭니다
@@ -49,6 +50,7 @@ sell|review|나쁜 리뷰에 뭐라고 답해야 할지 모르겠어요|답글�
 sell|webstudio|홈페이지가 없거나 너무 낡았어요|손님이 볼 화면을 만들고 돌봅니다
 sell|news|좋은 소식이 있어도 아무도 몰라요|보도자료를 쓰고 내보냅니다
 sell|content|블로그와 영상을 올릴 시간이 없어요|한 달 치 글과 짧은 영상을 만들어 드립니다
+sell|shortsad|광고 영상을 올려야 하는데 찍을 사람도 시간도 없어요|제품 사진 한 장을 한 달 치 쇼츠 광고로 바꿔 드립니다
 sell|brand100|옆집과 다른 점을 설명하지 못하겠어요|이름, 약속, 이야기, 값을 차례로 정합니다
 out|export|해외에 팔고 싶은데 첫 바이어를 못 찾겠어요|관세 확인부터 바이어 연락까지 순서로 갑니다
 out|kbeauty|화장품을 수출하려니 나라마다 규정이 달라요|갈 나라를 정하고 첫 준비를 함께합니다
@@ -91,4 +93,4 @@ life|teum|상속, 법원, 관청 일을 물어볼 데가 없어요|주제마다 
 life|debt|빚 상담 온 주민에게 뭐라고 안내해야 하나요|제도를 비교한 교육 자료를 드립니다'''
 R=[r.split('|') for r in RAW.split('\n')]
 # 이어서 필요한 것: 앞의 일을 끝낸 사람이 다음에 겪는 불편
-NEXT=dict(baddon='cash',cash='refi',inv='baddon',stock='margin',refi='bizcredit',bizcredit='policy',rbf='cash',fxg='unitcosth',policy='cash',margin='unitcosth',unitcosth='margin',subcuth='spend',spend='subcuth',energyh='subcuth',logisticsh='margin',together='logisticsh',usedmachineh='cash',insa='safety',hireh='insa',foreignh='insa',shifth='insa',ewah='insa',trainshorth='safety',equityh='insa',voiceh='insa',workcare='insa',firstsub='insa',safety='insa',guard='bugzero',tax='cash',taxpro='bizauto',law='baddon',rulekeep='govai',bugcatch='webstudio',bugzero='guard',cdoutcome='firstsub',agentbuild='cdoutcome',bizauto='firstsub',aitx='bizauto',mtg='bizauto',bundle='firstsub',allaccess='bundle',carecenter='rulekeep',govai='rulekeep',review='webstudio',webstudio='content',news='content',content='dub',brand100='webstudio',export='dub',kbeauty='export',dub='export',meditour='dub',superapp='export',jodal='rulekeep',bigday='insa',solo='firstsub',challenge='policy',rejob='solo',seniorpro='creator',creator='content',ceo='cash',halfday='cash',ceoclass='ceo',ieum='halfday',qlens='ceoclass',jeonse='precheck',precheck='safehome',landlord='lease',vacancy='landlord',lease='vacancy',safehome='carer',binjip='landpension',landplan='landpension',landpension='landplan',auction='npl',npl='auction',carer='workcare',dfamily='carer',ansim='donghaeng',donghaeng='safehome',senior='ending',ending='senior',digital='baeum',baeum='digital',remarry='ending',teum='ending',debt='govai')
+NEXT=dict(faqbot='agentbuild',shortsad='content',baddon='cash',cash='refi',inv='baddon',stock='margin',refi='bizcredit',bizcredit='policy',rbf='cash',fxg='unitcosth',policy='cash',margin='unitcosth',unitcosth='margin',subcuth='spend',spend='subcuth',energyh='subcuth',logisticsh='margin',together='logisticsh',usedmachineh='cash',insa='safety',hireh='insa',foreignh='insa',shifth='insa',ewah='insa',trainshorth='safety',equityh='insa',voiceh='insa',workcare='insa',firstsub='insa',safety='insa',guard='bugzero',tax='cash',taxpro='bizauto',law='baddon',rulekeep='govai',bugcatch='webstudio',bugzero='guard',cdoutcome='firstsub',agentbuild='cdoutcome',bizauto='firstsub',aitx='bizauto',mtg='bizauto',bundle='firstsub',allaccess='bundle',carecenter='rulekeep',govai='rulekeep',review='webstudio',webstudio='content',news='content',content='dub',brand100='webstudio',export='dub',kbeauty='export',dub='export',meditour='dub',superapp='export',jodal='rulekeep',bigday='insa',solo='firstsub',challenge='policy',rejob='solo',seniorpro='creator',creator='content',ceo='cash',halfday='cash',ceoclass='ceo',ieum='halfday',qlens='ceoclass',jeonse='precheck',precheck='safehome',landlord='lease',vacancy='landlord',lease='vacancy',safehome='carer',binjip='landpension',landplan='landpension',landpension='landplan',auction='npl',npl='auction',carer='workcare',dfamily='carer',ansim='donghaeng',donghaeng='safehome',senior='ending',ending='senior',digital='baeum',baeum='digital',remarry='ending',teum='ending',debt='govai')

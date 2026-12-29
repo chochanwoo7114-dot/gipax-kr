@@ -171,7 +171,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div class="act"><button type="button" class="cancel" id="oCancel">닫기</button><button type="button" class="pay" id="oPay">결제하기</button></div>
 </form></dialog>
 
-<script src="products.js?v=1229t"></script>
+<script src="products.js?v=1229u"></script>
+<script src="https://baroapp.kr/shared/gip-art.js?v=1"></script>
 <script>document.write('<script src="release.js?t='+Math.floor(Date.now()/6e5)+'"><\/script>')</script>
 <script src="gpx-home.js?v=1226c"></script>
 <script src="gpx-dl.js"></script>
@@ -210,6 +211,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     html = '<section class="grp"><div class="grp-h"><h2>' + esc(hg0.brand) + '</h2></div><p class="grp-note">준비와 순서를 돕는 도구입니다. 법률·노무·세무 대리나 진단·치료를 하지 않습니다. ' + hg0.deliver + '</p><div class="grid"><div class="card" id="' + hk + '"><b>' + esc(hx.name) + '</b><span class="d">' + hx.term + ' 동안 씁니다 · 공급가 ' + won(hx.base) + ' + 부가세</span><span class="p">' + won(hx.price) + '</span><button type="button" data-id="' + hk + '"' + (sold(hk) ? '' : ' disabled') + '>' + (sold(hk) ? '구매하기' : '판매 준비 중') + '</button></div></div></section>' + html;
   }
   document.getElementById('groups').innerHTML = html;
+  // 상품 그림(2026-12-29): 카드가 화면에 가까워지면 그린다. 만드는 곳 ops/pimg
+  (function(){ if (!window.GIPART || !window.IntersectionObserver) return; GIPART.css(); var io = new IntersectionObserver(function(L){ L.forEach(function(e){ if (!e.isIntersecting) return; io.unobserve(e.target); var x = byId[e.target.id]; if (x && !e.target.querySelector('img')) e.target.prepend(GIPART.img(x.it.id, x.it.name, x.it.desc)); }); }, { rootMargin: '300px' }); [].forEach.call(document.querySelectorAll('#groups .card'), function(c){ io.observe(c); }); })();
   if (hk && hidden[hk]) { var hg = hidden[hk], nb = document.createElement('div'); nb.className = 'consult'; nb.innerHTML = '<b>' + esc(hg.brand) + '</b> 상품은 담당자와 날짜와 자료를 정한 뒤 시작합니다. 값은 아래와 같이 정해져 있습니다.<ul style="margin:10px 0;padding-left:20px">' + hg.items.slice().sort(function(a,b){ return a.price - b.price; }).map(function(it){ return '<li>' + esc(it.name) + ' <b>' + won(it.price) + '</b></li>'; }).join('') + '</ul><a href="/price/#g-' + hg.id + '">받는 것까지 자세히 보기</a> · 전화 <a href="tel:027833114">02-783-3114</a> · <a href="' + hg.home + '">상품 소개에서 신청하기</a>'; document.getElementById('groups').insertBefore(nb, document.getElementById('groups').firstChild); var go = function(){ nb.scrollIntoView({block:'start'}); }; go(); setTimeout(go, 400); }
   else if (location.hash) { var tg = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (tg) setTimeout(function(){ tg.scrollIntoView({block:'center'}); tg.style.outline='3px solid #D4AF37'; }, 60); }
 

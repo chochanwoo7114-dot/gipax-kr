@@ -11,3 +11,4 @@ document.querySelectorAll('input[data-add]').forEach(c=>c.checked=a.includes(c.d
 $('gp').onclick=e=>{if($('gp').classList.contains('no')){e.preventDefault();$('gm2').textContent=S.s[34]}};$('gx').onclick=()=>{try{localStorage.removeItem('gpx-paid')}catch(e){}draw()};
 document.addEventListener('change',e=>{const c=e.target.closest('input[data-add]');if(!c)return;const a=read().filter(x=>x!==c.dataset.add);if(c.checked&&a.length>=20){c.checked=false;return}save(c.checked?[...a,c.dataset.add]:a)});
 addEventListener('gpxbag',draw);addEventListener('storage',draw);addEventListener('pageshow',draw);draw()})();
+/* 상품 그림(2026-12-29) */(()=>{if(window.GIPART||document.getElementById('gip-art-js')||document.getElementById('gip-find'))return;const s=document.createElement('script');s.id='gip-art-js';s.src='https://baroapp.kr/shared/gip-art.js?v=1';document.head.append(s)})();

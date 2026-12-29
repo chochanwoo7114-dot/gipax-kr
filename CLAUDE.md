@@ -52,3 +52,7 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 
 ## 할인 쿠폰 (2026-12-29 대표 승인)
 규칙과 금액은 `pay/coupon-rule.js` 한 곳(화면과 승인 서버가 함께 씀): 낸 값 빼주기(30일, 30,000원 이상 상품, 값의 30%까지), 첫 구매 3,000원(회원, 14일), 단체 10%. 한 주문에 하나. 40%·50% 쿠폰은 내려받는 파일에만. 결제 키와 승인 서버 주소가 들어가면 저절로 켜진다. 고친 뒤 `node ops/release100/coupon_test.mjs`. 단체 코드는 저장소에 적지 않는다. "정가에서 몇 % 할인"이라고 쓰지 않는다. 책은 10%까지.
+
+## 상품 그림, 쇼츠, 챗봇 (2026-12-29)
+상품 그림은 `ops/pimg/gip-art.js` 한 곳에서 이름과 설명으로 그린다(지팍스 스토어 그림과 같은 모양). 스토어 `/pay/shop/` 의 그림은 토스 심사 화면이라 그대로 둔다. 상품이나 값을 고친 뒤 순서: `ops/ladder/build.py`, `ops/ladder/price.py`, `ops/growth/find200.py`, `ops/growth/desk200.py`, `node ops/adfilm/allads.mjs`, `ops/pimg/tag.py`, 마지막으로 `ops/pimg/audit.py` 가 0건이어야 한다. 새 상품은 `200/find.json` 에도 홈 번호와 함께 넣는다.
+쇼츠 화면은 `ops/adfilm/page.py`, 챗봇 화면은 `ops/chatbot/page.py` 로 만들고 `top100/apply.py` 를 돌린다. 주문받은 쇼츠는 `ops/adfilm/order.py`, 챗봇은 `ops/chatbot/make.mjs` 로 만든다. 손님 자료와 결과물은 저장소에 두지 않는다. 잘 된 광고는 구조만 따라 하고 문장, 화면, 음악은 베끼지 않는다.

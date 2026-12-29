@@ -27,6 +27,7 @@ for i in range(201):open(f'{B}/ten/{i}.json','w',encoding='utf8').write(J(ten(i)
 A=json.loads(rd(G+'/global/all-apps.json'));full=full0=lambda u:u if u.startswith('http') else 'https://www.gipax.kr'+u
 open(B+'/gip-find.json','w',encoding='utf8').write(J(dict(a=[[x[0],x[1],x[2],k] for k,c,L in A['g'] for x in L],h=[[h[0],h[2],h[3].replace('https://www.gipax.kr/','/')] for h in H],p=[[p[0],p[1],p[2],p[3],hn(p[4])] for p in P])))
 open(G+'/pay/gpx-shop.js','w',encoding='utf8').write('/* 국내 홈 상품표. 만드는 곳: ops/growth/find200.py. 장바구니 화면만 읽고, 카드 결제 금액은 승인 서버가 자기 표로 다시 맞춘다 */\nwindow.GPXSHOP='+J({p[0]:[p[1],p[2],p[3],hn(p[4])] for p in P})+';\nwindow.GPXHOMES='+J([full(h[3]) for h in H])+';\n')
+AT=rd(G+'/ops/pimg/gip-art.js');AV=hashlib.sha256(AT.encode()).hexdigest()[:8];open(B+'/gip-art.js','w',encoding='utf8').write(AT)   # 상품 그림(2026-12-29)
 v=hashlib.sha256((rd(B+'/gip-find.json')+''.join(rd(f'{B}/ten/{i}.json') for i in range(201))).encode()).hexdigest()[:8]
-open(B+'/gip-find.js','w',encoding='utf8').write(rd(O+'/find200.js.tpl').replace('__V__',v))
+open(B+'/gip-find.js','w',encoding='utf8').write(rd(O+'/find200.js.tpl').replace('__V__',v).replace('__AV__',AV))
 print('찾기 앱',sum(len(x[2]) for x in A['g']),'홈',len(H),'상품',len(P),'자기 상품 10개 이상',sum(len(own.get(i,[]))>=10 for i in range(1,201)),v)

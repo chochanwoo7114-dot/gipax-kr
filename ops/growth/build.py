@@ -120,7 +120,7 @@ for area, items in Q:
 fund = ''.join(f'<li><em>{n + 1}</em><b>{E(a)}</b><span>{E(b)}</span><small>GIP에서 돕는 곳: {E(c)}</small></li>' for n, (a, b, c) in enumerate(FUND))
 ir = ''.join(f'<li><label><input type="checkbox" class="ir"> {E(t)}</label></li>' for t in IR)
 org = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u in ORG)
-BUND = [('ALL-CEO3', '올인원 3종', '인사·세무·안전', 179000, 250580), ('ALL-CEO6', '올인원 5종', '인사·세무·법률·받을돈·안전', 349000, 488480), ('ALL-CEOPRO', '올인원 PRO', '5종 + 조달도움', 549000, 807480)]
+BUND = [('ALL-CEO3', '올인원 3종', '인사·세무·안전', 179000, 250690), ('ALL-CEO6', '올인원 5종', '인사·세무·법률·받을돈·안전', 349000, 488590), ('ALL-CEOPRO', '올인원 PRO', '5종 + 조달도움', 549000, 807590)]
 bund = ''.join(f'<a class="bl" style="border-color:#0B192C;color:#0B192C" href="https://www.gipax.kr/pay/#{i}"><b>{E(n)}</b><span class="gift">{E(d)} 1년</span><small>{won(p)}</small><span class="gift">따로 사면 {won(o)}</span></a>' for i, n, d, p, o in BUND)
 bal = ''.join(f'<a class="bl" href="https://www.gipax.kr/pay/#{i}"><span class="bb">💧×{n}</span><b>물풍선 {n}개</b><small>{won(p)}</small><span class="gift">🎁 {E(g)}</span></a>' for i, n, p, g in BAL)
 
