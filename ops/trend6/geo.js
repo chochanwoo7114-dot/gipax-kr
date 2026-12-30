@@ -1,0 +1,49 @@
+(function(){var D=/*G*/{},K='gx-geo',S=LS(K)||{i:'shop',p:0,g:{},h:[],st:{},w:{},pr:{}},AI=['챗GPT','제미나이','클로드'],Q=[];
+var J=function(w,a,b){var c=String(w).charCodeAt(String(w).length-1)-44032;return w+(c>=0&&c<11172&&c%28?a:b)},V=function(k){var e=document.querySelector('#fm [data-g='+k+']');return(e&&e.value.trim())||''},one=function(s){return s.split(',')[0].trim()},SAVE=function(){LS(K,S)};
+var info=function(){return '회사: '+(V('n')||'(이름)')+'\n지역: '+(V('a')||'(지역)')+'\n업종: '+(V('k')||'(업종)')+'\n파는 것: '+(V('s')||'(상품)')+'\n여는 때: '+(V('h')||'(시간)')+'\n손님이 자주 묻는 것: '+(V('f')||'(내용)')+(V('u')?'\n누리집: '+V('u'):'')};
+var R='\n\n지킬 것\n1. 내가 준 사실만 쓰고, 모르는 것은 "확인 필요"라고 적어라.\n2. 최고, 1위, 보장 같은 말을 쓰지 마라.\n3. ';
+var P=[
+['추천받는지 진단하기',function(d){return '너는 물건을 사려는 손님이다. 웹을 검색해서 아래 질문에 하나씩 답해라. 질문마다 회사 이름 세 곳까지, 고른 까닭, 읽은 출처 주소를 표로 적어라. 특정 회사를 넣으려 애쓰지 말고 찾은 대로 적어라.\n\n'+Q.map(function(q,i){return(i+1)+'. '+q}).join('\n')+'\n\n모두 답한 뒤, 여러 번 쓰인 출처 다섯 곳을 많이 쓰인 순서로 적어라.'}],
+['빠진 사실 찾기',function(d){return info()+'\n\n이 회사를 추천하려면 손님이 확인해야 할 사실 가운데 빠진 것을 찾아라. '+d.n+' 업종은 다음을 꼭 본다: '+d.f+'.\n빠진 것마다 내가 채울 빈칸과 어디서 확인하는지를 표로 만들어라.'+R+d.c}],
+['질문 하나에 화면 하나 쓰기',function(d){return info()+'\n\n아래 질문에 답하는 누리집 글을 써라.\n질문: '+Q[1]+'\n\n모양\n- 제목은 손님이 묻는 말 그대로\n- 제목 밑 두 문장에 답\n- 그다음 숫자와 조건을 표로(값, 기간, 크기 가운데 해당하는 것)\n- 우리와 맞지 않는 사람\n- 자주 묻는 것 네 가지\n- 쓴 사람, 확인한 날'+R+d.c}],
+['상품마다 소개 글 만들기',function(d){return info()+'\n\n파는 것 하나마다 다음 칸을 채워라: 한 줄 설명, 이런 사람에게 맞음, 맞지 않음, 값과 들어 있는 것, 꼭 적을 사실('+d.f+'), 살 때 묻는 질문 세 가지와 답.\n상품끼리 같은 문장을 되풀이하지 마라.'+R+d.c}],
+['글 속의 틀린 정보 맞추기',function(d){return info()+'\n\n아래에 누리집, 지도, 블로그, 기사에 적힌 우리 소개를 붙여 넣는다. 위의 사실과 다른 곳을 찾아 "있는 곳, 지금 글, 고칠 글" 표로 만들어라. 이름을 다르게 적은 것, 옛 주소, 옛 값, 옛 시간을 빠뜨리지 마라.\n\n[여기에 붙여 넣기]'+R+d.c}],
+['소개될 만한 바깥 자리 찾기',function(d){return info()+'\n\n웹을 검색해 '+d.n+' 업종을 고를 때 손님이 읽는 자리를 찾아라. 언론, 협회, 인증 기관, 지도, 후기 서비스로 나누고 주소, 실리는 조건, 돈이 드는지를 표로 적어라. 돈을 내는 자리에는 "광고 표시 필요"라고 적어라. 우리 회사를 1위로 적은 글을 만들자는 제안은 하지 마라.'+R+d.c}],
+['AI가 살 수 있는지 점검하기',function(d){return info()+'\n\n너는 손님을 대신해 물건을 사는 AI다. 이 회사의 상품 화면을 읽고 살 수 있는지 살펴라. 상품 번호, 이름, 값, 남은 수, 배송비, 도착까지 걸리는 날, 교환과 환불, 판매자 정보를 하나씩 "있음, 없음, 서로 다름"으로 적고, 없거나 다른 것은 고칠 글을 써라. 실제로 주문하지는 마라.'+R+d.c}]];
+$('pk').innerHTML=P.map(function(p,i){return '<option value="'+i+'">'+p[0]+'</option>'}).join('');
+function fill(){var d=D[S.i],m={n:V('n')||'우리 회사',a:V('a')||'우리 동네',k:V('k')||'업체',s:one(V('s'))||'대표 상품'};Q=d.q.map(function(q){return q.replace(/\{(\w)\}(와|은|는)?( |$)?/g,function(_,k,j,sp){return(j?J(m[k],j=='와'?'과':'은',j=='와'?'와':'는'):m[k])+(sp||'')})});
+ $('q10').innerHTML=Q.map(function(q){return '<li>'+H(q)+'</li>'}).join('');$('pt').textContent=P[S.p][0];$('po').textContent=P[S.p][1](d);$('cau').textContent=d.n+': '+d.c;
+ $('gt').innerHTML=Q.map(function(q,i){return '<tr><td>'+H(q)+'</td>'+AI.map(function(a,j){var v=S.g[i+'-'+j]||'';return '<td><button type="button" data-c="'+i+'-'+j+'" data-v="'+v+'" aria-label="'+a+', '+(i+1)+'번 질문, '+NM[v]+'">'+NM[v]+'</button></td>'}).join('')+'</tr>'}).join('');rate()}
+var NM={'':'물어보기',y:'나옴',w:'틀림',x:'안 나옴'},NX={'':'y',y:'w',w:'x',x:''};
+function cnt(g){return[0,1,2].map(function(j){var n=0,y=0;for(var i=0;i<10;i++){var v=g[i+'-'+j];if(v){n++;if(v=='y')y++}}return[y,n]})}
+function sum(c){return c.reduce(function(a,b){return[a[0]+b[0],a[1]+b[1]]},[0,0])}
+function ci(y,n){var z=1.96,p=y/n,d=1+z*z/n,c=p+z*z/2/n,s=z*Math.sqrt(p*(1-p)/n+z*z/4/n/n);return[Math.max(0,(c-s)/d),Math.min(1,(c+s)/d)]}
+var pc=function(a){return a[1]?Math.round(a[0]/a[1]*100)+'%':'-'};
+function rate(){var t=sum(cnt(S.g));$('rt').textContent=t[1]?t[1]+'번 물어 '+t[0]+'번, '+pc(t):'아직 물어보지 않았습니다';var x='';
+ if(t[1]){var c=ci(t[0],t[1]);x='물은 횟수가 적어 실제로는 '+Math.round(c[0]*100)+'%에서 '+Math.round(c[1]*100)+'% 사이로 봅니다. '}
+ var h=S.h.filter(function(r){return r.i==S.i&&r.n==(V('n')||'')});if(h.length>1){var a=sum(h[0].c),b=sum(h[h.length-1].c),k=(a[0]+b[0])/(a[1]+b[1]),se=Math.sqrt(k*(1-k)*(1/a[1]+1/b[1])),z=se?Math.abs(a[0]/a[1]-b[0]/b[1])/se:0;x+='첫 기록 '+pc(a)+', 마지막 기록 '+pc(b)+'. '+(z>1.96?(b[0]/b[1]>a[0]/a[1]?'우연으로 보기 어려울 만큼 늘었습니다.':'우연으로 보기 어려울 만큼 줄었습니다. 바뀐 것을 찾으세요.'):'아직 우연으로도 생길 수 있는 차이입니다. 더 물어보세요.')}
+ else if(!h.length)x+='지금 비율을 먼저 남겨야 나중에 나아졌는지 알 수 있습니다.';$('rv').textContent=x;
+ $('hs').innerHTML=h.length?h.slice(-12).map(function(r){return '<tr><td>'+H(KD(r.d))+'</td>'+r.c.map(function(c){return '<td class="n">'+pc(c)+'</td>'}).join('')+'<td class="n"><b>'+pc(sum(r.c))+'</b></td></tr>'}).join(''):'<tr><td colspan="5">남긴 기록이 여기에 쌓입니다.</td></tr>'}
+$('gt').addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var k=b.dataset.c,v=NX[S.g[k]||''];if(v)S.g[k]=v;else delete S.g[k];b.dataset.v=v;b.textContent=NM[v];b.setAttribute('aria-label',AI[+k.split('-')[1]]+', '+(+k.split('-')[0]+1)+'번 질문, '+NM[v]);rate();SAVE()});
+$('sv').onclick=function(){var c=cnt(S.g);if(!sum(c)[1]){$('rv').textContent='먼저 한 칸이라도 적어 주세요.';return}S.h=S.h.filter(function(r){return!(r.d==DAY()&&r.i==S.i&&r.n==V('n'))});S.h.push({d:DAY(),i:S.i,n:V('n'),c:c});if(S.h.length>400)S.h.shift();SAVE();rate()};
+$('cl').onclick=function(){S.g={};SAVE();fill()};$('rm').onclick=function(){for(var i=S.h.length-1;i>=0;i--)if(S.h[i].i==S.i&&S.h[i].n==V('n')){S.h.splice(i,1);break}SAVE();rate()};
+$('xl').onclick=function(){SV('AI답기록_'+DAY()+'.csv',CSV([['날','업종','회사'].concat(AI.reduce(function(a,b){return a.concat([b+' 바르게 나옴',b+' 물은 수'])},[]))].concat(S.h.map(function(r){return[r.d,D[r.i].n,r.n].concat(r.c[0],r.c[1],r.c[2])}))),'text/csv;charset=utf-8')};
+$('in').value=S.i;$('pk').value=S.p;
+$('in').onchange=function(){S.i=this.value;S.g={};if(/^예시 /.test(V('n'))||!V('n')){var x=D[S.i].x;['n','a','k','s','h','f'].forEach(function(k,i){var e=document.querySelector('#fm [data-g='+k+']');e.value=x[i];e.dispatchEvent(new Event('input',{bubbles:true}))})}SAVE();fill()};
+$('pk').onchange=function(){S.p=+this.value;SAVE();fill()};$('fm').addEventListener('input',function(){fill()});
+$('cq').onclick=function(){CP(Q.join('\n'),$('gs'))};$('cp1').onclick=function(){CP($('po').textContent,$('gs'))};$('ck1').onclick=function(){CP([].map.call($('kq').children,function(x,i){return(i+1)+'. '+x.textContent}).join('\n'),$('gs'));this.textContent='복사했습니다'};
+var ste=function(){for(var i=0;i<5;i++){var n=0;for(var j=0;j<5;j++)if(S.st[''+i+j])n++;document.querySelector('.gs em[data-n="'+i+'"]').textContent=n+'/5'}};
+document.querySelectorAll('[data-st]').forEach(function(x){x.checked=!!S.st[x.dataset.st];x.onchange=function(){S.st[x.dataset.st]=x.checked?1:0;SAVE();ste()}});ste();
+var who=function(){var n=0;for(var i=0;i<8;i++)if(S.w[i])n++;$('wr').textContent=n>5?'직접 하셔도 됩니다':n>2?'처음 틀만 맡기고 직접 이어 가세요':'맡기는 편이 낫습니다';$('wt').textContent=n>5?'위의 다섯 단계를 차례로 하세요. 한 주 세 시간이면 첫 달에 질문 네 가지의 답을 올릴 수 있습니다.':n>2?'질문 고르기와 처음 재기, 누리집 고치기만 맡기고 글과 날마다 적기는 직접 하세요. 회사 사정은 안에 있는 사람이 가장 잘 압니다.':'맡기더라도 왼쪽 열 가지를 먼저 묻고, 질문 목록과 첫 비율을 받아 두세요. 심의가 필요한 업종은 심의를 누가 맡는지도 정하세요.'};
+document.querySelectorAll('[data-w]').forEach(function(x){x.checked=!!S.w[x.dataset.w];x.onchange=function(){S.w[x.dataset.w]=x.checked?1:0;SAVE();who()}});who();
+var AVU={in_stock:'InStock',out_of_stock:'OutOfStock',pre_order:'PreOrder',backorder:'BackOrder'};
+function prod(){var p={},M=[];document.querySelectorAll('[data-p]').forEach(function(x){p[x.dataset.p]=x.value.trim()});S.pr=p;SAVE();
+ var url=function(u){return/^https?:\/\/[^\s]+\.[^\s]+/.test(u)};if(!p.id)M.push('상품 번호가 없습니다. 크기나 색이 다르면 번호도 달라야 합니다.');if(!p.ti)M.push('상품 이름이 없습니다.');if(p.de.length<20)M.push('설명이 짧습니다. 크기, 재료, 쓰임을 숫자로 적으세요.');if(!url(p.li))M.push('상품 화면 주소가 없습니다.');if(!p.br)M.push('브랜드가 없습니다.');if(!p.se)M.push('파는 곳이 없습니다.');if(!url(p.im))M.push('상품 그림 주소가 없습니다.');if(!(N(p.pr)>0))M.push('값이 없습니다.');if(p.sh==='')M.push('배송비가 없습니다. 받지 않으면 0을 적으세요.');if(!(N(p.dy)>0))M.push('도착까지 걸리는 날이 없습니다.');if(!(N(p.rt)>0))M.push('돌려줄 수 있는 기한이 없습니다. 인터넷으로 팔면 보통 7일 안에는 돌려줘야 합니다.');
+ $('pc').textContent=M.length?'열한 칸 가운데 '+(11-M.length)+'칸이 찼습니다':'AI가 읽을 칸이 모두 찼습니다';$('pm').innerHTML=M.slice(0,5).map(function(x){return '<li>'+H(x)+'</li>'}).join('')+(M.length>5?'<li>그 밖에 '+(M.length-5)+'칸</li>':'');
+ var o={'@context':'https://schema.org','@type':'Product',sku:p.id,name:p.ti,description:p.de,brand:{'@type':'Brand',name:p.br},image:p.im,url:p.li,offers:{'@type':'Offer',url:p.li,price:N(p.pr),priceCurrency:'KRW',availability:'https://schema.org/'+(AVU[p.av]||'InStock'),seller:{'@type':'Organization',name:p.se},shippingDetails:{'@type':'OfferShippingDetails',shippingRate:{'@type':'MonetaryAmount',value:N(p.sh),currency:'KRW'},shippingDestination:{'@type':'DefinedRegion',addressCountry:'KR'},deliveryTime:{'@type':'ShippingDeliveryTime',transitTime:{'@type':'QuantitativeValue',minValue:1,maxValue:Math.max(1,N(p.dy)),unitCode:'DAY'}}},hasMerchantReturnPolicy:{'@type':'MerchantReturnPolicy',applicableCountry:'KR',returnPolicyCategory:'https://schema.org/MerchantReturnFiniteReturnWindow',merchantReturnDays:N(p.rt)}}};
+ $('pj').textContent='<script type="application/ld+json">\n'+JSON.stringify(o,null,1).replace(/</g,'\\u003c')+'\n<\/script>';return p}
+if(!S.pr||!S.pr.id)S.pr={id:'SOL-001',ti:'대나무 도마 중간 크기',de:'길이 34cm, 너비 24cm, 두께 1.8cm. 식물성 기름으로 마감했습니다.',br:'예시 온결살림',se:'예시 온결살림',pr:'18000',sh:'3000',dy:'2',av:'in_stock'};
+document.querySelectorAll('[data-p]').forEach(function(x){if(S.pr[x.dataset.p])x.value=S.pr[x.dataset.p]});$('pf').addEventListener('input',prod);$('pf').addEventListener('change',prod);prod();
+$('c3').onclick=function(){var b=this;CP($('pj').textContent,$('gs'));b.textContent='복사했습니다'};
+$('c4').onclick=function(){var p=prod();SV('상품표_'+DAY()+'.csv',CSV([['item_id','title','description','url','brand','seller_name','image_url','availability','price','target_countries','store_country'],[p.id,p.ti,p.de,p.li,p.br,p.se,p.im,p.av,p.pr?N(p.pr)+' KRW':'','KR','KR']]),'text/csv;charset=utf-8')};
+fill()})();
