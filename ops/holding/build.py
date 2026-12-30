@@ -2,7 +2,7 @@
 """지팍스 종합 지주(/holding/)와 gipax.kr/이름/ 연결 주소. 명단은 domains.txt. 새 도메인이 생기면 한 줄 더하고 다시 돌린다.
 python3 ops/holding/build.py [타워용 자료를 쓸 경로]"""
 import os,re,sys,json,html,collections
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='2'
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='3'
 rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'));dec=json.JSONDecoder()
 def wr(p,s):os.makedirs(os.path.dirname(p),exist_ok=True);open(p,'w',encoding='utf8').write(s)
 DM=[l.split('|') for l in rd(d+'/domains.txt').splitlines() if l and l[0]!='#'];assert all(len(x)==6 for x in DM) and len({x[0] for x in DM})==len(DM)
