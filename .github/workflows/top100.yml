@@ -23,9 +23,10 @@ jobs:
           python3 ops/top100/apply.py
           python3 ops/typo/fix.py
           python3 ops/geo/org.py
+          pip install -q beautifulsoup4 && python3 ops/geo/read.py
           python3 ops/dock/apply.py
           git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -A -- . ':!ops'; git diff --cached --quiet || git commit -q -m "품질 100: 새 화면 채우기 $(TZ=Asia/Seoul date '+%F')"
+          git add -A -- . ':!ops'; git add ops/geo/seen.json; git diff --cached --quiet || git commit -q -m "품질 100: 새 화면 채우기 $(TZ=Asia/Seoul date '+%F')"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*8)); done
   open:
     needs: fill

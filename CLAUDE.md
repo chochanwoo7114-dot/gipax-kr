@@ -129,3 +129,6 @@ AI 답에 우리 가게(`/aianswer/`)의 업종 10가지 질문, 지시문 70가
 맡기려는 회사를 위한 홈 `/aimarketing/` 는 `ops/trend6/aim.py`(글)와 `aimarketing.js` 에서 고치고 `ops/trend6/build.py` 로 만든다. 무료 도구는 `/aianswer/` 가 맡는다. 차례는 온톨로지, 기업 데이터 수집, 정보 집합, 구글 노출, 여섯 AI 매체, TOP PICK 이다.
 상품을 AI와 검색이 읽게 하는 `/goods/`(묶음마다 화면 하나)는 `ops/goods/build.py` 가 상품표에서 만든다. 상품이나 값을 바꾸면 반드시 다시 돌리고 `top100/apply.py --only /goods/`, `ops/geo/org.py` 까지 돌린다.
 구글이 새 화면을 읽는 속도가 느리므로(2026-12-30 등록 594, 대기 1,328) 비슷한 화면을 한꺼번에 많이 늘리지 않는다. 먼저 읽힐 화면은 `sitemap-first.xml` 에 넣는다.
+
+## 마케팅 방식 100가지와 읽는 정보 채우기 (2026-12-30 대표 지시)
+`/aimarketing/#m100` 의 100가지는 `ops/trend6/m100.txt` 한 줄이 하나이고 갈래마다 꼭 10개다. '맡기시면 이렇게 일합니다'는 실제로 지킬 것만 `aim.py` 의 WAY 에 적는다. 다른 업체 이름은 화면에 쓰지 않는다. 홈 200곳과 상품 안내의 화면 이름표, 고친 날, 길 안내, 묻고 답하기는 `python3 ops/geo/read.py` 가 넣는다(org.py 다음, 날마다 top100.yml). 고친 날은 보이는 글이 정말 바뀐 날만 바뀌므로 `ops/geo/seen.json` 을 손으로 고치지 않는다.

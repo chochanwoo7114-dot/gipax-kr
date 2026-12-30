@@ -4,7 +4,7 @@
 상품은 새로 만들지 않고 이미 파는 것을 값 순서로 열 가지 보인다(200/find.json). 이름과 값이 바뀌면 다시 돌린다."""
 import os,re,html,json,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo,aim
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='4';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='5';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 AIM='aimarketing'
 fb=re.search(r'<nav class="fb.*?</nav>',rd(R+'/minwon/index.html'),re.S)[0]
 PR={p[0]:p for p in json.loads(rd(R+'/200/find.json'))['p']}
@@ -88,7 +88,7 @@ for k,x in T.items():
 <section class="gds" id="goods"><div class="w"><h2>더 맡기고 싶을 때</h2><p>위 도구는 계속 무료입니다. 아래는 지팍스에서 파는 것이며 값에 부가세가 들어 있습니다.</p><div class="gd" data-no-art>{gd}</div></div></section>
 <section class="nrs"><div class="w"><h2>이어서 쓰는 홈</h2><div class="nr">{"".join(f'<a href="{u}"><b>{a}</b><span>{b}</span></a>' for a,b,u in x['nr'])}</div><p class="ac"><a class="b o" href="/trend/">요즘 찾는 열 가지 모두 보기</a></p></div></section>
 <section class="fq" id="faq"><div class="w"><h2>자주 묻는 것</h2>{"".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a,b in x['q2'])}</div></section>'''
-    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#onto','지식 지도'),('#find','업종별 질문'),('#six','여섯 매체'),('#pick','TOP PICK'),('#day','매일 기록'),('#case','사례'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#six','여섯 걸음'),('#who','업종'),('#goods','상품'),('#ask','상담'),('#faq','묻고 답하기')] if k==AIM else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
+    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#onto','지식 지도'),('#find','업종별 질문'),('#six','여섯 매체'),('#pick','TOP PICK'),('#day','매일 기록'),('#case','사례'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#six','여섯 걸음'),('#m100','방식 100가지'),('#way','일하는 방식'),('#who','업종'),('#goods','상품'),('#ask','상담'),('#faq','묻고 답하기')] if k==AIM else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
     s=rd(f'{d}/{k}.js')
     if gx:s+='\n'+rd(d+'/geo.js').replace('/*G*/{}',J(geo.data()))
     if k=='handrest':
