@@ -82,7 +82,7 @@ def one(b,u,O,W,loc,C):
         g.keyboard.press('Tab');g.keyboard.press('Tab');F=g.evaluate("()=>{let e=document.activeElement;while(e&&e.shadowRoot&&e.shadowRoot.activeElement)e=e.shadowRoot.activeElement;if(!e||e===document.body)return 'x';const c=getComputedStyle(e);return (c.outlineStyle!=='none'&&parseFloat(c.outlineWidth)>0)||c.boxShadow!=='none'?'':e.tagName+'.'+e.className}")
         if F!='x':c(29,not F,F)
         g.evaluate("document.documentElement.style.fontSize='125%'");o=g.evaluate(JS.split('if(W===320)')[0]+'return O}',390);c(95,not o['over'],o['over']);g.evaluate("document.documentElement.style.fontSize=''")
-        g.emulate_media(media='print');h=g.evaluate("()=>(document.body.innerText||'').replace(/\\s/g,'').length");c(96,h>=60,h);g.emulate_media(media='screen')
+        g.emulate_media(media='print');h=g.evaluate("()=>(document.body.innerText||'').replace(/\\s/g,'').length");d=g.evaluate("()=>{const e=document.querySelector('#doc');if(!e)return 0;const n=e.textContent.replace(/\\s/g,'').length;return n>=20&&e.innerText.replace(/\\s/g,'').length===n&&e.getBoundingClientRect().height>10?n:0}");c(96,h>=60 or d>0,h)   # 문자나 표지판처럼 짧은 글은 쓴 글이 한 글자도 빠지지 않고 인쇄되면 통과;g.emulate_media(media='screen')
         g.set_viewport_size({'width':320,'height':640});g.wait_for_timeout(60);o=g.evaluate(JS,320);c(55,not o['over'],o['over'])
         
         try:A=g.evaluate(ACT)
