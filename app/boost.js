@@ -1,6 +1,6 @@
 /* GIP 슈퍼앱 '오늘 1분' — 미션·출석 불꽃·지킨 돈 통장·자랑 카드·릴레이 추천·음성 찾기·이어 쓰기. 모든 기록은 이 기기에만 저장 */
 (function(){
-var D=document,LS=window.localStorage,K='gip-day',S={st:0,last:'',days:[],done:{},sv:[],code:''};
+var D=document,LS=(function(){try{return window.localStorage}catch(e){return{getItem:function(){return null},setItem:function(){},removeItem:function(){}}}})(),K='gip-day',S={st:0,last:'',days:[],done:{},sv:[],code:''};
 function q(i){return D.getElementById(i)}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 try{S=Object.assign(S,JSON.parse(LS.getItem(K)||'{}'))}catch(e){}

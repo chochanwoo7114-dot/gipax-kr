@@ -5,7 +5,7 @@
    - 모든 점수는 전통 명리 규칙(일간 오행 관계·육합·육충)에 따른 참고용이며 의료·투자·법률 판단을 대신하지 않습니다. */
 (function () {
   'use strict';
-  var D = document, LS = window.localStorage;
+  var D = document, LS =(function(){try{return window.localStorage}catch(e){return{getItem:function(){return null},setItem:function(){},removeItem:function(){}}}})();
   function get(k, d) { try { var v = LS.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function set(k, v) { try { LS.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }

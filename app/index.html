@@ -282,7 +282,7 @@ footer.ft{background:#fff;border-top:1px solid var(--line)}footer.ft .w{padding:
 </div></footer>
 <script>
 (function(){
-var D=document,LS=window.localStorage,DATA=null,CAT={},ST={fav:[],recent:[],cat:{},rev:[],who:'ceo',w:[]};
+var D=document,LS=(function(){try{return window.localStorage}catch(e){return{getItem:function(){return null},setItem:function(){},removeItem:function(){}}}})(),DATA=null,CAT={},ST={fav:[],recent:[],cat:{},rev:[],who:'ceo',w:[]};
 function q(i){return D.getElementById(i)}
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 try{ST=Object.assign(ST,JSON.parse(LS.getItem('gip-sapp')||'{}'))}catch(e){}

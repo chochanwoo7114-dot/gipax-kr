@@ -2,7 +2,7 @@
 """GIPAX 500개 홈(/500/). 열린 홈은 200/index.html, 새 홈은 plan.json(명단 엑셀에서 옮김), 가르는 기준은 map.txt 와 who.txt.
 새 홈을 열면 open.json 에 이름과 주소를 더하고 다시 돌린다: python3 ops/h500/build.py"""
 import os,re,html,json,collections
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='1';H0='https://www.gipax.kr/500/'
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='2';H0='https://www.gipax.kr/500/'
 rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'));rows=lambda f:[l.split('|') for l in rd(d+'/'+f).splitlines() if l.strip() and l[0]!='#']
 t=rd(R+'/200/index.html');dec=json.JSONDecoder();H=dec.raw_decode(t[t.index('H=[[')+2:])[0];X=dec.raw_decode(t[t.index('X=[[')+2:])[0];assert len(H)==200 and len(X)==40
 PL=json.load(open(d+'/plan.json',encoding='utf8'));OP=json.load(open(d+'/open.json',encoding='utf8'));MP={a:(b.split(','),c.split(',')) for a,b,c in rows('map.txt')};WX={a:b.split(',') for a,b in rows('who.txt')}
