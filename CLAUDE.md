@@ -87,3 +87,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 작은 추모식 (2026-12-30 대표 지시)
 마무리 준비 창구(/ending/)의 추모식 순서표와 '내 장례에 대한 뜻'은 `ops/memorial/build.py` 와 `ending/memorial.js` 에서 고친다. 관련 홈의 길도 같은 프로그램이 넣는다. 신문 기사 글은 옮기지 않고 출처만 밝힌다. 이름과 명단은 저장하지 않는다.
+
+## 회사용 열 가지 (2026-12-30 대표 지시)
+100만 원대부터 1,000만 원대까지 한 칸씩인 홈 열 곳(machsound, proofbox, redline, cutplan, waitline, spare, driftwatch, duedate, craftsman, supplyrisk)과 모음 `/pro/` 는 `ops/high10/build.py` 한 곳에서 고친다. 값은 공급가 S 만 고친다. 카드로 받지 않고 견적서와 계약서로 받는다. "세계 최초", "세상에 없는", 고장이나 불량이 나지 않는다는 보장은 적지 않는다. 고친 뒤 `top100/apply.py --only 주소` 를 홈마다 돌린다.
