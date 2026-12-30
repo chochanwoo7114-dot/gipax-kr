@@ -55,6 +55,22 @@ def tiers():
     F=[[p[1],u(p[5])] for p in P if u(p[5]).split('#')[0] in AU and u(p[5]) not in AU and p[3] in(2000,4000)]
     big=sorted((k,x) for k,v in T.items() if k>=100000 for x in v)
     return dict(n0=len(AU)-len(pay),free=pick,t={k:T[k] for k in(1000,3000,5000)},doc=F,big=[[x[0],x[1],k] for k,x in big])
+# 값별 앱의 2만~30만 원대(2026-12-31 대표 지시). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
+# 새로 만든 상품이 아니라 200/find.json 에 등록된 상품을 값으로 나눈 것이다. 먼저 보일 상품의 값이 바뀌면 그 칸에서 저절로 빠진다.
+BAND=[(20000,'무료 앱에서 먼저 셈해 보고 이어 쓰는 서식과 키트입니다.','Forms and kits that carry on from the free apps.',['BAD-ORDER','INSA-OFFBOARD','MAILORDER-8','PAYSLIP-8','SUBCONTRACT-10']),
+(30000,'한 해 동안 쓰는 챙김장과 서식 묶음입니다.','Year-long planners and form sets.',['BIZ-Y1','ENG-REPORT','END-NOTE','EQ-RULE','BR-PRICE']),
+(50000,'우리 회사 사정에 맞춘 실행표와 시작 키트입니다.','Action plans and starter kits made for your case.',['CASH-PLAN','SOLO-KIT','CDR-SETUP','SEN-PLAN','INTRO-1']),
+(100000,'한 해 이용권과 월 관리, 상황별 한 벌입니다.','Yearly passes, monthly care and complete sets.',['SAFE-YEAR','WEB-CARE','RV-AUDIT','BIG-OPEN-3','BIG-HOME-3']),
+(200000,'맡기면 만들어 드리는 자료와 영상, 과정입니다.','Documents, films and courses we make for you.',['INTRO-2','EX-SAMPLE','CC-NUM','TG-RFQ','BIZ-07']),
+(300000,'수출, 홍보, 직원 서류를 한 번에 맡깁니다.','Export, publicity and staff paperwork, handled.',['BIZ-06','NEWS-PR','DUB-1','MG-LINK','CC-YEAR'])]
+def bands():
+    P=jl('/200/find.json')['p'];o=[]
+    for lo,ko,en,first in BAND:
+        z=sorted((p for p in P if lo<=p[3]<lo+(10000 if lo<100000 else 100000)),key=lambda p:p[3]);by={p[0]:p for p in z}
+        top=[by[c] for c in first if c in by];top+=[p for p in z if p not in top][:5-len(top)]
+        r=lambda p:[p[1],p[5].replace('https://www.gipax.kr',''),p[3]]
+        if z:o.append((lo,ko,en,[r(p) for p in top],[r(p) for p in z]))
+    return o
 def homes():
     s=open(R+'/../baroapp-kr/shared/gip-desk200.js',encoding='utf8').read();L=json.JSONDecoder().raw_decode(s[s.index('var L = [[')+8:])[0];G={}
     for x in L:
