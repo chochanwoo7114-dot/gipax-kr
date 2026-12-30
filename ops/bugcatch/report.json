@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 04:05 UTC",
+ "at": "2026-12-30 07:00 UTC",
  "items": 1331,
  "data": [],
  "homes": [
@@ -15,7 +15,7 @@
    "u": "https://www.gipax.kr/boss/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "대학 앱",
