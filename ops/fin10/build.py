@@ -99,5 +99,6 @@ for f in glob.glob(R+'/bohumwhy/**/index.html',recursive=True):
     z=open(f,encoding='utf8').read();a='<b>보험금 받아내기</b><small class="notranslate" translate="no">CLAIM PATH</small>';n=z.count(a);assert n==1 or f!=R+'/bohumwhy/index.html',f
     z=z.replace(a,'<b class="notranslate cpn" translate="no">CLAIM PATH</b><small class="cps">보험금 해결의 바른 길</small>')
     if f==R+'/bohumwhy/index.html':
+        k='</p></div></div><div class="w tl">';assert z.count(k)==1;z=z.replace(k,'</p><p class="hgo"><a href="#fight">대응 열 가지 보기</a><a href="#tip">제보하기</a></p></div></div><div class="w tl">')
         k='<section class="tlx" id="goods">';assert z.count(k)==1;z=z.replace(k,open(R+'/ops/fin10/ci.html',encoding='utf8').read().strip()+k)
     open(f,'w',encoding='utf8').write(z)
