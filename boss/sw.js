@@ -1,4 +1,4 @@
-var C='gip-boss-v1',A=['./','app.css?v=1','app.js?v=1','manifest.webmanifest','mark-192.png','mark-512.png','privacy.html'];
+var C='gip-boss-v2',A=['./','app.css?v=2','app.js?v=1','manifest.webmanifest','mark-192.png','mark-512.png','privacy.html'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(A)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf('gip-boss-')===0&&x!==C}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.indexOf('/boss/')!==0)return;

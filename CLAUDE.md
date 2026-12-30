@@ -102,3 +102,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 돈 걱정 창구 100 (2026-12-30 대표 지시)
 금융 소비자 불편 열 가지 홈(bohumwhy, phish60, tongjang, creditup, debtstop, hidmoney, cardfight, investlog, eldermoney, autopay), 무료 도구 100개, 모음 `/money100/` 는 `ops/fin10/` 한 곳에서 고친다. 순서: `node ops/fin10/fuzz.js`(틀림 0) → `python3 ops/fin10/verify.py`(따로 셈한 답과 모두 같음) → `python3 ops/fin10/build.py` → `top100/apply.py --only /주소/` → `ops/global/appall.py`. 홈마다 거는 상품 열 가지는 있는 상품에서 골라 `goods.json` 에 코드로 적고 새로 만들지 않는다. 기한과 법이 바뀌면 그 도구의 T(...) 하나를 고치고 확인한 날을 바꾼다. 금융상품 추천, 대출 중개, 금리 숫자 저장, 받아 준다는 약속은 적지 않는다.
+
+## 생활 판 100 (2026-12-30 대표 지시)
+게임사 100곳의 강점을 옮긴 '오늘의 판'은 열 홈(cashflow, insa, forms, buy, mureum, bizauto.co.kr, money100, phish60, trade, safety)과 모음 `/hanpan/life/` 에 있고 `ops/pan/` 한 곳에서 고친다. 문제는 `pan.txt` 한 줄이 판 하나이고 맞는 답을 첫째 칸에 적는다. 순서: `node ops/pan/test.js`(틀림 0) → `python3 ops/pan/build.py` → `top100/apply.py --only /hanpan/`. 열 홈이나 하루한판을 다시 만든 뒤에도 build.py 를 돌린다. 연속 기록으로 겁주기, 뽑기, 점수 경쟁, 광고, 결제를 넣지 않는다.
