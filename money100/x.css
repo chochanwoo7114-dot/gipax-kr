@@ -36,7 +36,7 @@
 .fnt{background:#E3F2FD;padding:24px 26px 16px;margin:28px 0 14px}.fnt a{color:#00614e;font-weight:700}
 @media(max-width:900px){.fgt{grid-template-columns:minmax(0,1fr)}.nhs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.nhs{grid-template-columns:minmax(0,1fr);gap:12px}.fgt li{padding-left:46px}.nhs strong{font-size:23px}}
-@media(max-width:600px){.fgt li::before{font-size:28px;top:19px}header nav[aria-label="주요 메뉴"]:has([href="#fight"]){display:flex;flex-wrap:nowrap;gap:0 14px;justify-content:space-between;width:100%}header nav:has([href="#fight"]) a{font-size:15px;white-space:nowrap;padding-left:0;padding-right:0;margin:0}}
+@media(max-width:600px){.fgt li::before{font-size:28px;top:19px}header nav[aria-label="주요 메뉴"]:has([href="#fight"]){display:flex;flex-wrap:wrap;gap:0 10px;justify-content:space-between;width:100%}header nav:has([href="#fight"]) a{font-size:15px;white-space:nowrap;padding-left:0;padding-right:0;margin:0}}
 
 .tp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 48px;margin-top:26px;border-top:2px solid #0F2547;padding-top:24px}
 .tpg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;align-content:start}.tpw{grid-column:1/-1}

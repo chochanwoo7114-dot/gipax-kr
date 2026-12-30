@@ -109,7 +109,7 @@ code{font-family:ui-monospace,Consolas,monospace;font-size:.85em;color:var(--c1)
 @media (max-width:900px){.vis .wrap{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.grid2,.qform{grid-template-columns:1fr}.gnb{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.gnb a{white-space:nowrap}}
 @media (max-width:480px){.vis h1{font-size:1.45rem}.q{grid-template-columns:1fr}#quote{padding:14px}#quote .two{grid-template-columns:1fr}#quote table{font-size:.8rem}#quote th,#quote td{padding:6px}.kv th{width:32%}}
 @media print{
- body *{visibility:hidden}
+ body:is(.pr-quote,.pr-sum,.pr-diag) *{visibility:hidden}
  body.pr-quote #quote, body.pr-quote #quote *{visibility:visible}
  body.pr-quote #quote{position:absolute;left:0;top:0;width:100%;border:0;display:block}
  body.pr-sum #overview, body.pr-sum #overview *{visibility:visible}

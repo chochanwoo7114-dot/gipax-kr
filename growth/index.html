@@ -109,7 +109,7 @@ form.ask textarea{min-height:90px}
 footer.ft{padding:36px 0 60px;font-size:13px;color:var(--sub);border-top:1px solid var(--rule)}
 @media print{
  body{background:#fff}
- body *{visibility:hidden}
+ body:where(:has(#slip)) *{visibility:hidden}
  #slip,#slip *{visibility:visible}
  #slip{position:absolute;left:0;top:0;width:100%;box-shadow:none;padding:10px}
  #slip::before,#slip::after,#slip .slip-act,#slip .grid2,#slip .chk{display:none}

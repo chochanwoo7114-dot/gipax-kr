@@ -10,16 +10,18 @@ fb=re.search(r'<nav class="fb.*?</nav>',rd(R+'/minwon/index.html'),re.S)[0]
 foot=re.search(r'<footer.*?</footer>',rd(R+'/aianswer/index.html'),re.S)[0]
 W=lambda n:f'{n:,}원'
 def cl(s):return re.sub(r'\s*[·—]\s*공급가[^·]*$','',s).replace(' — ',': ').replace(' · ',', ').strip()
-def page(p,t,D,body,ld,h,q,nav):
+def page(p,t,D,body,ld,h,q,nav,go=''):
     u=f'{U}/goods/{p}';o=R+'/goods/'+p;os.makedirs(o,exist_ok=True)
     open(o+'index.html','w',encoding='utf8').write(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title><meta name="description" content="{E(D)}"><link rel="canonical" href="{u}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(D)}"><meta property="og:image" content="{U}/goods/og.png"><meta property="og:url" content="{u}"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="#12304a"><link rel="icon" type="image/svg+xml" href="/goods/mark.svg"><link rel="apple-touch-icon" href="/goods/icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap"><link rel="stylesheet" href="/trend/t.css?v=4"><link rel="stylesheet" href="/goods/g.css?v=3"><script type="application/ld+json">{J(ld)}</script></head><body style="--k:#12304a;--a:#1b5e8c;--p:#eef4f8;--y:#ffc94d"><a class="gip-skip" href="#gip-main">본문 바로가기</a>{fb}
 <header><div class="w"><a class="lg" href="/goods/"><img src="/goods/mark.svg" alt="" width="44" height="44"><span><b>지팍스 상품 안내</b><small class="notranslate" translate="no">GIPAX GOODS</small></span></a><nav aria-label="주요 메뉴">{nav}</nav></div></header>
-<main id="gip-main"><div class="he"><div class="w"><h1>{h}</h1><p>{E(q)}</p></div></div>{body}</main>
-{foot}<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=3" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>''')
+<main id="gip-main"><div class="he"><div class="w"><h1>{h}</h1><p>{E(q)}</p>{go}</div></div>{body}</main>
+{foot}<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=3" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script></body></html>''')
     return u
+NM=lambda g:re.split(r'\s*[·:]\s*',g['brand'].replace(' — ',': '))[0].strip()
+TW={x for x in map(NM,G) if sum(NM(g)==x for g in G)>1}   # 이름이 같은 묶음은 뒤의 설명을 붙여 제목이 겹치지 않게 한다
 urls=[];rows=[];n=0
 for g in G:
-    B=g['brand'].replace(' — ',': ');nm=re.split(r'\s*[·:]\s*',B)[0].strip();it=sorted(g['items'],key=lambda x:x['price']);n+=len(it)
+    B=g['brand'].replace(' — ',': ');nm=NM(g);nm=B.replace(' · ',', ',1) if nm in TW else nm;it=sorted(g['items'],key=lambda x:x['price']);n+=len(it)
     if not it:continue
     lo,hi=it[0]['price'],it[-1]['price'];H=g.get('home') or U+'/';R1=W(lo) if lo==hi else f'{W(lo)}부터 {W(hi)}까지'
     u=f"{U}/goods/{g['id']}/"
@@ -27,11 +29,11 @@ for g in G:
      {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'지팍스 상품 안내','item':U+'/goods/'},{'@type':'ListItem','position':2,'name':nm,'item':u}]}]
     fr=''.join(f'<li><a href="{E(f["link"])}">{E(f["name"])}</a><span>{E(cl(f.get("desc","")))}</span></li>' for f in g.get('free',[]) if f.get('link'))
     li=''.join(f'<article id="{x["id"]}"><h3>{E(x["name"])}</h3><p>{E(cl(x["desc"]))}</p><p class="pr"><strong>{W(x["price"])}</strong><span>부가세 포함, 상품 번호 {x["id"]}</span><a class="b o s" href="/pay/#{x["id"]}">이 상품 고르기</a></p></article>' for x in it)
-    body=f'''<section class="gl"><div class="w"><h2>값이 낮은 것부터 {len(it)}가지</h2><div class="gls">{li}</div></div></section>
+    body=f'''<section class="gl" id="list"><div class="w"><h2>값이 낮은 것부터 {len(it)}가지</h2><div class="gls">{li}</div></div></section>
 {f'<section class="gl"><div class="w"><h2>먼저 무료로 써 보세요</h2><ul class="fr">{fr}</ul></div></section>' if fr else ''}
 <section class="gl gz"><div class="w"><h2>사기 전에 알아 두실 것</h2><dl class="kn"><dt>어떻게 받나요</dt><dd>{E(cl(g.get('deliver') or '상품마다 받는 방법을 결제 화면에 적어 두었습니다.'))}</dd><dt>꼭 알아 두실 것</dt><dd>{E(cl(g.get('note') or '상품 설명과 다르면 환불 규정에 따라 돌려 드립니다.'))}</dd><dt>파는 곳</dt><dd>지팍스(GIPAX), 전화 02-783-3114, 메일 news@dailypress.co.kr</dd></dl><p class="ac"><a class="b" href="{E(H)}">{E(nm)} 홈 열기</a><a class="b o" href="/goods/">다른 상품 보기</a></p></div></section>'''
     D=f"{nm} 상품 {len(it)}가지의 이름, 받는 것, 값을 한 화면에 적었습니다. {R1}, 부가세 포함. 지팍스(GIPAX)가 팝니다."
-    page(g['id']+'/',f'{nm} 상품과 값 | 지팍스',D,body,ld,f'{E(nm)}<br>상품과 값',(B if B!=nm else nm)+f'. {len(it)}가지가 있고 값은 {R1}입니다.',f'<a href="/goods/">모든 상품</a><a href="{E(H)}">홈 열기</a>');urls.append(u)
+    page(g['id']+'/',f'{nm} 상품과 값 | 지팍스',D,body,ld,f'{E(nm)}<br>상품과 값',(B if B!=nm else nm)+f'. {len(it)}가지가 있고 값은 {R1}입니다.',f'<a href="/goods/">모든 상품</a><a href="{E(H)}">홈 열기</a>',f'<p class="ac"><a class="b" style="background:var(--y);border-color:var(--y);color:var(--k)" href="#list">상품 {len(it)}가지 보기</a></p>');urls.append(u)
     rows.append((nm,g['id'],len(it),lo,hi,B,[x['name'] for x in it[:3]]))
 rows.sort(key=lambda r:r[0])
 lst=''.join(f'<li><a href="/goods/{i}/"><b>{E(a)}</b><span>{E(", ".join(x))}</span><em>{c}가지, {W(lo)}부터</em></a></li>' for a,i,c,lo,hi,B,x in rows)

@@ -28,7 +28,7 @@ dialog{width:min(780px,96vw);max-height:92vh;border:0;padding:0;color:var(--ink)
 @media(max-width:560px){form{grid-template-columns:1fr}.how ol{grid-template-columns:1fr}.top nav{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 #paper{display:none}
-@media print{body>*:not(#paper){display:none!important}#paper{display:block;padding:0;font-size:11pt;line-height:1.5}.doc h2{font-size:20pt;margin-top:4pt}.doc h3{font-size:12.5pt;margin-top:11pt;break-after:avoid}.doc .k{font-size:10pt}.doc td,.doc th{padding:5px 8px}.doc tr{break-inside:avoid}.pb{break-before:page}@page{size:A4;margin:14mm 16mm}}
+@media print{body:has(#paper:not(:empty))>*:not(#paper){display:none!important}#paper{display:block;padding:0;font-size:11pt;line-height:1.5}.doc h2{font-size:20pt;margin-top:4pt}.doc h3{font-size:12.5pt;margin-top:11pt;break-after:avoid}.doc .k{font-size:10pt}.doc td,.doc th{padding:5px 8px}.doc tr{break-inside:avoid}.pb{break-before:page}@page{size:A4;margin:14mm 16mm}}
 </style><meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="ko_KR">
 <meta name="referrer" content="strict-origin-when-cross-origin">
