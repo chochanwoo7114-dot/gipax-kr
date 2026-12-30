@@ -3,8 +3,8 @@ a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 20px}:focus-visible{
 header{background:var(--k);color:#fff}header .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:12px;padding-bottom:12px}
 .br{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}.br img{width:38px;height:38px;border-radius:8px}
 .lg{display:flex;flex-wrap:wrap;gap:4px}.lg button{min-height:44px;padding:6px 14px;border:0;border-radius:6px;background:none;color:#fff;font:inherit;cursor:pointer}.lg button[aria-pressed=true]{background:#fff;color:var(--k);font-weight:800}
-.hero{background:var(--k);color:#fff;padding:34px 0 120px}.hero h1{font-size:clamp(32px,5.4vw,58px);line-height:1.14;margin:0 0 12px;max-width:18em;font-weight:850;text-wrap:balance}.hero p{margin:0;max-width:62ch;font-size:19px}
-.m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;margin-top:-88px;align-items:start}
+.hero{background:var(--k);color:#fff;padding:34px 0 34px}.hero h1{font-size:clamp(32px,5.4vw,58px);line-height:1.14;margin:0 0 12px;max-width:18em;font-weight:850;text-wrap:balance}.hero p{margin:0;max-width:62ch;font-size:19px}
+.m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;margin-top:57px;align-items:start}
 #fm{background:#fff;border:2px solid var(--k);border-radius:8px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;align-items:start}#fm h3{grid-column:1/-1;margin:10px 0 0;font-size:20px}#fm h3:first-child{margin-top:0}.wide{grid-column:1/-1}
 label{display:block;font-weight:700;margin-bottom:5px;line-height:1.35}input,select{width:100%;min-height:48px;padding:8px 12px;border:1.5px solid #6b7480;border-radius:6px;background:#fff;color:inherit;font:inherit}small{display:block;font-size:15px;color:#4a5460;margin-top:4px}
 .ck{grid-column:1/-1;display:grid;grid-template-columns:28px 1fr;gap:0 10px;align-items:center;min-height:44px}.ck input{width:24px;min-height:24px;height:24px;margin:0}.ck label{margin:0;font-weight:500}.ck small{grid-column:2}

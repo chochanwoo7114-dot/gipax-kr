@@ -75,7 +75,7 @@ def main():
                     b=pw.chromium.launch()
             if i%100==99:print(i+1,len(us),round(time.time()-t0),file=sys.stderr,flush=True)
         b.close()
-    os.makedirs(HERE+'/today',exist_ok=True);f=HERE+'/today/'+(f'boxpart{k}.json' if n>1 else 'boxonly.json');json.dump(Z,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=0);show(Z)
+    os.makedirs(HERE+'/today',exist_ok=True);f=HERE+'/today/'+(f'boxpart{k}.json' if n>1 else 'boxonly.json');json.dump(Z,open(f,'w',encoding='utf8',errors='replace'),ensure_ascii=False,indent=0);show(Z)
 def show(Z):
     from collections import Counter
     S=Counter();S['화면']=len(Z)

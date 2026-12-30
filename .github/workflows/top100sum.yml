@@ -1,0 +1,22 @@
+name: 품질 100 결과만 다시 모으기
+# 재는 일은 끝났는데 모으는 단계만 멈췄을 때 쓴다. run = 품질 100 실행 번호
+on:
+  workflow_dispatch:
+    inputs:
+      run: {required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  sum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1, ref: main}
+      - uses: actions/download-artifact@v4
+        with: {path: parts, merge-multiple: true, run-id: '${{ inputs.run }}', github-token: '${{ github.token }}'}
+      - run: |
+          python3 ops/top100/boxmerge.py parts; python3 ops/top100/merge.py parts; rm -rf parts
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git add ops/top100/today; git diff --cached --quiet || git commit -q -m "품질 100 결과 $(TZ=Asia/Seoul date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

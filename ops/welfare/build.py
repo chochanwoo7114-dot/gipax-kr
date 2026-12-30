@@ -33,8 +33,8 @@ CSS='''@font-face{font-family:x;src:local("x")}:root{--ink:#10201F;--g:#0A6B5B;-
 .w{max-width:1140px;margin:0 auto;padding:0 18px}a{color:var(--g)}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 h1,h2,.fh{font-family:"Noto Serif KR","Nanum Myeongjo",Batang,serif;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
 header.t{background:var(--gd);color:#fff}header.t .w{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}.br{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:20px}.br img{border-radius:9px}header nav{margin-left:auto;display:flex;gap:18px}header nav a{color:#fff;text-decoration:none;font-weight:700;font-size:15px}
-.hero{background:var(--gd);color:#fff;padding:34px 0 56px}.hero h1{font-size:clamp(30px,5.2vw,54px);line-height:1.2;margin:0 0 12px}.hero p{max-width:680px;margin:0;color:#D9EBE6;font-size:18px}
-.board{margin-top:-34px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:22px}
+.hero{background:var(--gd);color:#fff;padding:34px 0 36px}.hero h1{font-size:clamp(30px,5.2vw,54px);line-height:1.2;margin:0 0 12px}.hero p{max-width:680px;margin:0;color:#D9EBE6;font-size:18px}
+.board{margin-top:57px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:22px}
 .board h2{font-size:26px;margin:0 0 4px}.board .ld{margin:0 0 16px;color:var(--sub)}
 .tks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.tk{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1.5px solid var(--ln);border-radius:12px;padding:12px 14px 13px;position:relative;min-height:92px}
 .tk:before,.tk:after{content:"";position:absolute;top:38px;width:12px;height:12px;border-radius:50%;background:#fff;border:1.5px solid var(--ln)}.tk:before{left:-7px;clip-path:inset(0 0 0 50%)}.tk:after{right:-7px;clip-path:inset(0 50% 0 0)}
