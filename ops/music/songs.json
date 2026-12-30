@@ -138,5 +138,33 @@
 },
 "v": 1,
 "dur": 228
+},
+{
+"id": "2026-12-30",
+"t": "창가의 찻잔 두 개",
+"seed": 20261230,
+"key": 9,
+"bpm": 77,
+"mood": "cafe",
+"by": 0,
+"L": {
+"ko": "창가의 찻잔 두 개",
+"en": "Two Teacups by the Window",
+"ja": "窓辺のティーカップふたつ",
+"zh-Hans": "窗边的两只茶杯",
+"zh-Hant": "窗邊的兩只茶杯",
+"de": "Zwei Teetassen am Fenster",
+"fr": "Deux tasses de thé à la fenêtre",
+"es": "Dos tazas de té junto a la ventana",
+"pt": "Duas xícaras de chá à janela",
+"it": "Due tazze da tè alla finestra",
+"vi": "Hai tách trà bên cửa sổ",
+"th": "ถ้วยชาสองใบริมหน้าต่าง",
+"id": "Dua Cangkir Teh di Tepi Jendela",
+"hi": "खिड़की के पास चाय के दो प्याले",
+"ar": "فنجانا شاي بجانب النافذة"
+},
+"v": 1,
+"dur": 206
 }
 ]
