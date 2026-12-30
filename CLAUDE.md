@@ -90,3 +90,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 회사용 열 가지 (2026-12-30 대표 지시)
 100만 원대부터 1,000만 원대까지 한 칸씩인 홈 열 곳(machsound, proofbox, redline, cutplan, waitline, spare, driftwatch, duedate, craftsman, supplyrisk)과 모음 `/pro/` 는 `ops/high10/build.py` 한 곳에서 고친다. 값은 공급가 S 만 고친다. 카드로 받지 않고 견적서와 계약서로 받는다. "세계 최초", "세상에 없는", 고장이나 불량이 나지 않는다는 보장은 적지 않는다. 고친 뒤 `top100/apply.py --only 주소` 를 홈마다 돌린다. 대표 홈은 `/pro/` 하나이고 열 곳은 그 안의 상품 화면이다(2026-12-30 대표 승인): 광고와 명함에는 `/pro/`, 업종별 제안서에는 상품 화면 주소를 쓴다. 한 상품이 여러 곳에 팔린 뒤에만 따로 독립을 의논한다.
+
+## 현장과 공장 도구 100 (2026-12-30 대표 지시)
+건설 다섯(rcon, coatday, tilejoint, elecwork, pipeway), 제조 다섯(machcut, weldfab, moldshot, platecoat, bendpress) 홈과 무료 앱 100개, 모음 `/trade/` 는 `ops/trade10/` 한 곳에서 고친다. 앱 하나는 업종별 js 의 T(...) 하나다. 순서: `node ops/trade10/fuzz.js`(틀림 0) → `python3 ops/trade10/verify.py`(따로 셈한 답과 모두 같음) → `python3 ops/trade10/build.py` → `top100/apply.py --only /주소/` → `ops/global/appall.py`. 물량만 내는 계산기는 만들지 않고 해도 되는지, 언제까지인지, 어느 쪽이 싼지를 답하는 것만 만든다. 설계, 구조 계산, 법정 검사를 대신한다고 쓰지 않는다. 승계 이음의 PBR 셈은 `ieum/pbr.js`.

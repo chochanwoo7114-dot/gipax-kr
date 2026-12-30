@@ -141,8 +141,19 @@ footer.ft{background:var(--meok);color:#C3CAE0;padding:30px 0 40px;font-size:13.
     <li>2027년 7월 1일 이후 상속분부터 가업상속공제는 20년 이상 경영한 기업만 받고, 한도는 경영 연수 × 20억 원(최대 1,000억 원)입니다.</li>
     <li>사후관리 기간은 경영 기간에 따라 10~20년으로 늘고, 매년 이행 상황을 국세청 누리집에 공시해야 합니다(안 하면 5,000만 원 이하 과태료).</li>
     <li>가업승계 증여특례도 2027년 7월 1일 이후 증여분부터 부모 경영 20년 이상, 사후관리 10년으로 강화됩니다.</li>
+    <li>2028년 1월 1일부터 PBR 0.8배 미만 상장회사의 최대주주 지분은 주가 대신 이익과 순자산으로 평가합니다. <a href="#pbr">바로 아래에서 셈해 보기</a></li>
     <li>2028년부터 2030년까지 임직원·같은 업종 경영인에게 넘기는 제3자 사업승계에 세금 감면이 새로 생깁니다.</li>
   </ul><p class="note" style="margin:8px 0 0">출처: 국회 의결(2026.12.2) 상속세 및 증여세법·조세특례제한법 개정안, 법무법인 태평양 해설(2026.12). 시행령으로 세부 내용이 정해집니다.</p></div>
+<!--pbr--><style>#pbr{background:#fff;border:1px solid var(--line);padding:26px 24px;margin:0 0 44px}#pbr h3{font:400 28px/1.35 "Song Myung",serif;margin:0 0 8px}#pbr h4{font:400 21px "Song Myung",serif;margin:26px 0 6px}#pbr p,#pbr li{line-height:1.75}#pbr ul,#pbr ol{padding-left:22px;margin:6px 0}#pbr .g{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}#pbr form{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;align-content:start}#pbr label{font-weight:700;font-size:16px}#pbr input{display:block;width:100%;box-sizing:border-box;min-height:48px;margin-top:4px;padding:8px 12px;border:1px solid #85857d;font:inherit;background:#fff}#pbro{background:var(--celadon-l);padding:16px 20px}#pbro p{margin:0 0 10px}#pbro b{font-size:21px}#pbro dl{margin:0 0 10px}#pbro dl div{display:flex;justify-content:space-between;gap:14px;border-top:1px solid #9fc9bf;padding:8px 0}#pbro dd{margin:0;font-weight:700;white-space:nowrap}#pbr .src{font-size:15px;color:var(--sub)}@media(max-width:760px){#pbr .g{grid-template-columns:1fr}#pbr{padding:20px 16px}#pbro{margin-top:16px}}@media(max-width:380px){#pbr form{grid-template-columns:1fr}}</style>
+  <div id="pbr"><h3>상장회사 대주주라면, 주가로 증여하는 해는 2027년이 마지막일 수 있습니다</h3>
+  <p>2028년 1월 1일부터 주가가 주당 순자산의 0.8배에 못 미치는(PBR 0.8배 미만) 상장회사의 최대주주 지분은 상속하거나 증여할 때 이익과 순자산으로 값을 매깁니다. 그 값은 순자산의 80%보다 낮아질 수 없습니다. 그래서 주가가 순자산보다 많이 낮은 회사일수록 차이가 큽니다. 비상장 회사는 이 이야기와 상관이 없습니다.</p>
+  <h4>우리 회사는 얼마나 달라질까</h4>
+  <div class="g"><form id="pbrf"><label>주당 순자산(원)<input name="bps" type="number" inputmode="numeric" min="1" value="50000"></label><label>넉 달 평균 주가(원)<input name="px" type="number" inputmode="numeric" min="1" value="20000"></label><label>넘길 주식 수(주)<input name="qty" type="number" inputmode="numeric" min="1" value="100000"></label><label>주당 순손익가치(원)<input name="eps" type="number" inputmode="numeric" placeholder="모르면 빈칸"></label></form><div id="pbro" role="status"></div></div>
+  <p class="src">순손익가치는 최근 3년 이익으로 셈하는 세법의 값입니다. 재무제표의 주당순이익이 아니니 세무사에게 물어 적으세요.</p>
+  <div class="g"><div><h4>주가 그대로 평가받는 두 가지 예외</h4><ul><li><b>순위:</b> 최근 여섯 반기 가운데 세 번 이상, 같은 업종에서 PBR이 위쪽 절반에 든 회사</li><li><b>주주환원:</b> 여섯 반기 모두 아래쪽 25%를 피하고, 기업가치 제고 계획 공시와 배당 확대 같은 요건을 채운 회사</li></ul><p>경영이 어려운 회사도 요건에 따라 빠질 수 있습니다. 자세한 기준은 시행령에서 정해지며 아직 나오지 않았습니다.</p></div>
+  <div><h4>2027년에 챙길 차례</h4><ol><li>여섯 반기의 업종 안 PBR 순위를 표로 만듭니다.</li><li>두 예외 가운데 받을 수 있는 것이 있는지 봅니다.</li><li>가업승계 증여특례 대상인지 먼저 확인합니다. 대상이면 세금이 크게 다릅니다.</li><li>증여 날짜 앞뒤 두 달씩, 넉 달 평균 주가로 셈한다는 점을 넣어 날짜를 잡습니다.</li><li>시행령이 나오면 다시 셈합니다. 요건이 넓어지면 서두를 까닭이 줄어듭니다.</li></ol></div></div>
+  <p>증권사 분석을 보면 PBR 0.8배 미만 660개사 가운데 95개사가 2026년에 이미 124건의 증여를 공시했고, 상반기 46건에서 하반기 78건으로 늘었습니다. 다만 증여 공시가 주가를 올린다는 뜻은 아니며, 이 글은 주식을 사거나 팔라는 권유가 아닙니다.</p>
+  <p class="src">근거: 상속세 및 증여세법 개정(2026년 12월 2일 국회 통과, 2028년 1월 1일 시행). 공시 수: 한화투자증권 리서치센터 보고서(2026년 12월 30일, 언론 보도). 2026년 12월 30일에 확인했습니다. 실제 신고는 세무사와 확인하세요.</p></div><script src="/ieum/pbr.js?v=1" defer></script><!--/pbr-->
   <h3 class="t">승계 문제를 푸는 꿀팁 20가지</h3>
   <div class="tg">
     <div><b><i>01</i>승계는 10년짜리 일입니다</b>2026년 12월 국회 의결로 세제 요건이 경영 기간 20년, 사후관리 최장 20년 단위로 길어졌습니다. 은퇴 직전이 아니라 지금 일정표를 그리세요.</div>
