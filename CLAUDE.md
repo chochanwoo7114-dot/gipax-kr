@@ -105,3 +105,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 생활 판 100 (2026-12-30 대표 지시)
 게임사 100곳의 강점을 옮긴 '오늘의 판'은 열 홈(cashflow, insa, forms, buy, mureum, bizauto.co.kr, money100, phish60, trade, safety)과 모음 `/hanpan/life/` 에 있고 `ops/pan/` 한 곳에서 고친다. 문제는 `pan.txt` 한 줄이 판 하나이고 맞는 답을 첫째 칸에 적는다. 순서: `node ops/pan/test.js`(틀림 0) → `python3 ops/pan/build.py` → `top100/apply.py --only /hanpan/`. 열 홈이나 하루한판을 다시 만든 뒤에도 build.py 를 돌린다. 연속 기록으로 겁주기, 뽑기, 점수 경쟁, 광고, 결제를 넣지 않는다.
+
+## 직원 교육 문제 네 상품 (2026-12-30 대표 승인)
+PAN-1 10,000원, PAN-2 33,000원, PAN-3 330,000원, PAN-4 3,300,000원. 화면과 등록은 `ops/pan/goods.py` 한 곳에서 고친다. 문제 원고와 받는 파일은 저장소에 두지 않는다. PAN-1과 PAN-2는 잠근 파일(pay/dl)이 있어야 올라간다. 법정교육을 대신한다고 쓰지 않는다. 인사도움과 안전도움을 다시 만든 뒤에도 돌린다.
