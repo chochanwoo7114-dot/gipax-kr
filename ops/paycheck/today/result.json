@@ -1,13 +1,38 @@
 {
-"at": "2026-12-30 15:09",
-"live": false,
-"sec": 61,
+"at": "2026-12-30 15:16",
+"live": true,
+"sec": 117,
 "products": 575,
 "n": 100,
-"ok": 90,
+"ok": 98,
 "fail": 0,
-"wait": 10,
-"opened": [],
+"wait": 2,
+"opened": [
+"CARE-MONTH",
+"CARE-GUIDE",
+"CARE-PLAN",
+"DONGHAENG-TENK",
+"DONG-NOTE",
+"DONG-PLAN",
+"DONG-Y1",
+"SAFEHOME-TENK",
+"HOME-REPORT",
+"HOME-PLAN",
+"HOME-Y1",
+"SENIORPRO-TENK",
+"EXP-PROFILE",
+"EXP-BRIEF",
+"EXP-Y1",
+"SENIOR-TENK",
+"SEN-GUIDE",
+"SEN-AFTER",
+"SEN-PLAN",
+"SEN-Y1",
+"ANSIM-TENK",
+"ANSIM-REPORT",
+"ANSIM-PLAN",
+"ANSIM-Y1"
+],
 "items": [
 {
 "n": 1,
@@ -643,57 +668,57 @@
 "n": 91,
 "g": "실제 주소와 토스 결제창",
 "name": "결제 센터가 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 92,
 "g": "실제 주소와 토스 결제창",
 "name": "스토어가 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 93,
 "g": "실제 주소와 토스 결제창",
 "name": "완료 화면이 실제로 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 94,
 "g": "실제 주소와 토스 결제창",
 "name": "실제 상품표가 저장소와 같음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 95,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 프로그램이 받아짐",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 96,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창이 상품마다 열림",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 97,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 금액이 상품 값과 같음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 98,
 "g": "실제 주소와 토스 결제창",
 "name": "시험 결제창이라고 적혀 있음",
-"ok": null,
-"why": "--live 로 돌릴 때만 봄"
+"ok": true,
+"why": ""
 },
 {
 "n": 99,
