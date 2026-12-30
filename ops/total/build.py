@@ -27,7 +27,7 @@ for l in rd(R+'/ops/global/ten.txt').splitlines():
         x=l.split('|');i=len(TN[c]);TN[c].append([x[0],x[1],x[3],GX['n'][c][1][i][2]])
 COM_EN=[('App set, starter','100 free apps and a front page with your name'),('App set, basic','Starter plus 100 shared apps'),('App set, wide','Starter plus 300 shared apps'),('App set, expert','Wide set plus 100 apps for your field'),('App set, complete','Expert set plus 100 local apps, your own website and an AI help desk'),('Local government set','Starter plus 100 council apps'),('Library set','Starter plus 100 library apps'),('University set','Starter plus 100 campus apps'),('Small business set','Starter plus 100 business apps'),('Country set','Starter plus 100 apps for your country')]
 COM=[[GX['c'][i][0],COM_EN[i][0],GX['c'][i][2],GX['c'][i][1].split('. 둘째')[0],COM_EN[i][1]] for i in range(10)]
-DATA=dict(c={**{k:[*v,*HI[k],0,TN.get(k,[])] for k,v in CN.items()},**{k:[v[0],v[1],v[2],'en','Hello from Korea!',1,[]] for k,v in NX.items()}},g=COM,w=dict(o=world.ORDER,l=world.LG,r=REG,p=[MP['pin'][k] for k in world.ORDER]))
+DATA=dict(c={**{k:[*v,*HI[k],0,TN.get(k,[])] for k,v in CN.items()},**{k:[v[0],v[1],v[2],'en','Hello from Korea!',1,[]] for k,v in NX.items()}},g=COM,w=dict(o=world.ORDER,n=world.native(),l=world.LG,r=REG,p=[MP['pin'][k] for k in world.ORDER]))
 KIND=[('파일로 바로',0),('맞춰 드림',1)]
 # 색동: 보기마다 [이름, 영어, 수, 주소]
 sec={}

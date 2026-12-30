@@ -27,3 +27,9 @@ def write():
         if l in T and os.path.exists(O+l+'.mp3'):x['t']=T[l]
         json.dump(x,open(O+l+'.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     return {l:x['n'] for l,x in D.items()}
+def native():
+    """나라 이름을 그 나라 말로. 손님 기기에 그 말 자료가 없을 때도 나오게 미리 뽑아 native.json 에 둔다(나라를 더하면 지우고 다시)"""
+    import subprocess;f=A+'/native.json'
+    if not os.path.exists(f):
+        t=subprocess.run(['node','-e','const L='+json.dumps(LG)+';const o={};for(const c in L)o[c]=new Intl.DisplayNames([L[c]],{type:"region"}).of(c.toUpperCase());console.log(JSON.stringify(o))'],capture_output=True,text=True,check=True).stdout;open(f,'w',encoding='utf8').write(t)
+    return json.load(open(f,encoding='utf8'))
