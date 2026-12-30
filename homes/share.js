@@ -25,6 +25,11 @@ function pin(){
 }
 addEventListener('beforeinstallprompt',function(e){if(!phone)return;e.preventDefault();ask=e;pin()});
 addEventListener('appinstalled',function(){var o=document.getElementById('pin');if(o)o.remove()});
-function go(){put();pin()}
+/* 첫 화면에 둔 사람이 열면 오늘 할 일 하나를 보인다. 날마다 번갈아 나온다 */
+function today(){
+  var a=((s&&s.dataset.d)||'').split('|').filter(Boolean),f=document.getElementById('fm');if(!on||!a.length||!f||document.getElementById('tdy'))return;
+  var n=new Date(),i=Math.floor((n-n.getTimezoneOffset()*6e4)/864e5)%a.length,p=document.createElement('p');p.id='tdy';p.style.cssText='margin:0 0 16px;padding:14px 18px;border:2px solid currentColor;border-radius:8px;font-weight:700';p.textContent='오늘 할 일: '+a[i];f.insertBefore(p,f.firstChild);
+}
+function go(){put();pin();today()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
