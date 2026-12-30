@@ -14,7 +14,7 @@ for r in('gipax-kr','intelcore-kr','matgimai-com','baroapp-kr','ext','bizauto-co
         for f in fs:
             if not f.endswith('.html'):continue
             p=d+'/'+f;s=open(p,encoding='utf8',errors='surrogateescape',newline='').read()
-            k='id="gcart-js"' in s or 'id="csd-js"' in s or 'id="gbr"' in s or 'ucxbar' in s;q=bool(CM.search(s)) or os.path.relpath(p,H).replace('ext/','') in GP
+            k='id="gcart-js"' in s or 'id="csd-js"' in s or 'id="gbr"' in s or 'ucxbar' in s or 'ucx.js' in s or 'cax.js' in s or 'gip-shared.js' in s or '.fab{position:fixed' in s;q=bool(CM.search(s)) or os.path.relpath(p,H).replace('ext/','') in GP
             if not k and not q:continue
             z=re.sub(r'<script id="gip-dock">.*?</script>\n?|<style id="gip-gap">.*?</style><script id="gip-gapjs">.*?</script>\n?','',s,flags=re.S);i=z.rfind('</body>')
             if i<0:continue
