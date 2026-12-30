@@ -30,7 +30,9 @@ def mine(i):
             b=e+a;m=[p for p in v if b[k][3]<p[3]<b[k+1][3] and p not in b]
             if b[k+1][3]>10*b[k][3] and m:x=min(m,key=lambda p:abs(p[3]-(b[k][3]*b[k+1][3])**.5));b[k+2 if k+2<len(b)-1 else k+1]=x;b.sort(key=lambda p:p[3]);a=[p for p in b if p not in e]
     a=e+[p for p in a if p not in e];return (a+[PD['BIZ-'+k] for k in BR.get(i,'').split() if 'BIZ-'+k not in {p[0] for p in a}])[:10]
+FIN={35:'bohumwhy'};GD=json.loads(rd(G+'/ops/fin10/goods.json'))   # 자기 상품이 없는 금융 홈은 골라 둔 열 가지를 보인다
 def ten(i):
+    if i in FIN:return [[p[0],p[1],p[2],p[3],hn(p[4]),0] for p in sorted((PD[c] for c in GD[FIN[i]]),key=lambda p:p[3])]
     a=mine(i);z=[fill.get(j,[]) for j in near.get(i,[])]+[fill.get(j,[]) for j in range(1,201) if i and j!=i and H[j-1][4]==H[i-1][4]]+[KR]
     seen={p[0] for p in a};names={p[1] for p in a};k=0
     while len(a)<10 and k<12:   # 함께 쓰는 홈에서 하나씩 돌아가며 채운다

@@ -27,7 +27,7 @@ rp("[('trade','현장과 공장 도구 100','계산기 말고<br>결정을 도�
 rp("main,SC(k),[],[('#all'","main,SC(k)+f'<script src=\"https://baroapp.kr/shared/gip-art.js?v=1\" defer></script><script src=\"/trend/art.js?v={V}\" defer></script>',[],[('#all'")
 c=lambda *a:a
 FH=dict(
-bohumwhy=dict(g=0,n='보험금길',e='CLAIM PATH',s='보험금을 못 받았을 때',c=c('#12324a','#1c6a94','#e9f2f7','#f2a65a'),m='<path d="M32 6L8 14v18c0 14 10 22 24 27 14-5 24-13 24-27V14z" fill="#12324a"/><path d="M20 32l9 9 16-18" stroke="#f2a65a" stroke-width="6" fill="none"/>',h='보험료는 또박또박 걷어 가고<br>의사 소견서가 있어도<br>보험금은 안 주는 보험사',q='2025년 한국소비자원 보험 피해구제의 85.8%가 보험금 지급 거절이었습니다. 가장 많은 까닭은 주치의 진단을 인정하지 않은 것이었습니다.',w='줘야 하는 날을 세고, 거절한 까닭을 글로 받고, 다시 심사를 부탁하는 데까지 차례로 돕습니다.',r=['claimask','eldermoney','lawdesk'],p=['PAY','LAW','DOC']),
+bohumwhy=dict(g=0,n='보험금 받아내기',e='CLAIM BACK',s='보험금을 못 받았을 때',c=c('#12324a','#1c6a94','#e9f2f7','#f2a65a'),m='<path d="M32 6L8 14v18c0 14 10 22 24 27 14-5 24-13 24-27V14z" fill="#12324a"/><path d="M20 32l9 9 16-18" stroke="#f2a65a" stroke-width="6" fill="none"/>',h='보험료는 또박또박 걷어 가고<br>의사 소견서가 있어도<br>보험금은 안 주는 보험사',q='2025년 한국소비자원 보험 피해구제의 85.8%가 보험금 지급 거절이었습니다. 가장 많은 까닭은 주치의 진단을 인정하지 않은 것이었습니다.',w='줘야 하는 날을 세고, 거절한 까닭을 글로 받고, 다시 심사를 부탁하는 데까지 차례로 돕습니다.',r=['claimask','eldermoney','lawdesk'],p=['PAY','LAW','DOC']),
 phish60=dict(g=0,n='첫한시간',e='FIRST HOUR',s='사기를 당했을 때',c=c('#4a1016','#b3202e','#fbedee','#ffd166'),m='<circle cx="32" cy="34" r="24" fill="#4a1016"/><path d="M32 18v17l11 7" stroke="#ffd166" stroke-width="6" fill="none"/><path d="M24 4h16" stroke="#4a1016" stroke-width="6"/>',h='먼저 112입니다.<br>그다음을 돕습니다',q='전화로 읽을 말, 서류 낼 날, 갑자기 묶인 내 통장까지. 당황했을 때 차례대로 보세요.',w='2026년 상반기 은행 민원 가운데 보이스피싱이 3,102건으로 한 해 전보다 77.8% 늘었습니다. 피해 신고와 지급정지 해제 부탁이 많았습니다.',r=['tongjang','eldermoney','digital']),
 tongjang=dict(g=0,n='막힌통장',e='ACCOUNT KEY',s='통장이 막히고 꼬였을 때',c=c('#0f3d3a','#14756d','#e8f4f2','#f4b942'),m='<path d="M8 28h48v30H8z" fill="#0f3d3a"/><path d="M18 28v-8a14 14 0 0 1 28 0v8" stroke="#0f3d3a" stroke-width="6" fill="none"/><circle cx="32" cy="42" r="6" fill="#f4b942"/>',h='내 돈인데<br>왜 못 보내죠',q='하루 한도를 풀 서류, 잘못 보낸 돈을 되찾는 창구, 주거래 통장을 바꾸는 날짜표가 있습니다.',w='한도제한계좌와 착오송금은 예금 민원이 한 해 만에 59.3% 늘어난 까닭으로 꼽힙니다.',r=['phish60','hidmoney','autopay']),
 creditup=dict(g=0,n='점수길',e='CREDIT ROUTE',s='대출이 막히고 점수가 낮을 때',c=c('#23264f','#4650a8','#eeeffa','#5ec4a1'),m='<path d="M6 52a26 26 0 0 1 52 0" stroke="#23264f" stroke-width="9" fill="none"/><path d="M32 52l14-20" stroke="#5ec4a1" stroke-width="7"/><circle cx="32" cy="52" r="6" fill="#23264f"/>',h='왜 안 되는지<br>먼저 물어보세요',q='거절한 까닭 묻기, 며칠까지 갚으면 기록이 안 남는지, 금리 낮춰 달라는 글까지 있습니다.',w='점수를 올려 준다며 돈을 달라는 곳은 불법입니다. 여기 있는 일은 모두 혼자 무료로 할 수 있습니다.',r=['refi','debtstop','rate']),
@@ -60,19 +60,20 @@ for a,b in [("현장과 공장 도구 100개가 함께 쓰는 틀","돈 걱정 �
 open(D+'/e.js','w',encoding='utf8').write(e10)
 exec(compile(s,t10,'exec'),dict(globals(),__file__=t10))
 # 모음 화면 로고 옆: 보험 도구 열 가지를 한 줄씩 돌려 보여 준다(2026-12-30 대표 지시). 올려놓거나 멈춤을 누르면 선다
-def roll():
-    f=R+'/money100/index.html';z=open(f,encoding='utf8').read();B=[a for a in json.load(open(R+'/ops/fin10/apps.json',encoding='utf8')) if a[1]=='bohumwhy'];assert len(B)==10
-    li=''.join(f'<li{" hidden" if i else ""}><a href="/{a[1]}/{a[2]}/">{html.escape(a[3])}</a></li>' for i,a in enumerate(B))
+def roll(page,L,name,url,label):
+    f=R+page;z=open(f,encoding='utf8').read();assert len(L)==10
+    li=''.join(f'<li{" hidden" if i else ""}><a href="{u}">{html.escape(t)}</a></li>' for i,(u,t) in enumerate(L))
     js="(function(){var r=document.getElementById('roll'),l=r.querySelectorAll('li'),b=r.querySelector('button'),i=0,s=matchMedia('(prefers-reduced-motion:reduce)').matches,h=0;function lb(){b.textContent=s?'재생':'멈춤';b.setAttribute('aria-pressed',s)}lb();b.onclick=function(){s=!s;lb()};r.onmouseenter=function(){h=1};r.onmouseleave=function(){h=0};r.addEventListener('focusin',function(e){if(e.target!==b)h=1});r.addEventListener('focusout',function(){h=0});setInterval(function(){if(s||h||document.hidden)return;l[i].hidden=true;i=(i+1)%l.length;l[i].hidden=false},2800)})()"
     k=z.index('</a><nav',z.index('<header'))+4
-    z=z[:k]+f'<div class="roll" id="roll" role="group" aria-label="보험 도구 열 가지"><a class="rt" href="/bohumwhy/">보험</a><ul>{li}</ul><button type="button">멈춤</button></div>'+z[k:]
+    z=z[:k]+f'<div class="roll" id="roll" role="group" aria-label="{label}"><a class="rt" href="{url}">{name}</a><ul>{li}</ul><button type="button">멈춤</button></div>'+z[k:]
     z=z.replace('</body>',f'<script>{js}</script></body>',1);open(f,'w',encoding='utf8').write(z)
-import html,json,os;R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));roll()
+import html,json,os;R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+roll('/money100/index.html',[(f'/{a[1]}/{a[2]}/',a[3]) for a in json.load(open(R+'/ops/fin10/apps.json',encoding='utf8')) if a[1]=='bohumwhy'],'보험','/bohumwhy/','보험 도구 열 가지')
 
-# 보험금길: 안 줄 때 대응 열 가지(fight.txt)와 건강보험 열두 가지(nhis.txt). 2026-12-30 대표 지시. 암보험이 필요 없다거나 나라가 병원비를 다 낸다고 쓰지 않는다
+# 보험금 받아내기: 안 줄 때 대응 열 가지(fight.txt)와 건강보험 열두 가지(nhis.txt). 2026-12-30 대표 지시. 암보험이 필요 없다거나 나라가 병원비를 다 낸다고 쓰지 않는다
 def fight():
     E=html.escape;D=R+'/ops/fin10/';rd=lambda n,k:[l.rstrip('\n').split('|') for l in open(D+n,encoding='utf8') if l.strip() and l[0]!='#'];F=rd('fight.txt',5);N=rd('nhis.txt',4);assert len(F)==10 and all(len(x)==5 for x in F) and len(N)==12 and all(len(x)==4 for x in N)
-    f1=''.join(f'<li><h3>{E(t)}</h3><p>{E(p)}</p><p class="fk">{E(k)}</p>'+(f'<a href="{E(u)}">{E(b)}</a>' if b else '')+'</li>' for t,p,k,b,u in F)
+    f1=''.join(f'<li id="f{n}"><h3>{E(t)}</h3><p>{E(p)}</p><p class="fk">{E(k)}</p>'+(f'<a href="{E(u)}">{E(b)}</a>' if b else '')+'</li>' for n,(t,p,k,b,u) in enumerate(F,1))
     f2=''.join(f'<li><h3>{E(t)}</h3><strong>{E(b)}</strong><p>{E(p)}</p><p class="fk">{E(k)}</p></li>' for t,b,p,k in N)
     sec=f'''<section class="tlx" id="fight"><div class="w"><h2>보험금 안 준다고 하면, 이렇게 맞서세요</h2><p>거절 통보가 끝이 아닙니다. 위에서부터 차례로 하시면 됩니다. 금융감독원과 한국소비자원 신청은 무료입니다.</p><ol class="fgt">{f1}</ol><div class="fnt"><h3>끝까지 가되, 이 두 가지는 놓치지 마세요</h3><p><b>3년.</b> 보험금은 보통 3년이 지나면 받을 권리가 사라집니다. 보험사와 말을 주고받는 동안에도 날짜는 흐릅니다. <a href="/bohumwhy/threeyr/">내 청구 끝나는 날 세기</a></p><p><b>합의서의 한 줄.</b> 일부만 주겠다는 합의서에 "앞으로 더 청구하지 않는다"는 말이 있으면 나머지를 받기 어려워집니다. 서명하기 전에 상담을 받으세요.</p></div></div></section><section class="tlx" id="nhis"><div class="w"><h2>암보험을 더 들기 전에, 건강보험부터 챙기세요</h2><p>이미 내고 있는 건강보험에서 받을 수 있는 열두 가지입니다. 모르고 지나가면 받지 못하는 것이 많습니다.</p><ul class="nhs">{f2}</ul><div class="fnt"><h3>그래도 빠지는 돈이 있습니다</h3><p>2024년 암 환자의 전체 병원비 가운데 건강보험이 낸 몫은 75.0%였습니다. 비급여 치료비, 간병비, 쉬는 동안의 생활비는 따로 준비해야 합니다. 암보험이 필요한지는 이 빈자리가 얼마인지 보고 정하세요. 지금 든 보험을 먼저 해지하지는 마세요.</p><p>내가 받을 수 있는지는 국민건강보험공단 1577-1000에서 알려 줍니다.</p></div><p class="sm">2026년 12월 30일 확인. 보건복지부, 국민건강보험공단, 금융감독원, 한국소비자원 안내와 보험사 약관 안내를 바탕으로 썼습니다. 개인 사정에 따라 다를 수 있습니다.</p></div></section>'''
     f=R+'/bohumwhy/index.html';z=open(f,encoding='utf8').read();a='<section class="tlx" id="all">';assert z.count(a)==1;z=z.replace(a,sec+a)
@@ -80,6 +81,9 @@ def fight():
     # 제보하기: tip.html(화면)과 tip.js(글 만들기). 적은 내용은 저장하지도 보내지도 않고 손님 메일로만 나간다
     a='<section class="tlx" id="nhis">';assert z.count(a)==1;z=z.replace(a,open(D+'tip.html',encoding='utf8').read().strip()+a);z=z.replace('</body>','<script>'+open(D+'tip.js',encoding='utf8').read()+'</script></body>',1);open(f,'w',encoding='utf8').write(z)
 import urllib.parse,hashlib,glob;fight()
+# 로고 옆에 대응 열 가지를 돌려 보여 주고, 200개 홈 십자 연동표가 든 안내 데스크를 넣는다(2026-12-30 대표 지시)
+roll('/bohumwhy/index.html',[(f'#f{n}',f'{n}. '+l.split('|')[0]) for n,l in enumerate((l for l in open(R+'/ops/fin10/fight.txt',encoding='utf8') if l.strip() and l[0]!='#'),1)],'대응','#fight','안 줄 때 대응 열 가지')
+DK='<script src="https://baroapp.kr/shared/gip-desk200.js?v=1" defer></script>';f=R+'/bohumwhy/index.html';z=open(f,encoding='utf8').read();z=z if DK in z else z.replace('</body>',DK+'</body>',1);open(f,'w',encoding='utf8').write(z)
 v=hashlib.md5(open(R+'/money100/x.css','rb').read()).hexdigest()[:6]
 for k in list(FH)+['money100']:
     for f in glob.glob(R+f'/{k}/**/index.html',recursive=True):
