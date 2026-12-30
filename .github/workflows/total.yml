@@ -1,7 +1,10 @@
 name: total
-# GIPAX TOTAL 의 숫자와 소셜 현황을 하루 두 번 새로 만든다
+# GIPAX TOTAL 의 숫자와 소셜 현황을 하루 두 번, 그리고 앱, 홈, 상품이 늘어난 때마다 새로 만든다
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['global/all-apps.json', 'holding/d.json', '200/find.json']
   schedule:
     - cron: "17 0,11 * * *"
 permissions:
