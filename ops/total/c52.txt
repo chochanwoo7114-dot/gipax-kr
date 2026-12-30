@@ -1,0 +1,53 @@
+# 100개국 가운데 새로 더한 52곳: 코드|한국어|영어|시간대|경도|위도
+bd|방글라데시|Bangladesh|Asia/Dhaka|90.4|23.8
+np|네팔|Nepal|Asia/Kathmandu|85.3|27.7
+lk|스리랑카|Sri Lanka|Asia/Colombo|79.9|6.9
+pk|파키스탄|Pakistan|Asia/Karachi|73.1|33.7
+mm|미얀마|Myanmar|Asia/Yangon|96.2|18.8
+la|라오스|Laos|Asia/Vientiane|102.6|18
+bn|브루나이|Brunei|Asia/Brunei|114.9|4.9
+kg|키르기스스탄|Kyrgyzstan|Asia/Bishkek|74.6|42.9
+om|오만|Oman|Asia/Muscat|58.4|23.6
+bh|바레인|Bahrain|Asia/Bahrain|50.6|26.2
+jo|요르단|Jordan|Asia/Amman|35.9|31.9
+il|이스라엘|Israel|Asia/Jerusalem|34.8|31.8
+iq|이라크|Iraq|Asia/Baghdad|44.4|33.3
+lb|레바논|Lebanon|Asia/Beirut|35.5|33.9
+ge|조지아|Georgia|Asia/Tbilisi|44.8|41.7
+am|아르메니아|Armenia|Asia/Yerevan|44.5|40.2
+az|아제르바이잔|Azerbaijan|Asia/Baku|49.9|40.4
+ie|아일랜드|Ireland|Europe/Dublin|-6.3|53.3
+be|벨기에|Belgium|Europe/Brussels|4.4|50.8
+at|오스트리아|Austria|Europe/Vienna|16.4|48.2
+dk|덴마크|Denmark|Europe/Copenhagen|12.6|55.7
+fi|핀란드|Finland|Europe/Helsinki|24.9|60.2
+is|아이슬란드|Iceland|Atlantic/Reykjavik|-21.9|64.1
+gr|그리스|Greece|Europe/Athens|23.7|38
+hu|헝가리|Hungary|Europe/Budapest|19|47.5
+ro|루마니아|Romania|Europe/Bucharest|26.1|44.4
+bg|불가리아|Bulgaria|Europe/Sofia|23.3|42.7
+rs|세르비아|Serbia|Europe/Belgrade|20.5|44.8
+hr|크로아티아|Croatia|Europe/Zagreb|16|45.8
+si|슬로베니아|Slovenia|Europe/Ljubljana|14.5|46.1
+sk|슬로바키아|Slovakia|Europe/Bratislava|17.1|48.1
+ua|우크라이나|Ukraine|Europe/Kyiv|30.5|50.5
+lt|리투아니아|Lithuania|Europe/Vilnius|25.3|54.7
+lv|라트비아|Latvia|Europe/Riga|24.1|56.9
+ee|에스토니아|Estonia|Europe/Tallinn|24.8|59.4
+gh|가나|Ghana|Africa/Accra|-0.2|5.6
+tz|탄자니아|Tanzania|Africa/Dar_es_Salaam|39.3|-6.8
+ug|우간다|Uganda|Africa/Kampala|32.6|0.3
+rw|르완다|Rwanda|Africa/Kigali|30.1|-1.9
+et|에티오피아|Ethiopia|Africa/Addis_Ababa|38.7|9
+sn|세네갈|Senegal|Africa/Dakar|-17.4|14.7
+ci|코트디부아르|Ivory Coast|Africa/Abidjan|-4|5.3
+tn|튀니지|Tunisia|Africa/Tunis|10.2|36.8
+dz|알제리|Algeria|Africa/Algiers|3|36.7
+ec|에콰도르|Ecuador|America/Guayaquil|-78.5|-0.2
+uy|우루과이|Uruguay|America/Montevideo|-56.2|-34.9
+py|파라과이|Paraguay|America/Asuncion|-57.6|-25.3
+bo|볼리비아|Bolivia|America/La_Paz|-68.1|-16.5
+cr|코스타리카|Costa Rica|America/Costa_Rica|-84.1|9.9
+pa|파나마|Panama|America/Panama|-79.5|9
+do|도미니카 공화국|Dominican Republic|America/Santo_Domingo|-69.9|18.5
+gt|과테말라|Guatemala|America/Guatemala|-90.5|14.6

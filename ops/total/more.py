@@ -12,13 +12,13 @@ DN=[('24개국 인사','Greetings','#hello'),('세계 지도','World map','#buye
 NX=dict(my=('말레이시아','Malaysia','Asia/Kuala_Lumpur',101.7,3.1),ph=('필리핀','Philippines','Asia/Manila',121,14.6),kh=('캄보디아','Cambodia','Asia/Phnom_Penh',104.9,11.6),mn=('몽골','Mongolia','Asia/Ulaanbaatar',106.9,47.9),kz=('카자흐스탄','Kazakhstan','Asia/Almaty',71.4,51.2),uz=('우즈베키스탄','Uzbekistan','Asia/Tashkent',69.2,41.3),tr=('튀르키예','Türkiye','Europe/Istanbul',32.9,39.9),qa=('카타르','Qatar','Asia/Qatar',51.5,25.3),kw=('쿠웨이트','Kuwait','Asia/Kuwait',48,29.4),eg=('이집트','Egypt','Africa/Cairo',31.2,30),ma=('모로코','Morocco','Africa/Casablanca',-6.8,34),ke=('케냐','Kenya','Africa/Nairobi',36.8,-1.3),ng=('나이지리아','Nigeria','Africa/Lagos',7.5,9.1),nl=('네덜란드','Netherlands','Europe/Amsterdam',4.9,52.4),pl=('폴란드','Poland','Europe/Warsaw',21,52.2),cz=('체코','Czechia','Europe/Prague',14.4,50.1),se=('스웨덴','Sweden','Europe/Stockholm',18.1,59.3),no=('노르웨이','Norway','Europe/Oslo',10.7,59.9),pt=('포르투갈','Portugal','Europe/Lisbon',-9.1,38.7),cl=('칠레','Chile','America/Santiago',-70.7,-33.4),co=('콜롬비아','Colombia','America/Bogota',-74.1,4.7),pe=('페루','Peru','America/Lima',-77,-12),ar=('아르헨티나','Argentina','America/Argentina/Buenos_Aires',-58.4,-34.6),nz=('뉴질랜드','New Zealand','Pacific/Auckland',174.8,-41.3))
 assert len(NX)==24
 LL=dict(kr=(127,37.6),jp=(139.7,35.7),vn=(105.8,21),id=(106.8,-6.2),**{'in':(77.2,28.6)},th=(100.5,13.8),sg=(103.8,1.35),tw=(121.5,25),hk=(114.2,22.3),au=(149.1,-35.3),gb=(-.1,51.5),de=(13.4,52.5),fr=(2.35,48.9),it=(12.5,41.9),es=(-3.7,40.4),ch=(7.4,46.9),ca=(-75.7,45.4),br=(-47.9,-15.8),mx=(-99.1,19.4),ae=(54.4,24.5),sa=(46.7,24.7),za=(28.2,-25.7),us=(-77,38.9),cn=(116.4,39.9))
-def project(pin):
+def project(pin,src=None):
     """이미 찍힌 24곳으로 지도의 비율을 읽어 새 24곳의 자리를 셈한다"""
     k=list(LL);x=np.array([pin[c][0] for c in k]);y=np.array([pin[c][1] for c in k]);lo=np.array([LL[c][0] for c in k]);la=np.array([LL[c][1] for c in k])
     fx=lambda lo,la:np.stack([np.ones_like(lo),lo,lo*la**2],-1);fy=lambda la:np.stack([np.ones_like(la),la,la**3],-1)
     cx=np.linalg.lstsq(fx(lo,la),x,rcond=None)[0];cy=np.linalg.lstsq(fy(la),y,rcond=None)[0]
     e=np.hypot(fx(lo,la)@cx-x,fy(la)@cy-y);assert e.max()<9,dict(zip(k,e.round(1)))
-    return {c:[float(fx(np.array(v[3]*1.),np.array(v[4]*1.))@cx),float(fy(np.array(v[4]*1.))@cy)] for c,v in NX.items()}
+    return {c:[float(fx(np.array(v[3]*1.),np.array(v[4]*1.))@cx),float(fy(np.array(v[4]*1.))@cy)] for c,v in (src or NX).items()}
 EN=[('First of 194 countries in the UN e-government survey','Korea returned to first place in the 2026 survey after 12 years.','UN E-Government Survey 2026'),
 ('First in the OECD Digital Government Index','Korea scored 0.95 in 2025. The member average is 0.70.','OECD Digital Government Index 2025'),
 ('Public data opened wide','0.95 in the OECD open data index, far above the average of 0.53.','OECD OURdata Index 2025'),
