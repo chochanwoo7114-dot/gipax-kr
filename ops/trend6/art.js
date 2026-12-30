@@ -1,0 +1,2 @@
+/* 상품 칸 그림: 지팍스 스토어와 같은 그림(gip-art.js)을 상품 코드로 그린다 */
+addEventListener('load',function(){var n=0,t=setInterval(function(){if(!window.GIPART&&++n<40)return;clearInterval(t);if(!window.GIPART)return;document.querySelectorAll('[data-pimg]').forEach(function(i){var a=i.closest('a'),g=new Image();g.alt='';g.width=g.height=72;g.src=GIPART.src(i.dataset.pimg,a.querySelector('b').textContent,a.querySelector('span span').textContent);i.replaceChildren(g)})},150)});

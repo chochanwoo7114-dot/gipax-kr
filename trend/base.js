@@ -1,0 +1,8 @@
+/* 여섯 홈이 함께 쓰는 것. 적은 내용은 이 기기 밖으로 나가지 않습니다. */
+var $=function(i){return document.getElementById(i)},N=function(v){var n=parseFloat(String(v).replace(/[^0-9.\-]/g,''));return isFinite(n)?n:0},W=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'},H=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})},
+DAY=function(o){var d=new Date();d.setDate(d.getDate()+(o||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},
+KD=function(s){var m=/^(\d+)-(\d+)-(\d+)/.exec(s||'');return m?+m[1]+'년 '+ +m[2]+'월 '+ +m[3]+'일':'(날짜)'},
+LS=function(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return v===undefined?null:false}},
+CP=function(t,s){var o=function(m){s.textContent=m};(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){o('복사했습니다. 붙여 넣으세요.')},function(){var a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();var k=false;try{k=document.execCommand('copy')}catch(e){}a.remove();o(k?'복사했습니다. 붙여 넣으세요.':'글을 길게 눌러 복사하세요.')})},
+SV=function(n,t,m){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m||'text/plain;charset=utf-8'}));a.download=n;document.body.append(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)},
+CSV=function(r){return '\ufeff'+r.map(function(x){return x.map(function(c){c=String(c==null?'':c);if(/^[=+\-@]/.test(c)&&isNaN(+c))c="'"+c;return '"'+c.replace(/"/g,'""')+'"'}).join(',')}).join('\r\n')};

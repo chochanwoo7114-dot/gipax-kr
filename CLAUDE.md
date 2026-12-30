@@ -81,3 +81,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 결제 시험과 종합 점검 (2026-12-30 대표 지시)
 상품이나 결제 화면을 고치면 `python3 ops/paycheck/run.py` 가 틀림 0이어야 올린다(1분). 묶음은 `ops/bigday/build.py` 가 `pay/worker/bundle.js` 를 쓰고, 손님 자료로 만드는 상품은 `ops/made/made.json` 에 받을 자료, 만드는 차례, 드리는 것을 적는다. 새 상품 코드는 `pay/worker/confirm.js` 값 목록에도 넣는다. 매일 아침 종합 점검은 `ops/master/MANUAL.md`.
+
+## 요즘 찾는 열 가지 (2026-12-30 대표 지시)
+새 홈 여섯(livesell, aianswer, collect, luxdeal, protein, handrest)과 모음 `/trend/` 는 `ops/trend6/build.py` 한 곳에서 고친다. 이미 있는 넷(콜데스크, 맡김, 뷰티수출관, 사진 한 장 쇼츠)은 `ops/trend6/link.py` 가 잇고, `ops/h500/build.py` 나 200홈 화면을 다시 만든 뒤에도 돌린다. 상품은 있는 것을 골라 보이고 새로 만들지 않는다. 시세, 진품 여부, 하루 먹을 양, AI 답에 나온다는 약속은 적지 않는다.
