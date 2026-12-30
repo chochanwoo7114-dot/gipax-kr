@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 00:53 UTC",
+ "at": "2026-12-30 02:09 UTC",
  "items": 1331,
  "data": [],
  "homes": [
@@ -22,21 +22,21 @@
    "u": "https://www.gipax.kr/univ/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "중소기업 앱",
    "u": "https://www.gipax.kr/sme/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "GIPAX 24개국",
    "u": "https://www.gipax.kr/global/",
    "js": [],
    "bugs": [],
-   "card": false
+   "card": true
   },
   {
    "n": "첫 월 이용권 3종",
