@@ -14,7 +14,7 @@ for h in H:
     a=[(c,M[c][0].replace('·',', ').replace(' — ',' '),short(M[c][2]),M[c][1],0,'') for c in h['e']]
     for i,(n,w,cs) in enumerate(h['p'],1):
         s=sum(M[c][1] for c in cs);r=10 if len(cs)<3 else 15 if len(cs)<5 else 20;v=s*(100-r)//10000*100;q=f"BIG-{h['s'].upper()}-{i}"
-        a.append((q,n,', '.join(M[c][0].replace('·',', ') for c in cs)+'을 함께 드립니다.',v,s,w));P.append((q,n,v,s,w,cs,h))
+        a.append((q,n,(lambda w:w+('을' if (ord(w.rstrip(')')[-1])-0xac00)%28 else '를'))(', '.join(M[c][0].replace('·',', ') for c in cs))+' 함께 드립니다.',v,s,w));P.append((q,n,v,s,w,cs,h))
     assert len(a)==10 and len({x[0] for x in a})==10,h['s'];PH[h['s']]=a
 assert len(P)==50 and len({p[1] for p in P})==50
 mark=lambda h,x='':f'<svg {x}viewBox="0 0 96 96" role="img" aria-label="{h["n"]}"><rect x="8" y="12" width="80" height="76" rx="6" fill="{h["c"][0]}"/><path d="M8 18a6 6 0 0 1 6-6h68a6 6 0 0 1 6 6v8H8z" fill="{h["c"][2]}"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">{h["g"]}</g></svg>'

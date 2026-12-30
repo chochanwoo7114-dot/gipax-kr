@@ -39,7 +39,7 @@ for j,(r,c) in enumerate(zip(rows,C)):
     else: d['i']=c[2].split(';')
     lst.append([no,r['n'],th[0],K[k]])
     pv=''.join(f'<li>{E(x if isinstance(x,str) else ": ".join(x))}</li>' for x in (d.get('i') or d.get('f') or d.get('d')))
-    ds=f'{r["n"]}. {K[k]}로 바로 씁니다. 무료이고 가입하지 않습니다.'
+    ds=f'{r["n"]}. {K[k]}{'로' if (ord(K[k][-1])-0xac00)%28 in(0,8) else '으로'} 바로 씁니다. 무료이고 가입하지 않습니다.'
     same=[ti*10+(j%10+s)%10 for s in(1,2)]
     nxs=''.join(nx(base+x,'같은 주제') for x in same)
     o=R[r['o']] if r.get('o') is not None else None

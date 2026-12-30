@@ -191,7 +191,7 @@
     var s = D.createElement('section'); s.id = 'rpTiers'; s.className = 'band'; s.setAttribute('data-view', 'home'); s.setAttribute('aria-labelledby', 'rpTiersH');
     var t = TIERS.map(function (x) { return '<div class="rp-t"><small>' + esc(x.p) + ' · ' + esc(x.pg) + '</small><b>' + esc(x.n) + '</b><ul>' + x.inc.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul></div>'; }).join('');
     var w = TWELVE.map(function (x, i) { return '<li><b>' + (i + 1) + '. ' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('');
-    s.innerHTML = '<div class="wrap"><h2 id="rpTiersH">가격대별 리포트 — 값마다 담기는 것이 다릅니다</h2><p class="lead">국내외 최고의 컨텐츠와 시스템을 조사하여, 그 기반 위에 삶의 신호 만세력 엔진으로 더 강력하게 새로 설계했습니다. <b>결제창 연결 전까지 모두 무료 공개 중</b>입니다.</p><div class="rp-ts">' + t + '</div>' +
+    s.innerHTML = '<div class="wrap"><h2 id="rpTiersH">가격대별 리포트 — 값마다 담기는 것이 다릅니다</h2><p class="lead">국내외 최고의 콘텐츠와 시스템을 조사하여, 그 기반 위에 삶의 신호 만세력 엔진으로 더 강력하게 새로 설계했습니다. <b>결제창 연결 전까지 모두 무료 공개 중</b>입니다.</p><div class="rp-ts">' + t + '</div>' +
       '<div class="rp-stamp" id="rpStamp"></div><h3 style="margin-top:22px">다시 찾고 싶은 삶의 신호 — 12가지 장치</h3><ol class="rp-12w">' + w + '</ol></div>';
     shop.parentNode.insertBefore(s, shop); stamp(); weekDosa();
   }

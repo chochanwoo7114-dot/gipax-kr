@@ -169,7 +169,7 @@
 
   var stLabel = { live: '오늘 적용', pay: '결제 오픈 후', plan: '준비 중' };
   var h = '';
-  h += '<h2>국내외 최고의 컨텐츠와 시스템을 조사하여 그 기반 위에 더 강력한 삶의 신호를 만들었습니다.</h2>';
+  h += '<h2>국내외 최고의 콘텐츠와 시스템을 조사하여 그 기반 위에 더 강력한 삶의 신호를 만들었습니다.</h2>';
   h += '<p class="lead">국내 운세 앱 10곳과 해외 점성술·상담 플랫폼 10곳의 매출·방문자·디자인·상품·서비스·시스템·노하우를 공개 자료로 조사했습니다. 카드를 누르면 자세한 분석과 삶의 신호에 옮긴 내용이 열립니다.</p>';
   h += '<div class="bx-tabs" role="group" aria-label="지역 선택"><button class="bx-tab" data-f="all" aria-pressed="true">전체 20</button><button class="bx-tab" data-f="KR" aria-pressed="false">국내 10</button><button class="bx-tab" data-f="GL" aria-pressed="false">해외 10</button></div>';
   h += '<div class="bx-grid" id="bxGrid"></div>';
