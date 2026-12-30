@@ -42,8 +42,26 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: 'part${{ matrix.n }}', path: 'gipax-kr/ops/top100/today/part*.json'}
+  box:
+    needs: fill
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {n: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: gipax-kr, fetch-depth: 1, ref: main}
+      - run: for r in baroapp-kr intelcore-kr matgimai-com bizauto-co-kr bojo24 ceo100portal-com gip-reserve gipguard-kr globalinvestpartner-com kidsmoneyai-kr newsengineai-com policyfund-co-kr stockdojo; do git clone -q --depth 1 https://github.com/chochanwoo7114-dot/$r || echo "받지 못함 $r"; done
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null && sudo apt-get install -y -q fonts-noto-cjk >/dev/null
+      - working-directory: gipax-kr
+        run: python3 ops/top100/box.py --part ${{ matrix.n }}/10
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'box${{ matrix.n }}', path: 'gipax-kr/ops/top100/today/boxpart*.json'}
   sum:
-    needs: open
+    needs: [open, box]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -52,7 +70,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: parts, merge-multiple: true}
       - run: |
-          python3 ops/top100/merge.py parts && rm -rf parts
+          python3 ops/top100/boxmerge.py parts; python3 ops/top100/merge.py parts && rm -rf parts
           git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
           git add ops/top100/today; git diff --cached --quiet || git commit -q -m "품질 100 결과 $(TZ=Asia/Seoul date '+%F %H:%M')"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1

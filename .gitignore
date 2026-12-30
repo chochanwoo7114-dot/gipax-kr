@@ -1,3 +1,5 @@
 __pycache__/
 __pycache__/
 ops/top100/today/only.json
+ops/top100/today/boxonly.json
+ops/top100/today/boxpart*.json
