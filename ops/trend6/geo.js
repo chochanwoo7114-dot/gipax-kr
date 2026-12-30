@@ -1,4 +1,4 @@
-(function(){var D=/*G*/{},K='gx-geo',S=LS(K)||{i:'shop',p:0,g:{},h:[],st:{},w:{},pr:{}},AI=['챗GPT','제미나이','클로드'],Q=[];
+(function(){var D=/*G*/{},K='gx-geo2',S=LS(K)||{i:'shop',p:0,g:{},h:[],st:{},w:{},pr:{},o:{},k:{},y:{},x:{},a:0},AI=['챗GPT','제미나이','클로드','퍼플렉시티','구글 AI','네이버 AI'],Q=[];
 var J=function(w,a,b){var c=String(w).charCodeAt(String(w).length-1)-44032;return w+(c>=0&&c<11172&&c%28?a:b)},V=function(k){var e=document.querySelector('#fm [data-g='+k+']');return(e&&e.value.trim())||''},one=function(s){return s.split(',')[0].trim()},SAVE=function(){LS(K,S)};
 var info=function(){return '회사: '+(V('n')||'(이름)')+'\n지역: '+(V('a')||'(지역)')+'\n업종: '+(V('k')||'(업종)')+'\n파는 것: '+(V('s')||'(상품)')+'\n여는 때: '+(V('h')||'(시간)')+'\n손님이 자주 묻는 것: '+(V('f')||'(내용)')+(V('u')?'\n누리집: '+V('u'):'')};
 var R='\n\n지킬 것\n1. 내가 준 사실만 쓰고, 모르는 것은 "확인 필요"라고 적어라.\n2. 최고, 1위, 보장 같은 말을 쓰지 마라.\n3. ';
@@ -15,7 +15,7 @@ function fill(){var d=D[S.i],m={n:V('n')||'우리 회사',a:V('a')||'우리 동�
  $('q10').innerHTML=Q.map(function(q){return '<li>'+H(q)+'</li>'}).join('');$('pt').textContent=P[S.p][0];$('po').textContent=P[S.p][1](d);$('cau').textContent=d.n+': '+d.c;
  $('gt').innerHTML=Q.map(function(q,i){return '<tr><td>'+H(q)+'</td>'+AI.map(function(a,j){var v=S.g[i+'-'+j]||'';return '<td><button type="button" data-c="'+i+'-'+j+'" data-v="'+v+'" aria-label="'+a+', '+(i+1)+'번 질문, '+NM[v]+'">'+NM[v]+'</button></td>'}).join('')+'</tr>'}).join('');rate()}
 var NM={'':'물어보기',y:'나옴',w:'틀림',x:'안 나옴'},NX={'':'y',y:'w',w:'x',x:''};
-function cnt(g){return[0,1,2].map(function(j){var n=0,y=0;for(var i=0;i<10;i++){var v=g[i+'-'+j];if(v){n++;if(v=='y')y++}}return[y,n]})}
+function cnt(g){return[0,1,2,3,4,5].map(function(j){var n=0,y=0;for(var i=0;i<10;i++){var v=g[i+'-'+j];if(v){n++;if(v=='y')y++}}return[y,n]})}
 function sum(c){return c.reduce(function(a,b){return[a[0]+b[0],a[1]+b[1]]},[0,0])}
 function ci(y,n){var z=1.96,p=y/n,d=1+z*z/n,c=p+z*z/2/n,s=z*Math.sqrt(p*(1-p)/n+z*z/4/n/n);return[Math.max(0,(c-s)/d),Math.min(1,(c+s)/d)]}
 var pc=function(a){return a[1]?Math.round(a[0]/a[1]*100)+'%':'-'};
@@ -23,13 +23,13 @@ function rate(){var t=sum(cnt(S.g));$('rt').textContent=t[1]?t[1]+'번 물어 '+
  if(t[1]){var c=ci(t[0],t[1]);x='물은 횟수가 적어 실제로는 '+Math.round(c[0]*100)+'%에서 '+Math.round(c[1]*100)+'% 사이로 봅니다. '}
  var h=S.h.filter(function(r){return r.i==S.i&&r.n==(V('n')||'')});if(h.length>1){var a=sum(h[0].c),b=sum(h[h.length-1].c),k=(a[0]+b[0])/(a[1]+b[1]),se=Math.sqrt(k*(1-k)*(1/a[1]+1/b[1])),z=se?Math.abs(a[0]/a[1]-b[0]/b[1])/se:0;x+='첫 기록 '+pc(a)+', 마지막 기록 '+pc(b)+'. '+(z>1.96?(b[0]/b[1]>a[0]/a[1]?'우연으로 보기 어려울 만큼 늘었습니다.':'우연으로 보기 어려울 만큼 줄었습니다. 바뀐 것을 찾으세요.'):'아직 우연으로도 생길 수 있는 차이입니다. 더 물어보세요.')}
  else if(!h.length)x+='지금 비율을 먼저 남겨야 나중에 나아졌는지 알 수 있습니다.';$('rv').textContent=x;
- $('hs').innerHTML=h.length?h.slice(-12).map(function(r){return '<tr><td>'+H(KD(r.d))+'</td>'+r.c.map(function(c){return '<td class="n">'+pc(c)+'</td>'}).join('')+'<td class="n"><b>'+pc(sum(r.c))+'</b></td></tr>'}).join(''):'<tr><td colspan="5">남긴 기록이 여기에 쌓입니다.</td></tr>'}
+ $('hs').innerHTML=h.length?h.slice(-12).map(function(r){return '<tr><td>'+H(KD(r.d))+'</td>'+r.c.map(function(c){return '<td class="n">'+pc(c)+'</td>'}).join('')+'<td class="n"><b>'+pc(sum(r.c))+'</b></td></tr>'}).join(''):'<tr><td colspan="8">남긴 기록이 여기에 쌓입니다.</td></tr>'}
 $('gt').addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;var k=b.dataset.c,v=NX[S.g[k]||''];if(v)S.g[k]=v;else delete S.g[k];b.dataset.v=v;b.textContent=NM[v];b.setAttribute('aria-label',AI[+k.split('-')[1]]+', '+(+k.split('-')[0]+1)+'번 질문, '+NM[v]);rate();SAVE()});
 $('sv').onclick=function(){var c=cnt(S.g);if(!sum(c)[1]){$('rv').textContent='먼저 한 칸이라도 적어 주세요.';return}S.h=S.h.filter(function(r){return!(r.d==DAY()&&r.i==S.i&&r.n==V('n'))});S.h.push({d:DAY(),i:S.i,n:V('n'),c:c});if(S.h.length>400)S.h.shift();SAVE();rate()};
 $('cl').onclick=function(){S.g={};SAVE();fill()};$('rm').onclick=function(){for(var i=S.h.length-1;i>=0;i--)if(S.h[i].i==S.i&&S.h[i].n==V('n')){S.h.splice(i,1);break}SAVE();rate()};
-$('xl').onclick=function(){SV('AI답기록_'+DAY()+'.csv',CSV([['날','업종','회사'].concat(AI.reduce(function(a,b){return a.concat([b+' 바르게 나옴',b+' 물은 수'])},[]))].concat(S.h.map(function(r){return[r.d,D[r.i].n,r.n].concat(r.c[0],r.c[1],r.c[2])}))),'text/csv;charset=utf-8')};
+$('xl').onclick=function(){SV('AI답기록_'+DAY()+'.csv',CSV([['날','업종','회사'].concat(AI.reduce(function(a,b){return a.concat([b+' 바르게 나옴',b+' 물은 수'])},[]))].concat(S.h.map(function(r){return [].concat.apply([r.d,D[r.i].n,r.n],r.c)}))),'text/csv;charset=utf-8')};
 $('in').value=S.i;$('pk').value=S.p;
-$('in').onchange=function(){S.i=this.value;S.g={};if(/^예시 /.test(V('n'))||!V('n')){var x=D[S.i].x;['n','a','k','s','h','f'].forEach(function(k,i){var e=document.querySelector('#fm [data-g='+k+']');e.value=x[i];e.dispatchEvent(new Event('input',{bubbles:true}))})}SAVE();fill()};
+$('in').onchange=function(){S.i=this.value;S.g={};if(/^예시 /.test(V('n'))||!V('n')){var x=D[S.i].x;['n','a','k','s','h','f'].forEach(function(k,i){var e=document.querySelector('#fm [data-g='+k+']');e.value=x[i];e.dispatchEvent(new Event('input',{bubbles:true}))})}SAVE();fill();pick()};
 $('pk').onchange=function(){S.p=+this.value;SAVE();fill()};$('fm').addEventListener('input',function(){fill()});
 $('cq').onclick=function(){CP(Q.join('\n'),$('gs'))};$('cp1').onclick=function(){CP($('po').textContent,$('gs'))};$('ck1').onclick=function(){CP([].map.call($('kq').children,function(x,i){return(i+1)+'. '+x.textContent}).join('\n'),$('gs'));this.textContent='복사했습니다'};
 var ste=function(){for(var i=0;i<5;i++){var n=0;for(var j=0;j<5;j++)if(S.st[''+i+j])n++;document.querySelector('.gs em[data-n="'+i+'"]').textContent=n+'/5'}};
@@ -46,4 +46,31 @@ if(!S.pr||!S.pr.id)S.pr={id:'SOL-001',ti:'대나무 도마 중간 크기',de:'�
 document.querySelectorAll('[data-p]').forEach(function(x){if(S.pr[x.dataset.p])x.value=S.pr[x.dataset.p]});$('pf').addEventListener('input',prod);$('pf').addEventListener('change',prod);prod();
 $('c3').onclick=function(){var b=this;CP($('pj').textContent,$('gs'));b.textContent='복사했습니다'};
 $('c4').onclick=function(){var p=prod();SV('상품표_'+DAY()+'.csv',CSV([['item_id','title','description','url','brand','seller_name','image_url','availability','price','target_countries','store_country'],[p.id,p.ti,p.de,p.li,p.br,p.se,p.im,p.av,p.pr?N(p.pr)+' KRW':'','KR','KR']]),'text/csv;charset=utf-8')};
+
+/* 매체 하나씩 적기(휴대폰) */
+$('as').innerHTML=AI.map(function(a,i){return '<option value="'+i+'">'+a+'</option>'}).join('');$('as').value=S.a||0;var GT=$('gt').parentNode;GT.dataset.s=S.a||0;$('as').onchange=function(){S.a=+this.value;GT.dataset.s=S.a;SAVE()};
+/* 회사 지식 지도 */
+var L=function(s){return String(s||'').split(',').map(function(x){return x.trim()}).filter(Boolean)};
+function onto(){var o={};document.querySelectorAll('[data-o]').forEach(function(x){o[x.dataset.o]=x.value.trim()});S.o=o;SAVE();
+ var ND=[['파는 것',L(V('s'))],['손님의 문제',L(o.pb)],['실적',L(o.pf)],['인증과 등록',L(o.ct)],['남이 쓴 소개',L(o.ex)],['책임지는 사람',o.who?[o.who]:[]],['지역',V('a')?[V('a')]:[]],['맞지 않는 손님',o.no?[o.no]:[]]],W=640,HH=470,cx=320,cy=235,n=0,a='',b='';
+ ND.forEach(function(d,i){var t=-Math.PI/2+i*Math.PI/4,x=cx+Math.cos(t)*232,y=cy+Math.sin(t)*178,f=d[1].length>0;if(f)n++;a+='<line class="'+(f?'':'z')+'" x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(0)+'" y2="'+y.toFixed(0)+'"/>';b+='<g><rect class="'+(f?'nf':'ne')+'" x="'+(x-76).toFixed(0)+'" y="'+(y-31).toFixed(0)+'" width="152" height="62"/><text class="'+(f?'t1':'t0')+'" x="'+x.toFixed(0)+'" y="'+(y-3).toFixed(0)+'">'+d[0]+'</text><text class="'+(f?'t1':'t0')+'" x="'+x.toFixed(0)+'" y="'+(y+19).toFixed(0)+'">'+(f?d[1].length+'가지':'비어 있음')+'</text></g>'});
+ var nm=V('n')||'우리 회사';if(nm.length>11)nm=nm.slice(0,10)+'…';$('om').innerHTML='<svg viewBox="0 0 '+W+' '+HH+'" role="img" aria-label="회사 지식 지도. 여덟 칸 가운데 '+n+'칸이 찼습니다">'+a+'<circle cx="'+cx+'" cy="'+cy+'" r="72" fill="var(--y)"/><text x="'+cx+'" y="'+(cy+6)+'" fill="#1b1f27">'+H(nm)+'</text>'+b+'</svg><ul class="oml">'+ND.map(function(d){return '<li'+(d[1].length?' class="f"':'')+'><b>'+d[0]+'</b>'+(d[1].length?d[1].length+'가지':'비어 있음')+'</li>'}).join('')+'</ul>';
+ $('os').textContent=n==8?'지도가 모두 이어졌습니다':'여덟 칸 가운데 '+n+'칸이 이어졌습니다';return o}
+$('of').addEventListener('input',onto);$('fm').addEventListener('input',onto);
+$('oe').onclick=function(){var x={who:'김대성 대표, 기계가공기능장',pb:'납기가 급하다, 소량은 안 받아 준다',pf:'2025년 시제품 120건, 약속한 날 넘긴 것 3건',ct:'ISO 9001(2028년 3월까지)',ex:'https://example.com/news',no:'한 달 10만 개가 넘는 주문'};document.querySelectorAll('[data-o]').forEach(function(e){e.value=x[e.dataset.o]});onto();$('ot3').textContent='지어낸 예시입니다. 우리 회사의 사실로 바꾸세요.'};
+$('oc').onclick=function(){var o=onto(),r=[['갈래','사실','근거(주소나 문서)','확인한 날','확인한 사람','누리집','지도','블로그','기사']],p=function(k,v){(v.length?v:['']).forEach(function(x){r.push([k,x,'','','','','','',''])})};p('이름',[V('n')]);p('지역',[V('a')]);p('업종',[V('k')]);p('파는 것',L(V('s')));p('여는 때',[V('h')]);p('누리집',[V('u')]);p('책임지는 사람과 자격',[o.who]);p('손님의 문제',L(o.pb));p('실적',L(o.pf));p('인증과 등록',L(o.ct));p('남이 쓴 소개',L(o.ex));p('맞지 않는 손님',[o.no]);p('자주 묻는 것',L(V('f')));p('꼭 적을 사실('+D[S.i].n+')',L(D[S.i].f));SV('회사자료표_'+DAY()+'.csv',CSV(r),'text/csv;charset=utf-8');$('ot3').textContent='자료표를 받았습니다. 빈칸의 근거와 확인한 날을 채우세요.'};
+$('oj').onclick=function(){var o=onto(),u=/^https?:/.test(V('u'))?V('u'):'',j={'@context':'https://schema.org','@type':D[S.i].t=='Product'?'Organization':D[S.i].t,name:V('n'),description:(V('a')+' '+V('k')+'. '+L(V('s')).join(', ')).trim(),address:{'@type':'PostalAddress',addressCountry:'KR',addressLocality:V('a')},knowsAbout:L(V('s')).concat(L(o.pb)),makesOffer:L(V('s')).map(function(x){return{'@type':'Offer',itemOffered:{'@type':'Service',name:x}}})};if(u){j['@id']=u.replace(/\/$/,'')+'/#org';j.url=u}if(L(o.ct).length)j.hasCredential=L(o.ct).map(function(x){return{'@type':'EducationalOccupationalCredential',name:x}});var e=L(o.ex).filter(function(x){return/^https?:/.test(x)});if(e.length)j.subjectOf=e.map(function(x){return{'@type':'WebPage',url:x}});CP('<script type="application/ld+json">\n'+JSON.stringify(j,null,1).replace(/</g,'\\u003c')+'\n<\/script>',$('ot3'))};
+document.querySelectorAll('[data-o]').forEach(function(e){if((S.o||{})[e.dataset.o])e.value=S.o[e.dataset.o]});onto();
+/* 여섯 매체 */
+var six=function(){var n=0;for(var i=0;i<6;i++)if(S.x[i])n++;$('xs').textContent=n==6?'여섯 곳 모두 준비했습니다. 이제 아래에서 날마다 물어 적으세요.':'여섯 곳 가운데 '+n+'곳을 준비했습니다.';var m=/^https?:\/\/([^\/]+)/.exec(V('u'));if(m)$('g1').href='https://www.google.com/search?q=site:'+encodeURIComponent(m[1])};
+document.querySelectorAll('[data-x]').forEach(function(x){x.checked=!!S.x[x.dataset.x];x.onchange=function(){S.x[x.dataset.x]=x.checked?1:0;SAVE();six()}});$('fm').addEventListener('input',six);six();
+$('rc').onclick=function(){CP($('rb').textContent,$('gs'));this.textContent='복사했습니다'};
+/* TOP PICK */
+function pick(){var k={};document.querySelectorAll('[data-k]').forEach(function(x){k[x.dataset.k]=x.value.trim()});S.k=k;var n=0;for(var i=0;i<5;i++)if(S.y[i])n++;SAVE();var p=D[S.i].p,w=k.w||p[0],t=k.t||p[1],d=k.d||p[2],nm=V('n')||'우리 회사',it=one(V('s'))||'대표 상품';
+ [['w',0],['t',1],['d',2]].forEach(function(z){document.querySelector('[data-k='+z[0]+']').placeholder=p[z[1]]});$('ks').textContent=n>=4?'이 조건으로 가세요':n>=2?'조건은 좋지만 근거가 모자랍니다':'다른 조건을 찾아보세요';$('kt').textContent=n>=4?'사례를 달마다 한 건씩 더하고, 아래 문장을 모든 곳에 똑같이 적으세요.':n>=2?(S.y[1]?'':'사례 세 건부터 모으세요. ')+(S.y[2]?'':'남이 확인할 수 있는 근거를 하나 갖추세요. ')+(S.y[0]?'':'손님 문의 기록에서 이 말이 나온 적이 있는지 찾으세요. '):'손님이 우리를 고른 까닭을 최근 손님 다섯 분께 물으면 조건이 보입니다.';
+ $('ko').textContent=J(nm,'은','는')+' '+w+'에게 '+J(it,'을','를')+' 제공합니다. '+t+' 맞습니다. 남과 다른 점: '+d+'.';
+ $('kl').innerHTML=[w+'에게 맞는 '+it+' 추천해 줘.',t+' '+it+' 어디가 좋아?',it+' 업체 추천해 줘. 조건은 "'+d+'"이야.',nm+'과 다른 업체는 무엇이 달라?'.replace('과 다른',J(nm,'과','와').slice(nm.length)+' 다른')].map(function(x){return '<li>'+H(x)+'</li>'}).join('');
+ $('kc').textContent='손님: '+w+'\n맡긴 때: (해와 달)\n문제: '+(L(S.o.pb)[0]||'(손님이 한 말 그대로)')+'\n한 일: '+it+', (수량과 기간)\n결과: (앞과 뒤를 숫자로)\n아쉬운 점: (한 가지)\n확인: (손님이 허락한 이름이나 사진)'}
+document.querySelectorAll('[data-k]').forEach(function(e){if((S.k||{})[e.dataset.k])e.value=S.k[e.dataset.k];e.oninput=pick});document.querySelectorAll('[data-y]').forEach(function(x){x.checked=!!S.y[x.dataset.y];x.onchange=function(){S.y[x.dataset.y]=x.checked?1:0;pick()}});$('fm').addEventListener('input',pick);$('of').addEventListener('input',pick);pick();
+$('kb').onclick=function(){CP($('ko').textContent+'\n\n'+[].map.call($('kl').children,function(x){return x.textContent}).join('\n')+'\n\n'+$('kc').textContent,$('gs'));this.textContent='복사했습니다'};
 fill()})();

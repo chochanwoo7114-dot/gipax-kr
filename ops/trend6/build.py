@@ -4,7 +4,7 @@
 상품은 새로 만들지 않고 이미 파는 것을 값 순서로 열 가지 보인다(200/find.json). 이름과 값이 바뀌면 다시 돌린다."""
 import os,re,html,json,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='2';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='3';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 fb=re.search(r'<nav class="fb.*?</nav>',rd(R+'/minwon/index.html'),re.S)[0]
 PR={p[0]:p for p in json.loads(rd(R+'/200/find.json'))['p']}
 M=lambda b:f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">{b}</svg>'
@@ -20,9 +20,9 @@ T['livesell']=dict(n='라이브 방송표',e='LIVE SELL DESK',s='라이브 판�
  st=[('방송 하루 전','상품 상자를 순서대로 줄 세우고, 배송비와 교환 방법을 상품 설명에 적습니다.'),('방송 30분 전','소리와 불빛을 시험하고 남은 수를 다시 셉니다. 화면에 적은 값과 같은지 봅니다.'),('방송 끝난 뒤','답하지 못한 질문에 글로 답하고, 많이 나온 질문은 다음 방송 앞에 넣습니다.')],
  q2=[('얼마나 길게 해야 하나요?','정해진 답은 없습니다. 처음에는 상품 두세 가지로 짧게 하고, 어느 상품에서 사람이 남아 있었는지 적어 다음 순서를 바꾸세요.'),('"오늘만 이 값"이라고 말해도 되나요?','내일도 같은 값이면 하지 마세요. 남은 수와 할인 기간은 사실대로 말해야 합니다. 광고 문구 점검소에서 위험한 말을 미리 찾아보세요.'),('어디에서 방송하나요?','쓰시는 쇼핑몰이나 동영상 서비스의 판매 방송 기능을 쓰면 됩니다. 이 홈은 방송을 내보내지 않고 준비와 시간 재기를 돕습니다.')],
  g='ADPROOF-1 MAILORDER-4 MAILORDER-7 WITHDRAW-6 ADPROOF-2 CF-Y1 SHT-1 CF-SHORTS SK-LIST SHT-V',nr=[('광고 문구 점검소','방송에서 하면 안 되는 말','/adproof/'),('사진 한 장 쇼츠','방송을 알릴 짧은 영상','/adfilm/shorts/'),('남는장사','값을 얼마로 할지','/margin/'),('반품·환불 기한 계산','돌려 달라고 할 때','/withdraw/'),('재고현금','안 팔린 물건 정리','/stock/')])
-T['aianswer']=dict(n='AI 답에 우리 가게',e='FOUND BY AI',s='AI가 추천하는 회사가 되는 순서',c=('#0d3b3e','#0f6f6a','#e8f4f1','#ffd166'),
+T['aianswer']=dict(n='AI 답에 우리 가게',e='GIPAX AI MARKETING',s='AI가 추천하는 회사가 되는 순서',c=('#0d3b3e','#0f6f6a','#e8f4f1','#ffd166'),
  m=M('<path d="M6 10h52v34H34L20 57V44H6z" fill="#0d3b3e"/><path d="M20 27l8 8 16-17" stroke="#ffd166" stroke-width="6" fill="none"/>'),
- h='"추천해 줘"라고 물으면<br>우리 회사가 나올까요',q='손님이 할 만한 질문 다섯 가지를 만들어 드립니다. 쓰시는 AI에 물어보고 답을 고르면, 무엇을 고칠지와 올릴 글이 나옵니다.',
+ h='"추천해 줘"라고 물으면<br>우리 회사가 나올까요',q='웹 검색, 구글 검색을 지나 이제 AI에게 물어보고 고릅니다. GIPAX AI MARKETING이 회사 자료 정리부터 구글 등록, 여섯 매체 확인까지 여러분의 기업을 도와드립니다.',
  D='챗GPT, 제미나이, 클로드에게 업체를 추천해 달라고 했을 때 우리 회사가 나오는지 재고, 화장품, 안과, 제조업 등 열 업종의 질문과 지시문, 상품표를 무료로 만듭니다.',
  b=f'''<div class="pan"><div><h2>우리 가게</h2><form id="fm" onsubmit="return false">{I('가게나 회사 이름','n',x='maxlength="40"')}<div class="g2">{I('동네','a',x='maxlength="40"')}{I('업종','k',x='maxlength="30"')}</div>{I('메뉴나 하는 일(쉼표로 나누기)','s',x='maxlength="120"')}{I('여는 시간과 쉬는 날','h',x='maxlength="80"')}{I('손님이 자주 묻는 것(쉼표로 나누기)','f',x='maxlength="160"')}{I('누리집 주소(있으면)','u','url','placeholder="https://"')}</form><h2 style="margin-top:36px">다섯 가지를 물어보세요</h2><p class="sm">챗GPT, 제미나이, 클로드, 퍼플렉시티 가운데 쓰시는 것에 붙여 넣으세요.</p><ul class="qs" id="ql"></ul></div><div class="ot"><p class="big" id="sc" aria-live="polite"></p><h3 style="margin-top:22px">지금 할 일</h3><ul id="do" style="list-style:disc;padding-left:1.2em;margin-top:8px"></ul><h3 style="margin-top:28px">누리집과 블로그에 올릴 글</h3><output id="t1"></output><p class="ac"><button type="button" class="b" id="c1">글 복사하기</button><button type="button" class="b o" id="pr">인쇄하기</button></p><h3 style="margin-top:28px">누리집을 만든 분께 줄 검색용 정보</h3><p class="sm">누리집 첫 화면의 head 안에 붙여 넣는 글입니다.</p><output id="t2" style="font-size:15px"></output><p class="ac"><button type="button" class="b o" id="c2">검색용 정보 복사하기</button></p><p id="cs" role="status" class="sm"></p><p class="sm">AI의 답은 물을 때마다 달라질 수 있습니다. 이 글을 올린다고 반드시 나오는 것은 아닙니다. {SAFE}</p></div></div>''',
  st=[('한곳에 바르게','누리집, 지도, 블로그의 이름, 주소, 시간이 서로 다르면 AI도 틀리게 답합니다. 먼저 똑같이 맞춥니다.'),('질문과 답으로','손님이 묻는 말 그대로 제목을 달고 바로 밑에 짧게 답합니다. 그림 속 글자는 읽지 못할 수 있으니 글로도 적습니다.'),('바뀌면 다시','메뉴와 시간이 바뀐 날 글도 고치고 고친 날을 적습니다. 2주쯤 지나 다시 물어봅니다.')],
@@ -86,7 +86,7 @@ for k,x in T.items():
 <section class="gds" id="goods"><div class="w"><h2>더 맡기고 싶을 때</h2><p>위 도구는 계속 무료입니다. 아래는 지팍스에서 파는 것이며 값에 부가세가 들어 있습니다.</p><div class="gd" data-no-art>{gd}</div></div></section>
 <section class="nrs"><div class="w"><h2>이어서 쓰는 홈</h2><div class="nr">{"".join(f'<a href="{u}"><b>{a}</b><span>{b}</span></a>' for a,b,u in x['nr'])}</div><p class="ac"><a class="b o" href="/trend/">요즘 찾는 열 가지 모두 보기</a></p></div></section>
 <section class="fq" id="faq"><div class="w"><h2>자주 묻는 것</h2>{"".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a,b in x['q2'])}</div></section>'''
-    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#find','업종별 질문'),('#day','매일 기록'),('#case','사례'),('#step','다섯 단계'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
+    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#onto','지식 지도'),('#find','업종별 질문'),('#six','여섯 매체'),('#pick','TOP PICK'),('#day','매일 기록'),('#case','사례'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
     s=rd(f'{d}/{k}.js')
     if gx:s+='\n'+rd(d+'/geo.js').replace('/*G*/{}',J(geo.data()))
     if k=='handrest':
