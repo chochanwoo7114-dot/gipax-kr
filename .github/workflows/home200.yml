@@ -32,4 +32,4 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add ops/home200/today ops/cart100/today pay/cart-ok.js
           git diff --cached --quiet || git commit -q -m "국내 홈 검증 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase -q -X theirs && git push -q && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*8)); done; exit 1
