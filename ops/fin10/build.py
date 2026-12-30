@@ -68,3 +68,18 @@ def roll():
     z=z[:k]+f'<div class="roll" id="roll" role="group" aria-label="보험 도구 열 가지"><a class="rt" href="/bohumwhy/">보험</a><ul>{li}</ul><button type="button">멈춤</button></div>'+z[k:]
     z=z.replace('</body>',f'<script>{js}</script></body>',1);open(f,'w',encoding='utf8').write(z)
 import html,json,os;R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));roll()
+
+# 보험금길: 안 줄 때 대응 열 가지(fight.txt)와 건강보험 열두 가지(nhis.txt). 2026-12-30 대표 지시. 암보험이 필요 없다거나 나라가 병원비를 다 낸다고 쓰지 않는다
+def fight():
+    E=html.escape;D=R+'/ops/fin10/';rd=lambda n,k:[l.rstrip('\n').split('|') for l in open(D+n,encoding='utf8') if l.strip() and l[0]!='#'];F=rd('fight.txt',5);N=rd('nhis.txt',4);assert len(F)==10 and all(len(x)==5 for x in F) and len(N)==12 and all(len(x)==4 for x in N)
+    mail='mailto:news@dailypress.co.kr?subject='+urllib.parse.quote('[제보] 보험금 지급 거절')+'&body='+urllib.parse.quote('1. 보험회사와 상품 이름:\n2. 청구한 날과 거절 통보를 받은 날:\n3. 청구한 돈과 받은 돈:\n4. 보험회사가 말한 이유:\n5. 가지고 있는 서류:\n6. 연락받을 전화번호:\n7. 이름 공개 여부(공개, 익명):\n\n주민등록번호와 계좌번호는 적지 마세요.')
+    f1=''.join(f'<li><h3>{E(t)}</h3><p>{E(p)}</p><p class="fk">{E(k)}</p>'+(f'<a href="{mail if u=="MAIL" else E(u)}">{E(b)}</a>' if b else '')+'</li>' for t,p,k,b,u in F)
+    f2=''.join(f'<li><h3>{E(t)}</h3><strong>{E(b)}</strong><p>{E(p)}</p><p class="fk">{E(k)}</p></li>' for t,b,p,k in N)
+    sec=f'''<section class="tlx" id="fight"><div class="w"><h2>안 준다고 하면, 이렇게 맞서세요</h2><p>거절 통보가 끝이 아닙니다. 위에서부터 차례로 하시면 됩니다. 금융감독원과 한국소비자원 신청은 무료입니다.</p><ol class="fgt">{f1}</ol><div class="fnt"><h3>끝까지 가되, 이 두 가지는 놓치지 마세요</h3><p><b>3년.</b> 보험금은 보통 3년이 지나면 받을 권리가 사라집니다. 보험사와 말을 주고받는 동안에도 날짜는 흐릅니다. <a href="/bohumwhy/threeyr/">내 청구 끝나는 날 세기</a></p><p><b>합의서의 한 줄.</b> 일부만 주겠다는 합의서에 "앞으로 더 청구하지 않는다"는 말이 있으면 나머지를 받기 어려워집니다. 서명하기 전에 상담을 받으세요.</p></div></div></section><section class="tlx" id="nhis"><div class="w"><h2>암보험을 더 들기 전에, 건강보험부터 챙기세요</h2><p>이미 내고 있는 건강보험에서 받을 수 있는 열두 가지입니다. 모르고 지나가면 받지 못하는 것이 많습니다.</p><ul class="nhs">{f2}</ul><div class="fnt"><h3>그래도 빠지는 돈이 있습니다</h3><p>2024년 암 환자의 전체 병원비 가운데 건강보험이 낸 몫은 75.0%였습니다. 비급여 치료비, 간병비, 쉬는 동안의 생활비는 따로 준비해야 합니다. 암보험이 필요한지는 이 빈자리가 얼마인지 보고 정하세요. 지금 든 보험을 먼저 해지하지는 마세요.</p><p>내가 받을 수 있는지는 국민건강보험공단 1577-1000에서 알려 줍니다.</p></div><p class="sm">2026년 12월 30일 확인. 보건복지부, 국민건강보험공단, 금융감독원, 한국소비자원 안내와 보험사 약관 안내를 바탕으로 썼습니다. 개인 사정에 따라 다를 수 있습니다.</p></div></section>'''
+    f=R+'/bohumwhy/index.html';z=open(f,encoding='utf8').read();a='<section class="tlx" id="all">';assert z.count(a)==1;z=z.replace(a,sec+a)
+    a='<nav aria-label="주요 메뉴">';assert z.count(a)==1;z=z.replace(a,a+'<a href="#fight">안 줄 때</a><a href="#nhis">건강보험</a>');open(f,'w',encoding='utf8').write(z)
+import urllib.parse,hashlib,glob;fight()
+v=hashlib.md5(open(R+'/money100/x.css','rb').read()).hexdigest()[:6]
+for k in list(FH)+['money100']:
+    for f in glob.glob(R+f'/{k}/**/index.html',recursive=True):
+        z=open(f,encoding='utf8').read();z=z.replace('/money100/x.css?v=1"',f'/money100/x.css?v={v}"');open(f,'w',encoding='utf8').write(z)
