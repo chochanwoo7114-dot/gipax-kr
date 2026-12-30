@@ -84,3 +84,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 요즘 찾는 열 가지 (2026-12-30 대표 지시)
 새 홈 여섯(livesell, aianswer, collect, luxdeal, protein, handrest)과 모음 `/trend/` 는 `ops/trend6/build.py` 한 곳에서 고친다. 이미 있는 넷(콜데스크, 맡김, 뷰티수출관, 사진 한 장 쇼츠)은 `ops/trend6/link.py` 가 잇고, `ops/h500/build.py` 나 200홈 화면을 다시 만든 뒤에도 돌린다. 상품은 있는 것을 골라 보이고 새로 만들지 않는다. 시세, 진품 여부, 하루 먹을 양, AI 답에 나온다는 약속은 적지 않는다.
+
+## 작은 추모식 (2026-12-30 대표 지시)
+마무리 준비 창구(/ending/)의 추모식 순서표와 '내 장례에 대한 뜻'은 `ops/memorial/build.py` 와 `ending/memorial.js` 에서 고친다. 관련 홈의 길도 같은 프로그램이 넣는다. 신문 기사 글은 옮기지 않고 출처만 밝힌다. 이름과 명단은 저장하지 않는다.
