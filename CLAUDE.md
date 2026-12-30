@@ -93,3 +93,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 현장과 공장 도구 100 (2026-12-30 대표 지시)
 건설 다섯(rcon, coatday, tilejoint, elecwork, pipeway), 제조 다섯(machcut, weldfab, moldshot, platecoat, bendpress) 홈과 무료 앱 100개, 모음 `/trade/` 는 `ops/trade10/` 한 곳에서 고친다. 앱 하나는 업종별 js 의 T(...) 하나다. 순서: `node ops/trade10/fuzz.js`(틀림 0) → `python3 ops/trade10/verify.py`(따로 셈한 답과 모두 같음) → `python3 ops/trade10/build.py` → `top100/apply.py --only /주소/` → `ops/global/appall.py`. 물량만 내는 계산기는 만들지 않고 해도 되는지, 언제까지인지, 어느 쪽이 싼지를 답하는 것만 만든다. 설계, 구조 계산, 법정 검사를 대신한다고 쓰지 않는다. 승계 이음의 PBR 셈은 `ieum/pbr.js`.
+
+## 하루한판 게임 홈 (2026-12-30 대표 지시)
+게임 열 개와 게임 전용 홈 `/hanpan/` 은 `ops/hanpan/` 한 곳에서 고친다. 순서: `node ops/hanpan/test.js`(틀림 0) → `python3 ops/hanpan/build.py` → `top100/apply.py --only /hanpan/`. 다른 회사의 게임 이름, 캐릭터, 그림, 음악, 화면을 옮기지 않는다. 확률 뽑기, 결제, 광고, 돈 걸기, 빠지면 사라지는 기록을 넣지 않는다. 자모 맞춤의 낱말과 풀이는 `words.txt`. 돈 공부 게임은 핀게임(fingame.kr)이 맡고 여기에는 만들지 않는다.
