@@ -14,5 +14,10 @@ else:
         if now - datetime.datetime.strptime(d['at'], '%Y-%m-%d %H:%M').replace(tzinfo=KST) > datetime.timedelta(hours=20): raise SystemExit('검사 결과가 오래되어 사인하지 않음')
         r['ok'] = sorted(good)
     print(f"상품 {len(d['items'])}개, 100가지 통과 {len(good)}개, 판매 OK {len(r['ok'])}개, 새로 연 것 {len(set(r['ok']) - old)}개, 멈춘 것 {sorted(old - set(r['ok']))[:20]}")
+# 작은 앱 이용권(학생, 중소기업, 생활 안내, 국민 불편, AI 키트): 상품이 수천 개라 하나씩 사인하지 않고, 결제 전 과정 시험(ops/paycheck/homes.py)이 하나도 틀리지 않았을 때 한꺼번에 연다
+if m in ('ok', 'hold'):
+    try: h = json.load(open('ops/paycheck/today/homes.json')); fresh = now - datetime.datetime.strptime(h['at'], '%Y-%m-%d %H:%M').replace(tzinfo=KST) < datetime.timedelta(hours=36); fine = fresh and not h['bad']
+    except Exception: fine = False
+    r['pass'] = bool(fine and (r.get('pass') or m == 'ok' and r['ok'])); print('작은 앱 이용권:', '팔 수 있음' if r['pass'] else '닫힘')
 r['at'] = now.strftime('%Y-%m-%d %H:%M'); t = json.dumps(r, ensure_ascii=False)
 open(J, 'w').write(t + '\n'); open('pay/release.js', 'w').write('window.GIPAX_OK=' + t + ';\n')

@@ -174,7 +174,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 <script src="products.js?v=1229u"></script>
 <script src="https://baroapp.kr/shared/gip-art.js?v=1"></script>
 <script src="release.js"></script>
-<script src="gpx-home.js?v=1226c"></script>
+<script src="gpx-home.js?v=1230a"></script>
 <script src="gpx-dl.js"></script>
 <script src="coupon-rule.js?v=1"></script>
 <script src="gpx-coupon.js?v=1229a"></script>
@@ -186,7 +186,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   var won = function(n){ return n.toLocaleString('ko-KR') + '원'; };
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   var ready = !!(P.clientKey && window.TossPayments);
-  var OK = window.GIPAX_OK || {}, sold = function(id){ return ready && [].concat(OK.ok || [], OK.trial || []).indexOf(id) >= 0; };   // 출고 검사를 통과한 상품만 판매
+  var OK = window.GIPAX_OK || {}, sold = function(id){ return ready && ([].concat(OK.ok || [], OK.trial || []).indexOf(id) >= 0 || (OK.pass === true && !!GPXHOME.item(id))); };   // 출고 검사를 통과한 상품만 판매
   var byId = {};
   var html = '';
   var ON = P.online ? P.online.concat(P.clientKey ? P.afterOpen || [] : []) : null, hidden = {};

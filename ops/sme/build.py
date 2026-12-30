@@ -69,7 +69,7 @@ for idx,a in enumerate(ALL.values()):
 <section class="np"><div class="w"><h2>이어서 하면 좋은 일</h2><ul class="go2">{nxt}</ul></div></section>
 <section class="tint np"><div class="w tw2"><div><h2>회사 전체가 함께 쓰려면</h2><p>우리 회사 시작 묶음은 직원 5명까지 1년에 99,000원(부가세 별도)입니다. 결제 준비 중이라 지금은 그냥 쓰시면 됩니다.</p><div id="pb"></div><div class="bs"><a class="ln" href="/sme/price/">상품 다섯 가지</a></div></div><div><h2>알아 두세요</h2><ul>{nt}</ul></div></div></section>
 <section class="np"><div class="w"><h2>기록장</h2><form id="rf"><div><label for="r1">남길 말</label><input id="r1" maxlength="160"></div><button class="bt" type="submit">적기</button></form><ul id="rl"></ul><p id="rn">날짜와 함께 한 줄씩 적어 두세요.</p><h2 style="margin-top:34px">{nm} 앱 더 보기</h2><ul class="chips">{''.join(f'<li><a href="/sme/{x["id"]}/">{E(x["n"])}</a></li>' for x in sh)}<li><a href="{back}">{lab}</a></li></ul></div></section></main>{FOOT}
-<script src="/sme/c.js{V}"></script><script src="/city/docx.js{CV}"></script><script src="a.js{V}"></script><script src="/sme/app.js{V}"></script><script src="/pay/gpx-home.js?v=1225b"></script><script src="/sme/pass.js{V}"></script></body></html>''')
+<script src="/sme/c.js{V}"></script><script src="/city/docx.js{CV}"></script><script src="a.js{V}"></script><script src="/sme/app.js{V}"></script><script src="/pay/gpx-home.js?v=1230a"></script><script src="/sme/pass.js{V}"></script></body></html>''')
 CID={a['id']:a for a in C}
 for x in IND:
     for i in x['a']: assert i in CID,i

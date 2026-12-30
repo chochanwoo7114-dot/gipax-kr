@@ -49,12 +49,13 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js?v=1229a"></script>
 <script src="gpx-member.js"></script>
-<script src="gpx-home.js?v=1226c"></script>
+<script src="gpx-home.js?v=1230a"></script>
+<script src="gpx-where.js?v=2"></script>
 <script src="gpx-global.js"></script>
 <script>
 (async function(){
   var q = new URLSearchParams(location.search), P = window.GIPAX_PAY;
-  var paymentKey = q.get('paymentKey'), orderId = q.get('orderId') || '', amount = Number(q.get('amount'));
+  var paidOk = false, paymentKey = q.get('paymentKey'), orderId = q.get('orderId') || '', amount = Number(q.get('amount'));
   var o = {}; try { o = JSON.parse(sessionStorage.getItem('gpx_order') || '{}'); if (o.orderId !== orderId) { var o2 = JSON.parse(sessionStorage.getItem('gpx_done') || '{}'); if (o2.orderId === orderId) o = o2; } } catch (x) {}
   var NM = {}; P.groups.forEach(function(g){ g.items.forEach(function(x){ NM[x.id] = x; }); }); if (o.orderId !== orderId) { var oi = NM[(/^GPX-([A-Z0-9-]+)-[a-z0-9]{10,}$/.exec(orderId) || [])[1]]; o = oi ? { name: oi.name, id: oi.id } : {}; }   // 카드 앱에서 다른 창으로 돌아와도 상품 이름을 보여 준다
   var $ = function(id){ return document.getElementById(id); };
@@ -74,9 +75,13 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
       if (r2.ok) { r = r2; j = j2; again = true; } else return done('wait', '이미 처리한 결제입니다', '결제 상태를 고객센터(02-783-3114)에서 확인해 드립니다. 주문번호 ' + orderId);
     }
     if (r.ok) {
+      paidOk = true;
       done('ok', '결제가 완료되었습니다', j.method === '가상계좌' ? '안내된 가상계좌로 입금하시면 결제가 완료됩니다.' : '감사합니다. 결제가 정상적으로 완료되었습니다.' + (again ? ' 이미 끝난 결제라 다시 청구되지 않았습니다.' : ''));
       $('dv').textContent = o.deliver || '적어 주신 이메일로 상품을 보내 드립니다.';
       if (!again && (j.status === 'DONE' || (!j.status && j.method !== '가상계좌'))) (function send(n){ if (window.gtag) gtag('event', 'purchase', { transaction_id: orderId, value: amount, currency: 'KRW', affiliation: o.from || 'gipax.kr/pay/', items: [{ item_id: o.id || o.name, item_name: o.name, price: amount, quantity: 1, affiliation: o.from || 'gipax.kr/pay/' }] }); else if (n) setTimeout(function(){ send(n - 1); }, 700); })(12);
+      // 장바구니 주문번호에는 상품 이름이 없으므로, 무엇을 샀는지 접수함에 한 번 남겨 담당자가 보낼 것을 안다
+      if (o.items && o.who && !again && o.orderId === orderId) fetch('https://script.google.com/macros/s/AKfycbxnUP6X57M3JTer8jl56So7u6NucBsU-rota2gJB8LC4-Cr-9x_79cWO_TGRRC6S2Kstg/exec', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ _subject: '[GIP 결제 ' + orderId.slice(-18) + '][담당: 상품 주문] ' + o.who[0], '주문번호': orderId, '결제 상태': j.status || '', '이름': o.who[0], '연락처': o.who[1], '기관 이름': o.who[2], '산 상품': o.items.map(function(x){ return (NM[x] ? NM[x].name : GPXWHERE.nm(x)) + ' [' + x + ']'; }).join('\n'), '합계(부가세 포함)': amount.toLocaleString('ko-KR') + '원', '하고 싶은 말': o.who[3], '접수 페이지': 'https://www.gipax.kr/pay/success.html' }) }).catch(function(){});
+      delete o.who;
       try { sessionStorage.removeItem('gpx_order'); if (o.orderId === orderId) sessionStorage.setItem('gpx_done', JSON.stringify(o)); } catch (x) {}   // 새로고침해도 다시 받을 수 있게 남겨 둔다
       if (o.coupon) GPXCOUPON.markUsed(o.coupon);
       var fcn = GIPM.on ? GIPM.coupons(o.full || amount) : 0;
@@ -99,6 +104,16 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
         $('upc').onclick = function(){ try { navigator.clipboard.writeText(up.code); $('upc').textContent = '복사했습니다'; } catch (e) {} };
       }
       var pd = GPXHOME.item(GPXHOME.pid({ o: orderId })), isPass = !!pd;
+      // 장바구니에 든 이용권: 하나씩 이 기기에 남기고 여는 길을 보여 준다
+      var cps = o.items && o.orderId === orderId ? o.items.filter(function(x){ return GPXHOME.item(x); }) : [];
+      if (cps.length && !isPass) {
+        var got = {}; (j.passes || []).forEach(function(p){ got[p.product] = p.until; });
+        cps.slice().reverse().forEach(function(x){ GPXHOME.keep({ k: paymentKey, o: orderId, id: x, items: o.items, until: got[x] || '', at: Date.now() }); });
+        var all = cps.every(function(x){ return got[x]; });
+        $('pst').textContent = all ? '이용권 ' + cps.length + '개가 열렸습니다' : '이용권 ' + cps.length + '개가 입금을 기다리고 있습니다';
+        $('psp').textContent = cps.map(function(x){ return GPXWHERE.nm(x) + (got[x] ? ' ' + got[x] + '까지' : ''); }).join(', ');
+        $('psc').value = GPXHOME.code({ k: paymentKey, o: orderId, items: o.items }); $('psa').href = all && cps.length === 1 ? GPXWHERE(cps[0]) : '/pay/pass/'; $('psa').textContent = all && cps.length === 1 ? '지금 쓰러 가기' : '이용권마다 쓰러 가기'; $('psb').hidden = false;
+      }
       if (isPass) {
         var ps = { k: paymentKey, o: orderId, until: j.pass ? j.pass.until : '', at: Date.now() };
         GPXHOME.keep(ps);
@@ -106,7 +121,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
         $('psp').textContent = j.pass ? '이 기기에서는 바로 열립니다.' : '입금이 끝난 뒤 이용권 확인 화면에서 열 수 있습니다.';
         $('psc').value = GPXHOME.code(ps);
         var hm = /gipax\.kr(\/(teum|relief)\/[a-z0-9-]+\/)/.exec(o.from || '');
-        $('psa').href = !j.pass ? '/pay/pass/' : hm ? hm[1] : pd.r ? '/relief/h-' + pd.h + '/' : pd.h ? '/teum/' + pd.h + '/' : '/teum/';
+        $('psa').href = !j.pass ? '/pay/pass/' : hm ? hm[1] : GPXWHERE(pd.id || GPXHOME.pid({ o: orderId }));
         if (!j.pass) $('psa').textContent = '이용권 확인하러 가기';
         $('psb').hidden = false;
       }
@@ -132,7 +147,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
       }
     } else if (r.status >= 500) done('wait', '결제 결과를 확인하고 있습니다', '결제사와 잠시 연결이 끊겼습니다. 다시 결제하지 마시고 1분 뒤 이 화면을 새로고침해 주세요. 계속되면 고객센터 02-783-3114 로 알려 주세요.');
     else done('bad', '결제가 승인되지 않았습니다', (j.message || '잠시 후 다시 시도해 주세요.') + ' 돈은 빠져나가지 않았습니다.');
-  } catch (x) { done('bad', '연결이 끊겼습니다', '결제 승인 여부를 고객센터에서 확인해 드립니다.'); }
+  } catch (x) { if (paidOk) return done('ok', '결제가 완료되었습니다', '결제는 끝났습니다. 받는 화면을 여는 데 문제가 생겼으니 이 화면을 새로고침해 주세요. 다시 결제하지 마세요. 계속되면 고객센터 02-783-3114 로 주문번호를 알려 주세요.'); done('bad', '연결이 끊겼습니다', '결제 승인 여부를 고객센터에서 확인해 드립니다.'); }
 })();
 </script>
 <script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" defer></script></body>

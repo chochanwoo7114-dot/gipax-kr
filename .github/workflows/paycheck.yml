@@ -7,7 +7,7 @@ on:
     - cron: '11 11 * * *'
   push:
     branches: [main]
-    paths: ['pay/products.js', 'pay/index.html', 'pay/success.html', 'pay/fail.html', 'pay/shop/**', 'pay/gpx-*.js', 'pay/worker/**', 'ops/paycheck/run.py', 'ops/made/made.json']
+    paths: ['pay/products.js', 'pay/index.html', 'pay/success.html', 'pay/fail.html', 'pay/shop/**', 'pay/gpx-*.js', 'pay/worker/**', 'ops/paycheck/run.py', 'ops/paycheck/homes.py', 'global/cart.js', 'ops/made/made.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   pay:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with: {path: gipax-kr, fetch-depth: 1, ref: main}
@@ -30,6 +30,11 @@ jobs:
         working-directory: gipax-kr
         run: |
           python3 ops/paycheck/run.py --live || { sleep 90; git pull -q --rebase || true; python3 ops/paycheck/run.py --live; } || python3 ops/paycheck/pause.py
+      - name: 홈 200곳 상품과 앱을 고르기부터 열기까지
+        if: github.event_name != 'schedule' || github.event.schedule == '11 20 * * *'
+        working-directory: gipax-kr
+        run: |
+          python3 ops/paycheck/homes.py || python3 ops/paycheck/homes.py || python3 ops/paycheck/pause.py
       - name: 결과 저장
         if: always()
         working-directory: gipax-kr

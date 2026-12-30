@@ -138,7 +138,7 @@ def f_():
     for w in(320,390):
         p.set_viewport_size({'width':w,'height':800});p.goto(U+'/global/cart/');p.wait_for_timeout(400);v=over(p)
         if v>0:z.append((w,v))
-    h+=p.evaluate("[...document.querySelectorAll('.rm,.ord .btn,#on,#oe,#oo')].map(e=>[e.id,e.getBoundingClientRect().height]).filter(x=>x[1]<43.5)");l+=p.evaluate(lab);c(F[1],not z,z);c(F[2],not h,h[:4]);c(F[3],not l,l);x.close()
+    h+=p.evaluate("[...document.querySelectorAll('.rm,.ord .btn,#on,#oe,#oo')].filter(e=>!e.hidden).map(e=>[e.id,e.getBoundingClientRect().height]).filter(x=>x[1]<43.5)");l+=p.evaluate(lab);c(F[1],not z,z);c(F[2],not h,h[:4]);c(F[3],not l,l);x.close()
     if not LIVE:return c(F[4],True)
     z=[]
     for u in('global/index.html','global/cart/index.html','global/shop.js','global/cart.js','pay/gpx-global.js'):

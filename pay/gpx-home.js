@@ -72,11 +72,12 @@
   // ── 이 브라우저의 이용권 ── {o 주문번호, k 결제키, until, at 마지막 확인}
   function list() { try { var L = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(L) ? L : []; } catch (e) { return []; } }
   function save(L) { try { localStorage.setItem(KEY, JSON.stringify(L.slice(0, 60))); return true; } catch (e) { return false; } }
-  function pid(x) { var m = /^GPX-([A-Z0-9-]+)-[a-z0-9]{10,}$/.exec(x && x.o || ''); return m ? m[1] : ''; }
-  function keep(x) { return save([x].concat(list().filter(function (y) { return y.o !== x.o; }))); }
+  var CART = /^GPX-CART-[0-9a-f]{24}-[a-z0-9]{10,}$/;   // 장바구니 주문: 이용권마다 id 와 함께 산 상품 목록(items)을 같이 둔다
+  function pid(x) { if (x && x.id && CART.test(x.o || '')) return item(x.id) ? x.id : ''; var m = /^GPX-([A-Z0-9-]+)-[a-z0-9]{10,}$/.exec(x && x.o || ''); return m ? m[1] : ''; }
+  function keep(x) { return save([x].concat(list().filter(function (y) { return y.o !== x.o || (y.id || '') !== (x.id || ''); }))); }
   function drop(o) { save(list().filter(function (y) { return y.o !== o; })); }
-  function code(x) { return x.o + '~' + x.k; }
-  function parse(t) { var m = /^(GPX-[A-Z0-9-]+-[a-z0-9]{10,})~(\S{5,200})$/.exec(String(t).trim()); return m && item(pid({ o: m[1] })) ? { o: m[1], k: m[2], until: '' } : null; }
+  function code(x) { return x.o + '~' + x.k + (x.items ? '~' + x.items.join(',') : ''); }
+  function parse(t) { var c = /^(GPX-CART-[0-9a-f]{24}-[a-z0-9]{10,})~([^\s~]{5,200})~([A-Z0-9,-]{3,900})$/.exec(String(t).trim()); if (c) { var I = c[3].split(','), P = I.filter(item); return P.length ? { o: c[1], k: c[2], items: I, id: P[0], until: '' } : null; } var m = /^(GPX-[A-Z0-9-]+-[a-z0-9]{10,})~(\S{5,200})$/.exec(String(t).trim()); return m && item(pid({ o: m[1] })) ? { o: m[1], k: m[2], until: '' } : null; }
   function today() { return new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10); }
   // 열림 여부: {until} 열림 · {wait} 입금 전이거나 한 달 넘게 확인하지 않아 다시 확인할 것 · null 없음
   function find(r, h, p) {

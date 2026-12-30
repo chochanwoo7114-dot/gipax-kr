@@ -96,3 +96,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 하루한판 게임 홈 (2026-12-30 대표 지시)
 게임 열 개와 게임 전용 홈 `/hanpan/` 은 `ops/hanpan/` 한 곳에서 고친다. 순서: `node ops/hanpan/test.js`(틀림 0) → `python3 ops/hanpan/build.py` → `top100/apply.py --only /hanpan/`. 다른 회사의 게임 이름, 캐릭터, 그림, 음악, 화면을 옮기지 않는다. 확률 뽑기, 결제, 광고, 돈 걸기, 빠지면 사라지는 기록을 넣지 않는다. 자모 맞춤의 낱말과 풀이는 `words.txt`. 돈 공부 게임은 핀게임(fingame.kr)이 맡고 여기에는 만들지 않는다.
+
+## 홈 200곳 상품과 앱 결제 시험 (2026-12-30 대표 지시)
+상품, 장바구니, 이용권, 승인 서버를 고치면 `python3 ops/paycheck/run.py` 와 `python3 ops/paycheck/homes.py`(9분)가 모두 틀림 0이어야 올린다. homes.py 는 홈 200곳의 상품 10개씩과 돈 받는 앱 500개를 고르기, 결제, 받기, 열기까지 눌러 본다. 작은 앱 이용권은 `pay/release.json` 의 pass 로 한꺼번에 열고, sign.py 가 homes.json 이 깨끗할 때만 켠다. 앱 주소나 이름을 바꾸면 `python3 ops/paycheck/where.py`. 견적으로 파는 278개는 만들어 둔 파일이 없으므로 카드로 받지 않는다.
