@@ -44,11 +44,13 @@ TAG=re.compile(r'<script type="application/ld\+json" data-onto>.*?</script>\n?',
 def save(f,o,s):
     if s!=o:open(f,'w',encoding='utf8',newline='').write(s);return 1
     return 0
-def head(s,node):
+def head(s,node,o):
+    """이미 있던 자리에 그대로 둔다. 자리를 옮기면 바뀌지 않은 화면이 바뀐 것처럼 보인다"""
+    if TAG.search(o):return TAG.sub(lambda m:'<script type="application/ld+json" data-onto>'+J({'@context':'https://schema.org','@graph':node})+'</script>\n',o,count=1)
     i=re.search(r'</head>|<body',s,re.I);return s[:i.start()]+'<script type="application/ld+json" data-onto>'+J({'@context':'https://schema.org','@graph':node})+'</script>\n'+s[i.start():] if i else s
-ch=[0,0];linked=0
+HF={file(x['u']) for x in homes};ch=[0,0];linked=0
 for f,L in pages.items():
-    o=open(f,encoding='utf8',errors='strict',newline='').read();s=TAG.sub('',o);lang=(re.search(r'<html[^>]*\blang="([^"]+)"',s) or [0,'ko'])[1];todo=list(L)
+    o=open(f,encoding='utf8',errors='strict',newline='').read();s=o;lang=(re.search(r'<html[^>]*\blang="([^"]+)"',s) or [0,'ko'])[1];todo=list(L)
     def fix(m):
         """이미 있는 앱 표시에는 만든 회사와 속한 홈만 더한다"""
         try:d=json.loads(m[2])
@@ -62,20 +64,21 @@ for f,L in pages.items():
                 for k in('@id','publisher','isPartOf'):
                     if k in b and n.get(k)!=b[k]:n[k]=b[k];hit=1
         return m[1]+json.dumps(d,ensure_ascii=False).replace('</','<\\/')+m[3] if hit else m[0]
-    s=LD.sub(fix,s);todo=[y for y in todo if y['n'] in html.unescape(s)]
-    if todo:s=head(s,[anode(y,lang) for y in todo[:40]])
+    s=LD.sub(lambda m:m[0] if 'data-onto' in m[1] else fix(m),s);todo=[y for y in todo if y['n'] in html.unescape(TAG.sub('',s))]
+    if todo:s=head(s,[anode(y,lang) for y in todo[:40]],s)
+    elif f not in HF:s=TAG.sub('',s)
     ch[0]+=save(f,o,s);linked+=len(L)
 for x in homes:
     f=file(x['u'])
     if not f or '#' in x['u'] or '?' in x['u']:continue
     o=open(f,encoding='utf8',newline='').read()
     m=TAG.search(o);keep=[n for n in(json.loads(m[0][m[0].index('>')+1:m[0].rindex('</script>')])['@graph'] if m else []) if n.get('@type')=='WebApplication'] if f in pages else []
-    s=TAG.sub('',o);txt=html.unescape(s);n={'@type':'Service','@id':hid(x),'name':x['n'],'url':x['u'],'description':x['d'],'serviceType':x['s'],'provider':OP}
+    txt=html.unescape(TAG.sub('',o));n={'@type':'Service','@id':hid(x),'name':x['n'],'url':x['u'],'description':x['d'],'serviceType':x['s'],'provider':OP}
     if x['en']:n['alternateName']=x['en']
     if x['near']:n['isRelatedTo']=[{'@type':'Service','@id':hid(b),'name':b['n'],'url':b['u']} for b in x['near']]
     gd=[p for p in x['goods'] if p[1] in txt][:10]
     if gd:n['offers']=[{'@type':'Offer','name':p[1],'price':str(p[3]),'priceCurrency':'KRW','url':ab(p[5])} for p in gd]
-    s=head(s,[n]+keep);ch[1]+=save(f,o,s)
+    s=head(o,[n]+keep,o);ch[1]+=save(f,o,s)
 bk=[b for b in HD['b'] if b[3]];BS='https://intelcore.kr/books/'
 O=R+'/ontology';os.makedirs(O,exist_ok=True)
 org={'@type':'Organization','@id':W+'/#org','name':'지팍스(GIPAX)','alternateName':['지팍스','GIPAX'],'url':W+'/','logo':W+'/total/ci/logo.png','telephone':'+82-2-783-3114','email':'news@dailypress.co.kr','description':'업무와 생활의 불편을 무료 앱과 서식, 상품으로 푸는 한국 회사. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름이다.','address':{'@type':'PostalAddress','addressCountry':'KR','addressLocality':'서울','streetAddress':'강남구 봉은사로 317, 2층 2426호'},'parentOrganization':{'@id':'https://globalinvestpartner.com/#gip','@type':'Organization','name':'GIP(Global Invest Partner)','url':'https://globalinvestpartner.com/'}}
@@ -105,8 +108,9 @@ body=f'''<header><div class="w"><a href="/total/"><img src="/total/ci/logo-h.svg
 <section id="qa"><h2>묻고 답하기</h2><dl>{"".join(f"<dt>{E(q)}</dt><dd>{E(a)}</dd>" for q,a in QA)}</dl></section>
 <section id="use"><h2>자료 받기와 인용</h2><p>누구나 읽고 인용할 수 있습니다. 인용할 때는 출처를 지팍스(GIPAX) www.gipax.kr/ontology/ 로 적어 주세요. 값은 바뀔 수 있으니 사기 전에 상품 화면을 확인하세요.</p><p class="f"><a href="/ontology/graph.jsonld">회사, 홈, 책</a><a href="/ontology/apps.jsonld">앱</a><a href="/ontology/goods.jsonld">상품</a><a href="/llms.txt">AI 안내문</a></p></section></div></main><footer><div class="w"><p>판매와 운영 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477, 통신판매업 신고번호 제2026-서울강남-07366호. 서울 강남구 봉은사로 317, 2층 2426호. 고객센터 <a href="tel:0227833114">02-783-3114</a>, <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p><p><a href="/total/">GIPAX TOTAL</a>, <a href="/aimarketing/">AI 마케팅</a>, <a href="/goods/">상품 안내</a></p></div></footer>'''
 new=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TT}</title><meta name="description" content="{E(DS)}"><link rel="canonical" href="{W}/ontology/"><link rel="alternate" type="application/ld+json" href="/ontology/graph.jsonld"><meta property="og:type" content="website"><meta property="og:site_name" content="지팍스"><meta property="og:title" content="{TT}"><meta property="og:description" content="{E(DS)}"><meta property="og:url" content="{W}/ontology/"><meta property="og:image" content="{W}/total/og.png?v=2"><meta property="og:locale" content="ko_KR"><meta name="theme-color" content="#0f3151"><link rel="icon" type="image/svg+xml" href="/total/mark.svg"><style>{CSS}</style><script type="application/ld+json">{J(ld)}</script></head><body>{body}</body></html>'''
-cut=lambda s:s[s.find('<main>'):s.find('</footer>')]
-if cut(old)!=cut(new) or '--fresh' in os.sys.argv:open(pg,'w',encoding='utf8').write(new)
+import hashlib
+hx='<!--onto '+hashlib.md5(new.encode()).hexdigest()[:10]+'-->'
+if hx not in old:open(pg,'w',encoding='utf8').write(new.replace('</body>',hx+'</body>'))
 # llms.txt 머리말: 옛 이름과 옛 숫자를 바로잡는다. 아래 목록은 그대로 둔다
 p=R+'/llms.txt';l=open(p,encoding='utf8').read();i=l.index('## 이 도메인의 하위 사이트')
 hd=f'''# 지팍스(GIPAX)
