@@ -1,0 +1,5 @@
+// 모든 도구에 이상한 값을 넣어도 화면이 깨지지 않는지. node ops/fin10/fuzz.js
+require('./e.js');require('./k.js');const fs=require('fs');let bad=0,n=0;
+for(const f of Object.keys(JSON.parse(fs.readFileSync(__dirname+'/goods.json')))){TL.length=0;eval(fs.readFileSync(__dirname+'/'+f+'.js','utf8'));if(TL.length!=10){bad++;console.log(f,TL.length)}for(const t of TL){const d=TU.def(t,'2026-12-30');const go=(y,k)=>{n++;const s=Date.now(),r=TU.run(t,{...d,...y}),h=TU.out(r),ms=Date.now()-s;if(/NaN|undefined|Infinity|null|\[object/.test(h)||ms>700||k&&/셈할 수 없/.test(h)){bad++;if(bad<60)console.log(f,t.id,JSON.stringify(y).slice(0,60),ms+'ms',(h.match(/.{40}(NaN|undefined|Infinity|null|셈할 수 없).{20}/)||[''])[0])}};go({},1);
+for(const x of t.F){const k=x[3]||'n';const V=k=='n'?[0,-5,1e9,1e-6,NaN,1,1e12]:k=='t'?['','가나다','0 0 0','1 1 1\n1 1 1','가 9999999 9999\n'.repeat(5),'-3 -2 -1','20261301 0','<b>x</b> 1 2 3 4']:k=='l'?['','<img src=x>','가'.repeat(80)]:k=='h'?['','00:00','23:59']:k=='d'?['','2020-01-01','2028-02-29','9999-12-31']:k.slice(2).split('|').map(o=>o.split(':')[0]);V.forEach((y,i)=>go({[x[0]]:y},k.startsWith('s:')||k=='l'))}}}
+console.log('case',n,'bad',bad);process.exit(bad?1:0)

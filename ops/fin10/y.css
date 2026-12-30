@@ -1,0 +1,4 @@
+.ltr{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:17px;line-height:1.7;background:#fff;border:1px solid #b9c0ca;padding:16px 18px;margin-top:16px;color:#1b1f27}
+.gds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}.gds a{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #b9c0ca;text-decoration:none;align-items:start}.gds i{display:block;width:72px;height:72px;overflow:hidden}.gds b{display:block;font-size:18px;line-height:1.35}.gds span span{display:block;font-size:15px;line-height:1.5;color:#3d4552;margin-top:3px}.gds strong{display:block;font-size:18px;margin-top:6px}.gds a:hover b{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.gds{grid-template-columns:minmax(0,1fr)}}
+@media print{#goods{display:none!important}.tool .res .ltr{border:0;padding:0}}

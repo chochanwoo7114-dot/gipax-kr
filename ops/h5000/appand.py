@@ -3,7 +3,7 @@
 import math
 _MIN=.22;_ANYU=['/in/once/','/in/scan/','/city/r/call-note/','https://baroapp.kr/apps/priority/','https://baroapp.kr/apps/dday/','https://baroapp.kr/apps/textdiff/','/city/r/benefit-find/']
 _A=json.load(open(G+'global/all-apps.json',encoding='utf-8'))['g'];_G=[g[0] for g in _A]
-_ord=['회사 실무','공장','제조 공장','건설 현장','게임','관공서 업무','대학생','대학 행정','도서관','집안일','새로 만든 앱','생활 안내','불편 해소','집과 이웃','우리 동네','회사와 가게','장사와 일','돈 공부','사진과 영상','AI와 글','생활','회사 AI','기관 거래','외국어']
+_ord=['회사 실무','공장','제조 공장','건설 현장','금융과 돈 걱정','게임','관공서 업무','대학생','대학 행정','도서관','집안일','새로 만든 앱','생활 안내','불편 해소','집과 이웃','우리 동네','회사와 가게','장사와 일','돈 공부','사진과 영상','AI와 글','생활','회사 AI','기관 거래','외국어']
 assert sorted(_ord)==sorted(_G),'앱 분야가 바뀜: appand.py 의 _ord 를 고칠 것'
 AP=[(x[0],x[1],x[2],_G.index(c)) for c in _ord for x in _A[_G.index(c)][2]];AN=len(AP);FO=_G.index('외국어')
 _KN=dict(kr='한국',jp='일본',vn='베트남',id='인도네시아',th='태국',sg='싱가포르',tw='대만',hk='홍콩',au='호주',gb='영국',de='독일',fr='프랑스',it='이탈리아',es='스페인',ch='스위스',ca='캐나다',br='브라질',mx='멕시코',ae='아랍에미리트',sa='사우디아라비아',za='남아공',us='미국',cn='중국',**{'in':'인도'})

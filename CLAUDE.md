@@ -99,3 +99,6 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 
 ## 홈 200곳 상품과 앱 결제 시험 (2026-12-30 대표 지시)
 상품, 장바구니, 이용권, 승인 서버를 고치면 `python3 ops/paycheck/run.py` 와 `python3 ops/paycheck/homes.py`(9분)가 모두 틀림 0이어야 올린다. homes.py 는 홈 200곳의 상품 10개씩과 돈 받는 앱 500개를 고르기, 결제, 받기, 열기까지 눌러 본다. 작은 앱 이용권은 `pay/release.json` 의 pass 로 한꺼번에 열고, sign.py 가 homes.json 이 깨끗할 때만 켠다. 앱 주소나 이름을 바꾸면 `python3 ops/paycheck/where.py`. 견적으로 파는 278개는 만들어 둔 파일이 없으므로 카드로 받지 않는다.
+
+## 돈 걱정 창구 100 (2026-12-30 대표 지시)
+금융 소비자 불편 열 가지 홈(bohumwhy, phish60, tongjang, creditup, debtstop, hidmoney, cardfight, investlog, eldermoney, autopay), 무료 도구 100개, 모음 `/money100/` 는 `ops/fin10/` 한 곳에서 고친다. 순서: `node ops/fin10/fuzz.js`(틀림 0) → `python3 ops/fin10/verify.py`(따로 셈한 답과 모두 같음) → `python3 ops/fin10/build.py` → `top100/apply.py --only /주소/` → `ops/global/appall.py`. 홈마다 거는 상품 열 가지는 있는 상품에서 골라 `goods.json` 에 코드로 적고 새로 만들지 않는다. 기한과 법이 바뀌면 그 도구의 T(...) 하나를 고치고 확인한 날을 바꾼다. 금융상품 추천, 대출 중개, 금리 숫자 저장, 받아 준다는 약속은 적지 않는다.
