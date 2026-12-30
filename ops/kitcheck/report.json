@@ -1,14 +1,22 @@
 {
- "at": "2026-12-30 11:16",
- "products": 575,
- "files": 467,
- "online": 108,
- "ok": 575,
+ "at": "2026-12-30 18:22",
+ "products": 578,
+ "files": 469,
+ "online": 109,
+ "ok": 578,
  "found": 0,
  "fixed": [],
  "left": [],
- "live": true,
+ "live": false,
  "days": [
+  {
+   "at": "2026-12-30 18:22",
+   "ok": 578,
+   "products": 578,
+   "found": 0,
+   "fixed": 0,
+   "left": 0
+  },
   {
    "at": "2026-12-30 11:16",
    "ok": 575,

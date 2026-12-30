@@ -2802,6 +2802,18 @@
    "group": "meditour",
    "bytes": 41126,
    "sha256": "b57b167a558def6fc2a74e3e59862f8187618c5bcc62947e923f3e7d9331f1ec"
+  },
+  "PAN-1": {
+   "name": "새 직원 첫 출근 교육 문제 10개",
+   "group": "insa",
+   "bytes": 84308,
+   "sha256": "d00317b2b3fc43da0b71208dd49fe6a089b3f6bbdcdc7564d83b7d5d54790aa1"
+  },
+  "PAN-2": {
+   "name": "업종별 직원 교육 문제 30개씩 여섯 업종",
+   "group": "insa",
+   "bytes": 343081,
+   "sha256": "bcafe8509346696e017481900b9a14f0248416d95f2773e615d66937c0f073a9"
   }
  }
 }

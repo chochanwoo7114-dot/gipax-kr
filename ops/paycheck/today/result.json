@@ -1,38 +1,13 @@
 {
-"at": "2026-12-30 15:53",
-"live": true,
-"sec": 121,
-"products": 576,
+"at": "2026-12-30 18:24",
+"live": false,
+"sec": 65,
+"products": 578,
 "n": 100,
-"ok": 98,
+"ok": 90,
 "fail": 0,
-"wait": 2,
-"opened": [
-"PF-KIT",
-"PF-Y1",
-"CREATOR-TENK",
-"CR-EDIT",
-"CR-Y1",
-"TEUM-S01-Y",
-"TEUM-S01-M",
-"TEUM-S02-Y",
-"TEUM-S02-M",
-"TEUM-S03-Y",
-"TEUM-S03-M",
-"TEUM-S04-Y",
-"TEUM-S04-M",
-"TEUM-S05-Y",
-"TEUM-S05-M",
-"TEUM-S06-Y",
-"TEUM-S06-M",
-"TEUM-S07-Y",
-"TEUM-S07-M",
-"TEUM-S08-Y",
-"TEUM-S08-M",
-"TEUM-S09-Y",
-"TEUM-S09-M",
-"TEUM-S10-Y"
-],
+"wait": 10,
+"opened": [],
 "items": [
 {
 "n": 1,
@@ -668,57 +643,57 @@
 "n": 91,
 "g": "실제 주소와 토스 결제창",
 "name": "결제 센터가 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 92,
 "g": "실제 주소와 토스 결제창",
 "name": "스토어가 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 93,
 "g": "실제 주소와 토스 결제창",
 "name": "완료 화면이 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 94,
 "g": "실제 주소와 토스 결제창",
 "name": "실제 상품표가 저장소와 같음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 95,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 프로그램이 받아짐",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 96,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창이 상품마다 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 97,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 금액이 상품 값과 같음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 98,
 "g": "실제 주소와 토스 결제창",
 "name": "시험 결제창이라고 적혀 있음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 99,
