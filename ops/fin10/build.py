@@ -59,3 +59,12 @@ for a,b in [("현장과 공장 도구 100개가 함께 쓰는 틀","돈 걱정 �
     assert e10.count(a)==1,a;e10=e10.replace(a,b)
 open(D+'/e.js','w',encoding='utf8').write(e10)
 exec(compile(s,t10,'exec'),dict(globals(),__file__=t10))
+# 모음 화면 로고 옆: 보험 도구 열 가지를 한 줄씩 돌려 보여 준다(2026-12-30 대표 지시). 올려놓거나 멈춤을 누르면 선다
+def roll():
+    f=R+'/money100/index.html';z=open(f,encoding='utf8').read();B=[a for a in json.load(open(R+'/ops/fin10/apps.json',encoding='utf8')) if a[1]=='bohumwhy'];assert len(B)==10
+    li=''.join(f'<li{" hidden" if i else ""}><a href="/{a[1]}/{a[2]}/">{html.escape(a[3])}</a></li>' for i,a in enumerate(B))
+    js="(function(){var r=document.getElementById('roll'),l=r.querySelectorAll('li'),b=r.querySelector('button'),i=0,s=matchMedia('(prefers-reduced-motion:reduce)').matches,h=0;function lb(){b.textContent=s?'재생':'멈춤';b.setAttribute('aria-pressed',s)}lb();b.onclick=function(){s=!s;lb()};r.onmouseenter=function(){h=1};r.onmouseleave=function(){h=0};r.addEventListener('focusin',function(e){if(e.target!==b)h=1});r.addEventListener('focusout',function(){h=0});setInterval(function(){if(s||h||document.hidden)return;l[i].hidden=true;i=(i+1)%l.length;l[i].hidden=false},2800)})()"
+    k=z.index('</a><nav',z.index('<header'))+4
+    z=z[:k]+f'<div class="roll" id="roll" role="group" aria-label="보험 도구 열 가지"><a class="rt" href="/bohumwhy/">보험</a><ul>{li}</ul><button type="button">멈춤</button></div>'+z[k:]
+    z=z.replace('</body>',f'<script>{js}</script></body>',1);open(f,'w',encoding='utf8').write(z)
+import html,json,os;R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))));roll()
