@@ -1,0 +1,31 @@
+name: 온톨로지와 색인 알림
+# 날마다 두 번(10:47, 22:13 KST): 홈, 앱, 상품, 책을 다시 잇고, 바뀐 화면만 빙과 네이버에 알린다. 무료(GitHub Actions, 공개 저장소)
+on:
+  workflow_dispatch:
+    inputs: {hours: {description: 몇 시간 안에 바뀐 화면, default: '26'}}
+  schedule:
+    - cron: '47 1 * * *'
+    - cron: '13 13 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: onto
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - run: git fetch -q --shallow-since="4 days ago" origin main || true
+      - run: python3 ops/onto/build.py && (python3 ops/top100/apply.py --only /ontology/ || true)
+      - name: 올리기
+        run: |
+          git config user.name "gip-onto-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A -- . ':!ops'; git diff --cached --quiet || { git commit -q -m "온톨로지 $(TZ=Asia/Seoul date '+%F %H시')"; for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*8)); done; }
+      - name: 화면이 열릴 때까지 기다린 뒤 알리기
+        run: |
+          sleep 240
+          python3 ops/onto/ping.py ${{ inputs.hours || '26' }}
+          git add ops/onto/today.json; git commit -q -m "색인 알림 기록 $(TZ=Asia/Seoul date '+%F %H시')" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*8)); done
