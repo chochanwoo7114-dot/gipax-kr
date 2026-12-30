@@ -217,7 +217,7 @@ def main():
                 i=re.search(r'\bid="([^"]+)"',mm[1])
                 if not i:s=s[:mm.start()]+'<main id="gip-main"'+mm[1]+'>'+s[mm.end():]
                 s=s[:bi]+f'<a class="gip-skip" href="#{i[1] if i else "gip-main"}">{SKIPT.get(lg,"Skip to content")}</a>'+s[bi:]
-            if 'data-gip-bug="lite"' in s and 'id="gip-top1"' not in s and 'grn-top1' not in s and not re.search(r'data-gip-set="[^"]*(guard|frame)',s) and not (r=='gipax-kr' and re.match(r'/(lifesignal|pay|tower)(/|$)',pth)) and not re.search(r'id="bye"|data-safe|class="ex"|tel:(112|109|1366)"|class="[^"]*\bgrn\b',s):
+            if 'data-gip-bug="lite"' in s and 'id="gip-top1"' not in s and 'grn-top1' not in s and not re.search(r'data-gip-set="[^"]*(guard|frame)',s) and not (r=='gipax-kr' and re.match(r'/(lifesignal|pay|tower|total)(/|$)',pth)) and not re.search(r'id="bye"|data-safe|class="ex"|tel:(112|109|1366)"|class="[^"]*\bgrn\b',s):
                 bi=re.search(r'(?i)<body[^>]*>(\s*<a class="gip-skip".*?</a>)?',s).end();s=s[:bi]+TOP1+s[bi:]
         s=re.sub(r'(?is)(<style(?![^>]*gip-q)[^>]*>)(.*?)(</style>)',lambda k:k[1]+bigger(k[2])+k[3],s)
         s=re.sub(r'(?i)(<p\b[^>]*style="[^"]*font-size:\s*)(1[0-3](?:\.\d+)?)px',lambda k:k[1]+'14px',s)
