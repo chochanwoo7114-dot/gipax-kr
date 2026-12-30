@@ -124,3 +124,8 @@ PAN-1 10,000원, PAN-2 33,000원, PAN-3 330,000원, PAN-4 3,300,000원. 화면�
 ## AI가 추천하는 회사 (2026-12-30 대표 지시)
 AI 답에 우리 가게(`/aianswer/`)의 업종 10가지 질문, 지시문 70가지, 매일 기록, 사례, 다섯 단계, 맡기기 전 열 가지, 상품표(AI 결제 준비)는 `ops/trend6/geo.py`(글)와 `geo.js`(기능)에서 고치고 `ops/trend6/build.py` → `top100/apply.py --only /aianswer/` 를 돌린다. 업종을 더할 때는 IND 에 한 줄 더하고 광고 규정을 함께 적는다. AI 답에 반드시 나온다고 쓰지 않는다. 사례는 원문 링크와 누가 밝힌 값인지를 함께 적고, 다른 대행사 이름은 화면에 쓰지 않는다. 우리를 1위로 적은 추천 글을 뿌리지 않는다. AI 결제 소식은 달마다 다시 확인한다.
 회사 이름은 AI가 읽는 정보에서 늘 같아야 한다: `python3 ops/geo/org.py`(지팍스(GIPAX), 국회일보사, GIP(Global Invest Partner)). 날마다 `top100.yml` 이 돌린다.
+
+## GIPAX AI MARKETING과 상품 안내 (2026-12-30 대표 지시)
+맡기려는 회사를 위한 홈 `/aimarketing/` 는 `ops/trend6/aim.py`(글)와 `aimarketing.js` 에서 고치고 `ops/trend6/build.py` 로 만든다. 무료 도구는 `/aianswer/` 가 맡는다. 차례는 온톨로지, 기업 데이터 수집, 정보 집합, 구글 노출, 여섯 AI 매체, TOP PICK 이다.
+상품을 AI와 검색이 읽게 하는 `/goods/`(묶음마다 화면 하나)는 `ops/goods/build.py` 가 상품표에서 만든다. 상품이나 값을 바꾸면 반드시 다시 돌리고 `top100/apply.py --only /goods/`, `ops/geo/org.py` 까지 돌린다.
+구글이 새 화면을 읽는 속도가 느리므로(2026-12-30 등록 594, 대기 1,328) 비슷한 화면을 한꺼번에 많이 늘리지 않는다. 먼저 읽힐 화면은 `sitemap-first.xml` 에 넣는다.

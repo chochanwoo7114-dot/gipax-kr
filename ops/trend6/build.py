@@ -3,8 +3,9 @@
 쓰는 법: python3 ops/trend6/build.py [--og]  그다음 ops/top100/apply.py --only 주소, ops/h500/build.py, ops/h500/link.py
 상품은 새로 만들지 않고 이미 파는 것을 값 순서로 열 가지 보인다(200/find.json). 이름과 값이 바뀌면 다시 돌린다."""
 import os,re,html,json,sys
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo
-d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='3';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import geo,aim
+d=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(d+'/../..');E=html.escape;V='4';rd=lambda p:open(p,encoding='utf8').read();J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+AIM='aimarketing'
 fb=re.search(r'<nav class="fb.*?</nav>',rd(R+'/minwon/index.html'),re.S)[0]
 PR={p[0]:p for p in json.loads(rd(R+'/200/find.json'))['p']}
 M=lambda b:f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">{b}</svg>'
@@ -27,7 +28,7 @@ T['aianswer']=dict(n='AI 답에 우리 가게',e='GIPAX AI MARKETING',s='AI가 �
  b=f'''<div class="pan"><div><h2>우리 가게</h2><form id="fm" onsubmit="return false">{I('가게나 회사 이름','n',x='maxlength="40"')}<div class="g2">{I('동네','a',x='maxlength="40"')}{I('업종','k',x='maxlength="30"')}</div>{I('메뉴나 하는 일(쉼표로 나누기)','s',x='maxlength="120"')}{I('여는 시간과 쉬는 날','h',x='maxlength="80"')}{I('손님이 자주 묻는 것(쉼표로 나누기)','f',x='maxlength="160"')}{I('누리집 주소(있으면)','u','url','placeholder="https://"')}</form><h2 style="margin-top:36px">다섯 가지를 물어보세요</h2><p class="sm">챗GPT, 제미나이, 클로드, 퍼플렉시티 가운데 쓰시는 것에 붙여 넣으세요.</p><ul class="qs" id="ql"></ul></div><div class="ot"><p class="big" id="sc" aria-live="polite"></p><h3 style="margin-top:22px">지금 할 일</h3><ul id="do" style="list-style:disc;padding-left:1.2em;margin-top:8px"></ul><h3 style="margin-top:28px">누리집과 블로그에 올릴 글</h3><output id="t1"></output><p class="ac"><button type="button" class="b" id="c1">글 복사하기</button><button type="button" class="b o" id="pr">인쇄하기</button></p><h3 style="margin-top:28px">누리집을 만든 분께 줄 검색용 정보</h3><p class="sm">누리집 첫 화면의 head 안에 붙여 넣는 글입니다.</p><output id="t2" style="font-size:15px"></output><p class="ac"><button type="button" class="b o" id="c2">검색용 정보 복사하기</button></p><p id="cs" role="status" class="sm"></p><p class="sm">AI의 답은 물을 때마다 달라질 수 있습니다. 이 글을 올린다고 반드시 나오는 것은 아닙니다. {SAFE}</p></div></div>''',
  st=[('한곳에 바르게','누리집, 지도, 블로그의 이름, 주소, 시간이 서로 다르면 AI도 틀리게 답합니다. 먼저 똑같이 맞춥니다.'),('질문과 답으로','손님이 묻는 말 그대로 제목을 달고 바로 밑에 짧게 답합니다. 그림 속 글자는 읽지 못할 수 있으니 글로도 적습니다.'),('바뀌면 다시','메뉴와 시간이 바뀐 날 글도 고치고 고친 날을 적습니다. 2주쯤 지나 다시 물어봅니다.')],
  q2=[('돈을 내면 AI 답에 넣어 주나요?','아닙니다. 지팍스는 AI 답에 나오게 해 준다고 약속하지 않습니다. 손님과 AI가 읽기 쉬운 바른 정보를 만드는 일을 돕습니다.'),('누리집이 없어요.','지도 앱의 가게 정보와 블로그부터 채우세요. 위 글을 그대로 올릴 수 있습니다. 누리집이 필요하면 AI 웹스튜디오를 보세요.'),('구글에도 도움이 되나요?','네. 구글은 AI 답도 원래 검색과 같은 바탕에서 고른다고 안내합니다. AI만을 위한 특별한 파일은 구글 검색에 필요 없다고 했으니, 그런 파일만 만들어 준다는 곳은 조심하세요.'),('얼마나 지나야 바뀌나요?','정해진 기간은 없습니다. 돕는 회사들은 석 달 안팎을 말하지만 스스로 밝힌 값입니다. 첫 비율을 남기고 주마다 견주세요.'),('AI가 틀린 말을 해요.','답 밑에 적힌 출처를 눌러 옛 정보가 있는 곳을 고치세요. 출처가 없으면 그 AI의 의견 보내기로 틀린 점을 알릴 수 있습니다.')],
- g='CONTENT-TENK RV-PROFILE WEB-Y1 REVIEW-TENK ADPROOF-1 CC-PROMPT WEB-CARE RV-AUDIT CF-MONTH WEB-SITE',nr=[('AI 웹스튜디오','누리집 만들기','/webstudio/'),('평판도움','지도와 리뷰 정리','/review/'),('콘텐츠방앗간','한 달 글과 영상','/content'),('한 장 회사 소개서','회사를 한 장으로','/onepage/'),('GIP 콜데스크','전화까지 AI가 받기','/calldesk/')])
+ g='CONTENT-TENK RV-PROFILE WEB-Y1 REVIEW-TENK ADPROOF-1 CC-PROMPT WEB-CARE RV-AUDIT CF-MONTH WEB-SITE',nr=[('GIPAX AI 마케팅','여섯 걸음을 함께하기','/aimarketing/'),('AI 웹스튜디오','누리집 만들기','/webstudio/'),('평판도움','지도와 리뷰 정리','/review/'),('콘텐츠방앗간','한 달 글과 영상','/content'),('한 장 회사 소개서','회사를 한 장으로','/onepage/')])
 T['collect']=dict(n='수집품 장부',e='COLLECTION BOOK',s='모은 것의 사진, 값, 둔 곳',c=('#23305e','#3a4fa3','#eef0f9','#f2b84b'),
  m=M('<path d="M8 8h22v22H8zM34 8h22v22H34zM8 34h22v22H8z" fill="#23305e"/><path d="M34 34h22v22H34z" fill="#f2b84b"/><path d="M39 45l5 5 8-10" stroke="#23305e" stroke-width="4" fill="none"/>'),
  h='무엇을 얼마에 샀는지<br>잊기 전에 적어 두세요',q='카드, 피규어, 음반, 우표. 사진 한 장과 산 값만 넣으면 장부가 됩니다. 팔 때도, 가족에게 남길 때도 이 한 장이면 됩니다.',
@@ -61,6 +62,7 @@ T['handrest']=dict(n='손쉼',e='HANDS ON, PHONE DOWN',s='폰 내려놓고 손�
  q2=[('폰을 정말 막아 주나요?','아닙니다. 막는 기능은 휴대폰 설정의 화면 시간이나 집중 모드를 쓰세요. 여기서는 시간을 재고 할 일을 골라 드립니다.'),('가족이 같이 해도 되나요?','네. "여럿이"를 고르면 함께 할 수 있는 것만 보입니다. 폰을 한 바구니에 모아 두고 시작해 보세요.'),('폰이 없으면 많이 불안해요.','일이나 잠, 관계가 흔들릴 만큼 힘들면 혼자 참지 말고 스마트폰쉼센터나 가까운 정신건강복지센터에 상담해 보세요.')],
  g='BAEUM-TENK DIGITAL-TENK BAE-MONTH DIG-MONTH ENDING-TENK END-Y1 REM-Y1 BAE-KIT DIG-GUIDE BAE-ORG',nr=[('시니어 배움터','또래에게 배우는 취미','/baeum/'),('시니어 친구 찾기','같이 할 사람','/friends/'),('어르신 놀이판','모여서 하는 놀이','/nori/'),('조용한 재즈','손을 쓰는 동안 듣기','/music/'),('인생 한 권','쓴 글을 책으로','/custom/')])
 FOOT='<footer><div class="w"><p><b style="font-size:21px">지팍스(GIPAX)</b></p><p>운영 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477, 통신판매업 신고번호 제2026-서울강남-07366호. 서울 강남구 봉은사로 317, 2층 2426호.</p><p>무료 도구의 결과는 일반 안내이며 결과를 보장하지 않습니다.</p><p class="ln"><a href="tel:027833114">02-783-3114</a><a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a><a href="/#privacy">개인정보처리방침</a><a href="/#terms">이용약관</a><a href="https://www.thedailymoney.com/">더 자세한 기사는 데일리머니에서 확인</a><a href="/">더 자세한 내용은 지팍스로 이동</a></p></div></footer>'
+T[AIM]=aim.spec(M)
 def page(k,n,e,s,c,h,q,D,main,js,faq,menu):
     U=f'https://www.gipax.kr/{k}/';t=f'{n} | {s}';st=f'--k:{c[0]};--a:{c[1]};--p:{c[2]};--y:{c[3]}'
     ld=[{"@context":"https://schema.org","@type":"WebApplication","name":n,"alternateName":e,"url":U,"description":D,"applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"지팍스(GIPAX)","url":"https://www.gipax.kr/"}}]
@@ -74,26 +76,26 @@ def page(k,n,e,s,c,h,q,D,main,js,faq,menu):
     S=R+'/sitemap.xml';z=rd(S)
     if U not in z:open(S,'w',encoding='utf8').write(z.replace('</urlset>',f'<url><loc>{U}</loc><lastmod>2026-12-30</lastmod></url>\n</urlset>'))
 os.makedirs(R+'/trend',exist_ok=True)
-for f in('t.css','base.js','art.js'):open(R+'/trend/'+f,'w',encoding='utf8').write(rd(d+'/'+f)+(geo.CSS if f=='t.css' else ''))
+for f in('t.css','base.js','art.js'):open(R+'/trend/'+f,'w',encoding='utf8').write(rd(d+'/'+f)+(geo.CSS+aim.CSS if f=='t.css' else ''))
 art=lambda c:f'<i data-pimg="{c}" aria-hidden="true"></i>'
 for k,x in T.items():
     G=sorted((PR[c] for c in x['g'].split()),key=lambda p:p[3]);assert len(G)==10
     for a,b in zip(G,G[1:]):assert b[3]<=a[3]*10,(k,a[0],b[0])
     gd=''.join(f'<a href="/pay/#{p[0]}">{art(p[0])}<span style="color:inherit"><b>{E(p[1])}</b><span>{E(p[2])}</span></span><em>{p[3]:,}원</em></a>' for p in G)
     gx=k=='aianswer'
-    main=f'''<div class="w tl">{x['b']}</div>{geo.block() if gx else ''}
+    main=f'''<div class="w tl">{x['b']}</div>{geo.block() if gx else aim.block() if k==AIM else ''}
 <section class="how" id="how"><div class="w"><h2>처음이면 이 순서로</h2><ol class="st">{"".join(f"<li><h3>{a}</h3><p>{b}</p></li>" for a,b in x['st'])}</ol></div></section>
 <section class="gds" id="goods"><div class="w"><h2>더 맡기고 싶을 때</h2><p>위 도구는 계속 무료입니다. 아래는 지팍스에서 파는 것이며 값에 부가세가 들어 있습니다.</p><div class="gd" data-no-art>{gd}</div></div></section>
 <section class="nrs"><div class="w"><h2>이어서 쓰는 홈</h2><div class="nr">{"".join(f'<a href="{u}"><b>{a}</b><span>{b}</span></a>' for a,b,u in x['nr'])}</div><p class="ac"><a class="b o" href="/trend/">요즘 찾는 열 가지 모두 보기</a></p></div></section>
 <section class="fq" id="faq"><div class="w"><h2>자주 묻는 것</h2>{"".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a,b in x['q2'])}</div></section>'''
-    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#onto','지식 지도'),('#find','업종별 질문'),('#six','여섯 매체'),('#pick','TOP PICK'),('#day','매일 기록'),('#case','사례'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
+    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script src="/trend/base.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script><script src="/trend/art.js?v={V}" defer></script>',x['q2'],[('#onto','지식 지도'),('#find','업종별 질문'),('#six','여섯 매체'),('#pick','TOP PICK'),('#day','매일 기록'),('#case','사례'),('#kpi','맡기기 전'),('#aco','AI 결제')] if gx else [('#six','여섯 걸음'),('#who','업종'),('#goods','상품'),('#ask','상담'),('#faq','묻고 답하기')] if k==AIM else [('#how','순서'),('#goods','상품'),('#faq','묻고 답하기')])
     s=rd(f'{d}/{k}.js')
     if gx:s+='\n'+rd(d+'/geo.js').replace('/*G*/{}',J(geo.data()))
     if k=='handrest':
         A=[[a,b,c,z.split(';')] for a,b,c,z in(l.split('|') for l in rd(d+'/hobby.txt').splitlines() if l)];assert len(A)==24;s=s.replace('/*D*/[]',J(A))
     open(f'{R}/{k}/a.js','w',encoding='utf8').write(s);open(f'{R}/{k}/mark.svg','w',encoding='utf8').write(x['m'])
 OLD=[('AI 전화 접수원','전화를 놓치는 가게에서 AI가 받고 예약까지 적습니다','GIP 콜데스크','/calldesk/'),('시키면 해 주는 AI 비서','예약, 일정, 답장을 말로 맡깁니다','맡김','https://matgimai.com/'),('K-뷰티 해외 판매 준비','화장품을 해외에 팔 때 필요한 서류와 순서','뷰티수출관','/kbeauty'),('짧은 세로 영상으로 알리기','사진 한 장으로 15초 광고를 만듭니다','사진 한 장 쇼츠','/adfilm/shorts/')]
-L=[(x['n'],x['s'],'새로 열었습니다',f'/{k}/',x['m'],x['c'][2]) for k,x in T.items()]
+L=[(x['n'],x['s'],'새로 열었습니다',f'/{k}/',x['m'],x['c'][2]) for k,x in T.items() if k!=AIM]
 c=('#14213d','#1d4e89','#eef2f7','#fca311');mk=M('<path d="M6 48L24 30l10 10L58 12" stroke="#14213d" stroke-width="8" fill="none"/><path d="M42 10h18v18" stroke="#fca311" stroke-width="8" fill="none"/>')
 main=f'''<div class="w tl"><div class="pan one"><div><h2>새 홈 여섯</h2><div class="gd">{"".join(f'<a href="{u}"><i style="background:{bg};padding:12px">{m}</i><span style="color:inherit"><b>{a}</b><span>{b}</span></span></a>' for a,b,z,u,m,bg in L)}</div></div></div></div>
 <section class="nrs"><div class="w"><h2>이미 열려 있는 넷</h2><div class="nr" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">{"".join(f'<a href="{u}"><b>{a}</b><span>{b}</span><span style="font-weight:700;color:var(--a)">{z} 열기</span></a>' for a,b,z,u in OLD)}</div></div></section>
