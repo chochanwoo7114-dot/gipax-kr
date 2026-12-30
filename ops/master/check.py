@@ -25,11 +25,17 @@ def get(u,m='GET',n=3,full=False):
         except urllib.error.HTTPError as x:
             e=x.code
             if e in(404,410):break
+            if e==429 and k<n-1:time.sleep(min(90,int(x.headers.get('Retry-After') or 0) if str(x.headers.get('Retry-After') or '').isdigit() else 25*(k+1)))  # 너무 빨리 물어본 것일 뿐 화면 고장이 아니다. 기다렸다 다시 묻는다
         except Exception as x:e=str(x)[:60]
         time.sleep(2*(k+1));t=time.time()
     return e,b'',99,u
 def many(us,m='HEAD',w=24):
-    with cf.ThreadPoolExecutor(w) as x:return dict(zip(us,x.map(lambda u:get(u,m),us)))
+    with cf.ThreadPoolExecutor(w) as x:r=dict(zip(us,x.map(lambda u:get(u,m),us)))
+    z=[u for u in us if r[u][0]==429]  # 그래도 막힌 주소는 천천히(넷씩) 한 번 더 확인한다
+    if z:
+        time.sleep(60)
+        with cf.ThreadPoolExecutor(4) as x:r.update(zip(z,x.map(lambda u:get(u,m,4),z)))
+    return r
 def gh(p):
     k=os.environ.get('GITHUB_TOKEN','')
     if k:return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/'+p,headers={'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json'}),timeout=30))
