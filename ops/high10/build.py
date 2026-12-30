@@ -5,7 +5,7 @@
 카드로 바로 받지 않고 견적서와 계약서로 받는다. 할 수 없는 일(x)을 지우지 않는다."""
 import sys,os
 d=os.path.dirname(os.path.abspath(__file__));src=open(d+'/../trend6/build.py',encoding='utf8').read()
-__file__=d+'/../trend6/build.py';exec(src[:src.index("os.makedirs(R+'/trend'")].replace("import os,re,html,json,sys\n","import os,re,html,json,sys\n",1));d=R+'/ops/high10'
+__file__=d+'/../trend6/build.py';exec(src[:src.index("os.makedirs(R+'/trend'")].replace("import os,re,html,json,sys\n","import os,re,html,json,sys\n",1));d=R+'/ops/high10';V='2'
 won=lambda n:f'{n:,}원'
 P2=lambda a,b,c='':f'<div class="pan {c}"><div>{a}</div><div class="ot">{b}</div></div>'
 B=lambda i,t,k='':f'<button type="button" class="b {k}" id="{i}">{t}</button>'
@@ -121,16 +121,21 @@ for k,x in T.items():
 <section id="ask"><div class="w"><h2>견적과 설명 부탁하기</h2><p>적으면 보낼 글이 만들어집니다. 복사하거나 메일로 보내 주세요. 전화는 02-783-3114입니다.</p><div class="ask"><div><label>회사 이름<input id="q1" maxlength="60" autocomplete="organization"></label><label>하는 일<input id="q2" maxlength="80"></label><label>지금 가장 급한 것<input id="q3" maxlength="120"></label><label>원하는 것<select id="q4"><option>견적서와 계약서 초안</option><option>전화로 먼저 설명 듣기</option><option>우리 자료로 한 번 시험해 보기</option></select></label></div><div><label>보낼 글<textarea id="qa" rows="11" readonly></textarea></label><p class="ac"><button type="button" class="b" id="qc">글 복사하기</button><a class="b o" id="qm" href="mailto:news@dailypress.co.kr">메일로 보내기</a></p><p id="qs" role="status" class="sm"></p></div></div></div></section>
 <section class="nrs"><div class="w"><h2>같이 쓰는 회사용 홈</h2><div class="nr" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">{"".join(f'<a href="/{q}/"><b>{T[q]["n"]}</b><span>{T[q]["s"]}</span></a>' for q in near)}</div><p class="ac"><a class="b o" href="/pro/">회사용 열 가지 모두 보기</a></p></div></section>
 <section class="fq" id="faq"><div class="w"><h2>자주 묻는 것</h2>{"".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a,b in x['q2'])}</div></section>'''
-    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script>var HOME={J([x["n"]+" 회사 맞춤판",won(v)])}</script><script src="/trend/base.js?v={V}" defer></script><script src="/pro/hi.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script>',x['q2'],[('#how','순서'),('#price','회사 맞춤판'),('#faq','묻고 답하기')]);post(k,x)
+    page(k,x['n'],x['e'],x['s'],x['c'],x['h'],x['q'],x['D'],main,f'<script>var HOME={J([x["n"]+" 회사 맞춤판",won(v)])}</script><script src="/trend/base.js?v={V}" defer></script><script src="/pro/hi.js?v={V}" defer></script><script src="/{k}/a.js?v={V}" defer></script>',x['q2'],[('/pro/','회사용 열 가지'),('#how','순서'),('#price','회사 맞춤판'),('#faq','묻고 답하기')]);post(k,x)
     open(f'{R}/{k}/a.js','w',encoding='utf8').write(rd(f'{d}/{k}.js'));open(f'{R}/{k}/mark.svg','w',encoding='utf8').write(x['m'])
 c=('#1a1f2b','#2f4b7c','#eef1f6','#ffb000');mk=M('<path d="M6 58V44h10v14zM20 58V34h10v24zM34 58V22h10v36z" fill="#1a1f2b"/><path d="M48 58V8h10v50z" fill="#ffb000"/>')
-rows=''.join(f'<a href="/{k}/"><i style="background:{x["c"][2]};padding:12px">{x["m"]}</i><span style="color:inherit"><b>{x["n"]}</b><span>{x["s"]}</span></span><em>{won(price(x)[0])}</em></a>' for k,x in T.items())
-main=f'''<div class="w tl"><div class="pan one"><div><h2>회사용 열 가지</h2><p>무료 도구는 누구나 바로 쓰고, 적힌 값은 회사 맞춤판 값입니다. 부가세가 들어 있습니다.</p><div class="gd" data-no-art>{rows}</div></div></div></div>
-<section class="how"><div class="w"><h2>맡기는 순서</h2><ol class="st"><li><h3>무료 도구로 먼저</h3><p>우리 숫자를 넣어 쓸 만한지 직접 확인합니다.</p></li><li><h3>견적서와 계약서</h3><p>받는 것, 받지 않는 것, 날짜를 글로 정하고 시작합니다.</p></li><li><h3>확인한 뒤 마지막 돈</h3><p>모두 받아 써 보고 나서 남은 값을 냅니다.</p></li></ol></div></section>
-<section class="fq"><div class="w"><h2>어느 것부터 볼까요</h2><p>기계가 자주 멈추면 소리점검과 예비셈, 납품이 늦으면 납기판, 불량이 걱정이면 불량조짐, 계약과 공사비로 다툰 적이 있으면 바뀐곳과 현장증거함부터 보세요.</p><p class="ac"><a class="b" href="tel:027833114">전화로 묻기 02-783-3114</a><a class="b o" href="/500/">500개 홈 보기</a></p></div></section>'''
-page('pro','회사용 열 가지','TOOLS FOR HARD PROBLEMS','현장의 어려운 문제를 셈으로 풀기',c,'어려운 문제마다<br>도구 하나씩','기계 소리, 추가 공사 증거, 계약서, 재단, 창구, 부품, 품질, 납기, 기술 전수, 공급망. 먼저 무료로 써 보세요.','기계 소리 견주기부터 공급 끊김 모의시험까지 현장의 어려운 문제를 푸는 무료 도구 열 가지와 회사 맞춤판 값을 한눈에 보여 드립니다.',main,'',[],[('/200/','200홈'),('/500/','500홈')]);post('pro');open(R+'/pro/mark.svg','w',encoding='utf8').write(mk)
+GR=[('공장','만들고, 재고, 납품하는 회사',[('duedate','약속한 날을 자꾸 넘긴다'),('driftwatch','불량이 나온 뒤에야 안다'),('spare','부품이 없어 기계가 선다'),('machsound','기계 소리가 전과 다르다'),('cutplan','버리는 자재가 아깝다'),('craftsman','기술자가 곧 그만둔다'),('supplyrisk','거래처 한 곳에 매여 있다')]),
+('공사와 계약','현장과 서류로 다투기 싫은 회사',[('proofbox','추가 공사비를 못 받았다'),('redline','계약서가 말없이 바뀌었다')]),
+('손님 창구','손님이 줄 서는 병원, 민원실, 매장',[('waitline','기다리다 그냥 가는 손님이 있다')])]
+assert sorted(k for g in GR for k,_ in g[2])==sorted(T)
+card=lambda k,q:f'<a href="/{k}/"><i style="background:{T[k]["c"][2]};padding:12px">{T[k]["m"]}</i><span style="color:inherit"><b>{q}</b><span>{T[k]["n"]}, {T[k]["s"]}</span></span><em>{won(price(T[k])[0])}</em></a>'
+rows=''.join(f'<div class="grp" id="g{i}"><h2>{a}</h2><p>{b}</p><div class="gd" data-no-art>{"".join(card(k,q) for k,q in c)}</div></div>' for i,(a,b,c) in enumerate(GR,1))
+main=f'''<div class="w tl"><div class="pan one"><div><p style="margin-bottom:28px">누르면 <b>무료 도구</b>가 바로 열립니다. 적힌 값은 우리 회사에 맞춰 드리는 맞춤판 값이고 부가세가 들어 있습니다.</p>{rows}</div></div></div>
+<section class="how" id="how"><div class="w"><h2>맡기는 순서</h2><ol class="st"><li><h3>무료 도구로 먼저</h3><p>우리 숫자를 넣어 쓸 만한지 직접 확인합니다.</p></li><li><h3>견적서와 계약서</h3><p>받는 것, 받지 않는 것, 날짜를 글로 정하고 시작합니다.</p></li><li><h3>확인한 뒤 마지막 돈</h3><p>모두 받아 써 보고 나서 남은 값을 냅니다.</p></li></ol></div></section>
+<section id="ask" class="fq"><div class="w"><h2>무엇이 맞는지 모르겠으면</h2><p>걱정되는 일을 적어 보내 주세요. 맞는 도구를 골라 답해 드립니다. 맞는 것이 없으면 없다고 말씀드립니다. 전화는 02-783-3114입니다.</p><div class="ask"><div><label>회사 이름<input id="q1" maxlength="60" autocomplete="organization"></label><label>하는 일<input id="q2" maxlength="80"></label><label>지금 가장 급한 것<input id="q3" maxlength="120"></label><label>관심 있는 것<select id="q4"><option>맞는 것을 골라 주세요</option>{"".join(f"<option>{T[k]['n']}</option>" for g in GR for k,_ in g[2])}</select></label></div><div><label>보낼 글<textarea id="qa" rows="11" readonly></textarea></label><p class="ac"><button type="button" class="b" id="qc">글 복사하기</button><a class="b o" id="qm" href="mailto:news@dailypress.co.kr">메일로 보내기</a></p><p id="qs" role="status" class="sm"></p></div></div></div></section>'''
+page('pro','회사용 열 가지','TOOLS FOR HARD PROBLEMS','현장의 어려운 문제를 셈으로 풀기',c,'우리 회사는<br>무엇이 걱정입니까','걱정되는 일을 고르면 그 일을 셈해 주는 도구가 열립니다. 먼저 무료로 써 보세요.','기계 소리 견주기부터 공급 끊김 모의시험까지 현장의 어려운 문제를 푸는 무료 도구 열 가지와 회사 맞춤판 값을 한눈에 보여 드립니다.',main,f'<script>var HOME={J(["회사용 열 가지","회사 맞춤판"])}</script><script src="/trend/base.js?v={V}" defer></script><script src="/pro/hi.js?v={V}" defer></script>',[],[('#g1','공장'),('#g2','공사와 계약'),('#g3','손님 창구'),('#ask','문의')]);post('pro');open(R+'/pro/mark.svg','w',encoding='utf8').write(mk)
 if '--og' in sys.argv:
     from playwright.sync_api import sync_playwright
-    a=src.index("    with sync_playwright()");e=src.index("print(len(T)");AL=[(k,x['n'],x['h'],x['c'],x['m']) for k,x in T.items()]+[('pro','회사용 열 가지','어려운 문제마다<br>도구 하나씩',c,mk)]
+    a=src.index("    with sync_playwright()");e=src.index("print(len(T)");AL=[(k,x['n'],x['h'],x['c'],x['m']) for k,x in T.items()]+[('pro','회사용 열 가지','우리 회사는<br>무엇이 걱정입니까',c,mk)]
     exec('if 1:\n'+src[a:e])
 print(len(T),'홈',[price(x)[0] for x in T.values()])

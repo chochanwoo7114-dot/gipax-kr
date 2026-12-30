@@ -11,3 +11,4 @@ ins{background:#cfe9d6;text-decoration:none}del{background:#f6cfcb}.chg{border-l
 .gip-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.tl .pan+.pan{margin-top:24px}
 ins,del{padding:1px 3px}.won+p{margin-top:12px}.svg+.kp,.svg+.tb{margin-top:18px}
 #ns{min-height:1380px}#hl{min-height:59px}#pq{min-height:106px}
+.grp+.grp{margin-top:44px}.grp>p{margin-top:4px}
