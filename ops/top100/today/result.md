@@ -1,107 +1,106 @@
 # 세계 수준 품질 100 결과
 
-2026-12-30 21:54 · 화면 6,223장 · 잰 것 506,264번 가운데 통과 505,765번(99.90%) · 모든 화면이 통과한 항목 43/100
+2026-12-31 07:12 · 화면 6,317장 · 잰 것 514,641번 가운데 통과 514,216번(99.92%) · 모든 화면이 통과한 항목 61/100
 
 | 번호 | 항목 | 통과 | 보기 |
 |---|---|---|---|
-| 1 | 제목 5~80자 | 6,221/6,223 | https://www.gipax.kr/global/ch/fr/ GIPAX Schweiz, Suisse, Svizzera / Nous transformons la  |
-| 2 | 제목이 다른 화면과 겹치지 않음 | 5,197/5,197 |  |
-| 3 | 설명 30~220자 | 6,222/6,223 | https://baroapp.kr/media/banners25/ |
-| 4 | 설명이 다른 화면과 겹치지 않음 | 5,197/5,197 |  |
-| 5 | 큰 제목은 하나 | 6,205/6,213 | https://www.gipax.kr/app/blank.html |
-| 6 | 큰 제목이 실제로 보임 | 6,217/6,223 | https://www.gipax.kr/growth/road.html 안 보임 |
-| 7 | 언어 표시가 맞음 | 6,223/6,223 |  |
-| 8 | 휴대폰 화면 설정 | 6,222/6,223 | https://www.gipax.kr/app/blank.html |
-| 9 | 손가락으로 크게 볼 수 있음 | 6,222/6,223 | https://www.gipax.kr/vibegame.html |
-| 10 | 대표 주소가 자기 주소 | 5,581/5,582 | https://chochanwoo7114-dot.github.io/stockdojo/ https://stockdojo.kr/ |
-| 11 | 공유 제목 | 4,580/4,581 | https://baroapp.kr/media/banners25/ |
-| 12 | 공유 설명 20자 이상 | 4,580/4,581 | https://baroapp.kr/media/banners25/ |
-| 13 | 공유 그림이 실제로 있음 | 4,580/4,581 | https://baroapp.kr/media/banners25/ 없음 |
-| 14 | 공유 주소가 자기 주소 | 4,579/4,581 | https://baroapp.kr/media/banners25/ 없음 |
-| 15 | 공유 카드 모양 | 4,580/4,581 | https://baroapp.kr/media/banners25/ |
-| 16 | 검색용 구조 자료 | 4,265/4,266 | https://www.gipax.kr/bugzero/check.html |
-| 17 | 구조 자료 문법 | 5,370/5,370 |  |
-| 18 | 사이트맵에 있음 | 3,880/3,881 | https://chochanwoo7114-dot.github.io/stockdojo/ |
-| 19 | 작은 마크 | 6,222/6,223 | https://baroapp.kr/media/banners25/ |
-| 20 | 공유 언어 표시 | 6,222/6,223 | https://baroapp.kr/media/banners25/ og:locale |
-| 21 | 본문 자리 표시 | 6,219/6,223 | https://www.gipax.kr/app/blank.html |
-| 22 | 본문 바로가기 | 4,574/4,581 | https://www.gipax.kr/app/blank.html |
-| 23 | 제목 순서 | 6,223/6,223 |  |
-| 24 | 끊긴 이동 주소 없음 | 6,223/6,223 |  |
-| 25 | 끊긴 그림, 스크립트, 모양 파일 없음 | 6,223/6,223 |  |
-| 26 | 돌아갈 길 | 4,569/4,569 |  |
-| 27 | 바깥 이동은 안전하게 | 3,441/3,441 |  |
-| 28 | 화면 안 이동이 닿음 | 6,221/6,223 | https://www.gipax.kr/pay/ law / mtg |
-| 29 | 키보드로 옮긴 자리가 보임 | 6,222/6,222 |  |
-| 30 | 빈 화면이 아님 | 6,221/6,223 | https://baroapp.kr/apps/graceloan/ 열지 못함 Page.evaluate: Target crashed |
-| 31 | 그림 설명 | 3,224/3,224 |  |
-| 32 | 그림 크기를 미리 정함 | 3,222/3,224 | https://www.gipax.kr/in/coupon/ 크기 없는 그림 |
+| 1 | 제목 5~80자 | 6,317/6,317 |  |
+| 2 | 제목이 다른 화면과 겹치지 않음 | 5,291/5,291 |  |
+| 3 | 설명 30~220자 | 6,317/6,317 |  |
+| 4 | 설명이 다른 화면과 겹치지 않음 | 5,291/5,291 |  |
+| 5 | 큰 제목은 하나 | 6,299/6,307 | https://www.gipax.kr/app/blank.html |
+| 6 | 큰 제목이 실제로 보임 | 6,312/6,318 | https://www.gipax.kr/growth/home200.html 안 보임 |
+| 7 | 언어 표시가 맞음 | 6,317/6,317 |  |
+| 8 | 휴대폰 화면 설정 | 6,316/6,317 | https://www.gipax.kr/app/blank.html |
+| 9 | 손가락으로 크게 볼 수 있음 | 6,316/6,317 | https://www.gipax.kr/vibegame.html |
+| 10 | 대표 주소가 자기 주소 | 5,675/5,676 | https://chochanwoo7114-dot.github.io/stockdojo/ https://stockdojo.kr/ |
+| 11 | 공유 제목 | 4,675/4,675 |  |
+| 12 | 공유 설명 20자 이상 | 4,675/4,675 |  |
+| 13 | 공유 그림이 실제로 있음 | 4,675/4,675 |  |
+| 14 | 공유 주소가 자기 주소 | 4,674/4,675 | https://chochanwoo7114-dot.github.io/stockdojo/ https://stockdojo.kr/ |
+| 15 | 공유 카드 모양 | 4,675/4,675 |  |
+| 16 | 검색용 구조 자료 | 4,359/4,360 | https://www.gipax.kr/bugzero/check.html |
+| 17 | 구조 자료 문법 | 5,468/5,468 |  |
+| 18 | 사이트맵에 있음 | 3,974/3,975 | https://chochanwoo7114-dot.github.io/stockdojo/ |
+| 19 | 작은 마크 | 6,317/6,317 |  |
+| 20 | 공유 언어 표시 | 6,317/6,317 |  |
+| 21 | 본문 자리 표시 | 6,314/6,317 | https://www.gipax.kr/app/blank.html |
+| 22 | 본문 바로가기 | 4,669/4,675 | https://www.gipax.kr/app/blank.html |
+| 23 | 제목 순서 | 6,317/6,317 |  |
+| 24 | 끊긴 이동 주소 없음 | 6,317/6,317 |  |
+| 25 | 끊긴 그림, 스크립트, 모양 파일 없음 | 6,317/6,317 |  |
+| 26 | 돌아갈 길 | 4,663/4,663 |  |
+| 27 | 바깥 이동은 안전하게 | 3,534/3,534 |  |
+| 28 | 화면 안 이동이 닿음 | 6,316/6,318 | https://www.gipax.kr/pay/ law / mtg |
+| 29 | 키보드로 옮긴 자리가 보임 | 6,318/6,318 |  |
+| 30 | 빈 화면이 아님 | 6,318/6,318 |  |
+| 31 | 그림 설명 | 3,318/3,318 |  |
+| 32 | 그림 크기를 미리 정함 | 3,318/3,318 |  |
 | 33 | 아래쪽 그림은 나중에 받음 | 48/49 | https://www.gipax.kr/kwave/ 7 |
-| 34 | 그림 한 장 400KB 이하 | 3,223/3,224 | https://baroapp.kr/media/banners25/ ['00_GIP_패밀리_25곳_전체.png 2509KB'] |
-| 35 | 끼운 화면 이름 | 6/6 |  |
-| 36 | 첫 화면을 막는 스크립트 없음 | 6,217/6,223 | https://www.gipax.kr/calldesk/ ['i18n.js?v=2', 'features.js?v=2'] |
-| 37 | 화면 파일 350KB 이하 | 6,201/6,223 | https://www.gipax.kr/agentbuild.html 568KB |
-| 38 | 글꼴을 기다리지 않음 | 5,433/5,433 |  |
-| 39 | 초점 모양이 있음 | 6,222/6,223 | https://baroapp.kr/media/banners25/ |
-| 40 | 움직임 줄이기를 지킴 | 6,223/6,223 |  |
-| 41 | 인쇄 모양 | 2,517/2,517 |  |
-| 42 | 주소 띠 색 | 6,222/6,223 | https://baroapp.kr/media/banners25/ |
-| 43 | 홈 화면에 담기 | 4,578/4,581 | https://baroapp.kr/media/banners25/ |
-| 44 | 아이폰 마크 | 4,580/4,581 | https://baroapp.kr/media/banners25/ |
-| 45 | 글자 깨짐 방지 | 6,223/6,223 |  |
-| 46 | 보던 주소를 바깥에 흘리지 않음 | 6,221/6,223 | https://baroapp.kr/media/banners25/ referrer 정책 |
+| 34 | 그림 한 장 400KB 이하 | 3,318/3,318 |  |
+| 35 | 끼운 화면 이름 | 8/8 |  |
+| 36 | 첫 화면을 막는 스크립트 없음 | 6,311/6,317 | https://www.gipax.kr/calldesk/ ['i18n.js?v=2', 'features.js?v=2'] |
+| 37 | 화면 파일 350KB 이하 | 6,295/6,317 | https://www.gipax.kr/agentbuild.html 571KB |
+| 38 | 글꼴을 기다리지 않음 | 5,526/5,526 |  |
+| 39 | 초점 모양이 있음 | 6,317/6,317 |  |
+| 40 | 움직임 줄이기를 지킴 | 6,317/6,317 |  |
+| 41 | 인쇄 모양 | 2,565/2,565 |  |
+| 42 | 주소 띠 색 | 6,317/6,317 |  |
+| 43 | 홈 화면에 담기 | 4,673/4,675 | https://chochanwoo7114-dot.github.io/gip-reserve/ |
+| 44 | 아이폰 마크 | 4,675/4,675 |  |
+| 45 | 글자 깨짐 방지 | 6,317/6,317 |  |
+| 46 | 보던 주소를 바깥에 흘리지 않음 | 6,316/6,317 | https://chochanwoo7114-dot.github.io/stockdojo/ referrer 정책 |
 | 47 | 숫자 칸에는 숫자 자판 | 331/332 | https://chochanwoo7114-dot.github.io/stockdojo/ |
 | 48 | 연락처 칸 자동 채움 | 94/94 |  |
-| 49 | 주민번호와 카드번호를 묻지 않음 | 6,223/6,223 |  |
+| 49 | 주민번호와 카드번호를 묻지 않음 | 6,317/6,317 |  |
 | 50 | 연락처를 받으면 쓰임을 알림 | 94/94 |  |
-| 51 | 휴대폰에서 오류 없음 | 6,223/6,223 |  |
-| 52 | 컴퓨터에서 오류 없음 | 6,221/6,221 |  |
-| 53 | 이상한 글자 없음 | 6,222/6,223 | https://www.gipax.kr/bugcatch/ undefined원 |
-| 54 | 빈칸, 0, 큰 수를 넣어도 멀쩡함 | 2,314/2,314 |  |
-| 55 | 가로 넘침 없음 320 | 6,204/6,223 | https://www.gipax.kr/agentbuild.html 406 div.gb-b AI·디지털 전환을 준비하/b AI·디지털 전환을 준비하 |
-| 56 | 가로 넘침 없음 390 | 6,219/6,223 | https://www.gipax.kr/bohumwhy/ 396 a 상품 |
-| 57 | 가로 넘침 없음 1280 | 6,220/6,221 | https://globalinvestpartner.com/ai/ 1283 a https://chocha |
-| 58 | 못 찾는 파일 없음 | 6,223/6,223 |  |
-| 59 | 단추마다 이름 | 6,223/6,223 |  |
-| 60 | 입력 칸마다 이름 | 4,181/4,183 | https://baroapp.kr/apps/dedupe/ textarea#res kim@baro.kr
-le |
-| 61 | 안전한 주소만 | 6,223/6,223 |  |
-| 62 | 열쇠가 드러나지 않음 | 6,223/6,223 |  |
-| 63 | 위험한 코드 없음 | 6,221/6,222 | https://www.gipax.kr/pay/shop/ |
-| 64 | 허락한 곳의 스크립트만 | 6,223/6,223 |  |
-| 65 | 보장과 1위 같은 말 없음 | 6,032/6,032 |  |
-| 66 | 내부 메모가 없음 | 6,223/6,223 |  |
-| 67 | 거짓 재촉이 없음 | 6,223/6,223 |  |
-| 68 | 파는 화면에 고객센터 번호 | 307/307 |  |
-| 69 | 파는 화면에 사업자 정보 | 304/307 | https://www.gipax.kr/bugcatch/ |
-| 70 | 개인정보처리방침 | 4,579/4,581 | https://baroapp.kr/media/banners25/ |
-| 71 | 환불 안내 | 307/307 |  |
-| 72 | 부가세 표시 | 155/155 |  |
-| 73 | 버그 신고 자리 | 4,567/4,572 | https://www.gipax.kr/pay/fail.html |
-| 74 | 법과 돈 이야기에는 기준을 적음 | 408/411 | https://www.gipax.kr/ask/ |
-| 75 | 글자가 또렷함 | 6,216/6,223 | https://globalinvestpartner.com/free/ p 조찬우의 직설 · GIP  4.14 / h2 사업 4.14 / h2 교육 4.14 |
-| 76 | 누르는 곳 24픽셀 이상 | 5,261/5,264 | https://www.gipax.kr/lifesignal/ button  12x12 / button  12x12 / button  12x12 |
-| 77 | 큰 단추 40픽셀 이상 | 5,067/5,079 | https://www.gipax.kr/meditour.html button Opening hours? 124x35 / button How do I get t 14 |
-| 78 | 휴대폰 입력 글자 16픽셀 | 4,182/4,183 | https://chochanwoo7114-dot.github.io/stockdojo/ input#stop  14px / input#qty  14px |
-| 79 | 본문 글자 14픽셀 이상 | 6,220/6,223 | https://baroapp.kr/pets/ p.d 같은 AI, 다른 결과 — 13.0 / p.s 인간의 명령을 넘어 자율  13.0 / p.d AI가 명령을 기 |
-| 80 | 줄 간격 1.4 이상 | 6,223/6,223 |  |
-| 81 | 화면이 밀리지 않음 | 6,123/6,223 | https://www.gipax.kr/agentbuild.html 0.26 0.25 BODY. 0>24 / 0.01 BUTTON.csd-fab 745>680 |
-| 82 | 1.5초 안에 뜸 | 6,217/6,223 | https://www.gipax.kr/agentbuild.html 1.6초 |
-| 83 | 화면 부품 3,000개 이하 | 6,195/6,223 | https://www.gipax.kr/agentbuild.html 5841 |
-| 84 | 우리 파일 합계 2MB 이하 | 6,084/6,223 | https://www.gipax.kr/agentbuild.html 2456KB |
-| 85 | 첫 화면에 할 일이 있음 | 6,210/6,223 | https://www.gipax.kr/in/collage/ 첫 화면에 없음 |
-| 86 | 큰 제목이 첫 화면에 있음 | 6,203/6,223 | https://www.gipax.kr/agentbuild.html 1831 |
-| 87 | 단추를 눌러도 오류 없음 | 2,859/2,859 |  |
-| 88 | 같은 이름표가 두 번 없음 | 6,222/6,223 | https://baroapp.kr/apps/pressrelease/ next |
-| 89 | 열자마자 창이 뜨지 않음 | 6,223/6,223 |  |
-| 90 | 열기만 해서는 보내지 않음 | 6,223/6,223 |  |
-| 91 | 동의 없는 쿠키 없음 | 6,223/6,223 |  |
-| 92 | 기기에 연락처를 몰래 남기지 않음 | 6,223/6,223 |  |
-| 93 | 다시 열어도 오류 없음 | 6,221/6,221 |  |
-| 94 | 스크립트가 꺼져도 제목이 보임 | 6,219/6,223 | https://www.gipax.kr/app/blank.html |
-| 95 | 글자를 1.25배로 키워도 넘치지 않음 | 6,217/6,223 | https://www.gipax.kr/bohumwhy/ 396 a 상품 |
-| 96 | 인쇄해도 본문이 나옴 | 6,196/6,223 | https://www.gipax.kr/doneclass/site/group/ 0 |
-| 97 | 붙박이 칸이 화면을 가리지 않음 | 6,223/6,223 |  |
-| 98 | 깨진 그림 없음 | 6,223/6,223 |  |
-| 99 | 키보드 순서를 바꾸지 않음 | 6,223/6,223 |  |
-| 100 | 끝에 물어볼 곳이 있음 | 6,221/6,223 | https://baroapp.kr/media/banners25/ 없음 |
+| 51 | 휴대폰에서 오류 없음 | 6,318/6,318 |  |
+| 52 | 컴퓨터에서 오류 없음 | 6,318/6,318 |  |
+| 53 | 이상한 글자 없음 | 6,317/6,318 | https://www.gipax.kr/bugcatch/ undefined원 |
+| 54 | 빈칸, 0, 큰 수를 넣어도 멀쩡함 | 2,310/2,310 |  |
+| 55 | 가로 넘침 없음 320 | 6,302/6,318 | https://www.gipax.kr/agentbuild.html 406 div.gb-b AI·디지털 전환을 준비하/b AI·디지털 전환을 준비하 |
+| 56 | 가로 넘침 없음 390 | 6,317/6,318 | https://baroapp.kr/l/ 394 div#gip-cr 위 양식과 서식의 저작권은 |
+| 57 | 가로 넘침 없음 1280 | 6,318/6,318 |  |
+| 58 | 못 찾는 파일 없음 | 6,318/6,318 |  |
+| 59 | 단추마다 이름 | 6,318/6,318 |  |
+| 60 | 입력 칸마다 이름 | 4,183/4,183 |  |
+| 61 | 안전한 주소만 | 6,317/6,317 |  |
+| 62 | 열쇠가 드러나지 않음 | 6,317/6,317 |  |
+| 63 | 위험한 코드 없음 | 6,315/6,316 | https://www.gipax.kr/pay/shop/ |
+| 64 | 허락한 곳의 스크립트만 | 6,317/6,317 |  |
+| 65 | 보장과 1위 같은 말 없음 | 6,126/6,126 |  |
+| 66 | 내부 메모가 없음 | 6,317/6,317 |  |
+| 67 | 거짓 재촉이 없음 | 6,317/6,317 |  |
+| 68 | 파는 화면에 고객센터 번호 | 400/400 |  |
+| 69 | 파는 화면에 사업자 정보 | 397/400 | https://www.gipax.kr/bugcatch/ |
+| 70 | 개인정보처리방침 | 4,674/4,675 | https://chochanwoo7114-dot.github.io/stockdojo/ |
+| 71 | 환불 안내 | 400/400 |  |
+| 72 | 부가세 표시 | 248/248 |  |
+| 73 | 버그 신고 자리 | 4,662/4,666 | https://www.gipax.kr/pay/fail.html |
+| 74 | 법과 돈 이야기에는 기준을 적음 | 416/419 | https://www.gipax.kr/ask/ |
+| 75 | 글자가 또렷함 | 6,314/6,318 | https://www.gipax.kr/calldesk/promo/ b 01 2.84 / b 02 2.84 / b 03 2.84 |
+| 76 | 누르는 곳 24픽셀 이상 | 5,354/5,356 | https://www.gipax.kr/kwave/ button 🔊 23x26 / button 🌐 23x26 / button 🔊 23x26 |
+| 77 | 큰 단추 40픽셀 이상 | 5,065/5,079 | https://www.gipax.kr/meditour.html button Opening hours? 124x35 / button How do I get t 14 |
+| 78 | 휴대폰 입력 글자 16픽셀 | 4,181/4,183 | https://chochanwoo7114-dot.github.io/stockdojo/ input#stop  14px / input#qty  14px |
+| 79 | 본문 글자 14픽셀 이상 | 6,315/6,318 | https://baroapp.kr/growth24/ p.g 벤처기업협회 부회장사(20 13.0 / p.g 벤처기업협회 신임 이사사( 13.0 / p.g 통신·렌털 |
+| 80 | 줄 간격 1.4 이상 | 6,318/6,318 |  |
+| 81 | 화면이 밀리지 않음 | 6,222/6,318 | https://www.gipax.kr/agentbuild.html 0.26 0.25 BODY. 0>24 / 0.01 BUTTON.csd-fab 745>680 |
+| 82 | 1.5초 안에 뜸 | 6,312/6,318 | https://www.gipax.kr/agentops-legacy.html 1.9초 |
+| 83 | 화면 부품 3,000개 이하 | 6,295/6,318 | https://www.gipax.kr/agentbuild.html 5828 |
+| 84 | 우리 파일 합계 2MB 이하 | 6,179/6,318 | https://www.gipax.kr/agentbuild.html 2486KB |
+| 85 | 첫 화면에 할 일이 있음 | 6,304/6,318 | https://www.gipax.kr/yakjeong/ 첫 화면에 없음 |
+| 86 | 큰 제목이 첫 화면에 있음 | 6,298/6,318 | https://www.gipax.kr/agentbuild.html 1383 |
+| 87 | 단추를 눌러도 오류 없음 | 2,875/2,875 |  |
+| 88 | 같은 이름표가 두 번 없음 | 6,318/6,318 |  |
+| 89 | 열자마자 창이 뜨지 않음 | 6,318/6,318 |  |
+| 90 | 열기만 해서는 보내지 않음 | 6,318/6,318 |  |
+| 91 | 동의 없는 쿠키 없음 | 6,318/6,318 |  |
+| 92 | 기기에 연락처를 몰래 남기지 않음 | 6,318/6,318 |  |
+| 93 | 다시 열어도 오류 없음 | 6,318/6,318 |  |
+| 94 | 스크립트가 꺼져도 제목이 보임 | 6,313/6,317 | https://www.gipax.kr/app/blank.html |
+| 95 | 글자를 1.25배로 키워도 넘치지 않음 | 6,315/6,318 | https://baroapp.kr/l/ 396 div#gip-cr 위 양식과 서식의 저작권은 |
+| 96 | 인쇄해도 본문이 나옴 | 6,318/6,318 |  |
+| 97 | 붙박이 칸이 화면을 가리지 않음 | 6,318/6,318 |  |
+| 98 | 깨진 그림 없음 | 6,318/6,318 |  |
+| 99 | 키보드 순서를 바꾸지 않음 | 6,317/6,317 |  |
+| 100 | 끝에 물어볼 곳이 있음 | 6,317/6,318 | https://www.gipax.kr/growth/home200.html 없음 |

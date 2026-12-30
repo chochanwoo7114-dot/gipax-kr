@@ -1,168 +1,11 @@
 {
-"pages": 6223,
-"clicked": 81217,
+"pages": 6159,
+"clicked": 81675,
 "bad": {
-"https://www.gipax.kr/hanpan/deungbul/": {
+"https://www.gipax.kr/bugcatch/": {
 "act": {
-"dead": [
-"button. 1줄 1칸, 바위",
-"button. 1줄 2칸, 길",
-"button. 2줄 1칸, 길",
-"button. 2줄 2칸, 꺼진 등",
-"button. 2줄 3칸, 길",
-"button. 2줄 4칸, 바위"
-]
-}
-},
-"https://www.gipax.kr/in/scan/": {
-"act": {
-"dead": [
-"button. 왼쪽 위 모서리. 화살표 키로 옮깁니",
-"button. 오른쪽 위 모서리. 화살표 키로 옮깁",
-"button. 오른쪽 아래 모서리. 화살표 키로 옮",
-"button. 왼쪽 아래 모서리. 화살표 키로 옮깁"
-]
-}
-},
-"https://www.gipax.kr/niche-legacy.html": {
-"390": {
-"gap": [
-"div.j-in 세계경제포럼 2027~2032 고 ↕ div.s-hd AI 1인 기업 시대 혼자서도 팀 24",
-"div.in GIP AI 비서실 · 무료 중소 ↕ div.in AI 활용법 · 따라 하면 바로 24"
-]
-}
-},
-"https://www.gipax.kr/cashflow/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 13주 자금표 CASH13 · G 20"
-]
-}
-},
-"https://www.gipax.kr/voice/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 소통 창구 도움 VOICE BOX 20"
-]
-}
-},
-"https://chochanwoo7114-dot.github.io/gip-reserve/": {
-"390": {
-"fix": [
-"button#upg-top.on ✕ div#gip-lang.notranslate 44x36",
-"nav#upg-bar. ✕ button.csd-fab 109x44"
-]
-}
-},
-"https://www.gipax.kr/bizcredit/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/desk/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/foreign/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://www.gipax.kr/hire-bot/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/minwage/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/origin/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/refi/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/shift/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/vacancy/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://baroapp.kr/": {
-"390": {
-"txt": [
-"div.lv 인도네시아 ✕ h3 Aplikasi untuk Ind 22x6 @22494"
-]
-}
-},
-"https://www.gipax.kr/ewa/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 급여 미리 받기 도움 PAY EA 20"
-]
-}
-},
-"https://www.gipax.kr/global/it/": {
-"1280": {
-"fix": [
-"dialog#dg.nt ✕ button#wl. 10x48"
-]
-}
-},
-"https://www.gipax.kr/govai/": {
-"390": {
-"gap": [
-"td 현재 품목은 파일·자료로 납품하는 ↕ div.box 개인정보가 든 문서는 보내지 마세 15"
-]
-}
-},
-"https://www.gipax.kr/in/t/pulse/": {
-"act": {
-"dead": [
-"button.b 뛸 때마다 누르기"
-]
-}
-},
-"https://www.gipax.kr/senior/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 시니어 이음 SENIOR LINK 10"
-]
-}
-},
-"https://baroapp.kr/drama/": {
-"act": {
-"dead": [
-"button#stop.btn ■ 멈춤"
+"bad": [
+"undefined원"
 ]
 }
 },
@@ -180,6 +23,13 @@
 ]
 }
 },
+"https://www.gipax.kr/jeonse/": {
+"1280": {
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 전세 안심 점검 JEONSE CH 20"
+]
+}
+},
 "https://www.gipax.kr/member/": {
 "390": {
 "gap": [
@@ -188,62 +38,17 @@
 ]
 }
 },
-"https://www.gipax.kr/rate/": {
-"1280": {
-"txt": [
-"b 사업자 신용 키우기 ✕ b 발주 타이밍 6x9 @5318",
-"b 이 상품에 걸어도 될까 ✕ b 사장님 하루 16x9 @5566",
-"b 단골 다시 부르기 ✕ b 우리 가게 체험 만들기 8x8 @6061",
-"b K-브랜드 해외 직판 엔진 ✕ b 한류지금 14x9 @6186"
-]
-}
-},
-"https://baroapp.kr/booktube/": {
-"act": {
-"dead": [
-"button#stop.btn ■ 멈춤"
-]
-}
-},
-"https://www.gipax.kr/content.html": {
-"1280": {
-"gap": [
-"div.f-box ↕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 56"
-]
-}
-},
-"https://www.gipax.kr/onelifebook.html": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/entrust/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/fx/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://www.gipax.kr/leapup100/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
 "https://www.gipax.kr/subcut/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 고정비·보험료 점검 FIXED C 20"
+]
+}
+},
+"https://www.gipax.kr/unicorn/agents/": {
+"1280": {
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 업종별 AI 에이전트 스튜디오 — 24"
 ]
 }
 },
@@ -264,172 +69,35 @@
 ]
 }
 },
-"https://www.gipax.kr/adshorts/": {
+"https://www.gipax.kr/agentops-legacy.html": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
+"div.gd-in GIP FAMILY CUSTOME ↕ aside#gip-bug 버그 퇴치 프로그램 무료 홈페이지 24"
 ]
 }
 },
-"https://www.gipax.kr/bugcatch/": {
-"act": {
-"bad": [
-"undefined원"
-]
-}
-},
-"https://www.gipax.kr/calldesk/shop/": {
+"https://www.gipax.kr/earn/": {
 "1280": {
 "gap": [
-"section#gip-new-faqbot 같은 질문에는 챗봇이 먼저 답합니 ↕ div.w 2027년 1월 그랜드 오픈 GI 24"
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 14"
 ]
 }
 },
-"https://www.gipax.kr/cert100/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
-]
-}
-},
-"https://www.gipax.kr/grantdue/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
-]
-}
-},
-"https://www.gipax.kr/rbf/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/seniorpro/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/story/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://intelcore.kr/masters/8/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gip-hye 인텔코어 혜자 혜택 — 돈 내기 26"
-]
-}
-},
-"https://globalinvestpartner.com/": {
-"1280": {
-"gap": [
-"div.os-wrap ↕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 30",
-"div.ci-box ↕ div.in 중소기업 대표 전용 · 1분 자가 31"
-]
-}
-},
-"https://www.gipax.kr/car2/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/landpension/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://www.gipax.kr/mailorder/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
-]
-}
-},
-"https://www.gipax.kr/proshorts/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 3"
-]
-}
-},
-"https://www.gipax.kr/rejob/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://www.gipax.kr/workcare/": {
+"https://www.gipax.kr/hire-bot/": {
 "1280": {
 "gap": [
 "summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
 ]
 }
 },
-"https://baroapp.kr/pets/": {
-"1280": {
-"box": [
-"article.c 댕댕이 텐션 무엇 🐶 2026- ✕ div#gip-hubband.gip-rl 대표님, 지금 가장 불편한 것은? 227x539 @2173",
-"article.c 댕댕이 텐션 무엇 🐶 2026- ✕ button.pl 1분 진단 → 91x27 @2178",
-"div#gip-hubtop 40개 서비스 중 필요한 곳을 한 ✕ div.in 중소기업 대표 전용 · 1분 자가 27x1319 @3346",
-"div#gip-hubtop 40개 서비스 중 필요한 곳을 한 ✕ div.hd 중소기업 대표 전용 · 1분 자가 26x176 @3347"
-]
-}
-},
-"https://intelcore.kr/masters/3/": {
+"https://www.gipax.kr/intro/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gip-hye 인텔코어 혜자 혜택 — 돈 내기 26"
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
 ]
 }
 },
-"https://www.gipax.kr/bugzero/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
-]
-}
-},
-"https://www.gipax.kr/campus/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/car9/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/hire/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/install/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/onepage/": {
+"https://www.gipax.kr/minwage/": {
 "1280": {
 "gap": [
 "summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
@@ -443,10 +111,17 @@
 ]
 }
 },
-"https://intelcore.kr/masters/63/": {
+"https://www.gipax.kr/usedmachine/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gip-hye 인텔코어 혜자 혜택 — 돈 내기 26"
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+]
+}
+},
+"https://www.gipax.kr/zh/homes/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 24"
 ]
 }
 },
@@ -463,14 +138,169 @@
 "div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.csd-card 고객 문의 창 궁금한 점은 자동 48",
 "div#mg-free-top 무료로 매일 쓰고, 모자랄 때만 ↕ section#faq 자주 묻는 질문 맡김 AI는 무엇 24",
 "section#notice 고지 맡김 AI는 출시 준비 중인 ↕ div.gax-box AI를 쓰는 고객이 돈을 버는 구 24",
-"div.gd-in GIP FAMILY CUSTOME ↕ section#gph-sec 📱 폰으로 바로 쓰는 맡김 앱 24"
+"div.gd-in GIP FAMILY CUSTOME ↕ section#gip-hye 맡김 혜자 혜택 — 돈 내기 전에 24"
 ]
 }
 },
-"https://www.gipax.kr/lens-legacy.html": {
+"https://baroapp.kr/drama/": {
+"act": {
+"dead": [
+"button#stop.btn ■ 멈춤"
+]
+}
+},
+"https://www.gipax.kr/equity/": {
 "1280": {
 "gap": [
-"div.in GIP AI 비서실 · 무료 중소 ↕ div.in AI 활용법 · 따라 하면 바로 24"
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 성과 나눔 설계 SHARE PLA 20"
+]
+}
+},
+"https://www.gipax.kr/visit/": {
+"1280": {
+"box": [
+"article.c 예약 판매 『에이전틱 쇼크』 인간 ✕ b.sum 17,910원 13x28 @9376",
+"article.c 예약 판매 『실리콘 커튼』 반도체 ✕ b.sum 26,910원 13x28 @9376",
+"article.c 예약 판매 『지정학적 리스크의 가 ✕ b.sum 26,910원 13x28 @9376",
+"article.c 예약 판매 『금의 귀환과 디지털 ✕ b.sum 35,910원 13x28 @9376"
+]
+}
+},
+"https://baroapp.kr/apps/kidsquiz/": {
+"act": {
+"dead": [
+"button.chip 용돈",
+"button.chip 저축",
+"button.chip 할인",
+"button.chip 갖고 싶은 것",
+"button.chip 아무거나",
+"button.chip 200원"
+]
+}
+},
+"https://www.gipax.kr/reserve.html": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/content.html": {
+"1280": {
+"gap": [
+"div.f-box ↕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 56"
+]
+}
+},
+"https://www.gipax.kr/onelifebook.html": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
+]
+}
+},
+"https://www.gipax.kr/calldesk/hospital/": {
+"1280": {
+"gap": [
+"section#gip-new-faqbot 같은 질문에는 챗봇이 먼저 답합니 ↕ div.w 2027년 1월 그랜드 오픈 GI 24"
+]
+}
+},
+"https://www.gipax.kr/car3/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
+]
+}
+},
+"https://www.gipax.kr/energy/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+]
+}
+},
+"https://www.gipax.kr/in/t/reflex/": {
+"act": {
+"dead": [
+"button.b 누르고 기다리기"
+]
+}
+},
+"https://www.gipax.kr/landlord/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+]
+}
+},
+"https://www.gipax.kr/origin/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
+]
+}
+},
+"https://www.gipax.kr/vacancy/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+]
+}
+},
+"https://baroapp.kr/": {
+"390": {
+"txt": [
+"div.lv 인도네시아 ✕ h3 Aplikasi untuk Ind 22x9 @22494"
+]
+}
+},
+"https://www.gipax.kr/calldesk/restaurant/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/ewa/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+]
+}
+},
+"https://www.gipax.kr/global/it/": {
+"1280": {
+"fix": [
+"dialog#dg.nt ✕ button#wl. 10x48"
+]
+}
+},
+"https://www.gipax.kr/npl/": {
+"1280": {
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 부실채권 바로 알기 NPL WAT 20"
+]
+}
+},
+"https://www.gipax.kr/perks/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
+]
+}
+},
+"https://www.gipax.kr/subcontract/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
+]
+}
+},
+"https://chochanwoo7114-dot.github.io/gip-reserve/": {
+"390": {
+"fix": [
+"nav#upg-bar. ✕ button.csd-fab 109x44"
 ]
 }
 },
@@ -488,22 +318,113 @@
 ]
 }
 },
-"https://www.gipax.kr/in/t/reflex/": {
-"act": {
-"dead": [
-"button.b 누르고 기다리기"
+"https://www.gipax.kr/hire/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
 ]
 }
 },
-"https://baroapp.kr/apps/kidsquiz/": {
+"https://www.gipax.kr/onepage/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
+]
+}
+},
+"https://www.gipax.kr/zh/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 24"
+]
+}
+},
+"https://www.gipax.kr/govai/": {
+"390": {
+"gap": [
+"td 현재 품목은 파일·자료로 납품하는 ↕ div.box 개인정보가 든 문서는 보내지 마세 25"
+]
+}
+},
+"https://www.gipax.kr/in/t/pulse/": {
 "act": {
 "dead": [
-"button.chip 용돈",
-"button.chip 저축",
-"button.chip 할인",
-"button.chip 갖고 싶은 것",
-"button.chip 아무거나",
-"button.chip 200원"
+"button.b 뛸 때마다 누르기"
+]
+}
+},
+"https://www.gipax.kr/rate/": {
+"1280": {
+"txt": [
+"b 사업자 신용 키우기 ✕ b 발주 타이밍 6x9 @5318",
+"b 이 상품에 걸어도 될까 ✕ b 사장님 하루 16x9 @5566",
+"b 단골 다시 부르기 ✕ b 우리 가게 체험 만들기 8x8 @6061",
+"b K-브랜드 해외 직판 엔진 ✕ b 한류지금 14x9 @6186"
+]
+}
+},
+"https://baroapp.kr/booktube/": {
+"act": {
+"dead": [
+"button#stop.btn ■ 멈춤"
+]
+}
+},
+"https://intelcore.kr/masters/1/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 인텔코어 26"
+]
+}
+},
+"https://bojo24.co.kr/debt/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 보조24 20"
+]
+}
+},
+"https://gipguard.kr/": {
+"390": {
+"gap": [
+"div.gpl 중소기업 보안 강화는 정부가 최대 ↕ div.gc GIP 자체 개발 · GIP GU 37",
+"div.gc GIP 자체 개발 · GIP GU ↕ div.q10 GUARD CORE 10단 · 양 37"
+]
+}
+},
+"https://www.gipax.kr/foreign/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+]
+}
+},
+"https://www.gipax.kr/hanpan/deungbul/": {
+"act": {
+"dead": [
+"button. 1줄 1칸, 길",
+"button. 1줄 2칸, 길",
+"button. 1줄 3칸, 길",
+"button. 1줄 4칸, 바위",
+"button. 1줄 7칸, 바위",
+"button. 1줄 8칸, 꺼진 등"
+]
+}
+},
+"https://www.gipax.kr/in/scan/": {
+"act": {
+"dead": [
+"button. 왼쪽 위 모서리. 화살표 키로 옮깁니",
+"button. 오른쪽 위 모서리. 화살표 키로 옮깁",
+"button. 오른쪽 아래 모서리. 화살표 키로 옮",
+"button. 왼쪽 아래 모서리. 화살표 키로 옮깁"
+]
+}
+},
+"https://www.gipax.kr/rbf/": {
+"1280": {
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 매출 연동 자금 REVENUE L 20"
 ]
 }
 }
