@@ -27,3 +27,10 @@ B='<!--gip-memo-link--><aside aria-label="작은 추모식" style="background:#F
 for p in ['senior/index.html','elderguide/index.html','staffguide/index.html','in/t/condole/index.html']+[f'teum/{x}/index.html' for x in ('t1','t2','t3',*range(1,11))]:
     if not os.path.exists(R+'/'+p):print('없음',p);continue
     s=re.sub(r'<!--gip-memo-link-->.*?<!--/gip-memo-link-->','',rd(p),flags=re.S);i=s.rfind('<footer');i=i if i>0 else s.lower().rindex('</body>');wr(p,s[:i]+B+s[i:]);print('이음',p,re.search('<title>([^<]*)',s)[1][:40])
+# 상을 당한 가족이 보는 화면에서는 본부장 모집 알림창을 띄우지 않는다 (2026-12-30 대표 승인)
+s=rd('ending/index.html');k='<script src="https://baroapp.kr/shared/gip-shared.js'
+if '__gipBr=1' not in s:assert k in s;wr('ending/index.html',s.replace(k,'<script>window.__gipBr=1</script>'+k,1))
+for x in ('t1','t2','t3',*range(1,11)):
+    p=f'teum/{x}/index.html';s=rd(p);a='data-gip-bug="lite"';assert a in s,p
+    if 'nopop' not in s:wr(p,s.replace(a+' defer',a+' data-gip-set="nopop" defer',1))
+    assert 'nopop' in rd(p),p
