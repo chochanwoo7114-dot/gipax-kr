@@ -1,54 +1,259 @@
 {
-"pages": 6159,
-"clicked": 81675,
+"pages": 6327,
+"clicked": 88360,
 "bad": {
-"https://www.gipax.kr/bugcatch/": {
-"act": {
-"bad": [
-"undefined원"
-]
-}
-},
-"https://www.gipax.kr/in/t/imgtype/": {
-"act": {
-"dead": [
-"button.b 모두 내려받기"
-]
-}
-},
-"https://www.gipax.kr/in/t/turnclock/": {
-"act": {
-"dead": [
-"button.b 잠깐 멈춤"
-]
-}
-},
-"https://www.gipax.kr/jeonse/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 전세 안심 점검 JEONSE CH 20"
-]
-}
-},
-"https://www.gipax.kr/member/": {
+"https://www.gipax.kr/city/104/": {
 "390": {
 "gap": [
-"span.c 40장 ↕ span.c 50장 10",
-"span.c 50장 ↕ span.c 100장 편집기 10종 포함 10"
+"div.sign 의정부시에 먼저 필요한 앱 열 가 ↕ p.nt 의정부시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/subcut/": {
-"1280": {
+"https://www.gipax.kr/city/113/": {
+"390": {
 "gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 고정비·보험료 점검 FIXED C 20"
+"div.sign 고성군에 먼저 필요한 앱 열 가지 ↕ p.nt 고성군 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/unicorn/agents/": {
-"1280": {
+"https://www.gipax.kr/city/122/": {
+"390": {
 "gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 업종별 AI 에이전트 스튜디오 — 24"
+"div.sign 정선군에 먼저 필요한 앱 열 가지 ↕ p.nt 정선군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/131/": {
+"390": {
+"gap": [
+"div.sign 괴산군에 먼저 필요한 앱 열 가지 ↕ p.nt 괴산군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/140/": {
+"390": {
+"gap": [
+"div.sign 청주시에 먼저 필요한 앱 열 가지 ↕ p.nt 청주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/15/": {
+"390": {
+"gap": [
+"div.sign 서대문구에 먼저 필요한 앱 열 가 ↕ p.nt 서대문구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/159/": {
+"390": {
+"gap": [
+"div.sign 고창군에 먼저 필요한 앱 열 가지 ↕ p.nt 고창군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/168/": {
+"390": {
+"gap": [
+"div.sign 임실군에 먼저 필요한 앱 열 가지 ↕ p.nt 임실군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/177/": {
+"390": {
+"gap": [
+"div.sign 광산구에 먼저 필요한 앱 열 가지 ↕ p.nt 광산구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/186/": {
+"390": {
+"gap": [
+"div.sign 보성군에 먼저 필요한 앱 열 가지 ↕ p.nt 보성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/195/": {
+"390": {
+"gap": [
+"div.sign 장성군에 먼저 필요한 앱 열 가지 ↕ p.nt 장성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/203/": {
+"390": {
+"gap": [
+"div.sign 경주시에 먼저 필요한 앱 열 가지 ↕ p.nt 경주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/212/": {
+"390": {
+"gap": [
+"div.sign 영덕군에 먼저 필요한 앱 열 가지 ↕ p.nt 영덕군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/221/": {
+"390": {
+"gap": [
+"div.sign 청송군에 먼저 필요한 앱 열 가지 ↕ p.nt 청송군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/230/": {
+"390": {
+"gap": [
+"div.sign 밀양시에 먼저 필요한 앱 열 가지 ↕ p.nt 밀양시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/24/": {
+"390": {
+"gap": [
+"div.sign 종로구에 먼저 필요한 앱 열 가지 ↕ p.nt 종로구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/3/": {
+"390": {
+"gap": [
+"div.sign 강동구에 먼저 필요한 앱 열 가지 ↕ p.nt 강동구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/39/": {
+"390": {
+"gap": [
+"div.sign 수영구에 먼저 필요한 앱 열 가지 ↕ p.nt 수영구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/48/": {
+"390": {
+"gap": [
+"div.sign 달성군에 먼저 필요한 앱 열 가지 ↕ p.nt 달성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/57/": {
+"390": {
+"gap": [
+"div.sign 계양구에 먼저 필요한 앱 열 가지 ↕ p.nt 계양구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/66/": {
+"390": {
+"gap": [
+"div.sign 대전광역시에 먼저 필요한 앱 열 ↕ p.nt 대전광역시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/75/": {
+"390": {
+"gap": [
+"div.sign 북구에 먼저 필요한 앱 열 가지 ↕ p.nt 북구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/84/": {
+"390": {
+"gap": [
+"div.sign 광주시에 먼저 필요한 앱 열 가지 ↕ p.nt 광주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/93/": {
+"390": {
+"gap": [
+"div.sign 시흥시에 먼저 필요한 앱 열 가지 ↕ p.nt 시흥시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/global/it/": {
+"1280": {
+"fix": [
+"dialog#dg.nt ✕ button#wl. 10x48"
+]
+}
+},
+"https://www.gipax.kr/in/file/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 아직 팔지 마세요 권리 네 가지 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/avcheck/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 시작을 누르세요 영상과 소리는 어 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/facing/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 나침반을 켜고 창밖을 가리키세요 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/headlog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 30일 동안 3번 아래는 예시입니 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/manymsg/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 3,000원 1년 동안 쓰는 값, ↕ div.big 3통이 만들어졌습니다 한 통씩 보 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/onlychange/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 3,000원 1년 동안 쓰는 값, ↕ div.big 볼 줄은 4개뿐입니다 바뀜 2, 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/racetime/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 10km는 1시간 2분 33초 지 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/seasonpass/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 한 번 표가 2,000원 쌉니다 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/tank/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 이번에 갈 물 13L 어항 물은 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/voicememo/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 녹음 준비 녹음은 이 기기에만 있 14"
+]
+}
+},
+"https://www.gipax.kr/rate/": {
+"1280": {
+"txt": [
+"b 사업자 신용 키우기 ✕ b 발주 타이밍 6x9 @5318",
+"b 이 상품에 걸어도 될까 ✕ b 사장님 하루 16x9 @5566",
+"b 단골 다시 부르기 ✕ b 우리 가게 체험 만들기 8x8 @6061",
+"b K-브랜드 해외 직판 엔진 ✕ b 한류지금 14x9 @6186"
 ]
 }
 },
@@ -69,38 +274,1311 @@
 ]
 }
 },
-"https://www.gipax.kr/agentops-legacy.html": {
-"1280": {
+"https://www.gipax.kr/city/105/": {
+"390": {
 "gap": [
-"div.gd-in GIP FAMILY CUSTOME ↕ aside#gip-bug 버그 퇴치 프로그램 무료 홈페이지 24"
+"div.sign 이천시에 먼저 필요한 앱 열 가지 ↕ p.nt 이천시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/earn/": {
-"1280": {
+"https://www.gipax.kr/city/114/": {
+"390": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 14"
+"div.sign 동해시에 먼저 필요한 앱 열 가지 ↕ p.nt 동해시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/hire-bot/": {
+"https://www.gipax.kr/city/123/": {
+"390": {
+"gap": [
+"div.sign 철원군에 먼저 필요한 앱 열 가지 ↕ p.nt 철원군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/132/": {
+"390": {
+"gap": [
+"div.sign 단양군에 먼저 필요한 앱 열 가지 ↕ p.nt 단양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/141/": {
+"390": {
+"gap": [
+"div.sign 충주시에 먼저 필요한 앱 열 가지 ↕ p.nt 충주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/150/": {
+"390": {
+"gap": [
+"div.sign 서산시에 먼저 필요한 앱 열 가지 ↕ p.nt 서산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/16/": {
+"390": {
+"gap": [
+"div.sign 서초구에 먼저 필요한 앱 열 가지 ↕ p.nt 서초구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/169/": {
+"390": {
+"gap": [
+"div.sign 장수군에 먼저 필요한 앱 열 가지 ↕ p.nt 장수군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/178/": {
+"390": {
+"gap": [
+"div.sign 광양시에 먼저 필요한 앱 열 가지 ↕ p.nt 광양시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/187/": {
+"390": {
+"gap": [
+"div.sign 북구에 먼저 필요한 앱 열 가지 ↕ p.nt 북구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/196/": {
+"390": {
+"gap": [
+"div.sign 장흥군에 먼저 필요한 앱 열 가지 ↕ p.nt 장흥군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/204/": {
+"390": {
+"gap": [
+"div.sign 고령군에 먼저 필요한 앱 열 가지 ↕ p.nt 고령군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/213/": {
+"390": {
+"gap": [
+"div.sign 영양군에 먼저 필요한 앱 열 가지 ↕ p.nt 영양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/222/": {
+"390": {
+"gap": [
+"div.sign 칠곡군에 먼저 필요한 앱 열 가지 ↕ p.nt 칠곡군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/231/": {
+"390": {
+"gap": [
+"div.sign 사천시에 먼저 필요한 앱 열 가지 ↕ p.nt 사천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/240/": {
+"390": {
+"gap": [
+"div.sign 함안군에 먼저 필요한 앱 열 가지 ↕ p.nt 함안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/30/": {
+"390": {
+"gap": [
+"div.sign 기장군에 먼저 필요한 앱 열 가지 ↕ p.nt 기장군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/4/": {
+"390": {
+"gap": [
+"div.sign 강북구에 먼저 필요한 앱 열 가지 ↕ p.nt 강북구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/49/": {
+"390": {
+"gap": [
+"div.sign 동구에 먼저 필요한 앱 열 가지 ↕ p.nt 동구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/58/": {
+"390": {
+"gap": [
+"div.sign 남동구에 먼저 필요한 앱 열 가지 ↕ p.nt 남동구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/67/": {
+"390": {
+"gap": [
+"div.sign 대덕구에 먼저 필요한 앱 열 가지 ↕ p.nt 대덕구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/76/": {
+"390": {
+"gap": [
+"div.sign 울주군에 먼저 필요한 앱 열 가지 ↕ p.nt 울주군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/85/": {
+"390": {
+"gap": [
+"div.sign 구리시에 먼저 필요한 앱 열 가지 ↕ p.nt 구리시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/94/": {
+"390": {
+"gap": [
+"div.sign 안산시에 먼저 필요한 앱 열 가지 ↕ p.nt 안산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/cutplan/": {
+"1280": {
+"gap": [
+"div.pan 원판과 조각 원판 가로(mm) 원 ↕ div.pan 새 원판 5장이면 됩니다 쓴 자투 24"
+]
+},
+"390": {
+"gap": [
+"div.pan 원판과 조각 원판 가로(mm) 원 ↕ div.pan 새 원판 5장이면 됩니다 쓴 자투 24"
+]
+}
+},
+"https://www.gipax.kr/in/t/billdays/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 모두 146,000원 기본요금은 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/cooloff/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 여기에 먼저 쏟아 내세요 아무에게 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/hearhz/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 시작하면 8 kHz부터 올라갑니다 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/leaseend/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 계약 끝나는 날까지 200일 지금 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/tastelog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 가장 좋았던 곳 골목 국수 아래는 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/waitbuy/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 사지 않아 남은 돈 89,000원 14"
+]
+}
+},
+"https://www.gipax.kr/waitline/": {
+"1280": {
+"gap": [
+"div.pan 우리 창구 적기 한 사람 보는 시 ↕ div.pan 지금은 열에 하나가 29분 넘게 24"
+]
+},
+"390": {
+"gap": [
+"div.pan 우리 창구 적기 한 사람 보는 시 ↕ div.pan 지금은 열에 하나가 29분 넘게 24"
+]
+}
+},
+"https://baroapp.kr/booktube/": {
+"act": {
+"dead": [
+"button#stop.btn ■ 멈춤"
+]
+}
+},
+"https://www.gipax.kr/car4/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/city/102/": {
+"390": {
+"gap": [
+"div.sign 용인시에 먼저 필요한 앱 열 가지 ↕ p.nt 용인시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/111/": {
+"390": {
+"gap": [
+"div.sign 강원특별자치도에 먼저 필요한 앱 ↕ p.nt 강원특별자치도 공식 누리집이 아닙 18"
+]
+}
+},
+"https://www.gipax.kr/city/120/": {
+"390": {
+"gap": [
+"div.sign 원주시에 먼저 필요한 앱 열 가지 ↕ p.nt 원주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/13/": {
+"390": {
+"gap": [
+"div.sign 동작구에 먼저 필요한 앱 열 가지 ↕ p.nt 동작구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/139/": {
+"390": {
+"gap": [
+"div.sign 진천군에 먼저 필요한 앱 열 가지 ↕ p.nt 진천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/148/": {
+"390": {
+"gap": [
+"div.sign 보령시에 먼저 필요한 앱 열 가지 ↕ p.nt 보령시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/157/": {
+"390": {
+"gap": [
+"div.sign 홍성군에 먼저 필요한 앱 열 가지 ↕ p.nt 홍성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/166/": {
+"390": {
+"gap": [
+"div.sign 완주군에 먼저 필요한 앱 열 가지 ↕ p.nt 완주군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/175/": {
+"390": {
+"gap": [
+"div.sign 고흥군에 먼저 필요한 앱 열 가지 ↕ p.nt 고흥군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/184/": {
+"390": {
+"gap": [
+"div.sign 목포시에 먼저 필요한 앱 열 가지 ↕ p.nt 목포시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/193/": {
+"390": {
+"gap": [
+"div.sign 영암군에 먼저 필요한 앱 열 가지 ↕ p.nt 영암군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/201/": {
+"390": {
+"gap": [
+"div.sign 경상북도에 먼저 필요한 앱 열 가 ↕ p.nt 경상북도 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/210/": {
+"390": {
+"gap": [
+"div.sign 성주군에 먼저 필요한 앱 열 가지 ↕ p.nt 성주군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/22/": {
+"390": {
+"gap": [
+"div.sign 용산구에 먼저 필요한 앱 열 가지 ↕ p.nt 용산구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/229/": {
+"390": {
+"gap": [
+"div.sign 남해군에 먼저 필요한 앱 열 가지 ↕ p.nt 남해군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/238/": {
+"390": {
+"gap": [
+"div.sign 통영시에 먼저 필요한 앱 열 가지 ↕ p.nt 통영시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/28/": {
+"390": {
+"gap": [
+"div.sign 강서구에 먼저 필요한 앱 열 가지 ↕ p.nt 강서구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/37/": {
+"390": {
+"gap": [
+"div.sign 사하구에 먼저 필요한 앱 열 가지 ↕ p.nt 사하구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/46/": {
+"390": {
+"gap": [
+"div.sign 남구에 먼저 필요한 앱 열 가지 ↕ p.nt 남구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/55/": {
+"390": {
+"gap": [
+"div.sign 강화군에 먼저 필요한 앱 열 가지 ↕ p.nt 강화군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/64/": {
+"390": {
+"gap": [
+"div.sign 옹진군에 먼저 필요한 앱 열 가지 ↕ p.nt 옹진군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/73/": {
+"390": {
+"gap": [
+"div.sign 남구에 먼저 필요한 앱 열 가지 ↕ p.nt 남구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/82/": {
+"390": {
+"gap": [
+"div.sign 과천시에 먼저 필요한 앱 열 가지 ↕ p.nt 과천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/91/": {
+"390": {
+"gap": [
+"div.sign 성남시에 먼저 필요한 앱 열 가지 ↕ p.nt 성남시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/entrust/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
+]
+}
+},
+"https://www.gipax.kr/in/t/gympass/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 본전까지 13번 지금은 한 번에 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/noise/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 아직 재지 않았습니다 재기를 누르 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/sunrise/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 해 뜸 07:48, 해 짐 17: 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/tvsize/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 65, 75인치 눈이 편한 크기 14"
+]
+}
+},
+"https://www.gipax.kr/leapup100/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/perks/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/spare/": {
+"1280": {
+"gap": [
+"div.pan 부품 적기 재고를 들고 있는 데 ↕ div.pan 예비 수를 고치면 한 해 44,0 24"
+]
+},
+"390": {
+"gap": [
+"div.pan 부품 적기 재고를 들고 있는 데 ↕ div.pan 예비 수를 고치면 한 해 44,0 24"
+]
+}
+},
+"https://www.gipax.kr/voice/": {
+"1280": {
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 소통 창구 도움 VOICE BOX 20"
+]
+}
+},
+"https://www.gipax.kr/content.html": {
+"1280": {
+"gap": [
+"div.f-box ↕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 56"
+]
+}
+},
+"https://www.gipax.kr/car2/": {
 "1280": {
 "gap": [
 "summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
+]
+}
+},
+"https://www.gipax.kr/city/100/": {
+"390": {
+"gap": [
+"div.sign 연천군에 먼저 필요한 앱 열 가지 ↕ p.nt 연천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/11/": {
+"390": {
+"gap": [
+"div.sign 도봉구에 먼저 필요한 앱 열 가지 ↕ p.nt 도봉구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/119/": {
+"390": {
+"gap": [
+"div.sign 영월군에 먼저 필요한 앱 열 가지 ↕ p.nt 영월군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/128/": {
+"390": {
+"gap": [
+"div.sign 화천군에 먼저 필요한 앱 열 가지 ↕ p.nt 화천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/137/": {
+"390": {
+"gap": [
+"div.sign 제천시에 먼저 필요한 앱 열 가지 ↕ p.nt 제천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/146/": {
+"390": {
+"gap": [
+"div.sign 논산시에 먼저 필요한 앱 열 가지 ↕ p.nt 논산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/155/": {
+"390": {
+"gap": [
+"div.sign 청양군에 먼저 필요한 앱 열 가지 ↕ p.nt 청양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/164/": {
+"390": {
+"gap": [
+"div.sign 부안군에 먼저 필요한 앱 열 가지 ↕ p.nt 부안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/182/": {
+"390": {
+"gap": [
+"div.sign 담양군에 먼저 필요한 앱 열 가지 ↕ p.nt 담양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/191/": {
+"390": {
+"gap": [
+"div.sign 여수시에 먼저 필요한 앱 열 가지 ↕ p.nt 여수시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/20/": {
+"390": {
+"gap": [
+"div.sign 양천구에 먼저 필요한 앱 열 가지 ↕ p.nt 양천구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/209/": {
+"390": {
+"gap": [
+"div.sign 상주시에 먼저 필요한 앱 열 가지 ↕ p.nt 상주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/218/": {
+"390": {
+"gap": [
+"div.sign 울진군에 먼저 필요한 앱 열 가지 ↕ p.nt 울진군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/227/": {
+"390": {
+"gap": [
+"div.sign 고성군에 먼저 필요한 앱 열 가지 ↕ p.nt 고성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/236/": {
+"390": {
+"gap": [
+"div.sign 창녕군에 먼저 필요한 앱 열 가지 ↕ p.nt 창녕군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/26/": {
+"390": {
+"gap": [
+"div.sign 중랑구에 먼저 필요한 앱 열 가지 ↕ p.nt 중랑구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/35/": {
+"390": {
+"gap": [
+"div.sign 북구에 먼저 필요한 앱 열 가지 ↕ p.nt 북구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/44/": {
+"390": {
+"gap": [
+"div.sign 대구광역시에 먼저 필요한 앱 열 ↕ p.nt 대구광역시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/53/": {
+"390": {
+"gap": [
+"div.sign 중구에 먼저 필요한 앱 열 가지 ↕ p.nt 중구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/62/": {
+"390": {
+"gap": [
+"div.sign 연수구에 먼저 필요한 앱 열 가지 ↕ p.nt 연수구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/71/": {
+"390": {
+"gap": [
+"div.sign 중구에 먼저 필요한 앱 열 가지 ↕ p.nt 중구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/80/": {
+"390": {
+"gap": [
+"div.sign 가평군에 먼저 필요한 앱 열 가지 ↕ p.nt 가평군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/9/": {
+"390": {
+"gap": [
+"div.sign 금천구에 먼저 필요한 앱 열 가지 ↕ p.nt 금천구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/99/": {
+"390": {
+"gap": [
+"div.sign 여주시에 먼저 필요한 앱 열 가지 ↕ p.nt 여주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/in/baby/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 예시: 먹은 지 2시간 10분 오 14"
+]
+}
+},
+"https://www.gipax.kr/in/made/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 2027년 1월 18일(월) 무렵 14"
+]
+}
+},
+"https://www.gipax.kr/in/shoot/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 모두 100,000원 예약금 20 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/evcost/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 한 해에 1,022,308원 줄어 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/kidsay/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big \"구름이 이불을 덮었어\" 아래는 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/lift/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 한 번에 약 63kg 실제로 들어 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/movebox/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 상자 25개 열에 하나는 여유로 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/powerbank/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 약 3.6번 충전 담긴 힘은 74 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/tripready/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 떠나는 날까지 45일 지금 할 일 14"
+]
+}
+},
+"https://www.gipax.kr/mailorder/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
+]
+}
+},
+"https://www.gipax.kr/shop100/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/lens-legacy.html": {
+"1280": {
+"box": [
+"div.t5-box ✕ div#gip-hubtop 40개 서비스 중 필요한 곳을 한 1047x40 @2846",
+"div.t5-box ✕ div.gip-rl 40개 서비스 중 필요한 곳을 한 1047x40 @2846",
+"div.t5-box ✕ button.pl 서비스 찾기 → 107x27 @2855",
+"figure.h3-dia-box ✕ div#gip-hubtop 40개 서비스 중 필요한 곳을 한 901x15 @2846"
+]
+}
+},
+"https://www.gipax.kr/city/107/": {
+"390": {
+"gap": [
+"div.sign 평택시에 먼저 필요한 앱 열 가지 ↕ p.nt 평택시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/116/": {
+"390": {
+"gap": [
+"div.sign 속초시에 먼저 필요한 앱 열 가지 ↕ p.nt 속초시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/125/": {
+"390": {
+"gap": [
+"div.sign 태백시에 먼저 필요한 앱 열 가지 ↕ p.nt 태백시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/134/": {
+"390": {
+"gap": [
+"div.sign 영동군에 먼저 필요한 앱 열 가지 ↕ p.nt 영동군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/143/": {
+"390": {
+"gap": [
+"div.sign 계룡시에 먼저 필요한 앱 열 가지 ↕ p.nt 계룡시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/152/": {
+"390": {
+"gap": [
+"div.sign 아산시에 먼저 필요한 앱 열 가지 ↕ p.nt 아산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/161/": {
+"390": {
+"gap": [
+"div.sign 김제시에 먼저 필요한 앱 열 가지 ↕ p.nt 김제시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/170/": {
+"390": {
+"gap": [
+"div.sign 전주시에 먼저 필요한 앱 열 가지 ↕ p.nt 전주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/18/": {
+"390": {
+"gap": [
+"div.sign 성북구에 먼저 필요한 앱 열 가지 ↕ p.nt 성북구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/189/": {
+"390": {
+"gap": [
+"div.sign 순천시에 먼저 필요한 앱 열 가지 ↕ p.nt 순천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/198/": {
+"390": {
+"gap": [
+"div.sign 함평군에 먼저 필요한 앱 열 가지 ↕ p.nt 함평군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/206/": {
+"390": {
+"gap": [
+"div.sign 김천시에 먼저 필요한 앱 열 가지 ↕ p.nt 김천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/215/": {
+"390": {
+"gap": [
+"div.sign 영천시에 먼저 필요한 앱 열 가지 ↕ p.nt 영천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/224/": {
+"390": {
+"gap": [
+"div.sign 경상남도에 먼저 필요한 앱 열 가 ↕ p.nt 경상남도 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/233/": {
+"390": {
+"gap": [
+"div.sign 양산시에 먼저 필요한 앱 열 가지 ↕ p.nt 양산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/242/": {
+"390": {
+"gap": [
+"div.sign 합천군에 먼저 필요한 앱 열 가지 ↕ p.nt 합천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/32/": {
+"390": {
+"gap": [
+"div.sign 동구에 먼저 필요한 앱 열 가지 ↕ p.nt 동구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/41/": {
+"390": {
+"gap": [
+"div.sign 영도구에 먼저 필요한 앱 열 가지 ↕ p.nt 영도구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/50/": {
+"390": {
+"gap": [
+"div.sign 북구에 먼저 필요한 앱 열 가지 ↕ p.nt 북구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/6/": {
+"390": {
+"gap": [
+"div.sign 관악구에 먼저 필요한 앱 열 가지 ↕ p.nt 관악구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/69/": {
+"390": {
+"gap": [
+"div.sign 서구에 먼저 필요한 앱 열 가지 ↕ p.nt 서구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/78/": {
+"390": {
+"gap": [
+"div.sign 세종특별자치시에 먼저 필요한 앱 ↕ p.nt 세종특별자치시 공식 누리집이 아닙 18"
+]
+}
+},
+"https://www.gipax.kr/city/87/": {
+"390": {
+"gap": [
+"div.sign 김포시에 먼저 필요한 앱 열 가지 ↕ p.nt 김포시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/96/": {
+"390": {
+"gap": [
+"div.sign 안양시에 먼저 필요한 앱 열 가지 ↕ p.nt 안양시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/in/run/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div#bx.big 오늘은 28분 30초 걸립니다 1 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/datedgoal/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 한 주에 111,628원씩 300 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/imgtype/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 사진을 고르세요 여러 장을 한꺼번 14"
+]
+},
+"act": {
+"dead": [
+"button.b 모두 내려받기"
+]
+}
+},
+"https://www.gipax.kr/in/t/masknoise/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 틀기를 누르세요 이야기 소리가 겨 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/petlog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 콩이 4.4kg 아래는 예시입니다 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/remindall/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 5가지를 달력에 맡길 수 있습니다 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/sleeplog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 하루 평균 7시간 아래는 예시입니 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/tile/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 타일 27장, 4상자 넓이 4.3 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/wedplan/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 결혼식까지 270일 지금 할 일: 14"
+]
+}
+},
+"https://globalinvestpartner.com/": {
+"1280": {
+"box": [
+"div.os-wrap ✕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 1092x5 @5678",
+"div.ci-box ✕ div.in 중소기업 대표 전용 · 1분 자가 1088x25 @11976",
+"div.ci-box ✕ div.hd 중소기업 대표 전용 · 1분 자가 1086x24 @11977"
+]
+}
+},
+"https://policyfund.co.kr/": {
+"390": {
+"txt": [
+"i ✕ i 12x3 @13260",
+"span ✕ i 12x4 @13280",
+"span ✕ i 12x8 @13274",
+"span ✕ i 12x4 @13294"
+]
+}
+},
+"https://www.gipax.kr/avatar/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 27"
+]
+}
+},
+"https://www.gipax.kr/bizcredit/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+]
+}
+},
+"https://www.gipax.kr/city/1/": {
+"390": {
+"gap": [
+"div.sign 서울특별시에 먼저 필요한 앱 열 ↕ p.nt 서울특별시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/108/": {
+"390": {
+"gap": [
+"div.sign 포천시에 먼저 필요한 앱 열 가지 ↕ p.nt 포천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/117/": {
+"390": {
+"gap": [
+"div.sign 양구군에 먼저 필요한 앱 열 가지 ↕ p.nt 양구군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/126/": {
+"390": {
+"gap": [
+"div.sign 평창군에 먼저 필요한 앱 열 가지 ↕ p.nt 평창군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/135/": {
+"390": {
+"gap": [
+"div.sign 옥천군에 먼저 필요한 앱 열 가지 ↕ p.nt 옥천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/144/": {
+"390": {
+"gap": [
+"div.sign 공주시에 먼저 필요한 앱 열 가지 ↕ p.nt 공주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/153/": {
+"390": {
+"gap": [
+"div.sign 예산군에 먼저 필요한 앱 열 가지 ↕ p.nt 예산군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/162/": {
+"390": {
+"gap": [
+"div.sign 남원시에 먼저 필요한 앱 열 가지 ↕ p.nt 남원시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/171/": {
+"390": {
+"gap": [
+"div.sign 정읍시에 먼저 필요한 앱 열 가지 ↕ p.nt 정읍시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/180/": {
+"390": {
+"gap": [
+"div.sign 나주시에 먼저 필요한 앱 열 가지 ↕ p.nt 나주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/19/": {
+"390": {
+"gap": [
+"div.sign 송파구에 먼저 필요한 앱 열 가지 ↕ p.nt 송파구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/199/": {
+"390": {
+"gap": [
+"div.sign 해남군에 먼저 필요한 앱 열 가지 ↕ p.nt 해남군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/207/": {
+"390": {
+"gap": [
+"div.sign 문경시에 먼저 필요한 앱 열 가지 ↕ p.nt 문경시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/216/": {
+"390": {
+"gap": [
+"div.sign 예천군에 먼저 필요한 앱 열 가지 ↕ p.nt 예천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/225/": {
+"390": {
+"gap": [
+"div.sign 거제시에 먼저 필요한 앱 열 가지 ↕ p.nt 거제시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/234/": {
+"390": {
+"gap": [
+"div.sign 의령군에 먼저 필요한 앱 열 가지 ↕ p.nt 의령군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/243/": {
+"390": {
+"gap": [
+"div.sign 제주특별자치도에 먼저 필요한 앱 ↕ p.nt 제주특별자치도 공식 누리집이 아닙 18"
+]
+}
+},
+"https://www.gipax.kr/city/33/": {
+"390": {
+"gap": [
+"div.sign 동래구에 먼저 필요한 앱 열 가지 ↕ p.nt 동래구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/42/": {
+"390": {
+"gap": [
+"div.sign 중구에 먼저 필요한 앱 열 가지 ↕ p.nt 중구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/51/": {
+"390": {
+"gap": [
+"div.sign 서구에 먼저 필요한 앱 열 가지 ↕ p.nt 서구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/60/": {
+"390": {
+"gap": [
+"div.sign 부평구에 먼저 필요한 앱 열 가지 ↕ p.nt 부평구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/7/": {
+"390": {
+"gap": [
+"div.sign 광진구에 먼저 필요한 앱 열 가지 ↕ p.nt 광진구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/79/": {
+"390": {
+"gap": [
+"div.sign 경기도에 먼저 필요한 앱 열 가지 ↕ p.nt 경기도 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/88/": {
+"390": {
+"gap": [
+"div.sign 남양주시에 먼저 필요한 앱 열 가 ↕ p.nt 남양주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/97/": {
+"390": {
+"gap": [
+"div.sign 양주시에 먼저 필요한 앱 열 가지 ↕ p.nt 양주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/desk/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+]
+}
+},
+"https://www.gipax.kr/duedate/": {
+"1280": {
+"gap": [
+"div.pan 받은 주문 하루에 기계 돌리는 시 ↕ div.pan 받아도 됩니다. 2027년 1월 24"
+]
+},
+"390": {
+"gap": [
+"div.pan 받은 주문 하루에 기계 돌리는 시 ↕ div.pan 받아도 됩니다. 2027년 1월 24"
+]
+}
+},
+"https://www.gipax.kr/foreign/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
+]
+}
+},
+"https://www.gipax.kr/hanpan/deungbul/": {
+"act": {
+"dead": [
+"button. 1줄 1칸, 바위",
+"button. 1줄 2칸, 바위",
+"button. 1줄 3칸, 길",
+"button. 1줄 4칸, 바위",
+"button. 1줄 5칸, 꺼진 등",
+"button. 1줄 6칸, 길"
+]
+}
+},
+"https://www.gipax.kr/in/scan/": {
+"act": {
+"dead": [
+"button. 왼쪽 위 모서리. 화살표 키로 옮깁니",
+"button. 오른쪽 위 모서리. 화살표 키로 옮깁",
+"button. 오른쪽 아래 모서리. 화살표 키로 옮",
+"button. 왼쪽 아래 모서리. 화살표 키로 옮깁"
+]
+}
+},
+"https://www.gipax.kr/in/t/deskfit/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 의자 43cm, 책상 69cm 어 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/freeslot/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 3,000원 1년 동안 쓰는 값, ↕ div.big 비는 때가 21개입니다 주소를 보 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/interval/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 모두 12:35 16번 운동합니다 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/lendlog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 못 받은 물건 2개 아래는 예시입 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/meetday/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 되는 날을 고르세요 저녁 모임 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/phonetest/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 0 / 9 확인 아직 이상한 곳이 14"
 ]
 }
 },
 "https://www.gipax.kr/intro/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 14"
 ]
 }
 },
 "https://www.gipax.kr/minwage/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
+]
+}
+},
+"https://www.gipax.kr/review/": {
+"1280": {
+"gap": [
+"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
 ]
 }
 },
@@ -118,51 +1596,251 @@
 ]
 }
 },
-"https://www.gipax.kr/zh/homes/": {
-"1280": {
+"https://www.gipax.kr/city/101/": {
+"390": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 24"
+"div.sign 오산시에 먼저 필요한 앱 열 가지 ↕ p.nt 오산시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://matgimai.com/": {
-"1280": {
+"https://www.gipax.kr/city/110/": {
+"390": {
 "gap": [
-"div.c-box MATGIM AI · 한국형 AI ↕ div.gaxt-box AI를 쓰는 고객이 돈을 버는 구 24",
-"section 만든 사람들 — 1997년부터 경 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 24",
-"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
-"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.in AI 비서 전쟁 · 2026.12 48",
-"div.in AI 비서 전쟁 · 2026.12 ↕ div.in GIP-QUANTUM 차별화 20 48",
-"div.in GIP-QUANTUM 차별화 20 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
-"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
-"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.csd-card 고객 문의 창 궁금한 점은 자동 48",
-"div#mg-free-top 무료로 매일 쓰고, 모자랄 때만 ↕ section#faq 자주 묻는 질문 맡김 AI는 무엇 24",
-"section#notice 고지 맡김 AI는 출시 준비 중인 ↕ div.gax-box AI를 쓰는 고객이 돈을 버는 구 24",
-"div.gd-in GIP FAMILY CUSTOME ↕ section#gip-hye 맡김 혜자 혜택 — 돈 내기 전에 24"
+"div.sign 화성시에 먼저 필요한 앱 열 가지 ↕ p.nt 화성시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://baroapp.kr/drama/": {
+"https://www.gipax.kr/city/12/": {
+"390": {
+"gap": [
+"div.sign 동대문구에 먼저 필요한 앱 열 가 ↕ p.nt 동대문구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/129/": {
+"390": {
+"gap": [
+"div.sign 횡성군에 먼저 필요한 앱 열 가지 ↕ p.nt 횡성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/138/": {
+"390": {
+"gap": [
+"div.sign 증평군에 먼저 필요한 앱 열 가지 ↕ p.nt 증평군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/147/": {
+"390": {
+"gap": [
+"div.sign 당진시에 먼저 필요한 앱 열 가지 ↕ p.nt 당진시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/156/": {
+"390": {
+"gap": [
+"div.sign 태안군에 먼저 필요한 앱 열 가지 ↕ p.nt 태안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/165/": {
+"390": {
+"gap": [
+"div.sign 순창군에 먼저 필요한 앱 열 가지 ↕ p.nt 순창군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/174/": {
+"390": {
+"gap": [
+"div.sign 강진군에 먼저 필요한 앱 열 가지 ↕ p.nt 강진군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/183/": {
+"390": {
+"gap": [
+"div.sign 동구에 먼저 필요한 앱 열 가지 ↕ p.nt 동구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/192/": {
+"390": {
+"gap": [
+"div.sign 영광군에 먼저 필요한 앱 열 가지 ↕ p.nt 영광군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/200/": {
+"390": {
+"gap": [
+"div.sign 화순군에 먼저 필요한 앱 열 가지 ↕ p.nt 화순군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/21/": {
+"390": {
+"gap": [
+"div.sign 영등포구에 먼저 필요한 앱 열 가 ↕ p.nt 영등포구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/219/": {
+"390": {
+"gap": [
+"div.sign 의성군에 먼저 필요한 앱 열 가지 ↕ p.nt 의성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/228/": {
+"390": {
+"gap": [
+"div.sign 김해시에 먼저 필요한 앱 열 가지 ↕ p.nt 김해시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/237/": {
+"390": {
+"gap": [
+"div.sign 창원시에 먼저 필요한 앱 열 가지 ↕ p.nt 창원시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/27/": {
+"390": {
+"gap": [
+"div.sign 부산광역시에 먼저 필요한 앱 열 ↕ p.nt 부산광역시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/36/": {
+"390": {
+"gap": [
+"div.sign 사상구에 먼저 필요한 앱 열 가지 ↕ p.nt 사상구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/45/": {
+"390": {
+"gap": [
+"div.sign 군위군에 먼저 필요한 앱 열 가지 ↕ p.nt 군위군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/54/": {
+"390": {
+"gap": [
+"div.sign 인천광역시에 먼저 필요한 앱 열 ↕ p.nt 인천광역시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/63/": {
+"390": {
+"gap": [
+"div.sign 영종구에 먼저 필요한 앱 열 가지 ↕ p.nt 영종구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/72/": {
+"390": {
+"gap": [
+"div.sign 울산광역시에 먼저 필요한 앱 열 ↕ p.nt 울산광역시 공식 누리집이 아닙니다 18"
+]
+}
+},
+"https://www.gipax.kr/city/81/": {
+"390": {
+"gap": [
+"div.sign 고양시에 먼저 필요한 앱 열 가지 ↕ p.nt 고양시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/90/": {
+"390": {
+"gap": [
+"div.sign 부천시에 먼저 필요한 앱 열 가지 ↕ p.nt 부천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/in/car/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 예시: 엔진 오일, 1,200km 14"
+]
+}
+},
+"https://www.gipax.kr/in/moon/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 예시: 다음 시작은 1월 8일 무 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/callok/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 지금 전화해도 됩니다 미국 뉴욕은 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/exam30/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 시험까지 30일 지금 할 일: 범 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/knit/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 92코 잡고 168단 양 끝 시접 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/longdrive/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 13:30에 도착 모두 75,00 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/pulse/": {
 "act": {
 "dead": [
-"button#stop.btn ■ 멈춤"
+"button.b 뛸 때마다 누르기"
 ]
 }
 },
-"https://www.gipax.kr/equity/": {
-"1280": {
+"https://www.gipax.kr/in/t/sale2/": {
+"390": {
 "gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 성과 나눔 설계 SHARE PLA 20"
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 내는 돈 47,840원 실제 할인 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/studylog/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 일주일 동안 2시간 55분 아래는 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/turnclock/": {
+"act": {
+"dead": [
+"button.b 잠깐 멈춤"
 ]
 }
 },
 "https://www.gipax.kr/visit/": {
 "1280": {
 "box": [
-"article.c 예약 판매 『에이전틱 쇼크』 인간 ✕ b.sum 17,910원 13x28 @9376",
-"article.c 예약 판매 『실리콘 커튼』 반도체 ✕ b.sum 26,910원 13x28 @9376",
-"article.c 예약 판매 『지정학적 리스크의 가 ✕ b.sum 26,910원 13x28 @9376",
-"article.c 예약 판매 『금의 귀환과 디지털 ✕ b.sum 35,910원 13x28 @9376"
+"article.c 예약 판매 『에이전틱 쇼크』 인간 ✕ b.sum 17,910원 13x28 @9411",
+"article.c 예약 판매 『실리콘 커튼』 반도체 ✕ b.sum 26,910원 13x28 @9411",
+"article.c 예약 판매 『지정학적 리스크의 가 ✕ b.sum 26,910원 13x28 @9411",
+"article.c 예약 판매 『금의 귀환과 디지털 ✕ b.sum 35,910원 13x28 @9411"
 ]
 }
 },
@@ -178,129 +1856,178 @@
 ]
 }
 },
-"https://www.gipax.kr/reserve.html": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
-]
-}
-},
-"https://www.gipax.kr/content.html": {
-"1280": {
-"gap": [
-"div.f-box ↕ section#grn1.grn 중소기업 지원부터 일상생활에 필요 56"
-]
-}
-},
-"https://www.gipax.kr/onelifebook.html": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
-]
-}
-},
-"https://www.gipax.kr/calldesk/hospital/": {
-"1280": {
-"gap": [
-"section#gip-new-faqbot 같은 질문에는 챗봇이 먼저 답합니 ↕ div.w 2027년 1월 그랜드 오픈 GI 24"
-]
-}
-},
-"https://www.gipax.kr/car3/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/energy/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/in/t/reflex/": {
-"act": {
-"dead": [
-"button.b 누르고 기다리기"
-]
-}
-},
-"https://www.gipax.kr/landlord/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://www.gipax.kr/origin/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 40"
-]
-}
-},
-"https://www.gipax.kr/vacancy/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
-]
-}
-},
-"https://baroapp.kr/": {
+"https://www.gipax.kr/city/10/": {
 "390": {
-"txt": [
-"div.lv 인도네시아 ✕ h3 Aplikasi untuk Ind 22x9 @22494"
-]
-}
-},
-"https://www.gipax.kr/calldesk/restaurant/": {
-"1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 26"
+"div.sign 노원구에 먼저 필요한 앱 열 가지 ↕ p.nt 노원구 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/ewa/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 22"
-]
-}
-},
-"https://www.gipax.kr/global/it/": {
-"1280": {
-"fix": [
-"dialog#dg.nt ✕ button#wl. 10x48"
-]
-}
-},
-"https://www.gipax.kr/npl/": {
-"1280": {
-"gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 부실채권 바로 알기 NPL WAT 20"
-]
-}
-},
-"https://www.gipax.kr/perks/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 2"
-]
-}
-},
-"https://www.gipax.kr/subcontract/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
-]
-}
-},
-"https://chochanwoo7114-dot.github.io/gip-reserve/": {
+"https://www.gipax.kr/city/109/": {
 "390": {
-"fix": [
-"nav#upg-bar. ✕ button.csd-fab 109x44"
+"gap": [
+"div.sign 하남시에 먼저 필요한 앱 열 가지 ↕ p.nt 하남시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/118/": {
+"390": {
+"gap": [
+"div.sign 양양군에 먼저 필요한 앱 열 가지 ↕ p.nt 양양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/127/": {
+"390": {
+"gap": [
+"div.sign 홍천군에 먼저 필요한 앱 열 가지 ↕ p.nt 홍천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/136/": {
+"390": {
+"gap": [
+"div.sign 음성군에 먼저 필요한 앱 열 가지 ↕ p.nt 음성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/145/": {
+"390": {
+"gap": [
+"div.sign 금산군에 먼저 필요한 앱 열 가지 ↕ p.nt 금산군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/154/": {
+"390": {
+"gap": [
+"div.sign 천안시에 먼저 필요한 앱 열 가지 ↕ p.nt 천안시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/163/": {
+"390": {
+"gap": [
+"div.sign 무주군에 먼저 필요한 앱 열 가지 ↕ p.nt 무주군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/172/": {
+"390": {
+"gap": [
+"div.sign 진안군에 먼저 필요한 앱 열 가지 ↕ p.nt 진안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/181/": {
+"390": {
+"gap": [
+"div.sign 남구에 먼저 필요한 앱 열 가지 ↕ p.nt 남구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/190/": {
+"390": {
+"gap": [
+"div.sign 신안군에 먼저 필요한 앱 열 가지 ↕ p.nt 신안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/2/": {
+"390": {
+"gap": [
+"div.sign 강남구에 먼저 필요한 앱 열 가지 ↕ p.nt 강남구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/208/": {
+"390": {
+"gap": [
+"div.sign 봉화군에 먼저 필요한 앱 열 가지 ↕ p.nt 봉화군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/217/": {
+"390": {
+"gap": [
+"div.sign 울릉군에 먼저 필요한 앱 열 가지 ↕ p.nt 울릉군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/226/": {
+"390": {
+"gap": [
+"div.sign 거창군에 먼저 필요한 앱 열 가지 ↕ p.nt 거창군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/235/": {
+"390": {
+"gap": [
+"div.sign 진주시에 먼저 필요한 앱 열 가지 ↕ p.nt 진주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/25/": {
+"390": {
+"gap": [
+"div.sign 중구에 먼저 필요한 앱 열 가지 ↕ p.nt 중구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/34/": {
+"390": {
+"gap": [
+"div.sign 부산진구에 먼저 필요한 앱 열 가 ↕ p.nt 부산진구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/43/": {
+"390": {
+"gap": [
+"div.sign 해운대구에 먼저 필요한 앱 열 가 ↕ p.nt 해운대구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/52/": {
+"390": {
+"gap": [
+"div.sign 수성구에 먼저 필요한 앱 열 가지 ↕ p.nt 수성구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/61/": {
+"390": {
+"gap": [
+"div.sign 서해구에 먼저 필요한 앱 열 가지 ↕ p.nt 서해구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/70/": {
+"390": {
+"gap": [
+"div.sign 유성구에 먼저 필요한 앱 열 가지 ↕ p.nt 유성구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/8/": {
+"390": {
+"gap": [
+"div.sign 구로구에 먼저 필요한 앱 열 가지 ↕ p.nt 구로구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/89/": {
+"390": {
+"gap": [
+"div.sign 동두천시에 먼저 필요한 앱 열 가 ↕ p.nt 동두천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/98/": {
+"390": {
+"gap": [
+"div.sign 양평군에 먼저 필요한 앱 열 가지 ↕ p.nt 양평군 공식 누리집이 아닙니다. 18"
 ]
 }
 },
@@ -318,24 +2045,236 @@
 ]
 }
 },
-"https://www.gipax.kr/hire/": {
-"1280": {
+"https://www.gipax.kr/in/t/brew/": {
+"390": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 물 320g 저울에 올리고 숫자까 14"
 ]
 }
 },
-"https://www.gipax.kr/onepage/": {
-"1280": {
+"https://www.gipax.kr/in/t/giftbook/": {
+"390": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 16"
+"p#gpx-app.notranslate 2,000원 1년 동안 쓰는 값, ↕ div.big 준 돈 100,000원, 받은 돈 14"
 ]
 }
 },
-"https://www.gipax.kr/zh/": {
+"https://www.gipax.kr/in/t/roomrent/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 한 달 1,200,000원 함께 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/speedo/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 시작을 누르세요 위치는 이 기기 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/worthpay/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 3,000원 1년 동안 쓰는 값, ↕ div.big 고칠 것이 1가지입니다 고객이 얻 14"
+]
+}
+},
+"https://www.gipax.kr/vacancy/": {
 "1280": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 24"
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 상가 공실 해소 VACANCY F 20"
+]
+}
+},
+"https://baroapp.kr/": {
+"390": {
+"txt": [
+"div.lv 인도네시아 ✕ h3 Aplikasi untuk Ind 22x9 @22516"
+]
+}
+},
+"https://matgimai.com/": {
+"1280": {
+"gap": [
+"div.c-box MATGIM AI · 한국형 AI ↕ div.gaxt-box AI를 쓰는 고객이 돈을 버는 구 24",
+"section 만든 사람들 — 1997년부터 경 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 24",
+"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
+"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.in AI 비서 전쟁 · 2026.12 48",
+"div.in AI 비서 전쟁 · 2026.12 ↕ div.in GIP-QUANTUM 차별화 20 48",
+"div.in GIP-QUANTUM 차별화 20 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
+"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.wk-in 이번 주 새 기능 · 개발 로드맵 48",
+"div.wk-in 이번 주 새 기능 · 개발 로드맵 ↕ div.csd-card 고객 문의 창 궁금한 점은 자동 48",
+"div#mg-free-top 무료로 매일 쓰고, 모자랄 때만 ↕ section#faq 자주 묻는 질문 맡김 AI는 무엇 24",
+"section#notice 고지 맡김 AI는 출시 준비 중인 ↕ div.gax-box AI를 쓰는 고객이 돈을 버는 구 24"
+]
+}
+},
+"https://www.gipax.kr/city/106/": {
+"390": {
+"gap": [
+"div.sign 파주시에 먼저 필요한 앱 열 가지 ↕ p.nt 파주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/115/": {
+"390": {
+"gap": [
+"div.sign 삼척시에 먼저 필요한 앱 열 가지 ↕ p.nt 삼척시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/124/": {
+"390": {
+"gap": [
+"div.sign 춘천시에 먼저 필요한 앱 열 가지 ↕ p.nt 춘천시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/133/": {
+"390": {
+"gap": [
+"div.sign 보은군에 먼저 필요한 앱 열 가지 ↕ p.nt 보은군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/142/": {
+"390": {
+"gap": [
+"div.sign 충청남도에 먼저 필요한 앱 열 가 ↕ p.nt 충청남도 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/151/": {
+"390": {
+"gap": [
+"div.sign 서천군에 먼저 필요한 앱 열 가지 ↕ p.nt 서천군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/160/": {
+"390": {
+"gap": [
+"div.sign 군산시에 먼저 필요한 앱 열 가지 ↕ p.nt 군산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/17/": {
+"390": {
+"gap": [
+"div.sign 성동구에 먼저 필요한 앱 열 가지 ↕ p.nt 성동구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/179/": {
+"390": {
+"gap": [
+"div.sign 구례군에 먼저 필요한 앱 열 가지 ↕ p.nt 구례군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/188/": {
+"390": {
+"gap": [
+"div.sign 서구에 먼저 필요한 앱 열 가지 ↕ p.nt 서구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/197/": {
+"390": {
+"gap": [
+"div.sign 진도군에 먼저 필요한 앱 열 가지 ↕ p.nt 진도군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/205/": {
+"390": {
+"gap": [
+"div.sign 구미시에 먼저 필요한 앱 열 가지 ↕ p.nt 구미시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/214/": {
+"390": {
+"gap": [
+"div.sign 영주시에 먼저 필요한 앱 열 가지 ↕ p.nt 영주시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/223/": {
+"390": {
+"gap": [
+"div.sign 포항시에 먼저 필요한 앱 열 가지 ↕ p.nt 포항시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/232/": {
+"390": {
+"gap": [
+"div.sign 산청군에 먼저 필요한 앱 열 가지 ↕ p.nt 산청군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/241/": {
+"390": {
+"gap": [
+"div.sign 함양군에 먼저 필요한 앱 열 가지 ↕ p.nt 함양군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/31/": {
+"390": {
+"gap": [
+"div.sign 남구에 먼저 필요한 앱 열 가지 ↕ p.nt 남구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/40/": {
+"390": {
+"gap": [
+"div.sign 연제구에 먼저 필요한 앱 열 가지 ↕ p.nt 연제구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/5/": {
+"390": {
+"gap": [
+"div.sign 강서구에 먼저 필요한 앱 열 가지 ↕ p.nt 강서구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/59/": {
+"390": {
+"gap": [
+"div.sign 미추홀구에 먼저 필요한 앱 열 가 ↕ p.nt 미추홀구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/68/": {
+"390": {
+"gap": [
+"div.sign 동구에 먼저 필요한 앱 열 가지 ↕ p.nt 동구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/77/": {
+"390": {
+"gap": [
+"div.sign 중구에 먼저 필요한 앱 열 가지 ↕ p.nt 중구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/86/": {
+"390": {
+"gap": [
+"div.sign 군포시에 먼저 필요한 앱 열 가지 ↕ p.nt 군포시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/95/": {
+"390": {
+"gap": [
+"div.sign 안성시에 먼저 필요한 앱 열 가지 ↕ p.nt 안성시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
@@ -346,85 +2285,289 @@
 ]
 }
 },
-"https://www.gipax.kr/in/t/pulse/": {
+"https://www.gipax.kr/in/t/filetime/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 약 38분 지금 시작하면 12월 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/leavehome/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 확인 0 / 4 누르면서 눈으로 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/markphoto/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 사진을 고르고 손가락으로 끄세요 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/reflex/": {
 "act": {
 "dead": [
-"button.b 뛸 때마다 누르기"
+"button.b 누르고 기다리기"
 ]
 }
 },
-"https://www.gipax.kr/rate/": {
+"https://www.gipax.kr/in/t/weddingmeal/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 밥값 14,000,000원 올 사 14"
+]
+}
+},
+"https://www.gipax.kr/logistics/": {
 "1280": {
-"txt": [
-"b 사업자 신용 키우기 ✕ b 발주 타이밍 6x9 @5318",
-"b 이 상품에 걸어도 될까 ✕ b 사장님 하루 16x9 @5566",
-"b 단골 다시 부르기 ✕ b 우리 가게 체험 만들기 8x8 @6061",
-"b K-브랜드 해외 직판 엔진 ✕ b 한류지금 14x9 @6186"
+"gap": [
+"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 물류비 줄이기 LOGI SAVER 20"
 ]
 }
 },
-"https://baroapp.kr/booktube/": {
+"https://www.gipax.kr/supplyrisk/": {
+"1280": {
+"gap": [
+"div.pan 거래처 거래처 한 해에 끊길 가능 ↕ div.pan 한 해 평균 7,847,105원을 24"
+]
+},
+"390": {
+"gap": [
+"div.pan 거래처 거래처 한 해에 끊길 가능 ↕ div.pan 한 해 평균 7,847,105원을 24"
+]
+}
+},
+"https://baroapp.kr/drama/": {
 "act": {
 "dead": [
 "button#stop.btn ■ 멈춤"
 ]
 }
 },
-"https://intelcore.kr/masters/1/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 인텔코어 26"
-]
-}
-},
-"https://bojo24.co.kr/debt/": {
-"1280": {
-"gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 보조24 20"
-]
-}
-},
-"https://gipguard.kr/": {
+"https://www.gipax.kr/city/103/": {
 "390": {
 "gap": [
-"div.gpl 중소기업 보안 강화는 정부가 최대 ↕ div.gc GIP 자체 개발 · GIP GU 37",
-"div.gc GIP 자체 개발 · GIP GU ↕ div.q10 GUARD CORE 10단 · 양 37"
+"div.sign 의왕시에 먼저 필요한 앱 열 가지 ↕ p.nt 의왕시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/foreign/": {
-"1280": {
+"https://www.gipax.kr/city/112/": {
+"390": {
 "gap": [
-"summary 국회일보사 4개 매체 공동 주관 ↕ section#gph-sec 📱 폰으로 바로 쓰는 일터새단장 38"
+"div.sign 강릉시에 먼저 필요한 앱 열 가지 ↕ p.nt 강릉시 공식 누리집이 아닙니다. 18"
 ]
 }
 },
-"https://www.gipax.kr/hanpan/deungbul/": {
-"act": {
-"dead": [
-"button. 1줄 1칸, 길",
-"button. 1줄 2칸, 길",
-"button. 1줄 3칸, 길",
-"button. 1줄 4칸, 바위",
-"button. 1줄 7칸, 바위",
-"button. 1줄 8칸, 꺼진 등"
-]
-}
-},
-"https://www.gipax.kr/in/scan/": {
-"act": {
-"dead": [
-"button. 왼쪽 위 모서리. 화살표 키로 옮깁니",
-"button. 오른쪽 위 모서리. 화살표 키로 옮깁",
-"button. 오른쪽 아래 모서리. 화살표 키로 옮",
-"button. 왼쪽 아래 모서리. 화살표 키로 옮깁"
-]
-}
-},
-"https://www.gipax.kr/rbf/": {
-"1280": {
+"https://www.gipax.kr/city/121/": {
+"390": {
 "gap": [
-"section#gip-hye 일터새단장 혜자 혜택 — 돈 내기 ↕ footer.ft 매출 연동 자금 REVENUE L 20"
+"div.sign 인제군에 먼저 필요한 앱 열 가지 ↕ p.nt 인제군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/130/": {
+"390": {
+"gap": [
+"div.sign 충청북도에 먼저 필요한 앱 열 가 ↕ p.nt 충청북도 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/14/": {
+"390": {
+"gap": [
+"div.sign 마포구에 먼저 필요한 앱 열 가지 ↕ p.nt 마포구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/149/": {
+"390": {
+"gap": [
+"div.sign 부여군에 먼저 필요한 앱 열 가지 ↕ p.nt 부여군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/158/": {
+"390": {
+"gap": [
+"div.sign 전북특별자치도에 먼저 필요한 앱 ↕ p.nt 전북특별자치도 공식 누리집이 아닙 18"
+]
+}
+},
+"https://www.gipax.kr/city/167/": {
+"390": {
+"gap": [
+"div.sign 익산시에 먼저 필요한 앱 열 가지 ↕ p.nt 익산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/176/": {
+"390": {
+"gap": [
+"div.sign 곡성군에 먼저 필요한 앱 열 가지 ↕ p.nt 곡성군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/185/": {
+"390": {
+"gap": [
+"div.sign 무안군에 먼저 필요한 앱 열 가지 ↕ p.nt 무안군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/194/": {
+"390": {
+"gap": [
+"div.sign 완도군에 먼저 필요한 앱 열 가지 ↕ p.nt 완도군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/202/": {
+"390": {
+"gap": [
+"div.sign 경산시에 먼저 필요한 앱 열 가지 ↕ p.nt 경산시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/211/": {
+"390": {
+"gap": [
+"div.sign 안동시에 먼저 필요한 앱 열 가지 ↕ p.nt 안동시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/220/": {
+"390": {
+"gap": [
+"div.sign 청도군에 먼저 필요한 앱 열 가지 ↕ p.nt 청도군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/23/": {
+"390": {
+"gap": [
+"div.sign 은평구에 먼저 필요한 앱 열 가지 ↕ p.nt 은평구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/239/": {
+"390": {
+"gap": [
+"div.sign 하동군에 먼저 필요한 앱 열 가지 ↕ p.nt 하동군 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/29/": {
+"390": {
+"gap": [
+"div.sign 금정구에 먼저 필요한 앱 열 가지 ↕ p.nt 금정구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/38/": {
+"390": {
+"gap": [
+"div.sign 서구에 먼저 필요한 앱 열 가지 ↕ p.nt 서구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/47/": {
+"390": {
+"gap": [
+"div.sign 달서구에 먼저 필요한 앱 열 가지 ↕ p.nt 달서구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/56/": {
+"390": {
+"gap": [
+"div.sign 검단구에 먼저 필요한 앱 열 가지 ↕ p.nt 검단구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/65/": {
+"390": {
+"gap": [
+"div.sign 제물포구에 먼저 필요한 앱 열 가 ↕ p.nt 제물포구 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/74/": {
+"390": {
+"gap": [
+"div.sign 동구에 먼저 필요한 앱 열 가지 ↕ p.nt 동구 공식 누리집이 아닙니다. 지 18"
+]
+}
+},
+"https://www.gipax.kr/city/83/": {
+"390": {
+"gap": [
+"div.sign 광명시에 먼저 필요한 앱 열 가지 ↕ p.nt 광명시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/city/92/": {
+"390": {
+"gap": [
+"div.sign 수원시에 먼저 필요한 앱 열 가지 ↕ p.nt 수원시 공식 누리집이 아닙니다. 18"
+]
+}
+},
+"https://www.gipax.kr/in/coupon/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 예시: 3일 뒤 끝나는 쿠폰이 있 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/fabric/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 3마 길이 230cm(5% 여유) 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/hang/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 못 높이는 바닥에서 180cm 양 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/onepageplan/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 3,000원 1년 동안 쓰는 값, ↕ div.big 한 장이 다 찼습니다 이번 주에는 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/talktimer/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 모두 10:00 4부분 14"
+]
+}
+},
+"https://www.gipax.kr/in/t/vidframe/": {
+"390": {
+"gap": [
+"p#gpx-app.notranslate 1,000원 1년 동안 쓰는 값, ↕ div.big 영상을 고르세요 영상은 이 기기 14"
+]
+}
+},
+"https://www.gipax.kr/member/": {
+"390": {
+"gap": [
+"span.c 40장 ↕ span.c 50장 10",
+"span.c 50장 ↕ span.c 100장 편집기 10종 포함 10"
+]
+}
+},
+"https://chochanwoo7114-dot.github.io/gip-reserve/": {
+"390": {
+"fix": [
+"nav#upg-bar. ✕ button.csd-fab 109x44"
 ]
 }
 }
