@@ -54,10 +54,12 @@ def tiers():
     pick=[fr[0]]+[next(x for x in fr if x[1].startswith(s)) for s in('https://baroapp.kr/apps/compound','/rcon/','/bohumwhy/','/hanpan/')]
     F=[[p[1],u(p[5])] for p in P if u(p[5]).split('#')[0] in AU and u(p[5]) not in AU and p[3] in(2000,4000)]
     big=sorted((k,x) for k,v in T.items() if k>=100000 for x in v)
-    return dict(n0=len(AU)-len(pay),free=pick,t={k:T[k] for k in(1000,3000,5000)},doc=F,big=[[x[0],x[1],k] for k,x in big])
-# 값별 앱의 2만~30만 원대(2026-12-31 대표 지시). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
+    q=lambda lo,hi:[[p[1],u(p[5]),p[3]] for p in sorted(P,key=lambda p:p[3]) if lo<=p[3]<hi and not re.search('물풍선|충전권',p[1])]
+    return dict(lo={1000:q(1000,3000),3000:q(3000,5000)},n0=len(AU)-len(pay),free=pick,t={k:T[k] for k in(1000,3000,5000)},doc=F,big=[[x[0],x[1],k] for k,x in big])
+# 값별 앱의 1만~30만 원대(2026-12-31 대표 지시). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
 # 새로 만든 상품이 아니라 200/find.json 에 등록된 상품을 값으로 나눈 것이다. 먼저 보일 상품의 값이 바뀌면 그 칸에서 저절로 빠진다.
-BAND=[(20000,'무료 앱에서 먼저 셈해 보고 이어 쓰는 서식과 키트입니다.','Forms and kits that carry on from the free apps.',['BAD-ORDER','INSA-OFFBOARD','MAILORDER-8','PAYSLIP-8','SUBCONTRACT-10']),
+BAND=[(10000,'바로 받는 서식 묶음과 한 달 이용권, 맞춤 점검표입니다.','Form packs, one-month passes and checklists made for you.',['INSA-KIT','JS-AFTER','SAFE-PPE','CAMPUS-1','PAYSLIP-5']),
+(20000,'무료 앱에서 먼저 셈해 보고 이어 쓰는 서식과 키트입니다.','Forms and kits that carry on from the free apps.',['BAD-ORDER','INSA-OFFBOARD','MAILORDER-8','PAYSLIP-8','SUBCONTRACT-10']),
 (30000,'한 해 동안 쓰는 챙김장과 서식 묶음입니다.','Year-long planners and form sets.',['BIZ-Y1','ENG-REPORT','END-NOTE','EQ-RULE','BR-PRICE']),
 (50000,'우리 회사 사정에 맞춘 실행표와 시작 키트입니다.','Action plans and starter kits made for your case.',['CASH-PLAN','SOLO-KIT','CDR-SETUP','SEN-PLAN','INTRO-1']),
 (100000,'한 해 이용권과 월 관리, 상황별 한 벌입니다.','Yearly passes, monthly care and complete sets.',['SAFE-YEAR','WEB-CARE','RV-AUDIT','BIG-OPEN-3','BIG-HOME-3']),
