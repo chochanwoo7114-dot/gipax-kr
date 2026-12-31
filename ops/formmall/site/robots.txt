@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /done.html
+Sitemap: https://formmall.kr/sitemap.xml

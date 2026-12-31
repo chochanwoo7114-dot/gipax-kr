@@ -165,7 +165,7 @@ async function readCoupon(env, code) {
   try { const c = JSON.parse(new TextDecoder().decode(unb64u(body))); return c; } catch (e) { return null; }
 }
 const couponPrice = (price, rate) => Math.round(price * (100 - rate) / 100 / 10) * 10;
-const ALLOW_ORIGINS = ['https://www.gipax.kr', 'https://gipax.kr'];
+const ALLOW_ORIGINS = ['https://www.gipax.kr', 'https://gipax.kr', 'https://formmall.kr', 'https://www.formmall.kr'];
 
 function cors(origin) {
   const o = ALLOW_ORIGINS.includes(origin) ? origin : ALLOW_ORIGINS[0];

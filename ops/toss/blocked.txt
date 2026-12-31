@@ -1,0 +1,40 @@
+# 토스에 내지 않는 홈. 구분|토스 업종|홈|주소|상품 묶음 id(있으면)
+불가|상조/장례서비스|마무리 준비 창구|/ending/|ending
+불가|상조/장례서비스|장례비 지킴이|/jangrye/|
+불가|상조/장례서비스|시니어 이음|/senior/|senior
+불가|부동산 경매|경공매 최저가 내비|/auction/|auction
+불가|부동산 경매|부실채권 바로 알기|/npl/|npl
+불가|예적금/대출|이자체크|/rate/|
+불가|예적금/대출|금리 갈아타기 도움|/refi/|refi
+불가|예적금/대출|매출 연동 자금|/rbf/|rbf
+불가|예적금/대출|빚 길잡이|/debt/|debt
+불가|예적금/대출|빚숨통|/debtstop/|
+불가|예적금/대출|점수길|/creditup/|
+불가|예적금/대출|사업자 신용 키우기|/bizcredit/|bizcredit
+불가|예적금/대출|급여 미리 받기 도움|/ewa/|ewah
+불가|펀딩|GIP 슈퍼앱(크라우드펀딩 기획서)|/app/|superapp
+불가|선결제|맡김AI 충전권|https://matgimai.com/|mtg
+불가|선결제|감사 물풍선(응원 결제)|/growth/#balloon|balloon
+불가|AI 분석 서비스|AI 전화상담원(녹음 처리, 100건 충전)|/calldesk/|cdoutcome firstsub
+불가|채팅|반복 질문 챗봇|/calldesk/chatbot/|faqbot
+불가|채팅|밤낮상담원|/agentbuild|agentbuild
+불가|채팅|시니어 친구 찾기|/friends/|
+불가|채팅|만난 다음|/after/|
+불가|마케팅 목적 서비스|GIPAX AI 마케팅|/aimarketing/|
+불가|마케팅 목적 서비스|AI 답에 우리 가게|/aianswer/|
+불가|마케팅 목적 서비스|콘텐츠방앗간|/content|content
+불가|마케팅 목적 서비스|평판도움|/review/|review
+제한|광고|광고 영상 100과 사진 한 장 쇼츠|/adfilm/|shortsad
+제한|광고|공공 쇼츠 광고|/adshorts/|
+제한|광고|전문직 숏폼 대행|/proshorts/|
+제한|유사투자자문|큐렌즈|https://intelcore.kr/qlens|qlens
+제한|유사투자자문|주식도장|https://stockdojo.kr/|
+제한|보험|보험금 받아내기|/bohumwhy/|
+제한|보험|보험금 다시 묻기|/claimask/|
+제한|컨설팅|반나절임원|/halfday/|halfday
+제한|컨설팅|승계 이음|/ieum/|ieum
+제한|임대료|임대인 장부|/landlord/|landlord
+제한|임대료|상가 공실 해소와 재계약|/vacancy/|vacancy lease
+주의|사주와 운세|삶의 신호|/lifesignal/|
+주의|법률 서비스|헬로법|/hellawyer/|law
+주의|법률 서비스|물음길|/mureum/|

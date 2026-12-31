@@ -145,6 +145,7 @@ AI 답에 우리 가게(`/aianswer/`)의 업종 10가지 질문, 지시문 70가
 
 ## 토스 입점 기준 (2026-12-31 대표 지시)
 토스로 받는 상품은 `ops/toss/RULES.md` 의 입점 불가, 제한 업종에 닿지 않아야 한다. 경매, 장례, 대출, 펀딩, 광고와 마케팅, 충전, 챗봇과 녹음 분석 묶음은 `pay/products.js` 의 consultTiers.D 에 두고 online 에 넣지 않는다. 심사 때만 숨겼다가 되돌리지 않는다.
+내지 않는 홈 목록은 `ops/toss/blocked.txt`, 새로 신청할 서식 전용 사이트는 `ops/formmall/build.py`(결과 site/), 검사는 `python3 ops/toss/check.py`(틀림 0이어야 신청하고 올린다). 서식 상품이나 값을 바꾸면 둘을 차례로 돌린다. 승인받은 주소에서만 토스 키를 쓴다.
 
 ## CI 여섯 벌 (2026-12-31 대표가 주신 CI)
 FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSADOUM(insa), SAFETY DOUM(safety). 그림은 `ops/ci6/marks.py`, 소개 글과 색은 `ops/ci6/data.py`, 파일은 `ops/ci6/ci.py`(마크를 고쳤을 때만)로 뽑는다. 이 홈들이나 200홈 화면을 다시 만든 뒤에는 `python3 ops/ci6/apply.py --sprite` 를 돌린다. 로고 파일은 홈마다 `ci/` 에 있다(흰 바탕, 어두운 바탕, 한 색, 앱 아이콘).

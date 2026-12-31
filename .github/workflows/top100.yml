@@ -22,6 +22,7 @@ jobs:
         run: |
           python3 ops/top100/apply.py
           python3 ops/typo/fix.py
+          python3 ops/toss/check.py || echo "::warning::토스 기준에 닿는 상품이 있습니다. ops/toss/check.py 결과를 보세요"
           python3 ops/geo/org.py
           pip install -q beautifulsoup4 && python3 ops/geo/read.py
           python3 ops/dock/apply.py
