@@ -56,7 +56,7 @@ def tiers():
     big=sorted((k,x) for k,v in T.items() if k>=100000 for x in v)
     q=lambda lo,hi:[[p[1],u(p[5]),p[3]] for p in sorted(P,key=lambda p:p[3]) if lo<=p[3]<hi and not re.search('물풍선|충전권',p[1])]
     return dict(lo={1000:q(1000,3000),3000:q(3000,5000)},n0=len(AU)-len(pay),free=pick,t={k:T[k] for k in(1000,3000,5000)},doc=F,big=[[x[0],x[1],k] for k,x in big])
-# 값별 앱의 1만~30만 원대(2026-12-31 대표 지시). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
+# 값별 앱의 1만~30만 원대와 50만, 100만 원대(2026-12-31 대표 지시: 마지막 줄은 왼쪽 50만, 가운데 100만, 오른쪽 330만 원부터). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
 # 새로 만든 상품이 아니라 200/find.json 에 등록된 상품을 값으로 나눈 것이다. 먼저 보일 상품의 값이 바뀌면 그 칸에서 저절로 빠진다.
 BAND=[(10000,'바로 받는 서식 묶음과 한 달 이용권, 맞춤 점검표입니다.','Form packs, one-month passes and checklists made for you.',['INSA-KIT','JS-AFTER','SAFE-PPE','CAMPUS-1','PAYSLIP-5']),
 (20000,'무료 앱에서 먼저 셈해 보고 이어 쓰는 서식과 키트입니다.','Forms and kits that carry on from the free apps.',['BAD-ORDER','INSA-OFFBOARD','MAILORDER-8','PAYSLIP-8','SUBCONTRACT-10']),
@@ -64,11 +64,13 @@ BAND=[(10000,'바로 받는 서식 묶음과 한 달 이용권, 맞춤 점검표
 (50000,'우리 회사 사정에 맞춘 실행표와 시작 키트입니다.','Action plans and starter kits made for your case.',['CASH-PLAN','SOLO-KIT','CDR-SETUP','SEN-PLAN','INTRO-1']),
 (100000,'한 해 이용권과 월 관리, 상황별 한 벌입니다.','Yearly passes, monthly care and complete sets.',['SAFE-YEAR','WEB-CARE','RV-AUDIT','BIG-OPEN-3','BIG-HOME-3']),
 (200000,'맡기면 만들어 드리는 자료와 영상, 과정입니다.','Documents, films and courses we make for you.',['INTRO-2','EX-SAMPLE','CC-NUM','TG-RFQ','BIZ-07']),
-(300000,'수출, 홍보, 직원 서류를 한 번에 맡깁니다.','Export, publicity and staff paperwork, handled.',['BIZ-06','NEWS-PR','DUB-1','MG-LINK','CC-YEAR'])]
+(300000,'수출, 홍보, 직원 서류를 한 번에 맡깁니다.','Export, publicity and staff paperwork, handled.',['BIZ-06','NEWS-PR','DUB-1','MG-LINK','CC-YEAR']),
+(500000,'한 가지 일을 전문가에게 맡기거나 바이어와 매입처를 찾습니다.','One job done by a specialist, or a list of buyers.',['EX-MATCH','HD-CASH','AITX-DIAG','SK-BUYER','CF-MONTH']),
+(1000000,'홈페이지, 직원 교육, 수출 준비처럼 한 사업을 통째로 맡깁니다.','A whole project: a website, staff training or export.',['WEB-SITE','CC-TEAM','KB-START','LIBRARY-2','BIZ-16'])]
 def bands():
     P=jl('/200/find.json')['p'];o=[]
     for lo,ko,en,first in BAND:
-        z=sorted((p for p in P if lo<=p[3]<lo+(10000 if lo<100000 else 100000)),key=lambda p:p[3]);by={p[0]:p for p in z}
+        z=sorted((p for p in P if lo<=p[3]<lo+(10000 if lo<100000 else 100000 if lo<1000000 else 1000000)),key=lambda p:p[3]);by={p[0]:p for p in z}
         top=[by[c] for c in first if c in by];top+=[p for p in z if p not in top][:5-len(top)]
         r=lambda p:[p[1],p[5].replace('https://www.gipax.kr',''),p[3]]
         if z:o.append((lo,ko,en,[r(p) for p in top],[r(p) for p in z]))
