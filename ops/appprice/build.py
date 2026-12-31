@@ -58,6 +58,14 @@ for u in list(ids)+[x for x in free if x.startswith('/')]:  # 무료로 되돌�
     if os.path.exists(f):
         s=rd(f)
         if SC.search(s):back+=wr(f,re.sub(r'("price": ?)"\d+"',r'\g<1>"0"',SC.sub('',s),count=1))
+# 무료 앱에는 무료라고 적는다. 화면에 '무료' 글이 없는 우리말 앱만(2027-01-01: 유료로 바꿀 때 '무료' 글이 함께 빠져 무료 앱인지 알 수 없었다)
+FREE='<p class="gpx-free" style="margin:12px 0 14px;padding:9px 14px;background:#fff;color:#14233b;border:1px solid #14233b;font-size:16px;line-height:1.5;width:fit-content;max-width:100%;box-sizing:border-box"><b>무료</b> 가입하지 않고 씁니다.</p>';fr=0
+for u in list(ids)+list(free):
+    f=R+u+'index.html'
+    if not re.match(r'/(salim|jip|in|libapp|city)/',u) or not os.path.exists(f):continue
+    s=rd(f);t=s.replace(FREE,'')
+    if u in free and '무료' not in t:t=re.sub(r'</h1>(?:\s*<p\b[^>]*>(?:(?!</p>).)*</p>)?',lambda m:m[0]+FREE,t,count=1,flags=re.S)
+    if t!=s:fr+=wr(f,t)
 # 앱을 모은 화면
 ST='<style id="gpx-won">a[data-won]:after{content:attr(data-won);display:inline-block;margin-left:.4em;font-weight:700;font-size:.88em;white-space:nowrap;opacity:.85;grid-column:-2/-1}</style>'
 ROOT={u.strip('/').split('/')[0] for u in T}|{'trade','money100','global','homes','aianswer','pro'};hub=0
@@ -81,4 +89,4 @@ js=0
 for f in('teum/app.js','teum/goods.js','relief/app.js'):
     s=rd(R+'/'+f);t=s.replace("에 바로 쓰는 무료 도구입니다.`","에 바로 쓰는 도구입니다.`").replace("n?n.toLocaleString()+'원':'무료'}","n?n.toLocaleString()+'원':h.T.g=='c'?'무료':'앱 값에 포함'}").replace('화면에서 써 보는 것은 무료','결제가 열리기 전까지 화면에서 써 보는 것은 무료') if '결제가 열리기 전까지 화면에서' not in s else s
     js+=wr(R+'/'+f,t)
-print('유료로 바꾼 앱',len(T),'무료',len(free),'이미 파는 것',sum(x[6] for x in O),'| 고친 앱 화면',ch,'되돌림',back,'모은 화면',hub,'스크립트',js)
+print('유료로 바꾼 앱',len(T),'무료',len(free),'이미 파는 것',sum(x[6] for x in O),'| 고친 앱 화면',ch,'되돌림',back,'무료라고 적은 앱',fr,'모은 화면',hub,'스크립트',js)

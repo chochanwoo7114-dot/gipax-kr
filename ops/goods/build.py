@@ -8,6 +8,8 @@ G=json.loads(subprocess.check_output(['node','-e',"global.window={};require(proc
 ORG={'@type':'Organization','@id':U+'/#org','name':'지팍스(GIPAX)','url':U+'/'}
 fb=re.search(r'<nav class="fb.*?</nav>',rd(R+'/minwon/index.html'),re.S)[0]
 foot=re.search(r'<footer.*?</footer>',rd(R+'/aianswer/index.html'),re.S)[0]
+if '환불' not in foot:foot=foot.replace('이용약관</a>','이용약관</a><a href="/#refund">환불 안내</a>',1)
+ASK='<script src="/lib/askai.js?v=1" defer></script>'  # 첫 화면의 AI 질문 창
 W=lambda n:f'{n:,}원'
 def cl(s):return re.sub(r'\s*[·—]\s*공급가[^·]*$','',s).replace(' — ',': ').replace(' · ',', ').strip()
 def page(p,t,D,body,ld,h,q,nav,go=''):
@@ -15,7 +17,7 @@ def page(p,t,D,body,ld,h,q,nav,go=''):
     open(o+'index.html','w',encoding='utf8').write(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(t)}</title><meta name="description" content="{E(D)}"><link rel="canonical" href="{u}"><meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(D)}"><meta property="og:image" content="{U}/goods/og.png"><meta property="og:url" content="{u}"><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="#12304a"><link rel="icon" type="image/svg+xml" href="/goods/mark.svg"><link rel="apple-touch-icon" href="/goods/icon-192.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap"><link rel="stylesheet" href="/trend/t.css?v=4"><link rel="stylesheet" href="/goods/g.css?v=3"><script type="application/ld+json">{J(ld)}</script></head><body style="--k:#12304a;--a:#1b5e8c;--p:#eef4f8;--y:#ffc94d"><a class="gip-skip" href="#gip-main">본문 바로가기</a>{fb}
 <header><div class="w"><a class="lg" href="/goods/"><img src="/goods/mark.svg" alt="" width="44" height="44"><span><b>지팍스 오르빗 상품 안내</b><small class="notranslate" translate="no">GIPAX ORBIT GOODS</small></span></a><nav aria-label="주요 메뉴">{nav}</nav></div></header>
 <main id="gip-main"><div class="he"><div class="w"><h1>{h}</h1><p>{E(q)}</p>{go}</div></div>{body}</main>
-{foot}<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=3" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script></body></html>''')
+{foot}<script src="https://baroapp.kr/shared/gip-tr.js?v=1" defer></script><script src="/where/flag.js?v=3" defer></script><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script><script src="https://baroapp.kr/shared/gip-art.js?v=1" defer></script>{ASK if not p else ""}</body></html>''')
     return u
 NM=lambda g:re.split(r'\s*[·:]\s*',g['brand'].replace(' — ',': '))[0].strip()
 TW={x for x in map(NM,G) if sum(NM(g)==x for g in G)>1}   # 이름이 같은 묶음은 뒤의 설명을 붙여 제목이 겹치지 않게 한다

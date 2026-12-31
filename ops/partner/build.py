@@ -40,7 +40,7 @@ P=head('지역 본부장 지원실: 보증금 없이 소개부터 시작 | 지�
 {FORM('frtcsmi','등록과 접수','보내시면 접수번호가 나옵니다. 돈은 받지 않습니다. 돈을 먼저 보내라는 연락을 받으면 02-783-3114로 확인하세요.')}</main>'''+FOOT+f'<script type="application/json" id="d">{json.dumps(js,ensure_ascii=False).replace("</","<\\/")}</script><script src="/partner/app.js?v=2" defer></script>'+JS
 g={};[g.setdefault(a,[]).append((b,c)) for a,b,c in D['kr']]
 Q=head('기관별 새 제안 42가지: 자치단체, 도서관, 대학, 조합 | 지팍스 오르빗','자치단체, 도서관, 대학, 중소기업 협동조합, 아파트, 학교, 시장 등 14개 분야에 맞춘 새 앱과 안내 아이디어 42가지입니다. 기관이 요청하시면 먼저 맞춰 드립니다.','/ideas/')+f'''<a href="/city/">자치단체</a><a href="/libapp/">도서관</a><a href="/univ/">대학</a><a href="/sme/">조합</a></nav></header>
-<main><section class="hero"><div class="w"><h1>우리 기관에 먼저 필요한 것을 골라 주세요</h1><p>14개 분야에 세 가지씩, 마흔두 가지 제안입니다. 아직 열려 있는 앱이 아니며, 요청하신 기관에 맞춰 먼저 만듭니다. 비슷한 앱이 이미 있으면 바로 보여 드립니다.</p></div></section>
+<main><section class="hero"><div class="w"><h1>우리 기관에 먼저 필요한 것을 골라 주세요</h1><p>14개 분야에 세 가지씩, 마흔두 가지 제안입니다. 아직 열려 있는 앱이 아니며, 요청하신 기관에 맞춰 먼저 만듭니다. 비슷한 앱이 이미 있으면 바로 보여 드립니다.</p><p><button type="button" class="b s" onclick="print()">제안 목록 인쇄하기</button></p></div></section>
 <section class="w id">{''.join(f'<article><h2>{e(s)}</h2><dl>'+''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a,b in v)+f'</dl><button class="b s" data-ask="g" data-seg="{e(s)}">이 분야로 묻기</button></article>' for s,v in g.items())}</section>
 {FORM('gtc','우리 기관에 맞춰 보기','고른 제안 이름을 내용에 적어 주세요. 담당자가 영업일 하루 안에 답합니다.')}</main>'''+FOOT+f'<script type="application/json" id="d">{json.dumps(dict(k=js["k"]),ensure_ascii=False)}</script><script src="/partner/app.js?v=2" defer></script>'+JS
 for p,x in(('partner',P),('ideas',Q)):os.makedirs(f'{R}/{p}',exist_ok=True);open(f'{R}/{p}/index.html','w',encoding='utf8').write(x)
