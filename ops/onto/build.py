@@ -31,7 +31,7 @@ apps=[];pages=collections.OrderedDict()
 for g in AP:
     for a in g[2]:
         r=rel(a[2]);o=by.get('/'+r.strip('/').split('/')[0]) if r.startswith('/') else None
-        y=dict(n=a[0],d=a[1],u=ab(a[2]),c=g[0],h=o,p=price.get(r,0));apps.append(y)
+        y=dict(n=a[0],d=a[1],u=ab(a[2]),c=g[0],h=o,p=price.get(r) or (a[4] if len(a)>4 else 0));apps.append(y)
         if o:o['apps'].append(y)
         f=file(a[2])
         if f:pages.setdefault(f,[]).append(y)
@@ -81,7 +81,7 @@ for x in homes:
     s=head(o,[n]+keep,o);ch[1]+=save(f,o,s)
 bk=[b for b in HD['b'] if b[3]];BS='https://intelcore.kr/books/'
 O=R+'/ontology';os.makedirs(O,exist_ok=True)
-org={'@type':'Organization','@id':W+'/#org','name':'지팍스(GIPAX)','alternateName':['지팍스','GIPAX'],'url':W+'/','logo':W+'/total/ci/logo.png','telephone':'+82-2-783-3114','email':'news@dailypress.co.kr','description':'업무와 생활의 불편을 무료 앱과 서식, 상품으로 푸는 한국 회사. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름이다.','address':{'@type':'PostalAddress','addressCountry':'KR','addressLocality':'서울','streetAddress':'강남구 봉은사로 317, 2층 2426호'},'parentOrganization':{'@id':'https://globalinvestpartner.com/#gip','@type':'Organization','name':'GIP(Global Invest Partner)','url':'https://globalinvestpartner.com/'}}
+org={'@type':'Organization','@id':W+'/#org','name':'지팍스(GIPAX)','alternateName':['지팍스','GIPAX'],'url':W+'/','logo':W+'/total/ci/logo.png','telephone':'+82-2-783-3114','email':'news@dailypress.co.kr','description':'업무와 생활의 불편을 앱과 서식, 상품으로 푸는 한국 회사. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름이다.','address':{'@type':'PostalAddress','addressCountry':'KR','addressLocality':'서울','streetAddress':'강남구 봉은사로 317, 2층 2426호'},'parentOrganization':{'@id':'https://globalinvestpartner.com/#gip','@type':'Organization','name':'GIP(Global Invest Partner)','url':'https://globalinvestpartner.com/'}}
 hn=[{'@type':'Service','@id':hid(x),'name':x['n'],**({'alternateName':x['en']} if x['en'] else {}),'url':x['u'],'description':x['d'],'serviceType':x['s'],'provider':ORG,'isRelatedTo':[{'@id':hid(b)} for b in x['near']]} for x in homes]
 bn=[{'@type':'Book','name':b[0],'alternativeHeadline':b[1],'isPartOf':{'@type':'BookSeries','name':HD['t'][b[2]]},'inLanguage':'ko','author':{'@type':'Person','name':'조찬우'},'creativeWorkStatus':'예약 받는 중','url':BS} for b in bk]
 put=lambda n,g:open(O+'/'+n,'w',encoding='utf8').write(json.dumps({'@context':'https://schema.org','@graph':g},ensure_ascii=False,separators=(',',':')))
@@ -92,7 +92,7 @@ S=collections.OrderedDict()
 for x in homes:S.setdefault(x['s'],[]).append(x)
 nf=sum(1 for y in apps if not y['p']);lk=sum(len(x['near']) for x in homes)//2
 N=lambda v:f'{v:,}'
-QA=[('지팍스는 무엇을 하는 회사인가요?',f'업무와 생활에서 되풀이되는 불편을 무료 앱과 서식, 상품으로 푸는 한국 회사입니다. 불편 하나를 홈 하나가 맡고, 지금 열린 홈은 {N(len(homes))}곳입니다.'),
+QA=[('지팍스는 무엇을 하는 회사인가요?',f'업무와 생활에서 되풀이되는 불편을 앱과 서식, 상품으로 푸는 한국 회사입니다. 불편 하나를 홈 하나가 맡고, 지금 열린 홈은 {N(len(homes))}곳입니다.'),
 ('GIPAX는 무슨 뜻인가요?','GIP(Global Invest Partner)에 AI 전환을 뜻하는 AX(AI Transformation)를 더한 이름입니다.'),
 ('이름이 같은 다른 회사와 관계가 있나요?','아닙니다. 여기서 말하는 지팍스(GIPAX)는 서울 강남구에 있는 사업자등록번호 882-01-04477, 누리집 www.gipax.kr 의 지팍스입니다. 이름이 같거나 비슷한 다른 회사, 그리고 글자가 같은 해외 펀드 종목 기호 GIPAX와는 관계가 없습니다.'),
 ('무료로 쓸 수 있는 것은 무엇인가요?',f'앱 {N(len(apps))}개 가운데 {N(nf)}개는 가입과 결제 없이 씁니다. 나머지는 1,000원부터이고 값은 앱 화면에 적혀 있습니다.'),
@@ -116,7 +116,7 @@ if hx not in old:open(pg,'w',encoding='utf8').write(new.replace('</body>',hx+'</
 p=R+'/llms.txt';l=open(p,encoding='utf8').read();i=l.index('## 이 도메인의 하위 사이트')
 hd=f'''# 지팍스(GIPAX)
 
-> 업무와 생활에서 되풀이되는 불편을 무료 앱과 서식, 상품으로 푸는 한국 회사입니다. 열린 홈 {N(len(homes))}곳, 앱 {N(len(apps))}개(무료 {N(nf)}개), 상품 {N(len(FD))}가지. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름입니다.
+> 업무와 생활에서 되풀이되는 불편을 앱과 서식, 상품으로 푸는 한국 회사입니다. 열린 홈 {N(len(homes))}곳, 앱 {N(len(apps))}개(무료 {N(nf)}개), 상품 {N(len(FD))}가지. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름입니다.
 
 - 대표 홈: {W}/total/ (영어 {W}/total/en/)
 - 홈, 앱, 상품, 책의 이음(온톨로지): {W}/ontology/

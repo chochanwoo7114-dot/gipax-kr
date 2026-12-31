@@ -47,15 +47,15 @@ def apps():
         o+=p
     assert len(o)==100,len(o);return [o[g*4+k] for k in range(4) for g in range(25)]
 def tiers():
-    d=jl('/global/all-apps.json');u=lambda x:x.replace('https://www.gipax.kr','');AU={u(a[2]):a[0] for g in d['g'] for a in g[2]};P=jl('/200/find.json')['p'];T={}
-    for p in P:
-        if u(p[5]) in AU:T.setdefault(p[3],[]).append([p[1],u(p[5])])
-    pay={x[1] for v in T.values() for x in v};fr=[[a[0],u(a[2])] for k in ('생활','돈 공부','회사와 가게','건설 현장','금융과 돈 걱정','게임') for g in d['g'] if g[0]==k for a in g[2] if u(a[2]) not in pay]
-    pick=[fr[0]]+[next(x for x in fr if x[1].startswith(s)) for s in('https://baroapp.kr/apps/compound','/rcon/','/bohumwhy/','/hanpan/')]
+    """0원, 1,000~2,000, 3,000~4,000, 5,000, 10,000원대에 앱과 서류를 나눈다. 앱 값은 all-apps.json 다섯째 칸(ops/appprice), 서류는 200/find.json"""
+    d=jl('/global/all-apps.json');u=lambda x:x.replace('https://www.gipax.kr','');AU={u(a[2]):a for g in d['g'] for a in g[2]};P=jl('/200/find.json')['p']
+    val=lambda a:a[4] if len(a)>4 else 0;fr=[[a[0],x] for x,a in AU.items() if not val(a)]
+    pick=[next(x for x in fr if x[1].startswith(s)) for s in('/in/ledger','https://baroapp.kr/apps/compound','/rcon/barcut','/bohumwhy/days','/hanpan/')]
     F=[[p[1],u(p[5])] for p in P if u(p[5]).split('#')[0] in AU and u(p[5]) not in AU and p[3] in(2000,4000)]
-    big=sorted((k,x) for k,v in T.items() if k>=100000 for x in v)
-    q=lambda lo,hi:[[p[1],u(p[5]),p[3]] for p in sorted(P,key=lambda p:p[3]) if lo<=p[3]<hi and not re.search('물풍선|충전권',p[1])]
-    return dict(lo={1000:q(1000,3000),3000:q(3000,5000)},n0=len(AU)-len(pay),free=pick,t={k:T[k] for k in(1000,3000,5000)},doc=F,big=[[x[0],x[1],k] for k,x in big])
+    big=sorted((val(a),[a[0],x]) for x,a in AU.items() if val(a)>=100000)
+    ap=lambda lo,hi:sorted([[a[0],x,val(a)] for x,a in AU.items() if lo<=val(a)<hi],key=lambda x:x[2]);dc=lambda lo,hi:[[p[1],u(p[5]),p[3]] for p in P if lo<=p[3]<hi and u(p[5]) not in AU and not re.search('물풍선|충전권',p[1])]
+    q=lambda lo,hi:sorted(ap(lo,hi)+dc(lo,hi),key=lambda x:x[2])
+    return dict(lo={1000:q(1000,3000),3000:q(3000,5000)},n0=len(fr),free=pick,five=ap(5000,6000),ten=ap(10000,11000),doc=F,big=[[x[0],x[1],k] for k,x in big])
 # 값별 앱의 1만~30만 원대와 50만, 100만 원대(2026-12-31 대표 지시: 마지막 줄은 왼쪽 50만, 가운데 100만, 오른쪽 330만 원부터). [아래 값, 한국어 설명, 영어 설명, 먼저 보일 상품 코드]
 # 새로 만든 상품이 아니라 200/find.json 에 등록된 상품을 값으로 나눈 것이다. 먼저 보일 상품의 값이 바뀌면 그 칸에서 저절로 빠진다.
 BAND=[(10000,'바로 받는 서식 묶음과 한 달 이용권, 맞춤 점검표입니다.','Form packs, one-month passes and checklists made for you.',['INSA-KIT','JS-AFTER','SAFE-PPE','CAMPUS-1','PAYSLIP-5']),

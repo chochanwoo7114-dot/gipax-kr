@@ -57,6 +57,9 @@ def icon(g,n,d):
     return GI[g]
 def build():
     g=groups();I=sorted({GI[n] for n,_ in g}|{i for _,i in KW});O=[[n,GC[n],[[x[1],x[2],x[0],I.index(icon(*((n,)+x[1:])))] for x in a]] for n,a in g]
+    try:PV={x[2]:x[4] for z in J('global/all-apps.json')['g'] for x in z[2] if len(x)>4}
+    except Exception:PV={}
+    for z in O:z[2]=[x+([PV[x[2]]] if x[2] in PV else []) for x in z[2]]  # 값은 ops/appprice/build.py 가 정한다. 새 앱을 넣은 뒤 그 프로그램을 돌린다
     json.dump(dict(i=I,g=O),open(G+'/global/all-apps.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     sy=''
     for i in I:

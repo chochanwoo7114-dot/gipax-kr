@@ -49,8 +49,8 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
 <script src="gpx-dl.js"></script>
 <script src="gpx-coupon.js?v=1229a"></script>
 <script src="gpx-member.js"></script>
-<script src="gpx-home.js?v=1230a"></script>
-<script src="gpx-where.js?v=2"></script>
+<script>if(/APP-\d{4}/.test(location.href+(function(){try{return localStorage.getItem('gpx_pass_v1')+JSON.stringify(sessionStorage)}catch(e){return ''}})()))document.write('<script src="gpx-applist.js?v=1231c"><\/script>')</script><script src="gpx-home.js?v=1231c"></script>
+<script src="gpx-where.js?v=3"></script>
 <script src="gpx-global.js"></script>
 <script>
 (async function(){

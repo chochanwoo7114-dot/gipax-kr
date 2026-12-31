@@ -149,3 +149,6 @@ AI 답에 우리 가게(`/aianswer/`)의 업종 10가지 질문, 지시문 70가
 
 ## CI 여섯 벌 (2026-12-31 대표가 주신 CI)
 FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSADOUM(insa), SAFETY DOUM(safety). 그림은 `ops/ci6/marks.py`, 소개 글과 색은 `ops/ci6/data.py`, 파일은 `ops/ci6/ci.py`(마크를 고쳤을 때만)로 뽑는다. 이 홈들이나 200홈 화면을 다시 만든 뒤에는 `python3 ops/ci6/apply.py --sprite` 를 돌린다. 로고 파일은 홈마다 `ci/` 에 있다(흰 바탕, 어두운 바탕, 한 색, 앱 아이콘).
+
+## 무료 앱 기준 10가지와 앱 값 (2026-12-31 대표 지시)
+무료는 `ops/appprice/RULES.md` 열 가지에 맞는 앱만이고 나머지는 1,000원부터 10,000원까지 나눈다. 앱을 새로 만들거나 앱 화면을 다시 지은 뒤, 값을 바꾼 뒤에는 `python3 ops/appprice/build.py` → `ops/total/build.py` → `ops/onto/build.py`, 결제를 고치면 `python3 ops/appprice/test.py` 도 돌린다. 번호 `ids.json` 은 바꾸지 않는다. 생명, 급한 돈 문제, 어린이와 장애인과 어르신 앱에는 값을 붙이지 않는다. 앱이 '무료'라고 쓸 때는 이 표를 먼저 본다.
