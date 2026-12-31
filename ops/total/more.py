@@ -5,7 +5,7 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(A
 sys.path.insert(0,R+'/ops/global')
 from best import WHY as W10
 # 위 두 줄, 아래 한 줄. [한국어, 영어, 주소]
-UP=[[('나라별 구매','Buyers','#buyers'),('예산으로 고르기','By budget','#price'),('지팍스 종합 지주','Gipax group','#group'),('모든 상품과 값','Products','/goods/'),('24개국 상품','24 countries','/global/'),('기관 구매','Institutions','/biz/'),('회사용 앱 300','Company apps','/pro/'),('자료실','Forms library','/library/'),('홈 500','All homes','/500/')],
+UP=[[('나라별 구매','Buyers','#buyers'),('예산으로 고르기','By budget','#price'),('지팍스 오르빗 종합 지주','Gipax group','#group'),('모든 상품과 값','Products','/goods/'),('24개국 상품','24 countries','/global/'),('기관 구매','Institutions','/biz/'),('회사용 앱 300','Company apps','/pro/'),('자료실','Forms library','/library/'),('홈 500','All homes','/500/')],
 [('앱 모두 보기','All apps','/in/'),('200개 홈 연동표','Home map','#cross200'),('AI 마케팅','AI marketing','/aimarketing/'),('책 1,000권','Books','#books'),('만화 드라마','Story lab','/story/'),('광고 영상','Ad films','/adfilm/'),('데일리머니','Daily Money','https://www.thedailymoney.com/'),('경제투데이','Economy Today','https://www.e-today.kr/'),('소셜 현황','Social board','#social')]]
 DN=[('24개국 인사','Greetings','#hello'),('세계 지도','World map','#buyers'),('12가지 근거','12 reasons','#why'),('앱 100','100 apps','#apps'),('값별 앱','Apps by price','#tier'),('홈 30','30 homes','#homes30'),('담당 만나기','People','#people'),('지역 본부장','Regional','/branch/'),('소개 파트너','Referral','/partner/'),('창업 배움터','Academy','/academy/'),('성장 준비','Growth','/unicorn/'),('문의','Contact','#ask')]
 # 다음 24개국 [이름, 영어, 시간대, 경도, 위도]

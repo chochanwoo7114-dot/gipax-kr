@@ -1,4 +1,4 @@
-"""GIPAX 24 '홈 200' 위 붉은 상자 둘 (2026-12-28 08:08 대표 지시): 한국 앱이 세계에서 인정받는 10가지 이유, 분야별 묶음 상품 20가지 강점.
+"""GIPAX ORBIT 24 '홈 200' 위 붉은 상자 둘 (2026-12-28 08:08 대표 지시): 한국 앱이 세계에서 인정받는 10가지 이유, 분야별 묶음 상품 20가지 강점.
 이유의 숫자는 2026-12-28 에 원문을 확인한 것만 쓴다. 값은 200/find.json 과 ops/global/price.json 에서 읽어 저절로 맞는다. 상품을 바꾸려면 PK 만 고친다"""
 import json,os,html
 O=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(O));e=html.escape

@@ -32,7 +32,7 @@ def foot(h,s):
         a,f=s[:i],s[i:]
         if 'tel:' not in f:f=f.replace('02-783-3114, news@dailypress.co.kr','<a href="tel:027833114">02-783-3114</a> <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a>',1)
         if '환불' not in f:f=f.replace('<a href="/#privacy">','<a href="/pay/#refund">환불 규정</a><a href="/#privacy">',1)
-        if h in('say','claimask','clinicnote') and '/homes/' not in f:f=f.replace('<a href="/buy/">','<a href="/homes/">GIP-슈퍼 앱</a><a href="/in/">앱 인 지팍스</a><a href="/buy/">',1)
+        if h in('say','claimask','clinicnote') and '/homes/' not in f:f=f.replace('<a href="/buy/">','<a href="/homes/">GIP-슈퍼 앱</a><a href="/in/"><img src="https://www.gipax.kr/brand/orbit/badge.svg" alt="" width="26" height="26" style="display:inline-block;width:26px;height:26px;margin:-5px 7px -5px 0;vertical-align:middle">앱 인 지팍스 오르빗</a><a href="/buy/">',1)
         s=a+f
     if 'askai.js' not in s:s=s.replace('</body>',ASK+'</body>',1) if s.count('</body>')==1 else s
     if s!=o:open(f'{R}{h}/index.html','w',encoding='utf8',newline='').write(s)

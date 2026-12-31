@@ -1,7 +1,7 @@
 # 12개 홈에 대표가 정한 마크와 색을 입힌다. 여러 번 돌려도 같다. 각 홈의 build.py 끝에서도 부른다
 import re,os,glob,json
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))+'/'
-NM=dict(global_=('GIPAX 24개국','GIPAX 24'),aitools=('무료 계산 도구 10','AI TOOLS'),biz=('기관 공급 묶음','BIZ SUPPLY'),buy=('기관 구매 안내','BUY GUIDE'),ideas=('기관별 새 제안','IDEAS 42'),brief=('우리 조합 소식지','BRIEF'),branch=('지역 본부장 안내','BRANCH'),partner=('본부장 지원실','PARTNER ROOM'),salim=('집안일·식비 100','SALIM 100'),jip=('집·이웃 100','JIP 100'),local=('나라별 불편 해소 앱','LOCAL 456'),music=('조용한 재즈','GIPAX MUSIC'))
+NM=dict(global_=('GIPAX ORBIT 24개국','GIPAX ORBIT 24'),aitools=('무료 계산 도구 10','AI TOOLS'),biz=('기관 공급 묶음','BIZ SUPPLY'),buy=('기관 구매 안내','BUY GUIDE'),ideas=('기관별 새 제안','IDEAS 42'),brief=('우리 조합 소식지','BRIEF'),branch=('지역 본부장 안내','BRANCH'),partner=('본부장 지원실','PARTNER ROOM'),salim=('집안일·식비 100','SALIM 100'),jip=('집·이웃 100','JIP 100'),local=('나라별 불편 해소 앱','LOCAL 456'),music=('조용한 재즈','GIPAX MUSIC'))
 NM['global']=NM.pop('global_')
 TH=dict(aitools='#111D32',biz='#2E4765',buy='#1B4D33',ideas='#2A2461',brief='#0B7A75',branch='#103F8A',partner='#0D1E3D',salim='#C85A32',jip='#6B8C72',local='#9E1B26',music='#331D52');TH['global']='#0A3B73'
 old4=('#12241c','#12372a','#e9efe9','#b9c7bd','#f2b632','#40544a','#dfe9e3','#e3ece6','#6d8177')
@@ -41,14 +41,14 @@ for s,(ko,en) in NM.items():
         img=f'<img src="/{s}/mark.svg" alt="" width="40" height="40">'
         if img not in t:
             if s in('aitools','buy','ideas','partner'):
-                t=re.sub(r'<header class="w top"><a href="/"><img[^>]*>지팍스</a><nav([^>]*)>',lambda m:f'<header class="w top"><a href="/{s}/">{img}{ko}</a><nav{m[1]}><a href="/">지팍스</a>',t)
-            elif s=='global': t=re.sub(r'<img src="/icon-192.png"[^>]*>GIPAX',img+'GIPAX 24',t)
+                t=re.sub(r'<header class="w top"><a href="/"><img[^>]*>지팍스 오르빗</a><nav([^>]*)>',lambda m:f'<header class="w top"><a href="/{s}/">{img}{ko}</a><nav{m[1]}><a href="/">지팍스 오르빗</a>',t)
+            elif s=='global': t=re.sub(r'<img src="/icon-192.png"[^>]*>GIPAX',img+'GIPAX ORBIT 24',t)
             elif s=='biz': t=t.replace('<b>GIP 패키지 사업부</b>',f'<b style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</b>')
             elif s=='brief': t=t.replace('<a href="/brief/">우리 조합 소식지</a>',f'<a href="/brief/" style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</a>')
             elif s in('salim','jip'): t=t.replace(f'<a href="/{s}/"><b>',f'<a href="/{s}/">{img}<b>',1)
             elif s=='local': t=t.replace('<header><div class="w"><a href="/homes/">GIP-슈퍼 앱</a>',f'<header><div class="w" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0 20px"><a href="/local/" style="gap:10px">{img}{ko}</a><a href="/homes/">GIP-슈퍼 앱</a>')
-            elif s=='music': t=t.replace('<a href="/music/">지팍스 AI 음원</a>',f'<a href="/music/" style="display:inline-flex;align-items:center;gap:10px">{img}지팍스 AI 음원</a>')
-            elif s=='branch': t=t.replace('<div class="w top"><a href="/"><strong>GIPAX</strong></a><span>',f'<div class="w top"><a href="/branch/" style="gap:10px;font-weight:700;text-decoration:none">{img}{ko}</a><span><a href="/" style="margin-right:16px">지팍스</a>')
+            elif s=='music': t=t.replace('<a href="/music/">지팍스 오르빗 AI 음원</a>',f'<a href="/music/" style="display:inline-flex;align-items:center;gap:10px">{img}지팍스 오르빗 AI 음원</a>')
+            elif s=='branch': t=t.replace('<div class="w top"><a href="/"><strong>GIPAX ORBIT</strong></a><span>',f'<div class="w top"><a href="/branch/" style="gap:10px;font-weight:700;text-decoration:none">{img}{ko}</a><span><a href="/" style="margin-right:16px">지팍스 오르빗</a>')
             if img not in t: print('머리에 마크를 못 넣음',f)
         if s!='global' and s!='music' and f==R+s+'/index.html': t=re.sub(r'(<meta property="og:image" content=")[^"]*',rf'\1https://www.gipax.kr/{s}/og.png',t)
         if s in('global','salim','jip'): t=re.sub(rf'/{s}/style\.css\?v=(\d+)(?!m)',rf'/{s}/style.css?v=\1m',t)

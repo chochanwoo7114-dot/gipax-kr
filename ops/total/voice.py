@@ -10,7 +10,7 @@ def intro():
         if l.startswith('@'):h=l[1:].split('|');k=h[0];d[k]=dict(n=h[1],u=h[2:],s=[])
         elif l and l[0]!='#':d[k]['s'].append(l)
     return d
-NM={'zh-CN':'吉派克斯 Total','zh-TW':'吉派克斯 Total',**dict(ko='지팍스 토탈',ja='ジパックス・トータル',ar='جيباكس توتال',hi='जीपैक्स टोटल',bg='Джипакс Тотал',uk='Джіпакс Тотал',el='Τζίπαξ Τόταλ',ne='जिप्याक्स टोटल',bn='জিপ্যাক্স টোটাল',kk='Джипакс Тотал')}
+NM={'zh-CN':'吉派克斯 Orbit','zh-TW':'吉派克斯 Orbit',**dict(ko='지팍스 오르빗',ja='ジパックス・オービット',ar='جيباكس أوربت',hi='जीपैक्स ऑर्बिट',bg='Джипакс Орбит',uk='Джіпакс Орбіт',el='Τζίπαξ Όρμπιτ',ne='जिप्याक्स अर्बिट',bn='জিপ্যাক্স অরবিট',kk='Джипакс Орбит')}
 SUP='ko en ja ar bg cs da de el es et fi fr hi hr hu id it lt lv nl pl pt ro sk sl sv tr uk vi'.split()
 PIP=dict(no='vits-piper-no_NO-talesyntese-medium',kk='vits-piper-kk_KZ-issai-high',ne='vits-piper-ne_NP-google-medium')
 def vits(d,**k):
@@ -40,7 +40,7 @@ def main():
         for x in D[l]['s']:
             if l=='zh-TW':
                 import opencc;x=opencc.OpenCC('t2s').convert(x)
-            y,sr=speak(t,l,x.replace('GIPAX TOTAL',NM.get(l,'GIPAX Total')));q=np.where(np.abs(y)>.01)[0];y=y[max(0,q[0]-int(.03*sr)):q[-1]+int(.1*sr)];at.append(round(n/sr,2));W+=[y,np.zeros(int(.42*sr),np.float32)];n+=len(y)+int(.42*sr)
+            y,sr=speak(t,l,x.replace('GIPAX ORBIT',NM.get(l,'GIPAX Orbit')));q=np.where(np.abs(y)>.01)[0];y=y[max(0,q[0]-int(.03*sr)):q[-1]+int(.1*sr)];at.append(round(n/sr,2));W+=[y,np.zeros(int(.42*sr),np.float32)];n+=len(y)+int(.42*sr)
         sf.write('/tmp/v.wav',np.concatenate(W),sr);subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/v.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ac','1','-ar','24000','-b:a','40k',f'{O}/{l}.mp3'],check=True)
         J[l]=at+[round(n/sr,1)];print(l,J[l][-1],os.path.getsize(f'{O}/{l}.mp3')//1024,flush=True);json.dump(J,open(f,'w'),separators=(',',':'))
 if __name__=='__main__':main()

@@ -31,7 +31,7 @@ for u,name in U.items():
     me={"@type":"WebPage","@id":url+"#page","url":url,"name":t,"inLanguage":(re.search(r'<html[^>]*lang="([^"]+)"',s) or [0,'ko'])[1],"dateModified":o[1]}
     g=[me];root='https://www.gipax.kr/'
     if 'BreadcrumbList' not in ld and url!=root:
-        L=[('지팍스',root)]+([('상품 안내',root+'goods/')] if '/goods/' in url and not url.endswith('/goods/') else [])+[(n,url)]
+        L=[('지팍스 오르빗',root)]+([('상품 안내',root+'goods/')] if '/goods/' in url and not url.endswith('/goods/') else [])+[(n,url)]
         g.append({"@type":"BreadcrumbList","@id":url+"#path","itemListElement":[{"@type":"ListItem","position":i+1,"name":a,"item":b} for i,(a,b) in enumerate(L)]});me["breadcrumb"]={"@id":url+"#path"};C['길안내']+=1
     if 'FAQPage' not in ld and '<details' in s:
         B=BeautifulSoup(s,'html.parser');Q=[]

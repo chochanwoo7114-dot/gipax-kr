@@ -133,7 +133,7 @@ H = f'''<!doctype html>
 <meta name="description" content="세무·노무·법률·안전·자금·마케팅·해외까지 중소기업에 필요한 39개 서비스를 한곳에. 5단 성장 로드맵, 투자 준비 진단, 감사 물풍선까지 GIP 39개 홈이 CEO와 함께 성장합니다.">
 <meta property="og:type" content="website"><meta property="og:title" content="GIP 모멘텀 — 중소기업 지원 백화점">
 <meta property="og:description" content="중소기업에 필요한 39개 서비스를 한곳에서, 무료로 시작해 도약까지.">
-<meta property="og:url" content="https://www.gipax.kr/growth/"><meta property="og:image" content="https://baroapp.kr/brand/family/gip.webp"><meta property="og:site_name" content="GIP 지팍스">
+<meta property="og:url" content="https://www.gipax.kr/growth/"><meta property="og:image" content="https://baroapp.kr/brand/family/gip.webp"><meta property="og:site_name" content="GIP 지팍스 오르빗">
 <meta name="theme-color" content="#0B192C">
 <link rel="canonical" href="https://www.gipax.kr/growth/">
 <link rel="icon" href="https://baroapp.kr/brand/family/gip.webp">

@@ -1,38 +1,13 @@
 {
-"at": "2026-12-31 12:32",
-"live": true,
-"sec": 95,
+"at": "2026-12-31 20:07",
+"live": false,
+"sec": 58,
 "products": 578,
 "n": 98,
-"ok": 96,
+"ok": 88,
 "fail": 0,
-"wait": 2,
-"opened": [
-"RJ-KIT",
-"RJ-SIDE",
-"RJ-PLAN",
-"RJ-Y1",
-"BINJIP-TENK",
-"BJ-START",
-"BJ-MANAGE",
-"BJ-CALC",
-"BJ-GRANT",
-"BJ-JP",
-"BJ-LEASE",
-"BJ-STAY",
-"BJ-OWNER",
-"BJ-COMPARE",
-"BJ-PLAN",
-"GOVAI-TENK",
-"GOV-DOC",
-"GOV-FAQ",
-"GOV-EDU",
-"GOV-MONTH",
-"GOV-MINWON",
-"GOV-GUIDE",
-"GOV-PLAIN",
-"GOV-MULTI"
-],
+"wait": 10,
+"opened": [],
 "items": [
 {
 "n": 1,
@@ -654,57 +629,57 @@
 "n": 89,
 "g": "실제 주소와 토스 결제창",
 "name": "결제 센터가 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 90,
 "g": "실제 주소와 토스 결제창",
 "name": "스토어가 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 91,
 "g": "실제 주소와 토스 결제창",
 "name": "완료 화면이 실제로 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 92,
 "g": "실제 주소와 토스 결제창",
 "name": "실제 상품표가 저장소와 같음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 93,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 프로그램이 받아짐",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 94,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창이 상품마다 열림",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 95,
 "g": "실제 주소와 토스 결제창",
 "name": "토스 결제창 금액이 상품 값과 같음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 96,
 "g": "실제 주소와 토스 결제창",
 "name": "시험 결제창이라고 적혀 있음",
-"ok": true,
-"why": ""
+"ok": null,
+"why": "--live 로 돌릴 때만 봄"
 },
 {
 "n": 97,

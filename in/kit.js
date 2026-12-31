@@ -1,4 +1,4 @@
-/* 앱 인 지팍스: 기록을 남기는 앱이 함께 쓰는 도구 */
+/* 앱 인 지팍스 오르빗: 기록을 남기는 앱이 함께 쓰는 도구 */
 var won=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'},num=function(s){var n=parseFloat(String(s==null?'':s).replace(/[^\d.-]/g,''));return isFinite(n)?n:0},okd=function(s){return/^(19|20)\d\d-\d\d-\d\d$/.test(s||'')&&!isNaN(pd(s))&&iso(pd(s))==s},btn=function(t,c,f){var b=el('button','b '+(c||''),t);b.type='button';b.onclick=f;return b};
 /* 백업, 불러오기, 모두 지우기 */
 var BAK=function(name,get,put,wipe){$('bk').onclick=function(){save(name+' '+TD+'.json',JSON.stringify({app:name,v:1,d:get()}),'application/json');msg('백업 파일을 내려받았습니다. 휴대폰을 바꾸면 이 파일을 불러오세요.')};$('rs').onchange=function(){var f=this.files[0],i=this;if(!f)return;f.text().then(function(t){var j=JSON.parse(t);if(j.app!=name)throw 0;put(j.d);msg('불러왔습니다.')}).catch(function(){msg('이 앱의 백업 파일이 아닙니다.')});i.value=''};var t=0;$('cl').onclick=function(){var b=this;if(Date.now()-t<5000){t=0;b.textContent='모두 지우기';wipe();msg('모두 지웠습니다.')}else{t=Date.now();b.textContent='한 번 더 누르면 지웁니다';setTimeout(function(){b.textContent='모두 지우기'},5000)}}};

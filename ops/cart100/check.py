@@ -1,4 +1,4 @@
-"""GIPAX 24 홈과 장바구니, 결제 시스템 매일 검증 100 (2026-12-28 대표 지시). 새벽 2:07 출고 검사 작업이 함께 돌린다.
+"""GIPAX ORBIT 24 홈과 장바구니, 결제 시스템 매일 검증 100 (2026-12-28 대표 지시). 새벽 2:07 출고 검사 작업이 함께 돌린다.
 쓰는 법: python3 ops/cart100/check.py [--live]   결과: ops/cart100/today/result.json, 결제 잠금: pay/cart-ok.js
 하나라도 틀리면 여러 상품 결제가 저절로 잠긴다(주문 요청은 계속 된다). 여는 것은 Claude 가 결과를 읽고 'python3 ops/cart100/check.py --sign' 으로 OK 사인을 했을 때만 된다.
 진짜 결제사에는 아무것도 보내지 않는다. 결제창과 승인 서버는 가짜로 바꿔 시험하고, 주문 요청도 보내기 직전에 가로챈다. 기준을 느슨하게 해서 통과시키지 않는다."""
@@ -158,4 +158,4 @@ json.dump({'at':at,'live':LIVE,'pass':100-len(bad),'fail':[{'no':i,'item':n,'why
 sg=OUT+'/sign.json';signed=os.path.exists(sg) and json.load(open(sg)).get('ok') is True
 if not ok:json.dump({'ok':False,'at':at},open(sg,'w'))
 lock(ok and signed,at)
-print(f'GIPAX 24 매일 검증 {at}: {100-len(bad)}/100');[print(' ',*b) for b in bad]
+print(f'GIPAX ORBIT 24 매일 검증 {at}: {100-len(bad)}/100');[print(' ',*b) for b in bad]

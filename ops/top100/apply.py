@@ -24,7 +24,7 @@ CSS=('<style id="gip-q">:where(a,button,input,select,textarea,summary,[tabindex]
 'html body :is(p.a-ft,p.gip-disc,p.bx-n,p.mb-nt,p.cy-nt,p.sv-nt,p.dr-note,p.vnote,p.lw,p.cc,p.dv,p.q,main p.ft,.pt p.d,.pt p.s){font-size:14px!important}html body :is(p.c-eye,p.s12-k,p.oh,p.big){line-height:1.4!important}@media(max-width:600px){html body :is(button.gcart-p,button.ge-tab,button.nx2,.chips button,.tabs button,.seg button,.flt button,.stars button,.yn button,.qk button,button.on[aria-pressed]){min-height:40px!important}}'
 '@media print{.gip-skip,#gip-top1,#gip-find,#gip-desk,#gip-bug{display:none!important}}@media(display-mode:standalone){#gip-top1{display:none!important}}</style>')
 TOP1=('<a id="gip-top1" href="https://www.gipax.kr/" style="display:block;box-sizing:border-box;width:100%;padding:10px 16px;background:#0b1f3a;color:#fff;font:500 15px/1.5 \'Noto Sans KR\',system-ui,sans-serif;text-align:center;text-decoration:none;word-break:keep-all;position:relative;z-index:1;margin:0 !important">'
-'중소기업 지원부터 일상생활에 필요한 <b style="color:#ffd23f">서식 + 양식 + 비법 + 민원 해결책</b>, GIPAX에 모두 모았다</a>')
+'중소기업 지원부터 일상생활에 필요한 <b style="color:#ffd23f">서식 + 양식 + 비법 + 민원 해결책</b>, <img src="https://www.gipax.kr/brand/orbit/mark-small-white.svg" alt="" width="26" height="26" style="display:inline-block;width:26px;height:26px;margin:-5px 5px -5px 1px;vertical-align:middle">GIPAX ORBIT에 모두 모았다</a>')
 def dim(q):
     """그림 파일의 가로, 세로"""
     try:

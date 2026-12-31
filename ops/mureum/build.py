@@ -33,7 +33,7 @@ sec=''
 for a,n in D['A']:
     L=''.join(f'<li data-k="{E(c["n"]+" "+c["k"])}"><a href="/mureum/{c["i"]}/">{E(c["n"])}</a></li>' for c in C if c['a']==a)
     sec+=f'<section class="cat" id="{a}"><h2>{n}</h2><ul>{L}</ul></section>'
-page('','물음길: 피해를 입었을 때 법률, 세금 상담 길잡이 | 지팍스',f'사기, 임금, 전세, 이혼, 상속, 세금까지 피해 {len(C)}가지의 먼저 할 일, 기한, 무료 상담 전화를 알려 줍니다. 상담 요청서도 바로 씁니다. 가입이 없습니다.',f'''
+page('','물음길: 피해를 입었을 때 법률, 세금 상담 길잡이 | 지팍스 오르빗',f'사기, 임금, 전세, 이혼, 상속, 세금까지 피해 {len(C)}가지의 먼저 할 일, 기한, 무료 상담 전화를 알려 줍니다. 상담 요청서도 바로 씁니다. 가입이 없습니다.',f'''
 <div class="hero"><div class="w"><h1>무슨 일을 겪으셨나요?</h1><label class="q"><span class="vh">겪은 일 찾기</span><input id="q" type="search" placeholder="예: 월급을 못 받았어요" autocomplete="off"></label><p id="qn" role="status">먼저 할 일, 놓치면 안 되는 기한, 돈 안 드는 상담 전화를 바로 보여 드립니다.</p></div></div>
 <div class="now"><div class="w"><strong>지금 위험하거나 방금 돈을 보냈다면</strong>{tel('police')}{tel('phish')}{tel('w1366')}</div></div>
 <div class="w cats" id="cats">{sec}<p id="none" hidden>맞는 것을 찾지 못했습니다. 다른 낱말로 찾거나, 대한법률구조공단 <a href="tel:132">132</a>에 전화해 보세요.</p></div>

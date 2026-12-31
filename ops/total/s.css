@@ -1,4 +1,4 @@
-/* GIPAX TOTAL: 색동 줄무늬가 도표가 되는 대표 홈. 만드는 곳 ops/total */
+/* GIPAX ORBIT: 색동 줄무늬가 도표가 되는 대표 홈. 만드는 곳 ops/total */
 :root{--k:#0f3151;--r:#d6301f;--y:#f6b40e;--b:#1f5fc4;--g:#0e7c5a;--p:#f29cb7;--v:#6a2c91;--j:#7cc6c3;--m:#4a4d70;--l:#d9dbe6;--s:#eef1fb;--dp:Hahmlet,"Nanum Myeongjo",serif;--nu:Anybody,"Arial Black",sans-serif;--bd:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color-scheme:light}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:128px;-webkit-text-size-adjust:100%}body{margin:0;background:#fff;color:var(--k);font:18px/1.7 var(--bd);overflow-wrap:break-word}:lang(ko){word-break:keep-all}
 .w{max-width:1360px;margin:0 auto;padding:0 clamp(18px,3.4vw,48px)}a{color:inherit}h1,h2,h3,p,ul,ol,table{margin:0;padding:0}ul,ol{list-style:none}button,input,select{font:inherit;color:inherit}img,svg,canvas,video{display:block;max-width:100%}:focus-visible{outline:4px solid var(--b);outline-offset:3px}[hidden]{display:none!important}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""5단 원형 로드맵: 대표 홈 50곳(road.html·link.html·growth) + GIPAX 200 HOME(50곳씩 4장, home200.html) 만들기.
+"""5단 원형 로드맵: 대표 홈 50곳(road.html·link.html·growth) + GIPAX ORBIT 200 HOME(50곳씩 4장, home200.html) 만들기.
 명단과 묶음은 200/index.html(H, X), 상품은 200/find.json, 40곳의 단계별 상품은 base40.json. 다시 돌려도 같은 결과가 나온다."""
 import json, math, os, random, re, html
 G = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); O = os.path.dirname(os.path.abspath(__file__))
@@ -34,7 +34,7 @@ t = open(os.path.join(O, 'home200.html.tpl'), encoding='utf-8').read()
 for k, v in (('__H__', out), ('__X__', X), ('__ST__', ST), ('__S__', S4)): t = t.replace(k, J(v))
 wr('growth/home200.html', t)
 # ── 대표 홈 50곳
-NEW = ['지팍스 200홈', 'GIP 슈퍼앱', '창업 도전실', '100년 브랜드 공방', '잠든 땅 연금', '부실채권 바로 알기', '경공매 최저가 내비', '땅 개발 소식 확인소', '13주 자금표', '기준지킴']
+NEW = ['지팍스 오르빗 200홈', 'GIP 슈퍼앱', '창업 도전실', '100년 브랜드 공방', '잠든 땅 연금', '부실채권 바로 알기', '경공매 최저가 내비', '땅 개발 소식 확인소', '13주 자금표', '기준지킴']
 fam = R['fam'] + [[n, H[IDX[n] - 1][3]] for n in NEW]; cl = {k: v for k, v in R['cells'].items()}
 for k, n in enumerate(NEW): cl[str(40 + k)] = [[[a, b + (' 결제' if b.endswith('원') else ''), u] for a, b, u in s] for s in C200[IDX[n] - 1]]
 assert len(fam) == len(cl) == 50
@@ -62,12 +62,12 @@ def road(p):
     return re.sub(r"'viewBox','-?\d+ -?\d+ \d+ \d+'", "'viewBox','-185 -185 1270 1270'", t)
 wr('growth/road.html', road('growth/road.html')); g = re.sub(r'#rmap \.lb\{font-size:1\dpx', '#rmap .lb{font-size:26px', road('growth/index.html'))
 # ── 연결 지도 50곳
-ADD = {'지팍스 200홈': ('관문', [('GIP 슈퍼앱', '휴대폰에서 이어서 쓰기'), ('사장님 공부방', '회사 일 배우기'), ('보조24', '받을 지원금 찾기')]), 'GIP 슈퍼앱': ('관문', [('바로앱', '설치 없는 앱 더 보기'), ('지팍스 200홈', '필요한 홈 찾기'), ('통합 구독', '칼럼과 브리핑 받기')]),
+ADD = {'지팍스 오르빗 200홈': ('관문', [('GIP 슈퍼앱', '휴대폰에서 이어서 쓰기'), ('사장님 공부방', '회사 일 배우기'), ('보조24', '받을 지원금 찾기')]), 'GIP 슈퍼앱': ('관문', [('바로앱', '설치 없는 앱 더 보기'), ('지팍스 오르빗 200홈', '필요한 홈 찾기'), ('통합 구독', '칼럼과 브리핑 받기')]),
  '창업 도전실': ('무료 상품', [('AI 창업스쿨', '창업 과정으로'), ('정책자금', '창업 자금 확인'), ('100년 브랜드 공방', '상표와 브랜드 만들기')]), '100년 브랜드 공방': ('확장', [('AI 웹스튜디오', '브랜드 홈페이지 만들기'), ('콘텐츠방앗간', '브랜드 알리는 글과 영상'), ('뷰티수출관', '해외에서 팔기')]),
  '잠든 땅 연금': ('무료 상품', [('땅 개발 소식 확인소', '우리 땅 주변 소식'), ('세무도움', '땅과 세금 일정')]), '부실채권 바로 알기': ('무료 상품', [('경공매 최저가 내비', '경매 일정과 값 확인'), ('헬로법', '계약과 서류 확인')]),
  '경공매 최저가 내비': ('확장', [('부실채권 바로 알기', '채권 구조 이해하기'), ('땅 개발 소식 확인소', '개발 발표 단계 확인')]), '땅 개발 소식 확인소': ('무료 상품', [('잠든 땅 연금', '놀리는 땅 쓰기'), ('경공매 최저가 내비', '주변 경매 확인')]),
  '13주 자금표': ('전환', [('받을돈 지킴이', '못 받은 돈부터 챙기기'), ('정책자금', '모자란 자금 확인'), ('남는장사', '새는 원가 찾기')]), '기준지킴': ('확장', [('인사도움', '직원 서류 맞추기'), ('안전도움', '안전 기준 맞추기'), ('GIP 보안관', '개인정보 지키기')])}
-INC = {'GIP 지주': ('지팍스 200홈', '필요한 홈 직접 찾기'), 'AI 창업스쿨': ('창업 도전실', '정부 창업 사업 준비'), '반나절임원': ('13주 자금표', '자금 흐름부터 보기'), '정책자금': ('기준지킴', '지원 뒤 지킬 기준'), '나홀로사장': ('100년 브랜드 공방', '내 상표 만들기')}
+INC = {'GIP 지주': ('지팍스 오르빗 200홈', '필요한 홈 직접 찾기'), 'AI 창업스쿨': ('창업 도전실', '정부 창업 사업 준비'), '반나절임원': ('13주 자금표', '자금 흐름부터 보기'), '정책자금': ('기준지킴', '지원 뒤 지킬 기준'), '나홀로사장': ('100년 브랜드 공방', '내 상표 만들기')}
 D = json.loads(json.dumps(L)); key = {d['n']: k for k, d in D.items()}
 for i, n in enumerate(NEW):
     key[n] = f'n{i}'; c = C200[IDX[n] - 1]; pd = [x for s in c[1:] for x in s]
@@ -112,13 +112,13 @@ t = t.replace("+' · 받는 연결 '+d.inb+' · 평가 '+d.score+'/40</small>", 
 rows = ''.join('<tr>' + ''.join(f'<td>{E(str(c))}</td>' for c in ('중심' if k == hub else f'{RO.index(d["role"]) + 1}단', d['n'], d['role'], d['inb'], d['free'], d['prod'], ' · '.join(x[0] for x in d['nx']))) + '</tr>' for k, d in sorted(D.items(), key=lambda z: (z[0] != hub, RO.index(z[1]['role']))))
 t = re.sub(r'<tbody>.*?</tbody>', lambda _: f'<tbody>{rows}</tbody>', t, flags=re.S)
 t = re.sub(r'\.n text\{font-size:\d+px!important', '.n text{font-size:27px!important', t).replace('.rl{font-size:20px!important', '.rl{font-size:25px!important'); wr('growth/link.html', t)
-# ── 넣기: GIP 모멘텀, 지팍스 200홈
+# ── 넣기: GIP 모멘텀, 지팍스 오르빗 200홈
 g = g.replace('홈 앤 홈 연결 화살표 지도 — 40개 홈이 서로 이어지는 길', '홈 앤 홈 연결 화살표 지도 — 50개 홈이 서로 이어지는 길')
 def box(cls, src, head):
     return f'''<!--H200--><section id="home200" {cls} aria-labelledby="home200-t">
-<h2 id="home200-t">GIPAX 200 HOME{head}</h2>
+<h2 id="home200-t">GIPAX ORBIT 200 HOME{head}</h2>
 <p style="margin:8px 0 14px;font-size:17px;font-weight:600">홈 200곳을 50곳씩 네 장에 담았습니다. 원을 누르면 그 홈의 상품과 함께 쓰는 홈이 바로 이어집니다.</p>
-<iframe src="{src}" title="GIPAX 200 HOME 5단 원형 시너지 로드맵" loading="lazy" id="home200-f" style="display:block;width:100%;height:2500px;border:1px solid #D5DAE1;border-radius:14px;background:#fff"></iframe>
+<iframe src="{src}" title="GIPAX ORBIT 200 HOME 5단 원형 시너지 로드맵" loading="lazy" id="home200-f" style="display:block;width:100%;height:2500px;border:1px solid #D5DAE1;border-radius:14px;background:#fff"></iframe>
 <script>addEventListener('message',function(e){{if(e.origin===location.origin&&e.data&&e.data.gipH200){{var f=document.getElementById('home200-f');if(f)f.style.height=Math.min(Math.max(+e.data.gipH200,600),6000)+'px'}}}});</script>
 </section><!--/H200-->
 '''

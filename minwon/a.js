@@ -1,4 +1,4 @@
-// 지팍스 불편 해소 창구. 적은 내용은 어디로도 보내지 않는다
+// 지팍스 오르빗 불편 해소 창구. 적은 내용은 어디로도 보내지 않는다
 (()=>{const $=i=>document.getElementById(i),C=[...document.querySelectorAll('.c')],Z=s=>s.replace(/\s/g,'').toLowerCase();
 // 국기: 고른 나라를 기억하고 화면 말을 바꾼다
 const fb=document.querySelector('.fb'),st=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};

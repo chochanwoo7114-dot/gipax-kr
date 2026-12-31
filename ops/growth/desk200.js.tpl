@@ -65,19 +65,19 @@
   // 2026-12-27 대표 지시: 모든 홈에서 24개국 홈으로 가는 국기 띠
   function g24() {
     if (/^gipax\.kr\/global/.test(bare)) return D.createDocumentFragment(); var a = D.createElement('a'); a.className = 'g24'; a.href = 'https://www.gipax.kr/global/'; a.setAttribute('aria-label', 'GIPAX 24, 24개국 말로 열리는 홈');
-    a.innerHTML = '<b>GIPAX 24</b><span>24개국 말로 열리는 홈</span><em aria-hidden="true">' + '000000000000000000000000'.split('').map(function (x, k) { return '<i style="--i:' + k + '"></i>'; }).join('') + '</em>'; return a;
+    a.innerHTML = '<b>GIPAX ORBIT 24</b><span>24개국 말로 열리는 홈</span><em aria-hidden="true">' + '000000000000000000000000'.split('').map(function (x, k) { return '<i style="--i:' + k + '"></i>'; }).join('') + '</em>'; return a;
   }
   // 2026-12-30 대표 지시: 24개국 칸 위에 200개 홈 십자 연동표를 놓는다. 같은 표가 이미 있는 화면에는 넣지 않는다 (만드는 곳 ops/growth/cross200.py)
   function cross() {
     if (/^gipax\.kr\/global/.test(bare) || D.getElementById('bd')) return D.createDocumentFragment();
     var m = L.filter(function (x) { return x[3] && N(U(x[1])).replace(/\?.*$/, '') === bare; })[0], b = D.createElement('div'); b.className = 'd2x';
-    b.innerHTML = '<b>200개 홈 십자 연동표</b><span>맞닿은 다섯 곳을 함께 쓰면 일이 이어집니다. 칸을 누르면 홈이 열립니다.<em> 옆으로 밀면 더 나옵니다.</em></span><iframe title="GIPAX 200개 홈 십자 연동표" loading="lazy" src="https://www.gipax.kr/200/cross/?v=__XV__#i=' + (m ? m[3] : 0) + '"></iframe>'; return b;
+    b.innerHTML = '<b>200개 홈 십자 연동표</b><span>맞닿은 다섯 곳을 함께 쓰면 일이 이어집니다. 칸을 누르면 홈이 열립니다.<em> 옆으로 밀면 더 나옵니다.</em></span><iframe title="GIPAX ORBIT 200개 홈 십자 연동표" loading="lazy" src="https://www.gipax.kr/200/cross/?v=__XV__#i=' + (m ? m[3] : 0) + '"></iframe>'; return b;
   }
-  // 2026-12-30 대표 지시: 도메인이 따로 있는 홈도 지팍스 종합 지주(gipax.kr/holding/)로 이어진다. 명단은 gipax-kr/ops/holding/domains.txt
+  // 2026-12-30 대표 지시: 도메인이 따로 있는 홈도 지팍스 오르빗 종합 지주(gipax.kr/holding/)로 이어진다. 명단은 gipax-kr/ops/holding/domains.txt
   function hold() {
-    var o = D.createDocumentFragment(), t = D.createElement('a'); t.className = 'g24 gho'; t.href = 'https://www.gipax.kr/total/'; t.innerHTML = '<b>GIPAX TOTAL</b><span>24개국 바이어를 위한 대표 홈. 상품, 값, 소셜 현황을 한 곳에서 봅니다</span>'; o.appendChild(t); var k = D.createElement('a'); k.className = 'g24 gho'; k.href = 'https://www.gipax.kr/aimarketing/'; k.innerHTML = '<b>GIPAX AI MARKETING</b><span>AI에게 물었을 때 우리 회사가 나오는지 재고, 회사 자료를 갖춥니다</span>'; o.appendChild(k);
+    var o = D.createDocumentFragment(), t = D.createElement('a'); t.className = 'g24 gho'; t.href = 'https://www.gipax.kr/total/'; t.innerHTML = '<b>GIPAX ORBIT</b><span>24개국 바이어를 위한 대표 홈. 상품, 값, 소셜 현황을 한 곳에서 봅니다</span>'; o.appendChild(t); var k = D.createElement('a'); k.className = 'g24 gho'; k.href = 'https://www.gipax.kr/aimarketing/'; k.innerHTML = '<b>GIPAX AI MARKETING</b><span>AI에게 물었을 때 우리 회사가 나오는지 재고, 회사 자료를 갖춥니다</span>'; o.appendChild(k);
     if (/^gipax\.kr\/holding/.test(bare)) return o; var a = D.createElement('a'); a.className = 'g24 gho'; a.href = 'https://www.gipax.kr/holding/';
-    a.innerHTML = '<b>지팍스 종합 지주</b><span>gipax.kr 하나로 홈, 앱, 책을 모두 찾습니다</span>'; o.appendChild(a); return o;
+    a.innerHTML = '<b>지팍스 오르빗 종합 지주</b><span>gipax.kr 하나로 홈, 앱, 책을 모두 찾습니다</span>'; o.appendChild(a); return o;
   }
   function swap() {
     var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
@@ -85,7 +85,7 @@
   }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
-    d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스로 이동</a></div>' +
+    d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 200곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스 오르빗으로 이동</a></div>' +
       '<div class="ct">' + [['대표전화', '02-783-3114'], ['대표전화', '02-783-5114'], ['상품개발실', '02-782-7114'], ['제휴와 협력 문의', '02-783-7373'], ['소비자 불만 신고', '02-783-2999'], ['해외 협력 문의', '02-783-3353']].map(function (c) { return '<div>' + c[0] + '<a href="tel:' + c[1].replace(/-/g, '') + '">' + c[1] + '</a></div>'; }).join('') + '<div>이메일<a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></div></div></div>';
     d.querySelector('.in').insertBefore(hold(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(cross(), d.querySelector('.mr')); d.querySelector('.in').insertBefore(g24(), d.querySelector('.mr')); var u = grid(); d.querySelector('.in').insertBefore(u, d.querySelector('.mr')); d.querySelector('.in').insertBefore(more(u), d.querySelector('.mr'));
     var f = D.querySelector('body > footer') || [].slice.call(D.querySelectorAll('footer')).pop(); if (f && f.parentNode) f.parentNode.insertBefore(d, f); else D.body.appendChild(d);

@@ -7,7 +7,7 @@ R=os.path.abspath(os.path.dirname(__file__)+'/../..');J=json.load(open(os.path.d
 def sym(n):return ''.join(f'<path d="M{"L".join(f"{x:g} {y:g}" for x,y in p)}Z" fill="{n if c==N else c}"/>' for c,p in J['P'])
 def tx(k,n,t=''):return f'<path d="{J[k]}" fill="{n}" fill-rule="evenodd"{t}/>'
 def svg(vb,b,t='GIPAX'):return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="{t}"><title>{t}</title>{b}</svg>'
-T='GIPAX 지팍스 불편 해소 창구';O={'gipax-ci':svg('240 170 544 684',sym(N)+tx('W',N)+tx('S',N),T)}
+T='GIPAX ORBIT 지팍스 오르빗 불편 해소 창구';O={'gipax-ci':svg('240 170 544 684',sym(N)+tx('W',N)+tx('S',N),T)}
 for s,n in(('',N),('-w','#fff')):
     O['gipax-mark'+s]=svg('312 186 400 400',sym(n))
     # 가로: 심볼 오른쪽에 글자 두 줄. 글자는 원본 비율 그대로 옮기기만 한다

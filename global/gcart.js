@@ -1,4 +1,4 @@
-// 국기 아래 장바구니: 담은 상품, 체크, 합계, 결제하기, 결제 완료 표시 (2026-12-28 대표 지시). 24개국 홈과 GIPAX 24 가 같이 쓴다. 카드 번호는 결제사 보안 창에서만 받는다
+// 국기 아래 장바구니: 담은 상품, 체크, 합계, 결제하기, 결제 완료 표시 (2026-12-28 대표 지시). 24개국 홈과 GIPAX ORBIT 24 가 같이 쓴다. 카드 번호는 결제사 보안 창에서만 받는다
 (()=>{const $=i=>document.getElementById(i),G=window.GPXGLOBAL,E=$('gb');if(!G||!E)return;const S=JSON.parse($('gs').textContent),K='gpx-g-bag',N=S.n||{},ko=S.l==='ko',won=n=>ko?n.toLocaleString('ko-KR')+'원':'KRW '+n.toLocaleString('en-US'),RE=/^[A-Z0-9-]{3,40}$/;let off={},mem=[],X=null;
 const read=()=>{try{const a=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(a)?a.filter(x=>typeof x==='string'&&RE.test(x)).slice(0,20):[]}catch(e){return mem}},save=a=>{mem=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}dispatchEvent(new Event('gpxbag'))};
 // 국내 홈에서 담은 상품은 이름표를 따로 받는다

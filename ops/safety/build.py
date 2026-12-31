@@ -55,7 +55,7 @@ H=f'''<!doctype html>
 <meta property="og:description" content="적용 진단·9대 조치 점검·위험성평가·TBM 일지·교육 시간 계산을 무료로.">
 <meta property="og:url" content="https://www.gipax.kr/safety/">
 <meta property="og:image" content="https://www.gipax.kr/safety/mark-512.png">
-<meta property="og:site_name" content="GIP 지팍스">
+<meta property="og:site_name" content="GIP 지팍스 오르빗">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0B192C">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"WebApplication","name":"안전도움","url":"https://www.gipax.kr/safety/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"중대재해처벌법 적용 진단, 안전보건관리체계 9대 조치 점검, 위험성평가 작성, TBM 일지, 안전보건교육 시간 계산까지 작은 회사 안전 도구.","inLanguage":"ko","isAccessibleForFree":True,"provider":{"@type":"Organization","name":"지팍스","url":"https://www.gipax.kr/","telephone":"02-783-3114"}},ensure_ascii=False)}</script>

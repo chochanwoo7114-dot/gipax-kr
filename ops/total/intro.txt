@@ -1,549 +1,549 @@
-# GIPAX TOTAL 종합 소개. @말|그 말의 이름|듣기|멈추기|닫기 다음에 아홉 줄. 대표 원고는 ko, 나머지는 같은 뜻으로 옮긴 글
+# GIPAX ORBIT 종합 소개. @말|그 말의 이름|듣기|멈추기|닫기 다음에 아홉 줄. 대표 원고는 ko, 나머지는 같은 뜻으로 옮긴 글
 @ko|한국어|안내 듣기|멈추기|닫기
-안녕하십니까. GIPAX TOTAL을 안내해 드리겠습니다.
+안녕하십니까. GIPAX ORBIT을 안내해 드리겠습니다.
 이곳은 한국에서 만든 홈페이지와 앱, 상품과 책을 한자리에 모은 창구입니다.
 저희는 홈페이지 오백 곳과 앱 오천 개를 목표로 만들고 있습니다. 오늘 열려 있는 수는 이 화면에 늘 적혀 있습니다.
-앱은 설치하지 않고 바로 열리며, 대부분 무료입니다.
+앱은 설치하지 않고 바로 열립니다.
 계약서와 서류 양식, 회사 업무, 교육, 안전, 해외 판매에 필요한 것을 찾고 값을 바로 볼 수 있습니다.
 정부 기관, 학교, 도서관, 병원, 협회, 작은 회사에는 하는 일에 맞춘 묶음을 준비했습니다.
 지도에서 나라를 누르고 하는 일을 고르시면 알맞은 상품과 값이 나옵니다.
 찾는 것이 없으면 한 줄만 적어 보내 주십시오. 견적과 다음 순서를 답장으로 보내 드립니다.
 이 안내는 AI가 옮기고 읽었습니다. 찾아 주셔서 감사합니다.
 @en|English|Listen|Stop|Close
-Welcome to GIPAX TOTAL.
+Welcome to GIPAX ORBIT.
 This is one desk for websites, apps, products and books made in Korea.
 We are working toward five hundred websites and five thousand apps. The number open today is always shown on this page.
-The apps open right away with nothing to install, and most of them are free.
+The apps open right away with nothing to install.
 You can find contracts and forms, office tools, training, safety and export help, and see the price at once.
 For government offices, schools, libraries, hospitals, associations and small companies, we have prepared sets that fit their work.
 Choose your country on the map and tell us what you do. Suitable products and prices will appear.
 If you cannot find what you need, just send us one line. We will reply with a quote and the next step.
 This guide was translated and read by AI. Thank you for visiting.
 @ja|日本語|案内を聞く|止める|閉じる
-ようこそ、GIPAX TOTALへ。
+ようこそ、GIPAX ORBITへ。
 ここは、韓国で作られたホームページ、アプリ、商品、本を一か所に集めた窓口です。
 私たちはホームページ五百とアプリ五千を目標に作っています。今日開いている数は、いつもこの画面に表示されています。
-アプリはインストールせずにすぐ開き、ほとんどが無料です。
+アプリはインストールせずにすぐ開きます。
 契約書や書式、会社の事務、教育、安全、海外販売に役立つものを探し、値段をすぐに確認できます。
 官公庁、学校、図書館、病院、協会、小さな会社には、仕事に合わせたセットをご用意しました。
 地図で国を選び、お仕事を選んでください。合った商品と値段が表示されます。
 お探しのものがなければ、一行だけお送りください。見積もりと次の手順をお返事いたします。
 この案内はAIが翻訳し、読み上げています。ご訪問ありがとうございます。
 @zh-CN|简体中文|收听介绍|停止|关闭
-欢迎来到 GIPAX TOTAL。
+欢迎来到 GIPAX ORBIT。
 这里汇集了韩国制作的网站、应用、商品和图书，是一个统一的服务窗口。
 我们的目标是五百个网站和五千个应用。今天已开放的数量始终显示在本页面上。
-应用无需安装，点开即用，而且大部分免费。
+应用无需安装，点开即用。
 您可以找到合同与表格、办公工具、培训、安全和海外销售方面的内容，并立即看到价格。
 我们为政府机关、学校、图书馆、医院、协会和小型企业准备了适合其工作的套装。
 请在地图上选择国家，再选择您的工作类型，就会显示合适的商品和价格。
 如果没有找到需要的内容，请写一行字发给我们。我们会回复报价和下一步安排。
 本介绍由人工智能翻译并朗读。感谢您的访问。
 @zh-TW|繁體中文|收聽介紹|停止|關閉
-歡迎來到 GIPAX TOTAL。
+歡迎來到 GIPAX ORBIT。
 這裡匯集了韓國製作的網站、應用程式、商品和書籍，是一個統一的服務窗口。
 我們的目標是五百個網站和五千個應用程式。今天已開放的數量會一直顯示在本頁面上。
-應用程式不必安裝，點開就能使用，而且大部分免費。
+應用程式不必安裝，點開就能使用。
 您可以找到合約與表格、辦公工具、培訓、安全和海外銷售方面的內容，並立即看到價格。
 我們為政府機關、學校、圖書館、醫院、協會和小型企業準備了適合其工作的組合。
 請在地圖上選擇國家，再選擇您的工作類型，就會顯示合適的商品和價格。
 如果沒有找到需要的內容，請寫一行字寄給我們。我們會回覆報價和下一步安排。
 本介紹由人工智慧翻譯並朗讀。感謝您的到訪。
 @vi|Tiếng Việt|Nghe giới thiệu|Dừng|Đóng
-Chào mừng quý vị đến với GIPAX TOTAL.
+Chào mừng quý vị đến với GIPAX ORBIT.
 Đây là nơi tập hợp các trang web, ứng dụng, sản phẩm và sách được làm tại Hàn Quốc.
 Chúng tôi đang hướng tới năm trăm trang web và năm nghìn ứng dụng. Số lượng đã mở hôm nay luôn được ghi trên trang này.
-Các ứng dụng mở ngay mà không cần cài đặt, và phần lớn là miễn phí.
+Các ứng dụng mở ngay mà không cần cài đặt.
 Quý vị có thể tìm hợp đồng và biểu mẫu, công cụ văn phòng, đào tạo, an toàn, bán hàng ra nước ngoài, và xem giá ngay.
 Chúng tôi đã chuẩn bị các gói phù hợp cho cơ quan nhà nước, trường học, thư viện, bệnh viện, hiệp hội và công ty nhỏ.
 Hãy chọn quốc gia trên bản đồ và chọn công việc của quý vị. Sản phẩm phù hợp và giá sẽ hiện ra.
 Nếu không tìm thấy điều cần tìm, xin hãy gửi cho chúng tôi một dòng. Chúng tôi sẽ trả lời kèm báo giá và bước tiếp theo.
 Phần giới thiệu này do AI dịch và đọc. Cảm ơn quý vị đã ghé thăm.
 @th|ไทย|ฟังคำแนะนำ|หยุด|ปิด
-ยินดีต้อนรับสู่ GIPAX TOTAL
+ยินดีต้อนรับสู่ GIPAX ORBIT
 ที่นี่คือศูนย์รวมเว็บไซต์ แอป สินค้า และหนังสือที่ผลิตในประเทศเกาหลี
 เรากำลังมุ่งสู่เป้าหมายห้าร้อยเว็บไซต์และห้าพันแอป จำนวนที่เปิดให้ใช้ในวันนี้แสดงอยู่บนหน้านี้เสมอ
-แอปเปิดใช้ได้ทันทีโดยไม่ต้องติดตั้ง และส่วนใหญ่ใช้ฟรี
+แอปเปิดใช้ได้ทันทีโดยไม่ต้องติดตั้ง
 คุณสามารถค้นหาสัญญาและแบบฟอร์ม เครื่องมือสำนักงาน การอบรม ความปลอดภัย และการขายไปต่างประเทศ พร้อมดูราคาได้ทันที
 เราได้เตรียมชุดที่เหมาะกับงานของหน่วยงานรัฐ โรงเรียน ห้องสมุด โรงพยาบาล สมาคม และบริษัทขนาดเล็ก
 เลือกประเทศของคุณบนแผนที่ แล้วเลือกประเภทงานของคุณ สินค้าที่เหมาะสมและราคาจะปรากฏขึ้น
 หากไม่พบสิ่งที่ต้องการ โปรดส่งข้อความมาเพียงหนึ่งบรรทัด เราจะตอบกลับพร้อมใบเสนอราคาและขั้นตอนต่อไป
 คำแนะนำนี้แปลและอ่านโดย AI ขอบคุณที่แวะมาเยี่ยมชม
 @id|Bahasa Indonesia|Dengarkan|Berhenti|Tutup
-Selamat datang di GIPAX TOTAL.
+Selamat datang di GIPAX ORBIT.
 Ini adalah satu tempat untuk situs web, aplikasi, produk, dan buku yang dibuat di Korea.
 Kami menargetkan lima ratus situs web dan lima ribu aplikasi. Jumlah yang sudah dibuka hari ini selalu tertera di halaman ini.
-Aplikasi langsung terbuka tanpa perlu dipasang, dan sebagian besar gratis.
+Aplikasi langsung terbuka tanpa perlu dipasang.
 Anda dapat menemukan kontrak dan formulir, alat kantor, pelatihan, keselamatan, dan bantuan ekspor, serta langsung melihat harganya.
 Untuk instansi pemerintah, sekolah, perpustakaan, rumah sakit, asosiasi, dan perusahaan kecil, kami menyiapkan paket yang sesuai dengan pekerjaan mereka.
 Pilih negara Anda di peta, lalu pilih jenis pekerjaan Anda. Produk yang cocok dan harganya akan muncul.
 Jika Anda tidak menemukan yang dicari, kirimkan satu baris saja kepada kami. Kami akan membalas dengan penawaran harga dan langkah berikutnya.
 Panduan ini diterjemahkan dan dibacakan oleh AI. Terima kasih atas kunjungan Anda.
 @hi|हिन्दी|परिचय सुनें|रोकें|बंद करें
-GIPAX TOTAL में आपका स्वागत है।
+GIPAX ORBIT में आपका स्वागत है।
 यह कोरिया में बनी वेबसाइटों, ऐप्स, उत्पादों और किताबों का एक ही केंद्र है।
 हमारा लक्ष्य पाँच सौ वेबसाइटें और पाँच हज़ार ऐप्स हैं। आज जितने खुले हैं, उनकी संख्या इस पृष्ठ पर हमेशा लिखी रहती है।
-ऐप्स बिना इंस्टॉल किए तुरंत खुलते हैं, और ज़्यादातर मुफ़्त हैं।
+ऐप्स बिना इंस्टॉल किए तुरंत खुलते हैं।
 आप अनुबंध और फ़ॉर्म, दफ़्तर के साधन, प्रशिक्षण, सुरक्षा और निर्यात से जुड़ी चीज़ें खोज सकते हैं और कीमत तुरंत देख सकते हैं।
 सरकारी कार्यालयों, स्कूलों, पुस्तकालयों, अस्पतालों, संघों और छोटी कंपनियों के लिए हमने उनके काम के अनुसार सेट तैयार किए हैं।
 नक्शे पर अपना देश चुनें और अपना काम चुनें। उपयुक्त उत्पाद और कीमतें दिखाई देंगी।
 अगर आपको ज़रूरत की चीज़ न मिले, तो हमें बस एक पंक्ति लिख भेजें। हम कीमत और अगले कदम के साथ जवाब देंगे।
 इस परिचय का अनुवाद और वाचन एआई ने किया है। आने के लिए धन्यवाद।
 @ar|العربية|استمع إلى التعريف|إيقاف|إغلاق
-أهلاً بكم في GIPAX TOTAL.
+أهلاً بكم في GIPAX ORBIT.
 هذا مكان واحد يجمع المواقع والتطبيقات والمنتجات والكتب المصنوعة في كوريا.
 هدفنا هو خمسمئة موقع وخمسة آلاف تطبيق. وعدد ما هو مفتوح اليوم مكتوب دائماً في هذه الصفحة.
-تفتح التطبيقات فوراً دون تثبيت، ومعظمها مجاني.
+تفتح التطبيقات فوراً دون تثبيت.
 يمكنكم العثور على العقود والنماذج وأدوات العمل المكتبي والتدريب والسلامة والبيع إلى الخارج، ورؤية السعر فوراً.
 أعددنا للجهات الحكومية والمدارس والمكتبات والمستشفيات والجمعيات والشركات الصغيرة مجموعات تناسب عملها.
 اختاروا بلدكم على الخريطة ثم نوع عملكم، فتظهر لكم المنتجات المناسبة وأسعارها.
 إذا لم تجدوا ما تحتاجون إليه، فأرسلوا إلينا سطراً واحداً. سنرد عليكم بعرض السعر والخطوة التالية.
 تمت ترجمة هذا التعريف وقراءته بالذكاء الاصطناعي. شكراً لزيارتكم.
 @de|Deutsch|Anhören|Stopp|Schließen
-Willkommen bei GIPAX TOTAL.
+Willkommen bei GIPAX ORBIT.
 Hier finden Sie Webseiten, Apps, Produkte und Bücher aus Korea an einem Ort.
 Unser Ziel sind fünfhundert Webseiten und fünftausend Apps. Wie viele heute geöffnet sind, steht immer auf dieser Seite.
-Die Apps öffnen sich sofort, ohne Installation, und die meisten sind kostenlos.
+Die Apps öffnen sich sofort, ohne Installation.
 Sie finden Verträge und Formulare, Werkzeuge fürs Büro, Schulungen, Arbeitssicherheit und Hilfe beim Export und sehen sofort den Preis.
 Für Behörden, Schulen, Bibliotheken, Krankenhäuser, Verbände und kleine Unternehmen haben wir passende Pakete vorbereitet.
 Wählen Sie auf der Karte Ihr Land und dann Ihre Tätigkeit. Passende Produkte und Preise werden angezeigt.
 Wenn Sie etwas nicht finden, schreiben Sie uns einfach eine Zeile. Wir antworten mit einem Angebot und dem nächsten Schritt.
 Diese Einführung wurde von einer KI übersetzt und gesprochen. Vielen Dank für Ihren Besuch.
 @fr|Français|Écouter|Arrêter|Fermer
-Bienvenue sur GIPAX TOTAL.
+Bienvenue sur GIPAX ORBIT.
 Voici un guichet unique pour les sites, les applications, les produits et les livres créés en Corée.
 Notre objectif est de cinq cents sites et cinq mille applications. Le nombre ouvert aujourd'hui est toujours affiché sur cette page.
-Les applications s'ouvrent aussitôt, sans installation, et la plupart sont gratuites.
+Les applications s'ouvrent aussitôt, sans installation.
 Vous y trouverez des contrats et des formulaires, des outils de bureau, des formations, de l'aide pour la sécurité et l'exportation, avec le prix affiché.
 Pour les administrations, les écoles, les bibliothèques, les hôpitaux, les associations et les petites entreprises, nous avons préparé des ensembles adaptés à leur travail.
 Choisissez votre pays sur la carte, puis votre activité. Les produits adaptés et leurs prix s'affichent.
 Si vous ne trouvez pas ce qu'il vous faut, envoyez-nous simplement une ligne. Nous vous répondrons avec un devis et l'étape suivante.
 Cette présentation a été traduite et lue par une intelligence artificielle. Merci de votre visite.
 @it|Italiano|Ascolta|Ferma|Chiudi
-Benvenuti su GIPAX TOTAL.
+Benvenuti su GIPAX ORBIT.
 Questo è un unico sportello per siti, applicazioni, prodotti e libri realizzati in Corea.
 Il nostro obiettivo è di cinquecento siti e cinquemila applicazioni. Il numero di quelli aperti oggi è sempre indicato in questa pagina.
-Le applicazioni si aprono subito, senza installazione, e la maggior parte è gratuita.
+Le applicazioni si aprono subito, senza installazione.
 Potete trovare contratti e moduli, strumenti per l'ufficio, formazione, sicurezza e aiuto per l'esportazione, e vedere subito il prezzo.
 Per uffici pubblici, scuole, biblioteche, ospedali, associazioni e piccole imprese abbiamo preparato pacchetti adatti al loro lavoro.
 Scegliete il vostro paese sulla mappa e poi la vostra attività. Appariranno i prodotti adatti e i prezzi.
 Se non trovate ciò che vi serve, scriveteci anche solo una riga. Vi risponderemo con un preventivo e il passo successivo.
 Questa presentazione è stata tradotta e letta da un'intelligenza artificiale. Grazie della visita.
 @es|Español|Escuchar|Detener|Cerrar
-Bienvenidos a GIPAX TOTAL.
+Bienvenidos a GIPAX ORBIT.
 Este es un solo lugar para sitios web, aplicaciones, productos y libros hechos en Corea.
 Nuestra meta es llegar a quinientos sitios web y cinco mil aplicaciones. El número abierto hoy siempre aparece en esta página.
-Las aplicaciones se abren al instante, sin instalar nada, y la mayoría son gratuitas.
+Las aplicaciones se abren al instante, sin instalar nada.
 Puede encontrar contratos y formularios, herramientas de oficina, formación, seguridad y ayuda para exportar, y ver el precio de inmediato.
 Para oficinas públicas, escuelas, bibliotecas, hospitales, asociaciones y pequeñas empresas hemos preparado paquetes adecuados a su trabajo.
 Elija su país en el mapa y luego su actividad. Aparecerán los productos adecuados y sus precios.
 Si no encuentra lo que necesita, envíenos una sola línea. Le responderemos con un presupuesto y el siguiente paso.
 Esta presentación fue traducida y leída por inteligencia artificial. Gracias por su visita.
 @pt|Português|Ouvir|Parar|Fechar
-Bem-vindos ao GIPAX TOTAL.
+Bem-vindos ao GIPAX ORBIT.
 Este é um só lugar para sites, aplicativos, produtos e livros feitos na Coreia.
 Nossa meta é chegar a quinhentos sites e cinco mil aplicativos. O número aberto hoje aparece sempre nesta página.
-Os aplicativos abrem na hora, sem instalar nada, e a maioria é gratuita.
+Os aplicativos abrem na hora, sem instalar nada.
 É possível encontrar contratos e formulários, ferramentas de escritório, formação, segurança e ajuda para exportar, e ver logo o preço.
 Para órgãos públicos, escolas, bibliotecas, hospitais, associações e pequenas empresas, preparamos pacotes adequados ao seu trabalho.
 Escolha o seu país no mapa e depois a sua atividade. Os produtos adequados e os preços vão aparecer.
 Se não encontrar o que precisa, envie-nos apenas uma linha. Responderemos com um orçamento e o próximo passo.
 Esta apresentação foi traduzida e lida por inteligência artificial. Obrigado pela visita.
 @ms|Bahasa Melayu|Dengar|Berhenti|Tutup
-Selamat datang ke GIPAX TOTAL.
+Selamat datang ke GIPAX ORBIT.
 Ini ialah satu tempat untuk laman web, aplikasi, produk dan buku yang dibuat di Korea.
 Sasaran kami ialah lima ratus laman web dan lima ribu aplikasi. Bilangan yang dibuka hari ini sentiasa tertera di halaman ini.
-Aplikasi terus dibuka tanpa perlu dipasang, dan kebanyakannya percuma.
+Aplikasi terus dibuka tanpa perlu dipasang.
 Anda boleh mencari kontrak dan borang, alat pejabat, latihan, keselamatan dan bantuan eksport, serta melihat harganya dengan segera.
 Untuk pejabat kerajaan, sekolah, perpustakaan, hospital, persatuan dan syarikat kecil, kami menyediakan set yang sesuai dengan kerja mereka.
 Pilih negara anda pada peta, kemudian pilih jenis kerja anda. Produk yang sesuai dan harganya akan dipaparkan.
 Jika anda tidak menemui apa yang dicari, hantarkan satu baris sahaja kepada kami. Kami akan membalas dengan sebut harga dan langkah seterusnya.
 Panduan ini diterjemahkan dan dibaca oleh AI. Terima kasih atas kunjungan anda.
 @fil|Filipino|Pakinggan|Ihinto|Isara
-Maligayang pagdating sa GIPAX TOTAL.
+Maligayang pagdating sa GIPAX ORBIT.
 Ito ang iisang lugar para sa mga website, app, produkto at aklat na gawa sa Korea.
 Layunin namin ang limang daang website at limang libong app. Laging nakasulat sa pahinang ito ang bilang ng bukas ngayon.
-Bumubukas agad ang mga app nang hindi ini-install, at karamihan ay libre.
+Bumubukas agad ang mga app nang hindi ini-install.
 Makakahanap kayo ng mga kontrata at form, gamit sa opisina, pagsasanay, kaligtasan at tulong sa pag-export, at makikita agad ang presyo.
 Para sa mga tanggapan ng pamahalaan, paaralan, aklatan, ospital, samahan at maliliit na kompanya, naghanda kami ng mga set na bagay sa kanilang trabaho.
 Piliin ang inyong bansa sa mapa at piliin ang inyong trabaho. Lalabas ang mga angkop na produkto at presyo.
 Kung hindi ninyo makita ang kailangan ninyo, magpadala lamang ng isang linya. Sasagot kami na may kasamang presyo at susunod na hakbang.
 Ang gabay na ito ay isinalin at binasa ng AI. Salamat sa inyong pagbisita.
 @km|ភាសាខ្មែរ|ស្តាប់|ឈប់|បិទ
-សូមស្វាគមន៍មកកាន់ GIPAX TOTAL។
+សូមស្វាគមន៍មកកាន់ GIPAX ORBIT។
 នេះជាកន្លែងតែមួយសម្រាប់គេហទំព័រ កម្មវិធី ផលិតផល និងសៀវភៅដែលផលិតនៅប្រទេសកូរ៉េ។
 គោលដៅរបស់យើងគឺគេហទំព័រប្រាំរយ និងកម្មវិធីប្រាំពាន់។ ចំនួនដែលបើកនៅថ្ងៃនេះតែងតែបង្ហាញនៅលើទំព័រនេះ។
-កម្មវិធីបើកភ្លាមៗដោយមិនចាំបាច់ដំឡើង ហើយភាគច្រើនមិនគិតថ្លៃ។
+កម្មវិធីបើកភ្លាមៗដោយមិនចាំបាច់ដំឡើង។
 អ្នកអាចរកកិច្ចសន្យា និងទម្រង់ឯកសារ ឧបករណ៍ការិយាល័យ ការបណ្តុះបណ្តាល សុវត្ថិភាព និងការលក់ទៅបរទេស ហើយមើលតម្លៃបានភ្លាមៗ។
 យើងបានរៀបចំកញ្ចប់សមស្របសម្រាប់ស្ថាប័នរដ្ឋ សាលារៀន បណ្ណាល័យ មន្ទីរពេទ្យ សមាគម និងក្រុមហ៊ុនតូចៗ។
 សូមជ្រើសរើសប្រទេសរបស់អ្នកនៅលើផែនទី រួចជ្រើសរើសប្រភេទការងារ។ ផលិតផលសមស្រប និងតម្លៃនឹងបង្ហាញឡើង។
 បើអ្នករកមិនឃើញអ្វីដែលត្រូវការ សូមផ្ញើមកយើងតែមួយបន្ទាត់។ យើងនឹងឆ្លើយតបជាមួយតម្លៃ និងជំហានបន្ទាប់។
 ការណែនាំនេះត្រូវបានបកប្រែ និងអានដោយ AI។ សូមអរគុណដែលបានមកទស្សនា។
 @mn|Монгол|Танилцуулга сонсох|Зогсоох|Хаах
-GIPAX TOTAL-д тавтай морилно уу.
+GIPAX ORBIT-д тавтай морилно уу.
 Энд Солонгост хийсэн вэбсайт, апп, бүтээгдэхүүн, номыг нэг дор цуглуулсан.
 Бидний зорилго бол таван зуун вэбсайт, таван мянган апп юм. Өнөөдөр нээлттэй байгаа тоо энэ хуудсанд үргэлж бичигдсэн байдаг.
-Аппууд суулгахгүйгээр шууд нээгддэг бөгөөд ихэнх нь үнэгүй.
+Аппууд суулгахгүйгээр шууд нээгддэг.
 Та гэрээ, маягт, оффисын хэрэгсэл, сургалт, аюулгүй байдал, гадаадад борлуулахад хэрэгтэй зүйлийг хайж, үнийг нь шууд харах боломжтой.
 Төрийн байгууллага, сургууль, номын сан, эмнэлэг, холбоо, жижиг компаниудад ажилд нь тохирсон багц бэлтгэсэн.
 Газрын зураг дээр улсаа сонгоод, хийдэг ажлаа сонгоно уу. Тохирох бүтээгдэхүүн, үнэ гарч ирнэ.
 Хэрэгтэй зүйлээ олохгүй бол бидэнд нэг мөр бичээд илгээгээрэй. Бид үнийн санал болон дараагийн алхмыг хариуд нь илгээнэ.
 Энэ танилцуулгыг хиймэл оюун орчуулж, уншсан. Зочилсонд баярлалаа.
 @kk|Қазақша|Тыңдау|Тоқтату|Жабу
-GIPAX TOTAL-ға қош келдіңіз.
+GIPAX ORBIT-ға қош келдіңіз.
 Бұл жерде Кореяда жасалған сайттар, қосымшалар, тауарлар мен кітаптар бір орынға жиналған.
 Біздің мақсатымыз бес жүз сайт пен бес мың қосымша. Бүгін ашық тұрғандарының саны осы бетте әрдайым жазылып тұрады.
-Қосымшалар орнатусыз бірден ашылады, көпшілігі тегін.
+Қосымшалар орнатусыз бірден ашылады.
 Сіз келісімшарттар мен үлгілерді, кеңсе құралдарын, оқытуды, қауіпсіздікті, шетелге сатуға қажет нәрселерді тауып, бағасын бірден көре аласыз.
 Мемлекеттік мекемелерге, мектептерге, кітапханаларға, ауруханаларға, қауымдастықтарға және шағын компанияларға жұмысына сай жинақтар дайындадық.
 Картадан еліңізді таңдап, немен айналысатыныңызды көрсетіңіз. Сізге сай тауарлар мен бағалар шығады.
 Керегіңізді таппасаңыз, бізге бір жол ғана жазып жіберіңіз. Біз баға ұсынысы мен келесі қадамды жауап ретінде жібереміз.
 Бұл таныстыруды жасанды интеллект аударып, оқыды. Келгеніңізге рахмет.
 @uz|Oʻzbekcha|Tinglash|Toʻxtatish|Yopish
-GIPAX TOTAL sahifasiga xush kelibsiz.
+GIPAX ORBIT sahifasiga xush kelibsiz.
 Bu yerda Koreyada yaratilgan saytlar, ilovalar, mahsulotlar va kitoblar bir joyga jamlangan.
 Maqsadimiz besh yuzta sayt va besh mingta ilova. Bugun ochiq boʻlganlarining soni shu sahifada doim koʻrsatib turiladi.
-Ilovalar oʻrnatmasdan darhol ochiladi va koʻpchiligi bepul.
+Ilovalar oʻrnatmasdan darhol ochiladi.
 Siz shartnomalar va blankalar, ofis vositalari, oʻqitish, xavfsizlik va chet elga sotish uchun kerakli narsalarni topib, narxini darhol koʻrishingiz mumkin.
 Davlat idoralari, maktablar, kutubxonalar, shifoxonalar, uyushmalar va kichik kompaniyalar uchun ishiga mos toʻplamlar tayyorladik.
 Xaritada mamlakatingizni tanlang, soʻng faoliyatingizni belgilang. Mos mahsulotlar va narxlar chiqadi.
 Kerakli narsani topa olmasangiz, bizga bir qatorgina yozib yuboring. Narx taklifi va keyingi qadam bilan javob beramiz.
 Bu tanishtiruv sunʼiy intellekt tomonidan tarjima qilindi va oʻqildi. Tashrifingiz uchun rahmat.
 @tr|Türkçe|Dinle|Durdur|Kapat
-GIPAX TOTAL'e hoş geldiniz.
+GIPAX ORBIT'e hoş geldiniz.
 Burası Kore'de yapılan web siteleri, uygulamalar, ürünler ve kitaplar için tek bir adrestir.
 Hedefimiz beş yüz web sitesi ve beş bin uygulama. Bugün açık olanların sayısı her zaman bu sayfada yazar.
-Uygulamalar kurulum gerektirmeden hemen açılır ve çoğu ücretsizdir.
+Uygulamalar kurulum gerektirmeden hemen açılır.
 Sözleşme ve formları, ofis araçlarını, eğitimleri, iş güvenliği ve ihracat desteğini bulabilir, fiyatı hemen görebilirsiniz.
 Kamu kurumları, okullar, kütüphaneler, hastaneler, dernekler ve küçük şirketler için işlerine uygun paketler hazırladık.
 Haritadan ülkenizi, ardından yaptığınız işi seçin. Size uygun ürünler ve fiyatlar görünecektir.
 Aradığınızı bulamazsanız bize tek bir satır yazmanız yeterli. Fiyat teklifi ve sonraki adımla size döneriz.
 Bu tanıtım yapay zekâ tarafından çevrildi ve okundu. Ziyaretiniz için teşekkür ederiz.
 @sw|Kiswahili|Sikiliza|Simamisha|Funga
-Karibu GIPAX TOTAL.
+Karibu GIPAX ORBIT.
 Hapa ni mahali pamoja pa tovuti, programu, bidhaa na vitabu vilivyotengenezwa Korea.
 Lengo letu ni tovuti mia tano na programu elfu tano. Idadi iliyo wazi leo huonyeshwa kila wakati kwenye ukurasa huu.
-Programu hufunguka mara moja bila kusakinisha, na nyingi ni za bure.
+Programu hufunguka mara moja bila kusakinisha.
 Unaweza kupata mikataba na fomu, zana za ofisi, mafunzo, usalama na msaada wa kuuza nje, na kuona bei papo hapo.
 Kwa ofisi za serikali, shule, maktaba, hospitali, vyama na kampuni ndogo, tumeandaa vifurushi vinavyofaa kazi zao.
 Chagua nchi yako kwenye ramani, kisha chagua kazi yako. Bidhaa zinazofaa na bei zitaonekana.
 Usipopata unachohitaji, tutumie mstari mmoja tu. Tutakujibu kwa bei na hatua inayofuata.
 Mwongozo huu umetafsiriwa na kusomwa na akili bandia. Asante kwa kututembelea.
 @nl|Nederlands|Luisteren|Stoppen|Sluiten
-Welkom bij GIPAX TOTAL.
+Welkom bij GIPAX ORBIT.
 Dit is één plek voor websites, apps, producten en boeken uit Korea.
 Ons doel is vijfhonderd websites en vijfduizend apps. Hoeveel er vandaag open zijn, staat altijd op deze pagina.
-De apps openen meteen, zonder installatie, en de meeste zijn gratis.
+De apps openen meteen, zonder installatie.
 U vindt er contracten en formulieren, hulpmiddelen voor kantoor, training, veiligheid en hulp bij export, en u ziet direct de prijs.
 Voor overheden, scholen, bibliotheken, ziekenhuizen, verenigingen en kleine bedrijven hebben we pakketten gemaakt die bij hun werk passen.
 Kies uw land op de kaart en daarna wat u doet. Passende producten en prijzen verschijnen.
 Vindt u niet wat u zoekt, stuur ons dan gewoon één regel. Wij antwoorden met een offerte en de volgende stap.
 Deze introductie is vertaald en voorgelezen door AI. Bedankt voor uw bezoek.
 @pl|Polski|Posłuchaj|Zatrzymaj|Zamknij
-Witamy w GIPAX TOTAL.
+Witamy w GIPAX ORBIT.
 To jedno miejsce ze stronami, aplikacjami, produktami i książkami stworzonymi w Korei.
 Naszym celem jest pięćset stron i pięć tysięcy aplikacji. Liczba dostępnych dzisiaj jest zawsze podana na tej stronie.
-Aplikacje otwierają się od razu, bez instalacji, a większość jest bezpłatna.
+Aplikacje otwierają się od razu, bez instalacji.
 Można tu znaleźć umowy i formularze, narzędzia biurowe, szkolenia, bezpieczeństwo pracy i pomoc w eksporcie oraz od razu zobaczyć cenę.
 Dla urzędów, szkół, bibliotek, szpitali, stowarzyszeń i małych firm przygotowaliśmy zestawy dopasowane do ich pracy.
 Proszę wybrać kraj na mapie, a następnie rodzaj działalności. Pojawią się odpowiednie produkty i ceny.
 Jeśli nie ma tu tego, czego Państwo szukają, wystarczy napisać do nas jedno zdanie. Odpowiemy, podając wycenę i następny krok.
 To wprowadzenie przetłumaczyła i przeczytała sztuczna inteligencja. Dziękujemy za wizytę.
 @cs|Čeština|Poslechnout|Zastavit|Zavřít
-Vítejte v GIPAX TOTAL.
+Vítejte v GIPAX ORBIT.
 Toto je jedno místo pro weby, aplikace, produkty a knihy vytvořené v Koreji.
 Naším cílem je pět set webů a pět tisíc aplikací. Kolik jich je dnes otevřeno, je vždy uvedeno na této stránce.
-Aplikace se otevřou hned bez instalace a většina je zdarma.
+Aplikace se otevřou hned bez instalace.
 Najdete zde smlouvy a formuláře, kancelářské nástroje, školení, bezpečnost práce i pomoc s vývozem a cenu uvidíte okamžitě.
 Pro úřady, školy, knihovny, nemocnice, spolky a malé firmy jsme připravili balíčky, které odpovídají jejich práci.
 Vyberte na mapě svou zemi a potom svou činnost. Zobrazí se vhodné produkty a ceny.
 Pokud nenajdete, co potřebujete, pošlete nám jen jeden řádek. Odpovíme s cenovou nabídkou a dalším krokem.
 Tento úvod přeložila a přečetla umělá inteligence. Děkujeme za návštěvu.
 @sv|Svenska|Lyssna|Stoppa|Stäng
-Välkommen till GIPAX TOTAL.
+Välkommen till GIPAX ORBIT.
 Här finns webbplatser, appar, produkter och böcker från Korea samlade på ett ställe.
 Vårt mål är femhundra webbplatser och femtusen appar. Hur många som är öppna i dag står alltid på den här sidan.
-Apparna öppnas direkt utan installation, och de flesta är gratis.
+Apparna öppnas direkt utan installation.
 Du hittar avtal och blanketter, kontorsverktyg, utbildning, säkerhet och hjälp med export, och ser priset direkt.
 För myndigheter, skolor, bibliotek, sjukhus, föreningar och små företag har vi tagit fram paket som passar deras arbete.
 Välj ditt land på kartan och sedan vad du arbetar med. Passande produkter och priser visas.
 Om du inte hittar det du behöver kan du skicka oss en enda rad. Vi svarar med en offert och nästa steg.
 Den här presentationen är översatt och uppläst av AI. Tack för ditt besök.
 @no|Norsk|Lytt|Stopp|Lukk
-Velkommen til GIPAX TOTAL.
+Velkommen til GIPAX ORBIT.
 Her finner du nettsider, apper, produkter og bøker fra Korea samlet på ett sted.
 Målet vårt er fem hundre nettsider og fem tusen apper. Hvor mange som er åpne i dag, står alltid på denne siden.
-Appene åpnes med en gang uten installasjon, og de fleste er gratis.
+Appene åpnes med en gang uten installasjon.
 Du finner kontrakter og skjemaer, kontorverktøy, opplæring, sikkerhet og hjelp til eksport, og ser prisen med en gang.
 For offentlige kontorer, skoler, biblioteker, sykehus, foreninger og små bedrifter har vi laget pakker som passer til arbeidet deres.
 Velg landet ditt på kartet, og velg deretter hva du driver med. Passende produkter og priser vises.
 Hvis du ikke finner det du trenger, kan du sende oss én linje. Vi svarer med et tilbud og neste steg.
 Denne presentasjonen er oversatt og lest opp av kunstig intelligens. Takk for besøket.
 @my|မြန်မာ|နားထောင်ရန်|ရပ်ရန်|ပိတ်ရန်
-GIPAX TOTAL မှ ကြိုဆိုပါသည်။
+GIPAX ORBIT မှ ကြိုဆိုပါသည်။
 ဤနေရာသည် ကိုရီးယားတွင် ပြုလုပ်ထားသော ဝဘ်ဆိုက်၊ အက်ပ်၊ ကုန်ပစ္စည်းနှင့် စာအုပ်များကို တစ်နေရာတည်း စုစည်းထားသော နေရာဖြစ်ပါသည်။
 ကျွန်ုပ်တို့၏ ရည်မှန်းချက်မှာ ဝဘ်ဆိုက် ငါးရာနှင့် အက်ပ် ငါးထောင် ဖြစ်ပါသည်။ ယနေ့ ဖွင့်ထားသော အရေအတွက်ကို ဤစာမျက်နှာတွင် အမြဲ ဖော်ပြထားပါသည်။
-အက်ပ်များကို ထည့်သွင်းစရာမလိုဘဲ ချက်ချင်း ဖွင့်နိုင်ပြီး အများစုမှာ အခမဲ့ ဖြစ်ပါသည်။
+အက်ပ်များကို ထည့်သွင်းစရာမလိုဘဲ ချက်ချင်း ဖွင့်နိုင်ပါသည်။
 စာချုပ်နှင့် ပုံစံများ၊ ရုံးသုံးကိရိယာများ၊ သင်တန်း၊ ဘေးကင်းရေးနှင့် ပြည်ပရောင်းချရေးအတွက် လိုအပ်သည်များကို ရှာဖွေပြီး ဈေးနှုန်းကို ချက်ချင်း ကြည့်နိုင်ပါသည်။
 အစိုးရရုံး၊ ကျောင်း၊ စာကြည့်တိုက်၊ ဆေးရုံ၊ အသင်းအဖွဲ့နှင့် ကုမ္ပဏီငယ်များအတွက် လုပ်ငန်းနှင့် ကိုက်ညီသော အစုံများကို ပြင်ဆင်ထားပါသည်။
 မြေပုံပေါ်တွင် သင့်နိုင်ငံကို ရွေးပြီး သင့်လုပ်ငန်းကို ရွေးပါ။ သင့်တော်သော ကုန်ပစ္စည်းနှင့် ဈေးနှုန်းများ ပေါ်လာပါမည်။
 လိုအပ်သည်ကို မတွေ့ပါက စာတစ်ကြောင်းသာ ရေးပို့ပါ။ ဈေးနှုန်းနှင့် နောက်အဆင့်ကို ပြန်လည် ဖြေကြားပေးပါမည်။
 ဤမိတ်ဆက်ကို AI က ဘာသာပြန်ပြီး ဖတ်ပြခြင်း ဖြစ်ပါသည်။ လာရောက်သည့်အတွက် ကျေးဇူးတင်ပါသည်။
 @lo|ລາວ|ຟັງ|ຢຸດ|ປິດ
-ຍິນດີຕ້ອນຮັບສູ່ GIPAX TOTAL.
+ຍິນດີຕ້ອນຮັບສູ່ GIPAX ORBIT.
 ນີ້ແມ່ນບ່ອນລວມເວັບໄຊ ແອັບ ສິນຄ້າ ແລະ ປຶ້ມທີ່ຜະລິດໃນປະເທດເກົາຫຼີ.
 ເປົ້າໝາຍຂອງພວກເຮົາແມ່ນຫ້າຮ້ອຍເວັບໄຊ ແລະ ຫ້າພັນແອັບ. ຈຳນວນທີ່ເປີດໃນມື້ນີ້ມີຂຽນໄວ້ໃນໜ້ານີ້ສະເໝີ.
-ແອັບເປີດໄດ້ທັນທີໂດຍບໍ່ຕ້ອງຕິດຕັ້ງ ແລະ ສ່ວນໃຫຍ່ແມ່ນບໍ່ເສຍຄ່າ.
+ແອັບເປີດໄດ້ທັນທີໂດຍບໍ່ຕ້ອງຕິດຕັ້ງ.
 ທ່ານສາມາດຊອກຫາສັນຍາ ແລະ ແບບຟອມ ເຄື່ອງມືຫ້ອງການ ການຝຶກອົບຮົມ ຄວາມປອດໄພ ແລະ ການຂາຍໄປຕ່າງປະເທດ ພ້ອມເບິ່ງລາຄາໄດ້ທັນທີ.
 ພວກເຮົາໄດ້ກະກຽມຊຸດທີ່ເໝາະສົມໃຫ້ແກ່ໜ່ວຍງານລັດ ໂຮງຮຽນ ຫໍສະໝຸດ ໂຮງໝໍ ສະມາຄົມ ແລະ ບໍລິສັດຂະໜາດນ້ອຍ.
 ກະລຸນາເລືອກປະເທດຂອງທ່ານໃນແຜນທີ່ ແລ້ວເລືອກປະເພດວຽກ. ສິນຄ້າທີ່ເໝາະສົມ ແລະ ລາຄາຈະປາກົດຂຶ້ນ.
 ຖ້າບໍ່ພົບສິ່ງທີ່ຕ້ອງການ ກະລຸນາສົ່ງຂໍ້ຄວາມມາພຽງແຖວດຽວ. ພວກເຮົາຈະຕອບກັບພ້ອມໃບສະເໜີລາຄາ ແລະ ຂັ້ນຕອນຕໍ່ໄປ.
 ຄຳແນະນຳນີ້ແປ ແລະ ອ່ານໂດຍ AI. ຂອບໃຈທີ່ມາຢ້ຽມຢາມ.
 @bn|বাংলা|শুনুন|থামান|বন্ধ করুন
-GIPAX TOTAL-এ আপনাকে স্বাগতম।
+GIPAX ORBIT-এ আপনাকে স্বাগতম।
 এটি কোরিয়ায় তৈরি ওয়েবসাইট, অ্যাপ, পণ্য ও বইয়ের একটি মাত্র ঠিকানা।
 আমাদের লক্ষ্য পাঁচশো ওয়েবসাইট এবং পাঁচ হাজার অ্যাপ। আজ কতগুলো খোলা আছে, তা সব সময় এই পাতায় লেখা থাকে।
-অ্যাপগুলো ইনস্টল না করেই সঙ্গে সঙ্গে খোলে, আর বেশির ভাগই বিনামূল্যে।
+অ্যাপগুলো ইনস্টল না করেই সঙ্গে সঙ্গে খোলে।
 আপনি চুক্তি ও ফর্ম, অফিসের সরঞ্জাম, প্রশিক্ষণ, নিরাপত্তা ও রপ্তানির সহায়তা খুঁজে সঙ্গে সঙ্গে দাম দেখতে পারেন।
 সরকারি অফিস, স্কুল, গ্রন্থাগার, হাসপাতাল, সমিতি ও ছোট কোম্পানির জন্য আমরা তাদের কাজের উপযোগী সেট তৈরি করেছি।
 মানচিত্রে আপনার দেশ বেছে নিন, তারপর আপনার কাজ বেছে নিন। উপযুক্ত পণ্য ও দাম দেখা যাবে।
 প্রয়োজনীয় জিনিস না পেলে আমাদের শুধু এক লাইন লিখে পাঠান। আমরা দাম ও পরবর্তী ধাপ জানিয়ে উত্তর দেব।
 এই পরিচিতি এআই অনুবাদ করেছে এবং পড়েছে। আসার জন্য ধন্যবাদ।
 @si|සිංහල|සවන් දෙන්න|නවත්වන්න|වසන්න
-GIPAX TOTAL වෙත සාදරයෙන් පිළිගනිමු.
+GIPAX ORBIT වෙත සාදරයෙන් පිළිගනිමු.
 මෙය කොරියාවේ නිපදවූ වෙබ් අඩවි, යෙදුම්, නිෂ්පාදන සහ පොත් එකම තැනකට එක් කළ ස්ථානයයි.
 අපගේ ඉලක්කය වෙබ් අඩවි පන්සියයක් සහ යෙදුම් පන්දහසකි. අද විවෘතව ඇති ගණන සැමවිටම මෙම පිටුවේ සඳහන් වේ.
-යෙදුම් ස්ථාපනය නොකර වහාම විවෘත වන අතර බොහොමයක් නොමිලේ.
+යෙදුම් ස්ථාපනය නොකර වහාම විවෘත වේ.
 ඔබට ගිවිසුම් සහ පෝරම, කාර්යාල මෙවලම්, පුහුණුව, ආරක්ෂාව සහ අපනයන සහාය සොයා මිල වහාම බැලිය හැකිය.
 රජයේ කාර්යාල, පාසල්, පුස්තකාල, රෝහල්, සංගම් සහ කුඩා සමාගම් සඳහා ඔවුන්ගේ වැඩට ගැළපෙන කට්ටල සූදානම් කර ඇත.
 සිතියමෙන් ඔබේ රට තෝරා, පසුව ඔබේ රැකියාව තෝරන්න. ගැළපෙන නිෂ්පාදන සහ මිල දිස්වේ.
 ඔබට අවශ්‍ය දේ හමු නොවේ නම්, අපට එක පේළියක් පමණක් ලියා එවන්න. මිල සහ ඊළඟ පියවර සමඟ අපි පිළිතුරු දෙන්නෙමු.
 මෙම හැඳින්වීම AI මගින් පරිවර්තනය කර කියවන ලදී. පැමිණීම ගැන ස්තුතියි.
 @ne|नेपाली|परिचय सुन्नुहोस्|रोक्नुहोस्|बन्द गर्नुहोस्
-GIPAX TOTAL मा यहाँलाई स्वागत छ।
+GIPAX ORBIT मा यहाँलाई स्वागत छ।
 यो कोरियामा बनेका वेबसाइट, एप, सामान र किताबहरूलाई एकै ठाउँमा जम्मा गरिएको केन्द्र हो।
 हाम्रो लक्ष्य पाँच सय वेबसाइट र पाँच हजार एप हो। आज खुला भएको सङ्ख्या यस पृष्ठमा सधैँ लेखिएको हुन्छ।
-एपहरू इन्स्टल नगरी तुरुन्तै खुल्छन्, र धेरैजसो निःशुल्क छन्।
+एपहरू इन्स्टल नगरी तुरुन्तै खुल्छन्।
 तपाईं सम्झौता र फारम, कार्यालयका साधन, तालिम, सुरक्षा र निर्यातका लागि चाहिने कुरा खोजेर मूल्य तुरुन्तै हेर्न सक्नुहुन्छ।
 सरकारी कार्यालय, विद्यालय, पुस्तकालय, अस्पताल, सङ्घ र साना कम्पनीहरूका लागि हामीले उनीहरूको कामअनुसारका सेट तयार पारेका छौँ।
 नक्सामा आफ्नो देश छान्नुहोस् र आफ्नो काम छान्नुहोस्। उपयुक्त सामान र मूल्य देखिनेछ।
 चाहिएको कुरा नभेटे हामीलाई एक लाइन मात्र लेखेर पठाउनुहोस्। हामी मूल्य र अर्को चरणसहित जवाफ दिनेछौँ।
 यो परिचय एआईले अनुवाद गरेर पढेको हो। आउनुभएकोमा धन्यवाद।
 @ur|اردو|تعارف سنیں|روکیں|بند کریں
-GIPAX TOTAL میں خوش آمدید۔
+GIPAX ORBIT میں خوش آمدید۔
 یہ کوریا میں بنی ویب سائٹوں، ایپس، مصنوعات اور کتابوں کا ایک ہی مرکز ہے۔
 ہمارا ہدف پانچ سو ویب سائٹس اور پانچ ہزار ایپس ہیں۔ آج کتنی کھلی ہیں، یہ تعداد ہمیشہ اس صفحے پر لکھی ہوتی ہے۔
-ایپس انسٹال کیے بغیر فوراً کھلتی ہیں، اور زیادہ تر مفت ہیں۔
+ایپس انسٹال کیے بغیر فوراً کھلتی ہیں۔
 آپ معاہدے اور فارم، دفتری اوزار، تربیت، حفاظت اور برآمد میں مدد تلاش کر سکتے ہیں اور قیمت فوراً دیکھ سکتے ہیں۔
 سرکاری دفاتر، اسکولوں، کتب خانوں، ہسپتالوں، انجمنوں اور چھوٹی کمپنیوں کے لیے ہم نے ان کے کام کے مطابق سیٹ تیار کیے ہیں۔
 نقشے پر اپنا ملک منتخب کریں، پھر اپنا کام منتخب کریں۔ مناسب مصنوعات اور قیمتیں سامنے آ جائیں گی۔
 اگر آپ کو مطلوبہ چیز نہ ملے تو ہمیں صرف ایک سطر لکھ بھیجیں۔ ہم قیمت اور اگلے قدم کے ساتھ جواب دیں گے۔
 اس تعارف کا ترجمہ اور مطالعہ اے آئی نے کیا ہے۔ تشریف لانے کا شکریہ۔
 @ky|Кыргызча|Угуу|Токтотуу|Жабуу
-GIPAX TOTAL'го кош келиңиз.
+GIPAX ORBIT'го кош келиңиз.
 Бул жерде Кореяда жасалган сайттар, колдонмолор, товарлар жана китептер бир жерге чогултулган.
 Биздин максат беш жүз сайт жана беш миң колдонмо. Бүгүн ачык турганынын саны бул баракта дайыма жазылып турат.
-Колдонмолор орнотпой эле дароо ачылат, көпчүлүгү акысыз.
+Колдонмолор орнотпой эле дароо ачылат.
 Сиз келишимдерди жана үлгүлөрдү, кеңсе куралдарын, окутууну, коопсуздукту жана чет өлкөгө сатууга керектүү нерселерди таап, баасын дароо көрө аласыз.
 Мамлекеттик мекемелерге, мектептерге, китепканаларга, ооруканаларга, бирикмелерге жана чакан компанияларга ишине ылайык топтомдорду даярдадык.
 Картадан өлкөңүздү тандап, андан кийин эмне иш кыларыңызды тандаңыз. Ылайыктуу товарлар жана баалар чыгат.
 Керектүүсүн таппасаңыз, бизге бир сап эле жазып жибериңиз. Биз баа сунушу жана кийинки кадам менен жооп беребиз.
 Бул тааныштырууну жасалма интеллект которуп, окуду. Келгениңизге рахмат.
 @he|עברית|האזנה|עצירה|סגירה
-ברוכים הבאים ל-GIPAX TOTAL.
+ברוכים הבאים ל-GIPAX ORBIT.
 זהו מקום אחד לאתרים, אפליקציות, מוצרים וספרים שנוצרו בקוריאה.
 היעד שלנו הוא חמש מאות אתרים וחמשת אלפים אפליקציות. המספר הפתוח היום מופיע תמיד בעמוד הזה.
-האפליקציות נפתחות מיד ללא התקנה, ורובן בחינם.
+האפליקציות נפתחות מיד ללא התקנה.
 אפשר למצוא כאן חוזים וטפסים, כלים למשרד, הדרכה, בטיחות וסיוע בייצוא, ולראות מיד את המחיר.
 עבור משרדי ממשלה, בתי ספר, ספריות, בתי חולים, איגודים וחברות קטנות הכנו חבילות שמתאימות לעבודתם.
 בחרו את המדינה שלכם במפה ואחר כך את תחום העיסוק. יופיעו מוצרים מתאימים ומחירים.
 אם לא מצאתם את מה שאתם צריכים, שלחו לנו שורה אחת בלבד. נשיב עם הצעת מחיר והצעד הבא.
 ההסבר הזה תורגם והוקרא על ידי בינה מלאכותית. תודה על ביקורכם.
 @ka|ქართული|მოსმენა|შეჩერება|დახურვა
-კეთილი იყოს თქვენი მობრძანება GIPAX TOTAL-ში.
+კეთილი იყოს თქვენი მობრძანება GIPAX ORBIT-ში.
 აქ ერთ ადგილას არის თავმოყრილი კორეაში შექმნილი საიტები, აპლიკაციები, პროდუქტები და წიგნები.
 ჩვენი მიზანია ხუთასი საიტი და ხუთი ათასი აპლიკაცია. დღეს გახსნილების რაოდენობა ყოველთვის მითითებულია ამ გვერდზე.
-აპლიკაციები მაშინვე იხსნება ინსტალაციის გარეშე და უმეტესობა უფასოა.
+აპლიკაციები მაშინვე იხსნება ინსტალაციის გარეშე.
 შეგიძლიათ მოძებნოთ ხელშეკრულებები და ფორმები, საოფისე ხელსაწყოები, ტრენინგი, უსაფრთხოება და ექსპორტის დახმარება და ფასი მაშინვე ნახოთ.
 სახელმწიფო დაწესებულებებისთვის, სკოლებისთვის, ბიბლიოთეკებისთვის, საავადმყოფოებისთვის, ასოციაციებისა და მცირე კომპანიებისთვის მათ საქმეზე მორგებული ნაკრებები მოვამზადეთ.
 რუკაზე აირჩიეთ თქვენი ქვეყანა, შემდეგ კი თქვენი საქმიანობა. გამოჩნდება შესაფერისი პროდუქტები და ფასები.
 თუ საჭიროს ვერ იპოვით, მოგვწერეთ მხოლოდ ერთი სტრიქონი. გიპასუხებთ ფასით და შემდეგი ნაბიჯით.
 ეს გაცნობა ხელოვნურმა ინტელექტმა თარგმნა და წაიკითხა. გმადლობთ სტუმრობისთვის.
 @hy|Հայերեն|Լսել|Կանգնեցնել|Փակել
-Բարի գալուստ GIPAX TOTAL։
+Բարի գալուստ GIPAX ORBIT։
 Այստեղ մեկ տեղում հավաքված են Կորեայում ստեղծված կայքեր, հավելվածներ, ապրանքներ և գրքեր։
 Մեր նպատակն է հինգ հարյուր կայք և հինգ հազար հավելված։ Այսօր բաց եղածների թիվը միշտ նշված է այս էջում։
-Հավելվածները բացվում են անմիջապես՝ առանց տեղադրելու, և մեծ մասն անվճար է։
+Հավելվածները բացվում են անմիջապես՝ առանց տեղադրելու։
 Կարող եք գտնել պայմանագրեր և ձևաթղթեր, գրասենյակային գործիքներ, ուսուցում, անվտանգություն և արտահանման օգնություն ու անմիջապես տեսնել գինը։
 Պետական հիմնարկների, դպրոցների, գրադարանների, հիվանդանոցների, միությունների և փոքր ընկերությունների համար պատրաստել ենք նրանց աշխատանքին հարմար փաթեթներ։
 Քարտեզի վրա ընտրեք ձեր երկիրը, ապա ձեր գործունեությունը։ Կհայտնվեն հարմար ապրանքներ և գներ։
 Եթե չգտնեք այն, ինչ պետք է, ուղարկեք մեզ ընդամենը մեկ տող։ Կպատասխանենք գնառաջարկով և հաջորդ քայլով։
 Այս ներկայացումը թարգմանել և կարդացել է արհեստական բանականությունը։ Շնորհակալություն այցելության համար։
 @az|Azərbaycanca|Dinlə|Dayandır|Bağla
-GIPAX TOTAL-a xoş gəlmisiniz.
+GIPAX ORBIT-a xoş gəlmisiniz.
 Bura Koreyada hazırlanmış saytlar, tətbiqlər, məhsullar və kitablar üçün vahid ünvandır.
 Məqsədimiz beş yüz sayt və beş min tətbiqdir. Bu gün açıq olanların sayı həmişə bu səhifədə yazılır.
-Tətbiqlər quraşdırılmadan dərhal açılır və əksəriyyəti pulsuzdur.
+Tətbiqlər quraşdırılmadan dərhal açılır.
 Müqavilələri və formaları, ofis alətlərini, təlimi, təhlükəsizliyi və ixrac dəstəyini tapa, qiyməti dərhal görə bilərsiniz.
 Dövlət idarələri, məktəblər, kitabxanalar, xəstəxanalar, birliklər və kiçik şirkətlər üçün işlərinə uyğun dəstlər hazırlamışıq.
 Xəritədə ölkənizi, sonra isə fəaliyyətinizi seçin. Uyğun məhsullar və qiymətlər görünəcək.
 Lazım olanı tapmasanız, bizə cəmi bir sətir yazıb göndərin. Qiymət təklifi və növbəti addımla cavab verəcəyik.
 Bu təqdimatı süni intellekt tərcümə edib və oxuyub. Ziyarətiniz üçün təşəkkür edirik.
 @da|Dansk|Lyt|Stop|Luk
-Velkommen til GIPAX TOTAL.
+Velkommen til GIPAX ORBIT.
 Her finder du hjemmesider, apps, produkter og bøger fra Korea samlet ét sted.
 Vores mål er fem hundrede hjemmesider og fem tusind apps. Hvor mange der er åbne i dag, står altid på denne side.
-Apps åbner med det samme uden installation, og de fleste er gratis.
+Apps åbner med det samme uden installation.
 Du kan finde kontrakter og formularer, kontorværktøjer, kurser, sikkerhed og hjælp til eksport og straks se prisen.
 Til offentlige kontorer, skoler, biblioteker, hospitaler, foreninger og små virksomheder har vi lavet pakker, der passer til deres arbejde.
 Vælg dit land på kortet og derefter, hvad du laver. Passende produkter og priser vises.
 Hvis du ikke finder det, du har brug for, så send os blot én linje. Vi svarer med et tilbud og det næste skridt.
 Denne præsentation er oversat og læst op af kunstig intelligens. Tak for besøget.
 @fi|Suomi|Kuuntele|Pysäytä|Sulje
-Tervetuloa GIPAX TOTAL -sivustolle.
+Tervetuloa GIPAX ORBIT -sivustolle.
 Täältä löydät Koreassa tehdyt verkkosivut, sovellukset, tuotteet ja kirjat yhdestä paikasta.
 Tavoitteemme on viisisataa verkkosivua ja viisituhatta sovellusta. Tänään avoinna olevien määrä näkyy aina tällä sivulla.
-Sovellukset avautuvat heti ilman asennusta, ja useimmat ovat maksuttomia.
+Sovellukset avautuvat heti ilman asennusta.
 Voit etsiä sopimuksia ja lomakkeita, toimistotyökaluja, koulutusta, työturvallisuutta ja vientiapua ja nähdä hinnan heti.
 Virastoille, kouluille, kirjastoille, sairaaloille, yhdistyksille ja pienille yrityksille olemme koonneet niiden työhön sopivia paketteja.
 Valitse kartalta maasi ja sitten toimialasi. Sopivat tuotteet ja hinnat tulevat näkyviin.
 Jos et löydä tarvitsemaasi, lähetä meille vain yksi rivi. Vastaamme tarjouksella ja kerromme seuraavan vaiheen.
 Tämän esittelyn on kääntänyt ja lukenut tekoäly. Kiitos käynnistä.
 @is|Íslenska|Hlusta|Stöðva|Loka
-Velkomin á GIPAX TOTAL.
+Velkomin á GIPAX ORBIT.
 Hér eru vefsíður, öpp, vörur og bækur frá Kóreu á einum stað.
 Markmið okkar er fimm hundruð vefsíður og fimm þúsund öpp. Fjöldinn sem er opinn í dag stendur alltaf á þessari síðu.
-Öppin opnast strax án uppsetningar og flest eru ókeypis.
+Öppin opnast strax án uppsetningar.
 Þú getur fundið samninga og eyðublöð, skrifstofutól, þjálfun, öryggi og aðstoð við útflutning og séð verðið strax.
 Fyrir opinberar stofnanir, skóla, bókasöfn, sjúkrahús, félög og lítil fyrirtæki höfum við útbúið pakka sem henta starfi þeirra.
 Veldu landið þitt á kortinu og síðan hvað þú gerir. Þá birtast vörur og verð sem henta.
 Ef þú finnur ekki það sem þig vantar skaltu senda okkur eina línu. Við svörum með tilboði og næsta skrefi.
 Gervigreind þýddi og las þessa kynningu. Takk fyrir komuna.
 @el|Ελληνικά|Ακούστε|Διακοπή|Κλείσιμο
-Καλώς ήρθατε στο GIPAX TOTAL.
+Καλώς ήρθατε στο GIPAX ORBIT.
 Εδώ θα βρείτε ιστοσελίδες, εφαρμογές, προϊόντα και βιβλία από την Κορέα, όλα σε ένα σημείο.
 Στόχος μας είναι πεντακόσιες ιστοσελίδες και πέντε χιλιάδες εφαρμογές. Ο αριθμός όσων είναι ανοιχτές σήμερα αναγράφεται πάντα σε αυτή τη σελίδα.
-Οι εφαρμογές ανοίγουν αμέσως χωρίς εγκατάσταση και οι περισσότερες είναι δωρεάν.
+Οι εφαρμογές ανοίγουν αμέσως χωρίς εγκατάσταση.
 Μπορείτε να βρείτε συμβάσεις και έντυπα, εργαλεία γραφείου, εκπαίδευση, ασφάλεια και βοήθεια για εξαγωγές, και να δείτε αμέσως την τιμή.
 Για δημόσιες υπηρεσίες, σχολεία, βιβλιοθήκες, νοσοκομεία, συλλόγους και μικρές επιχειρήσεις ετοιμάσαμε πακέτα που ταιριάζουν στη δουλειά τους.
 Επιλέξτε τη χώρα σας στον χάρτη και μετά τη δραστηριότητά σας. Θα εμφανιστούν τα κατάλληλα προϊόντα και οι τιμές.
 Αν δεν βρείτε αυτό που χρειάζεστε, στείλτε μας μόνο μία γραμμή. Θα απαντήσουμε με προσφορά και το επόμενο βήμα.
 Αυτή η παρουσίαση μεταφράστηκε και διαβάστηκε από τεχνητή νοημοσύνη. Ευχαριστούμε για την επίσκεψη.
 @hu|Magyar|Meghallgatás|Leállítás|Bezárás
-Üdvözöljük a GIPAX TOTAL oldalán.
+Üdvözöljük a GIPAX ORBIT oldalán.
 Itt egy helyen találja a Koreában készült weboldalakat, alkalmazásokat, termékeket és könyveket.
 Célunk ötszáz weboldal és ötezer alkalmazás. Hogy ma hány van nyitva, az mindig olvasható ezen az oldalon.
-Az alkalmazások telepítés nélkül azonnal megnyílnak, és a legtöbb ingyenes.
+Az alkalmazások telepítés nélkül azonnal megnyílnak.
 Szerződéseket és nyomtatványokat, irodai eszközöket, képzést, munkavédelmet és exportsegítséget találhat, és azonnal láthatja az árat.
 Hivataloknak, iskoláknak, könyvtáraknak, kórházaknak, egyesületeknek és kisvállalkozásoknak a munkájukhoz illő csomagokat készítettünk.
 Válassza ki a térképen az országát, majd a tevékenységét. Megjelennek a megfelelő termékek és az árak.
 Ha nem találja, amire szüksége van, küldjön nekünk egyetlen sort. Árajánlattal és a következő lépéssel válaszolunk.
 Ezt a bemutatót mesterséges intelligencia fordította és olvasta fel. Köszönjük a látogatást.
 @ro|Română|Ascultați|Opriți|Închideți
-Bine ați venit la GIPAX TOTAL.
+Bine ați venit la GIPAX ORBIT.
 Aici găsiți într-un singur loc site-uri, aplicații, produse și cărți realizate în Coreea.
 Scopul nostru este de cinci sute de site-uri și cinci mii de aplicații. Numărul celor deschise astăzi este afișat mereu pe această pagină.
-Aplicațiile se deschid imediat, fără instalare, iar majoritatea sunt gratuite.
+Aplicațiile se deschid imediat, fără instalare.
 Puteți găsi contracte și formulare, instrumente de birou, instruire, siguranță și ajutor la export și puteți vedea imediat prețul.
 Pentru instituții publice, școli, biblioteci, spitale, asociații și firme mici am pregătit pachete potrivite muncii lor.
 Alegeți țara pe hartă, apoi activitatea dumneavoastră. Vor apărea produsele potrivite și prețurile.
 Dacă nu găsiți ce aveți nevoie, trimiteți-ne un singur rând. Vă răspundem cu o ofertă de preț și pasul următor.
 Această prezentare a fost tradusă și citită de inteligența artificială. Vă mulțumim pentru vizită.
 @bg|Български|Слушане|Спиране|Затваряне
-Добре дошли в GIPAX TOTAL.
+Добре дошли в GIPAX ORBIT.
 Тук на едно място са събрани уебсайтове, приложения, продукти и книги, създадени в Корея.
 Нашата цел са петстотин уебсайта и пет хиляди приложения. Броят на отворените днес винаги е посочен на тази страница.
-Приложенията се отварят веднага, без инсталиране, и повечето са безплатни.
+Приложенията се отварят веднага, без инсталиране.
 Можете да намерите договори и формуляри, офис инструменти, обучение, безопасност и помощ при износ и веднага да видите цената.
 За държавни учреждения, училища, библиотеки, болници, сдружения и малки фирми подготвихме пакети, подходящи за тяхната работа.
 Изберете държавата си на картата, а след това и дейността си. Ще се покажат подходящи продукти и цени.
 Ако не намерите нужното, изпратете ни само един ред. Ще отговорим с оферта и следващата стъпка.
 Това представяне е преведено и прочетено от изкуствен интелект. Благодарим за посещението.
 @sr|Српски|Слушај|Заустави|Затвори
-Добро дошли у GIPAX TOTAL.
+Добро дошли у GIPAX ORBIT.
 Овде су на једном месту сајтови, апликације, производи и књиге направљени у Кореји.
 Наш циљ је пет стотина сајтова и пет хиљада апликација. Број оних који су данас отворени увек је наведен на овој страници.
-Апликације се отварају одмах, без инсталирања, а већина је бесплатна.
+Апликације се отварају одмах, без инсталирања.
 Можете пронаћи уговоре и обрасце, канцеларијске алате, обуку, безбедност и помоћ при извозу и одмах видети цену.
 За државне установе, школе, библиотеке, болнице, удружења и мале фирме припремили смо пакете прилагођене њиховом послу.
 Изаберите своју земљу на мапи, а затим своју делатност. Појавиће се одговарајући производи и цене.
 Ако не нађете оно што вам треба, пошаљите нам само један ред. Одговорићемо понудом и следећим кораком.
 Ово представљање је превела и прочитала вештачка интелигенција. Хвала на посети.
 @hr|Hrvatski|Slušaj|Zaustavi|Zatvori
-Dobro došli u GIPAX TOTAL.
+Dobro došli u GIPAX ORBIT.
 Ovdje su na jednom mjestu web-stranice, aplikacije, proizvodi i knjige izrađeni u Koreji.
 Naš je cilj petsto web-stranica i pet tisuća aplikacija. Broj onih koje su danas otvorene uvijek je naveden na ovoj stranici.
-Aplikacije se otvaraju odmah, bez instalacije, a većina je besplatna.
+Aplikacije se otvaraju odmah, bez instalacije.
 Možete pronaći ugovore i obrasce, uredske alate, obuku, sigurnost i pomoć pri izvozu te odmah vidjeti cijenu.
 Za državne ustanove, škole, knjižnice, bolnice, udruge i male tvrtke pripremili smo pakete prilagođene njihovu poslu.
 Odaberite svoju zemlju na karti, a zatim svoju djelatnost. Pojavit će se odgovarajući proizvodi i cijene.
 Ako ne pronađete ono što trebate, pošaljite nam samo jedan redak. Odgovorit ćemo ponudom i sljedećim korakom.
 Ovo je predstavljanje prevela i pročitala umjetna inteligencija. Hvala na posjetu.
 @sl|Slovenščina|Poslušaj|Ustavi|Zapri
-Dobrodošli v GIPAX TOTAL.
+Dobrodošli v GIPAX ORBIT.
 Tukaj so na enem mestu spletne strani, aplikacije, izdelki in knjige, narejeni v Koreji.
 Naš cilj je petsto spletnih strani in pet tisoč aplikacij. Število danes odprtih je vedno zapisano na tej strani.
-Aplikacije se odprejo takoj, brez namestitve, večina pa je brezplačna.
+Aplikacije se odprejo takoj, brez namestitve.
 Najdete lahko pogodbe in obrazce, pisarniška orodja, usposabljanje, varnost in pomoč pri izvozu ter takoj vidite ceno.
 Za državne urade, šole, knjižnice, bolnišnice, združenja in majhna podjetja smo pripravili pakete, primerne njihovemu delu.
 Na zemljevidu izberite svojo državo in nato svojo dejavnost. Prikazali se bodo primerni izdelki in cene.
 Če ne najdete, kar potrebujete, nam pošljite samo eno vrstico. Odgovorili bomo s ponudbo in naslednjim korakom.
 To predstavitev je prevedla in prebrala umetna inteligenca. Hvala za obisk.
 @sk|Slovenčina|Vypočuť|Zastaviť|Zavrieť
-Vitajte v GIPAX TOTAL.
+Vitajte v GIPAX ORBIT.
 Toto je jedno miesto pre weby, aplikácie, produkty a knihy vytvorené v Kórei.
 Naším cieľom je päťsto webov a päťtisíc aplikácií. Koľko ich je dnes otvorených, je vždy uvedené na tejto stránke.
-Aplikácie sa otvoria hneď bez inštalácie a väčšina je zadarmo.
+Aplikácie sa otvoria hneď bez inštalácie.
 Nájdete tu zmluvy a formuláre, kancelárske nástroje, školenia, bezpečnosť práce a pomoc s vývozom a cenu uvidíte okamžite.
 Pre úrady, školy, knižnice, nemocnice, združenia a malé firmy sme pripravili balíky, ktoré zodpovedajú ich práci.
 Vyberte na mape svoju krajinu a potom svoju činnosť. Zobrazia sa vhodné produkty a ceny.
 Ak nenájdete, čo potrebujete, pošlite nám iba jeden riadok. Odpovieme cenovou ponukou a ďalším krokom.
 Tento úvod preložila a prečítala umelá inteligencia. Ďakujeme za návštevu.
 @uk|Українська|Слухати|Зупинити|Закрити
-Ласкаво просимо до GIPAX TOTAL.
+Ласкаво просимо до GIPAX ORBIT.
 Тут в одному місці зібрано сайти, застосунки, товари та книжки, створені в Кореї.
 Наша мета — п'ятсот сайтів і п'ять тисяч застосунків. Скільки з них відкрито сьогодні, завжди вказано на цій сторінці.
-Застосунки відкриваються одразу, без встановлення, і більшість із них безкоштовні.
+Застосунки відкриваються одразу, без встановлення.
 Ви можете знайти договори та бланки, офісні інструменти, навчання, безпеку праці й допомогу з експортом і відразу побачити ціну.
 Для державних установ, шкіл, бібліотек, лікарень, асоціацій і малих компаній ми підготували набори відповідно до їхньої роботи.
 Виберіть на карті свою країну, а потім свою діяльність. З'являться відповідні товари та ціни.
 Якщо ви не знайшли потрібного, надішліть нам лише один рядок. Ми відповімо з ціною та наступним кроком.
 Це представлення переклав і прочитав штучний інтелект. Дякуємо за відвідування.
 @lt|Lietuvių|Klausyti|Sustabdyti|Uždaryti
-Sveiki atvykę į GIPAX TOTAL.
+Sveiki atvykę į GIPAX ORBIT.
 Čia vienoje vietoje rasite Korėjoje sukurtas svetaines, programėles, produktus ir knygas.
 Mūsų tikslas – penki šimtai svetainių ir penki tūkstančiai programėlių. Kiek jų veikia šiandien, visada nurodyta šiame puslapyje.
-Programėlės atsidaro iš karto, jų nereikia diegti, o dauguma yra nemokamos.
+Programėlės atsidaro iš karto, jų nereikia diegti.
 Galite rasti sutarčių ir formų, biuro įrankių, mokymų, darbo saugos ir eksporto pagalbos bei iš karto matyti kainą.
 Valstybės įstaigoms, mokykloms, bibliotekoms, ligoninėms, asociacijoms ir mažoms įmonėms parengėme jų darbui tinkamus rinkinius.
 Žemėlapyje pasirinkite savo šalį, o tada savo veiklą. Pasirodys tinkami produktai ir kainos.
 Jei nerandate to, ko reikia, atsiųskite mums vos vieną eilutę. Atsakysime su kainos pasiūlymu ir kitu žingsniu.
 Šį pristatymą išvertė ir perskaitė dirbtinis intelektas. Dėkojame, kad apsilankėte.
 @lv|Latviešu|Klausīties|Apturēt|Aizvērt
-Laipni lūdzam GIPAX TOTAL.
+Laipni lūdzam GIPAX ORBIT.
 Šeit vienuviet ir Korejā veidotas vietnes, lietotnes, produkti un grāmatas.
 Mūsu mērķis ir pieci simti vietņu un pieci tūkstoši lietotņu. Cik no tām ir atvērtas šodien, vienmēr ir norādīts šajā lapā.
-Lietotnes atveras uzreiz bez instalēšanas, un lielākā daļa ir bez maksas.
+Lietotnes atveras uzreiz bez instalēšanas.
 Jūs varat atrast līgumus un veidlapas, biroja rīkus, apmācību, darba drošību un palīdzību eksportā un uzreiz redzēt cenu.
 Valsts iestādēm, skolām, bibliotēkām, slimnīcām, biedrībām un maziem uzņēmumiem esam sagatavojuši viņu darbam piemērotus komplektus.
 Kartē izvēlieties savu valsti un pēc tam savu nodarbošanos. Parādīsies piemēroti produkti un cenas.
 Ja neatrodat vajadzīgo, atsūtiet mums tikai vienu rindiņu. Mēs atbildēsim ar cenas piedāvājumu un nākamo soli.
 Šo iepazīstinājumu iztulkoja un nolasīja mākslīgais intelekts. Paldies par apmeklējumu.
 @et|Eesti|Kuula|Peata|Sulge
-Tere tulemast GIPAX TOTAL lehele.
+Tere tulemast GIPAX ORBIT lehele.
 Siin on ühes kohas Koreas tehtud veebilehed, rakendused, tooted ja raamatud.
 Meie eesmärk on viissada veebilehte ja viis tuhat rakendust. Täna avatud lehtede ja rakenduste arv on alati sellel lehel kirjas.
-Rakendused avanevad kohe ilma paigaldamata ja enamik on tasuta.
+Rakendused avanevad kohe ilma paigaldamata.
 Siit leiate lepinguid ja vorme, kontoritööriistu, koolitust, tööohutust ja abi ekspordiks ning näete kohe hinda.
 Riigiasutustele, koolidele, raamatukogudele, haiglatele, ühingutele ja väikestele ettevõtetele oleme koostanud nende tööga sobivad paketid.
 Valige kaardil oma riik ja seejärel tegevusala. Ilmuvad sobivad tooted ja hinnad.
 Kui te ei leia vajalikku, saatke meile vaid üks rida. Vastame hinnapakkumise ja järgmise sammuga.
 Selle tutvustuse tõlkis ja luges ette tehisintellekt. Täname külastuse eest.
 @am|አማርኛ|ያዳምጡ|አቁም|ዝጋ
-ወደ GIPAX TOTAL እንኳን በደህና መጡ።
+ወደ GIPAX ORBIT እንኳን በደህና መጡ።
 ይህ በኮሪያ የተሠሩ ድረ ገጾችን፣ መተግበሪያዎችን፣ ምርቶችንና መጻሕፍትን በአንድ ቦታ የሰበሰበ መስኮት ነው።
 ግባችን አምስት መቶ ድረ ገጾችና አምስት ሺህ መተግበሪያዎች ነው። ዛሬ የተከፈቱት ብዛት ሁልጊዜ በዚህ ገጽ ላይ ተጽፏል።
-መተግበሪያዎቹ ሳይጫኑ ወዲያውኑ ይከፈታሉ፤ አብዛኞቹም ነጻ ናቸው።
+መተግበሪያዎቹ ሳይጫኑ ወዲያውኑ ይከፈታሉ።
 ውሎችንና ቅጾችን፣ የቢሮ መሣሪያዎችን፣ ሥልጠናን፣ ደህንነትንና የውጭ ሽያጭ ድጋፍን መፈለግና ዋጋውን ወዲያውኑ ማየት ይችላሉ።
 ለመንግሥት መሥሪያ ቤቶች፣ ለትምህርት ቤቶች፣ ለቤተ መጻሕፍት፣ ለሆስፒታሎች፣ ለማኅበራትና ለአነስተኛ ድርጅቶች ለሥራቸው የሚስማሙ ጥቅሎችን አዘጋጅተናል።
 በካርታው ላይ አገርዎን ይምረጡ፤ ከዚያም ሥራዎን ይምረጡ። ተስማሚ ምርቶችና ዋጋዎች ይታያሉ።
