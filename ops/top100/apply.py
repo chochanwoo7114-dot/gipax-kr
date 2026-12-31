@@ -218,6 +218,8 @@ def main():
                 i=re.search(r'\bid="([^"]+)"',mm[1])
                 if not i:s=s[:mm.start()]+'<main id="gip-main"'+mm[1]+'>'+s[mm.end():]
                 s=s[:bi]+f'<a class="gip-skip" href="#{i[1] if i else "gip-main"}">{SKIPT.get(lg,"Skip to content")}</a>'+s[bi:]
+            rm=re.search(r'<(?!main)\w+\b(?=[^>]*\brole="main")[^>]*\bid="([^"]+)"',s) if not mm else None   # 본문을 role="main" 으로 적은 화면
+            if rm and not re.search(r'class="[^"]*\bskip|gip-skip|본문(으로)? 바로|skip to',s,re.I):s=s[:bi]+f'<a class="gip-skip" href="#{rm[1]}">{SKIPT.get(lg,"Skip to content")}</a>'+s[bi:]
             if 'data-gip-bug="lite"' in s and 'id="gip-top1"' not in s and 'grn-top1' not in s and not re.search(r'data-gip-set="[^"]*(guard|frame)',s) and not (r=='gipax-kr' and re.match(r'/(lifesignal|pay|tower|total)(/|$)',pth)) and not re.search(r'id="bye"|data-safe|class="ex"|tel:(112|109|1366)"|class="[^"]*\bgrn\b',s):
                 bi=re.search(r'(?i)<body[^>]*>(\s*<a class="gip-skip".*?</a>)?',s).end();s=s[:bi]+TOP1+s[bi:]
         s=re.sub(r'(?is)(<style(?![^>]*gip-q)[^>]*>)(.*?)(</style>)',lambda k:k[1]+bigger(k[2])+k[3],s)

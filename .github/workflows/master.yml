@@ -30,4 +30,8 @@ jobs:
           python3 ../matgimai-com/gip_guard.py site . | tail -1 | grep -q '오류 0건' || git checkout -q -- . ':!ops/master/today'
           git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
           git add -A -- . ':!ops/top100/today'; git diff --cached --quiet || git commit -q -m "종합 점검 100 $(TZ=Asia/Seoul date '+%F %H:%M')"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1
+          # 그사이 다른 작업이 같은 화면을 고쳐 합쳐지지 않으면, 점검 결과만 최신본 위에 다시 얹어 올린다(고친 화면은 다음 점검이 다시 채운다)
+          cp -r ops/master/today "$RUNNER_TEMP/mt"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q || { git rebase --abort || true; git fetch -q origin main && git reset -q --hard origin/main; cp "$RUNNER_TEMP"/mt/* ops/master/today/; git add ops/master/today; git diff --cached --quiet || git commit -q -m "종합 점검 100 $(TZ=Asia/Seoul date '+%F %H:%M')"; }
+            git push -q && exit 0; sleep $((i*8)); done; exit 1

@@ -29,4 +29,4 @@ if '--sprite' in sys.argv:
     m=Image.open(R+'/200/marks.webp').convert('RGBA');bg=m.convert('RGB').getpixel((0,0))
     for i,(k,b) in {122:('insa','insa'),123:('safe','safety'),126:('form','form-mall'),173:('dongne','city-apps')}.items():
         z=Image.open(f'{R}/{D[k]["dir"]}/ci/icon-1024.png').convert('RGB');z=z.crop((110,110,914,914));m.paste(z.resize((96,96),Image.LANCZOS),(i%15*96,i//15*96));z.resize((144,144),Image.LANCZOS).save(f'{R}/all/b/{b}.webp',quality=90)
-    m.save(R+'/200/marks.webp',quality=88,method=6);print('마크 한 장')
+    m.save(R+'/200/marks.webp',quality=76,method=6);print('마크 한 장')

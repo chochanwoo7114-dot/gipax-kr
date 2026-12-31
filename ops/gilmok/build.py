@@ -129,7 +129,7 @@ def index():
 <title>GIP 39개 홈 자주 묻는 질문 모음</title><meta name="description" content="GIP-QUANTUM 39개 전문 홈이 답하는 질문 모음 — 정책자금·세무·인사·보안·수출·창업·경제 교육.">
 <link rel="canonical" href="https://www.gipax.kr/ask/"><meta property="og:image" content="https://www.gipax.kr/og.png"><style>{CSS}</style></head><body>
 <header><div class="w"><p class="k">GIP-QUANTUM · 국회일보사</p><h1>GIP 39개 홈 자주 묻는 질문 모음</h1><p class="s">사장님과 가족이 AI 비서와 검색창에 자주 묻는 질문을 홈별로 정리했습니다. 홈을 고르면 질문과 답, 바로 가는 길이 나옵니다.</p></div></header>
-<main class="w"><ul class="idx">{li}</ul></main><footer class="w">상담 02-783-3114 · news@dailypress.co.kr · 갱신 {TODAY.isoformat()}<br><a href="/#privacy">개인정보처리방침</a> <a href="/#terms">이용약관</a> <a href="/#refund">환불 안내</a></footer><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
+<main class="w"><ul class="idx">{li}</ul><p style="font-size:14px;line-height:1.7;color:#475569">지원금과 법은 바뀔 수 있습니다. 신청하기 전에 담당 기관에서 한 번 더 확인하세요.</p></main><footer class="w">상담 02-783-3114 · news@dailypress.co.kr · 갱신 {TODAY.isoformat()}<br><a href="/#privacy">개인정보처리방침</a> <a href="/#terms">이용약관</a> <a href="/#refund">환불 안내</a></footer><script src="https://baroapp.kr/shared/gip-stat.js?v=1" defer></script><script src="https://baroapp.kr/shared/gip-bug.js?v=6" data-gip-bug="lite" data-gip-set="guard" defer></script></body></html>'''
 
 def main():
     P = products(); bdir = os.path.join(HERE, 'bank'); os.makedirs(bdir, exist_ok=True)

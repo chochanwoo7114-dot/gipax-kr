@@ -293,7 +293,7 @@ Qs.concat(IRs).forEach(function(q){q.addEventListener('change',calc)});calc();
       var t=document.createElement('p'); t.className='road-how'; t.textContent='칸을 누르면 그 홈의 그 상품으로 바로 갑니다 · 홈 이름을 누르면 그 홈으로 갑니다 · 마우스를 올리면 단계별 상품 목록이 보입니다.'; g.appendChild(t);
       [].slice.call(w0.querySelectorAll(':scope > p.lead, :scope > ul.lg')).forEach(function(x){ g.appendChild(x); });
       rm.parentNode.insertBefore(g, rm.nextSibling);
-      var h2=w0.querySelector(':scope > h2'); if(h2) h2.style.display='none'; }
+      var h2=w0.querySelector(':scope > h2'); if(h2) h2.style.display='none'; if(parent===window){ var h1=document.querySelector('h1'); if(h1){ h1.textContent='GIP 홈 5단 로드맵'; h1.style.cssText='font-size:22px;line-height:1.4;margin:12px 12px 8px;color:#0B192C'; w.insertBefore(h1,w.firstChild); } } }
     fit(); setTimeout(fit,600);
     document.addEventListener('click',function(){setTimeout(fit,80)});
     addEventListener('resize',fit);

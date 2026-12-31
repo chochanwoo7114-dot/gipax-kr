@@ -12,7 +12,7 @@ table{border-collapse:collapse;width:100%;margin-top:12px;font-size:16.5px}th,td
 @media(max-width:900px){.rw{grid-template-columns:1fr}}
 @media(max-width:700px){main{padding:12px 10px}.tb{grid-template-columns:1fr 1fr}.lb{display:none}.gt{font-size:23px}thead{display:none}tbody tr{display:block;padding:10px 0;border-bottom:1px solid #D5DAE1}tbody th{display:block;border:0;width:auto;padding:0 6px}td{display:inline-block;border:0;padding:0 6px;margin-right:8px}}
 @media(prefers-reduced-motion:no-preference){.c,.nd,.ed{transition:stroke .12s,fill .12s}}/* 2026-12-21 결제사 심사 기간 삶의 신호 바로가기 숨김(gip-shared.js HIDE_LS 와 함께 푼다) */a[href*="/lifesignal"],li:has(> a[href*="/lifesignal"]),.lb[data-h="182"]{display:none!important}</style></head>
-<body><main>
+<body><main id="gip-main"><div id="h0"><h1 style="font-size:22px;line-height:1.4;margin:0 0 6px">GIPAX ORBIT 홈 200곳 5단 로드맵</h1><p style="margin:0 0 12px">문의 <a href="tel:027833114">02-783-3114</a></p></div><script>if(parent!==window)document.getElementById("h0").remove()</script>
 <div class="tb" role="tablist" aria-label="50개씩 나눈 로드맵 4장" id="tb"></div>
 <p class="lg" id="lg"></p>
 <div class="rw"><section aria-labelledby="t1"><h2 id="t1"></h2><p>부채꼴 하나가 홈 하나입니다. 칸이나 이름을 누르면 상품과 이어지는 홈이 나옵니다.</p><svg id="w" role="group" aria-label="홈 50곳의 5단 상품 원형 지도"></svg></section><aside id="p1" aria-live="polite"></aside></div>
