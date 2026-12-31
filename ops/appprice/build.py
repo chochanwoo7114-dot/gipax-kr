@@ -39,11 +39,16 @@ def tag(s,own=None):
         u=U(m[2]).split('#')[0].split('?')[0]
         return m[0] if u not in T or (own and u==own) else m[1]+re.sub(r'>무료<',f'>{won(T[u][1])}<',m[3])
     return re.sub(r'(<a\b[^>]*?href="([^"]+)"[^>]*>)((?:(?!</a>).)*?>무료<(?:(?!</a>).)*?</a>)',f,s,flags=re.S)
+_e='body:not(:has(#gpx-app)) main h1{padding-bottom:92px}body:not(:has(#gip-easy)) main h1{margin-bottom:60px!important}'
+HOLD=dict(teum=_e,jip=_e,salim=_e,local='body:not(:has(#gpx-app)) main h1{padding-bottom:118px}header:has(.lg:empty){padding-bottom:52px}')
 ch=0;SC=re.compile(r'<script src="/pay/gpx-app\.js[^>]*></script>')
 for u,(i,p,n,g) in T.items():
     f=R+u+'index.html';s=rd(f);t=SC.sub('',s);t=words(t,0);t=tag(t,u)
     t=re.sub(r'<(em|td)>무료</\1>',r'<\1>앱 값에 포함</\1>',t)
     t=re.sub(r'("price": ?)"?\d+"?(, ?"priceCurrency": ?)"[A-Z]{3}"',rf'\g<1>"{p}"\g<2>"KRW"',t,count=1)
+    # 값 줄과 큰 글씨 줄이 늦게 들어와 아래가 밀리지 않게 휴대폰에서 자리를 미리 비운다. 줄이 들어오면 저절로 없어진다
+    t=re.sub(r'<style id="gpx-hold">.*?</style>','',t);r1=u.split('/')[1]
+    if r1 in HOLD:t=t.replace('</head>','<style id="gpx-hold">@media(scripting:enabled) and (max-width:600px){'+HOLD[r1]+'}</style></head>',1)
     k=t.rfind('</body>');assert k>0,u
     t=t[:k]+f'<script src="/pay/gpx-app.js?v={V}" data-n="{i}" data-p="{p}" defer></script>'+t[k:];ch+=wr(f,t)
 back=0
