@@ -2,8 +2,6 @@
    맞는 상품이 없거나 위급·건강·사별·생계 지원 주제면 아무것도 보이지 않습니다. 가격은 products.js 와 같아야 하며 ops/next/check.js 가 확인합니다. */
 (function(){
   var P={
-    'END-NOTE':['마무리 노트 서식 묶음',33000,'/ending/','연락처, 재산 목록, 남길 말을 큰 글씨 서식에 적습니다.'],
-    'END-ESTATE':['상속 부동산 정리 키트',22000,'/ending/','물려받은 집과 땅의 서류 목록과 가족 합의 점검표입니다.'],
     'JS-KIT':['전세 계약 전 점검 키트',11000,'/jeonse/','등기부 보는 법과 집주인에게 요청할 자료 문안입니다.'],
     'JS-AFTER':['계약 후 꼭 할 일 키트',11000,'/jeonse/','전입신고부터 보증금 반환 요청 문안까지 순서대로 담았습니다.'],
     'PCK-KIT':['하자 접수 서식·사진 정리 키트',11000,'/precheck/','방별 하자 접수표와 보수 확인 체크표입니다.'],
@@ -16,23 +14,23 @@
     'RJ-KIT':['AI 시대 이력서 다시 쓰기 키트',33000,'/rejob/','이력서·자기소개서 서식과 면접 예상 질문표입니다.'],
     'RJ-SIDE':['혼자 버는 첫 수익 만들기 키트',33000,'/rejob/','첫 고객 제안서와 프리랜서 계약서 점검표입니다.'],
     'DIG-GUIDE':['큰 글씨 스마트폰 따라하기 책자',33000,'/baeum/','사기 거르기 설정까지 그림과 큰 글씨로 정리했습니다.'],
+    'INSA-PAYBOOK':['엑셀 급여대장 자동 계산 파일',21890,'/insa/','주휴와 야간, 4대보험 공제가 수식으로 계산됩니다.'],
+    'PF-KIT':['사업계획서 작성 키트',31900,'/policyfund/','정책자금용 사업계획서 서식과 항목별 작성 예시입니다.'],
     'INSA-KIT':['근로계약서·임금명세서 서식 묶음',11000,'/insa/','정규·계약·단시간 근로계약서와 임금명세서입니다.'],
     'SAFE-EDU':['안전보건교육 일지·교안 묶음',16390,'/safety/','교육 일지와 업종별 교안, 서명부입니다.'],
     'SAFE-RISK':['업종별 위험성평가 서식 묶음',21890,'/safety/','업종별 위험요인 예시와 체크리스트입니다.'],
-    'SUB-BOOK-S1':['경리 자동 분류 솔로 1개월',31900,'/sub/','영수증·카드를 나누고 신고 자료를 정리합니다.'],
-    'SUB-TRIO-M1':['3종 묶음 1개월',107800,'/sub/','전화 접수원, 의무 달력, 경리 정리를 함께 씁니다.'],
     'JODAL-START':['첫 입찰 시작 키트',27390,'/jodal/','입찰참가자격 등록부터 서류 순서까지 따라 합니다.'],
     'JODAL-DOCS':['입찰 서류 체크·양식 묶음',16390,'/jodal/','제출 서류 체크표와 실적증명 요청 양식입니다.']
   };
   var T={ // 생활 안내: 주제 이름
-    '유언과 생전 정리':'END-NOTE','상속 서류':'END-ESTATE','세입자와 집주인':'JS-KIT','원룸·고시원·함께 살기':'JS-KIT','주민등록과 전입':'JS-AFTER',
+    '세입자와 집주인':'JS-KIT','원룸·고시원·함께 살기':'JS-KIT','주민등록과 전입':'JS-AFTER',
     '물 새는 집':'PCK-KIT','집 고치는 공사':'HOME-PLAN','단독주택과 옥상':'HOME-PLAN','담장과 땅 경계':'PLAN-LAND','집과 땅 등기':'PLAN-LAND','귀농 준비':'PLAN-LAND',
     '농지와 빌린 땅':'LP-KIT','산과 나무':'LP-KIT','시골집 관리':'BJ-START','느린 아이와 돌봄':'CARE-GUIDE','후견과 치매':'CARE-GUIDE',
-    '프리랜서 계약':'RJ-SIDE','예술인과 강사':'RJ-SIDE','무인 기계와 키오스크':'DIG-GUIDE','디지털 유산':'END-NOTE'
+    '프리랜서 계약':'RJ-SIDE','예술인과 강사':'RJ-SIDE','무인 기계와 키오스크':'DIG-GUIDE'
   },R={ // 국민 불편: 분야 id
-    lease:'JS-AFTER',land:'PLAN-LAND',job:'RJ-KIT',leave:'WC-RULE',biz:'SUB-TRIO-M1',tax:'SUB-BOOK-S1',farm:'LP-KIT'
+    lease:'JS-AFTER',land:'PLAN-LAND',job:'RJ-KIT',leave:'WC-RULE',biz:'PF-KIT',tax:'INSA-PAYBOOK',farm:'LP-KIT'
   },A={ // 공공기관: 기관 id (없으면 입찰 서식)
-    kosha:'SAFE-RISK',comwel:'INSA-KIT',nhis:'INSA-KIT',semas:'SUB-TRIO-M1',kosmes:'SUB-TRIO-M1',kibo:'SUB-TRIO-M1',kodit:'SUB-TRIO-M1'
+    kosha:'SAFE-RISK',comwel:'INSA-KIT',nhis:'INSA-KIT',semas:'PF-KIT',kosmes:'PF-KIT',kibo:'PF-KIT',kodit:'PF-KIT'
   };
   function pick(){
     var p=location.pathname.split('/'),d;

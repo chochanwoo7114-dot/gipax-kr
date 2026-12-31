@@ -106,7 +106,7 @@ footer{margin-top:48px;background:#fff;border-top:1px solid var(--line);padding:
 <script>
 (function(){
 var P=window.GIPAX_PAY,S=P.seller;
-var PICK=[['ending','END-NOTE'],['ending','END-ESTATE'],['landlord','LL-KIT'],['precheck','PCK-KIT'],['jeonse','JS-KIT'],['jeonse','JS-AUCTION']];
+var PICK=[['insa','INSA-KIT'],['insa','INSA-PAYBOOK'],['insa','INSA-OFFBOARD'],['safety','SAFE-RISK'],['safety','SAFE-TBM'],['jodal','JODAL-DOCS'],['precheck','PCK-KIT'],['rejob','RJ-KIT']];
 var ITEMS=PICK.map(function(p){var g=P.groups.filter(function(x){return x.id===p[0]})[0];var it=g&&g.items.filter(function(i){return i.id===p[1]})[0];return it?{id:it.id,name:it.name,price:it.price,desc:it.desc,img:'img/'+it.id+'.jpg',brand:g.brand}:null}).filter(Boolean);
 function won(n){return n.toLocaleString('ko-KR')+'원'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}

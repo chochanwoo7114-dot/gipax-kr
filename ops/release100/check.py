@@ -211,7 +211,7 @@ def main():
     if not a.no_web:
         for u, (H, W) in home_web(todo).items(): HM[u][0].update(H); HM[u][1].update(W)
     sm = {}
-    M, DL = kits(G); PR = prices(); HP = G.pop('_h'); mk = os.environ.get('DL_MASTER', '').strip(); con = set(G['consultTiers']['B'] + G['consultTiers']['C']); names = collections.Counter(i['name'] for g in G['groups'] for i in g['items']); ids = collections.Counter(i['id'] for g in G['groups'] for i in g['items'])
+    M, DL = kits(G); PR = prices(); HP = G.pop('_h'); mk = os.environ.get('DL_MASTER', '').strip(); con = set(G['consultTiers']['B'] + G['consultTiers']['C'] + G['consultTiers'].get('D', [])); names = collections.Counter(i['name'] for g in G['groups'] for i in g['items']); ids = collections.Counter(i['id'] for g in G['groups'] for i in g['items'])
     cs = json.loads(re.search(r'COUPON_OK = new Set\((\[.*?\])\)', rd('pay/worker/confirm.js'), re.S)[1].replace("'", '"')); OUT = []
     for g in G['groups']:
         u = next(k for k, v in U.items() if g['id'] in v); H, W = HM[u]; r, f = find(u); ht = text(SRC[u]) if SRC[u] else ''
