@@ -1,11 +1,11 @@
 {
-"at": "2027-01-01 06:56",
+"at": "2027-01-01 07:26",
 "live": true,
-"sec": 103,
+"sec": 105,
 "products": 578,
 "n": 98,
-"ok": 95,
-"fail": 1,
+"ok": 96,
+"fail": 0,
 "wait": 2,
 "opened": [
 "BR-NAME",
@@ -591,8 +591,8 @@
 "n": 80,
 "g": "안내와 약속",
 "name": "국내 홈 200 상품과 장바구니 검증 100이 통과",
-"ok": false,
-"why": "틀림 [{'no': 6, 'item': '홈 200곳: 자바스크립트 오류 없음(컴퓨터)', 'why': '1곳: 조용한 재즈 [\"Cannot read properties of null (reading \\'previousElementSibling\\')\"]'}, {'no': 7, 'item': , 0시간 전"
+"ok": true,
+"why": ""
 },
 {
 "n": 81,
