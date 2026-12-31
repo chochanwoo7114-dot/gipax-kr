@@ -11,7 +11,7 @@ MK=[('가운데 G와 붉은 점','G는 GIPAX의 첫 글자이고 붉은 점은 �
 ('딥 네이비와 코스믹 블루','지팍스는 딥 네이비로 단단한 바탕을, 오르빗은 코스믹 블루로 멈추지 않는 움직임을 나타냅니다.','Deep navy and cosmic blue','GIPAX in deep navy is the solid base. ORBIT in cosmic blue is the movement that does not stop.')]
 PH=[('끌어당기는 중심','기술과 책임으로 고객 곁의 든든한 축이 됩니다.','Gravity and core','We stay a steady centre for our clients, with skill and responsibility.'),
 ('함께 도는 상생','저마다 자기 길을 돌면서 서로의 일을 돕습니다.','Co-revolution','Each keeps its own path and helps the others along.'),
-('넓혀 가는 궤도','새 나라와 새 일로 길을 조금씩 넓힙니다.','Infinity and exploration','We widen the path, one country and one kind of work at a time.')]
+('넓혀 가는 궤도','새 나라와 새 일로 길을 조금씩 넓힙니다.','Boundless exploration','We widen the path, one country and one kind of work at a time.')]
 US=[('화면','누리집 머리글, 앱 아이콘, SNS 프로필','작은 화면에는 마크만, 소개 화면에는 글자까지 함께 씁니다.','Screens','Website header, app icon, social profile','Mark alone when small, full logo on introduction pages.'),
 ('문서','회사소개서, 견적서, 제안서, 명함, 메일 서명','둘레를 넉넉히 비우고 본문은 네이비와 회색으로 씁니다.','Documents','Company profile, quotes, proposals, cards, email','Leave clear space. Set text in navy and grey.'),
 ('공간과 현장','사무실 간판, 안내 배너, 출입증, 작업복','바탕이 어둡거나 복잡하면 흰색이나 네이비 한 색을 씁니다.','Places','Office signs, banners, passes, workwear','On dark or busy backgrounds use one colour, white or navy.'),
@@ -24,7 +24,7 @@ def html(ko):
     us=''.join(f'<tr><th scope="row">{P(x[0],x[3])}</th><td>{P(x[1],x[4])}</td><td>{P(x[2],x[5])}</td></tr>' for x in US)
     fl=''.join(f'<a href="/brand/orbit/{f}.svg" download="GIPAX-ORBIT-{f}.svg">{P(a,b)}</a>' for a,b,f in FL)
     return f'''<section class="ci" id="ci" aria-labelledby="h2ci"><div class="w"><h2 id="h2ci">{P('GIPAX ORBIT, 이름과 마크의 뜻','What the name and the mark mean')}</h2><p class="ld">{P('GIPAX는 GIP(Global Invest Partner)에 AI 전환을 뜻하는 AX를 더한 이름입니다. 오르빗은 궤도입니다. 홈과 앱, 상품과 책이 GIPAX를 가운데 두고 끊기지 않고 돈다는 뜻입니다.','GIPAX joins GIP, Global Invest Partner, with AX, short for AI transformation. Orbit is the path around a centre: homes, apps, products and books keep moving around GIPAX.')}</p><ol class="cs5">{sp}</ol>
-<div class="cg"><div class="cl"><img src="{P('/total/ci/logo-white.svg','/brand/orbit/logo-en-white.svg')}" width="{P(600,732)}" height="{P(690,618)}" alt="GIPAX ORBIT" loading="lazy" decoding="async"></div><div><h3>{P('마크를 이렇게 그린 까닭','Why the mark looks this way')}</h3><dl>{d3(MK)}</dl></div></div>
+<div class="cg"><div class="cl"><img src="{P('/total/ci/logo-white.svg?v=2','/brand/orbit/logo-en-white.svg')}" width="{P(600,732)}" height="{P(690,618)}" alt="GIPAX ORBIT" loading="lazy" decoding="async"></div><div><h3>{P('마크를 이렇게 그린 까닭','Why the mark looks this way')}</h3><dl>{d3(MK)}</dl></div></div>
 <div class="cg c2"><div><h3>{P('CI를 만든 까닭','Why we made it')}</h3><p>{P('GIPAX PRO와 GIPAX AI처럼 따로 자라던 서비스를 한 궤도로 잇고, 협력 회사와 고객이 함께 도는 자리를 만들려고 정했습니다. 한 번 쓰고 버리는 기술이 아니라 돌수록 값이 더해지는 서비스를 지향합니다.','We drew it to bring services that grew separately, such as GIPAX PRO and GIPAX AI, onto one path shared with partners and clients. We aim for services that gain value the longer they run.')}</p></div><div><h3>{P('지키는 세 가지','Three things we hold to')}</h3><dl>{d3(PH)}</dl></div></div>
 <h3>{P('쓰는 곳','Where it is used')}</h3><div class="cu" tabindex="0" role="region" aria-label="{P('로고를 쓰는 곳','Where the logo is used')}"><table>{us}</table></div><p class="cf">{P('로고 내려받기','Download the logo')} {fl}</p></div></section>
 '''

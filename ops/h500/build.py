@@ -36,7 +36,7 @@ D=[[a[0],a[1],a[2],a[3],[k[0] for k in FN].index(a[4]),[k[0] for k in CM].index(
 no=sum(1 for a in A if a[2]);cc=lambda f:sum(1 for a in A if f(a))
 g_=rd(R+'/global/index.html');mw=rd(R+'/minwon/index.html');fb=re.search(r'<nav class="fb.*?</nav>',mw,re.S)[0]
 i=g_.find('<div class="bw"><div id="bd">');bd=g_[i:g_.find('</section></div></div>',i)+len('</section></div></div>')];dl=re.search(r'<datalist id="xl">.*?</datalist>',g_,re.S)[0];xd=g_[g_.find('<dialog id="xd"'):];xd=xd[:xd.find('</dialog>')+9]
-mk=lambda n:f'<i style="--x:{n%15};--y:{n//15}"></i>' if n>=0 else '<img src="/gipax-mark.svg" alt="" width="34" height="34" loading="lazy">'
+mk=lambda n:f'<i style="--x:{n%15};--y:{n//15}"></i>' if n>=0 else '<img src="/gipax-mark.svg?v=2" alt="" width="34" height="34" loading="lazy">'
 def grp(k,j):
     hs=[a for a in A if j in a[3] and a[2]];ex=[n for n in WX.get(k,[]) if n in NI and A[NI[n]][2]];hs.sort(key=lambda a:(ex.index(a[0]) if a[0] in ex else 99,len(a[3])));return hs[:5],cc(lambda a:j in a[3]),len(hs)
 who=''

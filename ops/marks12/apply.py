@@ -42,7 +42,7 @@ for s,(ko,en) in NM.items():
         if img not in t:
             if s in('aitools','buy','ideas','partner'):
                 t=re.sub(r'<header class="w top"><a href="/"><img[^>]*>지팍스 오르빗</a><nav([^>]*)>',lambda m:f'<header class="w top"><a href="/{s}/">{img}{ko}</a><nav{m[1]}><a href="/">지팍스 오르빗</a>',t)
-            elif s=='global': t=re.sub(r'<img src="/icon-192.png"[^>]*>GIPAX',img+'GIPAX ORBIT 24',t)
+            elif s=='global': t=re.sub(r'<img src="/icon-192.png?v=2"[^>]*>GIPAX',img+'GIPAX ORBIT 24',t)
             elif s=='biz': t=t.replace('<b>GIP 패키지 사업부</b>',f'<b style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</b>')
             elif s=='brief': t=t.replace('<a href="/brief/">우리 조합 소식지</a>',f'<a href="/brief/" style="display:inline-flex;align-items:center;gap:10px">{img}{ko}</a>')
             elif s in('salim','jip'): t=t.replace(f'<a href="/{s}/"><b>',f'<a href="/{s}/">{img}<b>',1)
