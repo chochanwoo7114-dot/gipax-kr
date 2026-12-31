@@ -55,7 +55,7 @@ for u in list(ids)+[x for x in free if x.startswith('/')]:  # 무료로 되돌�
         if SC.search(s):back+=wr(f,re.sub(r'("price": ?)"\d+"',r'\g<1>"0"',SC.sub('',s),count=1))
 # 앱을 모은 화면
 ST='<style id="gpx-won">a[data-won]:after{content:attr(data-won);display:inline-block;margin-left:.4em;font-weight:700;font-size:.88em;white-space:nowrap;opacity:.85;grid-column:-2/-1}</style>'
-ROOT={u.strip('/').split('/')[0] for u in T}|{'trade','money100','global','homes'};hub=0
+ROOT={u.strip('/').split('/')[0] for u in T}|{'trade','money100','global','homes','aianswer','pro'};hub=0
 for f in glob.glob(R+'/**/index.html',recursive=True):
     q=f[len(R):-10];r0=q.strip('/').split('/')[0]
     if q in T or r0 not in ROOT:continue

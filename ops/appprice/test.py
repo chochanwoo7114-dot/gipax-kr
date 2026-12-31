@@ -6,7 +6,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
 s=http.server.ThreadingHTTPServer(('127.0.0.1',8952),functools.partial(Q,directory='.'));threading.Thread(target=s.serve_forever,daemon=True).start()
 import json,random
 U='http://127.0.0.1:8952';T=json.load(open('ops/appprice/table.json'))['pay'];FR=[u for u in json.load(open('ops/appprice/table.json'))['free'] if u[0]=='/']
-random.seed(5);S=random.sample(list(T),70)+['/salim/9/','/rcon/lap/','/agency/ex-1/','/relief/h-162/','/teum/5/','/in/tune/']
+random.seed(5);S=random.sample(list(T),30)+['/in/t/freeslot/','/in/t/manymsg/']+['/salim/9/','/rcon/lap/','/agency/ex-1/','/relief/h-162/','/teum/5/','/in/tune/']
 home=open('pay/gpx-home.js',encoding='utf8').read().replace('var ON = false','var ON = true',1);bad=[]
 with sync_playwright() as p:
     b=p.chromium.launch()

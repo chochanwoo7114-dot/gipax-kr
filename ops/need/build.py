@@ -3,7 +3,7 @@
 한 줄이 앱 하나: A(주소, 이름, 설명, 겪는 불편, 색, 그림, 갈래, 화면, 조용히=1이면 방문 통계를 넣지 않음)"""
 import json,os,re,subprocess,sys,html
 D=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(D+'/../..')+'/';O=R+'in/t/';S='https://www.gipax.kr';V='?v=2';E=html.escape
-JS="const fs=require('fs'),L=[];const A=(...a)=>L.push(a.map(x=>typeof x=='function'?x.toString():x));for(const f of['c','l','d'])new Function('A',fs.readFileSync(process.argv[1]+'/'+f+'.js','utf8'))(A);console.log(JSON.stringify(L))"
+JS="const fs=require('fs'),L=[];const A=(...a)=>L.push(a.map(x=>typeof x=='function'?x.toString():x));for(const f of['c','l','d','s'])new Function('A',fs.readFileSync(process.argv[1]+'/'+f+'.js','utf8'))(A);console.log(JSON.stringify(L))"
 L=json.loads(subprocess.check_output(['node','-e',JS,D]));assert len({a[0] for a in L})==len(L)==len({a[1] for a in L})
 GN={'돈':'돈과 셈','집':'집과 부엌','몸':'몸과 운동','길':'여행과 이동','일':'일','손':'손으로 만들기','글':'보낼 글','기록':'날마다 적기','날짜':'날짜 챙기기','도구':'휴대폰을 도구로'}
 s=open(R+'ops/in_build.py',encoding='utf8').read();ns={'json':json,'os':os,'R':R,'S':S,'V':'?v=6'};exec(s[s.index("F='<link"):s.index('\ndef letter')],ns);head,FT=ns['head'],ns['FT'].replace('2026년 12월 26일','2026년 12월 29일')
