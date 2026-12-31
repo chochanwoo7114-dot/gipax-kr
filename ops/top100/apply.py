@@ -207,11 +207,14 @@ def main():
             return t
         parts=re.split(r'(?is)(<script\b.*?</script>)',s);s=''.join(x if i%2 else re.sub(r'<input\b[^>]*>',inp,x) for i,x in enumerate(parts))
         # 본문 바로가기, 맨 위 한 줄(늦게 끼어들어 화면이 밀리지 않게 처음부터 넣는다)
-        s=re.sub(r'(?is)<style id="gip-q">.*?</style>\n?','',s)
+        gq=re.search(r'(?is)<style id="gip-q">.*?</style>',s)   # 이미 있으면 그 자리에서 바꾼다(자리만 옮기면 바뀐 것 없이 모든 화면이 달라져 배포 비교가 틀린다)
         x=''
         if '/homes/easy.js' in s:x+='@media screen{body:not(:has(#gip-easy)) :is(main h1,h1:first-of-type){padding-bottom:60px}}'
         if m and '/e24/app.js' in s and len(CC['C'].get(m[1],(0,[]))[1])>1:x+='@media screen and (max-width:480px){header:has(.lg:empty){padding-bottom:52px}}'
-        if inl:add.append(CSS.replace('</style>',x+'</style>'))
+        if gq and inl and s.count('<style id="gip-q">')==1:s=s[:gq.start()]+CSS.replace('</style>',x+'</style>')+s[gq.end():]
+        else:
+            s=re.sub(r'(?is)<style id="gip-q">.*?</style>\n?','',s)
+            if inl:add.append(CSS.replace('</style>',x+'</style>'))
         if inl and not frame:
             mm=re.search(r'<main\b([^>]*)>',s);bi=re.search(r'(?i)<body[^>]*>',s).end()
             if mm and not re.search(r'class="[^"]*\bskip|gip-skip|본문(으로)? 바로|skip to',s,re.I):
