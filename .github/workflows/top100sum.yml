@@ -19,4 +19,4 @@ jobs:
           python3 ops/top100/boxmerge.py parts; python3 ops/top100/merge.py parts; rm -rf parts
           git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
           git add ops/top100/today; git diff --cached --quiet || git commit -q -m "품질 100 결과 $(TZ=Asia/Seoul date '+%F %H:%M')"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*8)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase -q || { git checkout --theirs -- ops/top100/today && git add ops/top100/today && GIT_EDITOR=true git rebase --continue; } || git rebase --abort || true; git push -q && exit 0; sleep $((i*8)); done; exit 1
