@@ -3,7 +3,7 @@
    하는 일: ① 주문번호에서 상품을 찾아 금액을 서버 가격표로 다시 검증 ② 토스페이먼츠 결제 승인 API 호출
    ③ 결제 완료(DONE)면 그 상품 코드의 프로그램 열쇠만 돌려줌 — 환경 변수(Secret) DL_MASTER 에 상품 열쇠 원본 값을 넣습니다(값은 이 파일에 적지 않음).
       암호화된 프로그램 파일은 https://www.gipax.kr/pay/dl/<상품코드>.gpk 에 있고, 결제 완료 화면이 열쇠로 풀어 내려받게 합니다.
-   ④ 구매 쿠폰(2026-12-22): 결제 완료 때 서버가 추첨 — 10번 중 1번 꼴로 50% 쿠폰, 나머지는 40% 쿠폰. 다음에 '다른 상품'을 살 때 1번만 사용.
+   ④ 구매 쿠폰(2026-12-31 대표 결정으로 모두 40%, 추첨 없음): 결제 완료 때 40% 쿠폰. 다음에 '다른 상품'을 살 때 1번만 사용.
       환경 변수(Secret) COUPON_SECRET 에 서명용 아무 긴 문자열, KV 바인딩 COUPONS(무료)를 연결하면 쿠폰 1회 사용을 막습니다.
    경로: POST / (결제 승인) · POST /pass (작은 홈 이용권 확인: paymentKey·orderId) · POST /dl (다시 내려받기·가상계좌 입금 후: paymentKey·orderId 로 결제 상태를 다시 확인) */
 import '../gpx-home.js';
@@ -147,8 +147,7 @@ async function sign(env, body) {
 }
 async function issueCoupon(env, product, orderId) {
   if (!env.COUPON_SECRET) return null;
-  const r = new Uint8Array(1); crypto.getRandomValues(r);
-  const rate = (r[0] % 10 === 0) ? 50 : 40;               // 10번 중 1번 50%
+  const rate = 40; // 누구나 같은 할인. 추첨하지 않는다(2026-12-31)
   const exp = new Date(Date.now() + 90 * 864e5).toISOString().slice(0, 10); // 90일
   const body = b64u(new TextEncoder().encode(JSON.stringify({ r: rate, p: product, e: exp, o: orderId.slice(-12) })));
   return { code: body + '.' + (await sign(env, body)), rate, exp, from: product };
@@ -273,7 +272,7 @@ export default {
       if (!m || !couponOk(m[1])) return json({ message: '할인 쿠폰은 내려받는 상품에만 쓸 수 있습니다.' }, 400, origin);
       cp = await readCoupon(env, b.coupon);
       const today = new Date().toISOString().slice(0, 10);
-      if (!cp || cp.e < today || cp.p === (m && m[1]) || ![40, 50].includes(cp.r)) return json({ message: '쿠폰을 쓸 수 없습니다. (기간 만료·같은 상품·잘못된 쿠폰)' }, 400, origin);
+      if (!cp || cp.e < today || cp.p === (m && m[1]) || cp.r !== 40) return json({ message: '쿠폰을 쓸 수 없습니다. (기간 만료·같은 상품·잘못된 쿠폰)' }, 400, origin);
       if (path !== '/dl' && env.COUPONS && await env.COUPONS.get(b.coupon.split('.')[1])) return json({ message: '이미 사용한 쿠폰입니다.' }, 400, origin);
     }
     if (!price || (cut ? price - cut.cut : cp ? couponPrice(price, cp.r) : price) !== amount) return json({ message: '결제 금액이 상품 가격과 다릅니다.' }, 400, origin);

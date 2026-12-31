@@ -1,4 +1,4 @@
-/* 지팍스 구매 쿠폰 — 결제가 끝나면 서버가 추첨해 쿠폰을 줍니다(10번 중 1번 50%, 나머지 40%).
+/* 지팍스 구매 쿠폰 — 결제가 끝나면 40% 쿠폰을 줍니다(모두 같음, 2026-12-31).
    다음에 '내려받는 다른 상품'을 살 때 1번 쓸 수 있고, 90일 동안 유효합니다. 쿠폰은 이 브라우저에 저장되고 그림 파일로 내려받을 수 있습니다.
    금액 검증·사용 처리는 결제 승인 서버가 합니다(이 파일은 보여 주기만 합니다). */
 (function () {
@@ -11,7 +11,7 @@
       var body = String(code).trim().split('.')[0];
       var j = JSON.parse(decodeURIComponent(escape(atob(body.replace(/-/g, '+').replace(/_/g, '/')))));
       if (j.k === 'up' && j.w > 0 && j.p && j.e) return { code: String(code).trim(), k: 'up', w: j.w, rate: 0, from: j.p, exp: j.e };
-      if ((j.r === 40 || j.r === 50) && j.p && j.e) return { code: String(code).trim(), rate: j.r, from: j.p, exp: j.e };
+      if (j.r === 40 && j.p && j.e) return { code: String(code).trim(), rate: j.r, from: j.p, exp: j.e };
     } catch (e) {}
     return null;
   }
@@ -30,11 +30,10 @@
   function price(p, rate) { return Math.round(p * (100 - rate) / 100 / 10) * 10; }
   function image(c, cb) {
     var w = 1080, h = 600, cv = document.createElement('canvas'); cv.width = w; cv.height = h; var x = cv.getContext('2d');
-    var big = c.rate === 50;
-    x.fillStyle = big ? '#B91C1C' : '#1E3A5F'; x.fillRect(0, 0, w, h);
+    x.fillStyle = '#1E3A5F'; x.fillRect(0, 0, w, h);
     x.fillStyle = '#FFF8E7'; x.fillRect(40, 40, w - 80, h - 80);
-    x.setLineDash([14, 10]); x.strokeStyle = big ? '#B91C1C' : '#1E3A5F'; x.lineWidth = 4; x.strokeRect(70, 70, w - 140, h - 140); x.setLineDash([]);
-    x.fillStyle = big ? '#B91C1C' : '#1E3A5F'; x.font = '700 40px Pretendard, "Noto Sans KR", sans-serif'; x.fillText(c.k ? '지팍스 낸 값 빼주기 쿠폰' : '지팍스 구매 쿠폰' + (big ? ' · 당첨' : ''), 110, 150);
+    x.setLineDash([14, 10]); x.strokeStyle = '#1E3A5F'; x.lineWidth = 4; x.strokeRect(70, 70, w - 140, h - 140); x.setLineDash([]);
+    x.fillStyle = '#1E3A5F'; x.font = '700 40px Pretendard, "Noto Sans KR", sans-serif'; x.fillText(c.k ? '지팍스 낸 값 빼주기 쿠폰' : '지팍스 구매 쿠폰', 110, 150);
     x.font = '800 ' + (c.k ? 130 : 170) + 'px Pretendard, "Noto Sans KR", sans-serif'; x.fillText(label(c), 104, 330);
     x.fillStyle = '#0F172A'; x.font = '500 34px Pretendard, "Noto Sans KR", sans-serif';
     x.fillText((c.k ? '30,000원 이상 다른 상품에 1번, 값의 30%까지 · ' : '다음에 내려받는 상품을 살 때 1번 사용 · ') + c.exp + '까지', 110, 400);

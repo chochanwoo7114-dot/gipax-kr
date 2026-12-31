@@ -45,6 +45,6 @@ const og = (c, p = P(c)) => p - Math.floor(p / 100) * 10; const ten = (p) => p -
 x.org_file = (await buy('INSA-KIT', ten(P('INSA-KIT')), 'TEST-ABCD2345'))[0] === 200; x.org_many = (await buy('INSA-KIT', ten(P('INSA-KIT')), 'TEST-ABCD2345'))[0] === 200; x.org_pass = (await buy('JODAL-SUB', ten(P('JODAL-SUB')), 'TEST-ABCD2345'))[0] === 200;
 x.org_work = (await buy('SK-AUDIT', ten(P('SK-AUDIT')), 'TEST-ABCD2345'))[0] === 400; x.org_old = (await buy('INSA-KIT', ten(P('INSA-KIT')), 'OLD-ABCD2345'))[0] === 400; x.org_none = (await buy('INSA-KIT', ten(P('INSA-KIT')), 'NONE-ABCD2345'))[0] === 400;
 x.org_count = db.prepare("SELECT count(*) n FROM cp_use WHERE kind='org' AND name='TEST-ABCD2345'").get().n === 3; x.none = ['up', 'first', 'org'].every((k) => !C.off({ k, w: 1e4, p: 'A' }, 'TAX-TENK', 1e5, true));
-// 예전 40%·50% 쿠폰도 그대로
+// 예전 40% 쿠폰도 그대로
 const old = (await buy('INSA-KIT', P('INSA-KIT')))[1].coupon; const op = Math.round(y1 * (100 - old.rate) / 100 / 10) * 10; x.old = (await buy('BZ-Y1', op, old.code))[0] === 200; x.old_once = (await buy('BZ-Y1', op, old.code))[0] === 400;
 fs.rmSync(T, { recursive: true }); const bad = Object.keys(x).filter((k) => !x[k]); console.log(JSON.stringify({ ok: !bad.length, n: Object.keys(x).length, bad })); process.exit(bad.length ? 1 : 0);

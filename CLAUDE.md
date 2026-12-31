@@ -51,7 +51,7 @@ claude plugin marketplace add jarrodwatts/claude-hud && claude plugin install cl
 금리 자료 주의: 금융감독원 오픈API 약관 제9조는 받은 정보를 복제, 저장, 전송하지 못하게 하고 실시간 연동과 출처 표시만 허락한다. 저작권 정책도 영리 이용은 사전 협의를 요구한다(2026-12-29 확인). 다른 홈페이지에 넣어 쓰는 창(위젯)은 만들지 않는다.
 
 ## 할인 쿠폰 (2026-12-29 대표 승인)
-규칙과 금액은 `pay/coupon-rule.js` 한 곳(화면과 승인 서버가 함께 씀): 낸 값 빼주기(30일, 30,000원 이상 상품, 값의 30%까지), 첫 구매 3,000원(회원, 14일), 단체 10%. 한 주문에 하나. 40%·50% 쿠폰은 내려받는 파일에만. 결제 키와 승인 서버 주소가 들어가면 저절로 켜진다. 고친 뒤 `node ops/release100/coupon_test.mjs`. 단체 코드는 저장소에 적지 않는다. "정가에서 몇 % 할인"이라고 쓰지 않는다. 책은 10%까지.
+규칙과 금액은 `pay/coupon-rule.js` 한 곳(화면과 승인 서버가 함께 씀): 낸 값 빼주기(30일, 30,000원 이상 상품, 값의 30%까지), 첫 구매 3,000원(회원, 14일), 단체 10%. 한 주문에 하나. 40% 쿠폰은 내려받는 파일에만 쓰고 누구에게나 같다(추첨 없음, 2026-12-31 대표 결정). 결제 키와 승인 서버 주소가 들어가면 저절로 켜진다. 고친 뒤 `node ops/release100/coupon_test.mjs`. 단체 코드는 저장소에 적지 않는다. "정가에서 몇 % 할인"이라고 쓰지 않는다. 책은 10%까지.
 
 ## 상품 그림, 쇼츠, 챗봇 (2026-12-29)
 상품 그림은 `ops/pimg/gip-art.js` 한 곳에서 이름과 설명으로 그린다(지팍스 스토어 그림과 같은 모양). 스토어 `/pay/shop/` 의 그림은 토스 심사 화면이라 그대로 둔다. 상품이나 값을 고친 뒤 순서: `ops/ladder/build.py`, `ops/ladder/price.py`, `ops/growth/find200.py`, `ops/growth/desk200.py`, `node ops/adfilm/allads.mjs`, `ops/pimg/tag.py`, 마지막으로 `ops/pimg/audit.py` 가 0건이어야 한다. 새 상품은 `200/find.json` 에도 홈 번호와 함께 넣는다.
@@ -145,3 +145,6 @@ AI 답에 우리 가게(`/aianswer/`)의 업종 10가지 질문, 지시문 70가
 
 ## 토스 입점 기준 (2026-12-31 대표 지시)
 토스로 받는 상품은 `ops/toss/RULES.md` 의 입점 불가, 제한 업종에 닿지 않아야 한다. 경매, 장례, 대출, 펀딩, 광고와 마케팅, 충전, 챗봇과 녹음 분석 묶음은 `pay/products.js` 의 consultTiers.D 에 두고 online 에 넣지 않는다. 심사 때만 숨겼다가 되돌리지 않는다.
+
+## CI 여섯 벌 (2026-12-31 대표가 주신 CI)
+FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSADOUM(insa), SAFETY DOUM(safety). 그림은 `ops/ci6/marks.py`, 소개 글과 색은 `ops/ci6/data.py`, 파일은 `ops/ci6/ci.py`(마크를 고쳤을 때만)로 뽑는다. 이 홈들이나 200홈 화면을 다시 만든 뒤에는 `python3 ops/ci6/apply.py --sprite` 를 돌린다. 로고 파일은 홈마다 `ci/` 에 있다(흰 바탕, 어두운 바탕, 한 색, 앱 아이콘).

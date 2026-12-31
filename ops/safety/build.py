@@ -87,7 +87,7 @@ H=f'''<!doctype html>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top"><div class="w">
-<a class="brand" href="#top" aria-label="안전도움 처음으로"><img src="mark.png?v=2" alt="" width="38" height="38"><span><b>안전도움</b><small>SAFETY</small></span></a>
+<a class="brand" href="#top" aria-label="안전도움 처음으로"><img src="mark.png?v=2" alt="" width="38" height="38"><span><b>안전도움</b><small>SAFETY DOUM</small></span></a>
 <nav class="gnb" aria-label="주 메뉴"><a href="#top">적용 진단</a><a href="#duty">9대 조치</a><a href="#risk">위험성평가</a><a href="#tbm">TBM 일지</a><a href="#edu">교육 시간</a><a href="#accident">사고 대응</a><a href="#support">무료 지원</a><a href="#tips">꿀팁·대응 100</a><a href="#faq">자주 묻는 질문</a><a href="#shop">상품</a><a class="cta" href="#ask">무료 상담</a></nav>
 </div></header>
 <main id="main">
@@ -226,7 +226,7 @@ H=f'''<!doctype html>
 
 {GUIDE}
 <section class="s" id="ci"><div class="w"><div class="ci">
-<img src="logo.jpg?v=2" width="290" height="375" alt="안전도움 SAFETY 로고 — 십자와 현장 구조물을 품은 방패" loading="lazy">
+<img src="logo.jpg?v=2" width="290" height="375" alt="안전도움 SAFETY DOUM 로고 — 십자와 현장 구조물을 품은 방패" loading="lazy">
 <div><h2>미리 지키고, 기록으로 남깁니다</h2>
 <p class="lead">안전도움의 마크는 경영책임자와 현장이 함께 세우는 안전 관리 체계를 담았습니다.</p>
 <ul><li><b>방패</b> 경영책임자와 현장 관리 체계가 함께 세우는 방어선, 사고를 미리 막겠다는 의지입니다.</li>

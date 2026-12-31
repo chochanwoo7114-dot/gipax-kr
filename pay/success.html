@@ -93,7 +93,7 @@ a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;bord
       }
       if (j.coupon && j.coupon.code) {
         var cpn = { code: j.coupon.code, rate: j.coupon.rate, exp: j.coupon.exp, from: j.coupon.from }; GPXCOUPON.keep(cpn);
-        $('cpt').textContent = (cpn.rate === 50 ? '축하합니다! 50% 할인 쿠폰 당첨' : '40% 할인 쿠폰을 드립니다') + ' · ' + cpn.exp + '까지'; $('cpb').hidden = false;
+        $('cpt').textContent = '40% 할인 쿠폰을 드립니다' + ' · ' + cpn.exp + '까지'; $('cpb').hidden = false;
         $('cpd').onclick = function(){ GPXCOUPON.download(cpn); };
         $('cpc').onclick = function(){ try { navigator.clipboard.writeText(cpn.code); $('cpc').textContent = '복사했습니다'; } catch (e) {} };
       }

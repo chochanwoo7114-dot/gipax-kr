@@ -31,7 +31,7 @@ export async function readCut({ env, request, code, id, price, file, orderId, re
     return cut ? { cut, name: o.name, exp: o.until, use: { id: 'org:' + code + ':' + orderId, kind: 'org', name: code } } : no('이 상품에는 단체 쿠폰을 쓸 수 없습니다.');
   }
   const c = await read(env, code);
-  if (!c || c.k !== 'up') return null; // 40%·50% 쿠폰이거나 잘못된 코드
+  if (!c || c.k !== 'up') return null; // 40% 쿠폰이거나 잘못된 코드
   const cut = C.off(c, id, price, file);
   if (!cut) return no('낸 값 빼주기 쿠폰은 30,000원 이상인 다른 상품에 씁니다.');
   if (re) return { cut };

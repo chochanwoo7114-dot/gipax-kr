@@ -22,7 +22,7 @@ window.GIPAX_PAY = {
   consultTiers: { B: ['bigday','stock','together','halfday','export','ieum','ceo','kbeauty','meditour','allaccess','cash','refi','bizcredit','rbf','inv','spend','fxg','energyh','logisticsh','subcuth','unitcosth','usedmachineh','hireh','foreignh','shifth','ewah','trainshorth','equityh','voiceh'], C: ['law','tax','baddon','bundle','qlens','mtg','balloon'],
     // D군: 토스 공식 기준표(2026-12-31 확인)의 입점 불가, 제한 업종에 닿는 묶음. 부동산 경매, 상조와 장례, 대출, 펀딩, 광고와 마케팅, 선결제(충전), AI 분석과 채팅. 토스로 받지 않고 신청 뒤 세금계산서나 다른 결제사로 판다. 기준표와 상품별 판단은 ops/toss/RULES.md
     D: ['auction','npl','ending','senior','debt','shortsad','review','content','firstsub','cdoutcome','agentbuild','faqbot','superapp'] },
-  // 40%·50% 할인 쿠폰을 쓸 수 있는 상품: 내려받는 파일과 서식 이용권만. 사람이 맞춰 주는 일·상담·대행·월 점검에는 쓰지 못합니다(2026-12-24 대표 결정)
+  // 40% 할인 쿠폰을 쓸 수 있는 상품: 내려받는 파일과 서식 이용권만. 사람이 맞춰 주는 일·상담·대행·월 점검에는 쓰지 못합니다(2026-12-24 대표 결정)
   // 승인 서버(worker/confirm.js)의 COUPON_OK 와 같아야 하며 ops/next/check.js 가 맞춰 봅니다. 자료실(LIB-) 상품은 승인 서버의 couponOk 규칙을 따릅니다
   couponOk: ['CC-PROMPT','LAW-LIFE','LAW-CERT','LAW-SET','LAW-SPECIAL','LAW-DISPUTE','LAW-VIP','LAW-GLOBAL','LAW-PASS-7D','LAW-PASS-1Y','LAW-SUB','LAW-PASS-1YG','LAW-SUB-G','BZ-OFFICE','SPD-RULE','BAE-KIT','BAE-ORG','DF-GUIDE','DF-ORG','CARE-GUIDE','DONG-NOTE','SEN-GUIDE','END-NOTE','END-ESTATE','END-ORG','DIG-GUIDE','DIG-CLASS','PCK-KIT','PCK-AFTER','VAC-AD','VAC-KIT','VAC-KSC','LL-RENEW','LL-KIT','JS-KIT','JS-AFTER','JS-AUCTION','PLAN-TRACK','PLAN-LAND','AUC-SEARCH','AUC-BID','AUC-RIGHTS','AUC-APT','AUC-VILLA','AUC-SHOP','AUC-LAND','AUC-FACTORY','AUC-EVICT','NPL-MAP','LP-KIT','LP-DOCS','BR-NAME','BR-PROMISE','BR-STORY','BR-SYMBOL','BR-HERO','BR-PRICE','BR-VOICE','BR-FANS','BR-BOOK','CH-KIT','CH-IR','RJ-KIT','RJ-SIDE','LS-KIT','LS-LETTER','DEBT-KIT','BJ-START','BJ-CALC','BJ-GRANT','BJ-JP','BJ-LEASE','BJ-STAY','BJ-OWNER','BJ-COMPARE','GOV-EDU','GOV-MINWON','REM-AGREE','TXP-KIT','RK-KIT','EMP-KIT','CTR-EVAL','CTR-HIRE','CTR-INTEG','CTR-CCTV','WC-RULE','INSA-KIT','INSA-PAYBOOK','INSA-ONBOARD','INSA-OFFBOARD','INSA-MW2027','INSA-FOREIGN','INSA-PRO','INSA-SUB','BAD-DOCS','BAD-XLS','BAD-ORDER','BAD-PREVENT','BAD-INSURE','BAD-BADDEBT','BAD-PRO','BAD-SUB','JODAL-DOCS','JODAL-START','JODAL-CERT','SAFE-RISK','SAFE-SYSTEM','SAFE-MANUAL','SAFE-EDU','SAFE-TBM','SAFE-SUB','SAFE-PPE','SAFE-CHECK','SAFE-YEAR','SAFE-MONTH','GRD-PW','GRD-PHISH','SOLO-KIT','PF-KIT','PF-Y1','TG-Y1','BUG-Y1','BZ-Y1','BIZ-Y1','AITX-Y1','NEWS-Y1','CF-Y1','BR-Y1','EX-Y1','KB-Y1','DUB-Y1','SA-Y1','BIG-Y1','SOLO-Y1','CH-Y1','RJ-Y1','EXP-Y1','CR-Y1','HD-Y1','IE-Y1','JS-Y1','PCK-Y1','VAC-Y1','LS-Y1','HOME-Y1','PLAN-Y1','LP-Y1','AUC-Y1','NPL-Y1','DF-Y1','ANSIM-Y1','DONG-Y1','SEN-Y1','END-Y1','REM-Y1','SK-Y1','AB-Y1','WEB-Y1','MED-Y1'],
   // 결제 키를 넣으면 온라인 판매에 저절로 더해지는 묶음
@@ -753,7 +753,7 @@ window.GIPAX_PAY = {
         { id: 'WC-RULE', name: '가족돌봄 사내 규정·서식 묶음', price: 33000, desc: '취업규칙 반영 예시 문구, 가족돌봄휴가·휴직·근로시간 단축 신청서와 승인서, 관리자 안내문을 묶은 서식(DOCX·PDF)입니다.(30,000원 + 부가세)' },
         { id: 'WC-PLAN', name: '돌봄 직원 근무 조정 계획표', price: 54890, desc: '직원별 시차출퇴근·재택·단축 근무, 업무 백업, 복귀 일정을 정리한 계획표(엑셀·PDF)를 만들어 드립니다.(49,900원 + 부가세)' }
       ] },
-    { id: 'insa', brand: '인사도움 HR PAY AUTO', home: 'https://www.gipax.kr/insa/#shop',
+    { id: 'insa', brand: '인사도움 INSADOUM', home: 'https://www.gipax.kr/insa/#shop',
       note: '작은 회사 급여·노무 실무 자료와 교육 상품입니다. 노동청 신고 대행·노무 상담 대리는 하지 않습니다(공인노무사법).',
       deliver: '자료 상품은 결제 후 입력하신 이메일로 내려받기 링크를 보내 드립니다. 리포트·강의는 결제 후 안내 메일로 진행 순서를 알려 드립니다. 결제 금액은 부가세 포함입니다. 맞춤 점검표는 적어 주신 내용을 받은 뒤 5영업일 안에 이메일로 드립니다. 월 명세서 작성 지원은 근무 기록을 받은 뒤 5영업일 안에 드립니다. 월 상품은 자동으로 다시 결제되지 않습니다.',
       items: [
@@ -807,7 +807,7 @@ window.GIPAX_PAY = {
         { id: 'JODAL-PRO', name: '조달도움 연간 이용권', price: 319000, desc: '서식·가이드·강의 전부와 공고 분석 리포트 4건(290,000원 + 부가세)' },
         { id: 'JODAL-SUB', name: '조달도움 월 구독(1개월)', price: 31900, desc: '연간 이용권 자료를 열두 달에 나누어 받습니다. 공고 분석 리포트는 세 번 결제할 때마다 1건 드립니다(29,000원 + 부가세)' }
       ]},
-    { id: 'safety', brand: '안전도움 SAFETY', home: 'https://www.gipax.kr/safety/#shop',
+    { id: 'safety', brand: '안전도움 SAFETY DOUM', home: 'https://www.gipax.kr/safety/#shop',
       note: '작은 회사가 스스로 안전보건 의무를 챙기도록 돕는 서식·도구 상품입니다. 안전관리 업무 위탁(대행)과 법률 자문은 하지 않습니다.',
       deliver: '자료 상품은 결제 후 입력하신 이메일로 내려받기 링크를 보내 드립니다. 이용권은 결제 후 안내 메일로 이용 방법을 알려 드립니다. 결제 금액은 부가세 포함입니다. 맞춤 점검표는 적어 주신 내용을 받은 뒤 5영업일 안에 이메일로 드립니다. 월 상품은 자동으로 다시 결제되지 않습니다.',
       items: [
