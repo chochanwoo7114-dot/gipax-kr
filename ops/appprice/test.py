@@ -14,7 +14,10 @@ with sync_playwright() as p:
         c=b.new_context(viewport={'width':w,'height':800});c.route(lambda x:'127.0.0.1' not in x,lambda r:r.abort());c.route('**/pay/gpx-home.js*',lambda r:r.fulfill(body=home,content_type='text/javascript'));return c
     c=ctx();q=c.new_page();k=0
     for u in S:
-        q.goto(U+u);q.wait_for_selector('#gpx-app a',timeout=8000);q.wait_for_timeout(150)
+        q.goto(U+u)
+        try:q.wait_for_selector('#gpx-app a',timeout=8000)
+        except Exception:bad.append((u,'값 줄 없음',q.evaluate("[!!self.GPXHOME,(document.getElementById('gpx-app')||{}).textContent]")));continue
+        q.wait_for_timeout(150)
         r=q.evaluate("""()=>{const L=[...document.querySelectorAll('main button,main input,main select,main textarea')].filter(e=>e.offsetHeight&&!e.closest('#gpx-app,#goods')),e=L[0];if(!e)return 'none';const v=e.value;e.scrollIntoView();e.click();const d=document.querySelector('dialog[open]');const o=!!d;const h=d&&d.querySelector('a').getAttribute('href');d&&d.close();return [o,h]}""")
         id='APP-%04d'%T[u][0]
         if r=='none':k+=1
