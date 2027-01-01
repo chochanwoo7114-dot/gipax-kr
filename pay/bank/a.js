@@ -19,7 +19,7 @@ if($('o')){
   var ask=I.filter(function(x){return!X.item(x.id)&&(window.GPXBANKIDS||'').indexOf(' '+x.id+' ')<0});
   if(ask.length){$('o').hidden=true;var q0=el('p','st','주문을 확인한 뒤 만드는 상품입니다. 주문 요청을 보내 주시면 견적서와 계좌를 메일로 보내 드립니다. '),q1=el('a','lk','주문 요청 보내기');q1.href='/global/cart/?add='+I.map(function(x){return x.id}).join(',');q0.append(q1);$('o').before(q0)}
   else if(I.some(function(x){return(window.GPXBANKFILES||'').indexOf(' '+x.id+' ')>=0}))post({_act:'ready'}).then(function(j){if(j.success&&j.ready&&!j.file){$('b').disabled=true;$('o').before(el('p','st','내려받는 상품은 마지막 점검 중이라 곧 엽니다. 급하시면 02-783-3114로 전화해 주세요.'))}},function(){});
-  if(T>=1000)post({_act:'ready'}).then(function(j){if(j.success&&j.card){$('pw').textContent='주문하시면 계좌와 입금자명을 이메일로 보내 드립니다. 다음 화면에서 카드로 결제하실 수도 있습니다.'}},function(){});
+  if(T>=1000)post({_act:'ready'}).then(function(j){if(window.GPXPAYEN)GPXPAYEN(j,T);if(j.success&&j.card){$('pw').textContent='주문하시면 계좌와 입금자명을 이메일로 보내 드립니다. 다음 화면에서 카드로 결제하실 수도 있습니다.'}},function(){});
   $('o').onsubmit=function(v){v.preventDefault();var m=$('m'),n=$('n').value.trim(),e=$('e').value.trim();m.textContent='';
     if(!n){m.textContent='이름을 적어 주세요.';$('n').focus();return}if(!/^[^\s@<>,;:"]+@[^\s@<>,;:"]+\.[^\s@<>,;:"]+$/.test(e)){m.textContent='이메일 주소를 확인해 주세요.';$('e').focus();return}if(!$('a').checked){m.textContent='동의 칸에 표시해 주세요.';$('a').focus();return}
     var b=$('b'),t=b.textContent;b.disabled=true;b.textContent='보내는 중입니다';

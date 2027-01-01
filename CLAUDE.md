@@ -168,6 +168,8 @@ FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSAD
 카드(페이앱, 2027-01-01 미리 붙여 둠): 접수기 스크립트 속성 PAYAPP_ID, PAYAPP_KEY(연동 KEY), PAYAPP_VALUE(연동 VALUE) 셋이 들어가면 `/pay/get/` 에 카드 단추가 켜진다. 통보는 Railway rate-live 의 `/payapp`(`ops/rate/fn.ts`)이 접수기로 넘긴다. 카드로 받는 것은 `pay/products.js` online 묶음의 내려받는 파일이고 한 주문 50만 원 미만이다(build.py 의 CARD). 심사받은 상품과 다른 것을 나중에 넣지 않는다. Order.gs 를 고친 뒤 test.mjs, web.py 를 돌리고 접수기에 새 버전으로 올린다.
 
 해외 결제(페이팔, 2027-01-01): 스크립트 속성 PAYPAL_CLIENT(공개용 Client ID)가 들어가면 `/pay/get/` 에 달러 결제 단추가 켜진다. 비밀 키는 쓰지 않는다. 결제 통보(Webhook)는 `접수기 주소?pp=서명` 으로 오고 주소는 `_act:'paypal'` 이 대표 메일로만 보낸다. 주문번호, 통화, 금액이 모두 맞아야 연다. 달러 값은 1달러 1,300원(속성 USD_RATE 로 바꿈). 한국 페이팔 계정은 해외 구매자에게만 받을 수 있다.
+해외 손님 화면: `/pay/bank/`, `/pay/get/` 의 영문은 `pay/bank/en.js` 가 a.js 의 글을 바꿔 보인다. a.js 의 글을 고치면 en.js 의 표도 고친다(web.py 가 남은 한글을 찾는다). 외국어 장바구니의 'Pay with PayPal' 단추는 페이팔과 DL_MASTER 가 모두 켜졌을 때만 나온다.
+검로드(2027-01-01 대표 지시): 해외 전용 상품 세 벌은 검로드에서만 판다. 우리 홈의 목록과 값은 `pay/gumroad.js` 한 곳이고, 검로드에서 공개한 뒤에만 ON 을 1로 바꾼다. 나라별 홈, 외국어 장바구니, 영문 주문 화면에 함께 나온다. 값은 검로드와 똑같이 적는다. 상품 원본은 저장소에 두지 않는다.
 DL_MASTER 는 영문과 숫자 40자 이상일 때만 열쇠로 본다. 2027-01-01 에 열쇠 대신 'DL_MASTER' 라는 글자가 들어가 열리지 않는 파일을 팔 뻔했다. 넣은 뒤에는 시험 주문으로 파일이 실제로 풀리는지까지 본다.
 
 ## 판매자와 운영자는 국회일보사 (2027-01-01 대표 승인)
