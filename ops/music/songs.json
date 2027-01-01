@@ -194,5 +194,33 @@
 },
 "v": 1,
 "dur": 196
+},
+{
+"id": "2027-01-01",
+"t": "첫 햇살 드는 마루",
+"seed": 20270101,
+"key": 11,
+"bpm": 77,
+"mood": "dawn",
+"by": 0,
+"L": {
+"ko": "첫 햇살 드는 마루",
+"en": "First Sunlight on the Wooden Porch",
+"ja": "初日の差す縁側",
+"zh-Hans": "第一缕阳光照进木廊",
+"zh-Hant": "第一縷陽光照進木廊",
+"de": "Erste Sonne auf der Holzveranda",
+"fr": "Premier soleil sur la véranda en bois",
+"es": "Primer sol en el porche de madera",
+"pt": "Primeiro sol na varanda de madeira",
+"it": "Primo sole sulla veranda di legno",
+"vi": "Nắng đầu ngày trên hiên gỗ",
+"th": "แสงแรกบนชานไม้",
+"id": "Cahaya Pertama di Beranda Kayu",
+"hi": "लकड़ी के बरामदे पर पहली धूप",
+"ar": "أول ضوء الشمس على الشرفة الخشبية"
+},
+"v": 1,
+"dur": 205
 }
 ]
