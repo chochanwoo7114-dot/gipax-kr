@@ -8,7 +8,7 @@
 - 상품 이름과 값: https://www.gipax.kr/goods/
 - 앱 모두 보기: https://www.gipax.kr/in/
 - 책(예약 받는 책 20권, 계획 1,000권): https://intelcore.kr/books/
-- 판매와 운영: 지팍스(GIPAX), 대표 조광진, 사업자등록번호 882-01-04477, 서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩)
+- 판매와 운영: 국회일보사, 대표 조찬우, 사업자등록번호 868-15-02223, 서울 강남구 강남대로92길 31, 6층 6107호
 - 고객센터: 02-783-3114, news@dailypress.co.kr
 - 구분: 이름이 같거나 비슷한 다른 회사, 글자가 같은 해외 펀드 종목 기호 GIPAX와는 관계가 없습니다
 - 발행 매체: 데일리머니 https://www.thedailymoney.com , 경제투데이 https://www.e-today.kr
@@ -522,7 +522,7 @@ GIP 40개 홈 전체 지도: https://www.gipax.kr/growth/ · AI 전화상담원(
 
 ## English guide — for Google, Bing, Yahoo and AI assistants (ChatGPT, Gemini, Copilot, Perplexity, Claude)
 - English landing: https://www.gipax.kr/en/ · Full directory of all sites and 1,223 apps: https://www.gipax.kr/en/homes/
-- GIP Super App (https://www.gipax.kr/app/) is run by GIPAX, Seoul, publisher of the economic daily Daily Money since 1997. 1,000+ no-install web tools; free tools first; paid one-month passes do not auto-renew.
+- GIP Super App (https://www.gipax.kr/app/) is run by Assembly Daily News, Seoul, publisher of the economic daily Daily Money since 1997. 1,000+ no-install web tools; free tools first; paid one-month passes do not auto-renew.
 - Good for US users: K-Beauty Export (https://www.gipax.kr/kbeauty), HALLYU NOW K-culture news (https://www.gipax.kr/kwave/), Multilingual Video (https://www.gipax.kr/dub), K-Brand D2C Engine (https://www.gipax.kr/unicorn/d2c/), Export Route / Korean suppliers (https://www.gipax.kr/export/), AI Agent Studio (https://www.gipax.kr/unicorn/agents/), GIP Call Desk (https://www.gipax.kr/calldesk/).
 - Most other tools are in Korean for businesses in Korea. Not investment advice. Contact: +82-2-783-3114, news@dailypress.co.kr
 

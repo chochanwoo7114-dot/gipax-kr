@@ -31,7 +31,7 @@ def a_():
     z=[x['id'] for x in ALLP if x['base'] and x['price']*10!=x['base']*11];c(A[7],not z,z);c(A[8],[x['base'] for x in G['c']]==base,[x['base'] for x in G['c']]);z=[k for k,v in n.items() if len({x['name'] for x in v['l']})!=10];c('상품 이름이 겹치지 않음',not z and len({x['name'] for x in G['c']})==10,z)
     fj={(x[5],x[1]):x[3] for x in json.loads(rd('200/find.json'))['p']};z=[(x['id'],x['price']) for x in n['kr']['l'] if (G['p'].get(x['id']) if x['id'] in G['p'] else fj.get((x.get('url'),x['name'])))!=x['price']];c(A[10],not z,z);c(A[11],not any(G['bad']),G['bad']);z=[x['id'] for v in n.values() for x in v['l'] if x['again']!=x['price']];c(A[12],not z,z)
     t=rd('ops/global/gpx-global.js.tpl').split('__D__');s=rd('pay/gpx-global.js');c(A[13],s.startswith(t[0]) and s.endswith(t[1]))
-    k=rd('global/cart/index.html');c(A[14],all(q in k for q in('지팍스','조광진','882-01-04477')));c(A[15],'id="refund"' in rd('pay/index.html') and '/pay/#refund' in k)
+    k=rd('global/cart/index.html');c(A[14],all(q in k for q in('국회일보사','조찬우','868-15-02223')));c(A[15],'id="refund"' in rd('pay/index.html') and '/pay/#refund' in k)
     pub=''.join(rd(f) for f in('pay/products.js','pay/gpx-global.js','pay/release.js','global/index.html','global/cart/index.html','global/shop.js','global/cart.js','pay/success.html'));z=re.findall(r'(?:live|test)_(?:sk|gsk)_\w+|BEGIN [A-Z ]*PRIVATE|TOSS_SECRET_KEY\s*=|DL_MASTER\s*=',pub);c(A[16],not z,'열쇠로 보이는 글 %d곳'%len(z))
     z=re.findall(r'수익 ?보장|원금 ?보장|무조건|업계 ?최고|국내 ?유일|세계 ?최초',json.dumps(ALLP,ensure_ascii=False)+rd('global/index.html'));c(A[17],not z,z[:3])
 

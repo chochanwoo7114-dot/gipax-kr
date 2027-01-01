@@ -3,7 +3,7 @@
 쓰는 법: python3 ops/geo/org.py [--check]   누가 운영하는지는 바꾸지 않고 같은 회사의 다른 표기만 맞춘다. 화면에 보이는 글은 건드리지 않는다."""
 import re,json,sys,os
 d=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,d+'/../top100');import q100
-G={'@id':'https://www.gipax.kr/#org','name':'지팍스(GIPAX)','url':'https://www.gipax.kr/','alternateName':['지팍스','GIPAX','지팍스 오르빗','GIPAX ORBIT']}
+G={'@id':'https://www.gipax.kr/#org','name':'지팍스(GIPAX)','url':'https://www.gipax.kr/','alternateName':['지팍스','GIPAX','지팍스 오르빗','GIPAX ORBIT'],'legalName':'국회일보사'}  # 2027-01-01: 브랜드는 지팍스, 운영과 판매는 국회일보사
 A={'@id':'https://globalinvestpartner.com/#assembly','name':'국회일보사','alternateName':['Assembly Daily News']}
 P={'@id':'https://globalinvestpartner.com/#gip','name':'GIP(Global Invest Partner)','url':'https://globalinvestpartner.com/'}
 N={'지팍스':G,'지팍스(GIPAX)':G,'GIPAX (지팍스)':G,'GIPAX(지팍스)':G,'GIPAX':G,'국회일보사':A,'국회일보사(Assembly Daily News)':A,'GIP Global Invest Partner':P,'GIP(Global Invest Partner)':P,'GIP (Global Invest Partner)':P}

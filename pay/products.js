@@ -2,13 +2,13 @@
    결제 승인 서버(worker/confirm.js)도 같은 표로 금액을 다시 검증합니다. 가격을 바꿀 때는 두 곳을 함께 고칩니다. */
 window.GIPAX_PAY = {
   seller: {
-    name: '지팍스(GIPAX)',
-    ceo: '조광진',
-    bizNo: '882-01-04477',
-    address: '서울 강남구 봉은사로 317, 2층 2426호(논현동, 아모제논현빌딩)',
+    name: '국회일보사',
+    ceo: '조찬우',
+    bizNo: '868-15-02223',
+    address: '서울 강남구 강남대로92길 31, 6층 6107호',
     tel: '02-783-3114',
-    email: 'kjcho6024@hanmail.net',
-    mailOrderNo: '제2026-서울강남-07366호' // 통신판매업 신고번호(강남구청, 2026-12-23)
+    email: 'chochanwoo7114@gmail.com',
+    mailOrderNo: '' // 국회일보사 신고번호를 받으면 여기와 ops/seller/apply.py 의 MAILNO 에 적는다
   },
   // 토스페이먼츠 결제창 클라이언트 키(test_ck_… / live_ck_…) — 공개 키. 비어 있으면 결제 버튼 대신 '결제 준비 중'이 보입니다.
   clientKey: '',

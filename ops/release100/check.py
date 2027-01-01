@@ -14,7 +14,7 @@ ROOT = os.environ.get('GIP_ROOT', os.path.dirname(R)); KST = datetime.timezone(d
 HOSTS = {'www.gipax.kr': 'gipax-kr', 'gipax.kr': 'gipax-kr', 'baroapp.kr': 'baroapp-kr', 'bizauto.co.kr': 'bizauto-co-kr', 'bojo24.co.kr': 'bojo24', 'gipguard.kr': 'gipguard-kr', 'globalinvestpartner.com': 'globalinvestpartner-com',
          'intelcore.kr': 'intelcore-kr', 'kidsmoneyai.com': 'kidsmoneyai-kr', 'matgimai.com': 'matgimai-com', 'newsengineai.com': 'newsengineai-com', 'policyfund.co.kr': 'policyfund-co-kr', 'ceo100portal.kr': 'ceo100portal-com'}
 TYPES = dict(html='text/html; charset=utf-8', js='text/javascript; charset=utf-8', css='text/css; charset=utf-8', json='application/json', svg='image/svg+xml', png='image/png', jpg='image/jpeg', webp='image/webp', woff2='font/woff2', txt='text/plain', webmanifest='application/manifest+json', ico='image/x-icon')
-SELLER = dict(name='지팍스', ceo='조광진', biz='882-01-04477', tel='02-783-3114')
+SELLER = dict(name='국회일보사', ceo='조찬우', biz='868-15-02223', tel='02-783-3114')
 LIST = json.load(open(os.path.join(os.path.dirname(__file__), 'list.json'), encoding='utf-8'))   # [번호, 갈래, 이름, 보는 법]
 NAME = {x[0]: x[2] for x in LIST}
 rd = lambda p: open(p, encoding='utf-8', errors='replace').read()

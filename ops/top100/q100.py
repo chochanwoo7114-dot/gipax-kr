@@ -14,7 +14,7 @@ pick=lambda n:next((p for p in(R if n=='gipax-kr' else '',UP+'/'+n,UP+'/ext/'+n)
 REPO={n:pick(n) for n in[*HOST,*GHR] if pick(n)}
 SKIPDIR={'.git','node_modules','ops','_build','.github','worker','dl'}
 ITEMS=json.load(open(HERE+'/items.json',encoding='utf8'))   # [번호, 갈래, 이름, 재는 법, 'f'|'w']
-SELL=('02-783-3114','882-01-04477','조광진')
+SELL=('02-783-3114','868-15-02223','조찬우')
 SECRET=r'(live|test)_g?sk_[A-Za-z0-9]{6,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_\-]{30,}|ghp_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{24,}|-----BEGIN [A-Z ]*PRIVATE KEY'
 BAN=r'수익(을|이|률을)? ?보장|원금 ?(을 )?보장|(선정|합격|승인)(을)? ?보장|100 ?% ?(보장|환급|선정|합격|승인)|무조건 (수익|선정|합격|환급|승인)|업계 ?(1위|최고|유일)|국내 ?(1위|최고|유일)|세계 ?(1위|유일)'
 NEG=re.compile(r'\?|아닙|아니|않|없|금지|불가|안 됩|안됩|드리지|못|말|주의|조심|사기|의심|거르|피하|근거')
@@ -160,7 +160,7 @@ def static(r,f,s):
         if q:jt+=RD(q)
     full=s+jt
     if not frame:
-        if sell:c(68,'02-783-3114' in full);c(69,'882-01-04477' in full and '조광진' in full);c(71,re.search('환불|refund',full,re.I));(None if r=='intelcore-kr' and '/books' in u else c(72,re.search('부가세|VAT',full)))   # 책은 부가세가 없다
+        if sell:c(68,'02-783-3114' in full);c(69,'868-15-02223' in full and '조찬우' in full);c(71,re.search('환불|refund',full,re.I));(None if r=='intelcore-kr' and '/books' in u else c(72,re.search('부가세|VAT',full)))   # 책은 부가세가 없다
         c(70,re.search(r'개인정보 ?처리방침|privacy',full,re.I));'/tower/' in u or '/pay/shop/' in u or c(73,re.search(r'gip-bug\.js|guard-core|gip-shared',s))
         if '법' in t and re.search(r'제\d+조|시행령|과태료|공제율|지원금',t):c(74,re.search(r'기준|확인|20\d\d년|출처',t))
     return O,W

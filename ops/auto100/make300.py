@@ -161,7 +161,7 @@ def build(slug):
 </div></section>
 </main>
 <footer><div class="w">
-<p>{c['name']} · {c['grp'].split(' · ')[0]} · 판매·운영 지팍스(GIPAX, 대표 조광진, 사업자등록번호 882-01-04477 · 통신판매업 신고번호 제2026-서울강남-07366호) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
+<p>{c['name']} · {c['grp'].split(' · ')[0]} · 판매·운영 국회일보사(대표 조찬우, 사업자등록번호 868-15-02223) · 대표전화 <a href="tel:02-783-3114">02-783-3114</a> · <a href="mailto:news@dailypress.co.kr">news@dailypress.co.kr</a></p>
 <p><a href="https://www.gipax.kr/#privacy">개인정보처리방침</a> · <a href="https://www.gipax.kr/#terms">이용약관</a> · <a href="https://globalinvestpartner.com/">GIP 지주</a> · <a href="https://www.gipax.kr/app/">GIP 슈퍼앱</a></p>
 <p>{c['foot']}</p>
 </div></footer>

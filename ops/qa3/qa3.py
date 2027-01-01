@@ -68,7 +68,7 @@ async def run_home(b, key, H, PR):
     r.add('본문 바로가기', bool(await E("!!document.querySelector('a.skip[href=\"#main\"]')")))
     r.add('본문 영역(main)', bool(await E("!!document.querySelector('main#main')")))
     ft = await E("(document.querySelector('footer')||{}).innerText||''")
-    r.add('사업자등록번호 표기', '882-01-04477' in ft); r.add('운영 지팍스 표기', '지팍스' in ft); r.add('전화 02-783-3114', '02-783-3114' in ft); r.add('이메일 표기', 'news@dailypress.co.kr' in ft)
+    r.add('사업자등록번호 표기', '868-15-02223' in ft); r.add('운영 국회일보사 표기', '국회일보사' in ft); r.add('전화 02-783-3114', '02-783-3114' in ft); r.add('이메일 표기', 'news@dailypress.co.kr' in ft)
     r.add('영문 표기(로고)', H['en'] in (await E("document.body.innerText")))
     r.add('화면 오류 없음(1280)', not errs, errs[:2])
     ov = await E("document.documentElement.scrollWidth-innerWidth"); r.add('가로 넘침 없음(1280)', ov <= 1, ov)
