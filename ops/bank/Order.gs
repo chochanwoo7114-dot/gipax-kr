@@ -3,7 +3,6 @@
  * 값은 이 안의 표로만 셈한다. 상품 열쇠 원본은 스크립트 속성 DL_MASTER 에만 두고 여기에 적지 않는다.
  * 입금 확인 길은 둘: 대표 메일의 [입금 확인] 단추, 휴대폰 입금 알림을 보내는 _act:'bank'(스크립트 속성 BANK_KEY).
  */
-var EXEC = 'https://script.google.com/macros/s/AKfycbxnUP6X57M3JTer8jl56So7u6NucBsU-rota2gJB8LC4-Cr-9x_79cWO_TGRRC6S2Kstg/exec';
 var OWNER = 'chochanwoo7114@gmail.com', SITE = 'https://www.gipax.kr', FREE = 10000, LIMIT = 5000000, DAYS = 3;
 var OH = ['받은 때', '주문번호', '상태', '이름', '입금자명', '이메일', '연락처', '현금영수증', '상품', '금액', '열쇠', '입금 때', '메일'];
 var ACCOUNT = { bank: '농협', no: '302-1934-6681-91', owner: '국회일보사' };
@@ -91,7 +90,7 @@ function order_(d) {
   o.due = Utilities.formatDate(new Date(Date.now() + DAYS * 864e5), 'Asia/Seoul', 'M월 d일');
   var m = total ? guide_(o) : ready_(o), sent = mail_(email, m[0], m[1], m[2]);
   if (total) {
-    var u = EXEC + '?c=' + o.no + '.' + mac_('owner ' + o.no, secret_()).slice(0, 32), b = '입금자명 ' + o.dep + ', ' + won_(total);
+    var u = SITE + '/pay/owner/#' + o.no + '.' + mac_('owner ' + o.no, secret_()).slice(0, 32), b = '입금자명 ' + o.dep + ', ' + won_(total);
     mail_(OWNER, '[입금 대기] ' + b + ' / ' + o.no, b + '\n' + items.map(function (g) { return g.name; }).join('\n') + '\n손님: ' + name + ' ' + email + '\n현금영수증: ' + (txt_(d.receipt, 30) || '요청 없음') + '\n\n통장에 들어온 것을 보신 뒤 누르세요: ' + u,
       page_('입금을 기다리는 주문', '<p style="font-size:20px"><b>' + h_(b) + '</b></p><ul>' + items.map(function (g) { return '<li>' + h_(g.name) + ' ' + won_(g.price) + '</li>'; }).join('') + '</ul><p>손님: ' + h_(name) + ', ' + h_(email) + '<br>현금영수증: ' + h_(txt_(d.receipt, 30) || '요청 없음') + '</p><p>통장에 위 이름과 금액이 들어온 것을 보신 뒤 누르세요. 누르면 손님께 내려받기 메일이 바로 나갑니다.</p>' + btn_(u, '입금 확인하고 상품 보내기')));
   }
@@ -120,17 +119,16 @@ function bank_(d) {
   if (hit.length === 1) { paid_(String(hit[0][1])); return out_({ success: true, hit: 1 }); }
   return out_({ success: true, hit: hit.length });
 }
-/* 대표 메일의 단추: 먼저 주문을 보여 주고, 한 번 더 눌러야 처리한다 */
-function owner_(t, act) {
-  var p = String(t || '').split('.'), f = p.length === 2 && p[1] === mac_('owner ' + p[0], secret_()).slice(0, 32) ? find_(p[0]) : null, H = function (a, b) { return HtmlService.createHtmlOutput(page_(a, b)).setTitle('주문 확인').addMetaTag('viewport', 'width=device-width,initial-scale=1'); };
-  if (!f) return H('주문을 찾지 못했습니다', '<p>메일의 단추를 다시 눌러 주세요.</p>');
-  if (act === 'pay') { var r = paid_(p[0]); return H(r.done ? '처리했습니다' : '이미 처리한 주문입니다', '<p>' + (r.done ? r.sent ? '손님께 내려받기 메일을 보냈습니다.' : '입금은 확인했지만 메일을 보내지 못했습니다. 손님은 주문 화면에서 바로 받을 수 있습니다.' : '지금 상태: ' + h_(f.v[2])) + '</p>'); }
-  if (act === 'cancel') { f.s.getRange(f.row, 3).setValue('취소'); return H('취소했습니다', '<p>손님은 더 이상 내려받을 수 없습니다. 돈을 받으셨다면 통장에서 직접 돌려 드리세요.</p>'); }
-  var o = load_(f.v), B = function (a, x, c) { return '<form method="post" action="' + EXEC + '" target="_top" style="margin:10px 0"><input type="hidden" name="c" value="' + h_(t) + '"><input type="hidden" name="act" value="' + a + '"><button style="font:bold 18px sans-serif;width:100%;min-height:56px;border:0;border-radius:8px;color:#fff;background:' + c + '">' + x + '</button></form>'; };
-  return H('입금자명 ' + o.dep + ', ' + won_(o.total), '<p>상태: <b>' + h_(f.v[2]) + '</b><br>주문번호 ' + h_(o.no) + '</p><ul>' + o.items.map(function (g) { return '<li>' + h_(g.name) + '</li>'; }).join('') + '</ul>' + (f.v[2] === '입금 대기' || f.v[2] === '기한 지남' ? '<p>통장에 이름과 금액이 똑같이 들어왔나요?</p>' + B('pay', '네, 들어왔습니다. 상품 보내기', '#14233b') : '') + (f.v[2] !== '취소' ? B('cancel', '주문 취소하기', '#8a2c22') : ''));
+/* 대표 메일의 단추: 우리 홈의 확인 화면(/pay/owner/)이 부른다. 구글 화면은 계정이 여럿 로그인돼 있으면 열리지 않아 쓰지 않는다 */
+function owner_(d) {
+  var p = String(d.c || '').split('.'), f = p.length === 2 && p[1] === mac_('owner ' + p[0], secret_()).slice(0, 32) ? find_(p[0]) : null, r;
+  if (!f) return out_({ success: false, message: '주문을 찾지 못했습니다. 메일의 단추를 다시 눌러 주세요.' });
+  if (d.act === 'pay') { r = paid_(p[0]); f = find_(p[0]); }
+  if (d.act === 'cancel' && f.v[2] !== '취소') { f.s.getRange(f.row, 3).setValue('취소'); SpreadsheetApp.flush(); f = find_(p[0]); }
+  var o = load_(f.v);
+  return out_({ success: true, no: o.no, status: f.v[2], name: o.name, email: o.email, dep: o.dep, total: o.total, receipt: f.v[7], items: o.items.map(function (g) { return [g.name, g.price]; }), done: !!(r && r.done), sent: !!(r && r.sent) });
 }
 /* 접수기 doPost 가 먼저 부른다. 주문 일이 아니면 null */
-function orderPost_(e, d) {
-  if (!d) return e && e.parameter && e.parameter.act ? owner_(e.parameter.c, e.parameter.act) : null;
-  return d._act === 'order' ? order_(d) : d._act === 'status' ? status_(d) : d._act === 'bank' ? bank_(d) : d._act === 'ready' ? out_({ success: true, ready: true, file: !!prop_('DL_MASTER'), auto: !!prop_('BANK_KEY') }) : null;
+function orderPost_(d) {
+  return d._act === 'order' ? order_(d) : d._act === 'status' ? status_(d) : d._act === 'bank' ? bank_(d) : d._act === 'owner' ? owner_(d) : d._act === 'ready' ? out_({ success: true, ready: true, file: !!prop_('DL_MASTER'), auto: !!prop_('BANK_KEY') }) : null;
 }

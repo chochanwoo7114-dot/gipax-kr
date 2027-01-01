@@ -11,4 +11,4 @@ const ctx=vm.createContext({console,Date,JSON,Math,
  ContentService:{MimeType:{JSON:1},createTextOutput:t=>({t,setMimeType(){return this}})},HtmlService:{createHtmlOutput:h=>({h,setTitle(){return this},addMetaTag(){return this}})}});
 vm.runInContext(fs.readFileSync(new URL('./server.txt',import.meta.url),'utf8'),ctx);
 import http from 'node:http';props.DL_MASTER='mock-master';
-http.createServer(async(q,a)=>{let b=[];for await(const c of q)b.push(c);b=Buffer.concat(b).toString();for(const k in cache)delete cache[k];if(q.url.startsWith('/pay?')){ctx.paid_(q.url.split('?')[1]);return a.end('ok')}a.end(ctx.doPost({postData:{contents:b},parameter:{}}).t)}).listen(8941,'127.0.0.1',()=>console.log('열림'));
+http.createServer(async(q,a)=>{let b=[];for await(const c of q)b.push(c);b=Buffer.concat(b).toString();for(const k in cache)delete cache[k];if(q.url.startsWith('/owner?')){const n=q.url.split('?')[1];return a.end(n+'.'+ctx.mac_('owner '+n,ctx.secret_()).slice(0,32))}a.end(ctx.doPost({postData:{contents:b},parameter:{}}).t)}).listen(8941,'127.0.0.1',()=>console.log('열림'));
