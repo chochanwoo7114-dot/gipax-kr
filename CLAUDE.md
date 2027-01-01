@@ -162,3 +162,4 @@ FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSAD
 부가세를 더한 값이 1만 원 미만이면 '런칭 기념 무료', 1만 원 이상은 국회일보사 계좌이체로 판다. 스위치는 `pay/gpx-home.js` 의 LAUNCH, BANK. 모든 홈의 표시(값 밑 무료, 저작권 한 줄, 계좌이체 단추)는 `pay/launch.js` 한 곳이고 `baroapp-kr/shared/gip-bug.js` 가 부른다. 주문 `/pay/bank/#코드,코드`, 받기 `/pay/get/`, 대표의 입금 확인 `/pay/owner/`.
 서버는 구글 접수기다: `ops/bank/Order.gs` + `matgimai-com/ops/intake/Code.gs` 를 `python3 ops/bank/build.py` 가 `server.txt` 로 묶는다. 상품이나 값을 바꾸면 다시 만들고 `node ops/bank/test.mjs`, `python3 ops/bank/web.py` 가 틀림 0일 때 접수기에 붙여 넣고 같은 배포에 새 버전으로 올린다(주소가 바뀌지 않게 '배포 관리 → 수정 → 새 버전').
 열쇠 DL_MASTER 와 BANK_KEY 는 접수기의 스크립트 속성에만 둔다. 계좌번호는 `Order.gs` 의 ACCOUNT 와 `pay/index.html` 두 곳뿐이다. 만들어 둔 파일이 없는 상품은 입금을 먼저 받지 않고 주문 요청을 받는다. 저작권 문구는 정해진 그대로 쓴다.
+홍보 글: 1만 원 미만 상품은 '런칭 기념 무료'라고 쓴다. 끝나는 날은 대표가 정하기 전까지 적지 않고, 거짓 재촉을 하지 않는다. 내려받는 상품은 접수기에 DL_MASTER 가 들어간 뒤(`_act:'ready'` 의 file 이 true)에만 지금 살 수 있다고 쓴다. 송출함의 src 는 '런칭 기념 무료'.
