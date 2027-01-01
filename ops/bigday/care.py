@@ -32,5 +32,5 @@ for s,(m,t,w) in D.items():
     open(f,'w',encoding='utf8',newline='').write(h)
 f='bigday/index.html';h=open(f,encoding='utf8',newline='').read()
 if '/bigday/world/' not in h:
-    a='<a href="/bigday/">큰날 모두 보기</a>';assert h.count(a)==1;open(f,'w',encoding='utf8',newline='').write(h.replace(a,a+'<a href="/bigday/world/" lang="en">In 10 languages</a>'))
+    a='<a href="/bigday/">큰날 모두 보기</a>';assert h.count(a)==1;open(f,'w',encoding='utf8',newline='').write(h.replace(a,a+'<a href="/bigday/world/" lang="en">In 54 languages</a>'))
 print('공감 칸',len(D),'상품 말',len(C))
