@@ -26,7 +26,7 @@ wr('ending/index.html',s)
 B='<!--gip-memo-link--><aside aria-label="작은 추모식" style="background:#FEF3C7;color:#1F2937;padding:20px;font-size:18px;line-height:1.6"><p style="max-width:1120px;margin:0 auto;color:#1F2937"><b>빈소를 줄여도 추모는 남기세요.</b> 한 시간 추모식 순서표와 알림 글을 만들어 드립니다. <a href="https://www.gipax.kr/ending/#memorial" style="display:inline-block;padding:9px 0;color:#1F2937;font-weight:700;text-decoration:underline">작은 추모식 준비하기</a></p></aside><!--/gip-memo-link-->'
 for p in ['senior/index.html','elderguide/index.html','staffguide/index.html','in/t/condole/index.html']+[f'teum/{x}/index.html' for x in ('t1','t2','t3',*range(1,11))]:
     if not os.path.exists(R+'/'+p):print('없음',p);continue
-    s=re.sub(r'<!--gip-memo-link-->.*?<!--/gip-memo-link-->','',rd(p),flags=re.S);i=s.rfind('<footer');i=i if i>0 else s.lower().rindex('</body>');wr(p,s[:i]+B+s[i:]);print('이음',p,re.search('<title>([^<]*)',s)[1][:40])
+    s=re.sub(r'<!--gip-memo-link-->.*?<!--/gip-memo-link-->','',rd(p),flags=re.S);i=s.rfind('<footer');i=i if i>0 else [m.start() for m in re.finditer('</body>',s,re.I)][-1];wr(p,s[:i]+B+s[i:]);print('이음',p,re.search('<title>([^<]*)',s)[1][:40])
 # 상을 당한 가족이 보는 화면에서는 본부장 모집 알림창을 띄우지 않는다 (2026-12-30 대표 승인)
 s=rd('ending/index.html');k='<script src="https://baroapp.kr/shared/gip-shared.js'
 if '__gipBr=1' not in s:assert k in s;wr('ending/index.html',s.replace(k,'<script>window.__gipBr=1</script>'+k,1))

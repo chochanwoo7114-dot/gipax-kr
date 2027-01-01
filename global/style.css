@@ -78,3 +78,4 @@ footer{background:var(--ink);color:#fff;padding-block:28px;font-size:15px}footer
 .un a{color:inherit}
 /* 상품 줄의 그림: 창 너비가 바뀌어도 작은 그림으로 둔다 (2027-01-01) */
 @media(min-width:561px){.nl .pr>img[data-gip-art]{width:112px!important;margin:0!important;border-radius:5px!important}.nl .pr>img[data-gip-art]+*{margin-right:auto}}
+@media(max-width:820px){.hero.v .hg:not(.hx)>div{display:flex;flex-direction:column}.hero.v .hg:not(.hx) h1{order:-1;margin-bottom:18px}.hero.v .hg:not(.hx) .hv video{aspect-ratio:4/3}}
