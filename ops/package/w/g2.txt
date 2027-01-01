@@ -1,0 +1,176 @@
+@CITY
+시청 민원 한곳|번호, 담당, 기한을 받고 돌아갑니다|One desk at city hall|People leave with a number, a name and a date|
+주민 앱과 홈페이지|버리는 날, 고장 신고, 서류를 한 화면에 둡니다|City app and website|Collection days, fault reports and forms on one screen|
+시장 현장 지시판|현장에서 시킨 일이 됐는지 봅니다|Mayor's field orders|See if what was ordered on site was done|
+읍면동 보고 모으기|사무소마다 보내던 표를 하나로 합칩니다|Reports from district offices|One table in place of many|W
+회의와 결정 공개|정한 것과 까닭을 쉬운 말로 냅니다|Meetings and decisions|What was decided and why, in plain words|
+주민 의견 묻기|휴대폰과 종이로 함께 받습니다|Ask the residents|By phone and on paper|Y
+여러 말 주민 안내|이웃의 말로 같은 안내를 냅니다|Notices in neighbours' languages|The same notice in the languages people speak|L
+시 예산 그림|어디에 얼마를 쓰는지 한 장으로 봅니다|City budget in a picture|One page shows where money goes|F
+자매 도시 교류 장부|약속과 오간 일을 잊지 않습니다|Sister city record|Promises and visits are not forgotten|T
+인수인계 책|담당자가 바뀌어도 일이 끊기지 않습니다|Handover book|Work goes on when staff change|
+@CITY-CI
+불만 접수와 답|같은 말을 두 번 하지 않게 합니다|Complaints and answers|Nobody has to say it twice|
+방문 예약|땡볕에서 기다리지 않고 집에서 기다립니다|Visit booking|People wait at home and not in the sun|d
+증명서 준비물 안내|오기 전에 가져올 것을 압니다|What to bring|People know before they come|W
+전화 민원 기록|받은 사람이 바뀌어도 이야기가 이어집니다|Phone call record|The story continues even if another person answers|
+글을 읽기 어려운 분 창구|그림과 소리로 안내합니다|Desk for people who cannot read|Guidance in pictures and sound|LY
+순번과 창구 배치|몰리는 시간에 창구를 더 엽니다|Queue and counters|More counters open at busy hours|
+이동 민원 차량|먼 마을에 가는 날과 일을 알립니다|Mobile office van|Villages hear the day and the services|W
+묻고 답하기 봇|되풀이되는 물음에 확인한 답만 드립니다|Question bot|Only checked answers to common questions|X
+외국인 주민 창구|첫 달에 할 일을 여러 말로 드립니다|Desk for foreign residents|First month tasks in several languages|LP
+만족도 한 줄|끝난 뒤 한 줄을 받아 달마다 고칩니다|One line feedback|One line after each visit, one fix each month|
+@CITY-TA
+지방세 고지와 납부 기록|낸 사람과 안 낸 사람을 바로 압니다|Local tax bills and payments|See at once who has paid|
+건물과 땅 목록|빠진 건물을 현장 사진으로 더합니다|Property list|Missing buildings are added with a photo|Y
+시장 자리 사용료|걷은 돈마다 영수증을 줍니다|Market stall fees|A receipt for every payment|A
+밀린 세금 나눠 내기|약속한 날을 알리고 지킨 것을 적습니다|Instalments for late tax|Reminders and a record of kept promises|
+숙박세와 관광 요금|숙소마다 낼 돈을 셈해 알립니다|Hotel and visitor fees|Each lodging sees what it owes|T
+간판과 광고 허가|허가 난 간판과 끝나는 날을 봅니다|Sign permits|Approved signs and end dates|
+세금 물음 창구|낼 까닭과 셈을 쉬운 말로 풉니다|Tax question desk|Why and how much, in plain words|
+현장 징수원 기록|걷은 곳, 시간, 돈을 그 자리에서 남깁니다|Field collector record|Place, time and amount recorded on the spot|W
+이의 신청 처리|받은 날과 답할 날을 지킵니다|Tax appeals|The day received and the day to answer|
+세금 쓴 곳 알리기|낸 세금으로 고친 길을 보여 줍니다|What your tax paid for|Show the road it repaired|
+@CITY-WE
+생활 지원 신청|묻고 답하며 받을 것을 찾습니다|Support applications|Questions that lead to the right support|
+위기 가정 살피기|물, 전기가 끊긴 집을 먼저 봅니다|Homes in trouble|Homes cut off from water or power come first|
+어르신 안부 순서|누가 언제 들렀는지 남깁니다|Visits to older people|Who visited and when|K
+아이 돌봄 자리|빈자리와 기다리는 순서를 봅니다|Childcare places|Free places and the waiting list|Y
+장애인 이동 도움|차를 부르는 시간과 길을 맞춥니다|Transport for disabled people|Rides matched by time and route|
+자원봉사 나누기|할 수 있는 시간과 필요한 곳을 잇습니다|Volunteers|Free hours matched with places in need|
+먹거리 나눔|받을 집과 남은 양을 맞춥니다|Food sharing|Homes and stock match|fd
+이주민 첫걸음|집, 학교, 병원을 차례로 안내합니다|New arrivals|Home, school and clinic in order|RL
+여성과 아이 쉼터 연결|이름을 가리고 빈 곳을 찾습니다|Shelter referral|Names hidden, free places found|
+복지 돈 쓴 기록|기준과 지급을 맞춰 봅니다|Welfare spending check|Rules and payments compared|
+@CITY-HE
+접종 날 알림|다음 날을 가족에게 알립니다|Vaccination days|Families hear the next date|Y
+보건소 재고|약과 장갑이 떨어지기 전에 압니다|Health office stock|Know before medicine and gloves run out|W
+모기와 물웅덩이 신고|사진으로 받고 치운 날을 남깁니다|Mosquito reports|A photo in and a date of cleaning|fd
+식당 위생 점검|점검표와 고친 사진을 모읍니다|Restaurant hygiene checks|Checklist and a photo of the fix|T
+방문 간호 순서|급한 집부터 길을 짭니다|Home nursing order|Urgent homes first|K
+엄마와 아기 교실|오는 날과 빠진 사람을 봅니다|Mother and baby class|Who comes and who is missing|Y
+마실 물 검사|검사한 날과 결과를 알립니다|Drinking water tests|Date and result for everyone|f
+더위 쉼터|열린 곳과 시간을 알립니다|Cooling centres|Places and hours|d
+마음 돌봄 연결|기다리는 시간 없이 담당을 정합니다|Counselling referral|A person is assigned without delay|
+동물 물림 신고|백신이 있는 곳으로 바로 잇습니다|Animal bite reports|Sent at once to a clinic with vaccine|A
+@CITY-BU
+건축 허가 접수|빠진 도면을 내기 전에 압니다|Building permit intake|Missing drawings are found before filing|
+공사장 점검|날, 사진, 고친 것을 남깁니다|Site inspection|Date, photo and repair|q
+위험한 건물 목록|금 간 집부터 봅니다|Unsafe building list|Cracked homes first|q
+무허가 건물 정리|살 곳을 함께 찾으며 순서를 정합니다|Informal housing plan|An order that also finds homes|Y
+땅 쓰임 찾기|무엇을 지을 수 있는지 먼저 봅니다|Land use lookup|See what may be built|
+문화재와 옛 거리|고칠 때 지킬 것을 알려 줍니다|Historic streets|Rules for repair made clear|T
+공원과 놀이터 고침|고장 신고와 고친 날을 적습니다|Parks and playgrounds|Fault and repair dates|
+빈집 살피기|주인, 위험, 쓸 길을 한 장에 둡니다|Empty homes|Owner, danger and possible use|K
+주소와 길 이름|새로 생긴 골목에 이름을 붙입니다|Street names|New lanes get names|WA
+바닷가와 강가 건축|물이 드는 곳을 먼저 보여 줍니다|Building near water|Flood areas are shown first|fc
+@CITY-RO
+도로 구멍 신고|사진과 자리로 받고 고친 사진을 드립니다|Pothole reports|A photo in and a photo back|fs
+가로등 고장|번호만 적으면 자리를 압니다|Street lights|The number on the pole gives the place|
+주차 자리와 요금|빈자리와 받은 돈을 맞춥니다|Parking|Free spaces and money collected|T
+마을버스 시간표|늦는 까닭과 바뀐 시간을 알립니다|Local bus times|Delays and changes announced|
+오토바이와 택시 등록|번호, 기사, 점검 날을 봅니다|Motorbike and taxi register|Plate, driver and check date|Y
+학교 앞 안전|위험한 길과 시간을 아이들과 찾습니다|Safe way to school|Children help find the danger|
+신호등과 표지 점검|안 보이는 표지를 지도에 찍습니다|Signals and signs|Hidden signs on a map|
+축제날 길 안내|막는 길과 도는 길을 미리 냅니다|Festival traffic|Closed roads and detours in advance|T
+눈 치우기 순서|병원과 학교 길부터 치웁니다|Snow clearing|Hospitals and schools first|s
+화물차 다니는 길|무거운 차가 갈 길을 정합니다|Truck routes|Where heavy trucks may go|PM
+@CITY-EN
+버리는 날 알림|골목마다 요일을 알립니다|Collection days|The right day for each lane|
+수거차 길 줄이기|기름값이 덜 드는 길을 짭니다|Truck routes for waste|Less fuel, same streets|
+큰 쓰레기 신청|사진과 번호로 받습니다|Large waste|Photo and number|
+몰래 버린 곳|자주 버리는 자리를 찾아 바꿉니다|Illegal dumping|Find the spot and change it|
+재활용 모은 양|동네마다 견주어 보여 줍니다|Recycling totals|Compare neighbourhoods|
+공중화장실 점검|청소한 시간과 고장을 적습니다|Public toilets|Cleaning times and faults|T
+시장 쓰레기|문 닫는 시간에 맞춰 걷습니다|Market waste|Collected when stalls close|A
+하천 청소|막힌 배수로를 비 오기 전에 치웁니다|Canal cleaning|Blocked drains cleared before the rain|f
+소음과 냄새 신고|시간과 자리로 까닭을 찾습니다|Noise and smell|Time and place point to the cause|G
+환경 교실|학교와 마을에서 나누는 법을 배웁니다|Sorting lessons|Schools and villages learn together|Y
+@CITY-WA
+물 안 나옴 신고|끊긴 곳과 고칠 시간을 알립니다|No water reports|Where and until when|d
+계량기 읽기|종이 대신 사진으로 읽습니다|Meter reading|A photo in place of paper|
+새는 곳 찾기|밤에 많이 쓰는 구역부터 봅니다|Leak finding|Look first where night use is high|d
+물값 고지와 영수증|셈을 쉬운 말로 보여 줍니다|Water bills|The sum explained simply|
+펌프 점검 날|멈추기 전에 살핍니다|Pump maintenance|Before it stops|W
+급수차 순서|물 없는 마을에 가는 차례를 알립니다|Water truck turns|Villages know when it comes|dW
+막힌 하수구|비 오기 전에 자주 막히는 곳을 팝니다|Blocked sewers|Frequent spots cleared before rain|f
+수질 기록|날마다 잰 값을 그림으로 봅니다|Water quality log|Daily readings in a chart|
+새 연결 신청|신청부터 물 나오는 날까지 보여 줍니다|New connections|From request to first water|Y
+얼어 터짐 대비|추운 날 전에 할 일을 알립니다|Frozen pipes|What to do before the cold|s
+@CITY-SA
+비상 연락망|바뀐 번호를 달마다 확인합니다|Emergency contacts|Numbers checked every month|
+홍수 대피 길|물이 드는 길과 안전한 길을 봅니다|Flood escape routes|Wet roads and safe roads|f
+태풍 전날 점검|간판, 배, 배수로를 차례로 봅니다|Day before the storm|Signs, boats and drains in order|c
+지진 행동 안내|학교와 시장에서 쓰는 그림 안내입니다|Earthquake guide|Picture guides for schools and markets|q
+산불 마을 지킴이|순찰과 물통을 챙깁니다|Village fire watch|Patrols and water tanks|w
+혼자 대피 못 하는 분|데리러 갈 사람을 미리 정합니다|People who need help to leave|Who will fetch whom|K
+시장과 극장 화재 점검|막힌 비상구를 사진으로 찾습니다|Fire checks|Blocked exits found with a photo|Y
+피해 사진 모으기|지원 신청에 쓸 기록을 만듭니다|Damage photos|A record for support claims|fcq
+자원봉사 비상 부름|가까운 사람부터 부릅니다|Emergency volunteers|The nearest first|
+화산과 산사태 알림|위험한 비탈 아래 집에 먼저 알립니다|Volcano and landslide alerts|Homes under the slope hear first|vf
+@CITY-EC
+가게 허가 길잡이|열 때까지 할 일을 차례로 보여 줍니다|Opening a shop|Each step until the door opens|Y
+전통 시장 안내|파는 것과 여는 날을 알립니다|Market guide|What is sold and when|A
+지역 특산물 팔기|이야기와 사진, 주문 글을 만듭니다|Local products|Story, photo and order form|AB
+관광객 안내|볼 곳과 먹을 곳을 여러 말로 냅니다|Visitor guide|Sights and food in several languages|T
+청년 일자리|동네 회사와 잇습니다|Youth jobs|Linked with firms nearby|Y
+작은 회사 지원 찾기|받을 수 있는 것만 보여 줍니다|Support for firms|Only what fits|
+농기계 함께 쓰기|빌리는 순서와 고장을 적습니다|Shared farm machines|Turns and repairs|A
+공장 유치 자료|땅, 전기, 물, 사람을 한 장으로 냅니다|Attracting factories|Land, power, water and people on one page|GE
+축제와 행사 셈|온 사람과 쓴 돈을 돌아봅니다|Festival accounts|Visitors and spending reviewed|T
+귀국 근로자 돕기|돌아온 사람의 기술을 일과 잇습니다|Returning workers|Their skills matched with work|R
+@PUB
+고객 불만과 정전 신고|끊긴 곳과 고칠 시간을 바로 알립니다|Outage and complaint desk|Where and until when|cfs
+검침과 고지|현장 사진으로 틀린 고지를 줄입니다|Meter reading and bills|Photos cut wrong bills|
+현장 작업 지시|누가 어디로 가는지 한 판에 봅니다|Field work orders|Who goes where on one board|W
+설비 점검 날|멈추기 전에 살핍니다|Equipment checks|Before it stops|
+예비 부품 수|없어서 멈추는 일을 막습니다|Spare parts|No stop for a missing part|MO
+협력 회사 안전|들어오기 전에 교육과 서류를 봅니다|Contractor safety|Training and papers before entry|OMG
+입찰과 계약 기록|고른 까닭까지 남깁니다|Tender and contract record|With the reason for the choice|
+주민 설명회|의견과 답을 공개합니다|Community meetings|Comments and answers in public|M
+항만과 역 줄 줄이기|몰리는 시간을 나눕니다|Shorter queues at ports and stations|Busy hours spread out|PT
+경영 숫자 한 장|이사회가 읽는 표를 달마다 냅니다|One page for the board|Key numbers every month|
+@SME
+견적과 주문|보낸 견적과 받은 답을 한 표로 봅니다|Quotes and orders|Sent quotes and replies in one table|
+한국 회사와 거래|견적과 계약 글을 두 나라 말로 씁니다|Trading with Korea|Quotes and contracts in two languages|P
+재고와 떨어지는 날|언제 주문할지 알려 줍니다|Stock and reorder day|Know when to order|
+받을 돈 챙기기|늦는 거래처에 보낼 글을 드립니다|Money owed to you|A letter for late payers|
+직원 첫 주 교육|날마다 배울 것을 그림으로 둡니다|First week for new staff|Daily lessons in pictures|YG
+작업일지와 불량|종이를 휴대폰 표로 바꿉니다|Work log and defects|Paper becomes a phone form|GE
+수출 첫 서류|물건 하나로 끝까지 연습합니다|First export papers|One product, start to finish|PA
+손님 물음 답하기|확인한 답만 드리는 봇입니다|Answering customers|A bot with checked answers only|TX
+온라인 가게 시작|사진, 글, 포장까지 차례로 합니다|Starting online sales|Photo, text and packing in order|X
+정전과 재난 대비|멈춘 날에도 파는 법을 적어 둡니다|When power or roads fail|A plan to keep selling|cfd
+@UNIV
+학사 안내 한곳|날짜와 서류를 한 화면에서 봅니다|One page for students|Dates and forms on one screen|
+입학 물음 창구|여러 말로 온 물음에 답합니다|Admission questions|Answers in several languages|L
+등록금 나눠 내기|약속한 날과 낸 돈을 봅니다|Tuition instalments|Dates and payments|Y
+기숙사 자리와 고장|빈 방과 고친 날을 적습니다|Dormitory rooms and repairs|Free rooms and repair dates|
+AI 바르게 쓰기 수업|과목마다 어디까지 써도 되는지 정합니다|Using AI honestly|Each course decides what is allowed|X
+취업과 현장 실습|회사와 학생을 잇고 결과를 봅니다|Jobs and internships|Firms, students and results|GE
+연구비 장부|쓴 곳과 남은 돈을 맞춥니다|Research money|Spending and balance|
+실험실 안전|약품, 장비, 점검 날을 봅니다|Laboratory safety|Chemicals, devices and check dates|q
+한국 대학과 교류|학점과 일정을 두 나라 말로 맞춥니다|Exchange with Korean universities|Credits and dates in two languages|
+졸업생 이어 주기|어디서 무엇을 하는지 묻고 모읍니다|Alumni network|Where they are and what they do|R
+@ASSN
+회원 명부와 회비|낸 회비와 드린 것을 함께 봅니다|Members and fees|What was paid and what was given|
+회원사 물음 100|자주 묻는 것에 답하는 책을 만듭니다|A hundred member questions|A book of answers|
+소식지|회원 이야기를 철마다 냅니다|Newsletter|Member stories each season|
+공동 구매|모아서 견적을 받습니다|Joint buying|Ask for quotes together|A
+회원사 교육|듣고 쓴 것을 기록합니다|Member training|What was learned and used|G
+전시회 함께 나가기|부스, 자료, 상담 기록을 나눕니다|Trade fairs together|Booth, material and meeting notes|PT
+정책 의견 모으기|회원의 말을 숫자로 냅니다|Policy input|Members' voices in numbers|F
+한국 협회와 잇기|회사 소개와 만남을 준비합니다|Links with Korean associations|Profiles and meetings prepared|
+분쟁 도움|사례와 글을 모아 둡니다|Help in disputes|Cases and letters on file|
+총회와 회의록|정한 일과 다음 할 일을 남깁니다|Meetings and minutes|Decisions and next steps|
+@IND
+병원과 의원 접수|예약, 준비물, 기다리는 시간을 줄입니다|Clinics and hospitals|Booking, preparation and shorter waits|
+건설 현장 기록|사진, 추가 지시, 안전 점검을 잇습니다|Construction sites|Photos, extra orders and safety checks|q
+건축 자재 공장|자르는 그림과 납기를 셈합니다|Building material plants|Cutting plans and delivery dates|G
+봉제와 섬유 공장|작업량, 불량, 납기를 날마다 봅니다|Garment and textile plants|Output, defects and delivery each day|G
+전자와 자동차 부품|불량 조짐과 공급망 자료를 갖춥니다|Electronics and auto parts|Early defect signs and supply chain records|E
+광산과 석유 현장|점검, 교대, 안전 교육을 남깁니다|Mining and oil sites|Checks, shifts and safety training|MO
+호텔과 여행|네 나라 말 안내와 후기 답글을 드립니다|Hotels and travel|Guides in four languages and review replies|T
+농장과 식품 공장|이력, 온도, 수출 서류를 잇습니다|Farms and food plants|Trace, temperature and export papers|AB
+항구와 물류 창고|기다리는 차와 빈자리를 맞춥니다|Ports and warehouses|Waiting trucks and free docks|P
+은행과 소액 금융 창구|안내, 예약, 불만을 정리합니다|Bank and microfinance branches|Guidance, booking and complaints|N
