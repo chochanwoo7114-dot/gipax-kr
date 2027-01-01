@@ -187,3 +187,6 @@ gipax.kr 에서는 배송하는 상품(종이책, 하드커버, 선물 상자)�
 ## 관공서 프로그램 열 가지 Gov Kit (2027-01-01 대표 지시)
 개발도상국의 작은 관공서용 `/govkit/` 은 `ops/govkit/`(글과 칸 data.js, 움직임 app.js, 화면 build.py)에서 고친다. 순서: `node ops/govkit/test.js` → `python3 ops/govkit/build.py` → `top100/apply.py --only /govkit/`. 한국 정부나 코이카와 제휴했다고 쓰지 않고, 컴퓨터 한 대에서 쓰는 시험판이라고 늘 밝힌다. 나라를 낮춰 부르는 말을 쓰지 않는다. 여러 곳이 함께 쓰는 판은 그 나라의 법과 담당자와 함께 정한 뒤에 만든다.
 큰날 해외 안내는 54개 언어와 나라 100곳이고 나머지 44개 말은 `ops/bigday/world55.txt` 에서 고친다.
+
+## 끝내 드림 열 가지와 처지로 고르는 한 벌 (2027-01-01 대표 승인)
+손님 자료로 완성해 드리는 고가 상품 열 가지(`/pro/ready/`, 코드 RDY-)는 `ops/ready10/data.py` 한 곳에서 고치고 `python3 ops/ready10/build.py` 를 돌린다. 세 건이 팔린 일부터 다음 업종을 연다. 근로계약서, 내용증명, 세금 신고는 넣지 않는다. 스무 사람의 한 벌 100(`/bigday/who/`, 코드 WHO-)은 `ops/bigday/who.txt` 에서 고친다. 둘 다 고친 뒤 `ops/ladder/build.py` 부터 상품 순서대로 돌리고 `ops/bank/build.py` 묶음을 접수기에 새 버전으로 올린다. `ops/bank/build.py` 를 돌리기 전에 matgimai-com 저장소를 최신으로 받는다.
