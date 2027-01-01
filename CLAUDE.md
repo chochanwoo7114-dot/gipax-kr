@@ -164,6 +164,9 @@ FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSAD
 열쇠 DL_MASTER 와 BANK_KEY 는 접수기의 스크립트 속성에만 둔다. 계좌번호는 `Order.gs` 의 ACCOUNT 와 `pay/index.html` 두 곳뿐이다. 만들어 둔 파일이 없는 상품은 입금을 먼저 받지 않고 주문 요청을 받는다. 저작권 문구는 정해진 그대로 쓴다.
 홍보 글: 1만 원 미만 상품은 '런칭 기념 무료'라고 쓴다. 끝나는 날은 대표가 정하기 전까지 적지 않고, 거짓 재촉을 하지 않는다. 내려받는 상품은 접수기에 DL_MASTER 가 들어간 뒤(`_act:'ready'` 의 file 이 true)에만 지금 살 수 있다고 쓴다. 송출함의 src 는 '런칭 기념 무료'.
 
+휴대폰 입금 알림으로 자동 확인: 대표 메일의 '[휴대폰 잇기]' 단추 → `/pay/owner/phone/`. 열쇠 BANK_KEY 는 서버가 스스로 만들고, 휴대폰(MacroDroid)은 `접수기 주소?k=열쇠` 로 알림 글을 그대로 보낸다. 입금자명과 금액이 모두 같은 주문 하나일 때만 보내고, 금액만 같으면 대표께 메일로 묻는다.
+카드(페이앱, 2027-01-01 미리 붙여 둠): 접수기 스크립트 속성 PAYAPP_ID, PAYAPP_KEY(연동 KEY), PAYAPP_VALUE(연동 VALUE) 셋이 들어가면 `/pay/get/` 에 카드 단추가 켜진다. 통보는 Railway rate-live 의 `/payapp`(`ops/rate/fn.ts`)이 접수기로 넘긴다. 카드로 받는 것은 `pay/products.js` online 묶음의 내려받는 파일이고 한 주문 50만 원 미만이다(build.py 의 CARD). 심사받은 상품과 다른 것을 나중에 넣지 않는다. Order.gs 를 고친 뒤 test.mjs, web.py 를 돌리고 접수기에 새 버전으로 올린다.
+
 ## 판매자와 운영자는 국회일보사 (2027-01-01 대표 승인)
 모든 홈의 판매자, 운영자, 약관의 회사, 개인정보 책임자는 '국회일보사, 대표 조찬우, 사업자등록번호 868-15-02223, 서울 강남구 강남대로92길 31, 6층 6107호'다. 영문은 Assembly Daily News, CEO Cho Chan Woo. 지팍스(GIPAX)는 브랜드 이름으로만 쓴다. 고치는 곳은 `ops/seller/apply.py` 한 곳이고, 화면을 새로 만든 뒤 돌리며 `--check` 가 0이어야 한다(날마다 top100.yml 도 돌린다). 결제 화면의 판매자는 `pay/products.js` 의 seller.
 국회일보사의 통신판매업 신고번호는 아직 받지 못해 적지 않는다. 받으면 `pay/products.js` 의 mailOrderNo 와 apply.py 의 MAILNO 에 적는다. 앞 판매자의 신고번호, 소프트웨어사업자 신고, 메일 주소는 쓰지 않는다.

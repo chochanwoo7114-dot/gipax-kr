@@ -1,4 +1,5 @@
-/* 금융상품한눈에 실시간 중계. 받은 정보를 저장하지 않고 그때그때 불러와 넘긴다. 인증키는 FINLIFE_KEY 비밀 변수에만 있다. */
+/* 길 둘: /r 금융상품한눈에, /payapp 카드 결제 통보.
+   금융상품한눈에 실시간 중계. 받은 정보를 저장하지 않고 그때그때 불러와 넘긴다. 인증키는 FINLIFE_KEY 비밀 변수에만 있다. */
 const API = 'https://finlife.fss.or.kr/finlifeapi/';
 const GRP: Record<string, string> = { B: '020000', C: '030200', S: '030300', I: '050000' };
 const SVC: Record<string, string> = { d: 'depositProductsSearch', s: 'savingProductsSearch', h: 'mortgageLoanProductsSearch', j: 'rentHouseLoanProductsSearch', c: 'creditLoanProductsSearch', b: 'busiLoanProductsSearch', co: 'companySearch' };
@@ -65,6 +66,20 @@ function shape(k: string, d: { base: any[]; opt: any[] }) {
   }
   return out;
 }
+/* 페이앱 결제 통보를 구글 접수기로 넘긴다. 접수기는 답을 다른 주소로 돌려 보내는데 페이앱은 바로 200 SUCCESS 를 받아야 해서 여기를 거친다.
+   진짜 통보인지는 접수기가 연동 KEY 와 VALUE 로 가린다. 여기에는 열쇠도 기록도 두지 않는다. */
+const DESK = Bun.env.DESK_URL || 'https://script.google.com/macros/s/AKfycbxnUP6X57M3JTer8jl56So7u6NucBsU-rota2gJB8LC4-Cr-9x_79cWO_TGRRC6S2Kstg/exec';
+async function payapp(q: Request) {
+  const say = (t: string, s: number) => new Response(t, { status: s, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
+  try {
+    const b = await q.text(); if (!b || b.length > 20000) return say('FAIL', 400);
+    const f = new URLSearchParams(b), d: Record<string, string> = { _act: 'card' };
+    for (const k of ['userid', 'linkkey', 'linkval', 'price', 'pay_state', 'mul_no', 'var1']) d[k] = (f.get(k) || '').slice(0, 200);
+    if (!d.linkval || !/^B\d{6}-[0-9A-F]{8}$/.test(d.var1)) return say('FAIL', 400);
+    const r = await fetch(DESK, { method: 'POST', headers: { 'content-type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d), signal: AbortSignal.timeout(25000) });
+    return (await r.json())?.success === true ? say('SUCCESS', 200) : say('FAIL', 500);
+  } catch { return say('FAIL', 502); }
+}
 const now = () => new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 16).replace('T', ' ');
 
 Bun.serve({
@@ -73,10 +88,11 @@ Bun.serve({
     const u = new URL(q.url), o = q.headers.get('origin') || '', H: Record<string, string> = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', vary: 'Origin' };
     const send = (b: any, s = 200) => new Response(JSON.stringify(b), { status: s, headers: H });
     if (SITES.includes(o)) H['access-control-allow-origin'] = o;
-    if (q.method !== 'GET') return send({ e: 'method' }, 405);
     const ip = (q.headers.get('x-real-ip') || q.headers.get('x-forwarded-for') || '').split(',')[0].trim(), t = Date.now(), a = (seen.get(ip) || []).filter(x => t - x < 60000);
     if (a.length >= 60) return send({ e: 'slow' }, 429);
     a.push(t); if (seen.size > 5000) seen.clear(); seen.set(ip, a);
+    if (u.pathname === '/payapp' && q.method === 'POST') return payapp(q);
+    if (q.method !== 'GET') return send({ e: 'method' }, 405);
     if (u.pathname === '/ok') return send({ key: !!KEY });
     if (u.pathname !== '/r') return send({ e: 'none' }, 404);
     if (!SITES.includes(o)) return send({ e: 'site' }, 403);
