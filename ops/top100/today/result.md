@@ -1,6 +1,6 @@
 # 세계 수준 품질 100 결과
 
-2027-01-02 07:20 · 화면 6,360장 · 잰 것 527,783번 가운데 통과 527,208번(99.89%) · 모든 화면이 통과한 항목 63/100
+2027-01-02 08:09 · 화면 6,360장 · 잰 것 527,809번 가운데 통과 527,266번(99.90%) · 모든 화면이 통과한 항목 63/100
 
 | 번호 | 항목 | 통과 | 보기 |
 |---|---|---|---|
@@ -63,7 +63,7 @@
 | 57 | 가로 넘침 없음 1280 | 6,358/6,359 | https://globalinvestpartner.com/ai/ 1283 a https://chocha |
 | 58 | 못 찾는 파일 없음 | 6,360/6,360 |  |
 | 59 | 단추마다 이름 | 6,360/6,360 |  |
-| 60 | 입력 칸마다 이름 | 4,863/4,864 | https://www.gipax.kr/lifesignal/ select#sdCity.sd-sel 서울인천수원대전광주대구부산 |
+| 60 | 입력 칸마다 이름 | 4,871/4,872 | https://www.gipax.kr/lifesignal/ select#sdCity.sd-sel 서울인천수원대전광주대구부산 |
 | 61 | 안전한 주소만 | 6,360/6,360 |  |
 | 62 | 열쇠가 드러나지 않음 | 6,360/6,360 |  |
 | 63 | 위험한 코드 없음 | 6,358/6,359 | https://www.gipax.kr/pay/shop/ |
@@ -79,17 +79,17 @@
 | 73 | 버그 신고 자리 | 4,701/4,709 | https://www.gipax.kr/pay/fail.html |
 | 74 | 법과 돈 이야기에는 기준을 적음 | 423/425 | https://www.gipax.kr/bigday/who/dementia/ |
 | 75 | 글자가 또렷함 | 6,357/6,360 | https://www.gipax.kr/creator.html a 경력 책방 3.19 |
-| 76 | 누르는 곳 24픽셀 이상 | 5,395/5,396 | https://www.gipax.kr/kwave/ button 🔊 23x26 / button 🌐 23x26 / button 🔊 23x26 |
-| 77 | 큰 단추 40픽셀 이상 | 5,108/5,114 | https://bojo24.co.kr/debt/ button ✕ 32x32 / button ✕ 32x32 / button ✕ 32x32 |
-| 78 | 휴대폰 입력 글자 16픽셀 | 4,863/4,864 | https://chochanwoo7114-dot.github.io/stockdojo/ input#stop  14px / input#qty  14px |
+| 76 | 누르는 곳 24픽셀 이상 | 5,399/5,400 | https://www.gipax.kr/kwave/ button 🔊 23x26 / button 🌐 23x26 / button 🔊 23x26 |
+| 77 | 큰 단추 40픽셀 이상 | 5,114/5,120 | https://bojo24.co.kr/debt/ button ✕ 32x32 / button ✕ 32x32 / button ✕ 32x32 |
+| 78 | 휴대폰 입력 글자 16픽셀 | 4,871/4,872 | https://chochanwoo7114-dot.github.io/stockdojo/ input#stop  14px / input#qty  14px |
 | 79 | 본문 글자 14픽셀 이상 | 6,359/6,360 | https://baroapp.kr/pets/ p.j-src 출처: 세계경제포럼(WEF 12.0 |
 | 80 | 줄 간격 1.4 이상 | 6,360/6,360 |  |
-| 81 | 화면이 밀리지 않음 | 6,256/6,360 | https://www.gipax.kr/agentbuild.html 0.26 0.25 BODY. 0>24 / 0.01 BUTTON.csd-fab 745>680 |
-| 82 | 1.5초 안에 뜸 | 6,353/6,360 | https://www.gipax.kr/agentbuild.html 1.9초 |
+| 81 | 화면이 밀리지 않음 | 6,258/6,360 | https://www.gipax.kr/agentbuild.html 0.26 0.25 BODY. 0>24 / 0.01 BUTTON.csd-fab 745>680 |
+| 82 | 1.5초 안에 뜸 | 6,350/6,360 | https://www.gipax.kr/agentops-legacy.html 1.5초 |
 | 83 | 화면 부품 3,000개 이하 | 6,330/6,360 | https://www.gipax.kr/agentbuild.html 5840 |
-| 84 | 우리 파일 합계 2MB 이하 | 6,238/6,360 | https://www.gipax.kr/agentbuild.html 2442KB |
+| 84 | 우리 파일 합계 2MB 이하 | 6,250/6,360 | https://www.gipax.kr/agentbuild.html 2458KB |
 | 85 | 첫 화면에 할 일이 있음 | 6,351/6,360 | https://www.gipax.kr/pay/owner/ 첫 화면에 없음 |
-| 86 | 큰 제목이 첫 화면에 있음 | 6,346/6,360 | https://www.gipax.kr/agentbuild.html 1383 |
+| 86 | 큰 제목이 첫 화면에 있음 | 6,348/6,360 | https://www.gipax.kr/agentbuild.html 1383 |
 | 87 | 단추를 눌러도 오류 없음 | 2,905/2,905 |  |
 | 88 | 같은 이름표가 두 번 없음 | 6,360/6,360 |  |
 | 89 | 열자마자 창이 뜨지 않음 | 6,360/6,360 |  |
@@ -99,7 +99,7 @@
 | 93 | 다시 열어도 오류 없음 | 6,359/6,359 |  |
 | 94 | 스크립트가 꺼져도 제목이 보임 | 6,360/6,360 |  |
 | 95 | 글자를 1.25배로 키워도 넘치지 않음 | 6,357/6,360 | https://baroapp.kr/apps/govdocs/ 395 table 준비서류어디서사업자등록증명/thead 준비서류어디서 |
-| 96 | 인쇄해도 본문이 나옴 | 6,159/6,360 | https://www.gipax.kr/pay/owner/ 51 |
+| 96 | 인쇄해도 본문이 나옴 | 6,178/6,360 | https://www.gipax.kr/pay/owner/ 51 |
 | 97 | 붙박이 칸이 화면을 가리지 않음 | 6,360/6,360 |  |
 | 98 | 깨진 그림 없음 | 6,360/6,360 |  |
 | 99 | 키보드 순서를 바꾸지 않음 | 6,360/6,360 |  |
