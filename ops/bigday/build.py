@@ -67,3 +67,6 @@ if '--img' in sys.argv:
             g=b.new_page(viewport=dict(width=1200,height=630));g.set_content(f'<style>body{{margin:0;background:{h["c"][0]};color:#fff;font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;padding:70px 80px;word-break:keep-all}}h1{{font-size:78px;line-height:1.25;margin:0;height:400px;max-width:1040px}}div{{display:flex;align-items:center;gap:22px;font-size:40px;font-weight:700}}svg{{width:92px}}</style><h1>{t}</h1><div>{mark(h)}{h["n"]}</div>');g.screenshot(path=f'{d}og.png');g.close()
         b.close()
 print('홈',len(H),'묶음',len(P),'잇는 앱',ap,'값',min(p[2] for p in P),max(p[2] for p in P))
+# 이야기와 '이런 분은 사지 마세요', 해외 안내 (2027-01-01)
+import subprocess
+for x in ('care.py','world.py'):subprocess.run(['python3',os.path.dirname(os.path.abspath(__file__))+'/'+x],check=True)
