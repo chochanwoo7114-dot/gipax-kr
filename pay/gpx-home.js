@@ -6,6 +6,8 @@
          RLF-H101-P02 낱개 · RLF-H101-P12 한 묶음. 가격은 모두 부가세 포함, 이용 기간은 1년(분야 구독만 한 달) */
 (function (W) {
   var ON = false, KEY = 'gpx_pass_v1';
+  // 2027-01-01 대표 지시: 1만 원 미만은 런칭 기념 무료(LAUNCH), 1만 원 이상은 계좌이체(BANK). 끄려면 false 로 바꾼다
+  var LAUNCH = true, BANK = true, FREEMAX = 10000, FT = '런칭 기념 무료';
   var SC = ['이별과 상속', '법원과 관청 혼자 하기', '몸이 불편할 때', '외국인과 동포', '농촌·어촌·산촌', '현장과 플랫폼에서 일하기', '모임과 단체 꾸리기', '탈것과 길', '집과 건물 다툼', '온라인과 AI 시대'];
   var FREE = [7, 35, 91, 99]; // 누구나 무료인 주제: 팔지 않음
   var TT = { 2: ['AI 질문 10가지', 1000], 3: ['실행 계획표', 3000], 4: ['서류 준비함', 1000], 5: ['상담 질문지', 2000], 6: ['통화·상담 기록장', 2000], 7: ['보내는 글 3가지', 5000], 8: ['비용 비교표', 5000], 9: ['맡은 일 나누기표', 3000], 10: ['기한 달력', 3000], 11: ['한 장 정리본', 10000] };
@@ -84,17 +86,21 @@
   function parse(t) { var c = /^(GPX-CART-[0-9a-f]{24}-[a-z0-9]{10,})~([^\s~]{5,200})~([A-Z0-9,-]{3,900})$/.exec(String(t).trim()); if (c) { var I = c[3].split(','), P = I.filter(item); return P.length ? { o: c[1], k: c[2], items: I, id: P[0], until: '' } : null; } var m = /^(GPX-[A-Z0-9-]+-[a-z0-9]{10,})~(\S{5,200})$/.exec(String(t).trim()); return m && item(pid({ o: m[1] })) ? { o: m[1], k: m[2], until: '' } : null; }
   function today() { return new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10); }
   // 열림 여부: {until} 열림 · {wait} 입금 전이거나 한 달 넘게 확인하지 않아 다시 확인할 것 · null 없음
+  function one(r, h, p) { return r === 'a' ? 'APP-' + p4(h) : r === 'm' ? 'SME-P' + p3(h) : r === 'u' ? 'UNIV-P' + p3(h) : r === 'k' ? '' : p ? r ? 'RLF-H' + p3(h) + '-P' + p2(p) : 'TEUM-H' + p4(h) + '-P' + p2(p) : ''; }
+  function free(id) { var n = LAUNCH ? price(id) : 0; return n > 0 && n < FREEMAX; }
   function find(r, h, p) {
+    if (LAUNCH && free(one(r, h, p))) return { until: '9999-12-31', free: 1 };
     var t = today(), w = null, b = null;
     list().forEach(function (x) { if (!covers(pid(x), r, h, p)) return; if (x.until && x.until < t) return; if (!x.until || !(Date.now() - (x.at || 0) < 30 * 864e5)) w = w || { wait: 1 }; else if (!b || x.until > b.until) b = { until: x.until }; });
     return b || w;
   }
-  W.GPXHOME = { on: ON, item: item, price: price, until: until, covers: covers, list: list, pid: pid, keep: keep, drop: drop, code: code, parse: parse, find: find, today: today, p2: p2, p3: p3, p4: p4 };
+  W.GPXHOME = { on: ON || BANK, bank: BANK && !ON, free: free, freeText: FT, item: item, price: price, until: until, covers: covers, list: list, pid: pid, keep: keep, drop: drop, code: code, parse: parse, find: find, today: today, p2: p2, p3: p3, p4: p4 };
   // 작은 홈에 넣는 구매 상자
   W.GPXHOME.box = function (id, f, back) {
     var x = item(id); if (!x) return ''; var w = x.price.toLocaleString('ko-KR') + '원', q = '/pay/pass/?b=' + encodeURIComponent(back), s = 'style="display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:8px;background:#0b5560;color:#fff;font-weight:700;text-decoration:none"';
-    if (!ON) return '<p>결제 준비 중입니다. 결제가 열리면 여기서 살 수 있습니다. 부가세를 더하면 ' + w + '이고 ' + x.term + ' 동안 씁니다.</p>';
+if (free(id)) return '<p><b><s>' + w + '</s></b> <b style="color:#b3261e">' + FT + '</b></p><p>가입과 결제 없이 지금 바로 씁니다.</p>';
+    if (!ON && !BANK) return '<p>결제 준비 중입니다. 결제가 열리면 여기서 살 수 있습니다. 부가세를 더하면 ' + w + '이고 ' + x.term + ' 동안 씁니다.</p>';
     if (f && f.until) return '<p><b>' + f.until + '까지 쓸 수 있습니다.</b></p>';
-    return (f ? '<p>산 이용권을 한 번 확인해 주세요. <a href="' + q + '">이용권 확인하기</a></p>' : '') + '<p><a ' + s + ' href="/pay/#' + id + '">' + w + '에 사기</a></p><p>부가세를 포함한 값이고 ' + x.term + ' 동안 씁니다. 자동으로 다시 결제되지 않습니다. <a href="' + q + '">이용권 코드가 있어요</a></p>';
+    return (f ? '<p>산 이용권을 한 번 확인해 주세요. <a href="' + q + '">이용권 확인하기</a></p>' : '') + '<p><a ' + s + ' href="' + (ON ? '/pay/#' : '/pay/bank/#') + id + '">' + w + (ON ? '에 사기' : ' 계좌이체로 사기') + '</a></p><p>부가세를 포함한 값이고 ' + x.term + ' 동안 씁니다. 자동으로 다시 결제되지 않습니다. <a href="' + q + '">이용권 코드가 있어요</a></p>';
   };
 })(typeof window === 'undefined' ? globalThis : window);

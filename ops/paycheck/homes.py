@@ -36,7 +36,7 @@ def work(k,n):
         if f.endswith('/pay/products.js'):b=re.sub(rb"clientKey: '[^']*'",b"clientKey: 'mock'",b,count=1);b=re.sub(rb"confirmUrl: '[^']*'",b"confirmUrl: 'https://pay-mock.gipax.kr/'",b,count=1)
         if f.endswith('/pay/release.js'):b=('window.GIPAX_OK='+json.dumps(dict(ok=SALE,trial=[],**{'pass':True}))+';').encode()
         if f.endswith('/pay/cart-ok.js'):b=b'window.GIPAX_CART={"ok":true};'
-        if f.endswith('/pay/gpx-home.js'):b=b.replace(b'var ON = false',b'var ON = true',1)
+        if f.endswith('/pay/gpx-home.js'):b=b.replace(b'var ON = false',b'var ON = true',1).replace(b'var LAUNCH = true, BANK = true',b'var LAUNCH = false, BANK = false',1)  # 카드 결제 길만 시험한다. 계좌이체와 런칭 무료는 ops/bank/web.py
         o.fulfill(body=b,content_type=(mimetypes.guess_type(f)[0] or 'text/html')+('; charset=utf-8' if f.endswith(('.html','.js','.css','.json','.svg')) else ''),headers={'Access-Control-Allow-Origin':'*'})
     DONE="()=>/완료되었|않|끊|대기|없/.test(document.getElementById('h').textContent)"
     def success(g,q):

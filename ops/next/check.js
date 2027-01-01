@@ -17,7 +17,7 @@ for(let h=1;h<=1000;h++){const x=fs.readFileSync(R+'teum/'+h+'/index.html','utf8
  for(let g=2;g<17;g++){const m=x.match(new RegExp('data-gp="'+g+'"[^>]*>.*?<em>(.*?)</em>')),v=m?+m[1].replace(/\D/g,''):0,id=g<12?a+'-P'+H.p2(g):g==12?'TEUM-T'+t+'-P':g==13?a+'-A':g==14?'TEUM-T'+t+'-K120':'TEUM-S'+sc+(g==15?'-Y':'-M');
   if(!m&&g>14)continue;if(H.price(id)!==(m&&m[1].includes('부가세 포함')?v:Math.round(v*1.1)))say(id+' 가격 다름');if(v&&(g<12||g==13))n++}}
 for(const i of (G.groups.find(g=>g.id=='teum')||{items:[]}).items)if(H.price(i.id)!==i.price)say(i.id+' 가격표와 다름');
-if(H.on&&!(G.clientKey&&G.confirmUrl))say('결제 키나 승인 서버 주소가 없는데 gpx-home.js 가 켜져 있음');
+if(H.on&&!H.bank&&!(G.clientKey&&G.confirmUrl))say('결제 키나 승인 서버 주소가 없는데 gpx-home.js 가 켜져 있음');
 console.log(`작은 홈 상품 ${n}개 가격 확인`);
 // 1,000원~5,000원 상품 500개: 목록과 결제 값, 고객 화면(/coin/)
 const LO=JSON.parse(fs.readFileSync(R+'ops/low500/list.json','utf8')),cn=fs.readFileSync(R+'coin/index.html','utf8'),lc={};

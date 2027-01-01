@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""계좌이체 주문을 화면에서 끝까지 눌러 본다: python3 ops/bank/web.py [그림폴더]. 서버는 ops/bank/server.txt 를 가짜 구글 환경에서 돌린 mock.mjs. 돈과 메일은 움직이지 않는다."""
+import json,mimetypes,os,subprocess,sys,urllib.request
+H=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(H));os.chdir(R);sys.path.insert(0,R+'/ops/top100')
+from q100 import loc
+from playwright.sync_api import sync_playwright
+OUT=sys.argv[1] if len(sys.argv)>1 else '';srv=subprocess.Popen(['node',H+'/mock.mjs'],stdout=subprocess.PIPE);srv.stdout.readline();n=bad=0
+def ok(t,v,w=''):
+    global n,bad;n+=1
+    if not v:bad+=1;print('틀림:',t,w)
+def s(o):
+    r=o.request;u=r.url
+    if u.startswith(('data:','blob:')):return o.fallback()
+    if 'script.google.com' in u:
+        return o.fulfill(body=urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8941/',data=r.post_data_buffer)).read(),content_type='application/json',headers={'Access-Control-Allow-Origin':'*'})
+    f=loc(u.split('#')[0])
+    if not f:return o.abort()
+    o.fulfill(body=open(f,'rb').read(),content_type=(mimetypes.guess_type(f)[0] or 'text/html')+('; charset=utf-8' if f.endswith(('.html','.js','.css','.json','.svg')) else ''),headers={'Access-Control-Allow-Origin':'*'})
+ctl=lambda p:urllib.request.urlopen('http://127.0.0.1:8941/'+p).read().decode()
+G='https://www.gipax.kr'
+with sync_playwright() as pw:
+    b=pw.chromium.launch()
+    for W,Hh in((1280,900),(390,844)):
+        x=b.new_context(viewport=dict(width=W,height=Hh),locale='ko-KR',service_workers='block',accept_downloads=True);x.route('**/*',s);g=x.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)[:160]))
+        shot=lambda k:OUT and g.screenshot(path=f'{OUT}/{k}-{W}.png')
+        wide=lambda t:ok(f'{W} {t} 넘치지 않음',g.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),g.evaluate('document.documentElement.scrollWidth'))
+        g.goto(G+'/pay/#INSA-KIT');g.wait_for_timeout(1500);g.evaluate('()=>GIPAX_PAY.groups.forEach(x=>window.GPXLADDER&&GPXLADDER.open(x.id,1))');g.wait_for_timeout(600);z=g.evaluate("()=>({n:document.querySelectorAll('#groups .card').length,b:document.querySelectorAll('#groups .gpx-bk').length,r:document.querySelectorAll('#groups .gpx-rt').length,f:document.querySelectorAll('#groups .gpx-fr').length})");ok('결제 센터 카드마다 단추와 저작권',z['n']>100 and z['b']==z['n']==z['r'],z);wide('결제 센터');shot('pay')
+        g.goto(G+'/pay/#LAW-LIFE');g.wait_for_timeout(1200);ok('상담 묶음에도 무료 표시',g.locator('.consult .gpx-fr').count()>=1);shot('law')
+        g.goto(G+'/pay/bank/#INSA-KIT,LAW-LIFE,KIT-D01');g.wait_for_timeout(500);ok('합계',g.inner_text('#T')=='44,000원',g.inner_text('#T'));shot('order');wide('주문')
+        g.click('#b');ok('이름 검사','이름' in g.inner_text('#m'));g.fill('#n','홍길동');g.fill('#e','t%d@example.com'%W);g.click('#b');ok('동의 검사','동의' in g.inner_text('#m'));g.check('#a');g.click('#b');g.wait_for_selector('#d:not([hidden])');t=g.inner_text('#A');ok('계좌 안내',all(k in t for k in('44,000원','농협','국회일보사','홍길동')),t);shot('done');wide('주문 완료')
+        u=g.evaluate("document.getElementById('g').getAttribute('href')");no=u.split('#')[1].split('.')[0];g.goto(G+u);g.wait_for_timeout(700);ok('입금 전 안내','기다리고' in g.inner_text('#h'));shot('wait');ow=ctl('owner?'+no);h=x.new_page();h.goto(G+'/pay/owner/#'+ow);h.wait_for_timeout(600);ok('대표 화면은 보기만 하면 처리하지 않음','들어왔나요' in h.inner_text('#h'));OUT and h.screenshot(path=f'{OUT}/owner-{W}.png');h.click('#y');h.wait_for_timeout(600);ok('대표 단추로 처리','처리했습니다' in h.inner_text('#h'));h.close();g.click('#re');g.wait_for_timeout(700);ok('입금 뒤 열림','확인했습니다' in g.inner_text('#h'));ok('내려받기 단추',g.locator('#L button').count()==2,g.locator('#L button').count());shot('get');wide('받기')
+        ok('이용권이 담김',g.evaluate("GPXHOME.find('k',1)&&!GPXHOME.find('k',2)"));g.goto(G+'/aikit/account/' if os.path.isdir('aikit/account') else G+'/aikit/');g.wait_for_timeout(600)
+        g.goto(G+'/pay/bank/#LAW-LIFE');g.wait_for_timeout(400);ok('무료 화면','무료로 받기' in g.inner_text('#b'));g.fill('#n','김');g.fill('#e','f%d@example.com'%W);g.check('#a');shot('free');g.click('#b');g.wait_for_timeout(1200);ok('무료는 바로 받기 화면','/pay/get/' in g.url and g.locator('#L button').count()==1,g.url)
+        g.goto(G+'/global/cart/?add=INSA-KIT,SAFE-RISK');g.wait_for_timeout(1800);ok('장바구니에서 계좌이체','INSA-KIT' in (g.evaluate("(document.querySelector('.gpx-bk')||{}).href||''")),g.evaluate("(document.querySelector('.gpx-bk')||{}).href"));shot('cart');wide('장바구니')
+        for k,p in(('coin','/coin/'),('in','/in/'),('app','/in/car/'),('univ','/univ/up-star/'),('sme','/sme/price/'),('total','/total/'),('teum','/teum/27/'),('relief','/relief/h-17/'),('insa','/insa/'),('home','/'),('200','/200/')):
+            g.goto(G+p);g.wait_for_timeout(2200);z=g.evaluate("()=>[document.querySelectorAll('.gpx-fr').length+(document.querySelector('#gpx-app strong')?1:0),!!document.getElementById('gpx-rt')]");print(W,k,z);wide(k)
+            e=g.locator('.gpx-fr,#gpx-app').first
+            if e.count():
+                try:e.scroll_into_view_if_needed(timeout=2000)
+                except Exception:pass
+            g.wait_for_timeout(200);shot(k)
+        ok('화면 오류 없음',not er,er[:4]);x.close()
+srv.kill();print(f'화면 시험 {n}가지, 틀림 {bad}');sys.exit(bad>0)

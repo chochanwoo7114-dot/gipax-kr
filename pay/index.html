@@ -98,7 +98,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div class="hero">
     <h1>지팍스가 판매하는 상품을<br>한곳에서 결제합니다</h1>
     <p>지팍스(GIPAX)가 직접 판매하는 상품입니다. 아래 가격은 각 홈페이지에 게시된 가격과 같고, 모두 부가세가 포함된 금액입니다.</p>
-    <div class="pills"><span>신용·체크카드</span><span>계좌이체</span><span>가상계좌</span><span>회원가입 없이 구매</span></div>
+    <div class="pills"><span>계좌이체</span><span>1만 원 미만 런칭 기념 무료</span><span>회원가입 없이 구매</span></div>
   </div>
   <div id="perk" style="background:#FFF8E7;border:1px solid #F5D28A;border-radius:14px;padding:14px 18px;margin:0 0 14px;font-size:15px"><b>구매 혜택</b> · 1만 원 이상 상품은 <a href="/member/">무료 서식 쿠폰</a>을 1장부터 100장까지 드립니다. 모든 홈에 무료 상품 1개와 1만 원 상품 1개가 있습니다. 결제하면 다음에 <b>내려받는 다른 상품</b>을 살 때 쓰는 <b>40% 할인 쿠폰</b>을 드립니다. <a href="/coin/">1,000원~5,000원 상품 500가지</a>는 값을 낮춘 대신 이 할인 쿠폰이 붙지 않습니다. (90일 · 1회 사용. 사람이 맞춰 드리는 상품·상담·대행에는 쓰지 못합니다)<ul id="perk2" hidden style="margin:10px 0 0;padding-left:20px"><li><b>낸 값 빼주기</b>: 1만 원 안팎 맞춤 상품을 사면 그 값을 30일 안에 30,000원 이상 다른 상품에서 빼 드립니다. 그 상품 값의 30%까지입니다. 먼저 산 상품을 환불하면 쓸 수 없습니다.</li><li id="perkF" hidden><b>첫 구매 3,000원</b>: 회원이 처음 사는 10,000원 이상 상품에 씁니다. 가입하고 14일 안에 한 번입니다.</li><li><b>단체 쿠폰 10%</b>: 조합, 협회, 회사에 드린 코드로 파일과 이용권에 씁니다.</li><li>한 번 결제할 때 쿠폰은 하나만 씁니다. 장바구니로 여러 개를 살 때는 쓰지 못합니다.</li></ul></div>
   <div id="cpbox" hidden style="background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:14px 18px;margin:0 0 14px"><b>내 쿠폰</b> <span style="font-size:13.5px;color:#475569">(이 브라우저에 저장된 쿠폰)</span><ul id="cpL" style="margin:8px 0 0;padding-left:20px"></ul></div>
@@ -110,10 +110,10 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
     <div class="box" id="deliver">
       <h2 class="gip-vh">지팍스가 판매하는 상품을 한곳에서 결제합니다 안내</h2><h3>구매 안내</h3>
       <ol>
-        <li>상품의 「구매하기」를 누르고 이름·이메일을 적습니다.</li>
-        <li>결제 수단을 고르고 결제합니다(전자결제 대행사 결제창).</li>
-        <li>결제가 끝나면 결제 완료 화면에서 상품 파일 묶음(문서·엑셀·따라 하기 프로그램, 상품마다 내용이 다릅니다)을 바로 내려받습니다. 상품은 적어 주신 이메일로도 보내 드립니다. 서식은 내려받기 링크로 제공합니다.</li>
-        <li>결제 내역은 결제 완료 화면과 카드사 문자로 확인할 수 있습니다.</li>
+        <li>1만 원 미만 상품은 런칭 기념 무료입니다. 「무료로 받기」를 누르고 이메일을 적으면 받는 길을 바로 보내 드립니다.</li>
+        <li>1만 원 이상 상품은 「계좌이체로 사기」를 누르고 이름과 이메일을 적습니다. 계좌번호와 입금자명을 이메일로 바로 보내 드립니다.</li>
+        <li>입금 계좌: 농협 302-1934-6681-91, 예금주 국회일보사</li>
+        <li>입금을 확인하면 상품 파일 묶음(문서, 엑셀, 따라 하기 프로그램. 상품마다 내용이 다릅니다)을 내려받는 길을 이메일로 보내 드립니다. 이용권은 누른 기기에서 바로 열립니다.</li>
       </ol>
     </div>
     <div class="box" id="refund">
@@ -133,6 +133,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   <div id="terms">
     <details class="terms"><summary>이용약관 (요약)</summary><div>
       <p>1. 이 결제 센터는 지팍스(GIPAX)가 운영하며, 지팍스가 직접 판매하는 상품의 판매자로서 결제·환불·고객 응대를 책임집니다.</p>
+      <p>계좌이체로 사거나 무료로 받은 상품의 판매자는 국회일보사(대표 조찬우, 사업자등록번호 868-15-02223, 서울 강남구 강남대로92길 31, 6층 6107호)이며, 국회일보사가 결제, 환불, 고객 응대를 책임집니다.</p>
       <p>2. 판매 상품은 디지털 상품(표준 서식 파일, 교육 자료, 이용권)이며, 실물 배송은 없습니다.</p>
       <p>3. 서식은 표준 양식이며 개별 사건에 대한 법률 판단·자문·대리를 제공하지 않습니다. 중요한 문서는 전문가 확인을 권합니다.</p>
       <p>4. 결제 금액은 상품에 표시된 가격과 같습니다.</p>
@@ -148,6 +149,7 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   </div>
 </main>
 
+<p class="wrap" style="margin-top:24px;font-size:14px;color:#334155">계좌이체로 사거나 무료로 받은 상품의 판매자는 국회일보사(대표 조찬우, 사업자등록번호 868-15-02223, 서울 강남구 강남대로92길 31, 6층 6107호)이며, 국회일보사가 결제, 환불, 고객 응대를 책임집니다. 고객센터 02-783-3114</p>
 <footer><div class="wrap" id="biz"></div></footer>
 
 <dialog id="dlg"><form class="dlg" method="dialog" id="orderForm" novalidate>
@@ -174,8 +176,8 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 <script src="products.js?v=1229u"></script>
 <script src="https://baroapp.kr/shared/gip-art.js?v=1"></script>
 <script src="release.js"></script>
-<script src="gpx-applist.js?v=1231c"></script><script src="gpx-home.js?v=1231c"></script>
-<script src="gpx-dl.js"></script>
+<script src="gpx-applist.js?v=1231c"></script><script src="gpx-home.js?v=0101a"></script>
+<script src="gpx-dl.js?v=0101a"></script>
 <script src="coupon-rule.js?v=1"></script>
 <script src="gpx-coupon.js?v=1229a"></script>
 <script src="gpx-member.js"></script>
@@ -324,6 +326,6 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
   };
 })();
 </script>
-<script>/* 손님이 어느 홈에서 왔는지 결제 끝까지 들고 간다(주소만) */try{var gf=new URL(document.referrer);if(gf.pathname.indexOf('/pay/')!==0&&/(gipax|baroapp|matgimai|intelcore|globalinvestpartner|bizauto|policyfund|bojo24|newsengineai|kidsmoneyai|gipguard)\./.test(gf.hostname))sessionStorage.setItem('gpx_from',gf.hostname.replace('www.','')+gf.pathname)}catch(e){}</script><script src="gpx-ladder.js?v=1"></script><script src="gpx-plus.js?v=1"></script><p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">개인정보처리방침</a></p>
+<script>/* 손님이 어느 홈에서 왔는지 결제 끝까지 들고 간다(주소만) */try{var gf=new URL(document.referrer);if(gf.pathname.indexOf('/pay/')!==0&&/(gipax|baroapp|matgimai|intelcore|globalinvestpartner|bizauto|policyfund|bojo24|newsengineai|kidsmoneyai|gipguard)\./.test(gf.hostname))sessionStorage.setItem('gpx_from',gf.hostname.replace('www.','')+gf.pathname)}catch(e){}</script><script src="gpx-ladder.js?v=1"></script><script src="gpx-plus.js?v=1"></script><script src="launch.js?v=1"></script><p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">개인정보처리방침</a></p>
 </body>
 </html>

@@ -2,7 +2,7 @@
 1 table.json(주소 → 번호, 값, 까닭) 2 pay/gpx-home.js 의 앱 값 줄 3 pay/gpx-applist.js(이름과 주소) 4 global/all-apps.json 다섯째 칸(값) 5 앱 화면: 값 줄, 검색이 읽는 값, '무료' 글 6 앱을 모은 화면: 값 표시와 '무료' 글"""
 import json,re,os,glob,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import rules
-A=rules.A;R=rules.R;U=rules.U;IDF=A+'/ids.json';V='1231d'
+A=rules.A;R=rules.R;U=rules.U;IDF=A+'/ids.json';V='0101a'
 rd=lambda p:open(p,encoding='utf8').read()
 def wr(p,s):
     if not os.path.exists(p) or rd(p)!=s:open(p,'w',encoding='utf8').write(s);return 1

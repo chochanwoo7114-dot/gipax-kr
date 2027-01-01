@@ -157,3 +157,8 @@ FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSAD
 화면에 보이는 브랜드 이름은 '지팍스 오르빗(GIPAX ORBIT)' 이고 GIPAX TOTAL 도 이 이름으로 바꿨다(주소 /total/ 은 그대로). 이름은 `python3 ops/orbit/apply.py [저장소 폴더]`, 로고는 `ops/orbit/ci.py`(결과 brand/orbit/, 옛 로고 자리에도 함께 넣음) 한 곳에서 고친다. 화면을 새로 만든 뒤 apply.py 를 돌리고 `--check` 가 0이어야 한다(날마다 top100.yml 도 돌린다).
 사업자 정보, 약관, 계약, 결제 화면 pay/, 토스 신청에는 등록된 상호 '지팍스(GIPAX)'만 쓴다. GIPAX PRO, AI, DUB, MUSIC, 500 HOME 과 홈마다의 로고는 바꾸지 않는다. 위성이나 우주 관제처럼 하지 않는 일은 CI 소개에 적지 않는다. 32픽셀 아래에서는 mark-small, badge 를 쓴다.
 상표 주의: '오르빗'은 교육(41류)에 남의 등록상표가 있고 'orbit'은 소프트웨어(9류)에 먼저 낸 출원이 있다. 'ORBIT'이나 '오르빗'만 떼어 쓰지 않고, 등록상표라는 표시(R)를 붙이지 않는다. 되돌릴 때는 `apply.py --undo` 뒤 로고와 ops/total 을 243d92c0 에서 꺼낸다.
+
+## 계좌이체 판매와 런칭 기념 무료 (2027-01-01 대표 지시)
+부가세를 더한 값이 1만 원 미만이면 '런칭 기념 무료', 1만 원 이상은 국회일보사 계좌이체로 판다. 스위치는 `pay/gpx-home.js` 의 LAUNCH, BANK. 모든 홈의 표시(값 밑 무료, 저작권 한 줄, 계좌이체 단추)는 `pay/launch.js` 한 곳이고 `baroapp-kr/shared/gip-bug.js` 가 부른다. 주문 `/pay/bank/#코드,코드`, 받기 `/pay/get/`, 대표의 입금 확인 `/pay/owner/`.
+서버는 구글 접수기다: `ops/bank/Order.gs` + `matgimai-com/ops/intake/Code.gs` 를 `python3 ops/bank/build.py` 가 `server.txt` 로 묶는다. 상품이나 값을 바꾸면 다시 만들고 `node ops/bank/test.mjs`, `python3 ops/bank/web.py` 가 틀림 0일 때 접수기에 붙여 넣고 같은 배포에 새 버전으로 올린다(주소가 바뀌지 않게 '배포 관리 → 수정 → 새 버전').
+열쇠 DL_MASTER 와 BANK_KEY 는 접수기의 스크립트 속성에만 둔다. 계좌번호는 `Order.gs` 의 ACCOUNT 와 `pay/index.html` 두 곳뿐이다. 만들어 둔 파일이 없는 상품은 입금을 먼저 받지 않고 주문 요청을 받는다. 저작권 문구는 정해진 그대로 쓴다.
