@@ -192,3 +192,6 @@ gipax.kr 에서는 배송하는 상품(종이책, 하드커버, 선물 상자)�
 
 ## 끝내 드림 열 가지와 처지로 고르는 한 벌 (2027-01-01 대표 승인)
 손님 자료로 완성해 드리는 고가 상품 열 가지(`/pro/ready/`, 코드 RDY-)는 `ops/ready10/data.py` 한 곳에서 고치고 `python3 ops/ready10/build.py` 를 돌린다. 세 건이 팔린 일부터 다음 업종을 연다. 근로계약서, 내용증명, 세금 신고는 넣지 않는다. 스무 사람의 한 벌 100(`/bigday/who/`, 코드 WHO-)은 `ops/bigday/who.txt` 에서 고친다. 둘 다 고친 뒤 `ops/ladder/build.py` 부터 상품 순서대로 돌리고 `ops/bank/build.py` 묶음을 접수기에 새 버전으로 올린다. `ops/bank/build.py` 를 돌리기 전에 matgimai-com 저장소를 최신으로 받는다.
+
+## 패키지관 (2027-01-01 대표 지시)
+쓰는 곳(중소기업, 정부, 자치단체, 대학교, 협회, 업종 열넷, 100개국)과 여섯 값(500만, 1,000만, 2,000만, 3,000만, 5,000만, 1억 원, 공급가)으로 묶은 120가지는 `/package/`(국내용, 해외용)와 `/package/en/` 이고 `ops/package/data.py` 한 곳에서 고친다. 순서: `python3 ops/package/check.py`(틀림 0) → `build.py` → `link.py` → `top100/apply.py --only package/` → `ops/pricing/check.py`. 새 상품을 만들지 않고 이미 값이 적힌 것만 묶는다. 묶음 값은 따로 산 합보다 싸야 한다. 카드로 받지 않고 견적서와 계약서로 받는다. 부품 값을 바꾸면 check.py 가 멈추므로 여기도 고친다. 병원 묶음에는 진단, 치료, 의료광고를 넣지 않는다.
