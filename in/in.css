@@ -10,3 +10,6 @@ label{display:block;font-weight:700;margin-bottom:5px}input,select,textarea{widt
 .ck{display:grid;grid-template-columns:30px minmax(0,1fr);gap:11px;align-items:center;min-height:46px;font-weight:500;margin:0;cursor:pointer}.ck input{width:26px;height:26px;min-height:0;accent-color:var(--c);margin:0}#msg{min-height:1.6em;font-weight:700}
 footer{background:var(--i);color:#e6eaf3;padding:26px 0 90px;font-size:.88rem}footer a{display:inline-flex;align-items:center;min-height:32px}@media print{header,footer,.np{display:none!important}}
 .vh{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;opacity:0;overflow:hidden;padding:0;border:0}.vh:focus-visible+*,label:has(+.vh:focus-visible){outline:3px solid var(--y);box-shadow:0 0 0 6px var(--i)}[disabled]{cursor:not-allowed}
+
+/* 자료가 채워지는 동안 아래 내용이 밀려 보이지 않게, 제목만 먼저 보이고 나머지는 자리를 잡은 뒤 보인다(프로그램이 멈춰도 0.3초 뒤에는 보임) */
+@keyframes in-wait{from,to{visibility:hidden}}@media screen{main h1~*,main>*+*{animation:in-wait .3s}}

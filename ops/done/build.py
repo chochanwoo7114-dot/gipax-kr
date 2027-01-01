@@ -77,7 +77,7 @@ ld='<script type="application/ld+json">'+json.dumps({'@context':'https://schema.
 page('','마침표 DONE CLASS: 부서별 AI 실무 영상 강의 168강','회사, 자치단체, 협회에 파는 AI 실무 영상 강의입니다. 부서와 업종별 168강을 슬라이드, 동영상, 고품질 동영상 세 등급으로 고르세요. 세 강은 무료로 끝까지 볼 수 있습니다.',b,js,ld)
 # 강사
 SB=''.join(f'<tr><th>{a}</th><td>{c}</td><td>{e}</td><td>{f}</td><td>{h}</td></tr>' for a,c,e,f,h in dd.SUB)
-t=f'''<div class="hero"><h1>직접 해 본 사람이<br>가르칩니다</h1><p>마침표 DONE CLASS에서 가르칠 강사를 찾습니다. 학력과 나이는 보지 않습니다. 그 일을 오래 해 봤는지, AI로 실제 서류를 끝내 봤는지를 봅니다.</p></div>
+t=f'''<div class="hero"><h1>직접 해 본 사람이<br>가르칩니다</h1><p>마침표 DONE CLASS에서 가르칠 강사를 찾습니다. 학력과 나이는 보지 않습니다. 그 일을 오래 해 봤는지, AI로 실제 서류를 끝내 봤는지를 봅니다.</p><a class="b" style="margin-top:18px" href="#apply">강사 신청하기</a></div>
 <section style="margin-top:54px"><h2>모든 강사에게 필요한 것</h2><ul class="st"><li><h3>실무 3년</h3><p>가르칠 과목의 일을 회사나 기관에서 직접 한 기간입니다. 업종 실무 과목은 5년이고, AI 기초 과목은 기간 대신 일을 줄인 기록을 봅니다.</p></li><li><h3>AI로 끝낸 일 두 가지</h3><p>전에 걸린 시간과 지금 걸린 시간, 고친 실수까지 말할 수 있어야 합니다.</p></li><li><h3>자료를 지키는 습관</h3><p>수강생의 회사 서류를 걷거나 사진 찍지 않습니다. 이름과 번호를 가리고 실습합니다.</p></li><li><h3>모른다고 말하기</h3><p>AI의 답이 맞는지 모를 때 확인하는 방법을 보여 줍니다. 효과와 매출을 약속하지 않습니다.</p></li></ul></section>
 <section><h2>과목 10가지와 조건</h2><p>여러 과목에 지원하셔도 됩니다. 과목마다 따로 봅니다.</p><div class="tw" tabindex="0" role="region" aria-label="과목과 조건"><table style="min-width:980px"><thead><tr><th style="width:130px">과목</th><th>가르치는 것</th><th>꼭 있어야 하는 것</th><th>있으면 좋은 것</th><th>수업에서 하지 않는 말</th></tr></thead><tbody>{SB}</tbody></table></div></section>
 <section><h2>강사 등급</h2><div class="tw" tabindex="0" role="region" aria-label="강사 등급"><table class="pt"><thead><tr><th>등급</th><th>하는 일</th><th>조건</th></tr></thead><tbody>{''.join(f'<tr><th>{a}</th><td>{c}</td><td>{e}</td></tr>' for a,c,e in dd.LV)}</tbody></table></div></section>
