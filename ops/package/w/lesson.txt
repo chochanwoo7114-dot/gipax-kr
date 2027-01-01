@@ -1,0 +1,30 @@
+# 갈래 코드|한국어 이름|영어 이름|한국에서 배운 것|영어|공식 주소
+GOV|정부 공통|Whole of government|정부24에서는 여러 기관의 민원을 한곳에서 찾고 신청합니다. 국민은 어느 부처 일인지 몰라도 됩니다.|Government24 lets people find and apply for services from many agencies in one place. They do not need to know which ministry is in charge.|https://www.gov.kr
+GOV-IN|내무와 행정|Interior and administration|주민등록등본 같은 증명서를 온라인과 무인 발급기에서 뗍니다. 창구에 오는 사람이 줄어듭니다.|Residents print certificates online or at self service kiosks, so fewer people have to come to the counter.|https://www.gov.kr
+GOV-FI|재정과 세금|Finance and tax|홈택스에서 세금을 신고하고, 나라장터에서 공공 입찰을 공개합니다. 기록이 남는 것이 시작입니다.|Hometax handles tax filing and KONEPS publishes public tenders. It starts with leaving a record.|https://www.g2b.go.kr
+GOV-HE|보건|Health|약을 처방하고 지을 때 함께 쓰면 안 되는 약인지 전산으로 확인합니다(DUR).|When medicine is prescribed and dispensed, a computer check looks for drugs that should not be taken together (DUR).|https://www.hira.or.kr
+GOV-ED|교육|Education|학교의 출결과 학적을 나이스(NEIS) 한곳에서 다룹니다. 선생님이 같은 것을 두 번 적지 않습니다.|Attendance and school records are kept in one system, NEIS. Teachers do not write the same thing twice.|https://www.neis.go.kr
+GOV-AG|농업과 수산|Agriculture and fisheries|소와 돼지에 이력 번호를 붙여 기른 곳부터 파는 곳까지 찾아봅니다.|Cattle and pigs carry a trace number, so anyone can look up the path from farm to shop.|https://www.mtrace.go.kr
+GOV-LA|노동과 복지|Labour and welfare|복지로에서 받을 수 있는 지원을 찾고 신청하며, 고용24에서 일자리 지원을 한곳에 모았습니다.|Bokjiro helps people find and apply for support. Work24 brings job services together.|https://www.bokjiro.go.kr
+GOV-TR|국토와 교통|Land and transport|세움터에서 건축 허가를 온라인으로 신청하고 어디까지 왔는지 봅니다.|Building permits are requested online at Seumter, and the applicant can see where the file is.|https://www.eais.go.kr
+GOV-EN|환경과 물|Environment and water|에어코리아에서 전국 대기질을 실시간으로 공개합니다. 숫자를 숨기지 않으면 믿음이 생깁니다.|AirKorea publishes air quality across the country in real time. Trust grows when numbers are not hidden.|https://www.airkorea.or.kr
+GOV-TD|산업과 통상|Industry and trade|유니패스에서 수출입 신고와 통관을 전자로 처리합니다.|UNI-PASS handles import and export declarations and customs clearance electronically.|https://unipass.customs.go.kr
+GOV-JU|법무와 등기|Justice and registries|인터넷등기소에서 부동산과 법인 등기를 누구나 떼어 봅니다. 사기를 미리 막는 길입니다.|Anyone can view property and company registers online. It helps people avoid fraud before they sign.|https://www.iros.go.kr
+GOV-SA|재난과 안전|Disaster and safety|위험한 곳에 있는 사람의 휴대폰으로 긴급재난문자를 보냅니다.|Emergency alerts go to the phones of people who are in the danger area.|https://www.safekorea.go.kr
+GOV-DI|디지털과 통신|Digital and telecom|공공데이터포털에서 정부 자료를 열어 누구나 내려받고 서비스를 만듭니다.|The public data portal opens government data for anyone to download and build on.|https://www.data.go.kr
+CITY|자치단체 공통|Whole city|시청 일은 접수, 담당, 기한 셋이 남을 때 빨라집니다. 한국 시군구도 여기서 시작했습니다.|City work gets faster once three things are recorded: the request, the person in charge and the due date.|https://www.gov.kr
+CITY-CI|민원실|Civil service desk|국민신문고에서 민원을 내면 접수번호와 담당 기관, 처리 상태를 봅니다.|On e-People, a petition gets a number, an agency and a status the citizen can check.|https://www.epeople.go.kr
+CITY-TA|세무과|Local tax|위택스에서 지방세를 조회하고 냅니다. 줄을 서지 않고 영수증이 남습니다.|Local tax is checked and paid at WeTax. No queue, and a receipt remains.|https://www.wetax.go.kr
+CITY-WE|복지과|Welfare|복지로에서 여러 지원을 한꺼번에 찾습니다. 몰라서 못 받는 일을 줄입니다.|Bokjiro shows many kinds of support at once, so fewer people miss out because they did not know.|https://www.bokjiro.go.kr
+CITY-HE|보건소|Public health office|예방접종 기록을 전산으로 모아 다음에 맞을 날을 알려 줍니다.|Vaccination records are kept by computer, and families are told when the next one is due.|https://nip.kdca.go.kr
+CITY-BU|건축과 도시|Building and planning|토지이음에서 땅마다 무엇을 지을 수 있는지 먼저 봅니다.|The Toji e-eum site shows what may be built on each piece of land before anyone pays a designer.|https://www.eum.go.kr
+CITY-RO|도로와 교통|Roads and transport|안전신문고에 사진과 위치를 보내면 담당 기관이 고치고 결과를 알립니다.|People send a photo and location to the Safety e-Report. The agency repairs it and reports back.|https://www.safetyreport.go.kr
+CITY-EN|환경과 청소|Environment and cleaning|큰 쓰레기는 신고하고 번호를 붙여 내놓습니다. 차가 헛걸음하지 않습니다.|Large waste is registered and tagged before collection, so trucks do not make empty trips.|https://www.gov.kr
+CITY-WA|상하수도|Water and sewer|수돗물 검사 결과를 주민에게 공개합니다.|Tap water test results are published for residents.|https://www.waternow.go.kr
+CITY-SA|재난안전과|City safety|비와 강물 자료를 모아 대피할 때를 미리 알립니다.|Rain and river data are gathered so people can be told early when to leave.|https://www.safekorea.go.kr
+CITY-EC|지역경제와 농업|Local economy and farming|기업마당에서 중소기업 지원 사업을 한곳에 모아 알립니다.|Bizinfo gathers support programmes for small firms in one list.|https://www.bizinfo.go.kr
+PUB|공기업|Public enterprise|공공기관의 경영 숫자를 알리오에서 공개합니다.|The financial results of public institutions are published on ALIO.|https://www.alio.go.kr
+SME|중소기업|Small and medium company|기업마당에서 지원 사업을 찾고, 전자세금계산서로 거래 기록을 남깁니다.|Firms find support on Bizinfo and leave a record of sales with electronic tax invoices.|https://www.bizinfo.go.kr
+UNIV|대학교|University|대학알리미에서 학교마다 등록금과 취업 같은 숫자를 공개합니다.|Higher Education in Korea publishes tuition, employment and other figures for every university.|https://www.academyinfo.go.kr
+ASSN|협회|Association|작은 회사도 협회와 조합을 통해 교육과 정보를 함께 받습니다.|Small firms share training and information through their associations and cooperatives.|https://www.kbiz.or.kr
+IND|업종별|By industry|한국 공장은 큰 기계보다 기록부터 바꿨습니다. 작업일지, 점검표, 불량 집계가 먼저입니다.|Korean factories changed their records before their machines: work logs, checklists and defect counts came first.|https://www.smart-factory.kr
