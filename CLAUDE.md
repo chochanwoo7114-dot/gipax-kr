@@ -167,6 +167,9 @@ FORM MALL(forms), DONGNE APP(city), GIPAX PRO(pro), GIPAX AI(aimarketing), INSAD
 휴대폰 입금 알림으로 자동 확인: 대표 메일의 '[휴대폰 잇기]' 단추 → `/pay/owner/phone/`. 열쇠 BANK_KEY 는 서버가 스스로 만들고, 휴대폰(MacroDroid)은 `접수기 주소?k=열쇠` 로 알림 글을 그대로 보낸다. 입금자명과 금액이 모두 같은 주문 하나일 때만 보내고, 금액만 같으면 대표께 메일로 묻는다.
 카드(페이앱, 2027-01-01 미리 붙여 둠): 접수기 스크립트 속성 PAYAPP_ID, PAYAPP_KEY(연동 KEY), PAYAPP_VALUE(연동 VALUE) 셋이 들어가면 `/pay/get/` 에 카드 단추가 켜진다. 통보는 Railway rate-live 의 `/payapp`(`ops/rate/fn.ts`)이 접수기로 넘긴다. 카드로 받는 것은 `pay/products.js` online 묶음의 내려받는 파일이고 한 주문 50만 원 미만이다(build.py 의 CARD). 심사받은 상품과 다른 것을 나중에 넣지 않는다. Order.gs 를 고친 뒤 test.mjs, web.py 를 돌리고 접수기에 새 버전으로 올린다.
 
+해외 결제(페이팔, 2027-01-01): 스크립트 속성 PAYPAL_CLIENT(공개용 Client ID)가 들어가면 `/pay/get/` 에 달러 결제 단추가 켜진다. 비밀 키는 쓰지 않는다. 결제 통보(Webhook)는 `접수기 주소?pp=서명` 으로 오고 주소는 `_act:'paypal'` 이 대표 메일로만 보낸다. 주문번호, 통화, 금액이 모두 맞아야 연다. 달러 값은 1달러 1,300원(속성 USD_RATE 로 바꿈). 한국 페이팔 계정은 해외 구매자에게만 받을 수 있다.
+DL_MASTER 는 영문과 숫자 40자 이상일 때만 열쇠로 본다. 2027-01-01 에 열쇠 대신 'DL_MASTER' 라는 글자가 들어가 열리지 않는 파일을 팔 뻔했다. 넣은 뒤에는 시험 주문으로 파일이 실제로 풀리는지까지 본다.
+
 ## 판매자와 운영자는 국회일보사 (2027-01-01 대표 승인)
 모든 홈의 판매자, 운영자, 약관의 회사, 개인정보 책임자는 '국회일보사, 대표 조찬우, 사업자등록번호 868-15-02223, 서울 강남구 강남대로92길 31, 6층 6107호'다. 영문은 Assembly Daily News, CEO Cho Chan Woo. 지팍스(GIPAX)는 브랜드 이름으로만 쓴다. 고치는 곳은 `ops/seller/apply.py` 한 곳이고, 화면을 새로 만든 뒤 돌리며 `--check` 가 0이어야 한다(날마다 top100.yml 도 돌린다). 결제 화면의 판매자는 `pay/products.js` 의 seller.
 국회일보사의 통신판매업 신고번호는 아직 받지 못해 적지 않는다. 받으면 `pay/products.js` 의 mailOrderNo 와 apply.py 의 MAILNO 에 적는다. 앞 판매자의 신고번호, 소프트웨어사업자 신고, 메일 주소는 쓰지 않는다.
