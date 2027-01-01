@@ -15,7 +15,7 @@ jobs:
   heal:
     if: github.actor != 'github-actions[bot]' || github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 170   # 화면이 6천 장을 넘어 45분으로는 끝나지 못했다(2027-01-02)
     steps:
       - uses: actions/checkout@v4
         with: {path: site, fetch-depth: 1}
