@@ -1,2 +1,5 @@
 .al b,.al span span{display:block}[dir=rtl] dd{text-align:left}[dir=rtl] #no{padding:0 20px 0 0}[lang=th]{line-height:1.7}[lang=th] .hero h1{line-height:1.35}[dir=rtl] .hero h1{line-height:1.35}
 @media(max-width:400px){dl div{flex-wrap:wrap}}
+
+/* 말 고르는 단추가 들어와 자리가 잡힌 뒤 본문을 보인다 */
+@media screen{header:has(.lg:empty),header:has(.lg:empty)~main{visibility:hidden}}
