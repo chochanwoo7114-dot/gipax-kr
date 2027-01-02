@@ -1,0 +1,90 @@
+where|민원 어디로|WHERE TO GO|민원 창구 찾기|10|새
+once|서류 한 번만|ONCE ONLY|서류 한 번에|10|새
+notice|처분 통지서 풀이|NOTICE READER|통지서 풀이|7|새
+rate|이자체크|RATE CHECK|금리 견주기|0
+aianswer|AI 답에 우리 가게|AI ANSWER|AI 답 점검|4
+livesell|라이브 방송표|LIVE SELL|방송 순서표|1
+collect|수집품 장부|COLLECTION|수집품 기록|11
+luxdeal|명품 거래장|LUX DEAL|명품 사기 확인|11
+protein|단백질 장보기|PROTEIN SHOP|100g 값 비교|11
+handrest|손쉼|HAND REST|손으로 쉬는 법|10
+machsound|소리점검|MACHINE EAR|기계 소리 점검|3
+proofbox|현장증거함|SITE PROOF|공사 증거 묶기|3
+redline|바뀐곳|REDLINE|계약 바뀐 곳|3
+cutplan|재단표|CUT PLAN|자재 재단 그림|3
+waitline|줄셈|QUEUE PLAN|줄 줄이기|3
+spare|예비셈|SPARE PARTS|예비 부품 수|3
+driftwatch|불량조짐|DRIFT WATCH|불량 미리 보기|3
+duedate|납기판|DUE DATE|납기 지키기|3
+craftsman|솜씨이음|CRAFTSMAN|솜씨 남기기|6
+supplyrisk|끊김셈|SUPPLY RISK|거래처 끊김 셈|1
+rcon|철콘반장|REBAR CONCRETE|철근콘크리트 셈|3
+coatday|마를날|COAT DAY|칠하는 날 셈|3
+tilejoint|줄눈|TILE JOINT|타일 나누기|3
+elecwork|전기반장|ELECTRIC WORK|전기 공사 셈|3
+pipeway|물길반장|PIPE WAY|배관 셈|3
+machcut|깎는집|MACHINE CUT|가공 공장 셈|3
+weldfab|불꽃반장|WELD FAB|용접 공장 셈|3
+moldshot|찍는집|MOLD SHOT|사출 공장 셈|3
+platecoat|입히는집|PLATE COAT|도금 공장 셈|3
+bendpress|접는집|BEND PRESS|판금 공장 셈|3
+hanpan|하루한판|HANPAN|하루 게임 한 판|10
+claimask|보험금 다시 묻기|CLAIM ASK|보험 재심사 글|11
+phish60|첫한시간|FIRST 60 MIN|사기 첫 한 시간|7
+tongjang|막힌통장|LOCKED ACCOUNT|막힌 통장 풀기|0
+creditup|점수길|CREDIT UP|신용점수 길|0
+debtstop|빚숨통|DEBT STOP|빚 독촉 대응|0
+hidmoney|숨은돈|HIDDEN MONEY|잊은 돈 찾기|0
+cardfight|카드편|CARD SIDE|카드 다툼|0
+investlog|투자기록관|INVEST LOG|투자 기록|0
+eldermoney|부모님돈|ELDER MONEY|부모님 돈 지킴|0
+autopay|새는돈|AUTO PAY|자동이체 정리|0
+jangrye|장례비 지킴이|FUNERAL COST|장례비 견주기|10
+jandon|잔돈상점|COIN STORE|만 원까지 상품|8
+app1000|혁신 앱 1,000|APPS 1000|혁신 앱 천 개|10
+adfilm|광고 영상 100|AD FILM|광고 영상 제작|4
+after|만난 다음|AFTER MEET|만난 뒤 이어짐|10
+agm|주주총회 서류|AGM PAPERS|주총 서류 한 벌|7
+aifinish|AI 마무리 확인|AI FINISH|AI 결과 확인|4
+aimarketing|GIPAX AI 마케팅|AI MARKETING|AI 검색 알리기|4
+bigday|큰날|BIG DAY|큰날 할 일|10
+bill|법안데스크|BILL DESK|국회 법안 풀이|7
+briefing|계약 브리핑|BRIEFING 10|계약 브리핑|8|새
+car10|계약·인도 체크|CAR CHECK|신차 인도 점검|11
+custom|기관 맞춤 앱|CUSTOM APPS|맞춤 앱 개발|8
+dubai|두바이|DUBAI|두바이 협력|5|새
+equity|성과 나눔 설계|EQUITY PLAN|성과 나누기|6
+fdd|정보공개서 준비실|FRANCHISE FDD|가맹 공개서|7
+fix|불편으로 찾기|FIX IT|불편으로 찾기|10|새
+govkit|Gov Kit|GOV KIT|해외 관공서 앱|5
+hire-bot|채용 응대 봇|HIRE BOT|지원자 답하기|6
+invite|심부름 초대장|INVITE|도구 보내기|10
+irroom|상장사 IR 준비실|IR ROOM|기업설명회 준비|2
+laborapp|노무사 앱 10|LABOR APPS|노무사용 앱|6
+lease|상가 임대료 협상|LEASE TALK|임대료 협상|1
+marketing|지팍스가 알리는 곳|CHANNELS|알리는 곳 모음|9
+memberproof|회원사 확인창|MEMBER PROOF|회원사 확인|8
+minwon|불편 해소 창구|COMPLAINT DESK|민원 불편 해소|10|새
+money100|돈 걱정 창구 100|MONEY 100|돈 걱정 창구|0
+mureum|물음길|MUREUM|법률 상담 길|7
+napum|관공서 납품 장부|SUPPLY LEDGER|관공서 납품|1
+package|패키지관|PACKAGE HALL|예산별 패키지|8
+pro|회사용 앱 300|GIPAX PRO|회사용 앱 300|3
+quote-compare|구매 견적 비교|QUOTE COMPARE|업체 견적 비교|1
+trade|현장과 공장 도구|TRADE TOOLS|현장 공장 도구|3
+trainshort|교육 쇼츠 도우미|TRAIN SHORTS|1분 직무 교육|6
+trend|요즘 찾는 열 가지|TREND 10|요즘 찾는 것|10
+trust|믿을 수 있나요|TRUST|믿을 수 있나요|2|새
+vendorqa|거래처 심사 답변|VENDOR QA|거래처 심사|8
+voice|소통 창구 도움|STAFF VOICE|직원 말 듣기|6
+wagesplit|임금 구분지급|WAGE SPLIT|임금 나눠 주기|6
+yakjeong|약정지기|TERM KEEPER|약정 만기 확인|1
+package/world|150개국 패키지|PACKAGE 150|150개국 패키지|5|새
+app1000/hospital|병원용 앱 20세트|HOSPITAL 20|병원용 앱 세트|8|새
+govkit/field|현장 장부|FIELD BOOK|해외 현장 장부|5|새
+matgimai/do|맡김 비서|MATGIM DO|무료 AI 비서|3
+https://gipguard.kr/now/|해킹 상황판|HACK WATCH|해킹 상황판|7|새
+hanpan/life|생활 판 100|LIFE QUIZ|생활 문제 풀기|10|새
+dub-en|영문 더빙 안내|DUB ENGLISH|영문 더빙 안내|5|새
+goods|상품 안내|GOODS|상품과 값 안내|8
+ontology|온톨로지|ONTOLOGY|이어진 지도|2|새
