@@ -1,0 +1,27 @@
+name: 홈과 앱 전체 백업
+# 날마다 새벽 2시 23분(한국). 무료(공개 저장소). 백업을 다시 풀어 본 뒤에만 남긴다
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+    inputs: {full: {description: '전체 묶음으로', type: boolean, default: false}}
+  push:
+    branches: [main]
+    paths: ['ops/backup/backup.py', 'ops/backup/restore.py', '.github/workflows/backup.yml']
+permissions: {contents: write, issues: write}
+concurrency: {group: backup}
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: {GH_TOKEN: '${{ github.token }}'}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {sparse-checkout: ops/backup, fetch-depth: 1}
+      - name: 묶고, 올리고, 되살려 보기
+        run: df -h / | tail -1; python3 ops/backup/backup.py /tmp/bk ${{ inputs.full && '--full' || '' }} 2>&1 | tee /tmp/b.txt; exit ${PIPESTATUS[0]}
+      - name: 틀림이 있으면 알리기
+        if: failure()
+        run: |
+          n=$(gh issue list -R $GITHUB_REPOSITORY --state open --search "백업이 in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" -R $GITHUB_REPOSITORY --body-file /tmp/b.txt; else gh issue create -R $GITHUB_REPOSITORY --title "백업이 확인할 것을 찾았습니다" --body-file /tmp/b.txt; fi
