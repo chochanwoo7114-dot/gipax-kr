@@ -3,4 +3,5 @@
 cd "$(git rev-parse --show-toplevel)" || exit 1
 git fetch -q origin main 2>/dev/null
 python3 ops/gate/test.py >/dev/null || { echo "크로스체크 문이 고장 났습니다: python3 ops/gate/test.py"; exit 1; }
+python3 ops/learn/learn.py >/dev/null || { python3 ops/learn/learn.py; exit 1; }
 exec python3 ops/gate/gate.py
