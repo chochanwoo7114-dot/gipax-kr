@@ -7,7 +7,7 @@ function put(){
   var k=document.createElement('button');k.type='button';k.className='ln';k.id='shr';k.textContent=l;b.append(k);
   var say=function(x){if(m)m.textContent=x;k.textContent=/복사/.test(x)?'주소를 복사했습니다':l;setTimeout(function(){k.textContent=l},3000)};
   k.onclick=async function(){
-    var u=location.origin+location.pathname+'?from=share';
+    var u=location.origin+location.pathname+'?utm_source=share&utm_medium=friend';
     if(navigator.share)try{await navigator.share({title:document.title,text:t,url:u});return}catch(e){if(e.name==='AbortError')return}
     try{await navigator.clipboard.writeText(t+' '+u);say('보낼 말과 주소를 복사했습니다. 대화방에 붙여 넣으세요.')}catch(e){say('이 주소를 보내세요: '+u)}
   };
