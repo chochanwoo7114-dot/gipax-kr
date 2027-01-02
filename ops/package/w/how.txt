@@ -1,0 +1,188 @@
+# 일하는 방식 열여섯 가지. @글자 다음에 now(지금 모습), s(바뀌는 순서 네 가지), w(누가|무엇을 보나 세 가지), m(한 달 뒤 셀 것), n(기관이 준비할 것). 한국어|영어
+@D
+now|담당자를 찾아 여러 창구를 돌고, 맡긴 일이 어디까지 갔는지 물으러 다시 옵니다.|People go from counter to counter to find the right officer, then come back to ask what happened.
+s|창구, 전화, 휴대폰 어디로 와도 같은 칸에 적고 그 자리에서 번호를 드립니다.|Whether it comes by counter, phone or mobile, it goes into the same form and the person gets a number at once.
+s|내용에 맞는 담당자와 답할 날을 정해 함께 알려 드립니다.|An officer and a reply date are set and told to the person.
+s|빠진 것이 있으면 한 번에 모아 알려 드려 두 번 오지 않게 합니다.|Anything missing is asked for once, in one list, so nobody has to come twice.
+s|답을 드리면 날짜와 까닭을 남기고, 기한이 지난 일은 책임자 화면 맨 위에 올립니다.|The answer is saved with its date and reason. Late cases rise to the top of the manager's screen.
+w|맡긴 사람|The person|접수증 한 장과, 번호로 어디까지 갔는지 찾아보는 화면|A receipt, and a page to look up the case by number
+w|담당자|The officer|오늘 답할 일부터 차례로 놓인 목록|A list that starts with what must be answered today
+w|책임자|The manager|기한이 지난 일과 담당별로 밀린 수|Late cases and the backlog of each officer
+m|같은 일로 두 번 온 사람 수와, 기한 안에 답한 비율|How many people came twice for the same matter, and the share answered on time
+n|지금 쓰는 신청서, 담당 부서 목록, 법에서 정한 답할 날|Your current form, a list of departments, and the reply time set by law
+@R
+now|장부가 종이와 여러 엑셀 파일에 흩어져 있어, 지금 것이 어느 것인지 아무도 자신하지 못합니다.|The record is spread over paper and several spreadsheets, and nobody is sure which one is current.
+s|흩어진 장부를 모아 겹친 것과 빈칸을 먼저 찾습니다.|We gather the scattered records and find duplicates and gaps first.
+s|하나마다 번호를 붙이고 꼭 필요한 칸만 남깁니다.|Each entry gets one number, and only the columns you need are kept.
+s|고칠 때마다 누가 언제 무엇을 바꿨는지 저절로 남습니다.|Every change keeps the name, the date and what was changed.
+s|이름이나 번호로 바로 찾고, 달마다 한 장으로 뽑습니다.|Search by name or number, and print one summary page each month.
+w|적는 사람|The clerk|빈칸과 겹친 이름을 바로 알려 주는 입력 화면|An entry screen that warns about gaps and duplicate names
+w|찾는 사람|The reader|이름, 번호, 날짜로 찾는 화면|Search by name, number or date
+w|책임자|The manager|이번 달 늘고 준 수와 고친 기록|This month's changes and the edit history
+m|한 건을 찾는 데 걸린 시간과, 겹치거나 빈칸인 줄의 수|Time needed to find one entry, and the number of duplicate or empty rows
+n|지금 쓰는 장부의 사본(이름을 가린 것도 됩니다)과 볼 수 있는 사람의 범위|A copy of the current records (names may be hidden) and a list of who may see what
+@B
+now|문을 열기 전부터 줄을 서고, 한나절을 기다린 뒤 오늘은 안 된다는 말을 듣습니다.|People queue before opening time, wait half a day and are then told to come back tomorrow.
+s|하루에 받을 수 있는 수를 시간대로 나눕니다.|The number of people you can serve in a day is split into time slots.
+s|휴대폰, 전화, 창구 어디서나 시간을 고르고 번호를 받습니다.|People choose a time by mobile, phone or at the counter and get a number.
+s|오기 전날 가져올 것과 시간을 다시 알려 드립니다.|The day before, they are reminded of the time and what to bring.
+s|예약 없이 오신 분과 급한 분의 자리를 따로 남겨 둡니다.|Some places are kept for walk-in visitors and urgent cases.
+w|오시는 분|The visitor|고른 시간, 가져올 것, 지금 몇 번째인지|The chosen time, what to bring and the current place in line
+w|창구 직원|Counter staff|다음 분의 이름과 볼일|The next person's name and purpose
+w|책임자|The manager|몰리는 시간과 비는 시간|Busy hours and empty hours
+m|기다린 시간의 가운데 값과, 그냥 돌아간 사람 수|The middle waiting time, and how many people left without being served
+n|하루에 받는 수, 여는 시간, 쉬는 날|Daily capacity, opening hours and holidays
+@N
+now|날짜를 사람의 기억에 맡겨, 지나간 뒤에야 놓친 것을 압니다.|Dates depend on someone's memory, so a missed date is noticed only after it has passed.
+s|챙겨야 할 날짜를 한곳에 모으고 누가 챙길지 정합니다.|All dates are kept in one place, each with a named person.
+s|일주일 전, 하루 전, 그날에 정한 글로 알립니다.|A set message goes out a week before, a day before and on the day.
+s|문자가 닿지 않는 분은 따로 골라 전화나 방문 목록에 올립니다.|People the message could not reach are moved to a call or visit list.
+s|했는지 안 했는지를 적어, 남은 사람만 다시 챙깁니다.|Done or not done is recorded, so only the rest are followed up.
+w|알림을 받는 사람|The person|날짜, 장소, 할 일 한 가지가 적힌 짧은 글|A short message with the date, the place and one thing to do
+w|담당자|The officer|이번 주에 챙길 사람과 닿지 않은 사람|Who to follow up this week and who was not reached
+w|책임자|The manager|지나간 날짜가 없는지 보는 한 줄|One line that shows whether any date was missed
+m|제날짜에 한 비율과, 알림이 닿지 않은 사람 수|The share done on time, and the number of people not reached
+n|챙길 날짜의 목록, 알려도 되는 연락처, 문자 회사와 맺은 계약|The list of dates, contacts you may use, and a contract with a text message provider
+@P
+now|사무소마다 표 모양이 달라, 모으는 사람이 밤새 옮겨 적고 숫자가 서로 맞지 않습니다.|Each office sends a different table. Someone copies them by hand, and the numbers do not match.
+s|꼭 봐야 할 숫자를 열 개 안으로 줄이고 뜻을 하나로 정합니다.|The figures are cut to ten or fewer, each with one meaning.
+s|사무소마다 같은 칸에 적어 보냅니다. 통신이 끊겨도 적어 둡니다.|Every office fills in the same form, even when the line is down.
+s|늦은 곳과 지난번과 크게 다른 숫자를 저절로 표시합니다.|Late offices and figures far from last time are marked automatically.
+s|책임자에게는 한 장으로 올리고, 정한 일을 그 자리에 적습니다.|The manager gets one page and writes the decision on it.
+w|보내는 사무소|The local office|이번에 낼 칸과 지난번에 낸 숫자|This period's form with last period's figures
+w|모으는 사람|The collector|아직 안 온 곳과 확인할 숫자|Offices still missing and figures to check
+w|책임자|The manager|한 장으로 모은 그림과 정할 일|A one page picture and the decisions to make
+m|보고가 다 모이기까지 걸린 날과, 다시 물어본 숫자의 수|Days until every report is in, and the number of figures that had to be asked again
+n|지금 받는 보고서 양식과 사무소 목록, 책임자가 꼭 보는 숫자|Current report forms, a list of offices, and the figures your leaders really use
+@L
+now|안내문이 법 말로 적혀 있고 한 가지 말로만 나가, 읽은 사람이 다시 물으러 옵니다.|Notices are written in legal words and in one language, so readers come back to ask what they mean.
+s|원래 글에서 할 일, 날짜, 돈, 물을 곳을 골라냅니다.|From the original we pick out what to do, the date, the cost and where to ask.
+s|쉬운 말로 짧게 고치고, 법률 담당자가 뜻이 같은지 봅니다.|It is rewritten in short plain sentences, and your legal officer checks the meaning.
+s|정한 글 하나에서 필요한 말로 옮기고, 그 말을 쓰는 분이 확인합니다.|The approved text is put into each language, and a speaker of that language checks it.
+s|종이, 문자, 홈페이지에 같은 글이 나가고, 바뀌면 모두 함께 바뀝니다.|The same text goes to paper, text message and website, and all change together.
+w|읽는 사람|The reader|자기 말로 된 한 장과 그림|One page in their own language, with pictures
+w|글을 내는 사람|The writer|정한 말 모음과 바뀐 곳 표시|A word list, with changes marked
+w|확인하는 사람|The checker|원래 글과 새 글을 나란히 둔 화면|The old and new texts side by side
+m|그 안내문 때문에 다시 물어본 전화 수|The number of calls asking about the notice
+n|자주 나가는 안내문, 쓰는 말의 목록, 확인해 주실 분|Your most used notices, a list of languages, and people who can check them
+@M
+now|신고는 들어오는데 정확한 자리를 몰라 헤매고, 목소리 큰 곳부터 갑니다.|Reports come in without an exact place, and the loudest caller is served first.
+s|지도에서 자리를 찍거나 가까운 가게와 길 이름으로 적습니다.|The place is marked on a map or described by a nearby shop or road.
+s|위험한 정도와 쓰는 사람 수로 가는 순서를 정합니다. 기준은 공개합니다.|The order depends on danger and how many people are affected. The rule is public.
+s|나가는 사람에게 하루 길을 묶어 드립니다.|Field staff get a day's route with nearby places together.
+s|고치기 전과 뒤를 사진으로 남기고 알린 분에게 답합니다.|Photos before and after are saved, and the person who reported it is told.
+w|알린 사람|The person who reported|접수 번호와 언제 가는지|A number and the planned date
+w|나가는 사람|Field staff|오늘 갈 곳의 순서와 자리|Today's places in order
+w|책임자|The manager|동네별로 남은 곳과 되풀이되는 곳|What is left in each area and what keeps coming back
+m|알린 날부터 고친 날까지 걸린 날과, 같은 곳이 다시 고장 난 수|Days from report to repair, and how often the same place failed again
+n|쓰실 수 있는 지도, 나가는 사람과 차의 수, 지금 쓰는 신고 번호|A map you may use, the number of crews and vehicles, and your current report line
+@I
+now|점검표가 사람마다 달라, 고치라고 한 것이 정말 고쳐졌는지 알 수 없습니다.|Each inspector uses a different list, and nobody knows whether a fault was really fixed.
+s|꼭 볼 것만 골라 예, 아니오로 답하는 표를 만듭니다.|Only the points that matter are kept, as yes or no questions.
+s|현장에서 사진과 함께 적습니다. 통신이 없어도 됩니다.|It is filled in on site with photos, even without a signal.
+s|아니오가 나오면 고칠 사람과 날짜를 바로 정합니다.|Every "no" gets a person and a date at once.
+s|고친 사진이 올라와야 그 일이 끝납니다.|The case closes only when a photo of the repair is added.
+w|점검하는 사람|The inspector|오늘 볼 곳과 지난번에 걸린 것|Today's places and last time's faults
+w|점검 받는 곳|The place inspected|고칠 것, 까닭, 날짜가 적힌 한 장|One page with what to fix, why and by when
+w|책임자|The manager|기한이 지난 것과 자주 걸리는 것|Overdue repairs and the most common faults
+m|고치라고 한 것 가운데 날짜 안에 고친 비율|The share of faults repaired by the date set
+n|지금 쓰는 점검표와 법의 기준, 점검할 곳의 목록|Current checklists, the legal standard and a list of places to inspect
+@S
+now|창고에 얼마가 남았는지 떨어진 뒤에야 알고, 한쪽은 남고 한쪽은 모자랍니다.|A shortage is noticed only when the shelf is empty, while another place has too much.
+s|들어온 것, 나간 것, 남은 것을 그날 적습니다.|What came in, what went out and what is left are written down the same day.
+s|쓰는 속도로 며칠 뒤 떨어질지 셈해 미리 알립니다.|The rate of use shows how many days are left, and a warning goes out early.
+s|남는 곳에서 모자라는 곳으로 옮길 것을 짚어 줍니다.|It points out what can move from a place with too much to a place with too little.
+s|받은 사람의 확인을 남겨 나간 것과 맞춰 봅니다.|The receiver confirms, and it is matched with what was sent.
+w|현장 담당자|Site staff|오늘 적을 칸과 곧 떨어질 것|Today's form and what will run out soon
+w|창고 담당자|The store keeper|보낼 곳과 수, 날짜가 가까운 것|Where to send, how many, and what expires soon
+w|책임자|The manager|모자란 곳, 남는 곳, 수가 맞지 않는 곳|Shortages, surpluses and counts that do not match
+m|떨어져서 못 드린 날의 수와, 버린 물건의 수|Days without stock, and items thrown away
+n|물건 목록, 쓰는 곳의 목록, 지금 남은 수|A list of items, a list of sites and the present count
+@O
+now|자료가 있어도 어디 있는지 모르고, 물으면 사람마다 답이 다릅니다.|The information exists, but nobody knows where, and the answer depends on whom you ask.
+s|무엇을 언제 공개할지 먼저 정하고, 가려야 할 것을 적어 둡니다.|First you decide what to publish and when, and what must stay hidden.
+s|이름, 전화 같은 개인정보를 지우고 한 번 더 확인합니다.|Names, phone numbers and other personal details are removed and checked again.
+s|표와 쉬운 설명을 함께 올리고 출처와 날짜를 적습니다.|The table goes up with a plain explanation, its source and date.
+s|들어온 물음과 답을 모두가 볼 수 있게 남깁니다.|Questions and answers stay where everyone can see them.
+w|국민|The public|쉬운 설명, 표, 내려받는 파일|A plain explanation, a table and a file to download
+w|자료 담당자|The data officer|올릴 날이 된 것과 아직 못 올린 것|What is due for publication and what is late
+w|책임자|The manager|많이 찾은 자료와 답하지 못한 물음|The most used records and unanswered questions
+m|약속한 날에 올린 비율과, 물음에 답하기까지 걸린 날|The share published on the promised day, and days needed to answer a question
+n|공개할 수 있는 자료의 목록과 법에서 정한 비공개 기준|A list of records you may publish and the legal limits
+@G
+now|무엇을 가져와야 하는지 몰라 먼 길을 여러 번 오고, 서류가 모자라 되돌아갑니다.|People do not know what to bring, travel several times and are sent back for missing papers.
+s|몇 가지만 물어 그분에게 맞는 서류 목록을 만듭니다.|A few questions produce a list of papers for that person's case.
+s|서류마다 어디서 떼는지, 얼마인지, 며칠 걸리는지 적습니다.|For each paper it says where to get it, the cost and how many days it takes.
+s|내기 전에 빠진 칸과 날짜가 지난 서류를 먼저 찾습니다.|Before filing, missing fields and expired papers are found.
+s|받은 뒤에는 단계마다 어디까지 갔는지 알려 드립니다.|After filing, each step is shown until it is finished.
+w|신청하는 사람|The applicant|나에게 맞는 준비 목록 한 장|One checklist for their own case
+w|창구 직원|Counter staff|빠진 서류가 표시된 신청서|The application with missing papers marked
+w|책임자|The manager|사람들이 가장 많이 막히는 단계|The step where most people get stuck
+m|서류가 모자라 돌려보낸 사람 수와, 처음부터 끝까지 걸린 날|People sent back for missing papers, and days from start to finish
+n|지금 쓰는 신청서, 필요한 서류와 수수료의 근거 법|Current forms, and the law behind each paper and fee
+@T
+now|교육은 했는데 누가 무엇을 할 수 있게 됐는지 남은 것이 없습니다.|Training takes place, but nothing shows what each person can now do.
+s|자리마다 꼭 할 줄 알아야 하는 일을 먼저 정합니다.|For each post, the tasks a person must be able to do are set first.
+s|짧은 수업과 실제 서류로 연습하고, 그 결과를 적습니다.|Short lessons use real papers, and the result of the practice is recorded.
+s|아직 못 하는 일과 다시 배울 때가 된 사람을 보여 줍니다.|It shows what is still missing and who is due to learn again.
+s|석 달 뒤 일에서 쓰고 있는지 한 번 더 묻습니다.|Three months later, people are asked whether they use it at work.
+w|배우는 사람|The learner|내가 배울 것과 마친 것|What I have to learn and what I have finished
+w|가르치는 사람|The trainer|출석과 아직 어려워하는 사람|Attendance and who still finds it hard
+w|책임자|The manager|부서마다 비어 있는 일|The skills each department lacks
+m|배운 일을 혼자 해낸 사람의 비율|The share of people who can do the task alone
+n|자리마다 하는 일의 목록과 지금 쓰는 교재|A list of tasks for each post and your present materials
+@Q
+now|같은 물음에 하루에도 수십 번 답하고, 직원마다 답이 조금씩 다릅니다.|Staff answer the same question many times a day, each in a slightly different way.
+s|많이 묻는 것부터 모아 담당자가 확인한 답을 적습니다.|The most common questions are collected, and an officer approves each answer.
+s|확인한 답에서만 찾아 드리고, 없으면 모른다고 말하고 사람에게 넘깁니다.|Only approved answers are used. If there is none, it says so and passes the question to a person.
+s|법과 요금이 바뀌면 그 답에 표시가 붙어 고치기 전에는 나가지 않습니다.|When a law or fee changes, the answer is held until someone corrects it.
+s|답하지 못한 물음을 주마다 모아 새 답을 만듭니다.|Each week, unanswered questions become new answers.
+w|묻는 사람|The person asking|짧은 답, 근거, 물을 곳|A short answer, its basis and whom to ask next
+w|담당자|The officer|새로 들어온 물음과 고칠 때가 된 답|New questions and answers due for review
+w|책임자|The manager|이번 주에 가장 많이 물은 것 열 가지|This week's ten most common questions
+m|사람에게 넘어간 물음의 수와, 틀린 답을 고친 수|Questions passed to a person, and wrong answers corrected
+n|지금 쓰는 안내 자료와 답을 확인해 주실 담당자|Your present guidance and an officer who can approve answers
+@V
+now|누구를 언제 찾아갔는지 담당자의 수첩에만 있어, 사람이 바뀌면 빠지는 분이 생깁니다.|Visits are written only in one person's notebook, so someone is forgotten when staff change.
+s|챙겨야 할 분의 목록을 만들고, 급한 정도로 찾아갈 간격을 정합니다.|A list of people is made, and urgency sets how often each is visited.
+s|가까운 집끼리 묶어 하루 갈 순서를 짜 줍니다.|Nearby homes are grouped into a route for the day.
+s|다녀온 뒤 본 것과 약속한 것을 짧게 적습니다.|After each visit, what was seen and promised is written briefly.
+s|연락이 닿지 않는 분이 있으면 그날 책임자에게 알립니다.|If someone cannot be reached, the manager is told the same day.
+w|찾아가는 사람|The visitor|오늘 갈 집과 지난번 약속|Today's homes and last visit's promises
+w|책임자|The manager|오래 못 본 분과 도움이 급한 분|People not seen for a long time and urgent cases
+w|도움을 받는 분|The person helped|오는 날과 부를 수 있는 번호|The day of the visit and a number to call
+m|정한 날짜 안에 만난 비율과, 오래 못 만난 분의 수|The share visited on time, and the number not seen for a long time
+n|지금 돌보는 분의 목록(법에서 허락한 것만), 찾아가는 사람 수|The present list, as far as the law allows, and the number of visiting staff
+@X
+now|낸 돈과 쓴 돈이 다른 장부에 있어, 맞춰 보려면 영수증 상자를 뒤집어야 합니다.|Money in and money out sit in different books, and matching them means going through boxes of receipts.
+s|돈이 오갈 때마다 날짜, 까닭, 영수증 번호를 함께 적습니다.|Every payment is entered with its date, reason and receipt number.
+s|장부와 은행 내역을 맞춰 보고 다른 것만 골라냅니다.|The book is compared with the bank record, and only the differences are listed.
+s|낼 날이 지난 것과 한도를 넘을 것을 미리 알립니다.|Late payments and spending near its limit are flagged early.
+s|달마다 감사에 낼 수 있는 모양으로 뽑습니다.|Each month it prints in a form an auditor can use.
+w|돈을 내는 사람|The payer|낸 것과 남은 것, 영수증|What was paid, what is left and a receipt
+w|장부 담당자|The bookkeeper|맞지 않는 것과 영수증이 없는 것|Differences and missing receipts
+w|책임자|The manager|이번 달 들어온 돈, 나간 돈, 밀린 돈|This month's income, spending and arrears
+m|맞지 않는 건수와, 달을 마감하는 데 걸린 날|The number of differences, and days needed to close the month
+n|지난 석 달 장부 사본, 요금표나 예산표, 결재 순서|A copy of the last three months, your fee or budget table, and the approval order
+@W
+now|말로 시키고 수첩에 적어, 됐는지 물어야만 알 수 있습니다.|Orders are given by word and kept in notebooks. You only know if it was done by asking.
+s|할 일, 맡은 사람, 끝낼 날을 그 자리에서 적습니다.|The task, the person and the date are written on the spot.
+s|맡은 사람의 휴대폰에 오늘 할 순서로 놓입니다.|They appear on the worker's phone in today's order.
+s|끝나면 사진이나 수를 남기고, 막히면 까닭을 적습니다.|When done, a photo or a count is added. If blocked, the reason is written.
+s|되풀이해 막히는 까닭을 모아 책임자가 풉니다.|Reasons that keep coming back are gathered for the manager to solve.
+w|맡은 사람|The worker|오늘 할 일 몇 가지와 필요한 것|Today's few tasks and what is needed
+w|시킨 사람|The person who ordered it|끝난 것, 남은 것, 막힌 것|Done, left and blocked
+w|책임자|The manager|늦는 까닭 가운데 가장 많은 것|The most common reason for delay
+m|정한 날에 끝난 비율과, 까닭 없이 늦은 일의 수|The share finished on the set day, and late tasks with no reason given
+n|하는 일의 목록, 사람과 장비, 지금 쓰는 작업 지시서|A list of tasks, staff and equipment, and your present work order
+@A
+now|종이 결재판이 책상에서 책상으로 옮겨 다니고, 지금 누구에게 있는지 비서에게 물어야 압니다.|A paper file moves from desk to desk, and you have to ask a secretary where it is now.
+s|공문마다 번호를 붙이고 결재할 사람의 차례를 정합니다.|Each letter gets a number and an approval order.
+s|차례가 온 사람에게 알리고, 고친 곳은 색으로 보여 줍니다.|The next person is told when it is their turn, and changes are shown in colour.
+s|돌려보낼 때는 까닭을 적습니다. 사흘 넘게 멈추면 표시가 붙습니다.|A return needs a reason, and a letter that waits more than three days is marked.
+s|승인이 끝나면 고칠 수 없게 잠그고 번호로 찾습니다.|After approval it is locked, and anyone with access finds it by number.
+w|글을 쓴 사람|The author|지금 누구 차례인지와 돌아온 까닭|Whose turn it is and why it came back
+w|결재하는 사람|The approver|오늘 볼 것과 앞사람이 고친 곳|What to read today and earlier changes
+w|책임자|The manager|오래 멈춘 문서와 멈춘 자리|Letters that are stuck and where
+m|공문 한 건이 승인되기까지 걸린 날과, 돌려보낸 횟수|Days needed to approve one letter, and how often it was returned
+n|결재 순서와 대신할 사람, 자주 쓰는 공문 양식, 전자 서명에 관한 법|Approval order and deputies, common letter forms, and your law on electronic signatures

@@ -1,0 +1,320 @@
+# 일마다 방식 글자|적는 칸(한국어)|영어. 순서는 g1.txt, g2.txt 의 열 가지와 같다. 꼭 필요한 칸만 적고 병명, 종교, 정치 생각은 받지 않는다
+@GOV
+D|번호, 온 길, 부탁 내용, 맡은 부처, 답할 날|number, how it came in, the request, ministry in charge, reply date
+D|부탁한 기관, 확인할 서류, 본인 동의, 본 사람, 본 날|asking agency, paper to confirm, consent, who viewed it, date viewed
+A|문서 번호, 쓴 사람, 결재 차례, 고친 곳, 승인한 날|document number, author, approval order, changes, approval date
+P|약속한 일, 맡은 부처, 지금 단계, 막힌 까닭, 다음 날짜|promise, ministry, present stage, obstacle, next date
+N|접수 번호, 근거 법, 답할 날, 담당자, 대신할 사람|case number, legal basis, due date, officer, deputy
+T|자리, 배울 일, 마친 날, 혼자 할 수 있는지, 다시 배울 날|post, task to learn, date finished, able alone or not, next refresh
+L|원래 글, 정한 낱말, 말마다 확인한 사람, 낸 날, 바뀐 곳|original text, agreed words, checker for each language, date issued, changes
+R|물품 번호, 놓인 곳, 쓰는 사람, 산 날, 상태|asset number, location, user, purchase date, condition
+R|사업 이름, 지원 기관, 지역, 목표, 쓴 돈, 결과|project, donor, area, goal, money spent, result
+O|요청 번호, 묻는 자료, 가릴 것, 줄 날, 준 자료|request number, record asked for, parts to hide, due date, record given
+@GOV-IN
+D|신고 번호, 태어난 날과 곳, 부모, 빠진 서류, 등록한 날|report number, date and place of birth, parents, missing papers, date registered
+G|증명서 종류, 쓸 곳, 가져올 것, 수수료, 받는 날|certificate type, purpose, what to bring, fee, collection date
+R|새 주소, 옛 이름, 지도 자리, 가까운 곳, 정한 날|new address, old name, map point, nearby place, date set
+P|사무소, 이달 숫자, 지난달 숫자, 늦은 까닭, 확인한 사람|office, this month, last month, reason for delay, checker
+R|직원 번호, 자리, 발령 날, 쉬는 날, 경력|staff number, post, posting date, leave, career
+N|접수 번호, 기한, 할 일, 쓰는 말, 알린 날|case number, deadline, what to do, language, date notified
+D|머무는 나라, 부탁 내용, 급한 정도, 맡은 공관, 답한 날|country of stay, request, urgency, mission in charge, date answered
+O|회의 날, 온 사람 수, 정한 일, 쓸 돈, 맡은 사람|meeting date, attendance, decision, money, person in charge
+G|행사 이름, 날짜와 길, 예상 사람 수, 막을 길, 안전 인력|event, date and route, expected crowd, roads to close, safety staff
+R|기록 번호, 만든 해, 부서, 제목, 지킬 기간|record number, year, department, title, years to keep
+@GOV-FI
+G|가게 종류, 낼 세금, 낼 날, 가져올 장부, 물을 곳|type of shop, tax due, date, books to bring, where to ask
+B|예약 번호, 볼일, 시간, 창구, 가져올 것|booking number, purpose, time, counter, what to bring
+X|받은 날, 까닭, 금액, 영수증 번호, 받은 사람|date, reason, amount, receipt number, collector
+O|공고 번호, 마감 날, 물음, 답, 답한 날|notice number, closing date, question, answer, date answered
+X|살 물건, 견적 세 곳, 고른 곳, 까닭, 승인한 사람|item, three quotes, choice, reason, approver
+N|사업 이름, 정한 예산, 쓴 돈, 남은 돈, 몰리는 달|project, budget, spent, left, busiest month
+X|받은 곳, 준 돈, 쓴 곳, 영수증, 빠진 것|recipient, amount, use, receipts, what is missing
+M|땅 번호, 자리, 넓이, 지금 쓰임, 빌린 사람|parcel number, location, area, present use, tenant
+G|물건 이름, 나라, 필요한 서류, 빠진 것, 도착 날|goods, country, papers needed, missing papers, arrival date
+O|회사, 해, 낸 돈, 받은 기관, 지역에 쓴 돈|company, year, amount paid, receiving agency, local spending
+@GOV-HE
+S|약 이름, 남은 수, 하루 쓰는 수, 쓸 수 있는 날, 시킬 날|medicine, stock, daily use, expiry date, reorder date
+N|아이 번호, 태어난 달, 맞을 것, 부를 날, 맞은 날|child number, birth month, vaccine due, call date, date given
+V|집 번호, 예정일, 지난 방문, 다음 방문, 도움 부를 번호|household number, due date, last visit, next visit, number to call
+B|예약 번호, 진료과, 시간, 준비할 것, 지금 차례|booking number, department, time, preparation, present turn
+P|보건소, 병 이름, 사람 수, 나이 묶음, 신고한 날|clinic, disease, number of cases, age groups, date reported
+N|장비 번호, 놓인 곳, 점검 날, 부품, 고친 사람|device number, location, service date, parts, technician
+V|마을, 찾은 집, 본 일, 병원에 보낸 수, 다음 날짜|village, homes visited, what was done, referrals, next date
+V|이름, 연락할 번호, 마지막 통화, 도움이 필요한 것, 다음 전화|name, phone, last call, help needed, next call
+R|부른 시각, 떠난 시각, 도착 시각, 병원, 차 번호|call time, departure, arrival, hospital, vehicle
+X|병원, 품목, 필요한 수, 견적, 나눠 받은 수|hospital, item, quantity, quote, share received
+@GOV-ED
+R|학년과 반, 날짜, 온 수, 안 온 까닭, 연락한 사람|grade and class, date, present, reason for absence, who called
+S|학교, 과목, 학생 수, 받은 권수, 모자란 권수|school, subject, pupils, books received, books short
+P|학교, 과목, 지금 교사, 모자란 수, 사는 곳의 거리|school, subject, teachers now, shortage, distance from home
+M|학교, 고장 난 곳, 위험한 정도, 고칠 날, 사진|school, what broke, danger, repair date, photo
+D|신청 번호, 학교, 낸 서류, 심사 단계, 알린 결과|application number, school, papers, stage, result given
+R|학교, 과정, 마친 수, 일자리, 여섯 달 뒤|school, course, graduates, job, six months later
+S|날짜, 먹은 수, 들어온 재료, 쓴 재료, 남은 것|date, meals, food in, food used, left over
+L|과목과 단원, 원래 글, 모국어 글, 확인한 교사, 낸 날|subject and unit, original, local language text, checking teacher, date issued
+T|교사, 배울 것, 마친 날, 수업에 쓴 것, 다음 연수|teacher, topic, date finished, used in class, next course
+I|시험장, 시험지 수, 봉인 번호, 감독관, 걸린 일|test site, number of papers, seal number, supervisor, incidents
+@GOV-AG
+R|농가 번호, 마을, 밭 넓이, 작물, 가축 수|farm number, village, field size, crops, animals
+S|농가, 품목, 받을 수, 받은 날, 받은 사람 확인|farm, item, entitlement, date received, signature
+D|신고 번호, 밭 자리, 작물, 잃은 넓이, 사진, 살핀 날|report number, field, crop, area lost, photo, inspection date
+R|이력 번호, 태어난 날, 농장, 옮긴 날, 맞힌 주사|trace number, birth date, farm, movement date, vaccinations
+N|시장, 품목, 오늘 값, 지난주 값, 적은 사람|market, item, today's price, last week's price, recorder
+M|자리, 작물, 본 것, 사진, 살핀 사람|place, crop, what was seen, photo, inspector
+B|물길, 농가, 차례, 여는 시간, 받은 양|canal, farm, turn, opening time, amount received
+R|배 번호, 선장, 나간 날, 잡은 것, 무게|boat number, skipper, trip date, catch, weight
+Q|물음, 작물, 사진, 답, 답한 사람|question, crop, photo, answer, who answered
+G|품목, 사는 나라, 필요한 증명, 낼 곳, 걸리는 날|product, buyer's country, certificates, where to apply, days needed
+@GOV-LA
+D|신청 번호, 지원 이름, 낸 서류, 정한 날, 까닭|application number, benefit, papers, decision date, reason
+D|일자리, 회사, 필요한 재주, 소개한 날, 결과|job, company, skills needed, referral date, result
+G|가는 나라, 계약서, 비용, 교육 날, 떠나기 전 확인|destination, contract, costs, training date, check before leaving
+D|신고 번호, 회사, 일한 기간, 못 받은 돈, 다음 날짜|report number, company, period worked, unpaid amount, next date
+I|사업장, 위험한 곳, 고칠 것, 날짜, 고친 사진|workplace, danger, repair needed, date, photo of repair
+V|순서 번호, 사는 곳, 필요한 도움, 찾아간 날, 다음 날|place in order, address, help needed, visit date, next date
+G|받을 수 있는 지원, 가져올 것, 신청할 곳, 도와줄 사람|support available, what to bring, where to apply, helper
+X|지급 번호, 마을, 보낸 날, 받은 확인, 못 받은 까닭|payment number, village, date sent, receipt confirmed, reason if not
+R|과정, 마친 날, 일자리, 석 달 뒤, 여섯 달 뒤|course, date finished, job, after three months, after six months
+Q|물음, 가입 종류, 답, 근거, 고친 날|question, type of cover, answer, basis, date revised
+@GOV-TR
+G|땅 번호, 지을 것, 필요한 도면, 부서별 의견, 정한 날|plot number, building, drawings, department comments, decision date
+O|공사 이름, 회사, 계약 금액, 끝날 날, 지금 나간 만큼|works, contractor, contract price, end date, progress
+M|길 이름, 자리, 깊이와 넓이, 다니는 차, 고칠 날|road, place, depth and width, traffic, repair date
+D|땅 번호, 부탁 내용, 낸 서류, 단계, 답할 날|plot number, request, papers, stage, reply date
+P|노선, 시각, 탄 사람, 내린 사람, 서서 간 사람|route, time, boarded, got off, standing
+R|차 번호, 잰 곳, 무게, 넘은 무게, 한 일|vehicle, weigh point, weight, excess, action taken
+I|다리 이름, 본 곳, 금과 녹, 급한 정도, 고칠 날|bridge, part inspected, cracks and rust, urgency, repair date
+B|배 이름, 들어올 때, 부두, 서류, 떠날 때|ship, arrival time, berth, papers, departure time
+B|섬이나 마을, 떠나는 시각, 자리, 예약, 쉬는 날|island or village, departure, seats, booking, days off
+D|공사장, 위험한 것, 사진, 맡은 사람, 막은 날|site, danger, photo, officer, date made safe
+@GOV-EN
+N|재는 곳, 숫자, 좋고 나쁨, 조심할 분, 알린 시각|station, reading, level, who should take care, time sent
+O|물 뜬 곳, 날짜, 검사 결과, 기준, 한 일|sampling point, date, result, standard, action taken
+M|우물 번호, 자리, 나오는지, 고장 난 것, 돌보는 사람|well number, place, working or not, fault, caretaker
+M|동네, 차, 지나는 차례, 못 실은 곳, 까닭|area, truck, order of stops, missed stops, reason
+R|사업장, 나오는 것, 양, 잰 날, 다음 신고|site, emission, amount, date measured, next report
+M|자리, 본 것, 바람과 마름, 순찰한 사람, 부른 시각|place, what was seen, wind and dryness, ranger, call time
+O|사업 이름, 낸 의견, 사는 동네, 답, 바뀐 것|project, comment, area, reply, what changed
+B|마을, 사람 수, 차례, 받은 물, 다음 날|village, people, turn, water received, next date
+W|바닷가, 모은 날, 사람 수, 무게, 가장 많은 것|beach, date, people, weight, most common item
+R|사업, 지역, 쓴 돈, 줄인 양, 잰 방법|project, area, money spent, reduction, how it was measured
+@GOV-TD
+G|회사 종류, 이름 확인, 필요한 서류, 수수료, 받을 날|company type, name check, papers, fee, completion date
+G|하려는 일, 필요한 허가, 부서, 차례, 걸리는 날|planned business, permits, department, order, days needed
+G|물건, 사는 나라, 서류, 떼는 곳, 낼 날|goods, buyer's country, paper, where to get it, date due
+O|단지, 땅 번호, 넓이, 전기와 물, 물을 곳|estate, plot, area, power and water, contact
+G|업종, 직원 수, 필요한 것, 맞는 지원, 마감 날|industry, staff, need, matching support, closing date
+D|접수 번호, 가게, 산 물건, 바라는 것, 답할 날|case number, shop, item bought, what is wanted, reply date
+I|가게, 저울 번호, 잰 값, 맞는지, 다음 점검|shop, scale number, reading, correct or not, next check
+R|등록 번호, 사업자, 하는 일, 방이나 자리, 다시 등록할 날|registration number, operator, service, rooms or seats, renewal date
+R|허가 번호, 회사, 자리, 끝나는 날, 지킬 조건|permit number, company, location, end date, conditions
+Q|물음, 업종, 맡은 부처, 답, 답한 날|question, industry, ministry, answer, date answered
+@GOV-JU
+G|등기 종류, 땅이나 회사, 필요한 서류, 빠진 것, 수수료|type of registration, land or company, papers, missing items, fee
+B|예약 번호, 볼일, 시간, 창구, 미리 본 서류|booking number, purpose, time, counter, papers checked in advance
+D|접수 번호, 도움이 필요한 일, 급한 정도, 맡은 변호사, 만날 날|case number, legal problem, urgency, lawyer, meeting date
+L|법 이름과 조문, 쉬운 글, 뜻을 확인한 사람, 바뀐 날|law and article, plain text, who checked the meaning, date changed
+N|사건 번호, 날짜와 시각, 법정, 가져올 것, 알린 날|case number, date and time, courtroom, what to bring, date notified
+R|공증 번호, 서류 종류, 날짜, 공증인, 찾아볼 이름|notary number, type of document, date, notary, search name
+Q|물음, 허가 종류, 답, 근거, 고친 날|question, type of permit, answer, basis, date revised
+R|조정 번호, 다툼의 종류, 만난 날, 합의한 것, 지킬 날|mediation number, type of dispute, meeting date, agreement, due date
+D|신고 번호(이름은 따로 잠금), 내용, 맡은 사람, 단계, 답한 날|report number with the name locked away, content, officer, stage, date answered
+R|기록 번호, 종류, 해, 놓인 곳, 본 사람|record number, type, year, location, who viewed it
+@GOV-SA
+N|위험 종류, 지역, 알릴 글, 보낸 시각, 닿은 수|hazard, area, message, time sent, number reached
+M|대피소, 자리 수, 지금 사람 수, 물과 전기, 맡은 사람|shelter, capacity, people now, water and power, person in charge
+P|재는 곳, 물 높이, 비의 양, 조심할 높이, 적은 시각|station, water level, rainfall, warning level, time recorded
+I|건물, 금 간 곳, 들어가도 되는지, 사진, 본 사람|building, cracks, safe to enter or not, photo, inspector
+S|물건, 보낸 곳, 수, 받은 사람, 남은 수|item, destination, quantity, receiver, remaining stock
+M|순찰 길, 시각, 본 것, 자리, 부른 사람|patrol route, time, what was seen, place, who was called
+V|이름, 사는 곳, 시원한 곳까지 거리, 전화한 날, 도운 일|name, address, distance to a cool place, date called, help given
+W|길 이름, 차례, 장비, 시작한 때, 끝난 때|road, order, equipment, start time, end time
+S|마스크와 물, 나눈 곳, 수, 지붕 점검, 다음 할 일|masks and water, where given, quantity, roof check, next step
+T|훈련 이름, 날짜, 걸린 때, 안 된 것, 고칠 사람|drill, date, time taken, what failed, who will fix it
+@GOV-DI
+O|자료 이름, 가진 부서, 가릴 것, 고치는 때, 파일|data set, owner, parts to hide, update cycle, file
+I|화면 주소, 열리는지, 끊긴 길, 옛 날짜, 고칠 사람|page address, opens or not, broken links, old dates, who will fix it
+M|자리, 안 되는 것, 시작한 때, 통신 회사, 되살아난 때|place, fault, start time, provider, time restored
+T|부서, 써도 되는 일, 넣으면 안 되는 자료, 배운 날, 확인한 사람|department, permitted use, data never to enter, training date, checker
+N|장비 번호, 산 해, 쓰는 곳, 바꿀 해, 값|device number, year bought, location, replacement year, cost
+D|접수 번호, 안 되는 것, 쓰는 사람, 맡은 사람, 고친 방법|ticket number, problem, user, technician, how it was fixed
+L|화면 이름, 어려운 말, 쉬운 말, 써 본 사람, 바꾼 날|page, hard words, plain words, test reader, date changed
+B|배움터, 수업, 시간, 자리, 쓰는 말|learning centre, class, time, places, language
+I|부서, 모으는 자료, 까닭, 볼 수 있는 사람, 지울 날|department, data collected, purpose, who may see it, deletion date
+R|시스템 이름, 쓰는 곳, 만든 회사, 계약 끝나는 날, 잇는 방법|system, user, maker, contract end, how it connects
+@CITY
+D|번호, 부탁 내용, 동네, 맡은 과, 답할 날|number, request, area, section in charge, reply date
+Q|동네, 버리는 날, 고장 신고, 서류, 알림|area, collection day, fault reports, forms, notices
+W|시킨 날, 장소, 할 일, 맡은 과, 끝난 사진|date ordered, place, task, section, photo when done
+P|사무소, 이번 주 숫자, 늦은 곳, 까닭, 확인한 사람|office, this week's figures, late offices, reason, checker
+O|회의 날, 정한 것, 까닭, 쓸 돈, 반대 의견|meeting date, decision, reason, cost, objections
+O|물음, 동네, 나이 묶음, 답, 시에서 한 일|question, area, age group, answer, what the city did
+L|안내 이름, 쓰는 말, 확인한 사람, 낸 날, 바뀐 곳|notice, language, checker, date issued, changes
+O|분야, 정한 돈, 쓴 돈, 한 사람 몫, 바뀐 까닭|area of spending, budget, spent, per resident, reason for change
+R|도시 이름, 약속, 만난 날, 맡은 사람, 다음 할 일|city, promise, meeting date, person in charge, next step
+R|맡은 일, 해마다 할 날, 연락할 사람, 걸린 문제, 파일 자리|duty, yearly dates, contacts, open problems, where files are
+@CITY-CI
+D|번호, 불만 내용, 앞서 온 기록, 맡은 사람, 답한 글|number, complaint, earlier contacts, officer, reply
+B|예약 번호, 볼일, 시간, 창구, 준비물|booking number, purpose, time, counter, what to bring
+G|증명서, 본인인지 대신인지, 가져올 것, 수수료, 걸리는 때|certificate, in person or for someone else, what to bring, fee, time needed
+D|전화한 때, 물은 것, 말한 답, 다시 걸 날, 받은 사람|call time, question, answer given, call back date, who answered
+L|볼일, 그림, 읽어 주는 소리, 도와줄 직원, 마친 때|purpose, pictures, spoken guide, helper, time finished
+B|시간대, 온 수, 연 창구, 기다린 때, 바꾼 것|time slot, arrivals, open counters, waiting time, change made
+M|마을, 가는 날, 하는 일, 온 사람 수, 다음 날|village, visit date, services, visitors, next date
+Q|물음, 확인한 답, 근거, 고칠 날, 못 답한 것|question, approved answer, basis, review date, unanswered
+G|온 날, 쓰는 말, 첫 달에 할 일, 마친 것, 물을 사람|arrival date, language, first month tasks, done, whom to ask
+P|날짜, 창구, 좋았는지, 한 줄 말, 고친 것|date, counter, satisfied or not, one line comment, what was changed
+@CITY-TA
+X|고지 번호, 세금 종류, 낼 돈, 낸 날, 남은 돈|notice number, tax, amount due, date paid, balance
+R|건물 번호, 자리, 쓰임, 넓이, 주인 확인|building number, location, use, area, owner confirmed
+X|자리 번호, 상인, 하루 값, 낸 날, 영수증|stall number, trader, daily fee, date paid, receipt
+X|밀린 돈, 나눈 횟수, 낼 날, 낸 것, 남은 것|arrears, number of instalments, due date, paid, left
+X|숙소, 방 수, 묵은 밤, 낼 돈, 신고한 날|lodging, rooms, nights, amount due, date declared
+D|자리, 크기, 사진, 허가 번호, 끝나는 날|place, size, photo, permit number, end date
+Q|물음, 세금 종류, 답, 근거, 고친 날|question, tax, answer, basis, date revised
+X|징수원, 간 곳, 받은 돈, 영수증 번호, 넣은 날|collector, place, amount, receipt number, date banked
+D|이의 번호, 고지 번호, 까닭, 낸 자료, 정한 날|objection number, notice number, reason, evidence, decision date
+O|걷은 돈, 쓴 곳, 동네, 사진, 낸 날|money collected, where spent, area, photo, date published
+@CITY-WE
+D|신청 번호, 바라는 도움, 낸 서류, 정한 날, 까닭|application number, help wanted, papers, decision date, reason
+V|집 번호, 알린 곳, 살핀 날, 도운 일, 다음 날|household number, who alerted, visit date, help given, next date
+V|이름, 전화, 마지막 안부, 닿지 않은 수, 갈 날|name, phone, last contact, missed calls, visit date
+B|시설, 나이, 자리 수, 기다리는 수, 알린 날|centre, age, places, waiting list, date notified
+B|타는 곳, 가는 곳, 시간, 도울 것, 차|pick up, destination, time, help needed, vehicle
+W|할 일, 날짜, 필요한 사람, 온 사람, 일한 때|task, date, people needed, people who came, hours
+S|먹거리, 들어온 수, 쓸 수 있는 날, 나눈 집, 남은 수|food, received, use by date, households, left
+G|쓰는 말, 첫 주에 할 일, 가져올 것, 물을 사람, 마친 것|language, first week tasks, what to bring, whom to ask, done
+D|접수 번호, 급한 정도, 맡은 사람, 이은 날. 쉼터 자리는 적지 않음|case number, urgency, officer, date connected. The shelter's address is never entered
+X|사업, 쓴 날, 쓴 곳, 영수증, 도운 사람 수|programme, date, use, receipt, people helped
+@CITY-HE
+N|아이 번호, 맞을 날, 장소, 알린 날, 맞은 날|child number, date due, place, date notified, date given
+S|물건, 남은 수, 하루 쓰는 수, 떨어질 날, 시킨 날|item, stock, daily use, run out date, order date
+M|자리, 고인 물, 사진, 치운 날, 다시 볼 날|place, standing water, photo, date cleared, next check
+I|식당, 본 것, 걸린 것, 고칠 날, 고친 사진|restaurant, points checked, faults, repair date, photo
+V|차례, 사는 곳, 지난 방문, 약속, 다음 날|order, address, last visit, promise, next date
+B|교실 이름, 날짜, 자리, 쓰는 말, 온 수|class, date, places, language, attendance
+O|물 뜬 곳, 날짜, 결과, 기준, 한 일|sampling point, date, result, standard, action taken
+M|쉼터, 여는 때, 자리, 물과 전기, 가는 길|cool room, hours, places, water and power, directions
+D|접수 번호, 연락할 방법, 급한 정도, 이은 곳, 다시 전화할 날|case number, how to reach the person, urgency, where referred, call back date
+D|날짜, 장소, 동물, 묶여 있는지, 병원에 간 날|date, place, animal, held or loose, clinic date
+@CITY-BU
+D|접수 번호, 땅, 도면, 빠진 것, 답할 날|number, plot, drawings, missing items, reply date
+I|공사장, 본 것, 걸린 것, 고칠 날, 사진|site, points checked, faults, repair date, photo
+R|건물, 위험한 곳, 등급, 사는 사람 수, 다음 점검|building, danger, grade, residents, next check
+R|자리, 지은 해, 쓰임, 정한 방침, 알린 날|place, year built, use, decision, date notified
+Q|땅 번호, 쓰임, 지을 수 있는 것, 근거, 물을 곳|plot number, zoning, what may be built, basis, contact
+R|이름, 자리, 상태, 사진, 고친 기록|name, place, condition, photo, repair history
+I|공원, 놀이 기구, 걸린 것, 막은 날, 고친 날|park, play equipment, fault, date closed, date repaired
+V|자리, 빈 때부터, 위험한 것, 주인 연락, 다음 날|place, empty since, danger, owner contacted, next date
+R|길 이름, 집 번호, 지도 자리, 표지, 알린 날|street, house number, map point, sign, date announced
+G|자리, 물에서 거리, 지을 것, 지킬 것, 정한 날|place, distance from water, building, conditions, decision date
+@CITY-RO
+M|길 이름, 자리, 크기, 사진, 고칠 날|road, place, size, photo, repair date
+M|등 번호, 자리, 꺼진 날, 부품, 켜진 날|lamp number, place, date failed, part, date restored
+X|구역, 자리, 시간, 낸 돈, 영수증|zone, space, time, amount paid, receipt
+L|노선, 서는 곳, 첫차와 막차, 쉬는 날, 바뀐 날|route, stops, first and last bus, days off, date changed
+R|차 번호, 주인, 면허, 점검 날, 다시 등록할 날|vehicle number, owner, licence, inspection date, renewal date
+M|학교, 길, 위험한 것, 등교 시각, 고친 것|school, street, danger, school hours, improvement
+I|표지 번호, 자리, 보이는지, 고칠 것, 고친 날|sign number, place, visible or not, repair, date repaired
+L|축제, 막는 길, 시간, 돌아갈 길, 알린 곳|festival, closed roads, time, detour, where announced
+W|길, 차례, 차, 시작한 때, 끝난 때|road, order, truck, start, finish
+M|차 무게, 다닐 길, 다리 한도, 시간, 허가|truck weight, permitted road, bridge limit, hours, permit
+@CITY-EN
+N|동네, 종류, 날짜, 내놓을 곳, 바뀐 날|area, type of waste, date, where to put it, changes
+M|차, 서는 곳, 차례, 걸린 때, 기름|truck, stops, order, time taken, fuel
+D|신청 번호, 물건, 내놓을 곳, 값, 가져갈 날|number, item, place, fee, collection date
+M|자리, 사진, 양, 치운 날, 되풀이된 수|place, photo, amount, date cleared, times repeated
+R|날짜, 모은 곳, 종류, 무게, 판 돈|date, collection point, type, weight, income
+I|화장실, 물과 휴지, 고장, 청소한 때, 고친 날|toilet, water and paper, fault, cleaning time, repair date
+W|시장, 시간, 모을 곳, 맡은 사람, 남은 것|market, time, collection point, person, left over
+W|구간, 날짜, 사람 수, 건진 양, 다음 날|section, date, people, amount removed, next date
+D|접수 번호, 종류, 때, 자리, 잰 값|number, type, time, place, measurement
+T|학교나 모임, 날짜, 배운 것, 온 수, 해 본 것|school or group, date, topic, attendance, what they tried
+@CITY-WA
+D|접수 번호, 동네, 끊긴 때, 까닭, 다시 나올 때|number, area, time it stopped, cause, time of return
+R|계량기 번호, 지난 값, 이번 값, 사진, 읽은 사람|meter number, last reading, this reading, photo, reader
+M|구역, 보낸 물, 받은 물, 새는 자리, 고친 날|zone, water sent, water billed, leak, date repaired
+X|고지 번호, 쓴 양, 낼 돈, 낸 날, 영수증|bill number, use, amount due, date paid, receipt
+N|펌프 번호, 점검 날, 부품, 돌린 때, 고친 사람|pump number, service date, part, running hours, technician
+V|마을, 사람 수, 물통, 간 날, 다음 날|village, people, tank, date supplied, next date
+M|자리, 넘치는지, 사진, 뚫은 날, 까닭|place, overflowing or not, photo, date cleared, cause
+O|물 뜬 곳, 날짜, 결과, 기준, 한 일|sampling point, date, result, standard, action taken
+D|신청 번호, 자리, 낼 돈, 공사 날, 첫 물 나온 날|number, place, fee, works date, date of first water
+N|집 번호, 계량기 자리, 추위 알림, 감싼 날, 터진 곳|house number, meter place, cold warning, date wrapped, burst pipe
+@CITY-SA
+R|맡은 일, 이름, 전화, 대신할 사람, 확인한 날|duty, name, phone, deputy, date checked
+M|동네, 잠기는 곳, 나갈 길, 대피소, 걸리는 때|area, flood point, way out, shelter, time needed
+I|볼 것, 자리, 맡은 사람, 마친 때, 사진|point to check, place, person, time done, photo
+L|할 일, 쓰는 말, 그림, 붙인 곳, 확인한 사람|action, language, picture, where posted, checker
+W|순찰 날, 길, 맡은 사람, 본 것, 장비|patrol date, route, person, what was seen, equipment
+V|이름, 사는 곳, 도울 것, 도울 사람, 연습한 날|name, address, help needed, helper, practice date
+I|건물, 나가는 문, 소화기, 걸린 것, 고칠 날|building, exits, extinguishers, faults, repair date
+D|접수 번호, 자리, 사진, 찍은 때, 확인한 사람|number, place, photo, time taken, checker
+W|이름, 할 수 있는 일, 부른 때, 온 때, 맡은 일|name, skills, time called, time arrived, task
+N|지역, 위험 단계, 알릴 글, 보낸 때, 닿은 수|area, level, message, time sent, number reached
+@CITY-EC
+G|가게 종류, 자리, 필요한 허가, 수수료, 걸리는 날|type of shop, place, permits, fee, days needed
+L|시장 이름, 여는 날, 파는 것, 가는 길, 쓰는 말|market, open days, goods, directions, language
+R|물건, 만든 사람, 값, 한 달에 낼 수, 사는 곳|product, maker, price, monthly quantity, buyer
+Q|물음, 쓰는 말, 답, 지도 자리, 고친 날|question, language, answer, map point, date revised
+D|찾는 일, 할 줄 아는 것, 소개한 곳, 만난 날, 결과|job wanted, skills, referral, meeting date, result
+G|업종, 직원 수, 필요한 것, 맞는 지원, 마감 날|industry, staff, need, matching support, closing date
+B|기계, 놓인 곳, 쓸 날, 농가, 돌려준 상태|machine, location, date, farm, condition on return
+O|땅, 넓이, 전기와 물, 일할 사람, 물을 곳|site, area, power and water, workforce, contact
+X|행사, 온 사람 수, 쓴 돈, 들어온 돈, 가게가 번 돈|event, visitors, cost, income, sales of local shops
+G|돌아온 달, 하던 일, 바라는 일, 맞는 도움, 만날 날|month of return, past work, work wanted, matching help, meeting date
+@PUB
+D|접수 번호, 끊긴 곳, 시작한 때, 까닭, 다시 들어올 때|number, place, start time, cause, time of return
+X|고객 번호, 읽은 값, 쓴 양, 낼 돈, 낸 날|customer number, reading, use, amount due, date paid
+W|지시 번호, 자리, 할 일, 맡은 조, 끝난 사진|order number, place, task, crew, photo when done
+N|설비 번호, 점검 날, 볼 것, 걸린 것, 다음 날|equipment number, service date, points, faults, next date
+S|부품 번호, 남은 수, 한 달 쓰는 수, 오는 데 걸리는 날, 시킬 날|part number, stock, monthly use, delivery time, reorder date
+I|협력 회사, 하는 일, 안전 교육, 걸린 것, 고칠 날|contractor, work, safety training, faults, repair date
+O|입찰 번호, 낸 회사, 고른 까닭, 계약 금액, 바뀐 것|tender number, bidders, reason for choice, contract price, changes
+O|모임 날, 온 사람 수, 물음, 답, 지킬 약속|meeting date, attendance, questions, answers, promises
+B|시간대, 들어온 수, 연 문, 기다린 때, 바꾼 것|time slot, arrivals, open gates, waiting time, change made
+P|숫자 이름, 이달, 지난달, 목표, 다른 까닭|figure, this month, last month, target, reason for difference
+@SME
+X|견적 번호, 손님, 물건과 수, 값, 답한 날|quote number, customer, items, price, date answered
+G|회사 이름, 파는 것, 필요한 서류, 한국어 글, 다음 할 일|company, product, papers, Korean text, next step
+S|물건, 남은 수, 하루 파는 수, 떨어질 날, 시킬 날|item, stock, daily sales, run out date, reorder date
+X|손님, 받을 돈, 받을 날, 넘은 날, 약속한 날|customer, amount owed, due date, days late, promised date
+T|자리, 첫 주에 배울 일, 가르칠 사람, 해낸 날, 어려운 것|post, first week tasks, trainer, date mastered, difficulties
+R|날짜, 만든 수, 불량 수, 까닭, 고친 것|date, made, defects, cause, what was changed
+G|물건, 사는 나라, 서류, 떼는 곳, 보낼 날|goods, buyer's country, papers, where to get them, shipping date
+Q|물음, 확인한 답, 근거, 고칠 날, 사람에게 넘긴 것|question, approved answer, basis, review date, passed to a person
+G|팔 물건, 사진, 설명, 값, 보내는 방법|product, photo, description, price, delivery
+I|위험한 것, 먼저 할 일, 연락할 곳, 옮길 것, 연습한 날|danger, first action, contacts, what to move, practice date
+@UNIV
+Q|물음, 학과, 답, 근거, 고친 날|question, department, answer, basis, date revised
+Q|물음, 나라, 과정, 답, 마감 날|question, country, programme, answer, closing date
+X|학생 번호, 낼 돈, 나눈 횟수, 낸 날, 남은 돈|student number, amount due, instalments, date paid, balance
+B|방, 들어온 날, 고장 난 것, 고칠 날, 나갈 날|room, move in date, fault, repair date, move out date
+T|과목, 써도 되는 것, 쓴 것을 밝히는 법, 연습, 마친 수|course, what is allowed, how to declare use, exercise, number finished
+R|학생, 회사, 하는 일, 기간, 평가|student, company, work, period, evaluation
+X|과제 번호, 쓸 돈, 쓴 돈, 영수증, 남은 달|project number, budget, spent, receipts, months left
+I|실험실, 위험한 물질, 보호 장비, 걸린 것, 고칠 날|laboratory, dangerous material, protective gear, faults, repair date
+R|대학 이름, 맺은 약속, 오간 학생, 끝나는 날, 다음 할 일|university, agreement, exchange students, end date, next step
+R|이름, 졸업한 해, 하는 일, 도울 수 있는 것, 연락해도 되는지|name, graduation year, job, how they can help, consent to contact
+@ASSN
+X|회원 번호, 회사, 회비, 낸 날, 밀린 달|member number, company, fee, date paid, months late
+Q|물음, 업종, 답, 근거, 고친 날|question, industry, answer, basis, date revised
+L|낼 날, 글 제목, 쓴 사람, 확인한 사람, 보낸 수|issue date, title, author, checker, number sent
+X|물건, 모인 회사, 수, 견적, 나눈 값|item, companies joined, quantity, quotes, shared price
+T|수업, 온 회사, 배운 것, 일에 쓴 것, 다음 수업|class, companies, topic, used at work, next class
+G|전시회, 날짜, 함께 갈 회사, 서류, 만난 손님|fair, date, companies, papers, buyers met
+O|주제, 낸 회사 수, 의견, 정한 글, 낸 날|topic, companies replied, opinions, agreed text, date submitted
+R|협회 이름, 맡은 사람, 나눈 이야기, 약속, 다음 날|association, contact, discussion, promise, next date
+D|접수 번호, 다툼의 종류, 급한 정도, 도울 사람, 답할 날|number, type of dispute, urgency, helper, reply date
+O|회의 날, 온 수, 안건, 정한 것, 맡은 사람|meeting date, attendance, agenda, decision, person in charge
+@IND
+B|예약 번호, 시간, 처음인지, 준비할 것, 지금 차례|booking number, time, first visit or not, preparation, present turn
+R|날짜, 온 사람 수, 한 일, 사진, 위험한 것|date, workers, work done, photo, dangers
+S|자재, 만든 수, 남은 수, 나갈 날, 받을 현장|material, made, stock, shipping date, site
+P|주문, 줄, 오늘 만든 수, 불량, 나갈 날|order, line, made today, defects, shipping date
+R|부품 번호, 묶음 번호, 재료, 검사 값, 보낸 곳|part number, lot number, material, test result, destination
+I|현장, 볼 곳, 가스와 물, 걸린 것, 멈춘 때|site, points to check, gas and water, faults, time stopped
+B|예약 번호, 묵는 날, 사람 수, 부탁한 것, 쓰는 말|booking number, dates, guests, requests, language
+R|묶음 번호, 밭, 거둔 날, 씻은 때, 보낸 곳|lot number, field, harvest date, washing time, destination
+S|짐 번호, 들어온 때, 놓인 자리, 나갈 날, 서류|cargo number, arrival, location, departure date, papers
+D|접수 번호, 볼일, 낸 서류, 답할 날, 정한 까닭|number, purpose, papers, reply date, reason for decision
