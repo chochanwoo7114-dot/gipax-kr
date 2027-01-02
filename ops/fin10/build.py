@@ -104,4 +104,4 @@ for f in glob.glob(R+'/bohumwhy/**/index.html',recursive=True):
     open(f,'w',encoding='utf8').write(z)
 # 첫 문장과 묻고 답하기(글은 ops/onto/qa/홈.txt)
 import subprocess as _q,sys as _y
-_q.run([_y.executable,R+'/ops/onto/qa.py','--only']+list(FH),check=True)
+_q.run([_y.executable,R+'/ops/onto/qa.py','--only']+list(FH)+['money100'],check=True)

@@ -55,3 +55,6 @@ if '--og' in sys.argv:
     AL=[(k,x['n'],x['h'],x['c'],x['m']) for k,x in H.items()]+[('trade','현장과 공장 도구 100','계산기 말고<br>결정을 도와 드립니다',c,mk)]
     exec('if 1:\n'+src[src.index("    with sync_playwright()"):src.index("print(len(T)")])
 print(len(H),'홈',len(ids),'앱')
+# 첫 문장과 묻고 답하기(글은 ops/onto/qa/홈.txt)
+import subprocess as _q,sys as _y
+_q.run([_y.executable,R+'/ops/onto/qa.py','--only','trade'],check=True)

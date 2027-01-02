@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """홈마다 첫 문장, 화면 설명, 묻고 답하기를 넣는다(AI 답에 바르게 나오게, 2026-12-31 대표 지시).
-글은 ops/onto/qa/홈.txt 한 파일이 홈 하나다. L 첫 문장, D 화면 설명, A 이 글 앞에 넣는다, P 첫 문장을 넣을 자리(없으면 h1 바로 뒤), H 제목, Q 물음|답(3~5개), S 출처와 확인한 날.
+글은 ops/onto/qa/홈.txt 한 파일이 홈 하나다. L 첫 문장, D 화면 설명, A 이 글 앞에 넣는다, P 첫 문장을 넣을 자리(없으면 h1 바로 뒤, <로 시작하면 그 글 바로 앞), H 제목, Q 물음|답(3~5개), S 출처와 확인한 날.
 화면에 보이는 글과 검색용 표시가 같은 글이다. 숨긴 글은 넣지 않는다. 확인한 것만 적는다. 여러 번 돌려도 결과가 같다.
 쓰는 법: python3 ops/onto/qa.py [--only 홈 홈]   홈 화면을 다시 만든 뒤, ops/geo/org.py 앞에 돌린다."""
 import os,re,sys,json,html,glob
@@ -31,6 +31,7 @@ for f in sorted(glob.glob(D+'/qa/*.txt')):
     lead=f'<!--oqa--><p class="oql">{E(x["L"])}</p><!--/oqa-->'
     i=s.index('</h1>')+5
     if x.get('P')=='.hero .w':i=s.index('</label>',i)+8
+    elif x.get('P','').startswith('<'):assert s.count(x['P'])==1,k;i=s.index(x['P'])
     s=s[:i]+lead+s[i:]
     ld={'@context':'https://schema.org','@type':'FAQPage','@id':f'{W}/{k}/#oqa','inLanguage':'ko','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in Q]}
     # 이미 있는 묻고 답하기 표시와 겹치지 않게, 있으면 표시는 하나만 둔다
