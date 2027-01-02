@@ -277,5 +277,5 @@ AI와 겨루지 않고, AI로 만든 것을 들고 온 사람에게 확인, 바�
 상황판 https://gipguard.kr/now/ 는 `now.py` 한 곳, 여러 홈의 빨간 한 줄은 `link.py`(끄려면 --off). 홈을 다시 만든 뒤 link.py 를 돌린다. 확인된 것만 날짜와 출처를 붙여 적고 이레마다 다시 확인한다. "100% 막는다"거나 해커가 공항을 멈췄다고 쓰지 않는다. 우리 시스템의 약한 곳은 공개 화면과 저장소에 적지 않고 대표께만 말씀드린다.
 
 ## 대표 홈 열 곳의 계약 브리핑 (2027-01-03 대표 지시)
-1,000만 원 이상 계약자에게 보이는 브리핑이 열 홈(total, package, package/world, app1000, city, doneclass, newsroom, sitecheck, pro, gipguard.kr) 안에 `#brief` 로 있고 모음은 `/brief/` 다. 글은 `ops/brief10/d/홈.txt`, 모양은 `skin.py`(홈마다 다르다), 움직임은 `brief.js`. 차례는 지금, 그대로 두면, 바꾼 뒤, 달라지는 열두 가지(붉은 굵은 테두리, 대표 지시), 근거 100가지, 계약 순서다. 주소 뒤에 `?brief=1` 을 붙이면 바로 큰 화면으로 열린다.
+1,000만 원 이상 계약자에게 보이는 브리핑이 열 홈(total, package, package/world, app1000, city, doneclass, newsroom, sitecheck, pro, gipguard.kr) 안에 `#brief` 로 있고 모음은 `/briefing/` 이다(`/brief/` 는 조합 소식지 도구, `/contract/` 는 다른 홈이라 건드리지 않는다). 글은 `ops/brief10/d/홈.txt`, 모양은 `skin.py`(홈마다 다르다), 움직임은 `brief.js`. 차례는 지금, 그대로 두면, 바꾼 뒤, 달라지는 열두 가지(붉은 굵은 테두리, 대표 지시), 근거 100가지, 계약 순서다. 주소 뒤에 `?brief=1` 을 붙이면 바로 큰 화면으로 열린다.
 홈 화면을 다시 만든 뒤에는 `python3 ops/brief10/build.py` → `python3 ops/brief10/web.py`(틀림 0). total 은 스스로 부른다. 상품 값이나 내용이 바뀌면 d/홈.txt 의 B 줄과 P 줄도 고친다. 수치는 상품에 적힌 수, 출처가 있는 통계, 손님 숫자로 한 셈뿐이고 납품 실적이나 효과를 지어내지 않는다. 납품 기록이 생기면 TRU 의 첫 줄과 `bf-x` 글부터 고친다.

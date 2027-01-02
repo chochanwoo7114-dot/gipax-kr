@@ -17,4 +17,6 @@ for n in(2,4,13,20):
 import re
 for x in('AIza'+'b'*35,'ghp_'+'a'*36,'-----BEGIN PRIVATE KEY'):
     if not re.search(g.KEY,x):e+=1;print('놓침 7')
+m=lambda a,s:'<title>'+a+'</title>'+' '.join(s+c for c in '가나다라마바사아자차카타파하거너더러머버서어저처커터퍼허고노도로모보소오조초코토포호구누두루무부')
+if not g.over(m('조합 소식지','소식'),m('계약 브리핑','계약')) or g.over(m('조합 소식지','소식'),m('조합 소식지 만들기','계약')):e+=1;print('놓침 21')
 print('문 시험',len(BAD)+len(GOOD)+7,'틀림',e);raise SystemExit(1 if e else 0)

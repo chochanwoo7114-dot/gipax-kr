@@ -9,7 +9,7 @@ AI가 만든 것을 같은 AI의 말로 믿지 않고, 정해진 계산과 대�
 import os,re,sys,json,html,subprocess,datetime,collections
 from urllib.parse import urljoin,unquote
 A=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(A))
-NAME={1:'합치다 만 흔적',2:'자료 파일이 깨짐',3:'프로그램 글이 깨짐',4:'끊긴 길',5:'지운 파일을 아직 부름',6:'제목이나 설명이 없음',7:'열쇠나 비밀번호가 보임',8:'주민등록번호 모양',9:'셈이 틀림',10:'없는 날짜나 틀린 요일',11:'못 지킬 약속',12:'채우다 만 글',13:'옛 판매자 표시',14:'같은 문장이 너무 여러 번',15:'한꺼번에 너무 많이 지움',16:'본문이 갑자기 줄어듦',17:'계좌번호가 다른 곳에 보임',18:'값 검사',19:'딸린 시험',20:'겹친 이름표(id)'}
+NAME={1:'합치다 만 흔적',2:'자료 파일이 깨짐',3:'프로그램 글이 깨짐',4:'끊긴 길',5:'지운 파일을 아직 부름',6:'제목이나 설명이 없음',7:'열쇠나 비밀번호가 보임',8:'주민등록번호 모양',9:'셈이 틀림',10:'없는 날짜나 틀린 요일',11:'못 지킬 약속',12:'채우다 만 글',13:'옛 판매자 표시',14:'같은 문장이 너무 여러 번',15:'한꺼번에 너무 많이 지움',16:'본문이 갑자기 줄어듦',17:'계좌번호가 다른 곳에 보임',18:'값 검사',19:'딸린 시험',20:'겹친 이름표(id)',21:'있던 다른 화면을 덮어씀'}
 LOOK={101:'출처 없이 조사나 통계를 말함',102:'사람이 한 말로 적음',103:'가장 크다, 처음이라고 말함'}
 bad=[];look=[]
 OKS=[l.split('|') for l in open(A+'/ok.txt',encoding='utf8').read().splitlines() if l and l[0]!='#'] if os.path.exists(A+'/ok.txt') else []
@@ -85,6 +85,11 @@ def page(f,s,names):
     for x in q100.claims(t):no(11,f,x)
     words(f,t)
     if re.search(r'882-01-04477|대표\s*조광진',t):no(13,f,'앞 판매자 표시')
+def over(o,w):
+    """같은 주소의 화면이 전혀 다른 내용으로 바뀌었나(새 화면을 만들다 있던 홈을 덮은 일, 2027-01-03)"""
+    g=lambda s:set(re.findall(r'[가-힣A-Za-z]{2,}',(re.search(r'<title[^>]*>([^<|]*)',s) or [0,''])[1]));b=lambda s:set(re.findall(r'[가-힣]{2,}',plain(s)))
+    if not o or not w or 'http-equiv="refresh"' in w[:4000]:return False
+    a,c,m,n=g(o),g(w),b(o),b(w);return bool(a) and not a&c and len(m)>40 and len(m&n)<len(m)*.25
 def run(fs,all_=False):
     acc=re.search(r"ACCOUNT\s*=\s*['\"{][^;]*?(\d{3}-\d{4}-\d{4}-\d{2})",open(R+'/ops/bank/Order.gs',encoding='utf8').read());acc=acc and acc[1];js=[]
     for f in fs:
@@ -130,6 +135,7 @@ def main():
             if f in de or not m.isdigit():continue
             o=git('show',f'{up}:{f}');w=open(R+'/'+f,encoding='utf8',errors='replace').read() if os.path.isfile(R+'/'+f) else ''
             x,y=len(plain(o)),len(plain(w))
+            if over(o,w):no(21,f,(re.search(r'<title[^>]*>([^<]*)',o) or [0,''])[1])
             if x>1500 and y<x*.5:no(16,f,f'{x:,}자에서 {y:,}자로')
         ch=' '.join(fs)
         if re.search(r'pay/|200/find\.json|ops/(?:ladder|pricing)/',ch):
@@ -147,6 +153,6 @@ def main():
     for k in sorted(L):
         print(f'\n사람이 볼 것. {LOOK[k]}: {L[k]}곳')
         for _,f,w in [x for x in look if x[0]==k][:400 if '-v' in a else 5]:print('   ',w)
-    print(f'\n크로스체크 문: {n}, 스무 가지 확인, 틀림 {len(bad)}, 사람이 볼 것 {len(look)}, {(datetime.datetime.now()-t0).seconds}초')
+    print(f'\n크로스체크 문: {n}, 스물한 가지 확인, 틀림 {len(bad)}, 사람이 볼 것 {len(look)}, {(datetime.datetime.now()-t0).seconds}초')
     if bad:print('틀린 곳을 고친 뒤 다시 올리세요. 맞는 글이면 ops/gate/ok.txt 에 까닭을 적으세요.');sys.exit(1)
 if __name__=='__main__':main()
