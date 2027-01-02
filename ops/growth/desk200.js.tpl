@@ -74,8 +74,11 @@
     b.innerHTML = '<b>200개 홈 십자 연동표</b><span>맞닿은 다섯 곳을 함께 쓰면 일이 이어집니다. 칸을 누르면 홈이 열립니다.<em> 옆으로 밀면 더 나옵니다.</em></span><iframe title="GIPAX ORBIT 200개 홈 십자 연동표" loading="lazy" src="https://www.gipax.kr/200/cross/?v=__XV__#i=' + (m ? m[3] : 0) + '"></iframe>'; return b;
   }
   // 2026-12-30 대표 지시: 도메인이 따로 있는 홈도 지팍스 오르빗 종합 지주(gipax.kr/holding/)로 이어진다. 명단은 gipax-kr/ops/holding/domains.txt
+  function at300() { var m = L.filter(function (x) { var h = N(U(x[1])); return x[3] && (h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0); })[0]; return m ? m[3] : 0; }
   function hold() {
     var o = D.createDocumentFragment(), t = D.createElement('a'); t.className = 'g24 gho'; t.href = 'https://www.gipax.kr/total/'; t.innerHTML = '<b>GIPAX ORBIT</b><span>24개국 바이어를 위한 대표 홈. 상품, 값, 소셜 현황을 한 곳에서 봅니다</span>'; o.appendChild(t); var k = D.createElement('a'); k.className = 'g24 gho'; k.href = 'https://www.gipax.kr/aimarketing/'; k.innerHTML = '<b>GIPAX AI MARKETING</b><span>AI에게 물었을 때 우리 회사가 나오는지 재고, 회사 자료를 갖춥니다</span>'; o.appendChild(k);
+    // 2027-01-03 대표 지시: 홈 300곳을 대표 홈 열 곳으로 묶은 방사형 연동표 (만드는 곳 ops/radial)
+    var r = D.createElement('a'), ri = at300(); r.className = 'g24 gho'; r.href = 'https://www.gipax.kr/300/' + (ri ? '#i=' + ri : ''); r.innerHTML = '<b>홈 300 방사형 연동표</b><span>대표 홈 열 곳에서 필요한 홈으로 이어집니다. 지금 보시는 홈의 자리를 노란색으로 보여 드립니다</span>'; if (!ri) r.lastChild.textContent = '대표 홈 열 곳에서 필요한 홈으로 이어집니다'; o.appendChild(r);
     if (/^gipax\.kr\/holding/.test(bare)) return o; var a = D.createElement('a'); a.className = 'g24 gho'; a.href = 'https://www.gipax.kr/holding/';
     a.innerHTML = '<b>지팍스 오르빗 종합 지주</b><span>gipax.kr 하나로 홈, 앱, 책을 모두 찾습니다</span>'; o.appendChild(a); return o;
   }
@@ -86,7 +89,8 @@
   // 2027-01-03 대표 지시: 지팍스 오르빗 대표 홈에는 이미 연동표와 안내가 있으므로 배너와 펼쳐보기만 연동표 밑에 놓는다
   var ORB = /^gipax\.kr\/total$/.test(bare) && D.getElementById('cross200');
   function orbit() {
-    css(); var d = D.createElement('div'), b = D.createElement('div'), u = grid(); d.id = 'gip-desk'; d.className = 'd2s'; d.style.cssText = 'max-width:none;margin:57px 0 0;padding:0'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', '전체 홈페이지 배너'); b.appendChild(u); b.appendChild(more(u)); d.appendChild(b); var w = D.createElement('div'); w.className = 'w'; w.appendChild(d); ORB.appendChild(w);
+    css(); var d = D.createElement('div'), b = D.createElement('div'), u = grid(); d.id = 'gip-desk'; d.className = 'd2s'; d.style.cssText = 'max-width:none;margin:57px 0 0;padding:0'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', '전체 홈페이지 배너'); b.appendChild(u); b.appendChild(more(u));
+    var f = D.createElement('iframe'); f.title = '홈 300 방사형 연동표'; f.src = '/300/?in=1'; f.loading = 'lazy'; f.style.cssText = 'display:block;width:100%;height:' + (innerWidth < 1100 ? 2900 : 2700) + 'px;margin:0 0 57px;border:0'; addEventListener('message', function (e) { if (e.source === f.contentWindow && e.origin === location.origin && e.data && e.data.gip300 > 300) f.style.height = Math.ceil(e.data.gip300) + 'px'; }); d.appendChild(f); d.appendChild(b); var w = D.createElement('div'); w.className = 'w'; w.appendChild(d); ORB.appendChild(w);
   }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
