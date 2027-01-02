@@ -376,7 +376,7 @@ section.blk h2{font-weight:900;letter-spacing:-.02em}
 <section class="blk" id="etoday" aria-labelledby="h-et">
   <header><h2 id="h-et" data-t="etH">경제투데이 엔터·K-컬처</h2><p data-t="etP"></p></header>
   <ul class="etg" id="etBody"></ul>
-  <p class="etmore"><a href="https://www.e-today.kr/news/articleList.html?sc_section_code=S1N63&amp;view_type=sm" target="_blank" rel="noopener" data-t="etMore">경제투데이에서 더 보기 →</a></p>
+  <p class="etmore"><a href="https://www.e-today.kr/news/articleList.html?sc_section_code=S1N63&amp;view_type=sm" target="_blank" rel="noopener" data-t="etMore">경제투데이에서 더 보기</a></p>
 </section>
 
 <section class="blk" id="tips" aria-labelledby="h-tips">
@@ -659,13 +659,13 @@ function renderToday(){var el=$('todayBody');if(!el)return;
 var TTAB='tip';
 function renderTips(){var el=$('tipsBody'),tb=$('tTabs'),P=window.KW_TIPS||[],D=window.KW_TRAVEL||{};if(!el)return;
  if(tb)tb.innerHTML=[['tip','tabTip'],['stay','tabStay'],['place','tabPlace'],['food','tabFood'],['eat','tabEat']].map(function(a){return '<button type="button" role="tab" data-tt="'+a[0]+'" aria-selected="'+(TTAB===a[0])+'">'+tx(a[1])+'</button>'}).join('');
- if(TTAB!=='tip'){var L=D[TTAB]||[];el.innerHTML='<div class="tipbox"><ul class="tgrid">'+L.map(function(t){var ko=lang==='ko';return '<li><span><span class="tg" style="margin:0">'+esc(ko?t[0]:t[1])+'</span></span><h4>'+esc(ko?t[2]:t[3])+'</h4><p>'+esc(ko?t[4]:t[5])+'</p><a href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(t[6])+'" target="_blank" rel="noopener noreferrer">📍 '+tx('mapGo')+' →</a></li>'}).join('')+'</ul></div>';return}
+ if(TTAB!=='tip'){var L=D[TTAB]||[];el.innerHTML='<div class="tipbox"><ul class="tgrid">'+L.map(function(t){var ko=lang==='ko';return '<li><span><span class="tg" style="margin:0">'+esc(ko?t[0]:t[1])+'</span></span><h4>'+esc(ko?t[2]:t[3])+'</h4><p>'+esc(ko?t[4]:t[5])+'</p><a href="https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(t[6])+'" target="_blank" rel="noopener noreferrer">📍 '+tx('mapGo')+'</a></li>'}).join('')+'</ul></div>';return}
  if(!P.length)return;
  var now=new Date(Date.now()+9*36e5),day=Math.floor(now.getTime()/864e5),n=P.length,pick=[];
  var ord=[],sd=20261212;for(var i=0;i<n;i++)ord.push(i);for(i=n-1;i>0;i--){sd=(sd*1103515245+12345)%2147483648;var r=sd%(i+1),t0=ord[i];ord[i]=ord[r];ord[r]=t0}
  for(var j=0;j<3;j++)pick.push(P[ord[(day*3+j)%n]]);
  var ds=now.getUTCFullYear()+'.'+(now.getUTCMonth()+1)+'.'+now.getUTCDate();
- el.innerHTML='<div class="tipbox"><p class="tday">'+(lang==='ko'?'오늘의 꿀팁 · ':'Today\'s tips · ')+ds+'</p><ul class="tips3">'+pick.map(function(t){return '<li><span class="ic" aria-hidden="true">'+t[2]+'</span><span class="tg">'+esc(lang==='ko'?t[0]:t[1])+'</span><p>'+esc(lang==='ko'?t[3]:t[4])+'</p></li>'}).join('')+'</ul><a class="tmore" href="#news" data-cat="travel">'+tx('tipsMore')+' →</a></div>'}
+ el.innerHTML='<div class="tipbox"><p class="tday">'+(lang==='ko'?'오늘의 꿀팁 · ':'Today\'s tips · ')+ds+'</p><ul class="tips3">'+pick.map(function(t){return '<li><span class="ic" aria-hidden="true">'+t[2]+'</span><span class="tg">'+esc(lang==='ko'?t[0]:t[1])+'</span><p>'+esc(lang==='ko'?t[3]:t[4])+'</p></li>'}).join('')+'</ul><a class="tmore" href="#news" data-cat="travel">'+tx('tipsMore')+'</a></div>'}
 var BIZ=[
  ['🎙️','#0047A0','12개 언어 AI 더빙 영상','12-language AI dubbing','브랜드·크리에이터','Brands & creators','한국어 영상 하나를 12개 언어 목소리·자막으로. 1분 무료 샘플부터.','One Korean video in 12 voices and subtitles — start with a free 1-minute sample.','https://www.gipax.kr/dub',1],
  ['👘','#CD2E3A','한복 안내자 환영 영상 제작','Hanbok-host welcome videos','지자체·관광지·기관','Cities, attractions & institutions','이 페이지 맨 위 영상처럼, 우리 지역·브랜드를 12개 언어로 소개하는 안내자 영상을 만들어 드립니다.','Like the video at the top of this page: a host who welcomes visitors to your place or brand in 12 languages.','mail',0],
@@ -681,7 +681,7 @@ var BIZ=[
  ['📊','#0B7285','한국 시장 진출 리포트','Korea market reports','해외 기업·투자자','Global companies & investors','인텔코어가 한국 산업·소비 흐름을 정리해 드립니다. 투자 권유가 아닌 정보 제공입니다.','INTELCORE briefs you on Korean industries and consumer trends — information, not investment advice.','https://intelcore.kr/',0]
 ];
 function renderBiz(){var el=$('bizBody');if(!el)return;var ko=lang==='ko';
- el.innerHTML=BIZ.map(function(b,i){var tel=b[8]==='mail';var href=tel?'mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[한류지금 비즈니스] '+b[2]+' 문의')+'&body='+encodeURIComponent('회사/기관명:\n담당자:\n연락처:\n문의 내용:\n'):b[8];return '<li style="--c:'+b[1]+'">'+(b[9]?'<span class="free">'+tx('bizFree')+'</span>':'')+'<span class="no">'+('0'+(i+1)).slice(-2)+'</span><span class="ic" aria-hidden="true">'+b[0]+'</span><h3>'+esc(ko?b[2]:b[3])+'</h3><p class="who">'+esc(ko?b[4]:b[5])+'</p><p class="d">'+esc(ko?b[6]:b[7])+'</p><a class="go" href="'+esc(href)+'"'+(tel?'':' target="_blank" rel="noopener"')+'>'+tx(tel?'bizAsk':'bizGo')+' →</a></li>'}).join('')}
+ el.innerHTML=BIZ.map(function(b,i){var tel=b[8]==='mail';var href=tel?'mailto:news@dailypress.co.kr?subject='+encodeURIComponent('[한류지금 비즈니스] '+b[2]+' 문의')+'&body='+encodeURIComponent('회사/기관명:\n담당자:\n연락처:\n문의 내용:\n'):b[8];return '<li style="--c:'+b[1]+'">'+(b[9]?'<span class="free">'+tx('bizFree')+'</span>':'')+'<span class="no">'+('0'+(i+1)).slice(-2)+'</span><span class="ic" aria-hidden="true">'+b[0]+'</span><h3>'+esc(ko?b[2]:b[3])+'</h3><p class="who">'+esc(ko?b[4]:b[5])+'</p><p class="d">'+esc(ko?b[6]:b[7])+'</p><a class="go" href="'+esc(href)+'"'+(tel?'':' target="_blank" rel="noopener"')+'>'+tx(tel?'bizAsk':'bizGo')+'</a></li>'}).join('')}
 function renderStatic(){renderBiz();renderTips();
  document.documentElement.lang=lang;
  document.querySelectorAll('[data-t]').forEach(function(el){var v=T[el.getAttribute('data-t')];if(v)el.textContent=v[L()]});

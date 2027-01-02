@@ -65,7 +65,7 @@ var chips=[].slice.call(document.querySelectorAll('.chip')),items=[].slice.call(
 chips.forEach(function(b){b.onclick=function(){chips.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var f=b.dataset.f;items.forEach(function(li){li.hidden=!(f==='all'||li.dataset.c===f)})}});
 function ck(id,out,msg){var b=q(id);function u(){var n=b.querySelectorAll('input:checked').length,t=b.querySelectorAll('input').length;q(out).innerHTML=t+'개 중 <b>'+n+'개</b> 준비됨'+(n<t?' · '+msg:' · 다 준비되었습니다.')}b.addEventListener('change',u);u()};ck('bl','blo','홈택스·정부24에서 대부분 발급됩니다');
 function b(){var s=['경영안정·자금'];if(q('b3').checked)s.push('상권·골목');if(q('b4').checked)s.push('디지털·스마트상점');if(q('b5').checked)s.push('배달·온라인 판로');if(q('b6').checked)s.push('폐업·재기');if(+q('b2').value>0)s.push('고용·사회보험');s.push('업종별','지역별');
-q('bo').innerHTML='살펴볼 묶음: <b>'+s.join(' · ')+'</b><br><a href="https://policyfund.co.kr/">정책자금에서 지금 받을 수 있는 자금 보기 →</a><br><span style="font-size:13px">GIP는 대출을 알선하지 않으며, 신청은 대표님이 직접 하십니다.</span>'}
+q('bo').innerHTML='살펴볼 묶음: <b>'+s.join(' · ')+'</b><br><a href="https://policyfund.co.kr/">정책자금에서 지금 받을 수 있는 자금 보기</a><br><span style="font-size:13px">GIP는 대출을 알선하지 않으며, 신청은 대표님이 직접 하십니다.</span>'}
 ['b1','b2','b3','b4','b5','b6'].forEach(function(k){q(k).addEventListener('change',b)});b();
 })();</script>
 <p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">개인정보처리방침</a></p>

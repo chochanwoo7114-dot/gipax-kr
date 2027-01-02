@@ -89,7 +89,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <span class="kick">무료 상품 · 가입 없이 바로</span>
   <h1>손주에게 묻기 미안했던 것,<br>또래 선생님에게 편하게 배웁니다</h1>
   <p>같은 세대 선생님이 천천히, 여러 번 알려 드립니다. 30문항 진단으로 지금 할 수 있는 것과 배울 것을 나누고, 맞는 수업부터 시작하세요.</p>
-  <a class="btn" href="#tool">나에게 맞는 수업 찾기 →</a><a class="btn ghost" href="#teach">강사로 등록하기</a>
+  <a class="btn" href="#tool">나에게 맞는 수업 찾기</a><a class="btn ghost" href="#teach">강사로 등록하기</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
 </div></div><div id="gip-find"></div>
 <main id="gip-main">
@@ -117,7 +117,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <h2>자주 묻는 질문</h2>
   <details><summary>진단 결과는 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다.</p></details><details><summary>스마트폰이 전혀 처음이어도 되나요?</summary><p>네. 폰 기초 수업은 전화 받기부터 시작합니다. 가족이 처음 한 번 옆에서 접속을 도와주시면 좋습니다.</p></details><details><summary>복지관에서 단체로 열 수 있나요?</summary><p>단체 수업 프로그램으로 담당자분이 직접 운영하실 수 있고, 강사 파견은 02-783-3114로 문의하세요.</p></details><details><summary>강사가 되면 보수를 받나요?</summary><p>수업 단위로 강의료를 드립니다. 금액은 수업 형태에 따라 등록 때 안내합니다.</p></details><details><summary>퀴즈 결과가 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 이름이나 전화번호를 묻지 않습니다.</p></details><details><summary>이미 돈을 보냈다면 어떻게 하나요?</summary><p>바로 112나 보낸 은행 고객센터에 전화해 지급정지를 요청하세요. 빠를수록 돌려받을 가능성이 커집니다.</p></details><details><summary>부모님이 스마트폰을 처음 쓰세요.</summary><p>큰 글씨 따라하기 책자와 폰 도우미 월 이용권으로 한 주에 하나씩 익히시길 권합니다. 나라에서 하는 디지털 배움터 교육도 주민센터에 문의해 보세요.</p></details><details><summary>경로당 단체 교육도 되나요?</summary><p>경로당·복지관 사기 예방 교육 키트로 담당자분이 직접 진행하실 수 있습니다. 출강 문의는 02-783-3114로 해 주세요.</p></details>
   <h2 style="margin-top:28px">함께 쓰면 좋은 GIP 홈</h2>
-  <div class="nxs"><a class="nx" href="https://www.gipax.kr/seniorpro/">경력 이음 · 강사 등록 →</a><a class="nx" href="https://www.gipax.kr/friends/">시니어 친구 찾기 →</a><a class="nx" href="https://www.gipax.kr/ceoclass/">사장님 공부방 →</a></div>
+  <div class="nxs"><a class="nx" href="https://www.gipax.kr/seniorpro/">경력 이음 · 강사 등록</a><a class="nx" href="https://www.gipax.kr/friends/">시니어 친구 찾기</a><a class="nx" href="https://www.gipax.kr/ceoclass/">사장님 공부방</a></div>
 </div></section>
 </main>
 <footer class="ft"><div class="w">
@@ -196,7 +196,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
       el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){
         var right=+b.dataset.a===q[1];if(right)score++;
         el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});
-        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음 →</button></div>';
+        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음</button></div>';
         $(k+'n').onclick=function(){i++;show()};
       }});
     }

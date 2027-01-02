@@ -89,7 +89,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <span class="kick">무료 상품 · 빈집 소유자·상속인·마을·지자체용</span>
   <h1>비워 둔 집,<br>팔까 고칠까 빌려줄까</h1>
   <p>빈집은 두면 둘수록 값이 떨어지고 관리 부담만 커집니다. 권리 정리부터 건물 상태, 수요, 돈, 활용 방향, 관리까지 30문항으로 점검하고, 고쳐서 빌려줄 때 누가 얼마를 받는지 미리 계산해 보세요.</p>
-  <a class="btn" href="#tool">무료 빈집 갈 길 진단 →</a><a class="btn ghost" href="#calc">수익 나눔 계산기</a>
+  <a class="btn" href="#tool">무료 빈집 갈 길 진단</a><a class="btn ghost" href="#calc">수익 나눔 계산기</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
 </div></div><div id="gip-find"></div>
 <main id="gip-main">
@@ -258,7 +258,7 @@ $('bsGo').addEventListener('click',sh);$('bsPr').addEventListener('click',functi
   <h2>자주 묻는 질문</h2>
   <details><summary>빈집을 팔아 주거나 세입자를 구해 주나요?</summary><p>아니요. 빈집 이음은 공인중개사가 아니어서 거래를 중개하지 않습니다. 진단·계산·서식으로 준비를 돕고, 거래는 지역 공인중개사와 진행하세요.</p></details><details><summary>지원금은 얼마나 받을 수 있나요?</summary><p>철거·수리 지원은 지자체마다 금액과 조건이 다르고 보통 연초에 모집합니다. 빈집이 있는 시·군·구 공고를 먼저 확인하세요. 지원금 신청 키트에 찾는 법을 담았습니다.</p></details><details><summary>빈집으로 민박을 할 수 있나요?</summary><p>농어촌 빈집을 활용한 빈집재생민박 제도가 법에 담겨 2027년 10월 시행될 예정입니다. 시행 전까지는 지금 제도의 요건을 따라야 하므로 시·군·구에 먼저 확인하세요.</p></details><details><summary>일본 빈집도 살 수 있나요?</summary><p>일본은 외국인도 부동산을 살 수 있지만, 세금·관리·현지 절차를 미리 알아야 합니다. 일본 빈집 안내서는 정보 자료이며 실제 거래는 현지 자격자와 진행합니다.</p></details><details><summary>진단 결과는 어디에 저장되나요?</summary><p>이 브라우저 안에만 저장됩니다. 서버로 보내지 않습니다.</p></details>
   <h2 style="margin-top:28px">함께 쓰면 좋은 GIP 홈</h2>
-  <div class="nxs"><a class="nx" href="https://www.gipax.kr/ending/">마무리 준비 · 상속 준비 →</a><a class="nx" href="https://www.gipax.kr/ansim/">부모님 안심 →</a><a class="nx" href="https://www.gipax.kr/govai/">공공 AI 이음 · 공공기관 AI 도입 →</a><a class="nx" href="https://www.gipax.kr/rulekeep/">기준지킴 · 정부 지원 기관 기준 점검 →</a></div>
+  <div class="nxs"><a class="nx" href="https://www.gipax.kr/ending/">마무리 준비 · 상속 준비</a><a class="nx" href="https://www.gipax.kr/ansim/">부모님 안심</a><a class="nx" href="https://www.gipax.kr/govai/">공공 AI 이음 · 공공기관 AI 도입</a><a class="nx" href="https://www.gipax.kr/rulekeep/">기준지킴 · 정부 지원 기관 기준 점검</a></div>
 </div></section>
 <section style="max-width:1100px;margin:0 auto;padding:16px"><p style="border:2px solid #2F5D3A;background:#F1F6EE;border-radius:10px;padding:14px 18px;margin:0"><b style="color:#2F5D3A">빈집 말고 놀리는 땅도 있다면</b> — 농지연금·산지연금·매수청구·조상 땅 찾기 등 10가지 길을 <a href="https://www.gipax.kr/landpension/">잠든 땅 연금</a>에서 1분 만에 찾아보세요.</p></section></main>
 <footer class="ft"><div class="w">
@@ -337,7 +337,7 @@ $('bsGo').addEventListener('click',sh);$('bsPr').addEventListener('click',functi
       el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){
         var right=+b.dataset.a===q[1];if(right)score++;
         el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});
-        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음 →</button></div>';
+        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음</button></div>';
         $(k+'n').onclick=function(){i++;show()};
       }});
     }

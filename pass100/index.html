@@ -64,7 +64,7 @@ var chips=[].slice.call(document.querySelectorAll('.chip')),items=[].slice.call(
 chips.forEach(function(b){b.onclick=function(){chips.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var f=b.dataset.f;items.forEach(function(li){li.hidden=!(f==='all'||li.dataset.c===f)})}});
 function ck(id,out,msg){var b=q(id);function u(){var n=b.querySelectorAll('input:checked').length,t=b.querySelectorAll('input').length;q(out).innerHTML=t+'개 중 <b>'+n+'개</b> 준비됨'+(n<t?' · '+msg:' · 다 준비되었습니다.')}b.addEventListener('change',u);u()};ck('al','alo','빈 항목부터 채우면 점수가 오릅니다');
 function a(){var s=[],r=+q('a2').value;if(q('a3').value==='1')s.push('재도전·재창업');if(r===0)s.push('예비창업');if(r===1)s.push('초기창업');if(r>=2)s.push('사후관리·성장');if(q('a4').value==='1')s.push('기술창업·R&D');s.push(q('a5').value==='2'?'발표·평가':'사업계획서');
-q('ao').innerHTML='먼저 볼 묶음: <b>'+s.join(' · ')+'</b><br><a href="/challenge/">창업 도전실에서 지금 열린 공고 보기 →</a><br><span style="font-size:13px">선정은 각 기관 심사로 정해지며 GIP는 선정을 보장하지 않습니다.</span>'}
+q('ao').innerHTML='먼저 볼 묶음: <b>'+s.join(' · ')+'</b><br><a href="/challenge/">창업 도전실에서 지금 열린 공고 보기</a><br><span style="font-size:13px">선정은 각 기관 심사로 정해지며 GIP는 선정을 보장하지 않습니다.</span>'}
 ['a1','a2','a3','a4','a5'].forEach(function(k){q(k).addEventListener('change',a)});a();
 })();</script>
 <p class="gip-priv" style="margin:0;padding:12px 16px;text-align:center;font-size:14px;line-height:1.6;background:#fff;color:#333"><a href="https://www.gipax.kr/#privacy" style="color:#1a4b8c;display:inline-block;padding:6px 4px">개인정보처리방침</a></p>

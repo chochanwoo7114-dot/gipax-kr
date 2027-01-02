@@ -89,7 +89,7 @@ footer.ft .w{padding:22px 16px;font-size:15px;color:var(--sub)}
   <span class="kick">무료 상품 · 기관 운영자용 점검</span>
   <h1>모르고 한 실수도<br>환수 대상이 됩니다</h1>
   <p>정부 돈을 받는 기관은 기록·결제·회계·게시 기준이 까다롭고 해마다 바뀝니다. 30문항 공통 점검과 분야별 8문항 점검으로 우리 기관의 빈틈을 먼저 찾으세요.</p>
-  <a class="btn" href="#tool">무료 공통 점검 30문항 →</a><a class="btn ghost" href="#tools">무료 도구 6종</a>
+  <a class="btn" href="#tool">무료 공통 점검 30문항</a><a class="btn ghost" href="#tools">무료 도구 6종</a>
   <p class="note hn">답한 내용은 서버로 보내지 않고 이 브라우저 안에서만 저장됩니다.</p>
 </div></div><div id="gip-find"></div>
 <main id="gip-main">
@@ -345,7 +345,7 @@ sel('rd');fromHash();window.addEventListener('hashchange',fromHash);
   <h2>자주 묻는 질문</h2>
   <details><summary>점검 결과가 서버로 가나요?</summary><p>아니요. 결과는 이 브라우저 안에만 저장됩니다.</p></details><details><summary>점검을 통과하면 환수를 피할 수 있나요?</summary><p>아니요. 자주 적발되는 곳을 미리 찾는 도구일 뿐, 행정기관의 판단을 대신하지 않습니다. 최종 기준은 그해 지침과 담당 기관 안내를 따르세요.</p></details><details><summary>이미 환수 통보를 받았는데 도와주나요?</summary><p>법률 대리는 하지 않습니다. 통보서의 기한과 절차를 확인하고 변호사·행정사와 상의하세요.</p></details><details><summary>우리 분야가 목록에 없으면요?</summary><p>공통 30문항은 정부 지원을 받는 기관이면 모두 해당됩니다. 분야 추가는 이메일로 요청해 주세요.</p></details>
   <h2 style="margin-top:28px">함께 쓰면 좋은 GIP 홈</h2>
-  <div class="nxs"><a class="nx" href="https://www.gipax.kr/carecenter/">돌봄센터 도우미 →</a><a class="nx" href="https://www.gipax.kr/safety/">안전도움 →</a><a class="nx" href="https://www.gipax.kr/tax/">세무도움 →</a><a class="nx" href="https://ceo100portal.kr/">중소기업 지원 포털 →</a><a class="nx" href="https://www.gipax.kr/govai/">공공 AI 이음 →</a></div>
+  <div class="nxs"><a class="nx" href="https://www.gipax.kr/carecenter/">돌봄센터 도우미</a><a class="nx" href="https://www.gipax.kr/safety/">안전도움</a><a class="nx" href="https://www.gipax.kr/tax/">세무도움</a><a class="nx" href="https://ceo100portal.kr/">중소기업 지원 포털</a><a class="nx" href="https://www.gipax.kr/govai/">공공 AI 이음</a></div>
 </div></section>
 </main>
 <footer class="ft"><div class="w">
@@ -424,7 +424,7 @@ sel('rd');fromHash();window.addEventListener('hashchange',fromHash);
       el.querySelectorAll('[data-a]').forEach(function(b){b.onclick=function(){
         var right=+b.dataset.a===q[1];if(right)score++;
         el.querySelectorAll('[data-a]').forEach(function(x){x.disabled=true});
-        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음 →</button></div>';
+        $(k+'r').innerHTML='<div class="res '+(right?'good':'bad')+'"><b>'+(right?'맞았습니다.':'다시 볼까요?')+' 정답: '+(q[1]?'사기':'정상')+'</b><br>'+esc(q[2])+'</div><div class="ab" style="margin-top:12px"><button type="button" class="nx2" id="'+k+'n">다음</button></div>';
         $(k+'n').onclick=function(){i++;show()};
       }});
     }
