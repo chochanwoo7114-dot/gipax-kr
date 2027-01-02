@@ -102,3 +102,6 @@ for f in glob.glob(R+'/bohumwhy/**/index.html',recursive=True):
         k='</p></div></div><div class="w tl">';assert z.count(k)==1;z=z.replace(k,'</p><p class="hgo"><a href="#fight">대응 열 가지 보기</a><a href="#tip">제보하기</a></p></div></div><div class="w tl">')
         k='<section class="tlx" id="goods">';assert z.count(k)==1;z=z.replace(k,open(R+'/ops/fin10/ci.html',encoding='utf8').read().strip()+k)
     open(f,'w',encoding='utf8').write(z)
+# 첫 문장과 묻고 답하기(글은 ops/onto/qa/홈.txt)
+import subprocess as _q,sys as _y
+_q.run([_y.executable,R+'/ops/onto/qa.py','--only']+list(FH),check=True)

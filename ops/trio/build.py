@@ -58,3 +58,6 @@ open(R+'/where/t.css','w',encoding='utf8').write(rd(d+'/t.css'))
 # 국기 단추 (minwon/a.js 와 같은 일)
 m=rd(R+'/minwon/a.js');a=m.index("const fb=document");b=m.index('// 겪은 일로 찾기');open(R+'/where/flag.js','w',encoding='utf8').write('(()=>{'+m[a:b].strip()+'})();\n')
 print(len(WH),ND)
+# 첫 문장과 묻고 답하기(글은 ops/onto/qa/홈.txt)
+import subprocess as _q,sys as _y
+_q.run([_y.executable,R+'/ops/onto/qa.py','--only','mureum'],check=True)

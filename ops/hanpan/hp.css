@@ -25,3 +25,4 @@
 @media(max-width:600px){.pan.hw{margin:0 -9px}.hg{padding:12px 8px 18px}}
 @media print{.ht,.hx{display:none!important}}
 .hg .b:disabled{opacity:.35;cursor:default}
+@media(max-width:900px){.hg[data-game="yut"] .sd{display:contents}.hg[data-game="yut"] .bd{order:2}}

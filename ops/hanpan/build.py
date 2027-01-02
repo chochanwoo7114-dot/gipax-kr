@@ -28,7 +28,7 @@ def game(g,home=0):
     return f'''<div class="pan hw"><div class="hg" data-game="{g[0]}"><div class="hb"><span class="hd">오늘 판</span><p class="hs" role="status"></p></div><div class="bd" style="{z}"></div><div class="hr" hidden role="status"></div><div class="sd"><h2>{'오늘의 보자기' if home else '하는 법'}</h2><ul>{"".join(f"<li>{E(a)}</li>" for a in g[5])}</ul><div class="hx"></div><div class="ht"><button type="button" class="b o s" data-a="re">처음부터</button><button type="button" class="b o s" data-a="new">새 판</button><button type="button" class="b o s" data-a="today" hidden>오늘 판으로</button><button type="button" class="b o s" data-a="snd" aria-pressed="false">소리 켜기</button></div><p class="sm">기록은 이 기기에만 남습니다.</p></div></div></div>'''
 JS=lambda g:f'<script src="/hanpan/{g}.js?v={V}" defer></script>'
 def post(k,app=''):
-    p=f'{R}/{k}{app}/index.html';s=rd(p).replace(f'<link rel="stylesheet" href="/trend/t.css?v={V}">',f'<link rel="stylesheet" href="/trend/t.css?v={V}"><link rel="stylesheet" href="/pro/hi.css?v=2"><link rel="stylesheet" href="/hanpan/hp.css?v={V}">').replace('"@type":"WebApplication"','"@type":"VideoGame"' if 0 else '"@type":"WebApplication"').replace('UtilitiesApplication','GameApplication').replace(f'<script src="/hanpan/g.js?v={V}" defer></script>','')
+    p=f'{R}/{k}{app}/index.html';s=rd(p).replace(f'<link rel="stylesheet" href="/trend/t.css?v={V}">',f'<link rel="stylesheet" href="/trend/t.css?v={V}"><link rel="stylesheet" href="/pro/hi.css?v=2"><link rel="stylesheet" href="/hanpan/hp.css?v=2">').replace('"@type":"WebApplication"','"@type":"VideoGame"' if 0 else '"@type":"WebApplication"').replace('UtilitiesApplication','GameApplication').replace(f'<script src="/hanpan/g.js?v={V}" defer></script>','')
     s=s.replace('<script src="/hanpan/',f'<script src="/hanpan/g.js?v={V}" defer></script><script src="/hanpan/',1)
     if app:s=s.replace(f'<a class="lg" href="/{k}{app}/">',f'<a class="lg" href="/{k}/">').replace('<body style="','<body class="app" style="',1)
     open(p,'w',encoding='utf8').write(s)
@@ -48,3 +48,6 @@ if '--og' in sys.argv:
     AL=[('hanpan','하루한판','하루 한 판이면<br>충분합니다',C,mk)]+[('hanpan/'+g[0],'하루한판',g[1],C,IC(g[6])) for g in G]
     exec('if 1:\n'+src[src.index("    with sync_playwright()"):src.index("print(len(T)")])
 print(len(G),'게임')
+# 첫 문장과 묻고 답하기(글은 ops/onto/qa/홈.txt)
+import subprocess as _q,sys as _y
+_q.run([_y.executable,R+'/ops/onto/qa.py','--only','hanpan'],check=True)
