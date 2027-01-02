@@ -15,7 +15,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - run: git clone -q --depth 1 https://github.com/chochanwoo7114-dot/matgimai-com ../matgimai-com || echo "받지 못함"
       - run: pip install -q numpy && (git clone -q --depth 1 https://github.com/chochanwoo7114-dot/baroapp-kr ../baroapp-kr || true) && python3 ops/total/social.py && python3 ops/total/build.py && python3 ops/marketing/build.py && python3 ops/top100/apply.py --only /total/ && python3 ops/top100/apply.py --only /marketing/ && python3 ops/orbit/apply.py
       - name: commit

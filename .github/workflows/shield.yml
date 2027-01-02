@@ -1,0 +1,37 @@
+name: 우리 시스템 지킴이
+# 함께 쓰는 프로그램, 주문 화면, 도메인, 올린 사람을 하루 네 번 본다. 무료(공개 저장소)
+on:
+  schedule:
+    - cron: '41 3,9,15,21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ops/shield/**']
+permissions: {contents: write, issues: write}
+concurrency: {group: shield}
+jobs:
+  shield:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: {path: gipax-kr, fetch-depth: 300}
+      - run: git clone -q --depth 300 https://github.com/${{ github.repository_owner }}/baroapp-kr
+      - id: w
+        working-directory: gipax-kr
+        run: python3 ops/shield/watch.py | tee ../w.txt; exit ${PIPESTATUS[0]}
+      - name: 처음 본 도메인 값 적어 두기
+        if: always()
+        working-directory: gipax-kr
+        run: |
+          git add ops/shield/dns.json || true
+          git diff --cached --quiet && exit 0
+          git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
+          git commit -q -m "지킴이: 도메인 값 적기"; for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep 9; done
+      - name: 틀림이 있으면 알리기
+        if: failure()
+        working-directory: gipax-kr
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          n=$(gh issue list --state open --search "지킴이 in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file ../w.txt; else gh issue create --title "지킴이가 확인할 것을 찾았습니다" --body-file ../w.txt; fi

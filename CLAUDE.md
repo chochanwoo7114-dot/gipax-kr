@@ -271,3 +271,7 @@ AI와 겨루지 않고, AI로 만든 것을 들고 온 사람에게 확인, 바�
 ## 병원용 앱 세트 20가지 /app1000/hospital/ (2027-01-02 대표 지시)
 꼭 필요한 일 7, 환자 불편 해소 7, 혁신 행정 6이고 세트마다 앱이 꼭 셋이다. 글, 값, 앱은 `ops/hospital/sets.txt` 한 곳, 묶음 네 가지(HSP-N, HSP-P, HSP-I, HSP-ALL)의 값은 `build.py` 의 BN. 값은 대표 승인 전에는 화면에 내지 않는다(build.py 의 PRICE, 승인하시면 1 로 바꾸고 `ops/pricing/check.py --approve`). 순서: `python3 ops/hospital/build.py` → `APLIST=ops/hospital/apps.json node ops/app1000/test.js` → `python3 ops/hospital/link.py`(혁신 앱, 패키지관, 콜데스크 병원, 진료 전 한 장을 다시 만든 뒤에도) → `top100/apply.py --only app1000/hospital` → `python3 ops/hospital/web.py`(틀림 0) → `ops/pricing/check.py`. 납품 파일은 `ops/app1000/intra.py` 의 hospital 설정으로 저장소 밖에 만든다.
 써 보기는 무료이고 파는 것은 그 병원에 맞춘 판이다. 카드로 받지 않고 견적으로 받는다. 진단, 처방, 먹는 양, 의료광고를 넣지 않고 환자 이름과 병명을 적게 하지 않는다. 금식과 약에 관한 칸은 의료진이 정한 것만 적게 비워 둔다. 전자차트와 잇는다고 쓰지 않는다. 의료폐기물, 기록 보존, 감염병, 의무교육, 비급여 보고, 실손24 과태료는 해마다 1월과 7월에 다시 확인한다.
+
+## 우리 시스템 지킴이와 해킹 상황판 (2027-01-02 대표 지시)
+`ops/shield/` : `watch.py`(하루 네 번 shield.yml. 모든 홈이 함께 부르는 프로그램과 주문 화면이 저장소와 같은지, 도메인 값이 바뀌었는지, 모르는 사람이 올렸는지, 열쇠가 올라왔는지), `pin.py`(자동 작업이 부르는 남의 프로그램을 40자리 번호로 묶는다. 새 작업을 만들 때 이름표 v4 로 쓰지 않는다), `csp.py`(주문, 받기, 대표 확인 화면이 정해진 곳의 프로그램만 부르게 한다. 그 화면을 고치면 다시 돌리고 `ops/bank/web.py` 틀림 0). 도메인을 우리가 옮겼으면 `dns.json` 의 그 줄을 지운다. 새 사람이 올리게 되면 `who.txt` 에 더한다.
+상황판 https://gipguard.kr/now/ 는 `now.py` 한 곳, 여러 홈의 빨간 한 줄은 `link.py`(끄려면 --off). 홈을 다시 만든 뒤 link.py 를 돌린다. 확인된 것만 날짜와 출처를 붙여 적고 이레마다 다시 확인한다. "100% 막는다"거나 해커가 공항을 멈췄다고 쓰지 않는다. 우리 시스템의 약한 곳은 공개 화면과 저장소에 적지 않고 대표께만 말씀드린다.

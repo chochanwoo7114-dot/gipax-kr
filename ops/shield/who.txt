@@ -1,0 +1,9 @@
+actions@users.noreply.github.com
+41898282+github-actions[bot]@users.noreply.github.com
+chochanwoo7114-dot@users.noreply.github.com
+chochanwoo7114@gmail.com
+claude@gipax.kr
+gip@globalinvestpartner.com
+news@dailypress.co.kr
+news@globalinvestpartner.com
+noreply@anthropic.com
