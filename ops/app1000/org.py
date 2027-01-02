@@ -1,0 +1,10 @@
+# 기관용 묶음 세 가지 (2027-01-02 대표 승인). 값은 공급가(원). 홈과 패키지관이 함께 읽는다. 값을 바꾸면 base 기준인 대표 승인을 먼저 받는다.
+# 코드, 이름, 공급가, 누가, 앱, 맞춤, 교육, 내부망, 1년 동안, 때
+ORGP=[('APK-DEPT','부서 묶음',1900000,'한 부서, 직원 30명까지','고른 분야 하나, 100개','기관 이름과 고른 분야가 든 첫 화면','온라인 1시간','없음. 저희 주소로 엽니다','틀린 곳 고치기','계약 뒤 1주'),
+('APK-ORG','기관 묶음',9900000,'한 기관의 직원 모두','고른 분야 셋, 300개','첫 화면, 명령판에 부서와 읍면동 이름 미리 넣기','2시간 한 번','설치 파일과 설치 안내','틀린 곳 고치기, 석 달마다 바뀐 기한과 서식 반영','계약 뒤 3주'),
+('APK-ALL','소속까지 묶음',19000000,'본청과 소속 기관, 읍면동까지','1,000개 모두','첫 화면, 이름 미리 넣기, 우리 서식에 맞춘 새 앱 10개','2시간 두 번','설치 파일, 원격으로 함께 설치','달마다 점검, 내용 고치기 월 5건','계약 뒤 8주')]
+LAB=['누가 쓰나','들어가는 앱','우리에게 맞추기','직원 교육','내부망에서 쓰기','1년 동안','걸리는 때']
+NOTIN='온나라, 새올, 회계, 학사 시스템과 직접 잇는 일, 보안성 검토와 웹 접근성 인증 대행, 서버 이용료와 도메인 등록비, 출장 교통비'
+WHOF=[('시청, 군청, 구청','명령판, 행정 간소화, 행정 일원화'),('도청','명령판, 행정 일원화, 행정 간소화'),('공기업, 공단','공기업, 명령판, 행정 간소화'),('협회, 조합','협회와 조합, 시간과 경비, 명령판'),('대학교','대학, 행정 간소화, 명령판')]
+OCSS='<style>.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px;border:2px solid #16211d;color:#16211d;background:#fff}.pk>div{padding:24px 24px 26px}.pk>div+div{border-left:1px solid #b9c3be}.pk h3{font-size:24px;line-height:1.3;margin:0}.pk .wn{font-size:30px;font-weight:700;margin:6px 0 0;font-variant-numeric:tabular-nums;line-height:1.3}.pk small{font-size:15px;display:block;line-height:1.55;color:#43504b}.pk dl{margin:16px 0 0}.pk dt{font-size:15px;color:#43504b;margin-top:12px}.pk dd{margin:0;font-size:17px;line-height:1.5;font-weight:500}.pk .mn{box-shadow:inset 0 8px 0 #115a9c}@media(max-width:860px){.pk{grid-template-columns:minmax(0,1fr)}.pk>div{padding:20px 18px 22px}.pk>div+div{border-left:0;border-top:2px solid #16211d}}</style>'
+def packs():return OCSS+'<div class="pk">'+''.join(f'<div id="{p[0]}"{" class=mn" if i==1 else ""}><h3>{p[1]}</h3><p class="wn">{p[2]:,}원</p><small>공급가, 첫해. 부가세를 더하면 {p[2]*11//10:,}원<br>둘째 해부터 {p[2]//2:,}원. 저절로 이어지지 않습니다</small><dl>'+''.join(f'<dt>{a}</dt><dd>{b}</dd>' for a,b in zip(LAB,p[3:]))+f'</dl></div>' for i,p in enumerate(ORGP))+'</div>'

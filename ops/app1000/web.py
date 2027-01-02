@@ -84,6 +84,10 @@ with sync_playwright() as q:
     if not only:
         for w in(1280,390):
             p=b.new_page(viewport=dict(width=w,height=800));p.route('**/*',lambda r:r.continue_() if '127.0.0.1' in r.request.url else r.abort());er=[];p.on('pageerror',lambda e:er.append(str(e)));p.goto(B+'/app1000/')
+            for v,o in(('me','org'),('org','me')):
+                p.click('#g-'+v);p.wait_for_timeout(80)
+                if not p.locator('#'+v).is_visible() or p.locator('#'+o).is_visible() or p.locator(f'#{v} a[href^="/app1000/"]').count()!=10 or p.locator('#order').is_visible()!=(v=='org'):bad.append(('홈',v,w,'주민과 기관 나누기'))
+                if p.evaluate('document.documentElement.scrollWidth>innerWidth+1'):bad.append(('홈',v,w,'넘침'))
             for i in range(10):
                 p.locator('.tb button').nth(i).click();p.wait_for_timeout(60)
                 if p.locator('#fo .mo a').count()!=12:bad.append(('홈',i,w,'목록'))
@@ -97,6 +101,8 @@ with sync_playwright() as q:
                 p.goto(f'{B}/app1000/{g}/')
                 if p.locator('.mo a').count()!=100 or p.evaluate('document.documentElement.scrollWidth>innerWidth+1'):bad.append((g,'분야',w,'목록이나 넘침'))
             if er:bad.append(('홈',er[0],w,''))
+            p.goto(B+'/app1000/our/#'+__import__('base64').urlsafe_b64encode('{"n":"시험시청","g":"ef"}'.encode()).decode().rstrip('='));p.wait_for_timeout(300)
+            if '시험시청' not in p.inner_text('h1') or p.locator('#o a').count()!=200:bad.append(('첫 화면','',w,''))
     b.close()
 json.dump(dict(n=N,bad=bad,t=round(time.time()-t0)),open(O+'/web.json','w',encoding='utf8'),ensure_ascii=False)
 print('눌러 본 횟수',N,'틀림',len(bad),round(time.time()-t0),'초');sys.exit(bool(bad))
