@@ -15,7 +15,7 @@ for a,t,u,n in new:
     if not t or k in seen or a[:10]<OLD:continue
     seen.add(k);L.append((a,t,u,n))
 L=L[:9]
-TX='지팍스가 알리는 곳 | 유튜브, 인스타그램, 스레드, 텔레그램 모두 보기';DX='지팍스가 운영하는 유튜브, 인스타그램, 스레드, 텔레그램, 페이스북과 새로 올린 글을 한곳에서 봅니다. 편한 곳 하나만 골라 받아 보세요.'
+TX='지팍스가 알리는 곳 | 유튜브, 인스타그램, 스레드, 텔레그램 모두 보기';DX='국회일보사가 운영하는 유튜브, 인스타그램, 스레드, 텔레그램, 페이스북과 새로 올린 글을 한곳에서 봅니다. 편한 곳 하나만 골라 받아 보세요.'
 MK='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#111"/><path d="M12 27v10h9l19 11V16L21 27z" fill="#ffdc2e"/><path d="M46 24a11 11 0 0 1 0 16" fill="none" stroke="#ffdc2e" stroke-width="5"/></svg>';wr('marketing/mark.svg',MK)
 a=lambda u,t:f'<a href="{E(u)}" rel="noopener">{E(t)}</a>' if u else f'<span>{E(t)}</span>'
 ld={'@context':'https://schema.org','@type':'CollectionPage','name':'지팍스가 알리는 곳','url':U,'description':DX,'inLanguage':'ko','isPartOf':{'@type':'WebSite','name':'지팍스 오르빗(GIPAX ORBIT)','url':'https://www.gipax.kr/'},'mainEntity':{'@type':'ItemList','numberOfItems':len([1 for c in CH if c[4]]),'itemListElement':[{'@type':'ListItem','position':i+1,'name':c[1]+' '+c[2],'url':c[4]} for i,c in enumerate([c for c in CH if c[4]])]}}

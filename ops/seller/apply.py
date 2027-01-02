@@ -66,7 +66,7 @@ R=[(re.compile(a),b) for a,b in [
  (r'(판매·결제·환불은 |판매와 결제, 환불은 |환불은 )지팍스(?:\(GIPAX\))?(?=가|는| 한)',r'\1'+NAME),
 ]]
 SKIPD={'.git','node_modules','pending'};EXT=('.html','.js','.mjs','.py','.json','.jsonld','.txt','.md','.ts','.gs','.xml','.css','.svg','.csv','.tsv','.yml')
-KEEP=('ops/seller/apply.py','ops/mailorder_no.py','ops/kdp-studio/README.md','CLAUDE.md')
+KEEP=('ops/seller/apply.py','ops/gate/gate.py','ops/gate/test.py','ops/mailorder_no.py','ops/kdp-studio/README.md','CLAUDE.md')
 Q=re.compile(r'지팍스|GIPAX|'+OLDC+'|'+OLDB+'|07366|봉은사로|kjcho|Kwang')
 def fix(s):
     for a,b in R:s=a.sub(b,s)
