@@ -1,0 +1,1 @@
+{"name": "Field Books", "short_name": "Field Books", "start_url": "/govkit/field/", "scope": "/govkit/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#12355b", "icons": [{"src": "/govkit/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/govkit/icon-512.png", "sizes": "512x512", "type": "image/png"}]}

@@ -1,7 +1,7 @@
-/* GIPAX ORBIT 100개국: 지도, 24개 말 줄, 화면 번역, 음성 안내. 만드는 곳 ops/total/world.js */
+/* GIPAX ORBIT 150개국: 지도, 24개 말 줄, 화면 번역, 음성 안내. 만드는 곳 ops/total/world.js */
 (function(){'use strict';var D=document,$=function(i){return D.getElementById(i)},X=JSON.parse($('tx').textContent),W=X.w,K=X.l==='ko',HERE=K?'ko':'en',T=function(a,b){return K?a:b},el=function(t,c,x){var e=D.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},RTL={ar:1,he:1,ur:1},
 AL={he:'iw',fil:'tl'},TTS={fil:'fil-PH',no:'nb-NO',my:'my-MM'};
-function flag(c){var i=W.o.indexOf(c),f=el('i','fg');f.style.backgroundPosition=(i%10*100/9)+'% '+((i/10|0)*100/9)+'%';return f}
+function flag(c){var i=W.o.indexOf(c),f=el('i','fg');f.style.backgroundPosition=(i%10*100/9)+'% '+((i/10|0)*100/14)+'%';return f}
 /* 지도: 국기가 서로 덮지 않게 화면 크기에 맞춰 조금씩 민다 */
 var mp=$('mp'),mb=mp.querySelector('.mb1'),pins=[].slice.call(mb.querySelectorAll('.fg')),vb=mb.querySelector('svg').viewBox.baseVal,rat=vb.height/vb.width,reg=0,rb=D.querySelectorAll('#rg button');
 function map(r){reg=r;var g=W.r[r],B=mp.clientWidth,base=Math.max(B,1180),H=Math.round(base*rat),z=r?Math.max(1.4,Math.min(7,B/((g[4]-g[2])/1000*base),H/((g[3]-g[5])/480*H))):1,w=base*z,h=H*z,nm=r&&innerWidth>=900,d=nm?84:innerWidth<760?28:32,p=W.p.map(function(v){return[v[0]/1000*w,v[1]/480*h]}),n=p.length;

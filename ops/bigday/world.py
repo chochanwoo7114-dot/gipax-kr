@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""/bigday/world/ : 해외 손님에게 큰날의 약속을 54개 언어, 100개국에 알리는 한 장 (2027-01-01 대표 지시).
+"""/bigday/world/ : 해외 손님에게 큰날의 약속을 54개 언어, 150개국에 알리는 한 장 (2027-01-01 대표 지시).
 상품은 한국 법과 한국어에 맞춘 것이라 해외에 사는 분께는 사지 말라고 먼저 말한다. 이 문장을 빼지 않는다."""
 import os,html,json
 O=os.path.dirname(os.path.abspath(__file__));os.chdir(os.path.dirname(os.path.dirname(O)));E=html.escape
@@ -51,14 +51,14 @@ for l in L:assert len(l)==10 and len(l[4])==3 and len(l[7])==10 and len(l[8])==2
 import sys
 L2=[l.rstrip('\n').split('|') for l in open(O+'/world55.txt',encoding='utf8') if l.strip() and l[0]!='#'];assert len(L2)==44 and all(len(l)==6 for l in L2)
 T=os.path.join(os.path.dirname(O),'total')
-LG={c:x[0] for x in (l.strip().split('|') for l in open(T+'/c100.txt',encoding='utf8') if l.strip() and l[0]!='#') for c in x[1].split()};NA=json.load(open(T+'/native.json',encoding='utf8'));assert len(LG)==100
+LG={c:x[0] for x in (l.strip().split('|') for l in open(T+'/c100.txt',encoding='utf8') if l.strip() and l[0]!='#') for c in x[1].split()};NA=json.load(open(T+'/native.json',encoding='utf8'));assert len(LG)==150
 NL={h[0]:h[1] for h in (l[1:].strip().split('|') for l in open(T+'/intro.txt',encoding='utf8') if l[0]=='@')}
 FIX={'pt':'pt-BR'};HAVE={l[0] for l in L}|{l[0] for l in L2}|{'ko'};assert all(FIX.get(v,v) in HAVE for v in LG.values())
 RTL={'ar','ur','he'}
 def sec2(l):
     c,h,d,nt,n,b=l
     return f'<article lang="{c}" id="l-{c}"{" dir=rtl" if c in RTL else ""} hidden><div class="hero"><div class="w"><div><p class="h1" role="heading" aria-level="1">{E(h)}</p><p>{E(d)}</p><p><a class="b" href="/global/">{E(b)}</a></p></div></div></div><div class="care"><div class="w"><h2>{E(nt)}</h2><p>{E(n)}</p><p class="row"><a class="b" href="/global/">{E(b)}</a></p><p>Assembly Daily News, Seoul. <a href="mailto:chochanwoo7114@gmail.com">chochanwoo7114@gmail.com</a>, <a href="tel:+8227833114" dir="ltr">+82-2-783-3114</a></p></div></div></article>'
-SEL='<label class="ct">Country <select id="ct"><option value="">100 countries</option>'+''.join(f'<option value="{FIX.get(LG[c],LG[c])}" lang="{LG[c]}">{E(NA[c])}</option>' for c in sorted(LG,key=lambda c:NA[c]))+'</select></label><label class="ct">Language <select id="ln">'+''.join(f'<option value="{c}" lang="{c}">{E(n)}</option>' for c,n in [(l[0],l[1]) for l in L]+[(l[0],NL[l[0]]) for l in L2])+'</select></label>'
+SEL='<label class="ct">Country <select id="ct"><option value="">150 countries</option>'+''.join(f'<option value="{FIX.get(LG[c],LG[c])}" lang="{LG[c]}">{E(NA[c])}</option>' for c in sorted(LG,key=lambda c:NA[c]))+'</select></label><label class="ct">Language <select id="ln">'+''.join(f'<option value="{c}" lang="{c}">{E(n)}</option>' for c,n in [(l[0],l[1]) for l in L]+[(l[0],NL[l[0]]) for l in L2])+'</select></label>'
 H1=lambda i,h:f'<h1>{E(h)}</h1>' if i==0 else f'<p class="h1" role="heading" aria-level="1">{E(h)}</p>'
 def sec(l,i):
     c,n,h,d,w,x,t,days,b,q=l

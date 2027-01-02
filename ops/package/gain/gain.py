@@ -1,4 +1,4 @@
-"""강점 100가지 부품(2027-01-02 대표 지시). 글은 gain.txt, 움직임과 모양은 gain.js. 패키지관, 100개국 패키지, GIPAX ORBIT 이 함께 쓴다.
+"""강점 100가지 부품(2027-01-02 대표 지시). 글은 gain.txt, 움직임과 모양은 gain.js. 패키지관, 150개국 패키지, GIPAX ORBIT 이 함께 쓴다.
 고른 패키지에 들어 있는 것에서 나오는 강점에만 '이 패키지에 있음'을 붙인다. 부품을 더하면 TAG 에도 적는다(없으면 멈춘다)."""
 import os,json,hashlib
 O=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(os.path.dirname(O)))

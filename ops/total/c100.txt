@@ -1,6 +1,6 @@
 # 나라가 쓰는 안내 말. 말|나라 코드들. 공용어가 여럿인 나라는 가장 널리 통하는 말 하나를 골랐다
 ko|kr
-en|us gb au ca sg nz za ng gh ug rw ie
+en|us gb au ca sg nz za ng gh ug rw ie zm zw mw na bw ls sz sl lr gm mu tj bt mv pg fj sb vu ws to ki bz gy jm al mk
 ja|jp
 zh-CN|cn
 zh-TW|tw hk
@@ -8,12 +8,12 @@ vi|vn
 th|th
 id|id
 hi|in
-ar|ae sa qa kw eg ma om bh jo iq lb tn dz
+ar|ae sa qa kw eg ma om bh jo iq lb tn dz mr
 de|de ch at
-fr|fr sn ci
+fr|fr sn ci mg cd cg ga cm bj tg gn bi dj km
 it|it
-es|es mx cl co pe ar ec uy py bo cr pa do gt
-pt|br pt
+es|es mx cl co pe ar ec uy py bo cr pa do gt hn sv
+pt|br pt mz ao st gw cv tl
 ms|my bn
 fil|ph
 km|kh
@@ -22,7 +22,7 @@ kk|kz
 uz|uz
 tr|tr
 sw|ke tz
-nl|nl be
+nl|nl be sr
 pl|pl
 cs|cz
 sv|se
@@ -43,10 +43,10 @@ fi|fi
 is|is
 el|gr
 hu|hu
-ro|ro
+ro|ro md
 bg|bg
-sr|rs
-hr|hr
+sr|rs me
+hr|hr ba
 sl|si
 sk|sk
 uk|ua

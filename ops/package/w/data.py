@@ -1,4 +1,4 @@
-# 100개국 패키지 자료 읽기와 크기표. 글은 lesson.txt(갈래와 한국 사례), g1.txt, g2.txt(갈래마다 열 가지), 나라 특성은 country.txt
+# 150개국 패키지 자료 읽기와 크기표. 글은 lesson.txt(갈래와 한국 사례), g1.txt, g2.txt(갈래마다 열 가지), 나라 특성은 country.txt
 import os
 A=os.path.dirname(os.path.abspath(__file__));ln=lambda f:[l for l in open(A+'/'+f,encoding='utf8').read().splitlines() if l and l[0]!='#']
 LS=[l.split('|') for l in ln('lesson.txt')];CT=[l.split('|') for l in ln('country.txt')];G={};k=None
@@ -23,7 +23,7 @@ NM={50:('한 사무실에서 먼저','One office first','이 일 하나를 가�
 400:('여러 지역이 함께','Several regions','일 여덟 가지를 서른 곳까지, 세 가지 말로 씁니다. 지역마다 맡을 사람을 정해 가르치고, 그분이 이웃 사무소를 가르치게 합니다.','Eight jobs run in up to thirty offices in three languages. We train one person in each region, and that person teaches the offices nearby.'),
 500:('열 가지를 모두','All ten jobs','이 갈래의 열 가지를 쉰 곳까지 모두 씁니다. 세 번 찾아가고, 이미 쓰시는 시스템 네 곳과 잇습니다. 전국으로 넓히기 전에 한 벌을 끝까지 갖추려는 기관에 맞습니다.','All ten jobs of this group run in up to fifty offices. We visit three times and link four systems you already use. It suits an organisation that wants a complete set before going nationwide.')}
 GET=[('일마다 쓰는 프로그램과 화면','A working program and screens for each job'),('칸과 차례를 적은 설계서','A design document with every field and step'),('담당자용 쓰는 법과 교육 자료','A staff guide and training materials'),('첫 사무실이 쓰기 시작한 뒤 석 달 동안 고치기','Corrections for three months after the first office starts')]
-assert set(G)=={x[0] for x in LS} and all(len(v)==10 and all(len(y)==5 for y in v) for v in G.values()) and len(CT)==99
+assert set(G)=={x[0] for x in LS} and all(len(v)==10 and all(len(y)==5 for y in v) for v in G.values()) and len(CT)==149==len({c[0] for c in CT})
 # 값(백만 원)=(일 몇 가지, 몇 곳, 쓰는 사람, 화면 말, 달, 현지 방문, 잇는 시스템). 대표가 정한 여섯 값(2027-01-02)
 SZ={50:(1,1,30,1,4,0,0),100:(2,3,100,1,6,1,0),200:(4,10,300,2,9,1,1),300:(6,20,600,2,12,2,2),400:(8,30,1000,3,15,2,3),500:(10,50,2000,3,18,3,4)}
 KO={50:'5,000만 원',100:'1억 원',200:'2억 원',300:'3억 원',400:'4억 원',500:'5억 원'}
@@ -36,4 +36,9 @@ CARE,DESIGN,DAYS,FX=15,20,60,5  # 1년 관리비 %, 설계만 먼저 %, 견적 �
 XJOB,XLANG,XDAY=30,5,1          # 일 한 가지, 말 한 가지, 방문 한 사람 하루(백만 원)
 # 특성 글자=(한국어 까닭, 영어 까닭)
 TR=dict(f=('홍수가 잦음','Floods are common'),q=('지진 위험','Earthquake risk'),c=('태풍과 큰 폭풍','Cyclones and storms'),d=('가뭄과 더위','Drought and heat'),w=('산불 위험','Wildfire risk'),v=('화산이나 산사태','Volcano or landslide risk'),s=('추위와 눈','Cold and snow'),A=('농업의 몫이 큼','Farming matters'),T=('관광의 몫이 큼','Tourism matters'),M=('광업','Mining'),O=('석유와 가스','Oil and gas'),G=('제조와 봉제','Manufacturing'),P=('항구와 물류','Ports and logistics'),E=('전자와 자동차','Electronics and cars'),R=('해외에서 일하는 국민이 많음','Many citizens work abroad'),B=('수산업','Fisheries'),N=('금융','Finance'),X=('정보기술','Information technology'),F=('주와 지방의 권한이 큼','States and regions hold wide powers'),K=('어르신이 많음','An ageing population'),Y=('젊은 인구가 많음','A young population'),W=('먼 마을과 섬','Remote villages and islands'),L=('여러 말을 함께 씀','Several languages in use'))
-WE={c:('금요일과 토요일','Friday and Saturday') for c in 'sa qa kw eg om bh jo iq dz bd il'.split()}
+WE={c:('금요일과 토요일','Friday and Saturday') for c in 'sa qa kw eg om bh jo iq dz bd il dj mv'.split()}
+
+# 나라를 고르는 칸에서 먼저 보이는 개발도상국(2027-01-02 대표 지시: 개발도상국 위주). 소득이 낮거나 중간인 나라를 우리가 나눈 것이며 국제기구의 공식 분류가 아니다
+DEV=set('vn id in th ph kh mn kz uz eg ma ke ng za br mx co pe ar bd np lk pk mm la kg jo iq lb ge am az ua gh tz ug rw et sn ci tn dz ec py bo cr pa do gt'.split())|{c[0] for c in CT[99:]}
+# 한국 국민이 갈 수 없는 곳(외교부 2026-12-22 발표, 2027-07-31까지). 반년마다 다시 확인한다
+NOGO=dict(iq=2,ua=2,cd=1,ph=1,lb=1,il=1)
