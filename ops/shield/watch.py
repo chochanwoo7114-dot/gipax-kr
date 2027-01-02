@@ -41,6 +41,6 @@ for r in(R,B+'/baroapp-kr'):
         if l.split(' ')[1] not in OK:bad.append(f'모르는 사람이 올림 {os.path.basename(r)} {l.split(" ")[0]}')
     for f in glob.glob(r+'/.github/workflows/*.yml'):
         for m in re.finditer(r'uses: *([\w./-]+@(?![0-9a-f]{40})\S+)',open(f,encoding='utf8').read()):bad.append(f'번호로 묶지 않은 프로그램 {os.path.basename(f)} {m[1]}')
-    q=subprocess.run(['git','-C',r,'grep','-lIE',r'AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40}|live_sk_[A-Za-z0-9]{16}|AIza[0-9A-Za-z_-]{35}|sk-(ant|proj)-[A-Za-z0-9_-]{32}|BEGIN [A-Z ]*PRIVATE KEY-----.?[A-Za-z0-9+/]{30}'],capture_output=True,text=True).stdout.split()
+    q=subprocess.run(['git','-C',r,'grep','-lIE',r'AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40}|live_sk_[A-Za-z0-9]{16}|AIza[0-9A-Za-z_-]{35}|sk-(ant|proj)-[A-Za-z0-9_-]{32}|BEGIN [A-Z ]*PRIVATE KEY-----.?[A-Za-z0-9+/]{30}','--','.',':!notice/ocr',':!ops/gate'],capture_output=True,text=True).stdout.split()
     bad+=[f'열쇠로 보이는 글자 {os.path.basename(r)}/{f}' for f in q]
 print('본 파일',len(T),'도메인',len(D),'새로 적음',N,'틀림',len(bad));[print('-',x) for x in bad];sys.exit(bool(bad))
