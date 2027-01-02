@@ -222,5 +222,33 @@
 },
 "v": 1,
 "dur": 205
+},
+{
+"id": "2027-01-02",
+"t": "우산을 접는 현관 앞",
+"seed": 20270102,
+"key": 5,
+"bpm": 69,
+"mood": "rain",
+"by": 0,
+"L": {
+"ko": "우산을 접는 현관 앞",
+"en": "Folding the Umbrella at the Door",
+"ja": "玄関先で傘をたたむ",
+"zh-Hans": "在门口收起雨伞",
+"zh-Hant": "在門口收起雨傘",
+"de": "Den Schirm schließen vor der Haustür",
+"fr": "Refermer le parapluie devant la porte",
+"es": "Cerrar el paraguas ante la puerta",
+"pt": "Fechar o guarda-chuva à porta",
+"it": "Chiudere l'ombrello davanti alla porta",
+"vi": "Gấp ô trước cửa nhà",
+"th": "หุบร่มที่หน้าประตูบ้าน",
+"id": "Melipat Payung di Depan Pintu",
+"hi": "दरवाज़े पर छाता समेटते हुए",
+"ar": "طيّ المظلة أمام الباب"
+},
+"v": 1,
+"dur": 227
 }
 ]
