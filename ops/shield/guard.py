@@ -53,5 +53,10 @@ def main():
                 if left<10:bad.append(f'보안 인증서가 {left}일 뒤 끝난다 {d}')
             except Exception as e:bad.append(f'보안 연결이 되지 않는다 {d} {str(e)[:60]}')
         print('실제로 연 화면',len(T),'도메인',len(ho))
+    # 까닭을 알고 고치기를 기다리는 것. 적은 날이 지나면 다시 틀림으로 센다 (known.txt: 도메인|날짜|까닭)
+    for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'known.txt'),encoding='utf8'):
+        r=l.strip().split('|')
+        if len(r)==3 and time.strftime('%Y-%m-%d')<=r[1]:
+            k=[x for x in bad if r[0] in re.split(r'[ /]',x)];bad=[x for x in bad if x not in k];[print('알고 있음',r[2],x) for x in k]
     print('틀림',len(bad));[print('-',x) for x in bad[:60]];sys.exit(bool(bad))
 if __name__=='__main__':main()

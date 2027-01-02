@@ -6,7 +6,7 @@ function load(f){if(window.GPXOFFER)return f();var s=D.createElement('script');s
 function box(c){css();var b=D.createElement('section');b.className='gpx-of'+(c?' '+c:'');b.setAttribute('aria-label','상품 제안서');return b}
 function codes(){return decodeURIComponent(location.hash.slice(1)).split(',').filter(function(c){return /^[A-Z][A-Z0-9-]{2,40}$/.test(c)}).slice(0,12)}
 /* 결제 센터와 계좌이체 주문: 주소의 상품 번호를 읽는다 */
-function byHash(at,small,nobuy){var b=box();at(b);function go(){var L=codes();b.textContent='';if(!L.length)return;load(function(){L.forEach(function(c,i){window.GPXOFFER(c,{small:small||i>0,nobuy:nobuy}).then(function(n){if(n&&codes().indexOf(c)>=0)b.append(n)})})})}go();addEventListener('hashchange',go)}
+function byHash(at,small,nobuy){var b=box();at(b);function go(){var L=codes();b.textContent='';if(!L.length)return;load(function(){L.forEach(function(c,i){window.GPXOFFER(c,{small:small||i>0,nobuy:nobuy}).then(function(n){if(n&&codes().indexOf(c)>=0){b.append(n);if(!small&&!i)setTimeout(function(){b.style.scrollMarginTop='84px';b.scrollIntoView({block:'start'})},700)}})})})}go();addEventListener('hashchange',go)}
 if(OWN&&/^\/pay\/bank\//.test(P)){var f=D.getElementById('f');if(f)byHash(function(b){b.style.padding='0';f.before(b)},1,1);return}
 if(OWN&&/^\/pay\/(index\.html)?$/.test(P)){var g=D.getElementById('groups');if(g)byHash(function(b){g.before(b)},0);return}
 if(/^\/(pay|offer)\//.test(P)&&OWN)return;

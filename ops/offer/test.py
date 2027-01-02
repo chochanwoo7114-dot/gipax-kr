@@ -36,6 +36,9 @@ with sync_playwright() as p:
             g.wait_for_timeout(400);z=g.evaluate(J)
             if not z or any(x[0]!=10 or x[1] or not x[3] for x in z) or any('offer' in x for x in er):bad.append((w,u,z,er))
             if g.evaluate('document.documentElement.scrollWidth')>w+1:bad.append((w,u,'가로 넘침'))
+            if u[:6]=='/pay/#':
+                g.wait_for_timeout(1500);y=g.evaluate("document.querySelector('.gpx-offer').getBoundingClientRect().top")
+                if not 0<=y<300:bad.append((w,u,'제안서가 첫 화면에 없음',y))
             m=g.evaluate("()=>{const h=document.querySelector('.gpx-offer').shadowRoot,b=h.querySelector('.m');if(b){b.click();return h.querySelector('.b').offsetHeight>100}return true}")
             if not m:bad.append((w,u,'펼쳐지지 않음'))
             if pic:g.evaluate("document.querySelector('.gpx-offer').scrollIntoView()");g.wait_for_timeout(300);g.screenshot(path=f"{pic}{w}{re.sub('[^a-z]','_',u)}.png")
