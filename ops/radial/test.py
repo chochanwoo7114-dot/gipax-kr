@@ -26,6 +26,14 @@ with sync_playwright() as p:
         if len(sys.argv)>1:
             g.goto('about:blank');g.goto('https://www.gipax.kr/300/'+q);g.wait_for_timeout(400);g.screenshot(path=f'{sys.argv[1]}{w}{"in" if q else ""}.png',full_page=True)
         g.close()
+    for w in(1280,1100,390):
+        g=b.new_page(viewport=dict(width=w,height=900));er=[];g.on('pageerror',lambda x:er.append(str(x)));g.route('**/*',s);g.goto('https://www.gipax.kr/300/arrow/');g.wait_for_timeout(400)
+        if w==390:
+            for k in range(1,10):g.locator('.f h2 button').nth(k).click()
+        z=g.evaluate('''()=>{const A=[...document.querySelectorAll('.rw li>*,.lp li a')].filter(e=>e.offsetWidth);return [A.length,A.filter(e=>e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1).map(e=>e.textContent),document.documentElement.scrollWidth-innerWidth]}''')
+        if z[0]!=310 or z[1] or z[2]>1 or er:bad.append(('화살표',w,z,er))
+        if len(sys.argv)>1:g.screenshot(path=f'{sys.argv[1]}a{w}.png',full_page=True)
+        g.close()
     b.close()
 for x in bad:print('틀림',str(x)[:900])
 print('틀림',len(bad));sys.exit(bool(bad))

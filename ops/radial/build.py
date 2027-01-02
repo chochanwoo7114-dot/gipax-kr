@@ -58,3 +58,27 @@ page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="
 p=R+'/300/index.html'
 if os.path.exists(p):assert '홈 300 방사형' in open(p,encoding='utf8').read(),'300/ 에 다른 화면이 있다'
 os.makedirs(R+'/300',exist_ok=True);open(p,'w',encoding='utf8').write(page);print('분야',len(G),'홈',len(use)-10,'준비',len(NW),len(page)//1024,'KB')
+
+# 화살표 연동표 /300/arrow/ (2027-01-03 대표 지시): 상황 예순 가지마다 홈 다섯 곳을 쓰는 차례대로 화살표로 잇는다. 글은 flow.txt
+FL={};[FL.setdefault(r[0],[]).append(r) for r in rd('flow.txt')]
+for g in G:
+    w=[i for r in FL[g[0]] for i in r[2].split(',')];assert len(FL[g[0]])==6 and sorted(w)==sorted([g[2]]+g[5].split(',')) and w[0]==g[2],(g[0],set(w)^set([g[2]]+g[5].split(',')))
+ORD=['learn','fund','trade','people','work','ai','global','public','home','family'];GD={g[0]:g for g in G}
+WY={'learn':'배워서 시작하고','fund':'돈을 마련하고','trade':'팔기 시작하고','people':'직원을 두고','work':'현장을 다듬고','ai':'일을 맡기고','global':'밖으로 알리고','public':'기관과 일하고','home':'내 돈과 집을 챙기고','family':'가족을 돌봅니다'}
+def step(i):
+    if i[0]=='n':r=NW[i];return f'<li class="nw"><div><i class="nn">새</i><span><b>{e(r[1])}</b><small>준비 중</small></span></div></li>'
+    h=L[int(i)];return f'<li><a href="{e(U(h[1]))}" target="_top" data-k="{i}">{mk(i)}<span><b>{e(h[0])}</b><small>{e(h[5])}</small></span></a></li>'
+def fsec(k,nx):
+    g=GD[k];return f'''<section class="f" id="{k}" style="--k:{g[3]}" aria-labelledby="h-{k}"><h2 id="h-{k}"><button type="button" aria-expanded="true">{mk(g[2])}{g[1]}</button></h2><div class="bd">{''.join(f'<div class="rw"><h3>{r[1]}</h3><ol>{"".join(step(i) for i in r[2].split(","))}</ol></div>' for r in FL[k])}<a class="nx" href="#{nx}">다음 분야, {GD[nx][1]}</a></div></section>'''
+pts=[(620+505*math.cos(2*math.pi*k/10-math.pi/2),380+300*math.sin(2*math.pi*k/10-math.pi/2)) for k in range(10)];ar=''
+for k in range(10):  # 상자 가장자리에서 다음 상자 가장자리까지
+    (ax,ay),(bx,by)=pts[k],pts[(k+1)%10];dx,dy=bx-ax,by-ay;c=min(86/abs(dx) if dx else 9,58/abs(dy) if dy else 9);d=math.hypot(dx,dy);e2=c+13/d;ar+=f'<path d="M{ax+dx*c:.0f} {ay+dy*c:.0f}L{bx-dx*e2:.0f} {by-dy*e2:.0f}" marker-end="url(#ah)"/>'
+loop=f'''<div class="lp"><svg viewBox="0 0 1240 760" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.4" markerHeight="4.4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ffc44d"/></marker></defs><g fill="none" stroke="#ffc44d" stroke-width="7">{ar}</g></svg><a class="ct" href="/total/" target="_top"><img src="/brand/orbit/mark-white.svg" width="210" height="210" alt="지팍스 오르빗(GIPAX ORBIT) 대표 홈"></a><ol>{''.join(f'<li style="--l:{x/12.4:.2f}%;--t:{y/7.6:.2f}%;--k:{GD[k][3]}"><a href="#{k}">{mk(GD[k][2])}<b>{GD[k][1]}</b><small>{WY[k]}</small></a></li>' for k,(x,y) in zip(ORD,pts))}</ol></div>'''
+T2='홈 300 화살표 연동표 | 지금 상황에서 다음에 쓸 홈까지';X2='상황 예순 가지마다 홈 다섯 곳을 쓰는 차례대로 화살표로 이었습니다. 지팍스 오르빗의 열린 홈 290곳과 준비하는 홈 열 곳이 모두 들어 있습니다.'
+TAB=lambda a:f'<nav class="two" aria-label="연동표 고르기"><a href="/300/"{" aria-current=page" if a else ""}>둥근 연동표</a><a href="/300/arrow/"{"" if a else " aria-current=page"}>화살표 연동표</a></nav>'
+ap=page[:page.index('<title>')]+f'''<title>{T2}</title><meta name="description" content="{X2}"><link rel="canonical" href="https://www.gipax.kr/300/arrow/"><meta property="og:title" content="{T2}"><meta property="og:description" content="{X2}"><meta property="og:url" content="https://www.gipax.kr/300/arrow/"><meta property="og:type" content="website"><meta property="og:image" content="https://www.gipax.kr/total/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/brand/orbit/badge.svg"><style>{open(A+'/s.css',encoding='utf8').read()}{open(A+'/flow.css',encoding='utf8').read()}</style><script>if(/[?&]in=1/.test(location.search))document.documentElement.className='in'</script></head><body>
+<header><a href="/total/"><img src="/brand/orbit/logo-h.svg" width="220" height="60" alt="지팍스 오르빗(GIPAX ORBIT)"></a></header><main><div class="hd"><h1>지금 상황을 고르면 다음에 쓸 홈까지 이어집니다</h1><p>화살표를 따라 다음에 필요한 홈을 여시면 됩니다. 꼭 이 차례대로 쓰셔야 하는 것은 아니고, 필요한 곳부터 여셔도 됩니다.</p></div>{TAB(0)}{loop}{''.join(fsec(k,ORD[(n+1)%10]) for n,k in enumerate(ORD))}</main><script>{open(A+'/flow.js',encoding='utf8').read()}</script></body></html>'''
+q=R+'/300/arrow/index.html'
+if os.path.exists(q):assert '홈 300 화살표' in open(q,encoding='utf8').read()
+os.makedirs(R+'/300/arrow',exist_ok=True);open(q,'w',encoding='utf8').write(ap)
+page=page.replace('\n<div class="t3w"','\n'+TAB(1)+'<div class="t3w"',1);assert 'class="two"' in page;open(p,'w',encoding='utf8').write(page);print('화살표 상황',sum(len(v) for v in FL.values()),len(ap)//1024,'KB')
