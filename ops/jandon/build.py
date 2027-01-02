@@ -10,6 +10,7 @@ def wr(p,t):os.makedirs(os.path.dirname(p),exist_ok=True);open(p,'w',encoding='u
 s=rd('pay/gpx-ladder.js');D=json.JSONDecoder().raw_decode(s[s.index('var L=')+6:])[0]
 PG=json.loads(subprocess.check_output(['node','-e',"global.window={};require('./pay/products.js');process.stdout.write(JSON.stringify(window.GIPAX_PAY.groups.map(g=>[g.id,g.items.map(x=>[x.id,x.name,x.price,x.desc])])))"]))
 t=rd('200/index.html');H=json.JSONDecoder().raw_decode(t[t.index('H=[[')+2:])[0];u0=lambda u:u.replace('https://www.gipax.kr','').split('#')[0].rstrip('/');HN={u0(h[3]):h[0] for h in H}
+HN.update({'/equity':'성과급 기준 정하기','/calldesk/chatbot':'묻는 말 챗봇','/hellawyer/store':'법률 서식 가게','/lease':'상가 재계약 도움','/adfilm/shorts':'사진 한 장 쇼츠','/tax/shop':'세무도움','/trainshort':'교육 쇼츠','/voice':'건의 창구'})  # 200홈 표와 주소가 다른 곳
 Q={}
 for k,i in PG:
     if k not in D['g']:continue
@@ -33,6 +34,7 @@ for z in S: # 선반마다 1만 원 점검표: 그 선반에서 이어지는 불
     z['i'].sort(key=lambda a:a[0])
 N=[i for z in S for i in z['i']];assert len({i[3] for i in N})==len(N),[i[1] for i in N if sum(j[3]==i[3] for j in N)>1]
 F=sum(i[0]==0 for i in N);C=sum(0<i[0]<10000 for i in N);M=len(N)-F-C;W=lambda n:f'{n:,}원'
+assert all(Q[g]['n'] for g in {i[4] for i in N}|{Q[i[4]]['x'] for i in N}|{g for z in S for g in z['x']}),'이름 없는 홈'
 # 잇는 자료: 상품 주소 → 불편. 상품 화면의 go.js 와 상점 화면이 함께 쓴다
 use={g for i in N for g in(i[4],Q[i[4]]['x'])}|{g for z in S for g in z['x']}
 GO=dict(g={k:[Q[k]['p'],Q[k]['d'],Q[k]['u'],Q[k]['n'],Q[k]['x']] for k in sorted(use)},i={i[3].replace('https://www.gipax.kr','').split('#')[0]:[i[4],i[1]] for i in N if not i[3].startswith('/pay/')})
