@@ -1,0 +1,38 @@
+# > 받는 분 | 한 줄
+# 도구 주소 | 받는 분께 보일 한 줄(끝나는 일)
+>가게 사장님|장사하며 자주 막히는 일
+https://baroapp.kr/apps/delivery/|배달 한 건 팔면 얼마가 남는지 바로 봅니다
+https://baroapp.kr/apps/weeklypay/|알바 주휴수당과 월급을 셈합니다
+https://baroapp.kr/apps/contract/|근로계약서 초안을 적어서 가져갑니다
+https://baroapp.kr/apps/reviewreply/|손님 리뷰에 달 답글을 만듭니다
+https://baroapp.kr/apps/menucost/|메뉴 하나의 재료비 비율을 봅니다
+>같이 일하는 동료|회사에서 미루기 쉬운 일
+https://baroapp.kr/apps/weekly/|이번 주 업무 보고를 정리합니다
+https://baroapp.kr/apps/handover/|인수인계서에 빠진 것이 없게 적습니다
+https://baroapp.kr/apps/annualleave/|내 연차가 며칠인지 셈합니다
+https://baroapp.kr/apps/mask/|문서에서 이름과 전화번호를 가립니다
+https://baroapp.kr/apps/timezone/|해외 회의 시간을 맞춥니다
+>부모님과 어르신|직접 챙겨 드리고 싶은 일
+https://baroapp.kr/apps/benefit/|받을 수 있는 지원금이 있는지 찾습니다
+/in/lens/|작은 글자를 크게 봅니다
+/city/r/fall-check/|집 안에서 넘어지기 쉬운 곳을 찾습니다
+/hidmoney/|잊고 있던 돈을 찾는 길을 봅니다
+/city/r/proxy-check/|창구에 대신 갈 때 챙길 서류를 봅니다
+>첫 직장과 첫 집|처음이라 물어볼 데가 없는 일
+https://baroapp.kr/apps/netpay/|연봉이 통장에 얼마로 들어오는지 봅니다
+https://baroapp.kr/apps/subscore/|청약 점수를 셈합니다
+https://baroapp.kr/apps/jeonsevs/|전세와 월세 가운데 어느 쪽이 싼지 봅니다
+https://baroapp.kr/apps/rentconv/|보증금과 월세를 바꿀 때 적정한 값을 봅니다
+https://baroapp.kr/apps/rentded/|월세로 돌려받는 세금을 셈합니다
+>우리 가족|집에서 함께 하는 일
+/in/trash/|이 물건을 어떻게 버리는지 찾습니다
+https://baroapp.kr/apps/carcost/|차 한 대에 한 달 얼마가 드는지 봅니다
+https://baroapp.kr/apps/allowance/|아이와 용돈 목표를 세웁니다
+https://baroapp.kr/apps/subs/|다달이 나가는 구독료를 모아 봅니다
+/in/scan/|종이 서류를 사진으로 깨끗하게 남깁니다
+>모임과 이웃|여럿이 함께 쓰는 일
+https://baroapp.kr/apps/dutchpay/|모임 돈을 나눠 셈합니다
+https://baroapp.kr/apps/picker/|조를 나누고 순서를 뽑습니다
+/in/fix/|동네에 고장 난 것을 신고할 글을 만듭니다
+/city/r/minwon-letter/|원하는 것이 분명한 민원 글을 만듭니다
+/city/r/village-minutes/|모임에서 정한 일을 회의록으로 남깁니다
