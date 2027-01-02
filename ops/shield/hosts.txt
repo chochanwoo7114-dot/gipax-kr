@@ -1,0 +1,29 @@
+# 우리 화면이 부르거나 보내도 되는 곳. 새 곳을 쓰려면 여기에 까닭과 함께 한 줄 더한다. 적지 않은 곳이 나오면 올리기 전 문과 지킴이가 막고 알린다
+baroapp.kr|함께 쓰는 프로그램
+www.gipax.kr|우리 홈
+matgimai.com|우리 홈
+gipguard.kr|우리 홈
+bizauto.co.kr|우리 홈
+ceo100portal.kr|우리 홈
+intelcore.kr|우리 홈
+bojo24.co.kr|우리 홈
+www.fingame.kr|우리 홈
+globalinvestpartner.com|우리 홈
+kidsmoneyai.com|우리 홈
+newsengineai.com|우리 홈
+policyfund.co.kr|우리 홈
+stockdojo.kr|우리 홈
+chochanwoo7114-dot.github.io|우리 홈
+www.thedailymoney.com|데일리머니
+www.e-today.kr|경제투데이
+pagead2.googlesyndication.com|구글 광고
+www.googletagmanager.com|방문 통계
+translate.google.com|화면 번역
+script.google.com|주문과 문의 접수기
+js.tosspayments.com|카드 결제
+api.tosspayments.com|카드 결제
+lite.payapp.kr|카드 결제
+www.paypal.com|해외 결제
+cdn.jsdelivr.net|전화 상담 부품
+www.youtube-nocookie.com|영상
+ads-partners.coupang.com|쿠팡 파트너스

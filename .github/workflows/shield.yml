@@ -1,8 +1,8 @@
 name: 우리 시스템 지킴이
-# 함께 쓰는 프로그램, 주문 화면, 도메인, 올린 사람을 하루 네 번 본다. 무료(공개 저장소)
+# 함께 쓰는 프로그램, 주문 화면, 도메인, 올린 사람을 세 시간마다 본다. 무료(공개 저장소)
 on:
   schedule:
-    - cron: '41 3,9,15,21 * * *'
+    - cron: '41 */3 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,7 +12,7 @@ concurrency: {group: shield}
 jobs:
   shield:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: {path: gipax-kr, fetch-depth: 300}
@@ -20,6 +20,12 @@ jobs:
       - id: w
         working-directory: gipax-kr
         run: python3 ops/shield/watch.py | tee ../w.txt; exit ${PIPESTATUS[0]}
+      - name: 홈과 앱 저장소를 모두 받아 심긴 프로그램과 바뀐 화면 찾기
+        if: always()
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for r in $(gh api --paginate "users/$GITHUB_REPOSITORY_OWNER/repos?per_page=100" -q '.[]|select(.size>0 and (.fork|not))|.name'); do [ -d "$r" ] || git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY_OWNER/$r"; done
+          cd gipax-kr; python3 ops/shield/guard.py .. --live | tee ../g.txt; c=${PIPESTATUS[0]}; cat ../g.txt >> ../w.txt; exit $c
       - name: 처음 본 도메인 값 적어 두기
         if: always()
         working-directory: gipax-kr

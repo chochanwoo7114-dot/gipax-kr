@@ -9,7 +9,7 @@ AI가 만든 것을 같은 AI의 말로 믿지 않고, 정해진 계산과 대�
 import os,re,sys,json,html,subprocess,datetime,collections
 from urllib.parse import urljoin,unquote
 A=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(os.path.dirname(A))
-NAME={1:'합치다 만 흔적',2:'자료 파일이 깨짐',3:'프로그램 글이 깨짐',4:'끊긴 길',5:'지운 파일을 아직 부름',6:'제목이나 설명이 없음',7:'열쇠나 비밀번호가 보임',8:'주민등록번호 모양',9:'셈이 틀림',10:'없는 날짜나 틀린 요일',11:'못 지킬 약속',12:'채우다 만 글',13:'옛 판매자 표시',14:'같은 문장이 너무 여러 번',15:'한꺼번에 너무 많이 지움',16:'본문이 갑자기 줄어듦',17:'계좌번호가 다른 곳에 보임',18:'값 검사',19:'딸린 시험',20:'겹친 이름표(id)',21:'있던 다른 화면을 덮어씀'}
+NAME={1:'합치다 만 흔적',2:'자료 파일이 깨짐',3:'프로그램 글이 깨짐',4:'끊긴 길',5:'지운 파일을 아직 부름',6:'제목이나 설명이 없음',7:'열쇠나 비밀번호가 보임',8:'주민등록번호 모양',9:'셈이 틀림',10:'없는 날짜나 틀린 요일',11:'못 지킬 약속',12:'채우다 만 글',13:'옛 판매자 표시',14:'같은 문장이 너무 여러 번',15:'한꺼번에 너무 많이 지움',16:'본문이 갑자기 줄어듦',17:'계좌번호가 다른 곳에 보임',18:'값 검사',19:'딸린 시험',20:'겹친 이름표(id)',21:'있던 다른 화면을 덮어씀',22:'모르는 곳의 프로그램이나 숨긴 코드(ops/shield/hosts.txt)'}
 LOOK={101:'출처 없이 조사나 통계를 말함',102:'사람이 한 말로 적음',103:'가장 크다, 처음이라고 말함'}
 bad=[];look=[]
 OKS=[l.split('|') for l in open(A+'/ok.txt',encoding='utf8').read().splitlines() if l and l[0]!='#'] if os.path.exists(A+'/ok.txt') else []
@@ -104,6 +104,8 @@ def run(fs,all_=False):
             try:json.loads(s)
             except Exception as e:no(2,f,e)
         if f.endswith(('.js','.mjs')):js.append(f)
+        if f.endswith(('.html','.js','.mjs','.svg')) and not f.startswith('ops/'):
+            for x in GD.find(s):no(22,f,x)
         if f.endswith('.html') and not f.startswith('ops/'):page(f,s,None)
     J="const fs=require('fs'),vm=require('vm');for(const f of fs.readFileSync(0,'utf8').split('\\n').filter(Boolean)){const s=fs.readFileSync(f,'utf8');if(f.endsWith('.mjs')||/^\\s*(import|export)\\s/m.test(s))continue;try{new vm.Script(s,{filename:f})}catch(e){if(!/await is only valid|Illegal return|Unexpected token 'export'/.test(e.message))console.log(f+'|'+e.message)}}"
     for l in subprocess.run(['node','-e',J],input='\n'.join(js),cwd=R,capture_output=True,text=True).stdout.splitlines():f,w=l.split('|',1);no(3,f,w)
@@ -116,6 +118,7 @@ def book(p):
     c=[int(x) for x in re.findall(r'(?m)^\s*#*\s*제?\s*(\d{1,2})\s*장(?:[.:\s]|$)',t)];c=list(dict.fromkeys(c))
     if c and sorted(c)!=list(range(min(c),min(c)+len(c))):no(12,f,f'장 번호가 이어지지 않음 {c}')
     return len(t)
+sys.path.insert(0,R+'/ops/shield');import guard as GD
 def main():
     a=sys.argv[1:];t0=datetime.datetime.now()
     if '--book' in a:
@@ -153,6 +156,6 @@ def main():
     for k in sorted(L):
         print(f'\n사람이 볼 것. {LOOK[k]}: {L[k]}곳')
         for _,f,w in [x for x in look if x[0]==k][:400 if '-v' in a else 5]:print('   ',w)
-    print(f'\n크로스체크 문: {n}, 스물한 가지 확인, 틀림 {len(bad)}, 사람이 볼 것 {len(look)}, {(datetime.datetime.now()-t0).seconds}초')
+    print(f'\n크로스체크 문: {n}, 스물두 가지 확인, 틀림 {len(bad)}, 사람이 볼 것 {len(look)}, {(datetime.datetime.now()-t0).seconds}초')
     if bad:print('틀린 곳을 고친 뒤 다시 올리세요. 맞는 글이면 ops/gate/ok.txt 에 까닭을 적으세요.');sys.exit(1)
 if __name__=='__main__':main()
