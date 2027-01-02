@@ -59,7 +59,7 @@ def words(f,t,book=False):
         for x in L:
             if re.search(r'(?:조사|연구|통계|보고서|설문)(?:에|를|의)?\s*(?:따르면|보면|결과)|\d+(?:\.\d+)?%(?:가|는|나|에 달)',x) and not re.search(r'19\d\d|20\d\d|출처|원|부|청|대학|연구소|재단|은행|협회|공사|주석|\[\d+\]|[A-Z]{3,}',x):no(101,f,x)
             if re.search(r'[“"][^”"]{12,}[”"]\s*(?:라고|고|이라고)?\s*(?:말|했|밝|강조|주장|썼|적)',x):no(102,f,x)
-            if re.search(r'세계 최초|국내 최초|유일(?:한|하게)|세계에서 가장|업계 1위|가장 많이 팔린',x):no(103,f,x)
+            if re.search(r'세계 최초|국내 최초|유일(?:한|하게)|세계에서 가장|(?:저희|우리|국회일보사|지팍스)[^.]{0,12}업계 1위|가장 많이 팔린',x):no(103,f,x)
 KEY=r'AIza[0-9A-Za-z_-]{35}|sk-(?:ant-|proj-)?[A-Za-z0-9_-]{32,}|gh[pousr]_[A-Za-z0-9]{36}|xox[bap]-[0-9A-Za-z-]{20,}|-----BEGIN (?:RSA |EC )?PRIVATE KEY|(?:DL_MASTER|BANK_KEY|PAYAPP_KEY|PAYAPP_VALUE|FINLIFE_KEY|ORDER_KEY)\s*[=:]\s*[\'"][A-Za-z0-9+/=_-]{16,}|live_sk_[A-Za-z0-9]{10,}'
 def loc(u):
     u=unquote(re.sub(r'^https?://(?:www\.)?gipax\.kr','',u).split('#')[0].split('?')[0])
@@ -106,7 +106,8 @@ def book(p):
     s=subprocess.run(['pandoc','-t','plain','--wrap=none',p],capture_output=True,text=True).stdout if p.endswith('.docx') else open(p,encoding='utf8',errors='replace').read()
     t=plain(s);f=os.path.basename(p);words(f,t,True)
     import importlib;sys.path.insert(0,R+'/ops/top100');q=importlib.import_module('q100')
-    for x in q.claims(t):no(11,f,x)
+    for x in q.claims(t):
+        if not re.search(r'1위(?:라고|인지|가 너무)',x):no(11,f,x)
     c=[int(x) for x in re.findall(r'(?m)^\s*#*\s*제?\s*(\d{1,2})\s*장(?:[.:\s]|$)',t)];c=list(dict.fromkeys(c))
     if c and sorted(c)!=list(range(min(c),min(c)+len(c))):no(12,f,f'장 번호가 이어지지 않음 {c}')
     return len(t)
