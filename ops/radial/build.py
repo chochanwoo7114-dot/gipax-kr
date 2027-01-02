@@ -25,21 +25,23 @@ def lines(P,w=1):return '<svg viewBox="0 0 100 100" preserveAspectRatio="none" a
 def chart(g,n):
     k,t,rep,c,d,ids=g;ids=ids.split(',');P=ring(10,25.5,25)+ring(19,44.8,44.3,.5);h=L[int(rep)]
     sm=lines([((a-.5)*20,(b-.5)*100/7) for a,b in CELL]).replace('<svg','<svg class="ph"').replace('M50 50','M50 57.1')
-    return f'''<section class="g" id="{k}" style="--k:{c}" aria-labelledby="h-{k}"><h2 id="h-{k}">{t}</h2><p>{d}. 대표 홈 {e(h[0])}에서 시작해 아래 홈으로 이어집니다.</p><div class="st">{lines(P).replace('<svg','<svg class="pc"')}{sm}<a class="cn" href="{e(U(h[1]))}" target="_top" data-k="{rep}">{mk(rep)}<b>{e(h[0])}</b><small>{e(h[5])}</small></a><ul>{''.join(node(i,x,y,'',*CELL[j]) for j,(i,(x,y)) in enumerate(zip(ids,P)))}</ul></div></section>'''
+    return f'''<section class="g" id="{k}" style="--k:{c};--w:{['#DCF1FD','#8FD3F8','#FFE3C2','#FFB866','#FFCFCB'][n%5]}" aria-labelledby="h-{k}"><h2 id="h-{k}">{t}</h2><p>{d}. 대표 홈 {e(h[0])}에서 시작해 아래 홈으로 이어집니다.</p><div class="st">{lines(P).replace('<svg','<svg class="pc"')}{sm}<a class="cn" href="{e(U(h[1]))}" target="_top" data-k="{rep}">{mk(rep)}<b>{e(h[0])}</b><small>{e(h[5])}</small></a><ul>{''.join(node(i,x,y,'',*CELL[j]) for j,(i,(x,y)) in enumerate(zip(ids,P)))}</ul></div></section>'''
 OP=ring(10,39,39);OC=[(1,1),(2,1),(3,1),(1,2),(3,2),(1,3),(3,3),(1,4),(2,4),(3,4)]
 over=f'''<div class="ov" id="ov"><div class="st">{lines(OP).replace('<svg','<svg class="pc"')}<span class="rg"></span><a class="cn" href="/total/" target="_top"><img src="/brand/orbit/mark-white.svg" width="150" height="150" alt=""><b>GIPAX ORBIT</b><small>대표 홈 열 곳의 가운데</small></a><ul>'''+''.join(f'<li style="--l:{x:.2f}%;--t:{y:.2f}%;--c:{c};--r:{r};--k:{g[3]}"><a href="#{g[0]}" data-g="{g[0]}">{mk(g[2])}<b>{g[1]}</b><small>{e(L[int(g[2])][0])} 외 29</small></a></li>' for g,(x,y),(c,r) in zip(G,OP,OC))+'</ul></div></div>'
 # 3단 연동표(2027-01-03 대표 지시): 가운데 오르빗 마크, 둘레에 대표 홈 마크 열, 그 바깥에 홈 마크 스물아홉씩
 def pol(r,d):return (620+r*math.sin(math.radians(d)),620-r*math.cos(math.radians(d)))
 ROW=[(272,4),(334,5),(396,6),(458,7),(520,7)];assert sum(n for _,n in ROW)==29
-sv=hl='';
+# 2027-01-03 대표 지시: 바탕색은 연한 하늘, 하늘, 연한 오렌지, 오렌지, 연한 붉은색
+BG=['#DCF1FD','#8FD3F8','#FFE3C2','#FFB866','#FFCFCB']*2
+sv='<circle cx="620" cy="620" r="226" fill="#071a3a"/>';hl='';
 for q,g in enumerate(G):
-    m=q*36;x1,y1=pol(606,m-17.6);x2,y2=pol(606,m+17.6);x3,y3=pol(232,m+17.1);x4,y4=pol(232,m-17.1);sv+=f'<path d="M{x1:.1f} {y1:.1f}A606 606 0 0 1 {x2:.1f} {y2:.1f}L{x3:.1f} {y3:.1f}A232 232 0 0 0 {x4:.1f} {y4:.1f}Z" fill="{g[3]}"/>'
+    m=q*36;x1,y1=pol(606,m-17.6);x2,y2=pol(606,m+17.6);x3,y3=pol(232,m+17.1);x4,y4=pol(232,m-17.1);sv+=f'<path d="M{x1:.1f} {y1:.1f}A606 606 0 0 1 {x2:.1f} {y2:.1f}L{x3:.1f} {y3:.1f}A232 232 0 0 0 {x4:.1f} {y4:.1f}Z" fill="{BG[q]}"/>'
     rx,ry=pol(178,m);cx,cy=pol(100,m);sv+=f'<path d="M{cx:.1f} {cy:.1f}L{rx:.1f} {ry:.1f}" stroke="#ffc44d" stroke-width="4"/>';lx,ly=pol(214,m);k=iter(g[5].split(','));LI=''
     for r,n in ROW:
         for j in range(n):
-            i=next(k);d=m+(j-(n-1)/2)*(33.5/n);x,y=pol(r,d);sv+=f'<path d="M{lx:.0f} {ly:.0f}L{x:.0f} {y:.0f}" stroke="#fff" stroke-opacity=".38"/>';new=i[0]=='n';nm=NW[i][1] if new else L[int(i)][0]
+            i=next(k);d=m+(j-(n-1)/2)*(33.5/n);x,y=pol(r,d);sv+=f'<path d="M{lx:.0f} {ly:.0f}L{x:.0f} {y:.0f}" stroke="#0a2450" stroke-opacity=".26"/>';new=i[0]=='n';nm=NW[i][1] if new else L[int(i)][0]
             LI+=f'<li style="--l:{x/12.4:.2f}%;--t:{y/12.4:.2f}%">'+(f'<span class="a" tabindex="0" role="img" aria-label="{e(nm)}, 준비 중" data-n="{e(nm)} (준비 중)" data-k="{i}"><i class="nn">새</i></span>' if new else f'<a class="a" href="{e(U(L[int(i)][1]))}" target="_top" aria-label="{e(nm)}" data-n="{e(nm)}" data-k="{i}">{mk(i)}</a>')+'</li>'
-    low=90<m<270;rr=580 if low else 564;a,b=(pol(rr,m+17),pol(rr,m-17)) if low else (pol(rr,m-17),pol(rr,m+17));sv+=f'<path id="tp{q}" d="M{a[0]:.1f} {a[1]:.1f}A{rr} {rr} 0 0 {0 if low else 1} {b[0]:.1f} {b[1]:.1f}"/><text fill="#fff" font-size="24" font-weight="700" letter-spacing="-.5" text-anchor="middle"><textPath href="#tp{q}" startOffset="50%">{g[1]}</textPath></text>'
+    low=90<m<270;rr=580 if low else 564;a,b=(pol(rr,m+17),pol(rr,m-17)) if low else (pol(rr,m-17),pol(rr,m+17));sv+=f'<path id="tp{q}" d="M{a[0]:.1f} {a[1]:.1f}A{rr} {rr} 0 0 {0 if low else 1} {b[0]:.1f} {b[1]:.1f}"/><text fill="#0a2450" font-size="24" font-weight="700" letter-spacing="-.5" text-anchor="middle"><textPath href="#tp{q}" startOffset="50%">{g[1]}</textPath></text>'
     h=L[int(g[2])];hl+=f'<ul aria-label="{g[1]} 홈 서른 곳"><li class="rp" style="--l:{rx/12.4:.2f}%;--t:{ry/12.4:.2f}%"><a class="a" href="#{g[0]}" data-g="{g[0]}" aria-label="{g[1]}, 대표 홈 {e(h[0])}" data-n="대표 홈 {e(h[0])}" data-k="{g[2]}">{mk(g[2])}</a></li>{LI}</ul>'
 t3=f'''<div class="t3w" id="all"><div class="t3"><svg viewBox="0 0 1240 1240" aria-hidden="true" fill="none"><circle cx="620" cy="620" r="178" stroke="#3ecfe0" stroke-width="2"/>{sv}</svg><a class="c0 a" href="/total/" target="_top" aria-label="지팍스 오르빗 대표 홈" data-n="지팍스 오르빗 대표 홈"><img src="/brand/orbit/mark-white.svg" width="196" height="196" alt=""></a>{hl}</div></div><p class="tip"><span class="pcs">마크 위에 손을 올리면 이름이 나오고, 누르면 그 홈이 열립니다. 둘레의 대표 마크를 누르면 그 분야 표로 내려갑니다.</span><span class="phs">표를 옆으로 밀어 보세요. 마크를 누르면 홈이 열립니다. 이름까지 보시려면 아래 분야 표가 편합니다.</span></p>'''
 BR=[('o','지팍스 오르빗','/total/','GIPAX ORBIT','150개국 대표 홈'),('271',),('282',),('244',),('174',),('197',),('110',),('145',),('272',),('120',)]
