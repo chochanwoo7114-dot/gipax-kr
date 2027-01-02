@@ -1,0 +1,113 @@
+# 1,000만 원부터 얻는 강점 100가지(2027-01-02 대표 지시): 다섯 제목 × 손님 둘(G 정부와 자치단체, C 회사와 대학, 협회) × 열 가지
+# @손님|제목 글자. 아래 줄: 무엇에서 나오나|제목|설명|Title|Explanation. 몇 % 줄어든다는 약속은 쓰지 않는다
+# 무엇에서: app 앱과 전용 화면, form 서식, edu 교육, chat AI 상담, check 정기 점검, guide 안내관, lang 외국어 화면, news 소식과 기념 자료, tool 판단 도구, plan 일하는 방식(모든 패키지)
+@G|T
+form|같은 서식을 다시 만들지 않습니다|부서마다 새로 만들던 신청서와 안내문을 골라 칸만 채웁니다|No more rebuilding the same form|Staff pick a ready form and fill in the blanks
+chat|되풀이되는 전화가 줄 수 있습니다|쉬는 날, 준비물, 여는 시간 같은 물음에 확인한 답이 먼저 나갑니다|Fewer repeat phone calls|Checked answers go out first for hours, documents and holidays
+app|주민이 오기 전에 준비를 마칩니다|가져올 것을 집에서 보고 오니 창구에서 설명하는 시간이 짧아집니다|Visitors arrive prepared|People see what to bring at home, so counter talks are shorter
+edu|보고서 첫 장을 빨리 씁니다|AI로 초안을 잡고 사람이 고치는 순서를 직원이 함께 배웁니다|Faster first drafts|Staff learn to draft with AI and correct by hand
+check|깨진 화면을 찾으러 다니지 않습니다|끊긴 길과 지난 날짜를 정기 점검이 모아 한 장으로 드립니다|No hunting for broken pages|Regular checks list broken links and old dates on one page
+guide|부서를 돌며 묻지 않습니다|외국인 주민, 어르신, 가게 주인이 찾는 안내를 한곳에서 봅니다|One place to look|Guidance for foreign residents, older people and shop owners sits together
+lang|번역을 기다리는 날이 줄어듭니다|자주 쓰는 안내를 미리 다른 나라 말로 마련해 둡니다|Less waiting for translation|Common notices are ready in other languages in advance
+news|소식지 한 호에 매달리지 않습니다|글감, 녹음, 편집, 인쇄 파일까지 맡기고 확인만 하십니다|Newsletters without the scramble|We gather, edit and lay out the issue, and you approve it
+app|담당자가 바뀌어도 이어 갑니다|부서 앱과 점검표에 순서가 남아 새 담당자가 처음부터 묻지 않습니다|Smooth handovers|Steps stay in the apps and checklists, so a new officer does not start from zero
+plan|업체를 여러 번 만나지 않습니다|따로 하던 일을 한 계약과 한 담당자로 묶어 회의와 공문이 줄어듭니다|Fewer suppliers to meet|One contract and one contact replace several
+@G|C
+plan|따로 사는 것보다 쌉니다|묶음 값은 들어 있는 것을 하나씩 산 값을 더한 것보다 낮습니다|Lower than buying one by one|The package price is below the sum of its parts
+app|새 프로그램을 처음부터 만들지 않습니다|이미 있는 앱을 먼저 쓰고 꼭 필요한 것만 새로 만듭니다|No building from scratch|Existing apps come first, and only what is missing is made
+form|인쇄하고 버리는 종이가 줄어듭니다|고친 안내문을 파일로 바꿔 낡은 인쇄물을 다시 찍지 않아도 됩니다|Less paper thrown away|Notices are updated as files instead of being reprinted
+edu|직원을 멀리 보내지 않아도 됩니다|강의를 사무실에서 보니 출장비와 대신 설 사람이 덜 듭니다|No travel for training|Lessons are watched at work, without trips or cover staff
+check|사고가 커지기 전에 고칩니다|작은 고장을 일찍 찾으면 급하게 부르는 수리 일이 줄어듭니다|Small faults stay small|Early checks mean fewer emergency repairs
+chat|야간과 휴일 창구를 덜 늘립니다|간단한 물음은 답이 먼저 나가고, 사람은 어려운 일을 맡습니다|Less pressure to extend hours|Simple questions are answered first, and people handle the hard ones
+lang|통역을 꼭 필요한 때만 부릅니다|기본 안내가 그 나라 말로 있어 긴 설명을 덜 하게 됩니다|Interpreters only when needed|Basic guidance already exists in the visitor's language
+plan|예산을 한 해로 보고 세웁니다|값, 나눠 내는 때, 들어 있지 않은 것이 처음부터 적혀 있습니다|A budget you can see for the year|Price, payment dates and exclusions are written from the start
+plan|쓰지 않을 것은 빼고 냅니다|견적할 때 필요 없는 것을 빼면 그만큼 값이 줄어듭니다|Pay for what you use|Remove an item at quotation and the price goes down
+news|사진과 글을 여러 번 씁니다|한 번 만든 이야기를 소식지, 누리집, 보도자료에 나눠 씁니다|Make once, use often|One story serves the newsletter, the website and the press
+@G|I
+app|말로 하던 일이 기록이 됩니다|누가 언제 무엇을 했는지 남아 다음 결정의 근거가 됩니다|Spoken work becomes a record|Who did what and when is kept for the next decision
+form|부서마다 다른 서식이 하나가 됩니다|같은 일에는 같은 칸을 써서 모은 숫자를 바로 견줄 수 있습니다|One form for one job|The same fields let you compare figures across departments
+edu|AI를 쓰는 기준이 생깁니다|해도 되는 일과 넣으면 안 되는 자료를 먼저 정하고 시작합니다|Clear rules for AI|You decide what is allowed and what must never be entered
+edu|젊은 직원과 오래 일한 직원이 같은 것을 배웁니다|실제 업무로 연습해 몇 사람만 아는 기술이 되지 않습니다|Everyone learns the same way|Practice uses real work, so skills are not held by a few
+chat|물음이 쌓여 고칠 곳이 보입니다|무엇을 많이 묻는지 모아 어려운 안내부터 다시 씁니다|Questions show what to fix|The most common ones point to the notices that need rewriting
+check|달마다 나아지는 누리집이 됩니다|점검표로 지난달과 견주어 고친 것과 남은 것을 봅니다|A website that improves monthly|Each report compares with the last one
+app|큰 사업 전에 작게 시험합니다|한 부서에서 먼저 쓰고 달라진 것을 본 뒤 넓힙니다|Try small before going big|One department starts, and the result decides the next step
+guide|일이 부서가 아니라 사람 중심으로 모입니다|이사, 출산, 창업처럼 겪는 일의 순서대로 안내를 놓습니다|Organised around people|Guidance follows life events such as moving, birth or opening a shop
+plan|계약서에 할 일과 날짜가 적힙니다|끝난 일을 확인한 뒤 나머지를 내므로 진행을 숫자로 봅니다|Work tied to dates|You pay the rest after checking finished work
+plan|다른 곳에서도 따라 할 순서가 남습니다|설계와 쓰는 법을 문서로 드려 다음 부서가 그대로 시작합니다|A method others can follow|Design and guides are handed over for the next department
+@G|P
+app|관공서에 덜 가도 됩니다|준비물, 신청 길, 고장 신고를 휴대폰에서 먼저 봅니다|Fewer trips to the office|Requirements and reports start on the phone
+chat|밤에도 기본 답을 듣습니다|문을 닫은 뒤에도 확인해 둔 안내를 볼 수 있습니다|Basic answers at night|Checked guidance is there after closing time
+lang|다른 나라에서 온 주민도 읽습니다|외국인 주민이 아는 말로 쓰레기 버리는 날과 서류를 봅니다|Readable for foreign residents|Collection days and papers in a language they know
+guide|어르신이 큰 글씨로 봅니다|받을 수 있는 돌봄과 물어볼 곳을 가족과 함께 찾습니다|Large type for older people|Families find care and contacts together
+form|빈칸 앞에서 막히지 않습니다|쉬운 말로 풀어 쓴 칸과 보기를 보고 적습니다|No more stuck at a blank box|Plain words and examples guide each field
+app|어느 부서인지 몰라도 됩니다|하려는 일로 찾으면 맡은 곳과 전화가 나옵니다|No need to know the department|Search by what you want to do
+check|누구에게나 열리는 화면을 지킵니다|글자 크기, 설명 없는 그림, 안 눌리는 단추를 살핍니다|A site that opens for everyone|Text size, missing descriptions and dead buttons are checked
+guide|가게 주인이 받을 지원을 찾습니다|업종과 크기에 맞는 것만 보여 읽을 것이 줄어듭니다|Support for shop owners|Only programmes that fit the trade and size are shown
+news|우리 동네 소식을 알기 쉽게 읽습니다|무엇이 바뀌고 누구에게 물어야 하는지를 먼저 적습니다|Local news in plain words|What changes and whom to ask comes first
+app|먼 마을도 같은 안내를 받습니다|읍내 창구와 같은 내용을 휴대폰으로 봅니다|Same guidance for remote villages|What the town office says is on the phone too
+@G|S
+app|처리한 일이 눈에 보입니다|접수하고 답한 과정이 남아 묻는 분께 그대로 보여 드립니다|Work that can be seen|The path from request to answer can be shown to anyone who asks
+check|낡은 안내로 헛걸음하지 않습니다|지난 날짜와 바뀐 번호를 찾아 고쳐 누리집을 믿을 수 있게 합니다|No trips on old information|Old dates and changed numbers are found and corrected
+form|누가 와도 같은 답을 드립니다|같은 서식과 안내를 써 사람에 따라 말이 달라지지 않습니다|The same answer for everyone|Shared forms keep replies consistent
+plan|돈 쓴 까닭을 설명할 수 있습니다|항목마다 값이 적힌 견적서와 계약서가 감사 자료가 됩니다|Spending you can explain|Itemised quotes and contracts serve as audit papers
+plan|주민의 자료를 팔지 않습니다|꼭 필요한 것만 받고, 누가 볼 수 있는지 계약서에 적습니다|Citizens' data is not sold|Only what is needed is collected, and access is written in the contract
+app|한 부서의 성과가 옆 부서로 갑니다|쓴 앱과 서식을 다른 부서가 바로 이어 씁니다|Success moves next door|Another department can use the same apps and forms
+guide|시청, 가게, 복지관이 한 안내로 이어집니다|같은 주민을 돕는 곳들이 같은 자료를 보고 말합니다|City hall, shops and welfare centres connected|Everyone helping the same resident reads the same guide
+edu|이웃 기관과 함께 배웁니다|쓰는 사람을 늘리면 산하 기관도 같은 강의를 봅니다|Learning with neighbours|Affiliated offices can join the same lessons
+lang|나라 밖과 말이 통합니다|외국어 안내가 관광객, 유학생, 자매도시 교류까지 쓰입니다|A voice beyond the border|The same pages serve tourists, students and sister cities
+news|지역의 이야기가 남습니다|소식지와 기념 자료가 홍보와 역사 자료로 함께 쓰입니다|Local stories are kept|Newsletters and books serve publicity and history alike
+@C|T
+form|계약서와 서식을 찾아 헤매지 않습니다|양식을 한곳에서 골라 회사 이름만 바꿔 씁니다|No searching for templates|Pick a form and change the company name
+chat|같은 물음에 하루를 쓰지 않습니다|배송, 주차, 예약 같은 물음은 답이 먼저 나갑니다|Not a whole day on the same question|Delivery, parking and booking questions are answered first
+edu|새 직원이 빨리 익힙니다|되풀이하던 설명을 강의와 점검표로 바꿔 둡니다|New staff learn sooner|Repeated explanations become lessons and checklists
+tool|판단을 기다리는 시간이 줄어듭니다|받아도 되는 주문인지, 몇 개 둘지 숫자를 넣어 바로 봅니다|Less waiting for decisions|Enter figures to see whether to take an order or how much to stock
+app|현장에서 바로 적습니다|사무실로 돌아와 옮겨 적는 일이 줄어듭니다|Write it on site|Less copying when you return to the office
+news|소개 자료를 그때그때 만들지 않습니다|회사 소개와 이야기를 미리 마련해 물으시면 바로 보냅니다|Materials ready to send|Your company profile and stories are prepared in advance
+lang|바이어 답장을 빨리 보냅니다|자주 묻는 견적 답장을 외국어로 준비해 둡니다|Quicker replies to buyers|Common quotation replies are ready in their language
+check|손님보다 먼저 고장을 압니다|홈페이지 점검이 안 열리는 화면을 먼저 알려 드립니다|Know before customers do|Website checks report pages that do not open
+guide|직원이 총무팀에 덜 묻습니다|생활과 돌봄 안내를 직원이 스스로 찾아봅니다|Fewer questions to HR|Staff look up living and care guidance themselves
+plan|여러 업체에 같은 설명을 하지 않습니다|담당자 한 사람이 묶음 전체를 챙깁니다|Explain once|One contact looks after the whole package
+@C|C
+plan|하나씩 사는 것보다 쌉니다|들어 있는 것의 값을 더한 것보다 낮고, 그 차이를 화면에 적었습니다|Lower than single purchases|The difference is shown on the page
+tool|버리는 자재가 줄 수 있습니다|자르는 순서와 불량 조짐을 미리 보아 다시 만드는 일을 줄입니다|Less scrap|See cutting plans and early signs of defects
+tool|창고에 잠긴 돈이 줄 수 있습니다|부품을 몇 개 둘지 셈해 너무 많이 사 두지 않습니다|Less money locked in stock|Work out how many parts to keep
+form|외부에 맡기던 간단한 서류를 직접 합니다|양식으로 시작하고, 어려운 것만 전문가에게 맡기십니다|Simple papers in house|Start with a form and send only hard cases to experts
+edu|교육을 한 번 사서 여러 번 씁니다|정한 기간과 인원 안에서 새로 온 사람도 같은 강의를 봅니다|Buy once, teach many|New staff can watch too, within the agreed period and number
+app|부서마다 프로그램을 따로 사지 않습니다|공통 앱을 함께 쓰고 꼭 맞춰야 할 것만 새로 만듭니다|No separate purchase for each team|Share common apps and build only what must be custom
+chat|바쁜 철에만 사람을 늘리는 부담이 덜합니다|기본 답을 맡겨 두고 사람은 상담이 필요한 손님을 봅니다|Less seasonal hiring pressure|Basic answers are covered, and people take the real conversations
+news|사진과 영상을 따로따로 찍지 않습니다|한 번 만든 자료를 소개서, 누리집, 전시회에 함께 씁니다|One shoot, many uses|The same material serves brochures, website and fairs
+guide|큰돈 들이지 않고 복지를 늘립니다|직원과 가족이 쓰는 생활 안내를 한 해 열어 둡니다|Benefits without a big budget|A year of practical guidance for staff and families
+plan|모르는 추가 요금이 없습니다|들어 있지 않은 것을 처음부터 적고, 더할 일은 값을 먼저 알려 드립니다|No hidden extras|Exclusions are listed, and added work is priced first
+@C|I
+tool|감으로 하던 결정에 근거가 생깁니다|왜 그렇게 정했는지 숫자와 함께 남습니다|Reasons behind decisions|The figures stay with the choice
+tool|오래 일한 분의 솜씨가 남습니다|머릿속 판단을 질문과 답으로 적어 다음 사람에게 넘깁니다|Craft knowledge is kept|Judgement becomes questions and answers for the next person
+edu|AI를 회사 일에 맞게 씁니다|우리 서류와 업무로 연습해 배운 날부터 써 봅니다|AI that fits your work|Practice uses your own documents
+app|종이 일지가 표가 됩니다|날짜와 사람별로 찾을 수 있어 같은 잘못을 되짚습니다|Paper logs become tables|Search by date or person and trace repeat mistakes
+form|사람마다 다르던 방식이 하나가 됩니다|견적, 점검, 인수인계를 같은 모양으로 합니다|One way of working|Quotes, checks and handovers share a format
+chat|손님의 말이 상품을 바꿉니다|많이 묻는 것을 모아 설명과 상품을 고칩니다|Customers shape the product|Common questions lead to better descriptions
+check|고칠 차례가 정해집니다|급한 것과 나중 것을 갈라 달마다 하나씩 줄입니다|A clear repair order|Urgent items first, the rest month by month
+app|작게 시작해 넓힙니다|한 팀에서 써 본 뒤 잘 맞는 것만 다른 팀으로 옮깁니다|Start small, then spread|Move only what worked to other teams
+plan|일의 끝이 분명합니다|무엇을 드리면 끝인지 계약서에 적고 확인하며 갑니다|A clear finish line|The contract says what counts as done
+plan|배운 것이 회사에 남습니다|쓰는 법과 자료를 넘겨드려 우리가 없어도 이어 쓰십니다|Knowledge stays with you|Guides and files are handed over
+@C|P
+chat|손님이 기다리지 않습니다|기본 물음에는 바로 답하고, 어려운 것은 사람에게 넘깁니다|Customers do not wait|Basic answers at once, hard ones to a person
+app|회원과 학생이 한 화면에서 찾습니다|일정, 서류, 물을 곳을 흩어 놓지 않습니다|One screen for members and students|Dates, papers and contacts together
+lang|외국 손님과 유학생이 읽습니다|아는 말로 안내를 보고 먼저 준비합니다|Foreign guests and students can read it|They prepare in a language they know
+guide|직원이 집안일로 덜 헤맵니다|이사, 부모님 돌봄, 계약처럼 막막한 일의 순서를 찾습니다|Help with life outside work|Steps for moving, caring for parents and contracts
+form|처음 쓰는 사람도 채웁니다|어려운 말을 풀고 보기를 곁들였습니다|First timers can fill it in|Hard words explained, with examples
+check|휴대폰에서도 잘 보입니다|글자가 잘리거나 단추가 겹친 곳을 찾아 알려 드립니다|Works on phones|Cut text and overlapping buttons are reported
+edu|쉬는 시간에 나눠 봅니다|짧은 강의라 일을 멈추지 않고 배웁니다|Learn in short breaks|Lessons are short enough to fit the day
+tool|현장 사람이 쉬운 말로 씁니다|어려운 통계 대신 해도 되는지, 언제까지인지로 답합니다|Plain answers on the floor|It says whether you can and by when, not statistics
+news|회사를 처음 보는 분도 이해합니다|무엇을 잘하는지 한 장으로 보입니다|Clear to newcomers|One page shows what you do well
+app|새 회원사가 빨리 자리를 잡습니다|처음 할 일과 쓸 앱을 차례로 안내합니다|New members settle in|First steps and useful apps in order
+@C|S
+plan|약속한 범위가 글로 남습니다|말로 한 약속 대신 계약서를 보며 일해 다툼이 줄어듭니다|Promises in writing|Work follows the contract, so there is less to argue about
+tool|납기와 품질을 말로만 답하지 않습니다|거래처가 물으면 기록과 셈을 보여 드릴 수 있습니다|Show, not just tell|Records and figures answer a client's question
+form|협력사가 같은 서류를 냅니다|빠진 것이 줄어 서로 묻고 답하는 일이 덜어집니다|Partners send the same papers|Fewer gaps and fewer follow up calls
+check|누리집이 회사의 첫인상을 지킵니다|낡은 소식과 깨진 그림을 찾아 고칩니다|A first impression you can keep|Old news and broken images are fixed
+news|회사 이야기가 믿음이 됩니다|사람과 현장을 확인해 적은 글이 소개와 채용에 함께 쓰입니다|Stories build trust|Checked stories serve both sales and hiring
+app|회원사끼리 이어집니다|같은 앱과 서식을 쓰면 함께 사고, 배우고, 묻기가 쉬워집니다|Members connect|Shared tools make joint buying and learning easier
+edu|협력사까지 함께 배웁니다|쓰는 사람을 늘리면 거래처 직원도 같은 기준으로 일합니다|Partners learn too|Extra seats bring suppliers to the same standard
+lang|국내에서 만든 자료가 해외로 갑니다|제품표와 영상을 다른 나라 말로 옮겨 새 손님을 만납니다|Home material goes abroad|Translated sheets and videos reach new buyers
+guide|직원, 가족, 지역이 함께 씁니다|복지로 연 안내가 회사를 알리는 길도 됩니다|Staff, families and community|A benefit that also introduces your company
+plan|작은 묶음에서 큰 묶음으로 이어집니다|이미 가지신 것은 빼고 필요한 것만 다음 견적에 넣습니다|Grow step by step|The next quote lists only what you still need
