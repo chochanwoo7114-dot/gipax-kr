@@ -30,6 +30,8 @@ jobs:
           python3 ops/geo/org.py
           pip install -q beautifulsoup4 && python3 ops/geo/read.py
           python3 ops/diet/build.py
+          python3 ops/brief10/build.py
+          python3 ops/shield/link.py
           python3 ops/dock/apply.py
           git config user.name "gip-audit-bot"; git config user.email "actions@users.noreply.github.com"
           git add -A -- . ':!ops'; git add ops/geo/seen.json; git diff --cached --quiet || git commit -q -m "품질 100: 새 화면 채우기 $(TZ=Asia/Seoul date '+%F')"

@@ -145,3 +145,4 @@ for f in('s.css','a.js','world.js'):open(R+'/total/'+f,'w',encoding='utf8').writ
 t2=rd(R+'/200/index.html');json.dump([h[1] for h in json.JSONDecoder().raw_decode(t2[t2.index('H=[[')+2:])[0]],open(R+'/total/x200.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 open(R+'/total/s.css','a',encoding='utf8').write(brand.CSS)
 print('나라 24, 홈',nho,'앱',nap,'상품',ngo,'책',nbk,nbo,{v[0]:len(v[4]) for v in VIEWS},os.path.getsize(R+'/total/index.html'))
+import subprocess;[subprocess.run([sys.executable if 'sys' in globals() else 'python3',R+'/ops/'+x[0],*x[1:]],check=True) for x in(('shield/link.py',),('brief10/build.py','total'))]
