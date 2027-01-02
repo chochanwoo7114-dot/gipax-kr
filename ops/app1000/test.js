@@ -1,6 +1,6 @@
 /* node ops/app1000/test.js : 앱 1,000개의 내용과 셈을 모두 본다. 틀림 0이어야 한다 */
-var C=require('./core.js'),A=require('./load.js')(),fs=require('fs'),bad=0,no=function(x,m){bad++;console.log('틀림',x.id||'',x.n||'',m)};
-var c={},nm={},k={};A.forEach(function(x){c[x.g]=(c[x.g]||0)+1;k[x.k]=(k[x.k]||0)+1;if(nm[x.n])no(x,'이름 겹침 '+nm[x.n]);nm[x.n]=x.id});Object.keys(c).forEach(function(g){if(c[g]!==100)no({},g+' '+c[g]+'개')});
+var C=require('./core.js'),fs=require('fs'),L9=process.env.APLIST,A=L9?JSON.parse(fs.readFileSync(L9,'utf8')):require('./load.js')(),bad=0,no=function(x,m){bad++;console.log('틀림',x.id||'',x.n||'',m)};
+var c={},nm={},k={};A.forEach(function(x){c[x.g]=(c[x.g]||0)+1;k[x.k]=(k[x.k]||0)+1;if(nm[x.n])no(x,'이름 겹침 '+nm[x.n]);nm[x.n]=x.id});Object.keys(c).forEach(function(g){if(!L9&&c[g]!==100)no({},g+' '+c[g]+'개')});
 try{JSON.parse(fs.readFileSync(__dirname+'/../../global/all-apps.json','utf8')).g.forEach(function(g){if(g[0].indexOf('혁신')===0)return;g[2].forEach(function(a){if(nm[a[0]])no({id:nm[a[0]],n:a[0]},'이미 있는 앱 '+a[2])})})}catch(e){no({},e.message)}
 A.forEach(function(x){try{var o=C.parse(x.k,x.p),i;if(x.n.length>24)no(x,'이름이 길다 '+x.n.length);if(/[·—“”→]/.test(x.n+x.w+x.p))no(x,'쓰지 않는 기호');if(C.SEC.test(x.p.replace(/,/g,' | ')))no(x,'번호처럼 보임');
 if(x.k==='F'){if(o.f.length!==3||o.s.length<2||!(o.d>0))no(x,'장부 꼴')}

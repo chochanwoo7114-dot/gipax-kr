@@ -2,6 +2,7 @@
 """기관 내부망 설치 파일 만들기 (2027-01-02 대표 승인: 기관 묶음과 소속까지 묶음에 들어간다).
 쓰는 법: python3 ops/app1000/intra.py 설정.json 내보낼폴더
 설정.json: {"name":"○○시청","fields":["e","c","d"],"units":["총무과","1동"],"until":"2028-01-31","no":"계약 번호"}
+병원용 세트: {"name":"○○병원","hospital":[1,8,15],"fit":{"h8-1":"바꾼 내용 줄"},"mark":"/바깥/마크.png"} 를 넣으면 고른 세트만 든 파일이 나온다(hospital 에 "all" 이면 20가지). fit 과 mark 는 없어도 된다.
 fields 를 빼면 1,000개 모두. f(위기)와 g(복지)는 언제나 들어간다. 바깥 인터넷을 전혀 부르지 않고, 서버 프로그램도 필요 없다.
 기관 이름과 명단, 만든 파일은 이 저장소에 두지 않는다."""
 import os,sys,json,zipfile,re,io
@@ -11,15 +12,20 @@ s=open(O+'/build.py',encoding='utf8').read();i=s.index("def still(x):");j=s.inde
 exec(compile(s[:i].replace("os.path.abspath(__file__)","'"+O+"/x'"),'b','exec'))
 F=[g for g in 'abcdefghij' if g in set(c.get('fields') or 'abcdefghij')|{'f','g'}];NM=E(c['name']);un=[re.sub(r'[,;|]',' ',u).strip() for u in c.get('units',[]) if u.strip()];GD={g[0]:g for g in G}
 X=[dict(x) for x in A if x['g'] in F]
+if c.get('hospital'):
+    HC=dict(N='#a3261b',P='#0a6672',I='#3f5d10');HS={q[0]:q for q in (l[1:].split('|') for l in rd(R+'/ops/hospital/sets.txt').splitlines() if l[:1]=='@')};F=[str(q) for q in (range(1,21) if c['hospital']=='all' else c['hospital'])]
+    X=[dict(x,p=c.get('fit',{}).get(x['id'],x['p'])) for x in json.loads(rd(R+'/ops/hospital/apps.json')) if x['g'] in F];GD={g:(g,HS[g][2],'병원용 '+g+'번',HC[HS[g][1]]) for g in F}
 for x in X:
     if x['k']=='O' and un:q=x['p'].split(';');q[1]=','.join(un[:50]);x['p']=';'.join(q)
 SRC='국회일보사, 사업자등록번호 868-15-02223, 02-783-3114'
 def page(t,body,up,js='',col='#115a9c',safe=''):return f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{t} | {NM}</title><link rel="icon" href="{up}mark.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}s.css"></head><body style="--k:{col}"{safe}><header><div class="w"><a class="lg" href="{up}index.html"><img src="{up}mark.svg" alt="" width="38" height="38">{NM} 업무 앱</a></div></header>{body}<footer><div class="w"><p>{NM} 안에서만 쓰는 판입니다. 쓰는 기간 {E(c.get("until",""))}까지, 계약 {E(c.get("no",""))}.</p><p>만든 곳 {SRC}. 공식 결재와 공문은 정해진 시스템에서 하세요.</p></div></footer>{js}</body></html>'''
 li=lambda x,up:f'<li><a href="{up}{x["id"]}/index.html"><b>{E(x["n"])}</b><span>{E(x["w"])}</span></a></li>'
 Z={'a.js':rd(O+'/core.js')+rd(O+'/a.js'),'s.css':rd(O+'/s.css'),'mark.svg':rd('app1000/mark.svg')}
+if c.get('mark'):
+    import base64;mk=c['mark'];Z['mark.svg']=rd(mk) if mk.endswith('.svg') else '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><image width="100" height="100" href="data:image/'+('jpeg' if mk[-3:]!='png' else 'png')+';base64,'+base64.b64encode(open(mk,'rb').read()).decode()+'"/></svg>'
 for x in X:
-    g=GD[x['g']];sos='<div class="sos"><div class="w"><b>지금 위험하면 먼저 전화하세요.</b><a href="tel:119">119</a><a href="tel:112">112</a></div></div>' if x['g']=='f' else '';S=[y for y in X if y['g']==x['g'] and y is not x];n=int(x['id'][1:])
-    Z[x['id']+'/index.html']=page(E(x['n']),f'''{sos}<main><div class="w n"><div class="hd"><small>{g[2]}, {KD[x["k"]]}</small><h1>{E(x["n"])}</h1><p>{E(x["w"])}.</p></div><p class="ex" style="margin-top:20px">{HOW[x["k"]]}</p><div id="t"></div><p class="ex" style="margin-top:26px">적은 내용은 이 컴퓨터에만 남습니다. 다른 컴퓨터와 나누려면 장부 파일이나 회신 글을 보내세요.</p></div><section class="sec"><div class="w n"><h2>함께 쓰면 좋은 앱</h2><ul class="mo">{"".join(li(S[(n-1+q)%len(S)],"../") for q in range(4))}</ul></div></section></main>''','../',f'<script>window.AP={J({z:x[z] for z in("id","n","k","p")})}</script><script src="../a.js"></script>',g[3],' data-safe' if x['g']=='f' else '')
+    g=GD[x['g']];sos='<div class="sos"><div class="w"><b>지금 위험하면 먼저 전화하세요.</b><a href="tel:119">119</a><a href="tel:112">112</a></div></div>' if x['g']=='f' else '';S=[y for y in X if y['g']==x['g'] and y is not x];n=X.index(x)+1
+    Z[x['id']+'/index.html']=page(E(x['n']),f'''{sos}<main><div class="w n"><div class="hd"><small>{g[2]}, {KD[x["k"]]}</small><h1>{E(x["n"])}</h1><p>{E(x["w"])}.</p></div><p class="ex" style="margin-top:20px">{HOW[x["k"]]}</p><div id="t"></div><p class="ex" style="margin-top:26px">적은 내용은 이 컴퓨터에만 남습니다. 다른 컴퓨터와 나누려면 장부 파일이나 회신 글을 보내세요.</p></div><section class="sec"><div class="w n"><h2>함께 쓰면 좋은 앱</h2><ul class="mo">{"".join(li(S[(n-1+q)%len(S)],"../") for q in range(min(4,len(S))))}</ul></div></section></main>''','../',f'<script>window.AP={J({z:x[z] for z in("id","n","k","p")})}</script><script src="../a.js"></script>',g[3],' data-safe' if x['g']=='f' else '')
 FJ='<script>(function(){var q=document.getElementById("q"),L=[].slice.call(document.querySelectorAll(".mo li")),S=[].slice.call(document.querySelectorAll("section[data-g]")),m=document.getElementById("m");q.oninput=function(){var w=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean),n=0;L.forEach(function(l){var o=w.every(function(x){return l.textContent.toLowerCase().indexOf(x)>=0});l.hidden=!o;if(o)n++});S.forEach(function(s){s.hidden=!s.querySelector("li:not([hidden])")});m.textContent=w.length?(n?n+"개를 찾았습니다.":"없습니다. 더 짧은 낱말로 찾아보세요."):""}})()</script>'
 Z['index.html']=page('업무 앱',f'<main><div class="w"><div class="hd"><h1>{NM} 업무 앱 {len(X):,}개</h1><p>인터넷이 끊겨도 기관 안에서 그대로 씁니다.</p></div><div class="fd"><label for="q">앱 찾기</label><input id="q" type="search" placeholder="예: 지시, 명단, 기한" autocomplete="off"><p class="say" id="m" role="status"></p></div></div>'+''.join(f'<section class="sec" data-g style="--k:{GD[g][3]}"><div class="w"><h2>{GD[g][1]}</h2><ul class="mo">{"".join(li(x,"") for x in X if x["g"]==g)}</ul></div></section>' for g in F)+'</main>','',FJ)
 Z['설치 안내.txt']='\r\n'.join(f'''{c["name"]} 업무 앱 설치 안내

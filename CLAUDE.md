@@ -267,3 +267,7 @@ AI와 겨루지 않고, AI로 만든 것을 들고 온 사람에게 확인, 바�
 
 ## 콜데스크 맨 위 (2027-01-02 대표 지시)
 /calldesk/ 의 24개국 국기 번역 띠, 로고 밑 챗봇 안내 박스, 챗봇 강점 12가지는 `ops/calldesk/top.py` 한 곳에서 고치고 `top100/apply.py --only calldesk/index.html` 을 돌린다. 국기를 누르면 나라 고르기(값과 상담 말)와 화면 번역이 함께 바뀐다. "대기업 100% 도입", "인건비를 획기적으로 줄였다"처럼 조사와 다른 말은 쓰지 않는다. 도입률 숫자는 반년마다 다시 확인한다.
+
+## 병원용 앱 세트 20가지 /app1000/hospital/ (2027-01-02 대표 지시)
+꼭 필요한 일 7, 환자 불편 해소 7, 혁신 행정 6이고 세트마다 앱이 꼭 셋이다. 글, 값, 앱은 `ops/hospital/sets.txt` 한 곳, 묶음 네 가지(HSP-N, HSP-P, HSP-I, HSP-ALL)의 값은 `build.py` 의 BN. 값은 대표 승인 전에는 화면에 내지 않는다(build.py 의 PRICE, 승인하시면 1 로 바꾸고 `ops/pricing/check.py --approve`). 순서: `python3 ops/hospital/build.py` → `APLIST=ops/hospital/apps.json node ops/app1000/test.js` → `python3 ops/hospital/link.py`(혁신 앱, 패키지관, 콜데스크 병원, 진료 전 한 장을 다시 만든 뒤에도) → `top100/apply.py --only app1000/hospital` → `python3 ops/hospital/web.py`(틀림 0) → `ops/pricing/check.py`. 납품 파일은 `ops/app1000/intra.py` 의 hospital 설정으로 저장소 밖에 만든다.
+써 보기는 무료이고 파는 것은 그 병원에 맞춘 판이다. 카드로 받지 않고 견적으로 받는다. 진단, 처방, 먹는 양, 의료광고를 넣지 않고 환자 이름과 병명을 적게 하지 않는다. 금식과 약에 관한 칸은 의료진이 정한 것만 적게 비워 둔다. 전자차트와 잇는다고 쓰지 않는다. 의료폐기물, 기록 보존, 감염병, 의무교육, 비급여 보고, 실손24 과태료는 해마다 1월과 7월에 다시 확인한다.
