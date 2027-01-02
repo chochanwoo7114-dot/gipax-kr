@@ -30,6 +30,14 @@ def one(g,n,ds,u,sold,seen):
     k=u.strip('/').split('/');num=int(k[-1]) if k[-1].isdigit() else 0
     if u.startswith('http'):return 0,9,0
     if g=='게임':return 0,8,0
+    if g.startswith('혁신 '):  # 혁신 앱 1,000 (2027-01-02)
+        if g=='혁신 위기 대응':return 0,1,0
+        if g=='혁신 복지 혜택':return 0,3,0
+        if g not in seen:seen[g]=1;return 0,6,0  # 분야마다 첫 앱은 맛보기
+        if SAFE.search(n) or re.search('안전|사고|유학생 아플|마음|그만두려는|성희롱|밀린 월급|휠체어|시각장애|못 먹는 음식|길 잃은|열날|병원 예약 전화|층간소음',n):return 0,1,0
+        if g=='혁신 생활 불편':return (2000 if LET.search(n) or '기록' in n else 1000),0,0
+        if g=='혁신 시간과 경비':return 2000,0,0
+        return 5000,0,0  # 기관용. 10,000원이면 잠겨서 명령을 받은 부서가 답하지 못한다. 올리려면 대표 승인과 접수기 새 버전이 먼저다
     if g=='우리 동네':return 0,4,0
     if g in('회사와 가게','회사 AI'):return 0,5,0
     if g=='불편 해소':

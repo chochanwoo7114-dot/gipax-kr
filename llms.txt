@@ -1,6 +1,6 @@
 # 지팍스(GIPAX)
 
-> 업무와 생활에서 되풀이되는 불편을 앱과 서식, 상품으로 푸는 한국 회사입니다. 열린 홈 242곳, 앱 3,869개(무료 789개), 상품 1,467가지. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름입니다.
+> 업무와 생활에서 되풀이되는 불편을 앱과 서식, 상품으로 푸는 한국 회사입니다. 열린 홈 242곳, 앱 4,869개(무료 1,029개), 상품 1,467가지. GIPAX는 GIP(Global Invest Partner)와 AX(AI Transformation)를 합친 이름입니다.
 
 - 대표 홈: https://www.gipax.kr/total/ (영어 https://www.gipax.kr/total/en/)
 - 홈, 앱, 상품, 책의 이음(온톨로지): https://www.gipax.kr/ontology/

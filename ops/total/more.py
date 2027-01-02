@@ -45,7 +45,9 @@ def apps():
             if len(p)==4:break
         p+=[[a[0],a[1],u(a[2]),I[a[3]],g[0]] for a in z if u(a[2]) not in [q[2] for q in p]][:4-len(p)]
         o+=p
-    assert len(o)==100,len(o);return [o[g*4+k] for k in range(4) for g in range(25)]
+    # 갈래가 스물다섯에서 늘어 옛 갈래는 셋씩, 혁신 앱 열 갈래는 셋이나 둘씩 모두 100개를 고른다(2027-01-02)
+    nw=[g[0] for g in d['g'] if g[0].startswith('혁신 ')];q={g[0]:(3 if g[0] not in nw or nw.index(g[0])<5 else 2) for g in d['g']};by=[[x for x in o if x[4]==g[0]][:q[g[0]]] for g in d['g']]
+    r=[z[k] for k in range(3) for z in by if k<len(z)];assert len(r)==100,len(r);return r
 def tiers():
     """0원, 1,000~2,000, 3,000~4,000, 5,000, 10,000원대에 앱과 서류를 나눈다. 앱 값은 all-apps.json 다섯째 칸(ops/appprice), 서류는 200/find.json"""
     d=jl('/global/all-apps.json');u=lambda x:x.replace('https://www.gipax.kr','');AU={u(a[2]):a for g in d['g'] for a in g[2]};P=jl('/200/find.json')['p']
