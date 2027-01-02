@@ -30,22 +30,22 @@
   }
   // 휴대폰 네 칸에서는 글자를 12px 아래로 줄이지 않는다. 칸보다 긴 낱말만 뜻이 나뉘는 자리에서 두 줄로 나눈다
   var BR = { SUBCONTRACT: 3, NEWSENGINE: 4, STYLISTPAY: 7, STOCKDOJO: 5, KIDSMONEY: 4, INTELCORE: 5, MAILORDER: 4, LOGISTICS: 5, CHALLENGE: 4, SEVERANCE: 5, WITHDRAW: 4, GRANTDUE: 5, DOCVAULT: 3, PRECHECK: 3, LANDLORD: 4, NEWSROOM: 4, NEWCOMER: 3, MEDITOUR: 4 };
-  // 2026-12-29 대표 지시: 50곳만 먼저 보이고 나머지는 펼쳐 본다. 섹터 대표 홈을 먼저 넣고 열두 분야에서 앞 순서대로 고루 채운다. 지금 보는 홈은 늘 보인다
+  // 2027-01-03 대표 지시: 30곳만 먼저 보이고 나머지는 펼쳐 본다. 섹터 대표 홈을 먼저 넣고 열두 분야에서 앞 순서대로 고루 채운다. 지금 보는 홈은 늘 보인다
   function first() {
-    var P = {}, n = 0, add = function (i) { if (i >= 0 && !P[i] && n < 50) { P[i] = 1; n++; } }, at = function (f) { for (var i = 0; i < L.length; i++) if (f(L[i])) return i; return -1; };
+    var P = {}, n = 0, add = function (i) { if (i >= 0 && !P[i] && n < 30) { P[i] = 1; n++; } }, at = function (f) { for (var i = 0; i < L.length; i++) if (f(L[i])) return i; return -1; };
     add(at(function (x) { var h = N(U(x[1])); return h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; }));
     ['/cashflow/', '/insa/', 'https://bizauto.co.kr/', 'https://bizauto.co.kr/#webmall', '/forms/', 'https://bojo24.co.kr/', 'https://policyfund.co.kr/', '/city/', '/baddon/'].forEach(function (u) { add(at(function (x) { return x[1] === u; })); });
-    for (var k = 0; n < 50 && k < 60; k++) for (var c = 0; c < C.length; c++) { var j = 0; for (var i = 0; i < L.length; i++) if (L[i][2] === c && !/^tel:/.test(L[i][1]) && j++ === k) add(i); }
+    for (var k = 0; n < 30 && k < 60; k++) for (var c = 0; c < C.length; c++) { var j = 0; for (var i = 0; i < L.length; i++) if (L[i][2] === c && !/^tel:/.test(L[i][1]) && j++ === k) add(i); }
     return P;
   }
   function more(u) {
-    var b = D.createElement('button'), m = L.length - u.children.length; b.type = 'button'; b.className = 'd2m'; b.setAttribute('aria-expanded', 'false'); b.textContent = '나머지 홈 ' + m + '개 펼쳐보기';
-    b.onclick = function () { if (u.gipAll) { u.gipAll(); u.gipAll = null; } var o = u.classList.toggle('all'); b.setAttribute('aria-expanded', o); b.textContent = o ? '50개만 보기' : '나머지 홈 ' + m + '개 펼쳐보기'; if (!o) u.parentNode.scrollIntoView({ block: 'start' }); }; return b;
+    var b = D.createElement('button'), m = '전체 홈페이지 배너 펼쳐보기 (' + L.length + '개)'; b.type = 'button'; b.className = 'd2m'; b.setAttribute('aria-expanded', 'false'); b.textContent = m;
+    b.onclick = function () { if (u.gipAll) { u.gipAll(); u.gipAll = null; } var o = u.classList.toggle('all'); b.setAttribute('aria-expanded', o); b.textContent = o ? '30개만 보기' : m; if (!o) u.parentNode.scrollIntoView({ block: 'start' }); }; return b;
   }
   function grid() {
     var P = first();
     var u = D.createElement('ul'); u.className = 'd2'; u.setAttribute('role', 'list'); u.setAttribute('aria-label', 'GIP 패밀리 홈 __NN__곳');
-    // 2026-12-30: 숨은 150칸은 펼칠 때 만든다. 처음 여는 화면이 그만큼 가볍다
+    // 2026-12-30: 숨은 칸은 펼칠 때 만든다. 처음 여는 화면이 그만큼 가볍다
     function li(x, n) { var i = x[3] - 1, h = N(U(x[1])), on = h.indexOf('?') > 0 ? h === here : h === bare && x[1].indexOf('#') < 0; return '<li' + (P[n] ? '' : ' class="h"') + '><a href="' + E(U(x[1])) + '" title="' + E(x[0]) + '" aria-label="' + E(x[4].replace('\n', ' ') + ', ' + x[0] + ', ' + x[5]) + '" style="--k:' + C[x[2]] + '"' + (on ? ' aria-current="page"' : '') + '>' + (i < 0 ? '' : (i > 199 ? (i -= 200, '<i class="m2"') : '<i') + ' style="background-position:-' + i % 15 * 24 + 'px -' + Math.floor(i / 15) * 24 + 'px"></i>') + '<span class="notranslate" translate="no" lang="en">' + E(x[4].replace(/[A-Z]+/g, function (w) { var k = BR[w]; return k ? w.slice(0, k) + '\u00AD' + w.slice(k) : w; })) + '</span><small>' + E(x[5]) + '</small></a></li>'; }
     u.innerHTML = L.map(function (x, n) { return P[n] ? li(x, n) : ''; }).join('');
     u.gipAll = function () { u.innerHTML = L.map(li).join(''); fit(); };
@@ -83,6 +83,11 @@
     var d = D.getElementById('gip-desk'); if (!d) return false; if (d.querySelector('.d2')) return true; var g = d.querySelector('.gd-grid'); if (!g) return false;
     css(); var u = grid(); g.parentNode.replaceChild(u, g); u.parentNode.insertBefore(hold(), u); u.parentNode.insertBefore(cross(), u); u.parentNode.insertBefore(g24(), u); u.parentNode.insertBefore(more(u), u.nextSibling); var p = d.querySelector('.gd-tt p'); if (p) p.textContent = '홈 __NN__곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.'; return true;
   }
+  // 2027-01-03 대표 지시: 지팍스 오르빗 대표 홈에는 이미 연동표와 안내가 있으므로 배너와 펼쳐보기만 연동표 밑에 놓는다
+  var ORB = /^gipax\.kr\/total$/.test(bare) && D.getElementById('cross200');
+  function orbit() {
+    css(); var d = D.createElement('div'), b = D.createElement('div'), u = grid(); d.id = 'gip-desk'; d.className = 'd2s'; d.style.cssText = 'max-width:none;margin:57px 0 0;padding:0'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', '전체 홈페이지 배너'); b.appendChild(u); b.appendChild(more(u)); d.appendChild(b); var w = D.createElement('div'); w.className = 'w'; w.appendChild(d); ORB.appendChild(w);
+  }
   function own() {
     if (D.getElementById('gip-desk')) return; css(); var d = D.createElement('div'); d.id = 'gip-desk'; d.className = 'd2s'; d.setAttribute('role', 'region'); d.setAttribute('aria-labelledby', 'gip-desk-h');
     d.innerHTML = '<div class="in"><h2 id="gip-desk-h">GIP 패밀리 소비자 안내 데스크</h2><p>홈 __NN__곳 어디에서든 같은 창구로 안내해 드립니다. 아래에서 필요한 홈을 바로 고르세요.</p><div class="mr"><a href="https://www.thedailymoney.com/" target="_blank" rel="noopener">더 자세한 기사는 데일리머니에서 확인</a><a href="https://www.gipax.kr/">더 자세한 내용은 지팍스 오르빗으로 이동</a></div>' +
@@ -102,6 +107,7 @@
     if (HAS || window.GIPTR || D.getElementById('gip-tr-js') || !/^ko/.test(D.documentElement.lang || 'ko') || !(/(?:^|; )googtrans=\/ko\/(?!ko)/.test(D.cookie) || /[?&]gtl=/.test(location.search))) return;
     var s = D.createElement('script'); s.id = 'gip-tr-js'; s.src = 'https://baroapp.kr/shared/gip-tr.js?v=1'; D.head.appendChild(s);
   }
+  if (ORB) { orbit(); return; }
   tr();
   find();
   art();

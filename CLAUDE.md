@@ -77,7 +77,7 @@ GIP 슈퍼 홈의 이름은 GIP-슈퍼 앱이다(주소 /homes/ 와 gipsuperhome
 값과 상품은 `ops/pricing/RULES.md` 열 가지를 지킨다. 상품이나 값을 바꾼 뒤에는 위의 순서에 이어 `python3 ops/pricing/check.py` 를 돌려 0건이어야 올린다. 승인한 값은 `base.json` 이고 대표가 승인한 값만 `--approve` 로 적는다. 화면에만 있는 예정 상품의 코드는 `planned.txt`. 그다음 `python3 ops/pricing/tower.py sku.json` 으로 만든 문서를 컨트롤타워 db 의 cdb/sku 에 넣으면 '상품 코드'와 '종합 관제' 메뉴가 바뀐다. 상품이 3개인 홈을 10개로 맞추려고 새 상품을 만들지 않는다. 팔린 기록이 생기면 하나씩 더한다.
 
 ## 안내 데스크 순서 (2026-12-30 대표 지시)
-위에서부터 지팍스 종합 지주, 200개 홈 십자 연동표, 24개국 칸, 배너 50칸(가로 10칸), 나머지 150개 펼쳐보기 순서다. 십자 연동표는 `python3 ops/growth/cross200.py`, 그다음 `ops/growth/desk200.py`. 데스크는 화면의 다른 모양 규칙에 흔들리지 않게 넓이 전체를 쓴다.
+위에서부터 지팍스 종합 지주, 200개 홈 십자 연동표, 24개국 칸, 배너 30칸(가로 10칸), '전체 홈페이지 배너 펼쳐보기' 단추 순서다(2027-01-03 대표 지시로 50칸에서 30칸). 십자 연동표는 `python3 ops/growth/cross200.py`, 그다음 `ops/growth/desk200.py`. 데스크는 화면의 다른 모양 규칙에 흔들리지 않게 넓이 전체를 쓴다.
 
 ## 결제 시험과 종합 점검 (2026-12-30 대표 지시)
 상품이나 결제 화면을 고치면 `python3 ops/paycheck/run.py` 가 틀림 0이어야 올린다(1분). 묶음은 `ops/bigday/build.py` 가 `pay/worker/bundle.js` 를 쓰고, 손님 자료로 만드는 상품은 `ops/made/made.json` 에 받을 자료, 만드는 차례, 드리는 것을 적는다. 새 상품 코드는 `pay/worker/confirm.js` 값 목록에도 넣는다. 매일 아침 종합 점검은 `ops/master/MANUAL.md`.
