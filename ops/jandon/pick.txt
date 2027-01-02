@@ -1,0 +1,118 @@
+# 잔돈상점에 놓는 것(2027-01-02 대표 지시). @선반|손님 말|짧은 이름|다음에 이을 불편 셋. 아래 줄은 상품: 숫자는 ops/low500/list.json 의 차례, 글자는 무료 앱 이름. =뒤는 그 상품이 이어지는 불편(없으면 선반의 첫째)
+# 생명, 안전, 빚 독촉, 상을 당한 일처럼 급하고 슬픈 일에는 상품을 이어 붙이지 않으므로 여기에 넣지 않는다
+@cash|통장이 자꾸 비어요|돈이 막혔을 때|cash,baddon,refi
+400 401=baddon 402 405=subcuth 411 412=policy 413=inv 414
+대출 이자 계산기=refi
+중도상환수수료 계산기=refi
+지연이자 계산기=baddon
+스타트업 현금 소진(런웨이) 계산기
+정책자금 1분 자격 진단=policy
+@cost|팔았는데 남는 게 없어요|남는 돈 셈|margin,logisticsh,subcuth
+406 407 415 417=subcuth 237=logisticsh 228=logisticsh 229=logisticsh 257=energyh 221=stock 223=stock
+메뉴 원가율 계산기
+손익분기점 계산기
+할인 행사 손익 계산기
+배달 주문 1건 남는 돈 계산기
+가격 인상 손익 계산기
+구독료 정리 계산기=subcuth
+부가세 계산기
+@people|직원 일이 서툴러요|사람 쓰는 일|insa,shifth,hireh
+440 441 447=hireh 448=hireh 453 456=trainshorth 457=equityh 459=voiceh
+주휴수당·월급 계산기
+연차 계산기
+퇴직금 계산기
+직원 1명 인건비 계산기
+채용 공고 만들기=hireh
+알바 근무표 만들기=shifth
+급여명세서 만들기
+@duty|날짜와 서류를 놓칠까 불안해요|챙길 날과 서류|firstsub,tax,safety
+420=tax 421=tax 427=tax 431=tax 478 467=law 468=law 481=safety 487 494=safety
+사업자 세금 신고 달력=tax
+거래명세서 만들기=tax
+사업자등록번호 검사기=tax
+종합소득세 계산기=tax
+@hand|같은 일을 날마다 되풀이해요|사무실 잔일|bizauto,aitx,cdoutcome
+280=aitx 281=aitx 282=aitx 287 288 295 296 298
+회의 할 일 뽑기=mtg
+업무 메일 만들기=mtg
+주간 업무 보고 만들기=mtg
+엑셀 함수 만들기
+한영 오타 변환기(dkssud → 안녕)
+PDF 복사 글 줄바꿈 정리기
+업무 프롬프트 만들기=aitx
+목록 중복 정리기
+@sell|손님이 안 와요|가게 알리기|review,content,webstudio
+260=margin 261=shortsad 262=webstudio 265=content 267=content 268 270 273=faqbot 277=webstudio 269=faqbot
+리뷰 답글 만들기
+메뉴판·가격표 만들기
+도장 쿠폰(스탬프 카드) 만들기
+명함 만들기(PNG·인쇄용)=webstudio
+QR 코드 만들기
+상세페이지 문구 점검기=webstudio
+휴무·영업시간 공지 만들기
+@photo|사진과 영상, 내가 해야 해요|사진과 영상|shortsad,content,creator
+쇼츠 제목 10개 만들기
+자막 SRT 만들기=dub
+유튜브 챕터(타임스탬프) 만들기
+유튜브 썸네일 만들기
+프롬프터(대본 자동 스크롤)
+카드뉴스 문구 나누기=content
+해시태그 만들기=content
+블로그 글 점검기=content
+이미지 용량 줄이기=webstudio
+사진 비율 맞춰 자르기
+사진 모자이크·가리기
+사진 PDF로 합치기
+글자 수 세기=creator
+책 인세 계산기=creator
+@start|혼자 시작하려니 막막해요|첫 장사와 부업|solo,challenge,brand100
+60 61 62 63 65 66 68 69 141=law 142
+가게 창업 비용 계산기
+1인 사업 마진 계산기
+프리랜서 3.3% 계산기
+프리랜서 적정 단가 계산기
+사업계획서 뼈대 만들기=challenge
+@job|이력서부터 다시 써야 해요|일자리 찾기|rejob,seniorpro,univ
+0 2 3 4 7 10 11 13 17 82 84 89
+경력기술서 성과 문장 만들기
+연봉 실수령액 계산기
+연봉 인상률·이직 연봉 계산기
+@study|시험과 과제가 밀렸어요|공부와 발표|univ,rejob,creator
+20 23 25 28 30 34 36 37 38 39
+단어 다시 묻기
+뽀모도로 집중 타이머
+참고문헌 표기 만들기
+@house|이사와 계약이 처음이에요|집과 가게 자리|jeonse,landlord,vacancy
+123 124 129 181=precheck 182 184=precheck 186 187
+평수 ↔ 제곱미터 변환
+부동산 중개수수료 계산기
+전월세 전환 계산기=landlord
+전세 vs 월세 비용 비교 계산기
+임대 수익률 계산기=landlord
+상가 임대료 인상 계산기=lease
+@paper|관청과 업체에 보낼 글이 필요해요|보낼 글|forms,law,teum
+113=law 134 136=teum 137=teum 138=teum 192 193=subcuth 194 195 172 196
+공문(협조 요청 공문) 만들기
+숫자 → 한글 금액 변환기
+@group|모임 돈과 살림을 맡았어요|모임과 집 살림|moim,kids,subcuth
+154 155 157 158 159 165 166
+더치페이 정산 계산기
+부부·커플 생활비 나누기 계산기=subcuth
+월급 통장 쪼개기=subcuth
+용돈 목표 저금통=kids
+어린이 경제 퀴즈=kids
+어린이 용돈기입장=kids
+@out|밖에 팔아 보고 싶어요|수출과 입찰|export,jodal,superapp
+214 233=fxg 204 205 210=jodal 276=jodal
+해외 회의 시간 맞추기
+환율·환전 수수료 계산기=fxg
+한글 로마자 변환기(여권 영문 이름)
+@learn|돈 공부를 시작하고 싶어요|돈 공부|qlens,dojo,kids
+복리 계산기
+적금 vs 예금 비교
+배당 수익 계산기
+연평균 수익률(CAGR) 계산기
+물타기 평단 계산기=dojo
+적정주가 계산기(PER·PBR)
+비상금 목표 계산기
+돈의 가치 계산기
