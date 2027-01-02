@@ -28,6 +28,20 @@ def chart(g,n):
     return f'''<section class="g" id="{k}" style="--k:{c}" aria-labelledby="h-{k}"><h2 id="h-{k}">{t}</h2><p>{d}. 대표 홈 {e(h[0])}에서 시작해 아래 홈으로 이어집니다.</p><div class="st">{lines(P).replace('<svg','<svg class="pc"')}{sm}<a class="cn" href="{e(U(h[1]))}" target="_top" data-k="{rep}">{mk(rep)}<b>{e(h[0])}</b><small>{e(h[5])}</small></a><ul>{''.join(node(i,x,y,'',*CELL[j]) for j,(i,(x,y)) in enumerate(zip(ids,P)))}</ul></div></section>'''
 OP=ring(10,39,39);OC=[(1,1),(2,1),(3,1),(1,2),(3,2),(1,3),(3,3),(1,4),(2,4),(3,4)]
 over=f'''<div class="ov" id="ov"><div class="st">{lines(OP).replace('<svg','<svg class="pc"')}<span class="rg"></span><a class="cn" href="/total/" target="_top"><img src="/brand/orbit/mark-white.svg" width="150" height="150" alt=""><b>GIPAX ORBIT</b><small>대표 홈 열 곳의 가운데</small></a><ul>'''+''.join(f'<li style="--l:{x:.2f}%;--t:{y:.2f}%;--c:{c};--r:{r};--k:{g[3]}"><a href="#{g[0]}" data-g="{g[0]}">{mk(g[2])}<b>{g[1]}</b><small>{e(L[int(g[2])][0])} 외 29</small></a></li>' for g,(x,y),(c,r) in zip(G,OP,OC))+'</ul></div></div>'
+# 3단 연동표(2027-01-03 대표 지시): 가운데 오르빗 마크, 둘레에 대표 홈 마크 열, 그 바깥에 홈 마크 스물아홉씩
+def pol(r,d):return (620+r*math.sin(math.radians(d)),620-r*math.cos(math.radians(d)))
+ROW=[(272,4),(334,5),(396,6),(458,7),(520,7)];assert sum(n for _,n in ROW)==29
+sv=hl='';
+for q,g in enumerate(G):
+    m=q*36;x1,y1=pol(606,m-17.6);x2,y2=pol(606,m+17.6);x3,y3=pol(232,m+17.1);x4,y4=pol(232,m-17.1);sv+=f'<path d="M{x1:.1f} {y1:.1f}A606 606 0 0 1 {x2:.1f} {y2:.1f}L{x3:.1f} {y3:.1f}A232 232 0 0 0 {x4:.1f} {y4:.1f}Z" fill="{g[3]}"/>'
+    rx,ry=pol(178,m);cx,cy=pol(100,m);sv+=f'<path d="M{cx:.1f} {cy:.1f}L{rx:.1f} {ry:.1f}" stroke="#ffc44d" stroke-width="4"/>';lx,ly=pol(214,m);k=iter(g[5].split(','));LI=''
+    for r,n in ROW:
+        for j in range(n):
+            i=next(k);d=m+(j-(n-1)/2)*(33.5/n);x,y=pol(r,d);sv+=f'<path d="M{lx:.0f} {ly:.0f}L{x:.0f} {y:.0f}" stroke="#fff" stroke-opacity=".38"/>';new=i[0]=='n';nm=NW[i][1] if new else L[int(i)][0]
+            LI+=f'<li style="--l:{x/12.4:.2f}%;--t:{y/12.4:.2f}%">'+(f'<span class="a" tabindex="0" role="img" aria-label="{e(nm)}, 준비 중" data-n="{e(nm)} (준비 중)" data-k="{i}"><i class="nn">새</i></span>' if new else f'<a class="a" href="{e(U(L[int(i)][1]))}" target="_top" aria-label="{e(nm)}" data-n="{e(nm)}" data-k="{i}">{mk(i)}</a>')+'</li>'
+    low=90<m<270;rr=580 if low else 564;a,b=(pol(rr,m+17),pol(rr,m-17)) if low else (pol(rr,m-17),pol(rr,m+17));sv+=f'<path id="tp{q}" d="M{a[0]:.1f} {a[1]:.1f}A{rr} {rr} 0 0 {0 if low else 1} {b[0]:.1f} {b[1]:.1f}"/><text fill="#fff" font-size="24" font-weight="700" letter-spacing="-.5" text-anchor="middle"><textPath href="#tp{q}" startOffset="50%">{g[1]}</textPath></text>'
+    h=L[int(g[2])];hl+=f'<ul aria-label="{g[1]} 홈 서른 곳"><li class="rp" style="--l:{rx/12.4:.2f}%;--t:{ry/12.4:.2f}%"><a class="a" href="#{g[0]}" data-g="{g[0]}" aria-label="{g[1]}, 대표 홈 {e(h[0])}" data-n="대표 홈 {e(h[0])}" data-k="{g[2]}">{mk(g[2])}</a></li>{LI}</ul>'
+t3=f'''<div class="t3w" id="all"><div class="t3"><svg viewBox="0 0 1240 1240" aria-hidden="true" fill="none"><circle cx="620" cy="620" r="178" stroke="#3ecfe0" stroke-width="2"/>{sv}</svg><a class="c0 a" href="/total/" target="_top" aria-label="지팍스 오르빗 대표 홈" data-n="지팍스 오르빗 대표 홈"><img src="/brand/orbit/mark-white.svg" width="196" height="196" alt=""></a>{hl}</div></div><p class="tip"><span class="pcs">마크 위에 손을 올리면 이름이 나오고, 누르면 그 홈이 열립니다. 둘레의 대표 마크를 누르면 그 분야 표로 내려갑니다.</span><span class="phs">표를 옆으로 밀어 보세요. 마크를 누르면 홈이 열립니다. 이름까지 보시려면 아래 분야 표가 편합니다.</span></p>'''
 BR=[('o','지팍스 오르빗','/total/','GIPAX ORBIT','150개국 대표 홈'),('271',),('282',),('244',),('174',),('197',),('110',),('145',),('272',),('120',)]
 def ban(b):
     if len(b)>1:_,n,u,en,d=b
@@ -37,7 +51,7 @@ T='홈 300 방사형 연동표 | 지팍스 오르빗 대표 홈 열 곳';X='지�
 page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{T}</title><meta name="description" content="{X}"><link rel="canonical" href="https://www.gipax.kr/300/"><meta property="og:title" content="{T}"><meta property="og:description" content="{X}"><meta property="og:url" content="https://www.gipax.kr/300/"><meta property="og:type" content="website"><meta property="og:image" content="https://www.gipax.kr/total/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/brand/orbit/badge.svg"><style>{open(A+'/s.css',encoding='utf8').read()}</style><script>if(/[?&]in=1/.test(location.search))document.documentElement.className='in'</script></head><body>
 <header><a href="/total/"><img src="/brand/orbit/logo-h.svg" width="220" height="60" alt="지팍스 오르빗(GIPAX ORBIT)"></a></header><main>
 <div class="hd"><h1>홈 300곳이 대표 홈 열 곳으로 모입니다</h1><p>가운데 지팍스 오르빗에서 분야를 고르고, 대표 홈에서 필요한 홈으로 가시면 됩니다. 지금 열린 홈은 290곳이고 열 곳은 준비하고 있습니다.</p><form id="f" role="search"><label for="q">홈 이름으로 찾기</label><div><input id="q" type="search" placeholder="예: 근로계약서, 전세, 수출" autocomplete="off"><button>표에서 찾기</button></div><p id="m" role="status"></p></form></div>
-{over}<nav id="tb" aria-label="분야 고르기">{''.join(f'<button type="button" data-g="{g[0]}" style="--k:{g[3]}">{g[1]}</button>' for g in G)}</nav>
+{t3}{over}<nav id="tb" aria-label="분야 고르기">{''.join(f'<button type="button" data-g="{g[0]}" style="--k:{g[3]}">{g[1]}</button>' for g in G)}</nav>
 <div id="gs">{''.join(chart(g,n) for n,g in enumerate(G))}</div>
 <section class="n10" id="new"><h2>새로 준비하는 홈 열 곳</h2><p>앱은 몇 개씩 있지만 한곳에 모은 홈이 없던 일입니다. 아직 열지 않았고, 열리면 위의 표에서 바로 눌러집니다.</p><dl>{''.join(f'<div><dt>{r[1]} <span lang="en">{r[2]}</span></dt><dd>{r[4]}</dd></div>' for r in NW.values())}</dl></section>
 <section class="br" id="briefing"><h2>계약 전에 보시는 대표 홈 열 곳</h2><p>1,000만 원 이상 계약을 생각하신다면 여기부터 보세요. 누르면 그 홈의 계약 브리핑이 큰 화면으로 열립니다.</p><ul>{''.join(ban(b) for b in BR)}</ul></section></main><script>{open(A+'/a.js',encoding='utf8').read()}</script></body></html>'''
