@@ -15,7 +15,7 @@ if p:
         r=x.get('res') or {'스레드':'게시'}
         for n,v in r.items():
             if n in N and str(v).startswith('게시'):
-                i=str(v).split(' ')[-1];add(N[n],x['at'],x.get('head'),{'tg':'https://t.me/chochanwoo_jikseol/'+i,'fb':'https://www.facebook.com/'+i}.get(N[n],'') if re.search(r'\d',i) else '')
+                i=str(v).split(' ')[-1];add(N[n],x['at'],x.get('head'),{'tg':'https://t.me/chochanwoo_jikseol/'+i,'fb':'https://www.facebook.com/'+i}.get(N[n],'') if re.fullmatch(r'[\d_]+',i) else '')
 try:
     s=urllib.request.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id=UCl2knSQ3jEAf-mPB1uq5yfw',timeout=15).read().decode()
     for m in re.finditer(r'<entry>.*?<yt:videoId>(.*?)</yt:videoId>.*?<title>(.*?)</title>.*?<published>(.*?)</published>',s,re.S):
