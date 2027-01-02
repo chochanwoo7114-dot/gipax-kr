@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""GIP CALL DESK(/calldesk/) 맨 위: 24개국 국기 번역 띠, 로고 밑 챗봇 안내 박스, 챗봇 강점 12가지 박스(2027-01-02 대표 지시). 다시 돌려도 하나만 남는다.
+순서: python3 ops/calldesk/top.py → top100/apply.py --only calldesk/index.html → ops/geo/org.py → ops/geo/read.py → ops/onto/build.py
+대표 원문은 "대기업은 100% 도입, 인건비를 획기적으로 줄였다" 였으나 조사 결과와 달라(대기업의 AI 활용 48.8%) 확인한 숫자로 바꿨다. 100%라고 쓰지 않는다. 도입률 숫자는 반년마다 다시 확인한다."""
+import re,os,html
+os.chdir(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))));E=html.escape
+P='calldesk/index.html';s=open(P,encoding='utf8').read();FB=re.search(r'<nav class="fb.*?</nav>',open('minwon/index.html',encoding='utf8').read(),re.S)[0]
+K=[('밤과 주말에도 답합니다','문을 닫은 뒤 들어온 질문에도 미리 확인해 둔 답을 바로 보여 줍니다.'),
+('여러 손님께 동시에 답합니다','손님이 한꺼번에 몰려도 홈페이지에서 기다리게 하지 않습니다.'),
+('같은 질문에서 벗어납니다','배송, 주차, 영업시간처럼 날마다 되풀이되는 질문을 챗봇이 먼저 맡습니다.'),
+('직원이 중요한 일에 집중합니다','계약, 불만, 단골 손님처럼 사람이 해야 하는 상담에 시간을 씁니다.'),
+('누가 물어도 답이 같습니다','정해 둔 답 가운데서만 고르므로 담당자마다 말이 달라지지 않습니다.'),
+('놓치는 손님이 줄어듭니다','모르는 질문은 지어내지 않고 전화나 메일로 바로 이어 드립니다.'),
+('외국인 손님도 맞이합니다','홈페이지 상담원이 24개국 15개 말로 묻고 답합니다.'),
+('적은 비용으로 시작합니다','설치비 190,000원, 월 관리비 39,000원부터입니다. 부가세는 별도입니다.'),
+('새 직원 교육이 쉬워집니다','모아 둔 질문과 답이 그대로 업무 안내서가 됩니다.'),
+('손님이 궁금한 것이 보입니다','받은 문의를 붙여 넣으면 같은 뜻끼리 모아 몇 번 물었는지 세어 줍니다.'),
+('지금 홈페이지에 그대로 답니다','코드 한 줄이면 됩니다. 카페24, 아임웹, 워드프레스에도 달 수 있습니다.'),
+('손님 말이 밖으로 나가지 않습니다','챗봇이 읽은 질문은 손님 화면에만 있고, AI가 답한다고 먼저 알립니다.')]
+assert len(K)==12
+CSS='''<style id="cdtop">.fb{background:#12263f}.fb>div{width:min(1200px,100% - 24px);margin:auto;display:grid;grid-template-columns:repeat(24,1fr);padding:4px 0}.fb button{border:0;background:none;padding:0;min-height:44px;min-width:0;display:grid;place-items:center;cursor:pointer}.fb .fl{display:block;width:34px;height:25.5px;background:url(/global/flags.webp) calc(var(--i)*100%/23) 0/2400% 100%}.fb button:hover .fl{outline:2px solid #fff;outline-offset:2px}.fb [aria-current] .fl{outline:3px solid #FF6B35;outline-offset:2px}.fb button:focus-visible{outline-color:#FF6B35;outline-offset:-2px}
+#cbt{margin-top:28px;background:#fff;border:3px solid var(--ink);padding:38px 40px 40px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:28px 57px;align-items:center}#cbt h2{font-size:clamp(31px,4.3vw,54px);line-height:1.16;margin:0;text-wrap:balance}#cbt p{font-size:18px;margin:16px 0 0;max-width:36em}#cbt .go{font-size:20px;font-weight:700;line-height:1.55}#cbt .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}#cbt .b2{display:inline-flex;align-items:center;min-height:52px;padding:10px 22px;background:#FF6B35;color:#1a1005;font-weight:800;font-size:18px;text-decoration:none;border:2px solid #FF6B35;border-radius:6px}#cbt .b2.o{background:#fff;color:var(--ink);border-color:var(--ink)}#cbt figure{margin:0}#cbt figcaption{font-weight:800;font-size:18px}#cbt dl{margin:12px 0 0}#cbt dl div{margin-top:14px}#cbt dt{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:17px}#cbt dt b{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}#cbt dd{margin:6px 0 0;height:18px;background:#e3e9f0}#cbt dd i{display:block;height:100%;background:var(--ink)}#cbt .sm dd i{background:#FF6B35}#cbt small{display:block;margin-top:14px;font-size:15px;line-height:1.55;color:#475569}
+#gip-lang{display:none!important}header.site-head .w{padding-top:8px;padding-bottom:8px}#main>#f12{padding-top:57px!important;padding-bottom:57px!important;margin-block:0!important}#main>#f12>h2{margin:0 0 22px!important;padding-top:34px!important}#f12 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}#f12 li{background:var(--ink);color:#fff;border-radius:8px;padding:22px 20px 24px}#f12 li>i{display:block;font:400 42px/1 "Do Hyeon",sans-serif;color:#00B4D8;margin-bottom:12px}#f12 h3{margin:0;font-size:20px;line-height:1.35}#f12 li p{margin:8px 0 0;font-size:17px;line-height:1.6;color:#dbe5ef}
+@media(max-width:1000px){#f12 ol{grid-template-columns:repeat(3,minmax(0,1fr))}#cbt{grid-template-columns:minmax(0,1fr);padding:30px 24px}}@media(max-width:900px){.fb>div{grid-template-columns:repeat(12,1fr)}}@media(max-width:720px){#f12 ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#f12 li{padding:18px 14px 20px}#f12 h3{font-size:18px}#f12 li p{font-size:16px}#f12 li>i{font-size:34px}}@media(max-width:560px){.fb>div{grid-template-columns:repeat(8,1fr)}.fb .fl{width:32px;height:24px}#cbt{padding:24px 18px}}@media(max-width:340px){#f12 ol{grid-template-columns:1fr}}@media print{.fb{display:none}}</style>'''
+BOX=f'''<!--cdtop-->{CSS}<section class="w" id="cbw"><div id="cbt"><div><h2>AI 시대, 챗봇 자동 응답 시스템 설치로 귀사의 경쟁력을 확보하세요</h2><p>큰 회사들은 이미 앞서 도입해 업무를 간소화하고 있습니다. 하루 상담의 30%가량을 AI가 처리하고 운영 비용을 20%가량 줄였다고 밝힌 국내 상담 전문 기업도 있습니다.</p><p class="go">현장에서 이미 쓰이는 챗봇 응답 시스템, 이제 중소기업과 소규모 사업장 도입이 시급합니다.</p><p class="row"><a class="b2" href="chatbot/">우리 가게 질문으로 시험하기</a><a class="b2 o" href="chatbot/#price">설치비와 관리비 보기</a></p></div>
+<figure><figcaption>AI를 업무에 쓰는 기업</figcaption><dl><div><dt>대기업 <b>48.8%</b></dt><dd><i style="width:48.8%"></i></dd></div><div class="sm"><dt>중소기업 <b>28.7%</b></dt><dd><i style="width:28.7%"></i></dd></div></dl><small>대한상공회의소와 산업연구원의 국내 기업 500곳 조사. 챗봇만이 아니라 AI 전체를 물은 값입니다. <a href="https://www.issueon.co.kr/news/articleView.html?idxno=13941">조사 내용</a>, <a href="https://www.segye.com/newsView/20261228513453">상담 비용 사례</a></small></figure></div></section>
+<section class="w" id="f12"><h2>중소기업이 챗봇을 도입하면 얻는 12가지 강점</h2><ol>{''.join(f'<li><i aria-hidden="true">{i+1}</i><h3>{E(a)}</h3><p>{E(b)}</p></li>' for i,(a,b) in enumerate(K))}</ol></section><!--/cdtop-->'''
+JS='''<script id="cdtr">(function(){var D=document,N=D.querySelector('.fb'),Q=D.getElementById('cty'),M={};[].forEach.call(N.querySelectorAll('button'),function(b){M[b.dataset.c]=b.dataset.gtl});
+var now=(new URLSearchParams(location.search).get('c')||'KR').toLowerCase();if(!M[now])now='kr';function mark(c){[].forEach.call(N.querySelectorAll('button'),function(b){if(b.dataset.c===c)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
+function go(c){var l=M[c],u=new URL(location.href);if(!l)return;u.searchParams.set('c',c.toUpperCase());u.hash='';if(window.GIPTR)window.GIPTR.go(l);location.assign(u.href)}
+N.addEventListener('click',function(e){var b=e.target.closest('button');if(b){e.stopPropagation();go(b.dataset.c)}},true);if(Q)Q.onchange=function(){go(this.value.toLowerCase())};
+if(M[now]!=='ko')[].forEach.call(D.querySelectorAll('[data-t],[data-u],#planList'),function(e){e.classList.add('notranslate');e.setAttribute('translate','no')});
+addEventListener('load',function(){var T=window.GIPTR;if(!T)return;var c=T.cur();if(M[now]!=='ko'&&c!==M[now])T.go(M[now]);else if(now==='kr'&&c!=='ko'){for(var k in M)if(M[k]===c){now=k;break}}mark(now)});mark(now)})();</script>'''
+s=re.sub(r'<!--cdtop-->.*?<!--/cdtop-->','',s,flags=re.S);s=re.sub(r'<nav class="fb.*?</nav>\n?','',s,flags=re.S);s=re.sub(r'<script id="cdtr">.*?</script>\n?','',s,flags=re.S)
+s=re.sub(r'<section class="s w" id="f12">.*?</section>\n?','',s,flags=re.S);s=re.sub(r"  D\.getElementById\('f12List'\)\.innerHTML.*?\n",'',s);s=re.sub(r'\n\.f12\{display:grid.*?\n','\n',s)
+a='<header class="site-head">';assert s.count(a)==1;s=s.replace(a,FB+'\n'+a);a='<main id="main">';assert s.count(a)==1;s=s.replace(a,a+BOX)
+i=s.rindex('</body>');s=s[:i]+JS+'\n'+s[i:];open(P,'w',encoding='utf8').write(s);print('콜데스크 위쪽, 강점',len(K))
