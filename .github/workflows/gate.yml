@@ -1,0 +1,25 @@
+name: 크로스체크 문
+# 올라온 것을 한 번 더 본다. 올리기 전 문(ops/gate/hooks/pre-push)을 거치지 않은 자동 작업도 여기서 걸린다. 무료(공개 저장소)
+on:
+  push: {branches: [main]}
+  schedule:
+    - cron: '37 20 * * *'
+  workflow_dispatch:
+permissions: {contents: read, issues: write}
+concurrency: {group: gate, cancel-in-progress: true}
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - run: python3 ops/gate/test.py
+      - id: g
+        run: python3 ops/gate/gate.py --all | tee gate.txt; exit ${PIPESTATUS[0]}
+      - name: 틀림이 있으면 알리기
+        if: failure()
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          n=$(gh issue list --state open --search "크로스체크 문 in:title" --json number -q '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file gate.txt; else gh issue create --title "크로스체크 문에서 틀린 곳이 나왔습니다" --body-file gate.txt; fi

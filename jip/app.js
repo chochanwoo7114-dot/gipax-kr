@@ -47,7 +47,7 @@ addEventListener('beforeinstallprompt',x=>{x.preventDefault();$('ins').hidden=fa
 if($('q')){let L;const go=async()=>{const k=$('q').value.trim().replace(/\s/g,'');if(!k){$('r').innerHTML='';return}L=L||await(await fetch('/jip/list.json')).json();const h=L.filter(x=>(x[1]+x[2]).replace(/\s/g,'').includes(k)).slice(0,24);$('r').innerHTML=h.map(x=>`<a href="/jip/${x[0]}/"><b>${e(x[1])}</b><span>${e(x[2])} · ${e(x[3])}</span></a>`).join('')||'<p>찾는 것이 없습니다. 더 짧은 낱말로 찾아 보세요.</p>'};$('q').oninput=go;$('f').onsubmit=x=>{x.preventDefault();go()}}
 }
 /* 방문 통계: 이름과 적은 내용은 보내지 않음. 급하고 민감한 화면과 거부한 사람은 빼고 셈 */
-{const G='G-CY7PNZ2CKK',w=window;let no=/localhost|127\.0\.0\.1|claude/.test(location.hostname)||w.__gipGA;try{no=no||localStorage.getItem('gip-noga')==='1'}catch(x){}
+{const G='G-CY7PNZ2CKK',w=window;let no=/localhost|127\.0\.0\.1|claude/.test(location.hostname)||w.__gipGA;try{no=no||(navigator.webdriver||localStorage.getItem('gip-noga')==='1')}catch(x){}
 const skip=h=>{return !!document.querySelector('[data-safe],.ex')||/"safe":1/.test(document.getElementById('d')?.textContent||'')};if(skip(location.hash.slice(1)))w.__gipGA=w.__gipEv=1;else if(!no){w.__gipGA=1;w.dataLayer=w.dataLayer||[];w.gtag=w.gtag||function(){w.dataLayer.push(arguments)};gtag('js',new Date);
 const r=document.referrer,q={anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname+(/[?&](from|utm_source)=share/.test(location.search)?'?utm_source=share&utm_medium=friend':'')};if(r.startsWith(location.origin))q.page_referrer='';gtag('config',G,q);
 const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+G;document.head.append(s);

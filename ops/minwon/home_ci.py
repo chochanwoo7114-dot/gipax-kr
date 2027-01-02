@@ -9,7 +9,7 @@ DLG='''<dialog class="ci-dlg" id="ciDlg" aria-labelledby="ciTitle"><div class="c
 <h3>색의 뜻</h3><ul class="ci-col"><li><i style="background:#071a2f"></i><span><b>딥 네이비</b>: 단단한 바탕과 믿음</span></li><li><i style="background:#2661e8"></i><span><b>코스믹 블루</b>: 멈추지 않는 움직임과 새로움</span></li></ul>
 <h3>이 마크를 만든 까닭</h3><ul><li><b>한 궤도로 잇기</b>: 따로 자라던 홈과 앱을 하나로 잇고, 협력 회사와 고객이 함께 도는 자리를 만듭니다.</li><li><b>돌수록 더해지는 값</b>: 한 번 쓰고 버리는 기술이 아니라 쓸수록 쓸모가 늘어나는 서비스를 지향합니다.</li><li><b>문턱을 낮추는 창구</b>: 묻기 망설여지는 불편도 고쳐야 할 신호로 받아들입니다.</li></ul>
 </div></dialog>'''
-for f in('index.html','renew.html'):
+for f in('index.html',):
     p=R+'/'+f;s=open(p,encoding='utf8').read()
     s,a=re.subn(r'(<button type="button" class="ci-logo-btn" id="ciBtn"[^>]*?aria-label=")[^"]*(">).*?</button>',r'\1지팍스 오르빗 마크에 담은 뜻 보기\2<img class="gipax-ci" src="/gipax-h-w.svg?v=2" width="220" height="62" alt="GIPAX ORBIT 지팍스 오르빗 불편 해소 창구"></button>',s,flags=re.S)
     s,b=re.subn(r'<dialog class="ci-dlg" id="ciDlg".*?</dialog>',lambda m:DLG,s,flags=re.S)

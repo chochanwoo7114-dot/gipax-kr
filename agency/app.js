@@ -54,7 +54,7 @@ m.addEventListener('input',ev=>{const t=ev.target;if(t.id=='q')return list();if(
 m.addEventListener('click',ev=>{const t=ev.target;if(t.id=='cp')copy(val('out'),document.getElementById('out'));if(!cur)return;const h=cur[0],K=h.k+'L';if(t.id=='la'){if(!val('lt'))return say('들은 내용을 적어 주세요.');(S[K]??=[]).unshift([val('ld')||new Date().toLocaleDateString('sv'),val('lw'),val('lt')]);document.getElementById('lt').value='';save();live(...cur);say('기록했습니다.')}if(t.id=='lc')copy((S[K]||[]).map(x=>x.join(' / ')).join('\n'));if(t.dataset.del){S[K].splice(+t.dataset.del,1);save();live(...cur)}});
 show()}
 /* 방문 통계: 이름과 적은 내용은 보내지 않음. 급하고 민감한 화면과 거부한 사람은 빼고 셈 */
-{const G='G-CY7PNZ2CKK',w=window;let no=/localhost|127\.0\.0\.1|claude/.test(location.hostname)||w.__gipGA;try{no=no||localStorage.getItem('gip-noga')==='1'}catch(x){}
+{const G='G-CY7PNZ2CKK',w=window;let no=/localhost|127\.0\.0\.1|claude/.test(location.hostname)||w.__gipGA;try{no=no||(navigator.webdriver||localStorage.getItem('gip-noga')==='1')}catch(x){}
 const skip=h=>{return false};if(skip(location.hash.slice(1)))w.__gipGA=w.__gipEv=1;else if(!no){w.__gipGA=1;w.dataLayer=w.dataLayer||[];w.gtag=w.gtag||function(){w.dataLayer.push(arguments)};gtag('js',new Date);
 const r=document.referrer,q={anonymize_ip:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname+(/[?&](from|utm_source)=share/.test(location.search)?'?utm_source=share&utm_medium=friend':'')};if(r.startsWith(location.origin))q.page_referrer='';gtag('config',G,q);
 const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+G;document.head.append(s);
